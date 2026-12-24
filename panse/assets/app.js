@@ -4,10 +4,16 @@
 (function () {
   'use strict';
 
-  var VIEWS = ['radar', 'orgs', 'bills', 'shifts', 'companies', 'graph'];
+  var VIEWS = ['radar', 'orgs', 'bills', 'shifts', 'companies', 'graph', 'insights'];
   var LABEL_KO = { for: '찬성', conditional_for: '조건부 찬성', concern: '우려', against: '반대', neutral: '중립' };
   var LABEL_ORDER = ['for', 'conditional_for', 'concern', 'against', 'neutral'];
   var LABEL_COLOR = { for: '#0E7A5F', conditional_for: '#1D5DC4', concern: '#A86B0E', against: '#BE2E1E', neutral: '#766F62' };
+  // 1층 입장 원장 라벨(파이프라인 5종 + 단체 DB 2종)
+  var LEDGER_LABEL = { for: '찬성', conditional_for: '조건부 찬성', concern: '우려·수정요구', against: '반대', neutral: '중립', propose: '건의', monitor: '모니터링·동향' };
+  var LEDGER_ORDER = ['for', 'conditional_for', 'concern', 'against', 'neutral', 'propose', 'monitor'];
+  var LEDGER_COLOR = { for: '#0E7A5F', conditional_for: '#1D5DC4', concern: '#A86B0E', against: '#BE2E1E', neutral: '#766F62', propose: '#3D5A80', monitor: '#9A9484' };
+  var STANCE_MAP = { '찬성': 'for', '반대': 'against', '수정요구': 'concern', '건의': 'propose', '모니터링': 'monitor', '동향': 'monitor' };
+  var TAB_DATA = { radar: [], orgs: ['orgs'], bills: ['bills', 'stances'], shifts: ['stances', 'org-issues'], companies: ['companies', 'portfolio'], graph: ['graph'], insights: ['insights'] };
   var KIND_KO = { members: '회원사', press: '보도자료', greeting: '인사', bylaws: '정관' };
   var STATUS_KO = {
     ok: ['스냅샷 OK', 'ok'], ok_minimal: ['최소 스냅샷', 'partial'], timeout: ['타임아웃', 'fail'],
@@ -27,14 +33,17 @@
 
   var DATA = {};
   var NEWS_BY_ID = new Map();
+  var LOADING = {};
+  var INITED = {};
 
   var state = {
     view: 'radar',
     news: { q: '', urg: 'HM', issue: '', evt: '', window: 'all', sort: 'date', page: 1, size: 40 },
-    org: { q: '', cluster: '', status: 'all', sort: 'rank', page: 1, size: 30 },
+    org: { q: '', cluster: '', scope: 'all', verif: 'all', sort: 'rank', page: 1, size: 30 },
     bill: { q: '', stage: 'all', issue: '', page: 1, size: 30 },
     stance: { q: '', label: '', issue: '', page: 1, size: 30 },
-    comp: { q: '', issue: '', tier: 'all', sort: 'n', page: 1, size: 24 }
+    ledger: { q: '', src: 'all', label: '', sort: 'date', page: 1, size: 30 },
+    comp: { q: '', scope: 'all', sort: 'orgs', page: 1, size: 24 }
   };
 
   /* --------------------------------------------------------------- helpers */
@@ -64,25 +73,31 @@
     });
   }
 
+  function ensure(names) {
+    var need = names.filter(function (n) { return !DATA[n]; });
+    if (!need.length) return Promise.resolve();
+    return Promise.all(need.map(function (n) {
+      if (!LOADING[n]) {
+        LOADING[n] = fetchJson(n).then(function (d) {
+          DATA[n] = d;
+          if (n === 'news' && d.articles) d.articles.forEach(function (a) { NEWS_BY_ID.set(a.id, a); });
+          return d;
+        });
+      }
+      return LOADING[n];
+    }));
+  }
+
   /* --------------------------------------------------------------- boot */
   document.addEventListener('DOMContentLoaded', boot);
 
   function boot() {
     var bootEl = $('#boot');
-    Promise.all(['meta', 'news', 'companies', 'orgs', 'bills', 'stances', 'graph'].map(fetchJson))
-      .then(function (res) {
-        DATA.meta = res[0]; DATA.news = res[1]; DATA.companies = res[2]; DATA.orgs = res[3];
-        DATA.bills = res[4]; DATA.stances = res[5]; DATA.graph = res[6];
-        DATA.news.articles.forEach(function (a) { NEWS_BY_ID.set(a.id, a); });
-
+    ensure(['meta', 'news'])
+      .then(function () {
         initHero();
         initTabs();
         initRadar();
-        initOrgs();
-        initBills();
-        initShifts();
-        initCompanies();
-        initGraphDOM();
         initFooter();
         initWaitlist();
         initShortcuts();
@@ -102,13 +117,14 @@
   /* --------------------------------------------------------------- hero / footer */
   function initHero() {
     var c = DATA.meta.counts;
+    var sa = DATA.meta.shiftAudit || {};
     var items = [
       { n: fmtInt(c.articles), l: '수집 규제 뉴스', s: '101개 소스 · High ' + fmtInt(c.high) + ' · Med ' + fmtInt(c.med) },
-      { n: fmtInt(c.companies), l: '기업 매칭 (곳)', s: fmtInt(c.companyLinks) + '링크 · 기업 사전 ' + fmtInt(c.entityDictionary) },
+      { n: fmtInt(c.orgs), l: '단체 DB (곳)', s: '검증 완료 ' + fmtInt(c.orgsVerifDone) + ' · 홈페이지 ' + fmtInt(c.orgsWithWebsite) },
+      { n: fmtInt(c.portfolioCompanies), l: '기업 포트폴리오', s: '단체-기업 ' + fmtInt(c.portfolioPairs) + '쌍 · 뉴스 매칭 ' + c.companies + '곳' },
       { n: fmtInt(c.bills), l: '의안', s: '국회 ' + c.billAssembly + ' · 입법예고 ' + c.billNotice + ' · 시드 ' + c.billSeed },
-      { n: fmtInt(c.stances), l: '입장 후보', s: '출처·날짜·원문·근거 4요소 누락 ' + c.stanceMissing4 },
-      { n: fmtInt(c.shifts), l: '입장 반전', s: '전·후 출처가 있는 입장 변화' },
-      { n: c.orgsWithWebsite + '/100', l: '단체 공식 홈페이지', s: '스냅샷 ' + c.orgsSnapshot + ' · 핵심 링크 ' + c.orgKeyLinks }
+      { n: fmtInt(c.stances), l: '입장 후보', s: '통합 원장 ' + fmtInt(c.ledgerMerged) + '행 · 4요소 누락 ' + c.stanceMissing4 },
+      { n: fmtInt(sa.total || c.shifts), l: '입장 반전 검수', s: '확정 ' + (sa.confirmed || 0) + ' · 후보 ' + (sa.candidate || 0) + ' · 오탐 제외 ' + (sa.excluded || 0) }
     ];
     $('#hero-stats').innerHTML = items.map(function (it) {
       return '<div class="hs-item"><div class="hs-num">' + esc(it.n) + '</div><div class="hs-label">' + esc(it.l) + '</div><div class="hs-sub">' + esc(it.s) + '</div></div>';
@@ -117,6 +133,7 @@
     $all('.js-bills').forEach(function (el) { el.textContent = fmtInt(c.bills); });
     $all('.js-stances').forEach(function (el) { el.textContent = fmtInt(c.stances); });
     $all('.js-comps').forEach(function (el) { el.textContent = fmtInt(c.companies); });
+    $all('.js-portcomps').forEach(function (el) { el.textContent = fmtInt(c.portfolioCompanies); });
   }
 
   function initFooter() {
@@ -127,10 +144,11 @@
     if (inside) {
       var lines = [
         '규제 뉴스 ' + fmtInt(c.articles) + '건 (High ' + fmtInt(c.high) + ' · Med ' + fmtInt(c.med) + ' · Low ' + fmtInt(c.low) + ')',
-        '기업 매칭 ' + fmtInt(c.companyLinks) + '링크 · ' + c.companies + '곳 (기업 사전 ' + fmtInt(c.entityDictionary) + ')',
-        '의안 ' + c.bills + '건 · 단계 이력 ' + c.stageHistory + '행',
-        '입장 후보 ' + c.stances + '건 (4요소 누락 ' + c.stanceMissing4 + ') · 입장 반전 ' + c.shifts + '건',
-        '단체 ' + c.orgs + '곳 — 홈페이지 ' + c.orgsWithWebsite + ' · 스냅샷 ' + c.orgsSnapshot + ' · 핵심 링크 ' + c.orgKeyLinks + ' · Wayback ' + c.orgWayback
+        '단체 DB ' + fmtInt(c.orgs) + '곳 (검증 완료 ' + c.orgsVerifDone + ' · 홈페이지 ' + c.orgsWithWebsite + ' · 스냅샷 ' + c.orgsSnapshot + ' · 핵심 링크 ' + c.orgKeyLinks + ')',
+        '단체 쟁점 원장 ' + fmtInt(c.orgIssueRows) + '행 (부모 쟁점 ' + c.orgIssueParents + ' · 찬반 공존 ' + c.orgIssueOpposing + ')',
+        '기업 포트폴리오 ' + fmtInt(c.portfolioCompanies) + '곳 (단체-기업 ' + fmtInt(c.portfolioPairs) + '쌍) · 뉴스 매칭 ' + c.companies + '곳 (' + c.companyLinks + '링크)',
+        '사람 ' + fmtInt(c.people) + '명 · 단체 기사·행사 ' + fmtInt(c.orgNews) + '건',
+        '의안 ' + c.bills + '건 · 입장 후보 ' + c.stances + '건 (4요소 누락 ' + c.stanceMissing4 + ') · 반전 검수 9건 (확정 ' + (c.auditConfirmed || 0) + ' · 후보 ' + (c.auditCandidate || 0) + ' · 오탐 제외 ' + (c.auditExcluded || 0) + ')'
       ];
       inside.innerHTML = lines.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('');
     }
@@ -195,10 +213,20 @@
       var sec = document.getElementById('view-' + name);
       if (sec) sec.classList.toggle('active', name === v);
     });
-    if (v === 'graph') {
-      initGraph();
-      requestAnimationFrame(function () { resizeGraph(); drawGraph(); });
-    }
+    var need = TAB_DATA[v] || [];
+    ensure(need).then(function () {
+      if (state.view !== v) return;
+      if (v === 'orgs' && !INITED.orgs) { INITED.orgs = true; initOrgs(); }
+      if (v === 'bills' && !INITED.bills) { INITED.bills = true; initBills(); }
+      if (v === 'shifts' && !INITED.shifts) { INITED.shifts = true; initShifts(); }
+      if (v === 'companies' && !INITED.companies) { INITED.companies = true; initCompanies(); }
+      if (v === 'insights' && !INITED.insights) { INITED.insights = true; initInsights(); }
+      if (v === 'graph') {
+        if (!INITED.graphDom) { INITED.graphDom = true; initGraphDOM(); }
+        initGraph();
+        requestAnimationFrame(function () { resizeGraph(); drawGraph(); });
+      }
+    }).catch(function (err) { console.error('[panse] view load failed', v, err); });
     if (!initial) {
       var heroEl = $('.hero');
       window.scrollTo(0, heroEl ? Math.max(0, heroEl.offsetHeight) : 0);
@@ -371,10 +399,10 @@
     arts.forEach(function (a) { (a.ent || []).forEach(function (e) { entCount[e] = (entCount[e] || 0) + 1; }); });
     var topEnts = Object.keys(entCount).sort(function (a, b) { return entCount[b] - entCount[a]; }).slice(0, 8);
 
-    // org x company co-mentions
-    var oc = DATA.graph.links.filter(function (l) { return l.k === 'org-company'; })
-      .sort(function (a, b) { return b.w - a.w; }).slice(0, 6);
-    var nodeLabel = {}; DATA.graph.nodes.forEach(function (n) { nodeLabel[n.id] = n.l; });
+    // org x company co-mentions (graph.json 지연 로드)
+    var oc = (DATA.graph ? DATA.graph.links.filter(function (l) { return l.k === 'org-company'; })
+      .sort(function (a, b) { return b.w - a.w; }).slice(0, 6) : []);
+    var nodeLabel = {}; if (DATA.graph) DATA.graph.nodes.forEach(function (n) { nodeLabel[n.id] = n.l; });
 
     var html = '';
 
@@ -414,27 +442,34 @@
       '<p class="card-lead" style="margin:10px 0 0;color:var(--faint);font-size:11.5px">노란 테두리 단체 칩과 파란 기업 칩을 누르면 각 탭으로 이동합니다.</p></div>';
 
     hostEl.innerHTML = html;
+    if (!DATA.graph) ensure(['graph']).then(function () { if (state.view === 'radar') renderRadarInsight(); }).catch(function () {});
   }
 
   function openCompany(name) {
-    state.comp = { q: name, issue: '', tier: 'all', sort: 'n', page: 1, size: 24 };
-    var qi = $('#comp-q'); if (qi) qi.value = name;
-    var ci = $('#comp-issue'); if (ci) ci.value = '';
-    var ct = $('#comp-tier'); if (ct) ct.value = 'all';
-    var cs = $('#comp-sort'); if (cs) cs.value = 'n';
-    renderCompanies();
-    goView('companies');
+    ensure(TAB_DATA.companies).then(function () {
+      if (!INITED.companies) { INITED.companies = true; initCompanies(); }
+      state.comp = { q: name, scope: 'all', sort: 'orgs', page: 1, size: 24 };
+      var qi = $('#comp-q'); if (qi) qi.value = name;
+      var sc = $('#comp-scope'); if (sc) sc.value = 'all';
+      var so = $('#comp-sort'); if (so) so.value = 'orgs';
+      renderCompanies();
+      goView('companies');
+    });
   }
 
   function openOrg(name) {
-    state.org = { q: name, cluster: '', status: 'all', sort: 'rank', page: 1, size: 30 };
-    var qi = $('#org-q'); if (qi) qi.value = name;
-    var st = $('#org-status'); if (st) st.value = 'all';
-    var so = $('#org-sort'); if (so) so.value = 'rank';
-    var pills = $('#org-clusters');
-    if (pills) $all('button', pills).forEach(function (x) { x.classList.toggle('active', x.getAttribute('data-cluster') === ''); });
-    renderOrgs();
-    goView('orgs');
+    ensure(TAB_DATA.orgs).then(function () {
+      if (!INITED.orgs) { INITED.orgs = true; initOrgs(); }
+      state.org = { q: name, cluster: '', scope: 'all', verif: 'all', sort: 'rank', page: 1, size: 30 };
+      var qi = $('#org-q'); if (qi) qi.value = name;
+      var sc = $('#org-scope'); if (sc) sc.value = 'all';
+      var vf = $('#org-verif'); if (vf) vf.value = 'all';
+      var so = $('#org-sort'); if (so) so.value = 'rank';
+      var pills = $('#org-clusters');
+      if (pills) $all('button', pills).forEach(function (x) { x.classList.toggle('active', x.getAttribute('data-cluster') === ''); });
+      renderOrgs();
+      goView('orgs');
+    });
   }
 
   function goView(v) {
@@ -443,21 +478,25 @@
   }
 
   /* =============================================================== 02 · ORGS */
+  var ORG_VERIF_CLS = { '검증 완료': 'done', '부분 검증': 'partial' };
+
   function initOrgs() {
     var orgs = DATA.orgs.orgs;
     orgs.forEach(function (o) {
-      o._links = o.links || { members: [], press: [], greeting: [], bylaws: [] };
-      o._total = Object.keys(KIND_KO).reduce(function (s, k) { return s + (o._links[k] ? o._links[k].length : 0); }, 0);
-      o._s = (o.name + ' ' + o.cluster + ' ' + o.region + ' ' + o.website).toLowerCase();
+      o._links = o.links || null;
+      o._total = o._links ? Object.keys(KIND_KO).reduce(function (s, k) { return s + (o._links[k] ? o._links[k].length : 0); }, 0) : 0;
+      o._members = Number(o.members || 0) || 0;
+      o._s = (o.name + ' ' + (o.aka || '') + ' ' + (o.cluster || '') + ' ' + (o.region || '') + ' ' + (o.website || '') + ' ' + (o.rep || '')).toLowerCase();
     });
 
     var clusterCount = {};
-    orgs.forEach(function (o) { clusterCount[o.cluster] = (clusterCount[o.cluster] || 0) + 1; });
+    orgs.forEach(function (o) { if (o.cluster) clusterCount[o.cluster] = (clusterCount[o.cluster] || 0) + 1; });
+    var noneN = orgs.filter(function (o) { return !o.cluster; }).length;
     var order = Object.keys(clusterCount).sort(function (a, b) { return clusterCount[b] - clusterCount[a]; });
     var clusterHost = $('#org-clusters');
     clusterHost.innerHTML = ['<button type="button" class="pill active" data-cluster="">전체 분야<span class="n">' + orgs.length + '</span></button>'].concat(order.map(function (k) {
       return '<button type="button" class="pill" data-cluster="' + esc(k) + '">' + esc(k) + '<span class="n">' + clusterCount[k] + '</span></button>';
-    })).join('');
+    })).concat(['<button type="button" class="pill" data-cluster="__none">미분류(심층)<span class="n">' + noneN + '</span></button>']).join('');
     clusterHost.addEventListener('click', function (e) {
       var b = e.target.closest('button[data-cluster]'); if (!b) return;
       var v = b.getAttribute('data-cluster');
@@ -467,76 +506,127 @@
       renderOrgs();
     });
     $('#org-q').addEventListener('input', function (e) { state.org.q = e.target.value; state.org.page = 1; renderOrgs(); });
-    $('#org-status').addEventListener('change', function (e) { state.org.status = e.target.value; state.org.page = 1; renderOrgs(); });
+    $('#org-scope').addEventListener('change', function (e) { state.org.scope = e.target.value; state.org.page = 1; renderOrgs(); });
+    $('#org-verif').addEventListener('change', function (e) { state.org.verif = e.target.value; state.org.page = 1; renderOrgs(); });
     $('#org-sort').addEventListener('change', function (e) { state.org.sort = e.target.value; state.org.page = 1; renderOrgs(); });
     $('#org-more').addEventListener('click', function () { state.org.page++; renderOrgs(); });
+    $('#org-list').addEventListener('toggle', function (e) {
+      var d = e.target;
+      if (d && d.tagName === 'DETAILS' && d.open) {
+        var nm = d.getAttribute('data-orgname');
+        var host = d.querySelector('[data-org-live]');
+        if (nm && host && !host.getAttribute('data-loaded')) loadOrgLive(nm, host);
+      }
+    }, true);
 
     var c = DATA.meta.counts;
     $('#orgs-head-stats').innerHTML = statHtml([
-      { n: c.orgsWithWebsite + '/100', l: '공식 홈페이지' },
-      { n: c.orgsSnapshot, l: '스냅샷 확보' },
-      { n: c.orgKeyLinks, l: '핵심 링크' },
-      { n: c.orgWayback, l: 'Wayback 확보' }
+      { n: fmtInt(c.orgs), l: '단체 DB' },
+      { n: fmtInt(c.orgsVerifDone), l: '검증 완료' },
+      { n: fmtInt(c.orgsWithWebsite), l: '홈페이지' },
+      { n: fmtInt(c.orgsSnapshot), l: '스냅샷' },
+      { n: fmtInt(c.orgKeyLinks), l: '핵심 링크' }
     ]);
     renderOrgs();
   }
 
-  function orgStatusPass(o, f) {
-    if (f === 'all') return true;
-    var good = (o.status === 'ok' || o.status === 'ok_minimal');
-    if (f === 'snap') return good;
-    if (f === 'fail') return !good && o.status !== 'no_website';
-    if (f === 'noweb') return o.status === 'no_website';
+  function orgPass(o, f) {
+    if (f.scope === 'top100' && !o.top100) return false;
+    if (f.scope === 'deep' && o.top100) return false;
+    if (f.cluster === '__none') { if (o.cluster) return false; }
+    else if (f.cluster && o.cluster !== f.cluster) return false;
+    if (f.verif === 'done' && o.verif !== '검증 완료') return false;
+    if (f.verif === 'partial' && o.verif !== '부분 검증') return false;
+    if (f.verif === 'snap' && !(o.status === 'ok' || o.status === 'ok_minimal')) return false;
+    if (f.verif === 'fail' && !(o.top100 && o.status && o.status !== 'ok' && o.status !== 'ok_minimal' && o.status !== 'no_website')) return false;
+    if (f.verif === 'noweb' && o.website) return false;
     return true;
   }
 
   function filteredOrgs() {
     var f = state.org, q = f.q.trim().toLowerCase();
     var out = DATA.orgs.orgs.filter(function (o) {
-      if (f.cluster && o.cluster !== f.cluster) return false;
-      if (!orgStatusPass(o, f.status)) return false;
+      if (!orgPass(o, f)) return false;
       if (q && o._s.indexOf(q) === -1) return false;
       return true;
     });
     if (f.sort === 'links') out = out.slice().sort(function (a, b) { return (b._total - a._total) || (a.rank - b.rank); });
     else if (f.sort === 'name') out = out.slice().sort(function (a, b) { return a.name.localeCompare(b.name, 'ko'); });
+    else if (f.sort === 'members') out = out.slice().sort(function (a, b) { return (b._members - a._members) || (a.rank - b.rank); });
     else out = out.slice().sort(function (a, b) { return a.rank - b.rank; });
     return out;
   }
 
+  function orgVerifBadge(o) {
+    if (!o.verif) return '';
+    var cls = ORG_VERIF_CLS[o.verif] || 'partial';
+    return '<span class="status ' + cls + '">' + esc(o.verif) + '</span>';
+  }
+
   function orgRow(o) {
-    var st = STATUS_KO[o.status] || STATUS_KO.unknown;
-    var counts = {};
-    Object.keys(KIND_KO).forEach(function (k) { counts[k] = o._links[k] ? o._links[k].length : 0; });
-    var chips = Object.keys(KIND_KO).filter(function (k) { return counts[k] > 0; }).map(function (k) {
-      return '<span class="chip plain">' + KIND_KO[k] + ' <b class="mono" style="font-weight:600">' + counts[k] + '</b></span>';
-    }).join('');
-    var groups = Object.keys(KIND_KO).filter(function (k) { return counts[k] > 0; }).map(function (k) {
-      return '<div class="kl-group"><b>' + KIND_KO[k] + ' ' + counts[k] + '</b>' +
-        o._links[k].slice(0, 14).map(function (l) {
-          return '<a href="' + esc(safeUrl(l.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(l.anchor || l.url) +
-            ' <span class="kl-anchor">↗ ' + esc(host(l.url)) + '</span></a>';
-        }).join('') + '</div>';
-    }).join('');
-    var hasDetail = !!(o.desc || groups);
+    var st = STATUS_KO[o.status] || null;
+    var chips = [];
+    if (o.top100) {
+      Object.keys(KIND_KO).forEach(function (k) { if (o._links && o._links[k] && o._links[k].length) chips.push('<span class="chip plain">' + KIND_KO[k] + ' <b class="mono" style="font-weight:600">' + o._links[k].length + '</b></span>'); });
+    } else {
+      if (o.uniq) chips.push('<span class="chip plain">고유 기업 <b class="mono" style="font-weight:600">' + o.uniq + '</b></span>');
+      if (o.issueN) chips.push('<span class="chip plain">쟁점 <b class="mono" style="font-weight:600">' + o.issueN + '</b></span>');
+      if (o.peopleN) chips.push('<span class="chip plain">사람 <b class="mono" style="font-weight:600">' + o.peopleN + '</b></span>');
+      if (o.newsN) chips.push('<span class="chip plain">기사 <b class="mono" style="font-weight:600">' + o.newsN + '</b></span>');
+      if (o.eventN) chips.push('<span class="chip plain">행사 <b class="mono" style="font-weight:600">' + o.eventN + '</b></span>');
+    }
+    var metaBits = [];
+    if (o.rep) metaBits.push('<span class="meta">대표 ' + esc(o.rep) + (o.repTitle ? ' ' + esc(o.repTitle) : '') + '</span>');
+    if (o.members) metaBits.push('<span class="meta">회원 ' + esc(o.members) + '</span>');
+    if (o.region) metaBits.push('<span class="meta">' + esc(o.region) + '</span>');
+
+    var detail = '';
+    if (o.top100) {
+      var groups = [];
+      Object.keys(KIND_KO).forEach(function (k) {
+        if (o._links && o._links[k] && o._links[k].length) {
+          groups.push('<div class="kl-group"><b>' + KIND_KO[k] + ' ' + o._links[k].length + '</b>' +
+            o._links[k].slice(0, 14).map(function (l) {
+              return '<a href="' + esc(safeUrl(l.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(l.anchor || l.url) + ' <span class="kl-anchor">↗ ' + esc(host(l.url)) + '</span></a>';
+            }).join('') + '</div>');
+        }
+      });
+      detail = (o.desc ? '<p class="org-desc">' + esc(o.desc) + '</p>' : '') +
+        (o.verifNote ? '<p class="org-desc"><b>검증 메모</b> · ' + esc(o.verifNote) + '</p>' : '') +
+        (o.address ? '<p class="org-desc"><b>주소</b> · ' + esc(o.address) + '</p>' : '') +
+        (groups.length ? groups.join('') : '<span class="org-desc">추출된 핵심 링크가 없습니다.</span>');
+    } else {
+      detail = (o.address ? '<p class="org-desc"><b>주소</b> · ' + esc(o.address) + '</p>' : '') +
+        (o.registry ? '<p class="org-desc"><b>등록부</b> · ' + esc(o.registry) + '</p>' : '') +
+        (o.entityStatus ? '<p class="org-desc"><b>상태</b> · ' + esc(o.entityStatus) + '</p>' : '') +
+        (o.memberBasis ? '<p class="org-desc"><b>회원 기준</b> · ' + esc(o.memberBasis) + '</p>' : '') +
+        (o.note ? '<p class="org-desc"><b>비고</b> · ' + esc(o.note) + '</p>' : '') +
+        (o.srcs && o.srcs.length ? '<div class="kl-group"><b>출처 ' + o.srcs.length + '</b>' + o.srcs.map(function (u) {
+          return '<a href="' + esc(safeUrl(u)) + '" target="_blank" rel="noopener noreferrer">' + esc(host(u) || u) + ' <span class="kl-anchor">↗ ' + esc(String(u).slice(0, 90)) + '</span></a>';
+        }).join('') + '</div>' : '') +
+        (o.jams ? '<p class="org-desc"><b>JAMS</b> · ' + esc(o.jams) + '</p>' : '');
+    }
+
     return '<article class="org-row">' +
       '<div class="org-rank">' + pad2(o.rank) + '</div>' +
       '<div class="org-main">' +
-      '<div class="org-head"><h3>' + esc(o.name) + '</h3>' +
-      '<span class="tag cluster">' + esc(o.cluster) + '</span>' +
-      (o.region ? '<span class="tag">' + esc(o.region) + '</span>' : '') + '</div>' +
+      '<div class="org-head"><h3>' + esc(o.name) + (o.aka ? ' <span class="org-aka">(' + esc(o.aka) + ')</span>' : '') + '</h3>' +
+      (o.cluster ? '<span class="tag cluster">' + esc(o.cluster) + '</span>' : '') +
+      orgVerifBadge(o) +
+      (st && o.top100 ? '<span class="status ' + st[1] + '">' + st[0] + '</span>' : '') +
+      '</div>' +
       '<div class="org-links">' +
       (o.website ? '<a href="' + esc(safeUrl(o.website)) + '" target="_blank" rel="noopener noreferrer">' + esc(host(o.website)) + ' ↗</a>'
         : '<span class="meta">공식 홈페이지 미확인</span>') +
-      '<span class="status ' + st[1] + '">' + st[0] + '</span>' +
-      (o.http ? '<span class="meta">HTTP ' + o.http + (o.bytes ? ' · ' + fmtInt(o.bytes) + 'B' : '') + '</span>' : '') +
-      (o.fetchedAt ? '<span class="meta">' + esc(fmtDay(o.fetchedAt)) + ' 스냅샷</span>' : '') +
-      (o.wayback ? '<a href="' + esc(safeUrl(o.wayback)) + '" target="_blank" rel="noopener noreferrer">Wayback ↗</a>' : '') +
+      metaBits.join('') +
+      (o.top100 && o.http ? '<span class="meta">HTTP ' + o.http + (o.bytes ? ' · ' + fmtInt(o.bytes) + 'B' : '') + '</span>' : '') +
+      (o.top100 && o.wayback ? '<a href="' + esc(safeUrl(o.wayback)) + '" target="_blank" rel="noopener noreferrer">Wayback ↗</a>' : '') +
       '</div>' +
-      (chips ? '<div class="chips org-chips">' + chips + '</div>' : '') +
-      (hasDetail ? '<details class="org-details"><summary>스냅샷·핵심 링크 ' + o._total + '건 보기</summary><div class="org-detail-body">' +
-        (o.desc ? '<p class="org-desc">' + esc(o.desc) + '</p>' : '') +
-        (groups || '<span class="org-desc">추출된 핵심 링크가 없습니다.</span>') + '</div></details>' : '') +
+      (chips.length ? '<div class="chips org-chips">' + chips.join('') + '</div>' : '') +
+      '<details class="org-details" data-orgname="' + esc(o.name) + '"><summary>프로필 · 쟁점 · 포트폴리오 · 사람 · 기사 보기</summary>' +
+      '<div class="org-detail-body">' + detail +
+      '<div class="org-live" data-org-live><span class="org-desc">불러오는 중…</span></div>' +
+      '</div></details>' +
       '</div></article>';
   }
 
@@ -551,6 +641,87 @@
     var more = $('#org-more');
     if (list.length > shown) { more.hidden = false; more.textContent = '더 보기 — ' + fmtInt(list.length - shown) + '곳 남음'; }
     else more.hidden = true;
+  }
+
+  // ---- 단체 행 펼침: 단체 DB 원장·포트폴리오·사람·기사행사 지연 로드 ----
+  var ORG_LIVE = { ready: false, ledger: {}, portfolio: {}, people: {}, news: {} };
+
+  function buildOrgLiveIndex() {
+    if (ORG_LIVE.ready) return;
+    ORG_LIVE.ready = true;
+    (DATA['org-issues'].rows || []).forEach(function (r) {
+      (ORG_LIVE.ledger[r[0]] || (ORG_LIVE.ledger[r[0]] = [])).push(r);
+    });
+    var orgNames = DATA.portfolio.orgNames || [];
+    (DATA.portfolio.companies || []).forEach(function (c) {
+      var seen = {};
+      c.o.forEach(function (r) {
+        var nm = orgNames[r[0]];
+        if (!nm || seen[nm + '|' + c.n]) return;
+        seen[nm + '|' + c.n] = 1;
+        (ORG_LIVE.portfolio[nm] || (ORG_LIVE.portfolio[nm] = [])).push([c.n, r]);
+      });
+    });
+    (DATA.people.people || []).forEach(function (p) {
+      (ORG_LIVE.people[p[0]] || (ORG_LIVE.people[p[0]] = [])).push(p);
+    });
+    (DATA['org-news'].rows || []).forEach(function (r) {
+      (ORG_LIVE.news[r[0]] || (ORG_LIVE.news[r[0]] = [])).push(r);
+    });
+  }
+
+  function loadOrgLive(name, hostEl) {
+    hostEl.setAttribute('data-loaded', '1');
+    ensure(['org-issues', 'portfolio', 'people', 'org-news']).then(function () {
+      buildOrgLiveIndex();
+      var lrows = ORG_LIVE.ledger[name] || [];
+      var pcs = ORG_LIVE.portfolio[name] || [];
+      var ppl = ORG_LIVE.people[name] || [];
+      var nws = ORG_LIVE.news[name] || [];
+      var html = '';
+
+      if (lrows.length) {
+        var cnt = {};
+        lrows.forEach(function (r) { cnt[r[3]] = (cnt[r[3]] || 0) + 1; });
+        var cntHtml = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a]; }).map(function (k) {
+          var lb = STANCE_MAP[k] || 'concern';
+          return '<span class="label-pill lp-' + lb + '">' + esc(k) + ' ' + cnt[k] + '</span>';
+        }).join(' ');
+        html += '<div class="ol-sec"><b>단체 DB 쟁점 원장 ' + lrows.length + '행</b> ' + cntHtml +
+          '<div class="ol-list">' + lrows.slice(0, 8).map(function (r) {
+            var p = DATA['org-issues'].parents[r[1]];
+            var lb = STANCE_MAP[r[3]] || 'concern';
+            return '<div class="ol-item"><span class="label-pill lp-' + lb + '">' + esc(r[3]) + '</span> ' +
+              '<a href="' + esc(safeUrl(r[6])) + '" target="_blank" rel="noopener noreferrer">' + esc(r[2]) + '</a>' +
+              '<span class="ol-meta">' + (p ? esc(p.name) + ' · ' : '') + esc(fmtDay(r[7])) + ' · ' + esc(r[8]) + '</span></div>';
+          }).join('') + '</div>' + (lrows.length > 8 ? '<div class="ol-more">외 ' + (lrows.length - 8) + '행 — 입장 원장 탭에서 검색</div>' : '') + '</div>';
+      }
+      if (pcs.length) {
+        html += '<div class="ol-sec"><b>포트폴리오 기업 ' + pcs.length + '건</b><div class="ol-list">' + pcs.slice(0, 10).map(function (x) {
+          var r = x[1];
+          return '<div class="ol-item"><button type="button" class="chip co" data-org-live-comp="' + esc(x[0]) + '">' + esc(x[0]) + '</button> ' +
+            '<span class="ol-meta">' + esc(r[1]) + (r[2] ? ' · ' + esc(r[2]) : '') + ' · <a href="' + esc(safeUrl(r[5])) + '" target="_blank" rel="noopener noreferrer">' + esc(host(r[5]) || r[3]) + ' ↗</a> ' + esc(fmtDay(r[4])) + '</span></div>';
+        }).join('') + '</div>' + (pcs.length > 10 ? '<div class="ol-more">외 ' + (pcs.length - 10) + '건 — 기업 포트폴리오 탭에서 전체 보기</div>' : '') + '</div>';
+      }
+      if (ppl.length) {
+        html += '<div class="ol-sec"><b>사람 ' + ppl.length + '명</b><div class="ol-list">' + ppl.slice(0, 8).map(function (p) {
+          return '<div class="ol-item"><span class="ol-strong">' + esc(p[1]) + '</span> <span class="ol-meta">' + esc(p[2]) + ' · ' + esc(p[3]) +
+            (p[4] ? ' · 전 ' + esc(p[4]) : '') + (p[7] ? ' · <a href="' + esc(safeUrl(p[7])) + '" target="_blank" rel="noopener noreferrer">출처 ↗</a>' : '') + '</span></div>';
+        }).join('') + '</div>' + (ppl.length > 8 ? '<div class="ol-more">외 ' + (ppl.length - 8) + '명</div>' : '') + '</div>';
+      }
+      if (nws.length) {
+        html += '<div class="ol-sec"><b>기사·행사 ' + nws.length + '건</b><div class="ol-list">' + nws.slice(0, 8).map(function (r) {
+          return '<div class="ol-item"><span class="tag">' + esc(r[1]) + '</span> <a href="' + esc(safeUrl(r[5])) + '" target="_blank" rel="noopener noreferrer">' + esc(r[2]) + '</a>' +
+            '<span class="ol-meta">' + esc(fmtDay(r[4])) + (r[3] ? ' · ' + esc(r[3]) : '') + '</span></div>';
+        }).join('') + '</div>' + (nws.length > 8 ? '<div class="ol-more">외 ' + (nws.length - 8) + '건</div>' : '') + '</div>';
+      }
+      if (!html) html = '<div class="org-desc">단체 DB에 연결된 쟁점·포트폴리오·사람·기사 기록이 아직 없습니다.</div>';
+      hostEl.innerHTML = html;
+      hostEl.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-org-live-comp]');
+        if (b) { e.preventDefault(); openCompany(b.getAttribute('data-org-live-comp')); }
+      });
+    }).catch(function (err) { hostEl.innerHTML = '<span class="org-desc">추가 정보를 불러오지 못했습니다.</span>'; console.error(err); });
   }
 
   /* =============================================================== 03 · BILLS & STANCES */
@@ -703,11 +874,37 @@
     else more.hidden = true;
   }
 
-  /* =============================================================== 04 · SHIFTS + MATRIX */
+  /* =============================================================== 04 · SHIFTS + STANCE LEDGER */
+  var LEDGER = null;
+
+  function buildLedger() {
+    if (LEDGER) return LEDGER;
+    LEDGER = [];
+    (DATA.stances.stances || []).forEach(function (s) {
+      LEDGER.push({
+        src: 0, org: s.org, label: s.label, issue: s.issue, title: s.subject || s.quote,
+        quote: s.quote, bill: s.billRef, url: s.url, date: s.date, srcType: s.src, note: s.basis
+      });
+    });
+    (DATA['org-issues'].rows || []).forEach(function (r) {
+      var p = DATA['org-issues'].parents[r[1]];
+      LEDGER.push({
+        src: 1, org: r[0], label: (STANCE_MAP[r[3]] || 'concern'), issue: p ? p.name : '',
+        title: r[2], quote: '', bill: r[5], url: r[6], date: r[7], srcType: r[8], note: r[9]
+      });
+    });
+    LEDGER.forEach(function (r) {
+      r._s = (r.org + ' ' + r.title + ' ' + r.quote + ' ' + r.issue + ' ' + r.bill + ' ' + r.note).toLowerCase();
+      r._t = Date.parse(r.date) || 0;
+    });
+    return LEDGER;
+  }
+
   function initShifts() {
     var shifts = DATA.stances.shifts, stances = DATA.stances.stances;
+    var audit = DATA.stances.shiftAudit || {};
 
-    // matrix aggregation
+    // matrix aggregation (파이프라인 입장 265)
     var byIssue = {};
     stances.forEach(function (s) {
       var r = byIssue[s.issue] || (byIssue[s.issue] = { issue: s.issue, total: 0, counts: {}, orgs: {} });
@@ -723,20 +920,49 @@
 
     var c = DATA.meta.counts;
     $('#shifts-head-stats').innerHTML = statHtml([
-      { n: c.shifts, l: '입장 반전' },
-      { n: splitCount, l: '찬반 공존 쟁점' },
-      { n: c.stances, l: '입장 후보' },
-      { n: c.stanceMissing4, l: '4요소 누락' }
+      { n: fmtInt(audit.total || shifts.length), l: '검수 대상' },
+      { n: (audit.confirmed || 0) + ' · ' + (audit.candidate || 0) + ' · ' + (audit.excluded || 0), l: '확정 · 후보 · 제외' },
+      { n: fmtInt(c.ledgerMerged), l: '통합 입장 원장' },
+      { n: fmtInt(c.orgIssueParents), l: '부모 쟁점' }
     ]);
     $('#shift-stats').innerHTML = [
-      { n: shifts.length, l: '감지된 입장 반전 (전·후 출처 확인)' },
-      { n: splitCount, l: '찬성·조건부와 우려·반대가 공존하는 쟁점' },
-      { n: rows.length, l: '입장이 기록된 쟁점' },
-      { n: stances.length, l: '출처·날짜·원문·근거 4요소 입장' }
+      { n: audit.confirmed || 0, l: '확정 승격 (4조건 전부 통과)' },
+      { n: audit.candidate || 0, l: '후보 유지 (배지 유지 · 수동 검수)' },
+      { n: audit.excluded || 0, l: '오탐 제외 (후보 목록에서 제거)' },
+      { n: audit.total || shifts.length, l: '전수 검수 · extreme flip ' + (audit.extremeChecked || 0) + '건 통과 ' + (audit.extremePassed || 0) }
     ].map(function (it) { return '<div class="ss-item"><b>' + it.n + '</b><span>' + esc(it.l) + '</span></div>'; }).join('');
+    $('#audit-note').innerHTML = '<p><b>표기 규칙</b> · 항상 <b>확정 · 후보 · 오탐 제외</b> 3단으로만 적습니다. "반전 9건" 같은 단독 표현은 쓰지 않습니다.</p>' +
+      (audit.recommendation ? '<p>' + esc(audit.recommendation) + '</p>' : '') +
+      (audit.auditedAt ? '<p class="audit-when">전수 검수: ' + esc(audit.auditedAt.slice(0, 16).replace('T', ' ')) + ' KST</p>' : '');
 
-    $('#shift-cards').innerHTML = shifts.length ? shifts.map(shiftCard).join('') : '<div class="empty">감지된 입장 반전이 없습니다.</div>';
+    $('#shift-cards').innerHTML = shifts.length ? shifts.map(shiftCard).join('') : '<div class="empty">감수된 입장 반전이 없습니다.</div>';
 
+    // ---- 1층 · 통합 입장 원장 ----
+    var lead = buildLedger();
+    var lHost = $('#ledger-labels');
+    var lCount = {};
+    lead.forEach(function (r) { lCount[r.label] = (lCount[r.label] || 0) + 1; });
+    lHost.innerHTML = ['<button type="button" class="pill active" data-label="">전체<span class="n">' + lead.length + '</span></button>'].concat(LEDGER_ORDER.map(function (k) {
+      return '<button type="button" class="pill" data-label="' + k + '">' + esc(LEDGER_LABEL[k]) + '<span class="n">' + (lCount[k] || 0) + '</span></button>';
+    })).join('');
+    lHost.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-label]'); if (!b) return;
+      var v = b.getAttribute('data-label');
+      state.ledger.label = (state.ledger.label === v) ? '' : v;
+      state.ledger.page = 1;
+      $all('button', lHost).forEach(function (x) { x.classList.toggle('active', x.getAttribute('data-label') === state.ledger.label); });
+      renderLedger();
+    });
+    $('#ledger-q').addEventListener('input', function (e) { state.ledger.q = e.target.value; state.ledger.page = 1; renderLedger(); });
+    $('#ledger-src').addEventListener('change', function (e) { state.ledger.src = e.target.value; state.ledger.page = 1; renderLedger(); });
+    $('#ledger-sort').addEventListener('change', function (e) { state.ledger.sort = e.target.value; state.ledger.page = 1; renderLedger(); });
+    $('#ledger-more').addEventListener('click', function () { state.ledger.page++; renderLedger(); });
+    renderLedger();
+
+    // ---- 단체 DB 부모 쟁점 ----
+    renderParents();
+
+    // ---- 파이프라인 입장 265 진영 지형 ----
     $('#matrix-legend').innerHTML = LABEL_ORDER.map(function (k) {
       return '<span><i style="background:' + LABEL_COLOR[k] + '"></i>' + LABEL_KO[k] + '</span>';
     }).join('') + '<span style="color:var(--accent)">찬반 공존 = 찬성·조건부와 우려·반대가 같은 쟁점에 공존</span>';
@@ -768,10 +994,93 @@
     });
   }
 
+  function filteredLedger() {
+    var f = state.ledger, q = f.q.trim().toLowerCase();
+    var out = LEDGER.filter(function (r) {
+      if (f.src === 'pipe' && r.src !== 0) return false;
+      if (f.src === 'db' && r.src !== 1) return false;
+      if (f.label && r.label !== f.label) return false;
+      if (q && r._s.indexOf(q) === -1) return false;
+      return true;
+    });
+    if (f.sort === 'org') out.sort(function (a, b) { return (a.org.localeCompare(b.org, 'ko')) || (b._t - a._t); });
+    else out.sort(function (a, b) { return (b._t - a._t) || a.org.localeCompare(b.org, 'ko'); });
+    return out;
+  }
+
+  function ledgerRow(r) {
+    var srcBadge = r.src === 0 ? '<span class="src-badge pipe">파이프라인 4요소</span>' : '<span class="src-badge db">단체 DB</span>';
+    return '<article class="ledger-row">' +
+      '<div class="lg-top">' + srcBadge + '<span class="st-org">' + esc(r.org) + '</span>' +
+      '<span class="label-pill lp-' + esc(r.label) + '">' + esc(LEDGER_LABEL[r.label] || r.label) + '</span>' +
+      (r.issue ? '<span class="chip issue">' + esc(r.issue) + '</span>' : '') +
+      (r.bill ? '<span class="chip tag plain">' + esc(r.bill) + '</span>' : '') +
+      '<span class="st-date">' + esc(fmtDay(r.date)) + '</span></div>' +
+      (r.quote ? '<p class="st-quote">' + esc(r.quote) + '</p>' : '') +
+      (r.title ? '<p class="lg-title">' + esc(r.title) + '</p>' : '') +
+      '<div class="lg-meta"><a href="' + esc(safeUrl(r.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(host(r.url) || '출처') + ' ↗</a>' +
+      (r.srcType ? ' · ' + esc(r.srcType) : '') + (r.note ? ' · ' + esc(r.note) : '') + '</div>' +
+      '</article>';
+  }
+
+  function renderLedger() {
+    var f = state.ledger;
+    var list = filteredLedger();
+    var shown = Math.min(list.length, f.page * f.size);
+    $('#ledger-list').innerHTML = shown ? list.slice(0, shown).map(ledgerRow).join('') : '<div class="empty">조건에 맞는 입장이 없습니다.</div>';
+    $('#ledger-count').innerHTML = '<b>' + fmtInt(list.length) + '</b>행 대상 · ' + fmtInt(shown) + '행 표시 · 통합 원장 ' + fmtInt(LEDGER.length) + '행';
+    var more = $('#ledger-more');
+    if (list.length > shown) { more.hidden = false; more.textContent = '더 보기 — ' + fmtInt(list.length - shown) + '행 남음'; }
+    else more.hidden = true;
+  }
+
+  function renderParents() {
+    var parents = DATA['org-issues'].parents || [];
+    var sorted = parents.slice().sort(function (a, b) { return (b.orgN - a.orgN) || (b.evN - a.evN); }).slice(0, 30);
+    $('#parent-legend').innerHTML = [['for', '찬성'], ['against', '반대'], ['concern', '수정요구'], ['propose', '건의'], ['monitor', '모니터링·동향']].map(function (x) {
+      return '<span><i style="background:' + LEDGER_COLOR[x[0]] + '"></i>' + x[1] + '</span>';
+    }).join('') + '<span style="color:var(--accent)">찬반 = 찬성과 반대가 같은 부모 쟁점에 공존</span>';
+    var mx = $('#parent-list');
+    mx.innerHTML = sorted.map(function (p, idx) {
+      var total = (p.for + p.against + p.concern + p.propose + p.monitor) || 1;
+      var bar = [['for', p.for], ['against', p.against], ['concern', p.concern], ['propose', p.propose], ['monitor', p.monitor]].filter(function (x) { return x[1]; }).map(function (x) {
+        return '<i style="width:' + (x[1] / total * 100).toFixed(1) + '%;background:' + LEDGER_COLOR[x[0]] + '" title="' + x[0] + ' ' + x[1] + '"></i>';
+      }).join('');
+      var detail = '<div class="mx-group"><span class="mx-orgs">' + (p.law ? '<b>근거 법령</b> · ' + esc(p.law) + ' · ' : '') +
+        '입장 ' + (p.for + p.against + p.concern + p.propose) + ' · 모니터링 ' + p.monitor + ' · 근거 ' + p.evN + '행 · 자식 과제 ' + p.kidN + '</span></div>' +
+        '<div class="mx-group"><span class="mx-orgs">' + (p.orgs || []).map(esc).join(' · ') + '</span></div>';
+      return '<div class="matrix-row" data-idx="' + idx + '">' +
+        '<button type="button" class="matrix-btn" aria-expanded="false">' +
+        '<span class="matrix-name">' + esc(p.name) + (p.split ? '<span class="split-flag">찬반</span>' : '') + '</span>' +
+        '<span class="matrix-bar">' + bar + '</span>' +
+        '<span class="matrix-total">' + p.orgN + '곳</span></button>' +
+        '<div class="matrix-detail">' + detail + '</div></div>';
+    }).join('');
+    mx.addEventListener('click', function (e) {
+      var btn = e.target.closest('.matrix-btn'); if (!btn) return;
+      var row = btn.closest('.matrix-row');
+      var open = row.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
   function shiftCard(sh) {
+    var a = sh.audit || null;
+    var isCand = a && a.verdict.indexOf('후보') >= 0;
+    var badge = a ? '<span class="verdict ' + (isCand ? 'cand' : 'excl') + '">' + (isCand ? '후보 유지' : '오탐 제외') + '</span>' : '<span class="verdict">미검수</span>';
+    var auditHtml = '';
+    if (a) {
+      auditHtml = '<details class="audit-detail"><summary>4조건 검수 · 통과 ' + a.passes + '/4' + (a.extreme ? ' · EXTREME FLIP' : '') + '</summary>' +
+        '<ol class="audit-conds">' + a.c.map(function (c) {
+          return '<li class="' + (c.p ? 'ok' : 'no') + '"><b>' + esc(c.k.toUpperCase()) + (c.p ? ' ✓' : ' ✗') + '</b> ' + esc(c.r) + '</li>';
+        }).join('') + '</ol>' +
+        (a.sub ? '<p class="audit-sub"><b>실질 점검</b> · ' + esc(a.sub) + '</p>' : '') +
+        (a.srcs && a.srcs.length ? '<div class="audit-srcs">' + a.srcs.map(function (s) { return '<div>' + esc(s) + '</div>'; }).join('') + '</div>' : '') +
+        '</details>';
+    }
     return '<article class="shift-card">' +
       '<div class="shift-head"><span class="shift-org">' + esc(sh.org) + '</span>' +
-      '<span class="shift-meta"><span class="chip issue">' + esc(sh.issue) + '</span><span class="shift-days">' + sh.days + '일</span></span></div>' +
+      '<span class="shift-meta">' + badge + '<span class="chip issue">' + esc(sh.issue) + '</span><span class="shift-days">' + sh.days + '일</span></span></div>' +
       '<div class="shift-flow">' +
       '<div class="shift-side from"><div class="shift-side-top"><span class="label-pill lp-' + esc(sh.from.label) + '">' + esc(LABEL_KO[sh.from.label] || sh.from.label) + '</span>' +
       '<span class="shift-date">' + esc(fmtDay(sh.from.date)) + '</span></div>' +
@@ -782,63 +1091,123 @@
       '<span class="shift-date">' + esc(fmtDay(sh.to.date)) + '</span></div>' +
       '<p class="shift-quote">' + esc(sh.to.quote || '원문 인용 없음') + '</p>' +
       '<a class="shift-src" href="' + esc(safeUrl(sh.to.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(host(sh.to.url) || '출처') + ' ↗</a></div>' +
-      '</div></article>';
+      '</div>' + auditHtml + '</article>';
   }
 
-  /* =============================================================== 05 · COMPANIES */
-  function initCompanies() {
-    var comps = DATA.companies.companies;
-    comps.forEach(function (c) {
-      c._s = (c.name + ' ' + (c.issues || []).join(' ') + ' ' + (c.orgs || []).join(' ')).toLowerCase();
-      c._arts = (c.arts || []).map(function (i) { return NEWS_BY_ID.get(i); }).filter(Boolean).sort(function (a, b) { return (b._ts || Date.parse(b.ts)) - (a._ts || Date.parse(a.ts)); });
+  /* =============================================================== 05 · COMPANIES (unified: portfolio + news) */
+  var COMP_ALL = null;
+  var FEE_BY_NAME = null;
+
+  function fmtWon(w) {
+    w = Number(w || 0);
+    if (!w) return '-';
+    if (w >= 100000000) return (w / 100000000).toFixed(2).replace(/\.?0+$/, '') + '억';
+    if (w >= 10000) return Math.round(w / 10000).toLocaleString('en-US') + '만';
+    return w.toLocaleString('en-US');
+  }
+
+  function buildCompanies() {
+    if (COMP_ALL) return COMP_ALL;
+    var newsByName = {};
+    (DATA.companies.companies || []).forEach(function (c) { newsByName[c.name] = c; });
+    FEE_BY_NAME = {};
+    (DATA.portfolio.feeRank || []).forEach(function (f) { FEE_BY_NAME[f.n] = f; });
+    var out = [];
+    var seen = {};
+    (DATA.portfolio.companies || []).forEach(function (pc) {
+      var uniq = {}; pc.o.forEach(function (r) { uniq[r[0]] = 1; });
+      out.push({ n: pc.n, o: pc.o, orgN: Object.keys(uniq).length, news: newsByName[pc.n] || null });
+      seen[pc.n] = 1;
     });
-    var issueCount = {};
-    comps.forEach(function (c) { (c.issues || []).forEach(function (i) { issueCount[i] = (issueCount[i] || 0) + 1; }); });
-    $('#comp-issue').innerHTML = ['<option value="">전체 쟁점</option>'].concat(Object.keys(issueCount).sort(function (a, b) { return issueCount[b] - issueCount[a]; }).map(function (k) {
-      return '<option value="' + esc(k) + '">' + esc(k) + ' (' + issueCount[k] + ')</option>';
-    })).join('');
+    (DATA.companies.companies || []).forEach(function (c) {
+      if (seen[c.name]) return;
+      seen[c.name] = 1;
+      out.push({ n: c.name, o: [], orgN: 0, news: c });
+    });
+    out.forEach(function (c) {
+      c._s = (c.n + ' ' + (c.news && c.news.issues ? c.news.issues.join(' ') : '') + ' ' + (c.news && c.news.orgs ? c.news.orgs.join(' ') : '')).toLowerCase();
+      c._arts = (c.news && c.news.arts ? c.news.arts : []).map(function (i) { return DATA.news.articles[i]; }).filter(Boolean);
+      if (c._arts.length) c._arts.sort(function (a, b) { return (Date.parse(b.ts) || 0) - (Date.parse(a.ts) || 0); });
+    });
+    COMP_ALL = out;
+    return out;
+  }
+
+  function initCompanies() {
+    var all = buildCompanies();
     $('#comp-q').addEventListener('input', function (e) { state.comp.q = e.target.value; state.comp.page = 1; renderCompanies(); });
-    $('#comp-issue').addEventListener('change', function (e) { state.comp.issue = e.target.value; state.comp.page = 1; renderCompanies(); });
-    $('#comp-tier').addEventListener('change', function (e) { state.comp.tier = e.target.value; state.comp.page = 1; renderCompanies(); });
+    $('#comp-scope').addEventListener('change', function (e) { state.comp.scope = e.target.value; state.comp.page = 1; renderCompanies(); });
     $('#comp-sort').addEventListener('change', function (e) { state.comp.sort = e.target.value; state.comp.page = 1; renderCompanies(); });
     $('#comp-more').addEventListener('click', function () { state.comp.page++; renderCompanies(); });
 
-    var c = DATA.meta.counts;
+    var c = DATA.meta.counts, ps = DATA.meta.portfolioStats || {};
     $('#comp-head-stats').innerHTML = statHtml([
-      { n: c.companies + '곳', l: '매칭 기업' },
-      { n: c.companyLinks, l: '기사 매칭 링크' },
-      { n: fmtInt(c.entityDictionary), l: '기업 역색인 사전' },
-      { n: DATA.meta.latestRun.newPassed + '건', l: '이번 회차 신규 통과' }
+      { n: fmtInt(all.length), l: '기업 (포트폴리오+뉴스)' },
+      { n: fmtInt(c.portfolioCompanies), l: '포트폴리오 기업' },
+      { n: fmtInt(ps.multi2 || 0), l: '2개 이상 단체' },
+      { n: fmtInt(c.companies), l: '뉴스 매칭' },
+      { n: fmtInt(c.portfolioPairs), l: '단체-기업 쌍' }
     ]);
     renderCompanies();
   }
 
   function filteredCompanies() {
     var f = state.comp, q = f.q.trim().toLowerCase();
-    var out = DATA.companies.companies.filter(function (c) {
-      if (f.issue && (c.issues || []).indexOf(f.issue) === -1) return false;
-      if (f.tier !== 'all' && c.tier !== f.tier) return false;
+    var out = COMP_ALL.filter(function (c) {
+      var nn = c.news ? c.news.n : 0;
+      if (f.scope === 'news' && !nn) return false;
+      if (f.scope === 'multi2' && c.orgN < 2) return false;
+      if (f.scope === 'single' && c.orgN !== 1) return false;
       if (q && c._s.indexOf(q) === -1) return false;
       return true;
     });
-    if (f.sort === 'name') out.sort(function (a, b) { return a.name.localeCompare(b.name, 'ko'); });
-    else out.sort(function (a, b) { return (b.n - a.n) || a.name.localeCompare(b.name, 'ko'); });
+    if (f.sort === 'name') out.sort(function (a, b) { return a.n.localeCompare(b.n, 'ko'); });
+    else if (f.sort === 'news') out.sort(function (a, b) { return ((b.news ? b.news.n : 0) - (a.news ? a.news.n : 0)) || (b.orgN - a.orgN) || a.n.localeCompare(b.n, 'ko'); });
+    else out.sort(function (a, b) { return (b.orgN - a.orgN) || ((b.news ? b.news.n : 0) - (a.news ? a.news.n : 0)) || a.n.localeCompare(b.n, 'ko'); });
     return out;
   }
 
   function companyCard(c) {
-    var issueChips = (c.issues || []).map(function (i) { return '<span class="chip issue">' + esc(i) + '</span>'; }).join('');
-    var orgChips = (c.orgs || []).map(function (o) { return '<button type="button" class="chip org" data-org="' + esc(o) + '">' + esc(o) + '</button>'; }).join('');
-    var arts = c._arts.map(function (a) {
-      return '<div class="comp-art"><a href="' + esc(safeUrl(a.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(a.t) + '</a>' +
-        '<span class="ca-meta">' + esc(fmtTs(a.ts)) + ' · ' + esc(a.u) + '</span></div>';
+    var n = c.news;
+    var orgNames = DATA.portfolio.orgNames || [];
+    var orgIdx = {}; c.o.forEach(function (r) { orgIdx[r[0]] = 1; });
+    var chips = Object.keys(orgIdx).slice(0, 4).map(function (i) {
+      var nm = orgNames[i];
+      return nm ? '<button type="button" class="chip org" data-org="' + esc(nm) + '">' + esc(nm) + '</button>' : '';
     }).join('');
+    var moreN = Object.keys(orgIdx).length - 4;
+    var fee = FEE_BY_NAME[c.n] || null;
+    var detail = '';
+    if (c.o.length) {
+      detail += '<div class="cp-sec"><b>단체 연결 ' + c.o.length + '건 · ' + c.orgN + '곳</b><div class="cp-orgs">' + c.o.map(function (r) {
+        var nm = orgNames[r[0]] || '';
+        return '<div class="cp-org-row"><button type="button" class="chip org" data-org="' + esc(nm) + '">' + esc(nm) + '</button>' +
+          '<span class="cp-rel">' + esc(r[1]) + (r[2] ? ' · ' + esc(r[2]) : '') + '</span>' +
+          '<a href="' + esc(safeUrl(r[5])) + '" target="_blank" rel="noopener noreferrer">' + esc(host(r[5]) || '출처') + ' ↗</a>' +
+          '<span class="cp-date">' + esc(fmtDay(r[4])) + ' · ' + esc(r[3]) + '</span>' +
+          (r[6] ? '<span class="cp-note">' + esc(r[6]) + '</span>' : '') + '</div>';
+      }).join('') + '</div></div>';
+    }
+    if (fee) {
+      detail += '<div class="cp-sec"><b>회비 추정 (간선 데이터 · 추정치)</b> · 가입 ' + fee.k + '단체 · ' + fmtWon(fee.lo) + (fee.hi && fee.hi !== fee.lo ? ' ~ ' + fmtWon(fee.hi) : '') +
+        (fee.est ? ' · ' + esc(fee.est) : '') + (fee.part ? ' · ' + esc(fee.part) : '') +
+        (fee.t && fee.t.length ? ' · ' + fee.t.map(function (t) { return esc(t[0]) + ' ' + t[1]; }).join(', ') : '') +
+        (fee.orgs ? '<div class="cp-note">' + esc(fee.orgs) + '</div>' : '') + '</div>';
+    }
+    if (c._arts.length) {
+      detail += '<div class="cp-sec"><b>뉴스 매칭 기사 ' + c._arts.length + '건</b><div class="comp-arts">' + c._arts.slice(0, 20).map(function (a) {
+        return '<div class="comp-art"><a href="' + esc(safeUrl(a.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(a.t) + '</a>' +
+          '<span class="ca-meta">' + esc(fmtTs(a.ts)) + ' · ' + esc(a.u) + '</span></div>';
+      }).join('') + '</div></div>';
+    }
+    if (!detail) detail = '<div class="cp-note">연결된 단체·기사·회비 정보가 아직 없습니다.</div>';
     return '<article class="comp-card">' +
-      '<div class="comp-head"><span class="comp-name">' + esc(c.name) + '</span><span class="tier">' + (c.tier === 'listed' ? '상장' : '비상장') + '</span></div>' +
-      '<div class="comp-stats"><span class="comp-count">' + c.n + '<small>건 매칭</small></span>' +
-      (c.high ? '<span class="comp-high">HIGH ' + c.high + '</span>' : '') + '</div>' +
-      '<div class="chips">' + issueChips + orgChips + '</div>' +
-      (arts ? '<details class="comp-details"><summary>' + c.n + '건</summary><div class="comp-arts">' + arts + '</div></details>' : '') +
+      '<div class="comp-head"><span class="comp-name">' + esc(c.n) + '</span>' +
+      (n ? '<span class="tier">뉴스 ' + n.n + '건' + (n.high ? ' · HIGH ' + n.high : '') + '</span>' : '') + '</div>' +
+      '<div class="comp-stats"><span class="comp-count">' + c.orgN + '<small>단체 연결</small></span>' +
+      (n ? '<span class="comp-high">' + n.n + '건 매칭</span>' : '') + '</div>' +
+      (chips ? '<div class="chips">' + chips + (moreN > 0 ? '<span class="chip plain">+' + moreN + '</span>' : '') + '</div>' : '') +
+      '<details class="comp-details"><summary>' + (c.o.length ? '연결 · 관계 · 출처 보기' : '뉴스 매칭 기사 보기') + '</summary><div class="cp-body">' + detail + '</div></details>' +
       '</article>';
   }
 
@@ -847,7 +1216,7 @@
     var list = filteredCompanies();
     var shown = Math.min(list.length, f.page * f.size);
     $('#company-grid').innerHTML = shown ? list.slice(0, shown).map(companyCard).join('') : '<div class="empty">조건에 맞는 기업이 없습니다.</div>';
-    $('#comp-count').innerHTML = '<b>' + fmtInt(list.length) + '</b>곳 대상 · ' + fmtInt(shown) + '곳 표시 · 전체 ' + DATA.companies.companies.length + '곳';
+    $('#comp-count').innerHTML = '<b>' + fmtInt(list.length) + '</b>곳 대상 · ' + fmtInt(shown) + '곳 표시 · 전체 ' + COMP_ALL.length + '곳';
     var more = $('#comp-more');
     if (list.length > shown) { more.hidden = false; more.textContent = '더 보기 — ' + fmtInt(list.length - shown) + '곳 남음'; }
     else more.hidden = true;
@@ -857,6 +1226,77 @@
     var org = e.target.closest('#company-grid [data-org]');
     if (org) { e.preventDefault(); openOrg(org.getAttribute('data-org')); }
   });
+
+  /* =============================================================== 07 · INSIGHTS */
+  function initInsights() {
+    var ins = DATA.insights;
+    var c = DATA.meta.counts;
+    $('#insights-head-stats').innerHTML = statHtml([
+      { n: fmtInt(ins.meta.currentArticles), l: '뉴스' },
+      { n: fmtInt(ins.meta.currentBills), l: '의안' },
+      { n: fmtInt(ins.meta.currentStances), l: '입장 후보' },
+      { n: fmtInt(c.portfolioCompanies), l: '기업 포트폴리오' }
+    ]);
+
+    var h = '';
+    h += '<div class="ins-note"><b>기준</b> · ' + esc(ins.meta.basis) + ' · ' + esc(ins.meta.note) + '</div>';
+
+    h += '<div class="ins-kpis">' + ins.kpis.map(function (k) {
+      return '<div class="ins-kpi"><b>' + esc(k.v) + '</b><span>' + esc(k.l) + '</span><small>' + esc(k.s) + '</small></div>';
+    }).join('') + '</div>';
+
+    var maxAll = 1; ins.trend.forEach(function (t) { if (t.all > maxAll) maxAll = t.all; });
+    h += '<section class="ins-sec"><h3>1 · 규제 트렌드 — 최신 런 점유율 배수</h3>' +
+      '<p class="ins-lead">전체 3,406건 점유율 ÷ 최신 런(' + fmtInt(ins.latestRun.articles) + '건) 점유율. 1.2배 이상이면 급증 신호, 0.6배 이하면 감소. (태그는 자동 추출 · 근사 대응)</p>' +
+      '<div class="ins-bars">' + ins.trend.map(function (t) {
+        var w = Math.max(4, Math.round(t.all / maxAll * 100));
+        var hot = t.ratio >= 1.2 ? ' hot' : (t.ratio <= 0.6 ? ' cold' : '');
+        return '<div class="ins-bar-row' + hot + '"><span class="ib-name">' + esc(t.ko) + '</span>' +
+          '<span class="ib-n">' + fmtInt(t.all) + '건 · 최신 ' + fmtInt(t.latest) + '</span>' +
+          '<span class="ib-x">×' + t.ratio.toFixed(2) + '</span>' +
+          '<span class="ib-bar"><i style="width:' + w + '%"></i></span></div>';
+      }).join('') + '</div>' +
+      '<div class="ins-chips">' + Object.keys(ins.latestRun.issues || {}).sort(function (a, b) { return ins.latestRun.issues[b] - ins.latestRun.issues[a]; }).slice(0, 5).map(function (k) {
+        return '<span class="chip issue">최신 런 ' + esc(k) + ' ' + ins.latestRun.issues[k] + '건</span>';
+      }).join('') + '</div></section>';
+
+    var sg = ins.bills.stageGroup || {};
+    var pr = ins.bills.procResults || {};
+    h += '<section class="ins-sec"><h3>2 · 입법 교착 — 계류 78.6%</h3>' +
+      '<div class="ins-grid4">' + Object.keys(sg).map(function (k) {
+        return '<div class="ins-box"><b>' + fmtInt(sg[k]) + '</b><span>' + esc(k) + '</span></div>';
+      }).join('') + '</div>' +
+      '<p class="ins-lead">처리 678건의 내역 — 대안반영폐기 ' + fmtInt(pr['대안반영폐기'] || 0) + ' · 수정가결 ' + fmtInt(pr['수정가결'] || 0) + ' · 원안가결 ' + fmtInt(pr['원안가결'] || 0) + ' · 철회 ' + fmtInt(pr['철회'] || 0) + '. 의안 이슈 태그 공백 ' + fmtInt(ins.bills.noIssueTags) + '건 / ' + fmtInt(ins.bills.total) + '건 (' + (ins.bills.noIssueTags / ins.bills.total * 100).toFixed(1) + '%).</p>' +
+      '<div class="ins-table"><div class="ins-tr ins-th"><span>위원회</span><span>의안</span><span>계류</span></div>' + ins.bills.committees.map(function (x) {
+        return '<div class="ins-tr"><span>' + esc(x.name) + '</span><span>' + fmtInt(x.total) + '</span><span>' + fmtInt(x.pending) + '</span></div>';
+      }).join('') + '</div></section>';
+
+    h += '<section class="ins-sec"><h3>3 · 단체 허브 — 뉴스 × 입장 × 쟁점</h3>' +
+      '<div class="ins-table"><div class="ins-tr ins-th"><span>단체</span><span>뉴스</span><span>입장</span><span>쟁점</span></div>' + ins.hubs.map(function (x) {
+        return '<div class="ins-tr"><span>' + esc(x.org) + '</span><span>' + fmtInt(x.news) + '</span><span>' + fmtInt(x.stance) + '</span><span>' + x.issues + '</span></div>';
+      }).join('') + '</div>' +
+      '<p class="ins-lead">3개 이상 쟁점에 입장을 낸 단체 ' + (ins.stances.orgsSpanning3plus || 0) + '곳 · 서로 다른 쟁점에서 찬반을 함께 낸 단체 ' + esc((ins.stances.orgsBothSides || []).join(', ')) + '</p></section>';
+
+    h += '<section class="ins-sec"><h3>4 · 기업 집중 — 상위 4곳이 24.4%</h3>' +
+      '<div class="ins-table"><div class="ins-tr ins-th"><span>기업</span><span>링크</span><span>쟁점 수</span></div>' + (ins.companies.top20 || []).slice(0, 15).map(function (x) {
+        return '<div class="ins-tr"><span>' + esc(x.company) + '</span><span>' + fmtInt(x.links) + '</span><span>' + (x.n_issues || 0) + '</span></div>';
+      }).join('') + '</div>' +
+      '<p class="ins-lead">링크 분포: ' + ins.companies.hist.map(function (x) { return x.links + '건 ' + x.count + '곳'; }).join(' · ') + ' — 114곳 중 87곳(76.3%)이 링크 2건 이하.</p></section>';
+
+    h += '<section class="ins-sec"><h3>5 · 태그 매핑 공백 — 자동 조인 키가 없다</h3>' +
+      '<p class="ins-lead">뉴스 한글 15태그 ↔ 의안·입장 영문 17/18태그. 뉴스만 있고 의안·입장 태그가 없는 항목: <b>' + esc((ins.tagmapGaps.newsOnly || []).join(', ') || '없음') + '</b> · 의안·입장에만 있는 태그: <b>' + esc((ins.tagmapGaps.billsStanceOnly || []).join(', ') || '없음') + '</b> · 어느 쪽에도 없는 태그: <b>' + esc((ins.tagmapGaps.neverTagged || []).join(', ') || '없음') + '</b>.</p>' +
+      '<div class="ins-table ins-tagmap"><div class="ins-tr ins-th"><span>태그</span><span>뉴스</span><span>의안</span><span>입장</span></div>' + (ins.tagmap || []).map(function (t) {
+        var gap = (!t.news && (t.bills || t.stances)) || (!t.bills && !t.stances && t.news) ? ' gap' : '';
+        return '<div class="ins-tr' + gap + '"><span>' + esc(t.ko) + ' <code>' + esc(t.slug) + '</code></span><span>' + fmtInt(t.news) + '</span><span>' + fmtInt(t.bills) + '</span><span>' + fmtInt(t.stances) + '</span></div>';
+      }).join('') + '</div>' +
+      '<p class="ins-lead">단체 DB 부모 쟁점 373개는 뉴스·의안·입장 어느 태그와도 아직 매핑되지 않았습니다 — 횡단 수치는 근사 대응입니다.</p></section>';
+
+    h += '<section class="ins-sec"><h3>6 · 사각지대 8</h3><ol class="ins-list">' + (ins.gaps || []).map(function (g) { return '<li>' + esc(g) + '</li>'; }).join('') + '</ol></section>';
+    h += '<section class="ins-sec"><h3>7 · 에디토리얼 훅</h3><ol class="ins-list">' + (ins.reading || []).map(function (g) { return '<li>' + esc(g) + '</li>'; }).join('') + '</ol></section>';
+    h += '<section class="ins-sec"><h3>주의 · 한계</h3><ul class="ins-list">' + (ins.caveats || []).map(function (g) { return '<li>' + esc(g) + '</li>'; }).join('') + '</ul></section>';
+
+    $('#insights-body').innerHTML = h;
+  }
 
   /* =============================================================== 06 · GRAPH */
   var G_TYPE_ORDER = { bill: 0, company: 1, org: 2, issue: 3 };

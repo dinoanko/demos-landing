@@ -7,7 +7,7 @@
   <meta name="description" content="내 회사가 회비를 내는 협회가 어느 조항에 반대 성명을 냈고, 그 조항을 누가 대표발의했는지 — 단체·기업·의안·입장이 한 화면에 이어진다. 101개 공개 소스에서 자동 수집한 판세 공개 데이터 스냅샷.">
   <meta name="theme-color" content="#0C0E11">
   <meta property="og:title" content="판세 PANSE — 한국규제데이터 공개 스냅샷">
-  <meta property="og:description" content="단체·기업·의안·입장이 한 화면에 이어진다. 규제 뉴스 3,406건 · 기업 매칭 114곳 · 의안 154 · 입장 265 · 입장 반전 9 · 단체 99/100.">
+  <meta property="og:description" content="단체·기업·의안·입장이 한 화면에 이어진다. 규제 뉴스 3,365건 · 단체 DB 1,370곳 · 기업 포트폴리오 4,377곳 · 의안 3,487 · 입장 원장 4,365행.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
@@ -42,11 +42,12 @@
 <nav class="viewtabs" id="viewtabs" role="tablist" aria-label="판세 보기">
   <div class="viewtabs-inner">
     <button class="vt active" role="tab" id="tab-radar" aria-controls="view-radar" aria-selected="true" data-view="radar"><span class="vt-no">01</span>오늘의 쟁점 레이더</button>
-    <button class="vt" role="tab" id="tab-orgs" aria-controls="view-orgs" aria-selected="false" data-view="orgs"><span class="vt-no">02</span>단체 100곳 아카이브</button>
+    <button class="vt" role="tab" id="tab-orgs" aria-controls="view-orgs" aria-selected="false" data-view="orgs"><span class="vt-no">02</span>단체 DB 1,370곳</button>
     <button class="vt" role="tab" id="tab-bills" aria-controls="view-bills" aria-selected="false" data-view="bills"><span class="vt-no">03</span>의안 &amp; 입장</button>
-    <button class="vt" role="tab" id="tab-shifts" aria-controls="view-shifts" aria-selected="false" data-view="shifts"><span class="vt-no">04</span>입장 반전 &amp; 교착 신호</button>
-    <button class="vt" role="tab" id="tab-companies" aria-controls="view-companies" aria-selected="false" data-view="companies"><span class="vt-no">05</span>기업 네트워크</button>
+    <button class="vt" role="tab" id="tab-shifts" aria-controls="view-shifts" aria-selected="false" data-view="shifts"><span class="vt-no">04</span>입장 원장 &amp; 반전 검수</button>
+    <button class="vt" role="tab" id="tab-companies" aria-controls="view-companies" aria-selected="false" data-view="companies"><span class="vt-no">05</span>기업 포트폴리오</button>
     <button class="vt" role="tab" id="tab-graph" aria-controls="view-graph" aria-selected="false" data-view="graph"><span class="vt-no">06</span>관계망 그래프</button>
+    <button class="vt" role="tab" id="tab-insights" aria-controls="view-insights" aria-selected="false" data-view="insights"><span class="vt-no">07</span>횡단 분석</button>
   </div>
 </nav>
 
@@ -100,22 +101,30 @@
   <section class="view" id="view-orgs" role="tabpanel" aria-labelledby="tab-orgs">
     <div class="view-head">
       <div>
-        <h2>단체 100곳 아카이브</h2>
-        <p>한국 경제·산업을 대표하는 협회·단체 100곳의 공식 홈페이지, 스냅샷 확보 상태, 그리고 홈페이지에서 추출한 <b>회원사·보도자료·인사·정관</b> 링크.</p>
+        <h2>단체 DB 1,370곳</h2>
+        <p>상위 100곳 실체 검증(대표자·회원수·주소·홈페이지·검증 출처)과 심층 1,270곳 프로파일(검증 상태·고유 기업 수·쟁점 수·사람·기사·행사)을 합친 단체 DB. 행을 펼치면 <b>쟁점·입장 원장, 포트폴리오 기업, 사람, 기사·행사</b>가 이어집니다.</p>
       </div>
       <div class="view-head-stats" id="orgs-head-stats"></div>
     </div>
     <div class="controls">
-      <div class="search-wrap"><input id="org-q" type="search" placeholder="단체명 · 분야 · 지역 · 도메인 검색" autocomplete="off" aria-label="단체 검색"></div>
-      <select id="org-status" aria-label="스냅샷 상태">
-        <option value="all">전체 상태</option>
+      <div class="search-wrap"><input id="org-q" type="search" placeholder="단체명 · 별칭 · 분야 · 지역 · 대표자 · 도메인 검색" autocomplete="off" aria-label="단체 검색"></div>
+      <select id="org-scope" aria-label="범위">
+        <option value="all">전체 1,370곳</option>
+        <option value="top100">상위 100곳 (검증)</option>
+        <option value="deep">심층 1,270곳</option>
+      </select>
+      <select id="org-verif" aria-label="검증 상태">
+        <option value="all">전체 검증 상태</option>
+        <option value="done">검증 완료</option>
+        <option value="partial">부분 검증</option>
         <option value="snap">스냅샷 확보</option>
-        <option value="fail">차단·실패</option>
+        <option value="fail">스냅샷 차단·실패</option>
         <option value="noweb">홈페이지 미확인</option>
       </select>
       <select id="org-sort" aria-label="정렬">
         <option value="rank">순위순</option>
         <option value="links">핵심 링크 많은순</option>
+        <option value="members">회원수 많은순</option>
         <option value="name">이름순</option>
       </select>
     </div>
@@ -166,19 +175,54 @@
     </div>
   </section>
 
-  <!-- 04 · SHIFTS -->
+  <!-- 04 · SHIFTS + STANCE LEDGER -->
   <section class="view" id="view-shifts" role="tabpanel" aria-labelledby="tab-shifts">
     <div class="view-head">
       <div>
-        <h2>입장 반전 &amp; 교착 신호</h2>
-        <p>같은 단체가 같은 쟁점에서 <b>이전과 다른 입장</b>을 낸 기록. 전·후 출처 URL과 날짜, 원문 인용을 그대로 붙였습니다. 아래 <b>쟁점별 진영 지형</b>은 입장 <span class="js-stances">265</span>건을 쟁점 × 입장으로 재배열한 것입니다.</p>
+        <h2>입장 원장 &amp; 반전 검수</h2>
+        <p><b>2층 검수 원장</b>은 입장 반전 후보를 4조건으로 전수 검수한 결과입니다 — 표기는 항상 <b>확정 · 후보 · 오탐 제외</b> 3단으로만 적습니다. 아래 <b>1층 입장 원장</b>은 출처 URL·날짜·원문/요지·입장을 갖춘 두 입장 소스를 같은 단체·같은 출처 URL 기준으로 중복 정리한 것입니다.</p>
       </div>
       <div class="view-head-stats" id="shifts-head-stats"></div>
     </div>
-    <div class="shift-stats" id="shift-stats"></div>
-    <div class="shifts-grid" id="shift-cards"></div>
+
     <div class="section-head">
-      <h3>쟁점별 진영 지형</h3>
+      <h3>2층 · 입장 반전 검수 원장</h3>
+      <span>4조건: 동일 원자 쟁점 · 4요소 실재+화자 일치 · 시점·법안 버전 · 독립 교차 2출처</span>
+    </div>
+    <div class="shift-stats" id="shift-stats"></div>
+    <div class="audit-note" id="audit-note"></div>
+    <div class="shifts-grid" id="shift-cards"></div>
+
+    <div class="section-head">
+      <h3>1층 · 조항 단위 입장 원장</h3>
+      <span>파이프라인 4요소 입장 265 · 단체 DB 쟁점 원장 4,237행(입장 3,886 · 모니터링 351) → 같은 단체·같은 출처 URL 137행 중복 정리</span>
+    </div>
+    <div class="controls">
+      <div class="search-wrap"><input id="ledger-q" type="search" placeholder="단체 · 쟁점 · 제목 · 문구 검색" autocomplete="off" aria-label="입장 원장 검색"></div>
+      <select id="ledger-src" aria-label="입장 원장 소스">
+        <option value="all">통합 원장 (중복 정리)</option>
+        <option value="pipe">파이프라인 4요소 입장 265</option>
+        <option value="db">단체 DB 쟁점 원장 4,100</option>
+      </select>
+      <select id="ledger-sort" aria-label="정렬">
+        <option value="date">최신순</option>
+        <option value="org">단체순</option>
+      </select>
+    </div>
+    <div class="pill-row" id="ledger-labels" role="group" aria-label="입장 라벨 필터"></div>
+    <div class="feed-meta"><span id="ledger-count"></span></div>
+    <div id="ledger-list"></div>
+    <button id="ledger-more" class="more-btn" type="button" hidden></button>
+
+    <div class="section-head">
+      <h3>단체 DB 부모 쟁점 373</h3>
+      <span>쟁점별 찬성·반대·수정요구·건의 분포 (상위 30 · 펼치면 단체 목록)</span>
+    </div>
+    <div class="matrix-legend" id="parent-legend"></div>
+    <div class="matrix" id="parent-list"></div>
+
+    <div class="section-head">
+      <h3>쟁점별 진영 지형 — 파이프라인 입장 265</h3>
       <span>찬성·조건부부터 우려·반대까지 — 같은 쟁점에서 단체들의 입장이 어디서 갈리는지</span>
     </div>
     <div class="matrix-legend" id="matrix-legend"></div>
@@ -189,21 +233,22 @@
   <section class="view" id="view-companies" role="tabpanel" aria-labelledby="tab-companies">
     <div class="view-head">
       <div>
-        <h2>기업 네트워크</h2>
-        <p>9,000개 기업 역색인 사전이 규제 뉴스 본문·제목에서 찾아낸 <b>기업 <span class="js-comps">114</span>곳</b>. 기업을 누르면 매칭된 규제 기사, 연결된 쟁점과 단체가 한 번에 펼쳐집니다.</p>
+        <h2>기업 포트폴리오</h2>
+        <p>단체 공식 홈페이지·명단·보도자료에서 확인한 <b>단체-기업 관계 증거</b>로 연결된 기업 <b><span class="js-portcomps">4,377</span>곳</b>과, 규제 뉴스 매칭 기업 <b><span class="js-comps">114</span>곳</b>을 한 검색으로. 기업을 펼치면 소속 단체·관계·출처, 뉴스 매칭 기사, 추정 회비가 이어집니다.</p>
       </div>
       <div class="view-head-stats" id="comp-head-stats"></div>
     </div>
     <div class="controls">
       <div class="search-wrap"><input id="comp-q" type="search" placeholder="기업명 검색" autocomplete="off" aria-label="기업 검색"></div>
-      <select id="comp-issue" aria-label="쟁점"></select>
-      <select id="comp-tier" aria-label="상장 구분">
-        <option value="all">전체 구분</option>
-        <option value="listed">상장사</option>
-        <option value="unlisted">비상장사</option>
+      <select id="comp-scope" aria-label="기업 범위">
+        <option value="all">전체 기업</option>
+        <option value="news">뉴스 매칭 있음</option>
+        <option value="multi2">2개 이상 단체</option>
+        <option value="single">단체 1곳만</option>
       </select>
       <select id="comp-sort" aria-label="정렬">
-        <option value="n">매칭 기사 많은순</option>
+        <option value="orgs">가입 단체 많은순</option>
+        <option value="news">뉴스 매칭 많은순</option>
         <option value="name">이름순</option>
       </select>
     </div>
@@ -255,6 +300,18 @@
         </aside>
       </div>
     </div>
+  </section>
+
+  <!-- 07 · INSIGHTS -->
+  <section class="view" id="view-insights" role="tabpanel" aria-labelledby="tab-insights">
+    <div class="view-head">
+      <div>
+        <h2>횡단 분석 인사이트</h2>
+        <p>규제 뉴스 3,406건 · 의안 3,487건 · 입장 265건 · 기업 114곳 · 단체 100곳을 가로질러 읽은 <b>5대 횡단 분석 v1</b>. 수치가 어디서 비는지(태그 매핑 공백·커버리지)를 그대로 병기합니다.</p>
+      </div>
+      <div class="view-head-stats" id="insights-head-stats"></div>
+    </div>
+    <div id="insights-body"></div>
   </section>
 </main>
 
