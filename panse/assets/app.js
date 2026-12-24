@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  var VIEWS = ['radar', 'orgs', 'bills', 'shifts', 'companies', 'graph', 'insights', 'assembly', 'people', 'research', 'workspace', 'bgov', 'profile'];
+  var VIEWS = ['radar', 'orgs', 'bills', 'shifts', 'companies', 'graph', 'insights', 'assembly', 'people', 'research', 'workspace', 'bgov', 'cross', 'profile'];
   var LABEL_KO = { for: '찬성', conditional_for: '조건부 찬성', concern: '우려', against: '반대', neutral: '중립' };
   var LABEL_ORDER = ['for', 'conditional_for', 'concern', 'against', 'neutral'];
   var LABEL_COLOR = { for: '#0E7A5F', conditional_for: '#1D5DC4', concern: '#A86B0E', against: '#BE2E1E', neutral: '#766F62' };
@@ -13,7 +13,7 @@
   var LEDGER_ORDER = ['for', 'conditional_for', 'concern', 'against', 'neutral', 'propose', 'monitor'];
   var LEDGER_COLOR = { for: '#0E7A5F', conditional_for: '#1D5DC4', concern: '#A86B0E', against: '#BE2E1E', neutral: '#766F62', propose: '#3D5A80', monitor: '#9A9484' };
   var STANCE_MAP = { '찬성': 'for', '반대': 'against', '수정요구': 'concern', '건의': 'propose', '모니터링': 'monitor', '동향': 'monitor' };
-  var TAB_DATA = { radar: [], orgs: ['orgs'], bills: ['bills', 'stances'], shifts: ['stances', 'org-issues'], companies: ['companies', 'portfolio'], graph: [], insights: ['insights'], assembly: [], people: [], research: [], workspace: [], profile: [] };
+  var TAB_DATA = { radar: [], orgs: ['orgs'], bills: ['bills', 'stances'], shifts: ['stances', 'org-issues'], companies: ['companies', 'portfolio'], graph: [], insights: ['insights'], assembly: [], people: [], research: [], workspace: [], cross: [], profile: [] };
   var KIND_KO = { members: '회원사', press: '보도자료', greeting: '인사', bylaws: '정관' };
   var STATUS_KO = {
     ok: ['스냅샷 OK', 'ok'], ok_minimal: ['최소 스냅샷', 'partial'], timeout: ['타임아웃', 'fail'],
@@ -225,6 +225,7 @@
       if (v === 'insights' && !INITED.insights) { INITED.insights = true; initInsights(); }
       if (window.PANSE_MERGE && ['assembly','people','research','workspace'].indexOf(v) >= 0 && !INITED[v]) { INITED[v] = true; window.PANSE_MERGE[v](document.getElementById('merge-' + v)); }
       if (v === 'bgov' && window.PANSE_BGOV && !INITED.bgov) { INITED.bgov = true; window.PANSE_BGOV.render(document.getElementById('merge-bgov')); }
+      if (v === 'cross' && window.PANSE_CROSS && !INITED.cross) { INITED.cross = true; window.PANSE_CROSS.render(document.getElementById('merge-cross')); }
       if (v === 'graph' && window.PANSE_GRAPH) window.PANSE_GRAPH.render();
     }).catch(function (err) { console.error('[panse] view load failed', v, err); });
     if (!initial) {
