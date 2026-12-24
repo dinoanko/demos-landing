@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>판세 PANSE — 단체·기업·의안·입장이 한 화면에 이어지는 한국규제데이터</title>
+  <meta name="description" content="내 회사가 회비를 내는 협회가 어느 조항에 반대 성명을 냈고, 그 조항을 누가 대표발의했는지 — 단체·기업·의안·입장이 한 화면에 이어진다. 101개 공개 소스에서 자동 수집한 판세 공개 데이터 스냅샷.">
+  <meta name="theme-color" content="#0C0E11">
+  <meta property="og:title" content="판세 PANSE — 한국규제데이터 공개 스냅샷">
+  <meta property="og:description" content="단체·기업·의안·입장이 한 화면에 이어진다. 규제 뉴스 3,406건 · 기업 매칭 114곳 · 의안 154 · 입장 265 · 입장 반전 9 · 단체 99/100.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#app">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#radar" aria-label="판세 — 오늘의 쟁점 레이더">
+      <span class="brand-mark" aria-hidden="true">판</span>
+      <span class="brand-name">판세</span>
+      <span class="brand-en">PANSE</span>
+    </a>
+    <div class="topbar-live" title="자동 수집 파이프라인 스냅샷">
+      <span class="live-dot" aria-hidden="true"></span>
+      <span class="live-label">LIVE SNAPSHOT</span>
+      <span class="live-time" id="live-time">2026-12-24 18:37 KST</span>
+    </div>
+  </div>
+</header>
+
+<section class="hero" aria-label="판세 소개">
+  <div class="hero-inner">
+    <div class="hero-eyebrow"><span class="rule" aria-hidden="true"></span>KOREAN REGULATORY INTELLIGENCE · PUBLIC DATA SNAPSHOT</div>
+    <h1>내 회사가 회비를 내는 협회가 어느 조항에 <em>반대 성명</em>을 냈고, 그 조항을 누가 <em>대표발의</em>했는지 — 단체·기업·의안·입장이 한 화면에 이어진다.</h1>
+    <p class="hero-sub">101개 공개 소스에서 자동 수집한 규제 뉴스, 국회 의안, 단체 공식 입장을 출처 URL·날짜·원문 인용과 함께 연결했습니다. 공식 출처가 있는 공개 데이터만 수록하며, 비공개 자료·개인 연락처는 담지 않습니다.</p>
+    <div class="hero-stats" id="hero-stats" aria-label="데이터 스냅샷 요약"></div>
+  </div>
+</section>
+
+<nav class="viewtabs" id="viewtabs" role="tablist" aria-label="판세 보기">
+  <div class="viewtabs-inner">
+    <button class="vt active" role="tab" id="tab-radar" aria-controls="view-radar" aria-selected="true" data-view="radar"><span class="vt-no">01</span>오늘의 쟁점 레이더</button>
+    <button class="vt" role="tab" id="tab-orgs" aria-controls="view-orgs" aria-selected="false" data-view="orgs"><span class="vt-no">02</span>단체 100곳 아카이브</button>
+    <button class="vt" role="tab" id="tab-bills" aria-controls="view-bills" aria-selected="false" data-view="bills"><span class="vt-no">03</span>의안 &amp; 입장</button>
+    <button class="vt" role="tab" id="tab-shifts" aria-controls="view-shifts" aria-selected="false" data-view="shifts"><span class="vt-no">04</span>입장 반전 &amp; 교착 신호</button>
+    <button class="vt" role="tab" id="tab-companies" aria-controls="view-companies" aria-selected="false" data-view="companies"><span class="vt-no">05</span>기업 네트워크</button>
+    <button class="vt" role="tab" id="tab-graph" aria-controls="view-graph" aria-selected="false" data-view="graph"><span class="vt-no">06</span>관계망 그래프</button>
+  </div>
+</nav>
+
+<main id="app">
+  <div id="boot" class="boot" role="status">
+    <div class="boot-bar"><i></i></div>
+    <p>판세 데이터 스냅샷을 불러오는 중…</p>
+  </div>
+
+  <!-- 01 · RADAR -->
+  <section class="view" id="view-radar" role="tabpanel" aria-labelledby="tab-radar">
+    <div class="view-head">
+      <div>
+        <h2>오늘의 쟁점 레이더</h2>
+        <p>전 산업의 규제 뉴스 신호를 최신순으로. <b>High·Med</b> 신호를 먼저 보고, 쟁점·단체·기업으로 즉시 좁힐 수 있습니다. 모든 제목은 원문 출처 URL로 연결됩니다.</p>
+      </div>
+      <div class="view-head-stats" id="radar-head-stats"></div>
+    </div>
+    <div class="radar-grid">
+      <div class="feed-col">
+        <div class="controls">
+          <div class="search-wrap">
+            <input id="news-q" type="search" placeholder="제목 · 단체 · 기업 · 쟁점 검색  (단축키 /)" autocomplete="off" aria-label="뉴스 검색">
+          </div>
+          <div class="seg" id="news-urgency" role="group" aria-label="신호 등급"></div>
+          <select id="news-evt" aria-label="이벤트 유형"></select>
+          <select id="news-window" aria-label="기간">
+            <option value="all">전체 기간</option>
+            <option value="7">최근 7일</option>
+            <option value="30">최근 30일</option>
+            <option value="90">최근 90일</option>
+          </select>
+          <select id="news-sort" aria-label="정렬">
+            <option value="date">최신순</option>
+            <option value="score">점수 높은순</option>
+          </select>
+        </div>
+        <div class="pill-row" id="news-issues" role="group" aria-label="쟁점 필터"></div>
+        <div class="feed-meta">
+          <span id="news-count"></span>
+          <button id="news-reset" class="text-btn" type="button" hidden>필터 초기화</button>
+        </div>
+        <div class="feed" id="news-feed"></div>
+        <button id="news-more" class="more-btn" type="button" hidden></button>
+      </div>
+      <aside class="insight-col" id="radar-insight" aria-label="수집 스냅샷과 신호 요약"></aside>
+    </div>
+  </section>
+
+  <!-- 02 · ORGS -->
+  <section class="view" id="view-orgs" role="tabpanel" aria-labelledby="tab-orgs">
+    <div class="view-head">
+      <div>
+        <h2>단체 100곳 아카이브</h2>
+        <p>한국 경제·산업을 대표하는 협회·단체 100곳의 공식 홈페이지, 스냅샷 확보 상태, 그리고 홈페이지에서 추출한 <b>회원사·보도자료·인사·정관</b> 링크.</p>
+      </div>
+      <div class="view-head-stats" id="orgs-head-stats"></div>
+    </div>
+    <div class="controls">
+      <div class="search-wrap"><input id="org-q" type="search" placeholder="단체명 · 분야 · 지역 · 도메인 검색" autocomplete="off" aria-label="단체 검색"></div>
+      <select id="org-status" aria-label="스냅샷 상태">
+        <option value="all">전체 상태</option>
+        <option value="snap">스냅샷 확보</option>
+        <option value="fail">차단·실패</option>
+        <option value="noweb">홈페이지 미확인</option>
+      </select>
+      <select id="org-sort" aria-label="정렬">
+        <option value="rank">순위순</option>
+        <option value="links">핵심 링크 많은순</option>
+        <option value="name">이름순</option>
+      </select>
+    </div>
+    <div class="pill-row" id="org-clusters" role="group" aria-label="분야 필터"></div>
+    <div class="feed-meta"><span id="org-count"></span></div>
+    <div class="org-list" id="org-list"></div>
+    <button id="org-more" class="more-btn" type="button" hidden></button>
+  </section>
+
+  <!-- 03 · BILLS & STANCES -->
+  <section class="view" id="view-bills" role="tabpanel" aria-labelledby="tab-bills">
+    <div class="view-head">
+      <div>
+        <h2>의안 &amp; 입장</h2>
+        <p>국회 의안정보시스템·법제처 입법예고에서 모은 <b>의안 <span class="js-bills">3,487</span>건</b>과, 단체가 공개한 <b>입장 후보 <span class="js-stances">265</span>건</b>. 입장은 <b>출처 URL · 날짜 · 원문 인용 · 근거</b> 4요소가 모두 채워진 것만 수록합니다.</p>
+      </div>
+      <div class="view-head-stats" id="bills-head-stats"></div>
+    </div>
+    <div class="split-grid">
+      <section class="panel" aria-label="의안 목록">
+        <div class="panel-head"><h3>의안</h3><span class="sub" id="bills-sub"></span></div>
+        <div class="controls compact">
+          <div class="search-wrap"><input id="bill-q" type="search" placeholder="법안명 · 발의자 · 상임위 검색" autocomplete="off" aria-label="의안 검색"></div>
+          <select id="bill-stage" aria-label="단계">
+            <option value="all">전체 단계</option>
+            <option value="계류">계류</option>
+            <option value="통과·처리">본회의·처리</option>
+            <option value="입법예고">입법예고</option>
+            <option value="시드">과거 이력(시드)</option>
+          </select>
+          <select id="bill-issue" aria-label="쟁점"></select>
+        </div>
+        <div class="feed-meta"><span id="bill-count"></span></div>
+        <div id="bill-list"></div>
+        <button id="bill-more" class="more-btn" type="button" hidden></button>
+      </section>
+      <section class="panel" aria-label="입장 목록">
+        <div class="panel-head"><h3>입장 후보</h3><span class="sub" id="stances-sub"></span></div>
+        <div class="controls compact">
+          <div class="search-wrap"><input id="stance-q" type="search" placeholder="단체 · 인용문 · 쟁점 검색" autocomplete="off" aria-label="입장 검색"></div>
+          <select id="stance-issue" aria-label="쟁점"></select>
+        </div>
+        <div class="pill-row" id="stance-labels" role="group" aria-label="입장 필터"></div>
+        <div class="feed-meta"><span id="stance-count"></span></div>
+        <div id="stance-list"></div>
+        <button id="stance-more" class="more-btn" type="button" hidden></button>
+      </section>
+    </div>
+  </section>
+
+  <!-- 04 · SHIFTS -->
+  <section class="view" id="view-shifts" role="tabpanel" aria-labelledby="tab-shifts">
+    <div class="view-head">
+      <div>
+        <h2>입장 반전 &amp; 교착 신호</h2>
+        <p>같은 단체가 같은 쟁점에서 <b>이전과 다른 입장</b>을 낸 기록. 전·후 출처 URL과 날짜, 원문 인용을 그대로 붙였습니다. 아래 <b>쟁점별 진영 지형</b>은 입장 <span class="js-stances">265</span>건을 쟁점 × 입장으로 재배열한 것입니다.</p>
+      </div>
+      <div class="view-head-stats" id="shifts-head-stats"></div>
+    </div>
+    <div class="shift-stats" id="shift-stats"></div>
+    <div class="shifts-grid" id="shift-cards"></div>
+    <div class="section-head">
+      <h3>쟁점별 진영 지형</h3>
+      <span>찬성·조건부부터 우려·반대까지 — 같은 쟁점에서 단체들의 입장이 어디서 갈리는지</span>
+    </div>
+    <div class="matrix-legend" id="matrix-legend"></div>
+    <div class="matrix" id="issue-matrix"></div>
+  </section>
+
+  <!-- 05 · COMPANIES -->
+  <section class="view" id="view-companies" role="tabpanel" aria-labelledby="tab-companies">
+    <div class="view-head">
+      <div>
+        <h2>기업 네트워크</h2>
+        <p>9,000개 기업 역색인 사전이 규제 뉴스 본문·제목에서 찾아낸 <b>기업 <span class="js-comps">114</span>곳</b>. 기업을 누르면 매칭된 규제 기사, 연결된 쟁점과 단체가 한 번에 펼쳐집니다.</p>
+      </div>
+      <div class="view-head-stats" id="comp-head-stats"></div>
+    </div>
+    <div class="controls">
+      <div class="search-wrap"><input id="comp-q" type="search" placeholder="기업명 검색" autocomplete="off" aria-label="기업 검색"></div>
+      <select id="comp-issue" aria-label="쟁점"></select>
+      <select id="comp-tier" aria-label="상장 구분">
+        <option value="all">전체 구분</option>
+        <option value="listed">상장사</option>
+        <option value="unlisted">비상장사</option>
+      </select>
+      <select id="comp-sort" aria-label="정렬">
+        <option value="n">매칭 기사 많은순</option>
+        <option value="name">이름순</option>
+      </select>
+    </div>
+    <div class="feed-meta"><span id="comp-count"></span></div>
+    <div class="comp-grid" id="company-grid"></div>
+    <button id="comp-more" class="more-btn" type="button" hidden></button>
+  </section>
+
+  <!-- 06 · GRAPH -->
+  <section class="view" id="view-graph" role="tabpanel" aria-labelledby="tab-graph">
+    <div class="view-head">
+      <div>
+        <h2>관계망 그래프</h2>
+        <p>단체 × 기업 × 쟁점 × 의안을 공개 데이터의 실제 연결로 그렸습니다. 노드를 끌어 옮기고, 스크롤로 확대하고, 노드를 누르면 오른쪽에 연결 상세가 열립니다.</p>
+      </div>
+      <div class="view-head-stats" id="graph-head-stats"></div>
+    </div>
+    <div class="graph-wrap">
+      <div class="graph-toolbar">
+        <label class="layer"><input type="checkbox" id="gl-org" checked> <span class="lg-dot" style="background:#C63D22"></span>단체</label>
+        <label class="layer"><input type="checkbox" id="gl-company" checked> <span class="lg-dot" style="background:#1E4E8C"></span>기업</label>
+        <label class="layer"><input type="checkbox" id="gl-bill"> <span class="lg-dot" style="background:#6F7C4F"></span>의안</label>
+        <span class="graph-search-wrap">
+          <input id="graph-search" list="graph-datalist" type="search" placeholder="노드 이름으로 찾기" autocomplete="off" aria-label="그래프 노드 검색">
+          <datalist id="graph-datalist"></datalist>
+        </span>
+        <span class="graph-zoom">
+          <button type="button" id="graph-zoom-in" aria-label="확대">＋</button>
+          <button type="button" id="graph-zoom-out" aria-label="축소">－</button>
+          <button type="button" id="graph-reset">리셋</button>
+        </span>
+        <span class="legend">
+          <span><i style="background:#111315"></i>쟁점</span>
+          <span><i style="background:#C63D22"></i>단체</span>
+          <span><i style="background:#1E4E8C"></i>기업</span>
+          <span><i style="background:#6F7C4F"></i>의안</span>
+          <span><i class="lg-line org-issue"></i>단체–쟁점</span>
+          <span><i class="lg-line company-issue"></i>기업–쟁점</span>
+          <span><i class="lg-line org-company"></i>단체–기업 동시언급</span>
+        </span>
+      </div>
+      <div class="graph-body">
+        <div class="graph-canvas-wrap" id="graph-canvas-wrap">
+          <canvas id="graph-canvas" aria-label="단체·기업·쟁점·의안 관계망"></canvas>
+          <div class="graph-hint">노드 드래그 · 스크롤 확대 · 노드 클릭 → 상세</div>
+        </div>
+        <aside class="graph-detail" id="graph-detail" aria-live="polite">
+          <div class="gd-empty">노드를 클릭하면 여기에 정보와 연결이 표시됩니다.<br><br>굵은 원일수록 연결이 많은 쟁점, 오렌지는 단체, 파랑은 기업, 올리브는 의안입니다.</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">판세 <span>PANSE — 한국규제데이터</span></div>
+    <p class="footer-note">공식 출처 URL·날짜가 있는 공개 데이터만 수록합니다. 수록된 뉴스 제목·인용문은 원문 출처이며, 판세는 어떤 편집자의 의견도 덧붙이지 않습니다. 개인 연락처·비공개 내부 자료는 포함하지 않습니다.</p>
+    <div class="footer-cols">
+      <div>
+        <h5>DATA SNAPSHOT</h5>
+        <p id="footer-snapshot"></p>
+        <p>수집: 101개 공개 소스(정부·공공 공식 15 · 언론사 RSS 43 · 구글뉴스 36 · 해외 규제 7)</p>
+        <p>갱신: 자동 파이프라인 하루 3회 (08:30 · 13:30 · 18:30 KST)</p>
+      </div>
+      <div>
+        <h5>WHAT'S INSIDE</h5>
+        <ul id="footer-inside"></ul>
+      </div>
+      <div>
+        <h5>EARLY ACCESS</h5>
+        <p>기관·기업 전용 구독 서비스 <b>판세</b> 정식 오픈을 준비 중입니다. 이메일을 남기면 대기명단에 기록합니다. <small style="opacity:.65">(현재 공개 데모 — 서버로 전송되지 않고 이 브라우저에만 저장됩니다.)</small></p>
+        <form class="waitlist" id="waitlist-form" novalidate>
+          <input id="waitlist-email" type="email" placeholder="이메일 주소" autocomplete="email" aria-label="이메일 주소" required>
+          <button type="submit">신청</button>
+        </form>
+        <div class="waitlist-msg" id="waitlist-msg" role="status"></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 판세(Panse) · 공개 데이터 데모</span>
+      <span>모든 데이터는 저장 시점 스냅샷이며, 원문 출처가 기준입니다.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
