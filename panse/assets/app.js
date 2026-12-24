@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  var VIEWS = ['radar', 'orgs', 'bills', 'shifts', 'companies', 'graph', 'insights', 'assembly', 'people', 'research', 'workspace', 'profile'];
+  var VIEWS = ['radar', 'orgs', 'bills', 'shifts', 'companies', 'graph', 'insights', 'assembly', 'people', 'research', 'workspace', 'bgov', 'profile'];
   var LABEL_KO = { for: '찬성', conditional_for: '조건부 찬성', concern: '우려', against: '반대', neutral: '중립' };
   var LABEL_ORDER = ['for', 'conditional_for', 'concern', 'against', 'neutral'];
   var LABEL_COLOR = { for: '#0E7A5F', conditional_for: '#1D5DC4', concern: '#A86B0E', against: '#BE2E1E', neutral: '#766F62' };
@@ -224,6 +224,7 @@
       if (v === 'companies' && !INITED.companies) { INITED.companies = true; initCompanies(); }
       if (v === 'insights' && !INITED.insights) { INITED.insights = true; initInsights(); }
       if (window.PANSE_MERGE && ['assembly','people','research','workspace'].indexOf(v) >= 0 && !INITED[v]) { INITED[v] = true; window.PANSE_MERGE[v](document.getElementById('merge-' + v)); }
+      if (v === 'bgov' && window.PANSE_BGOV && !INITED.bgov) { INITED.bgov = true; window.PANSE_BGOV.render(document.getElementById('merge-bgov')); }
       if (v === 'graph') {
         if (!INITED.graphDom) { INITED.graphDom = true; initGraphDOM(); }
         initGraph();

@@ -724,3 +724,31 @@ details.audit-detail[open] summary::before { content:"－ "; }
 .pf-subsec b{font-size:13px}
 .pf-spark{width:100%;max-width:320px;height:52px;color:var(--accent);margin:10px 0 2px}
 @media(max-width:640px){.pf-grid{grid-template-columns:1fr;padding:4px 0 32px}.pf-sec{margin:8px 12px}.pf-head{padding:20px 16px 14px}.pf-kv div{grid-template-columns:88px 1fr}}
+
+/* BGOV 벤치마크 층 (2026-12-25) */
+.bg-front{border-bottom:1px solid var(--line,#ddd);background:var(--panel,#fff)}
+.bg-front-inner{max-width:1240px;margin:0 auto;padding:18px 24px 22px}
+.bg-front-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.bg-eyebrow{font-family:var(--mono,monospace);font-size:11px;letter-spacing:.14em;font-weight:700;color:var(--accent,#0E7A5F)}
+.bg-front-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:28px}
+@media(max-width:760px){.bg-front-grid{grid-template-columns:1fr}}
+.bg-headlines{margin:0;padding-left:20px}
+.bg-headlines li{margin:0 0 10px;line-height:1.45}
+.bg-headlines a{font-weight:700;color:inherit;text-decoration:none}
+.bg-headlines a:hover{text-decoration:underline}
+.bg-headlines span{display:block;font-size:12px;opacity:.65;margin-top:2px}
+.bg-front-kpis{display:flex;flex-direction:column;gap:12px}
+.bg-front-kpis div{display:flex;flex-direction:column}
+.bg-front-kpis b{font-size:24px;font-weight:800;letter-spacing:-.03em}
+.bg-front-kpis span{font-size:13px;font-weight:700}
+.bg-front-kpis small{font-size:12px;opacity:.65}
+.bg-front-more{font-weight:700;color:var(--accent,#0E7A5F);text-decoration:none}
+.bg-card{margin:0 0 16px}
+.bg-bill{border-bottom:1px solid #eee;padding:8px 0}
+.bg-bill summary{cursor:pointer;line-height:1.5}
+.bg-bill-meta{display:block;font-size:12px;opacity:.65}
+.bg-timeline{margin:10px 0 10px 18px;padding:0}
+.bg-timeline li{margin:0 0 8px;line-height:1.5}
+.bg-timeline span{display:block;font-size:12px;opacity:.65}
+.bg-board{border:1px solid #eee;border-radius:10px;padding:12px 14px;margin:0 0 12px}
+.bg-board h4{margin:0 0 8px}
