@@ -24,12 +24,19 @@ window.PANSE_MERGE={
   function render(q){var rows=d.lawmakers.filter(function(m){return !q||(m.name+m.party+m.committee+m.district).indexOf(q)>=0;}).slice(0,60);
    document.getElementById('mg-lm').innerHTML='<p class="mg-note">현직 의원 '+d.lawmakers.length+'명 중 '+rows.length+'명 표시. 공동발의는 동의가 아니다.</p><table class="mg-table"><tr><th>의원</th><th>정당</th><th>상임위</th><th>지역구</th><th>대표발의</th><th>공동발의</th></tr>'+rows.map(function(m){return '<tr><td><b><a class="pf-link" href="#lawmaker/'+m.id+'">'+esc(m.name)+'</a></b> '+esc(m.terms)+'</td><td>'+esc(m.party)+'</td><td>'+esc(m.committee)+'</td><td>'+esc(m.district)+'</td><td>'+fmt(m.repBillCount)+'</td><td>'+fmt(m.coBillCount)+'</td></tr>';}).join('')+'</table>';}
   render('');document.getElementById('mg-lm-q').addEventListener('input',function(e){render(e.target.value.trim());});});},
- research:function(el){Promise.all([load('internal'),load('org-hierarchy'),load('statement-edges'),load('declaration-signatories'),load('decrees')]).then(function(a){var d=a[0];
+ research:function(el){Promise.all([load('internal'),load('org-hierarchy'),load('statement-edges'),load('declaration-signatories'),load('decrees'),load('org-directions'),load('channels'),load('org-taxonomy'),load('sponsor-edges')]).then(function(a){var d=a[0];
   el.innerHTML='<div class="mg-grid">'
   +card('네트워크 전수 집계','<p class="mg-big">노드 '+fmt(d.network.nodes)+' · 간선 '+fmt(d.network.edges)+'</p>'+bars(d.network.pairKinds,9765)+'<p class="mg-note">'+esc(d.network.note)+'</p>')
   +card('국회 정책세미나 전수','<p class="mg-big">23,483건</p><p>주최 간선 79,930 · 사람 간선 148,825. 참석은 입장이 아니다.</p>')
   +card('의원-증인/참고인/진술인 쌍','<p class="mg-big">29,173건</p><p>의원×상대 집계 19,558행. 질의 태도는 미코딩이라 점수를 비운다.</p>')
-  +card('단체 위계 · 성명 · 서명 · 시행령','<ul><li>위계 간선 '+(a[1].edges?a[1].edges.length:616)+'행</li><li>한경협 성명 간선 '+(a[2].edges?a[2].edges.length:46)+'개 — 공동 참여는 입장 동일이 아니다</li><li>선언 서명자 '+(a[3].signatories?a[3].signatories.length:112)+'명 — 서명은 그 사안 입장만</li><li>시행령 표본 '+(a[4].decrees?a[4].decrees.length:20)+'건</li></ul>')
+  +card('협회 페이지 방향 행선지','<p class="mg-note">직접 주신 협회 페이지별 방향은 단체 프로파일 첫 화면에 있습니다. 표본·상위 100곳은 중간 상태, 원칙은 전 단체 공홈 전수조사입니다.</p><ul>'
+  +'<li>채널 지도: 점검 '+(a[6].channelsChecked||909)+'칸 중 확인 '+(a[6].channelsConfirmed||235)+' · 빈칸 사유 '+(a[5].channelBlanks?a[5].channelBlanks.length:674)+' — <a class="pf-link" href="#org/'+encodeURIComponent('대한의사협회')+'">대한의사협회</a></li>'
+  +'<li>성명·공동건의: 한경협 간선 '+(a[2].edges?a[2].edges.length:46)+'개, 의협 주간브리핑 안건 '+(a[5].briefingIssues?a[5].briefingIssues.length:43)+'건 — 공동 참여는 입장 동일이 아니다</li>'
+  +'<li>위원회: '+(a[5].committees?a[5].committees.length:23)+'행(대한상의 13곳 포함) — <a class="pf-link" href="#org/'+encodeURIComponent('대한상공회의소')+'">대한상공회의소</a></li>'
+  +'<li>위계 간선 '+(a[1].edges?a[1].edges.length:647)+'행(간호협회 산하 32행 포함) — <a class="pf-link" href="#org/'+encodeURIComponent('대한간호협회')+'">대한간호협회</a></li>'
+  +'<li>후원·MOU 간선 '+(a[8].edges?a[8].edges.length:9)+'건 · 뒷배 분류 6축 '+(a[7].rows?a[7].rows.length:100)+'곳 중간 분류</li>'
+  +'<li>선언 서명자 '+(a[3].signatories?a[3].signatories.length:112)+'명 — 서명은 그 사안 입장만 · 시행령 표본 '+(a[4].decrees?a[4].decrees.length:20)+'건</li>'
+  +'<li>담당자 개인정보등급: P0·P1만 공개, P2 내부 전용, P3·P4 수집 금지</li></ul>')
   +card('빈칸·검증 현황',d.gap.map(function(r){return '<div class="mg-row"><span>'+esc(r[0])+'</span><i><b style="width:'+Math.round(r[1]/r[2]*100)+'%"></b></i><em>'+fmt(r[1])+'/'+fmt(r[2])+'</em></div>';}).join('')+'<p class="mg-note">출처 없는 값은 빈칸으로 둔다. 상위 100곳 확인 완료 66 · 부분 34.</p>')
   +card('공개하지 않은 것','<ul>'+d.notPublished.map(function(r){return '<li>'+esc(r)+'</li>';}).join('')+'</ul>')
   +'</div>';});},

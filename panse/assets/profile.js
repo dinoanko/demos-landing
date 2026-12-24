@@ -79,7 +79,7 @@
       orgNewsByOrg: {}, stanceByOrg: {}, stanceByIssue: {}, stmtOut: {}, stmtIn: {}, sponsorByOrg: {}, sponsorByCo: {},
       lawById: {}, lawByName: {}, billById: {}, billByNo: {}, billByProposer: {}, billByCommittee: {}, billByIssue: {},
       newsById: {}, newsByOrg: {}, newsByCo: {}, newsByIssue: {}, signByName: {}, witnessByLaw: {}, witnessByPerson: {},
-      hostCount: {}, parentById: {}, parentByName: {}, companyNews: {}, graphByLabel: {} };
+      hostCount: {}, parentById: {}, parentByName: {}, companyNews: {}, graphByLabel: {}, dirCommittees: {}, chanBlankByOrg: {}, briefingByOrg: {}, signByAffil: {} };
     (d.orgs && d.orgs.orgs || []).forEach(function (o) {
       if (o.oid) ix.orgByOid[String(o.oid)] = o;
       ix.orgByName[o.name] = o; ix.orgByNorm[normName(o.name)] = o;
@@ -159,6 +159,12 @@
         });
       });
     }
+    if (d.directions) {
+      (d.directions.committees || []).forEach(function (c) { (ix.dirCommittees[c['단체']] = ix.dirCommittees[c['단체']] || []).push(c); });
+      (d.directions.channelBlanks || []).forEach(function (c) { (ix.chanBlankByOrg[c.org] = ix.chanBlankByOrg[c.org] || []).push(c); });
+      (d.directions.briefingIssues || []).forEach(function (b) { (ix.briefingByOrg[b.org] = ix.briefingByOrg[b.org] || []).push(b); });
+    }
+    (d.signatories && d.signatories.signatories || []).forEach(function (sg) { if (sg.affiliation) (ix.signByAffil[sg.affiliation] = ix.signByAffil[sg.affiliation] || []).push(sg); });
     IDX = ix; return ix;
   }
   function findOrg(ix, key) {
@@ -190,9 +196,9 @@
   var FILES = { orgs: 'orgs', taxonomy: 'org-taxonomy', hierarchy: 'org-hierarchy', channels: 'channels', portfolio: 'portfolio',
     orgIssues: 'org-issues', people: 'people', orgNews: 'org-news', stances: 'stances', stmtEdges: 'statement-edges',
     sponsor: 'sponsor-edges', internal: 'internal', bills: 'bills', news: 'news', companies: 'companies',
-    signatories: 'declaration-signatories', witness: 'witness-pairs', seminars: 'seminars', graph: 'graph', decrees: 'decrees', meta: 'meta', stocks: 'stocks', lawAssets: 'lawmaker-assets' };
+    signatories: 'declaration-signatories', witness: 'witness-pairs', seminars: 'seminars', graph: 'graph', decrees: 'decrees', meta: 'meta', stocks: 'stocks', lawAssets: 'lawmaker-assets', directions: 'org-directions' };
   var NEED = {
-    org: ['orgs','taxonomy','hierarchy','channels','portfolio','orgIssues','people','orgNews','stances','stmtEdges','sponsor','internal','news','seminars','graph'],
+    org: ['orgs','taxonomy','hierarchy','channels','portfolio','orgIssues','people','orgNews','stances','stmtEdges','sponsor','internal','news','seminars','graph','directions','signatories','decrees'],
     lawmaker: ['internal','bills','witness','seminars','news','orgs','lawAssets'],
     company: ['portfolio','companies','news','sponsor','people','graph','stocks'],
     person: ['people','signatories','witness','internal','seminars','orgs'],
@@ -233,6 +239,35 @@
     var hostN = ix.hostCount[name] || ix.hostCount[name + ' 의원실'] || 0;
     var graph = (ix.graphByLabel[name] || []).slice().sort(function (a, b) { return b.w - a.w; });
     var jobs = (d.internal && d.internal.jobsOpen || []).filter(function (j) { return j[0] === name; });
+    var dirCom = ix.dirCommittees[name] || [];
+    var chanBlank = ix.chanBlankByOrg[name] || [];
+    var chanChecked = chans.length + chanBlank.length > 0;
+    var briefing = ix.briefingByOrg[name] || [];
+    var signAffil = ix.signByAffil[name] || [];
+    var decrees = (d.decrees && d.decrees.decrees) || [];
+    var hierReal = hierOut.filter(function (e) { return e.child_org; });
+    var hierBlank = hierOut.filter(function (e) { return !e.child_org; });
+    var CENSUS = '표본·상위 100곳은 중간 상태입니다. 원칙은 모든 협회·단체 홈페이지에 들어가 다 찾아오는 전수조사입니다(2026-12-25 확정).';
+    function emptyWhy(why, path) { return '<p class="pf-empty">빈칸 — ' + why + '</p><p class="pf-note">수집 경로: ' + path + ' ' + CENSUS + '</p>'; }
+    var chanTypes = (d.directions && d.directions.channelTypes) || ['보도자료','성명·입장','주간브리핑/정례브리핑','위원회 명단','산하단체·지부','회원 명단','임원진','행사·세미나','채용'];
+    var chanBody = chanChecked ? list(chanTypes.map(function (t) {
+        var c = chans.filter(function (x) { return x.channel_type === t; })[0];
+        if (c) return '<b>' + esc(t) + '</b> ' + ext(c.url) + ' <span class="pf-meta">' + [c.total_count ? '총 ' + c.total_count + '건' : '', c.period, c.attachment_format, c.note].filter(Boolean).map(esc).join(' · ') + '</span>' + src('', c.checked_date);
+        var b = chanBlank.filter(function (x) { return x.channel_type === t; })[0];
+        return '<b>' + esc(t) + '</b> <span class="pf-meta">빈칸 — ' + esc(b ? b.note : '점검 기록 없음') + '</span>' + src('', b && b.checked_date);
+      }), 9)
+      : emptyWhy('이 단체는 공홈 채널 점검 101곳에 아직 없습니다. 채널이 없다는 뜻이 아닙니다.', '공홈 보도자료·성명·주간브리핑·위원회·산하단체·회원·임원진·행사·채용 게시판 9종을 직접 확인해 URL과 건수, 첨부 형식을 기록합니다.');
+    var comBody = (dirCom.length || committees.length) ? list(dirCom.map(function (c) {
+        return link('committee', c['위원회'], c['위원회']) + ' <span class="pf-meta">' + [c['분야'], c['위원장'] ? '위원장 ' + c['위원장'] + (c['위원장_소속'] ? '(' + c['위원장_소속'] + ')' : '') : '위원장 미확인·공석', c['부위원장_공개'] ? '부위원장 ' + c['부위원장_공개'] : '', c['위원명단_공개'] ? '위원명단 ' + c['위원명단_공개'] : '', c['소관팀'] ? '소관 ' + c['소관팀'] : '', c['비고']].filter(Boolean).map(esc).join(' · ') + '</span>' + src(c['출처URL'], c['확인일']);
+      }).concat(committees.map(function (e) {
+        return link('committee', e.child_org, e.child_org) + ' <span class="pf-meta">' + esc(e.hierarchy_type || '') + ' · 위계 간선 기준</span>' + src(e.evidence_url, e.checked_date);
+      })))
+      : emptyWhy('위원회·협의회 명단을 아직 확인하지 못했습니다.', '공홈 위원회·협의회 페이지에서 위원장·부위원장·위원·자문위원·간사의 성명·소속·직위를 확인합니다. 위원회 입장은 소속 기업 입장이 아닙니다.');
+    var dirStrip = '<section class="pf-sec"><h3>협회 페이지에서 잡은 것</h3><p class="pf-note">직접 주신 협회 페이지별 방향이 이 프로파일 어디에 있는지 한눈에 봅니다. ' + CENSUS + '</p>' +
+      chips([['채널 지도', chans.length + '/' + chanTypes.length], ['성명·공동건의', stmt.length + briefing.length], ['위원회', dirCom.length + committees.length],
+        ['위계', hierReal.length + hierIn.length], ['후원·MOU', sponsor.length], ['뒷배 분류 6축', tax ? '있음' : '빈칸'],
+        ['세미나 주최', hostN], ['소속 서명자', signAffil.length], ['시행령 표본', decrees.length]].map(function (x) {
+        return chip('<b>' + esc(x[0]) + '</b> ' + esc(x[1])); })) + '</section>';
 
     var basic = o ? kv([
       ['대표자', o.rep ? personLink(o.rep) + (o.repTitle ? ' <span class="pf-meta">' + esc(o.repTitle) + '</span>' : '') : '미확인'],
@@ -265,23 +300,64 @@
       ['회원 경로', esc(tax.membership_path || '미확인')], ['대표 범위', esc(tax.representation_scope || '미확인')],
       ['설립 근거', esc(tax.legal_basis || '미확인')], ['돈 출처', tax.money_source ? esc(tax.money_source) : '미확인 — 결산 근거 없음'],
       ['근거 등급', esc(tax.evidence_grade || '') + (tax.note ? ' <span class="pf-meta">' + esc(tax.note) + '</span>' : '')]
-    ]) + '<p class="pf-note">상위 100곳 표본 분류' + src(tax.evidence_url, tax.checked_at) + '</p>' : '';
+    ]) + '<p class="pf-note">상위 100곳 중간 분류 — 전 단체 전수조사 대상입니다' + src(tax.evidence_url, tax.checked_at) + '</p>' : '';
 
     return head('org', name, [o && o.cluster, o && o.region, o && o.verif].filter(Boolean).map(esc).join(' · '),
-      [[fmt(port.length), '포트폴리오 기업 연결'], [fmt(ledger.length + stances.length), '쟁점·입장 근거'], [fmt(ppl.length), '사람'],
-       [fmt(hierOut.length + hierIn.length), '위계 간선'], [fmt(onews.length + news.length), '기사·행사'], [fmt(chans.length), '확인 채널']]) +
-      '<div class="pf-grid">' +
+      [[fmt(chans.length) + '/' + chanTypes.length, '확인 채널'], [fmt(stmt.length + briefing.length), '성명·브리핑 안건'], [fmt(dirCom.length + committees.length), '위원회'],
+       [fmt(hierReal.length + hierIn.length), '위계 간선'], [fmt(sponsor.length), '후원·MOU'], [fmt(port.length), '포트폴리오 기업 연결']]) +
+      '<div class="pf-grid">' + dirStrip +
+      section('채널 지도 — 공홈 게시판 9종', chans.length, chanBody,
+        '보도자료·성명·주간브리핑·위원회·산하단체·회원·임원진·행사·채용. 빈칸은 없다는 뜻이 아니라 확인 못 했다는 뜻이며 사유를 같이 적습니다.') +
+      section('성명·공동건의·주간브리핑 안건', stmt.length + briefing.length,
+        (briefing.length ? '<div class="pf-subsec"><b>주간브리핑 안건 ' + briefing.length + '건</b>' + list(briefing.map(function (b) {
+          return '<span class="pf-pill">' + esc(b.stance) + '</span> ' + esc(b.issue) + ' <span class="pf-meta">' + esc(b.date) + ' · ' + esc(b.title) +
+            (b.allied_orgs ? ' · 연대 ' + esc(b.allied_orgs) : '') + (b.mp_contact ? ' · ' + esc(b.mp_contact) : '') + '</span>' +
+            (b.evidence ? '<br><span class="pf-meta">근거: ' + esc(b.evidence) + '</span>' : '') + src(b.source_url, b.checked_date);
+        }), 12) + '</div>' : '') +
+        (stmt.length ? list(stmt.map(function (e) {
+          var other = e.from_org === name ? e.to_org : e.from_org;
+          return orgLink(ix, other) + ' <span class="pf-meta">' + esc(e.edge_type) + ' · ' + esc(e.issue_bill || '') + '</span>' + src(e.source, e.date);
+        })) : '') +
+        (!stmt.length && !briefing.length ? emptyWhy('성명·공동건의 간선이 아직 없습니다. 한경협 성명 게시판 표본 30건에서 뽑은 간선 46개가 현재 층입니다.', '공홈 성명·보도자료 게시판 전수를 열어 공동건의·공동성명·공동주최·연대참여 상대 단체를 간선으로 기록합니다. 공동 참여는 입장 동일이 아닙니다.') : ''),
+        '공동 참여는 입장 동일이 아닙니다. 브리핑 안건은 반대·수정요구·건의·우려·찬성을 나눠 적습니다.') +
+      section('위원회·협의회 — 움직이는 조직의 저류', dirCom.length + committees.length, comBody,
+        '대한상의 위원회처럼 위원장·위원 명단이 공개된 곳은 성명·소속·직위까지 적습니다. 위원회 입장은 소속 기업 입장이 아닙니다.') +
+      section('위계 — 산하·지부·분회·회원단체', hierReal.length + hierIn.length,
+        (hierReal.length ? list(hierReal.map(function (e) {
+          return orgLink(ix, e.child_org) + ' <span class="pf-meta">' + esc(e.hierarchy_type || '') + (e.region ? ' · ' + esc(e.region) : '') + (e.note ? ' · ' + esc(e.note) : '') + '</span>' + src(e.evidence_url, e.checked_date);
+        })) : '') +
+        (hierIn.length ? '<div class="pf-subsec"><b>상위 단체</b>' + list(hierIn.map(function (e) {
+          return orgLink(ix, e.parent_org) + ' <span class="pf-meta">' + esc(e.hierarchy_type || '') + '</span>' + src(e.evidence_url, e.checked_date);
+        })) + '</div>' : '') +
+        (hierBlank.length ? '<p class="pf-note">빈칸 사유: ' + hierBlank.map(function (e) { return esc(e.note || '산하·지부 명단 미확인'); }).join(' ') + '</p>' : '') +
+        (!hierReal.length && !hierIn.length ? emptyWhy('산하단체·지부·분회 위계를 아직 확인하지 못했습니다.', '공홈 산하단체·지부 페이지와 회칙에서 중앙회-지부-분회, 협회-산하단체, 출연기관을 나눠 기록합니다. 산하단체 입장은 모단체 입장이 아닙니다.') : ''),
+        '산하단체 입장을 모단체 입장으로 단정하지 않습니다. 개수 충돌은 병기합니다.') +
+      section('후원·협찬·기부·MOU', sponsor.length,
+        sponsor.length ? list(sponsor.map(function (e) {
+          return link('company', e.counterparty, e.counterparty) + ' <span class="pf-meta">' + esc(e.edge_type) + ' · ' + esc(e.event || '') +
+            (e.amount_krw ? ' · ' + fmt(e.amount_krw) + '원 공개' : ' · 금액 비공개') + (e.intermediary ? ' · 경유 ' + esc(e.intermediary) : '') + '</span>' + src(e.source_url, e.date);
+        })) : emptyWhy('후원 간선이 아직 없습니다. 현재 층은 대한간호협회 표본 9건뿐입니다.', '공홈 후원사·파트너 페이지, 행사 협찬, MOU·기부 보도자료, 기부금 공개, 제휴 페이지를 확인합니다. 금액은 공개된 것만, 현물 상당액과 현금은 합산하지 않습니다.'),
+        '후원 기업 입장을 단체 입장으로 단정하지 않습니다. 경유기관을 빼면 중복 계상이 됩니다.') +
+      section('뒷배 분류 6축', null,
+        taxBody || emptyWhy('뒷배 분류가 아직 없습니다. 상위 100곳만 중간 분류된 상태입니다.', '정관·회원 명단·결산 근거로 뒷배 유형, 회원 주체, 회원 경로, 돈 출처, 설립 근거, 대표 범위를 판정합니다. 돈 출처는 결산 근거 없으면 빈칸으로 둡니다.'),
+        '기업이 뒷배인지 직역이 뒷배인지 여섯 축으로 나눈 분류입니다.') +
+      section('국회 정책세미나 주최', hostN || null,
+        hostN ? '<p>국회 정책세미나 주최 간선 <b>' + fmt(hostN) + '건</b> (전수 23,483건 중 상위 주최 200 목록 기준). 참석·발제는 입장이 아닙니다.</p>'
+              : emptyWhy('상위 주최 200 목록에 이 단체가 없습니다. 주최가 없다는 뜻은 아닙니다.', '국회도서관 정책세미나 전수 23,483건에서 주최·발제·토론 간선을 단체별로 집계합니다.'),
+        '주최·참석·발제는 입장이 아닙니다.') +
+      section('소속 서명자 — 선언문 연서명', signAffil.length,
+        signAffil.length ? list(signAffil.map(function (sg) {
+          return personLink(sg.person_name) + ' <span class="pf-meta">' + esc(sg.issue) + ' · ' + esc(sg.stance) + ' · ' + esc(sg.signed_period) + '</span>' + src(sg.source_url, sg.checked_date);
+        })) : emptyWhy('이 단체 소속으로 확인된 서명자가 아직 없습니다. 현재 층은 선언문 1건 서명자 112명입니다.', '선언문 원문과 연서명 명단을 열어 소속을 확인합니다. 서명은 그 사안 입장만 기록하고 성향으로 일반화하지 않습니다.'),
+        '서명은 그 사안 입장만 기록합니다.') +
+      section('시행령·하위법령 추적', decrees.length,
+        '<p class="pf-note">법률은 방향, 시행령은 계산입니다. 이 단체와 직접 연결된 시행령 간선은 아직 없고, 아래는 부처별 표본 ' + decrees.length + '건입니다. 핵심 조항 미확인 ' +
+          decrees.filter(function (x) { return x.key_article_change === '미확인'; }).length + '건은 미확인으로 둡니다.</p>' +
+        list(decrees.map(function (x) {
+          return esc(x.decree) + ' <span class="pf-meta">' + esc(x.ministry) + ' · ' + esc(x.stage) + ' · ' + esc(x.promulgation_date || '') + ' · 핵심 조항 ' + esc(x.key_article_change || '미확인') + '</span>' + src(x.source_url, x.checked_date);
+        }), 8),
+        '수집 경로: 국가법령정보 신구법·조문별 변경이력, 국민참여입법센터, 부처 입법예고. 고시·별표도 같은 장부에 올립니다.') +
       section('기본 정보', null, basic) +
-      section('뒷배 분류', null, taxBody, '기업이 뒷배인지 직역이 뒷배인지 여섯 축으로 나눈 분류입니다.') +
-      section('위계 — 산하·지부·회원단체', hierOut.length, list(hierOut.map(function (e) {
-        return orgLink(ix, e.child_org) + ' <span class="pf-meta">' + esc(e.hierarchy_type || '') + (e.region ? ' · ' + esc(e.region) : '') + (e.note ? ' · ' + esc(e.note) : '') + '</span>' + src(e.evidence_url, e.checked_date);
-      })), '산하단체 입장을 모단체 입장으로 단정하지 않습니다.') +
-      section('위계 — 상위 단체', hierIn.length, list(hierIn.map(function (e) {
-        return orgLink(ix, e.parent_org) + ' <span class="pf-meta">' + esc(e.hierarchy_type || '') + '</span>' + src(e.evidence_url, e.checked_date);
-      }))) +
-      section('위원회·협의회', committees.length, list(committees.map(function (e) {
-        return link('committee', e.child_org, e.child_org) + ' <span class="pf-meta">' + esc(e.hierarchy_type || '') + '</span>' + src(e.evidence_url, e.checked_date);
-      })), '위원회가 사실상 움직이는 조직의 저류입니다.') +
       section('포트폴리오 기업', port.length, list(port.map(function (x) {
         var r = x.rel;
         return link('company', x.company, x.company) + ' <span class="pf-meta">' + esc(r[1] || '') + (r[2] ? ' · ' + esc(r[2]) : '') + (r[6] ? ' · ' + esc(r[6]) : '') + '</span>' + src(r[5], r[4]);
@@ -289,22 +365,9 @@
       section('쟁점·입장 원장', ledger.length, list(ledger.map(function (r) { return ledgerItem(ix, r); }), 20),
         '조항이 특정되지 않은 근거는 같은 쟁점 찬반으로 세지 않습니다.') +
       section('입장 후보 (파이프라인)', stances.length, list(stances.map(function (s) { return stanceItem(ix, s); }), 20)) +
-      section('성명·공동 참여 간선', stmt.length, list(stmt.map(function (e) {
-        var other = e.from_org === name ? e.to_org : e.from_org;
-        return orgLink(ix, other) + ' <span class="pf-meta">' + esc(e.edge_type) + ' · ' + esc(e.issue_bill || '') + '</span>' + src(e.source, e.date);
-      })), '공동 참여는 입장 동일이 아닙니다.') +
-      section('후원·협찬·MOU 간선', sponsor.length, list(sponsor.map(function (e) {
-        return link('company', e.counterparty, e.counterparty) + ' <span class="pf-meta">' + esc(e.edge_type) + ' · ' + esc(e.event || '') +
-          (e.amount_krw ? ' · ' + fmt(e.amount_krw) + '원 공개' : ' · 금액 비공개') + (e.intermediary ? ' · 경유 ' + esc(e.intermediary) : '') + '</span>' + src(e.source_url, e.date);
-      })), '후원 기업 입장을 단체 입장으로 단정하지 않습니다.') +
-      section('사람', ppl.length, list(ppl.map(function (p) {
+      section('사람 — 담당자 개인정보등급 적용', ppl.length, list(ppl.map(function (p) {
         return personLink(p[1]) + ' <span class="pf-meta">' + esc(p[2] || '') + ' · ' + esc(p[3] || '') + (p[4] ? ' · 전 ' + esc(p[4]) : '') + (p[5] ? ' ' + esc(p[5]) : '') + (p[10] ? ' · ' + esc(p[10]) : '') + '</span>' + src(p[7], p[8]);
-      }), 20), '개인 연락처는 담지 않습니다.') +
-      section('세미나 주최', hostN || null, hostN ? '<p>국회 정책세미나 주최 간선 <b>' + fmt(hostN) + '건</b> (상위 주최 목록 기준). 참석은 입장이 아닙니다.</p>' : '') +
-      section('채널 인벤토리', chans.length, list(chans.map(function (c) {
-        return '<b>' + esc(c.channel_type) + '</b> ' + ext(c.url) + ' <span class="pf-meta">' +
-          [c.total_count ? '총 ' + c.total_count + '건' : '', c.period, c.attachment_format, c.note].filter(Boolean).map(esc).join(' · ') + '</span>' + src('', c.checked_date);
-      })), '공홈 보도자료·성명·브리핑·위원회·산하단체 게시판 확인 결과입니다.') +
+      }), 20), 'P0 공개 직무(이름·소속·직위)와 P1 업무 창구만 공개합니다. P2 개인 업무 연락처는 내부 전용, P3 개인 연락처와 P4 민감·추론은 수집 금지라 화면에 없습니다.') +
       section('기사·행사 (단체 DB)', onews.length, list(onews.map(function (r) {
         return '<span class="pf-pill">' + esc(r[1]) + '</span> ' + esc(r[2]) + ' <span class="pf-meta">' + esc(r[3] || '') + (r[6] ? ' · ' + esc(r[6]) : '') + (r[7] ? ' · ' + esc(r[7]) : '') + '</span>' + src(r[5], r[4]);
       }), 20)) +
@@ -321,7 +384,6 @@
       }))) +
       '</div>';
   }
-
   function renderLawmaker(ctx, key) {
     var d = ctx.d, ix = ctx.ix;
     var m = ix.lawById[String(key)] || ix.lawByName[key] || null;
