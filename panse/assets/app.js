@@ -13,7 +13,7 @@
   var LEDGER_ORDER = ['for', 'conditional_for', 'concern', 'against', 'neutral', 'propose', 'monitor'];
   var LEDGER_COLOR = { for: '#0E7A5F', conditional_for: '#1D5DC4', concern: '#A86B0E', against: '#BE2E1E', neutral: '#766F62', propose: '#3D5A80', monitor: '#9A9484' };
   var STANCE_MAP = { '찬성': 'for', '반대': 'against', '수정요구': 'concern', '건의': 'propose', '모니터링': 'monitor', '동향': 'monitor' };
-  var TAB_DATA = { radar: [], orgs: ['orgs'], bills: ['bills', 'stances'], shifts: ['stances', 'org-issues'], companies: ['companies', 'portfolio'], graph: ['graph'], insights: ['insights'], assembly: [], people: [], research: [], workspace: [], profile: [] };
+  var TAB_DATA = { radar: [], orgs: ['orgs'], bills: ['bills', 'stances'], shifts: ['stances', 'org-issues'], companies: ['companies', 'portfolio'], graph: [], insights: ['insights'], assembly: [], people: [], research: [], workspace: [], profile: [] };
   var KIND_KO = { members: '회원사', press: '보도자료', greeting: '인사', bylaws: '정관' };
   var STATUS_KO = {
     ok: ['스냅샷 OK', 'ok'], ok_minimal: ['최소 스냅샷', 'partial'], timeout: ['타임아웃', 'fail'],
@@ -225,11 +225,7 @@
       if (v === 'insights' && !INITED.insights) { INITED.insights = true; initInsights(); }
       if (window.PANSE_MERGE && ['assembly','people','research','workspace'].indexOf(v) >= 0 && !INITED[v]) { INITED[v] = true; window.PANSE_MERGE[v](document.getElementById('merge-' + v)); }
       if (v === 'bgov' && window.PANSE_BGOV && !INITED.bgov) { INITED.bgov = true; window.PANSE_BGOV.render(document.getElementById('merge-bgov')); }
-      if (v === 'graph') {
-        if (!INITED.graphDom) { INITED.graphDom = true; initGraphDOM(); }
-        initGraph();
-        requestAnimationFrame(function () { resizeGraph(); drawGraph(); });
-      }
+      if (v === 'graph' && window.PANSE_GRAPH) window.PANSE_GRAPH.render();
     }).catch(function (err) { console.error('[panse] view load failed', v, err); });
     if (!initial) {
       var heroEl = $('.hero');

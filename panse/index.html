@@ -267,41 +267,20 @@
     <div class="view-head">
       <div>
         <h2>관계망 그래프</h2>
-        <p>단체 × 기업 × 쟁점 × 의안을 공개 데이터의 실제 연결로 그렸습니다. 노드를 끌어 옮기고, 스크롤로 확대하고, 노드를 누르면 오른쪽에 연결 상세가 열립니다.</p>
+        <p>단체·기업·의원·사람·쟁점·조항·의안·사건·성명·위원회·후원자 11개 차원을 멤버십·포트폴리오·공동 성명·위계·위원회·발의·증인 질의·세미나·후원·입장 간선으로 이었습니다. 전체를 한 번에 그리지 않고 부분 그래프와 중심 노드 확장으로 탐색합니다. 더블클릭하면 그 노드가 중심이 됩니다.</p>
       </div>
       <div class="view-head-stats" id="graph-head-stats"></div>
     </div>
     <div class="graph-wrap">
-      <div class="graph-toolbar">
-        <label class="layer"><input type="checkbox" id="gl-org" checked> <span class="lg-dot" style="background:#C63D22"></span>단체</label>
-        <label class="layer"><input type="checkbox" id="gl-company" checked> <span class="lg-dot" style="background:#1E4E8C"></span>기업</label>
-        <label class="layer"><input type="checkbox" id="gl-bill"> <span class="lg-dot" style="background:#6F7C4F"></span>의안</label>
-        <span class="graph-search-wrap">
-          <input id="graph-search" list="graph-datalist" type="search" placeholder="노드 이름으로 찾기" autocomplete="off" aria-label="그래프 노드 검색">
-          <datalist id="graph-datalist"></datalist>
-        </span>
-        <span class="graph-zoom">
-          <button type="button" id="graph-zoom-in" aria-label="확대">＋</button>
-          <button type="button" id="graph-zoom-out" aria-label="축소">－</button>
-          <button type="button" id="graph-reset">리셋</button>
-        </span>
-        <span class="legend">
-          <span><i style="background:#111315"></i>쟁점</span>
-          <span><i style="background:#C63D22"></i>단체</span>
-          <span><i style="background:#1E4E8C"></i>기업</span>
-          <span><i style="background:#6F7C4F"></i>의안</span>
-          <span><i class="lg-line org-issue"></i>단체–쟁점</span>
-          <span><i class="lg-line company-issue"></i>기업–쟁점</span>
-          <span><i class="lg-line org-company"></i>단체–기업 동시언급</span>
-        </span>
-      </div>
+      <div class="graph-toolbar" id="graph-toolbar2"></div>
+      <div id="graph-coverage" class="g2-coverage"></div>
       <div class="graph-body">
         <div class="graph-canvas-wrap" id="graph-canvas-wrap">
-          <canvas id="graph-canvas" aria-label="단체·기업·쟁점·의안 관계망"></canvas>
-          <div class="graph-hint">노드 드래그 · 스크롤 확대 · 노드 클릭 → 상세</div>
+          <canvas id="graph-canvas" aria-label="단체·기업·의원·사람·쟁점·조항·의안·사건·성명·위원회·후원자 관계망"></canvas>
+          <div class="graph-hint">노드 드래그 · 스크롤 확대 · 클릭 → 상세 · 더블클릭 → 중심 확장</div>
         </div>
         <aside class="graph-detail" id="graph-detail" aria-live="polite">
-          <div class="gd-empty">노드를 클릭하면 여기에 정보와 연결이 표시됩니다.<br><br>굵은 원일수록 연결이 많은 쟁점, 오렌지는 단체, 파랑은 기업, 올리브는 의안입니다.</div>
+          <div class="gd-empty">관계망 데이터를 불러오는 중입니다.</div>
         </aside>
       </div>
     </div>
@@ -362,6 +341,7 @@
 <script src="assets/merge.js"></script>
 <script src="assets/profile.js"></script>
 <script src="assets/bgov.js"></script>
+<script src="assets/graph2.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>
