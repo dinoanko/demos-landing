@@ -678,3 +678,5 @@ details.audit-detail[open] summary::before { content:"－ "; }
   .ins-kpi b { font-size: 20px; }
   .ins-sec h3 { font-size: 16px; }
 }
+
+.mg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}.mg-card{border:1px solid #ddd;border-radius:12px;padding:16px}.mg-big{font-size:1.4rem;font-weight:700}.mg-row{display:grid;grid-template-columns:1fr 120px 90px;gap:8px;align-items:center;margin:4px 0;font-size:.9rem}.mg-row i{display:block;height:8px;background:#eee;border-radius:4px;overflow:hidden}.mg-row i b{display:block;height:100%;background:#0E7A5F}.mg-row em{font-style:normal;text-align:right}.mg-table{width:100%;border-collapse:collapse;font-size:.9rem}.mg-table th,.mg-table td{border-bottom:1px solid #eee;padding:6px;text-align:left}.mg-note{opacity:.75;font-size:.9rem}.mg-chip{border:1px solid #ccc;border-radius:999px;padding:1px 8px;font-size:.8rem}.mg-controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.mg-controls input{flex:1;min-width:200px;padding:10px;border:1px solid #ccc;border-radius:8px}

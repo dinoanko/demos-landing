@@ -7,7 +7,7 @@
   <meta name="description" content="내 회사가 회비를 내는 협회가 어느 조항에 반대 성명을 냈고, 그 조항을 누가 대표발의했는지 — 단체·기업·의안·입장이 한 화면에 이어진다. 101개 공개 소스에서 자동 수집한 판세 공개 데이터 스냅샷.">
   <meta name="theme-color" content="#0C0E11">
   <meta property="og:title" content="판세 PANSE — 한국규제데이터 공개 스냅샷">
-  <meta property="og:description" content="단체·기업·의안·입장이 한 화면에 이어진다. 규제 뉴스 3,365건 · 단체 DB 1,370곳 · 기업 포트폴리오 4,377곳 · 의안 3,487 · 입장 원장 4,365행.">
+  <meta property="og:description" content="단체·기업·의안·입장이 한 화면에 이어진다. 규제 뉴스 3,365건 · 단체 DB 9,809곳 · 기업 포트폴리오 4,377곳 · 의안 3,487 · 입장 원장 4,365행.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
@@ -42,12 +42,16 @@
 <nav class="viewtabs" id="viewtabs" role="tablist" aria-label="판세 보기">
   <div class="viewtabs-inner">
     <button class="vt active" role="tab" id="tab-radar" aria-controls="view-radar" aria-selected="true" data-view="radar"><span class="vt-no">01</span>오늘의 쟁점 레이더</button>
-    <button class="vt" role="tab" id="tab-orgs" aria-controls="view-orgs" aria-selected="false" data-view="orgs"><span class="vt-no">02</span>단체 DB 1,370곳</button>
+    <button class="vt" role="tab" id="tab-orgs" aria-controls="view-orgs" aria-selected="false" data-view="orgs"><span class="vt-no">02</span>단체 DB 9,809곳</button>
     <button class="vt" role="tab" id="tab-bills" aria-controls="view-bills" aria-selected="false" data-view="bills"><span class="vt-no">03</span>의안 &amp; 입장</button>
     <button class="vt" role="tab" id="tab-shifts" aria-controls="view-shifts" aria-selected="false" data-view="shifts"><span class="vt-no">04</span>입장 원장 &amp; 반전 검수</button>
     <button class="vt" role="tab" id="tab-companies" aria-controls="view-companies" aria-selected="false" data-view="companies"><span class="vt-no">05</span>기업 포트폴리오</button>
     <button class="vt" role="tab" id="tab-graph" aria-controls="view-graph" aria-selected="false" data-view="graph"><span class="vt-no">06</span>관계망 그래프</button>
     <button class="vt" role="tab" id="tab-insights" aria-controls="view-insights" aria-selected="false" data-view="insights"><span class="vt-no">07</span>횡단 분석</button>
+    <button class="vt" role="tab" id="tab-assembly" aria-controls="view-assembly" aria-selected="false" data-view="assembly"><span class="vt-no">08</span>국회·조항·추계</button>
+    <button class="vt" role="tab" id="tab-people" aria-controls="view-people" aria-selected="false" data-view="people"><span class="vt-no">09</span>사람·의원·채용</button>
+    <button class="vt" role="tab" id="tab-research" aria-controls="view-research" aria-selected="false" data-view="research"><span class="vt-no">10</span>조사 층·네트워크</button>
+    <button class="vt" role="tab" id="tab-workspace" aria-controls="view-workspace" aria-selected="false" data-view="workspace"><span class="vt-no">11</span>내 작업실</button>
   </div>
 </nav>
 
@@ -101,7 +105,7 @@
   <section class="view" id="view-orgs" role="tabpanel" aria-labelledby="tab-orgs">
     <div class="view-head">
       <div>
-        <h2>단체 DB 1,370곳</h2>
+        <h2>단체 DB 9,809곳</h2>
         <p>상위 100곳 실체 검증(대표자·회원수·주소·홈페이지·검증 출처)과 심층 1,270곳 프로파일(검증 상태·고유 기업 수·쟁점 수·사람·기사·행사)을 합친 단체 DB. 행을 펼치면 <b>쟁점·입장 원장, 포트폴리오 기업, 사람, 기사·행사</b>가 이어집니다.</p>
       </div>
       <div class="view-head-stats" id="orgs-head-stats"></div>
@@ -109,7 +113,7 @@
     <div class="controls">
       <div class="search-wrap"><input id="org-q" type="search" placeholder="단체명 · 별칭 · 분야 · 지역 · 대표자 · 도메인 검색" autocomplete="off" aria-label="단체 검색"></div>
       <select id="org-scope" aria-label="범위">
-        <option value="all">전체 1,370곳</option>
+        <option value="all">전체 9,809곳</option>
         <option value="top100">상위 100곳 (검증)</option>
         <option value="deep">심층 1,270곳</option>
       </select>
@@ -313,6 +317,11 @@
     </div>
     <div id="insights-body"></div>
   </section>
+
+  <section class="view" id="view-assembly" role="tabpanel" aria-labelledby="tab-assembly"><div class="view-head"><div><h2>국회·조항·추계</h2><p>의안 전수 집계, 조항 쟁점 묶음, 비용추계(추정), 주간 리포트.</p></div></div><div id="merge-assembly"></div></section>
+  <section class="view" id="view-people" role="tabpanel" aria-labelledby="tab-people"><div class="view-head"><div><h2>사람·의원·채용</h2><p>현직 의원 301명, 인물 이동, 실명 차등 공개, 진행 중 채용. 개인 연락처는 담지 않습니다.</p></div></div><div id="merge-people"></div></section>
+  <section class="view" id="view-research" role="tabpanel" aria-labelledby="tab-research"><div class="view-head"><div><h2>조사 층·네트워크</h2><p>정책세미나 전수, 증인 쌍, 위계, 성명 간선, 서명자, 시행령, 빈칸·검증 현황.</p></div></div><div id="merge-research"></div></section>
+  <section class="view" id="view-workspace" role="tabpanel" aria-labelledby="tab-workspace"><div class="view-head"><div><h2>내 작업실</h2><p>관심 단체와 메모를 이 브라우저에 저장하고 JSON으로 내보냅니다.</p></div></div><div id="merge-workspace"></div></section>
 </main>
 
 <footer class="footer">
@@ -347,6 +356,7 @@
   </div>
 </footer>
 
+<script src="assets/merge.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>
