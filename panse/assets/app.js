@@ -215,7 +215,7 @@
       else urgCount.Low++;
       if (a.u !== 'Low') urgCount.HM++;
       a._ts = Date.parse(a.ts) || 0;
-      a._s = (a.t + ' ' + a.o + ' ' + (a.iss || []).join(' ') + ' ' + (a.ent || []).join(' ') + ' ' + (a.co || []).join(' ')).toLowerCase();
+      a._s = (a.t + ' ' + a.o + ' ' + (a.iss || []).join(' ') + ' ' + (a.ent || []).join(' ') + ' ' + (a.co || []).join(' ') + ' ' + (a.te || []).map(function (t) { return t[0]; }).join(' ')).toLowerCase();
     });
 
     // urgency segmented control
@@ -295,14 +295,20 @@
     renderNews();
   }
 
+  var TE_LABEL = { central_ministry: '부처', local_gov: '지자체', academic_society: '학회', law_firm: '로펌', forum_series: '포럼', venue: '장소', company_all: '기업' };
+
   function newsCard(a) {
     var chips = [];
     (a.iss || []).forEach(function (i) { chips.push('<span class="chip issue">' + esc(i) + '</span>'); });
     (a.ent || []).forEach(function (e) { chips.push('<button type="button" class="chip org" data-org="' + esc(e) + '" title="단체 아카이브에서 보기">' + esc(e) + '</button>'); });
     (a.co || []).forEach(function (c) { chips.push('<button type="button" class="chip co" data-comp="' + esc(c) + '" title="기업 네트워크에서 보기">' + esc(c) + '</button>'); });
+    (a.te || []).forEach(function (t) { chips.push('<span class="chip typed t-' + esc(t[1]) + '" title="확장 엔티티 · ' + esc(TE_LABEL[t[1]] || t[1]) + '">' + esc(t[0]) + '</span>'); });
     var u = String(a.u || 'Low').toLowerCase();
+    var extra = '';
+    if (a.scope === 'network_only') extra += '<span class="badge net" title="비규제 PR·MOU·서비스 채택 — 네트워크 엣지만 보존, 규제 우선순위 Low">NETWORK</span>';
+    if (a.rc) extra += '<span class="badge clus" title="유사 기사 이벤트 클러스터">' + (a.lead ? '묶음 ' : '+') + esc(a.rc) + '</span>';
     return '<article class="news-card">' +
-      '<div class="nc-top"><span class="badge ' + u + '">' + esc(String(a.u).toUpperCase()) + '</span>' +
+      '<div class="nc-top"><span class="badge ' + u + '">' + esc(String(a.u).toUpperCase()) + '</span>' + extra +
       '<span class="nc-evt">' + esc(a.e) + '</span><span class="nc-dot"></span>' +
       '<span>' + esc(fmtTs(a.ts)) + '</span><span class="nc-dot"></span><span class="nc-outlet">' + esc(a.o) + '</span>' +
       '<span class="nc-score">S' + esc(a.sc) + '</span></div>' +
