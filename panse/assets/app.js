@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  var VIEWS = ['radar', 'orgs', 'bills', 'shifts', 'companies', 'graph', 'insights', 'assembly', 'people', 'research', 'workspace'];
+  var VIEWS = ['radar', 'orgs', 'bills', 'shifts', 'companies', 'graph', 'insights', 'assembly', 'people', 'research', 'workspace', 'profile'];
   var LABEL_KO = { for: '찬성', conditional_for: '조건부 찬성', concern: '우려', against: '반대', neutral: '중립' };
   var LABEL_ORDER = ['for', 'conditional_for', 'concern', 'against', 'neutral'];
   var LABEL_COLOR = { for: '#0E7A5F', conditional_for: '#1D5DC4', concern: '#A86B0E', against: '#BE2E1E', neutral: '#766F62' };
@@ -13,7 +13,7 @@
   var LEDGER_ORDER = ['for', 'conditional_for', 'concern', 'against', 'neutral', 'propose', 'monitor'];
   var LEDGER_COLOR = { for: '#0E7A5F', conditional_for: '#1D5DC4', concern: '#A86B0E', against: '#BE2E1E', neutral: '#766F62', propose: '#3D5A80', monitor: '#9A9484' };
   var STANCE_MAP = { '찬성': 'for', '반대': 'against', '수정요구': 'concern', '건의': 'propose', '모니터링': 'monitor', '동향': 'monitor' };
-  var TAB_DATA = { radar: [], orgs: ['orgs'], bills: ['bills', 'stances'], shifts: ['stances', 'org-issues'], companies: ['companies', 'portfolio'], graph: ['graph'], insights: ['insights'], assembly: [], people: [], research: [], workspace: [] };
+  var TAB_DATA = { radar: [], orgs: ['orgs'], bills: ['bills', 'stances'], shifts: ['stances', 'org-issues'], companies: ['companies', 'portfolio'], graph: ['graph'], insights: ['insights'], assembly: [], people: [], research: [], workspace: [], profile: [] };
   var KIND_KO = { members: '회원사', press: '보도자료', greeting: '인사', bylaws: '정관' };
   var STATUS_KO = {
     ok: ['스냅샷 OK', 'ok'], ok_minimal: ['최소 스냅샷', 'partial'], timeout: ['타임아웃', 'fail'],
@@ -185,8 +185,9 @@
 
   /* --------------------------------------------------------------- view switching */
   function viewFromHash() {
+    if (window.PANSE_PROFILE && window.PANSE_PROFILE.parseHash()) return 'profile';
     var h = (location.hash || '').replace(/^#/, '');
-    return VIEWS.indexOf(h) >= 0 ? h : 'radar';
+    return VIEWS.indexOf(h) >= 0 && h !== 'profile' ? h : 'radar';
   }
 
   function initTabs() {
@@ -213,6 +214,7 @@
       var sec = document.getElementById('view-' + name);
       if (sec) sec.classList.toggle('active', name === v);
     });
+    if (v === 'profile' && window.PANSE_PROFILE) window.PANSE_PROFILE.render();
     var need = TAB_DATA[v] || [];
     ensure(need).then(function () {
       if (state.view !== v) return;
@@ -611,7 +613,7 @@
     return '<article class="org-row">' +
       '<div class="org-rank">' + pad2(o.rank) + '</div>' +
       '<div class="org-main">' +
-      '<div class="org-head"><h3>' + esc(o.name) + (o.aka ? ' <span class="org-aka">(' + esc(o.aka) + ')</span>' : '') + '</h3>' +
+      '<div class="org-head"><h3><a class="pf-link" href="#org/' + encodeURIComponent(o.oid || o.name) + '">' + esc(o.name) + '</a>' + (o.aka ? ' <span class="org-aka">(' + esc(o.aka) + ')</span>' : '') + '</h3>' +
       (o.cluster ? '<span class="tag cluster">' + esc(o.cluster) + '</span>' : '') +
       orgVerifBadge(o) +
       (st && o.top100 ? '<span class="status ' + st[1] + '">' + st[0] + '</span>' : '') +
@@ -808,10 +810,10 @@
     }
     return '<article class="bill-item">' +
       '<div class="bill-top"><span class="stage-pill ' + cls + '">' + esc(b.stage || '단계 미상') + '</span>' + chips + '</div>' +
-      '<h4><a href="' + esc(safeUrl(b.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(b.title) + '</a></h4>' +
+      '<h4><a class="pf-link" href="#bill/' + encodeURIComponent(b.id) + '">' + esc(b.title) + '</a> <a href="' + esc(safeUrl(b.url)) + '" target="_blank" rel="noopener noreferrer" title="원문">↗</a></h4>' +
       '<div class="bill-meta">' +
       (b.date ? '<span class="m"><span class="mono">' + esc(fmtDay(b.date)) + '</span></span>' : '') +
-      (b.proposer ? '<span class="m">' + (b.src === 'legislative_notice' ? '소관 ' : '발의 ') + esc(b.proposer) + '</span>' : '') +
+      (b.proposer ? '<span class="m">' + (b.src === 'legislative_notice' ? '소관 ' : '발의 ') + '<a class="pf-link" href="#lawmaker/' + encodeURIComponent(b.proposer) + '">' + esc(b.proposer) + '</a></span>' : '') +
       (b.committee ? '<span class="m">' + esc(b.committee) + '</span>' : '') +
       (b.no ? '<span class="m mono">' + esc(b.no) + '</span>' : '') +
       '<span class="m mono">' + esc(SRC_KO[b.src] || b.src) + '</span>' +
@@ -1203,7 +1205,7 @@
     }
     if (!detail) detail = '<div class="cp-note">연결된 단체·기사·회비 정보가 아직 없습니다.</div>';
     return '<article class="comp-card">' +
-      '<div class="comp-head"><span class="comp-name">' + esc(c.n) + '</span>' +
+      '<div class="comp-head"><span class="comp-name"><a class="pf-link" href="#company/' + encodeURIComponent(c.n) + '">' + esc(c.n) + '</a></span>' +
       (n ? '<span class="tier">뉴스 ' + n.n + '건' + (n.high ? ' · HIGH ' + n.high : '') + '</span>' : '') + '</div>' +
       '<div class="comp-stats"><span class="comp-count">' + c.orgN + '<small>단체 연결</small></span>' +
       (n ? '<span class="comp-high">' + n.n + '건 매칭</span>' : '') + '</div>' +

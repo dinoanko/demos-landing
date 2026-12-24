@@ -1,0 +1,246 @@
+{
+  "generatedAt": "2026-12-25T03:38:00+09:00",
+  "source": "국회 공직자윤리위원회 「2026년 국회의원 정기재산변동사항 신고내역」(2025-12-31 기준, 2026-03-26 공개, 공개대상 287명) — 원본은 국회공보/PETI, 본 표본 수치는 아래 보도·전수표에서 전재·대조",
+  "sourceUrl": "https://www.landnliberty.kr/assembly-tracker/assets.html",
+  "note": [
+    "단위: total·value는 원(KRW) 정수. 신고서 원본은 천원 단위라 보도 전재 과정에서 1만원 단위 차이가 생김(예: 박정 374억5,668만 vs 5,669만, 윤상현 218억93만 vs 94만) — 충돌 시 병기하고 한쪽을 채택했음을 각 note에 표기. 전수 수집 시 국회공보 PDF 원본 천원 단위로 재대조 필수.",
+    "declaredAt은 신고 기준일(2025-12-31)이며 공개일은 2026-03-26. 연 1회 스냅샷으로 이후 매매·가격변동 미반영. 거래내역 피드·수익률 백테스트 근거로 쓰면 안 됨.",
+    "stocks=null은 '미수집'이지 보유 없음이 아님. digitalAssets=null도 마찬가지(2026 공개에서 가상자산 보유 의원은 38명, 합계 약 5억1,500만원으로 보도됨). donations는 전원 미수집(null).",
+    "동명이인 주의: 원본 공개목록은 이름·직위 중심이라 정당·지역구·의원 고유ID를 별도 결합해야 함. 본 표본은 보도에서 정당까지 확인된 인물만 수록.",
+    "고지거부한 직계존비속 재산은 원문에 없어 총액에서 빠짐. 국무위원 겸직 의원 등은 국회 공개 287명에서 제외되고 정부공직자윤리위원회 관할로 따로 공개됨(전수표 기준 합산 294명 표기 사례 있음 — 모집단 정의 먼저 고정할 것)."
+  ],
+  "accessAssessment": {
+    "peti": "공직윤리시스템(peti.go.kr) 재산공개 통합검색: 공개일자·공직자윤리위원회·기관명·성명으로 검색, 개인별 공개목록 PDF 열람. 공식 API·일괄 CSV 다운로드는 확인되지 않음(2026-12-25 실측 범위).",
+    "gukhoeGongbo": "국회공보 정기재산변동 공개목록 PDF(2026년분 전 988쪽으로 전수표 사이트가 표기). 의원별 표: 소유자(본인/배우자/직계존비속)·재산종류·소재지/종목명·면적/수량·종전가액·현재가액·증감사유. 텍스트 추출 가능한 PDF이나 표 구조가 의원마다 달라 파싱 검수 필요.",
+    "fields": {
+      "total": "신고재산 총액(채무 차감 후)",
+      "stocks": "증권 항목: 종목명·보유량(주)·가액. 단 한 행에 여러 종목이 합쳐 신고되는 경우가 있어 종목별 가액 분리가 항상 가능하지 않음. 국채·회사채·펀드도 '증권'에 섞여 보도되므로 주식만 분리할 것",
+      "digitalAssets": "가상자산 항목(2023-12 시행령 개정으로 종류·수량 명시): 거래소명·가상자산명·심볼·가격·수량·가액·형성과정. 금액 관계없이 전량 신고",
+      "donations": "재산공개에 없음. 정치자금 예금계좌 잔액만 예금 항목에 포함될 수 있음. 후원금 수입은 정치자금법 회계보고서 별도(1회 30만원 초과 또는 연 120만원 초과 기부자만 인적사항 보고, 열람기간 3개월, 공개자료 인터넷 게시·정치적 이용 금지 조항 주의)",
+      "blindTrust": "증권 항목에 '백지신탁'으로 표기되거나 변동사유에 기재. 심사청구·직무관련성 결정 자체는 재산공개 표에 없음"
+    },
+    "tradeHistory": "공직자윤리법 제6조의2(2024-07-19 시행)로 재산공개대상자의 주식·가상자산 거래내역 신고의무는 있으나 공개 대상이 아님. 신고≠공개. 따라서 거래 피드는 만들 수 없음.",
+    "thirdParty": "뉴스타파 공직자 재산정보(jaesan.newstapa.org): 1993~2026 누적 약 8만7천명, 데이터 메뉴에서 PDF 변환 엑셀 다운로드, 동일인 연결 검증 수행. 정보공개센터 정제본을 쓴 사례(직시)도 있음. 라이선스·출처표기 조건 확인 후 사용.",
+    "cycle": "매년 12-31 기준 → 다음해 2월 말 신고 → 3월 말 공개. 신규·퇴직·겸직 등은 수시공개 별도 공고."
+  },
+  "blindTrustRule": "주식백지신탁 심사대상 판정(공직자윤리법 제14조의4·14조의5): 재산공개대상자(국회의원 포함) 본인+이해관계자(배우자·직계존비속, 고지거부자 등 제외) 보유 주식 총가액이 3,000만원을 초과하면 대상. 의무발생일(공개대상자가 된 날/상임위 변경일/3,000만원 초과하게 된 날 등)부터 1개월 이내 매각·백지신탁·직무관련성 심사청구 중 하나를 이행. 심사 결과 '관련성 없음'이면 보유 가능, '관련성 있음'이면 매각 또는 백지신탁. 예외: 심사위원회가 직무관련성 없음으로 고시한 주식, 외국기업 주식, 우리사주 의무예탁기간, 스톡옵션, 랩어카운트(종목당 3,000만원 초과 시에만 대상) 등. 주의: 스냅샷에서 3,000만원 초과 = '심사대상 추정'일 뿐 위반·신탁 여부가 아님. 실제 이행 여부는 백지신탁 신고 공개(관보·공보)와 심사 결정으로 따로 확인해야 함.",
+  "lawmakers": {
+    "안철수": {
+      "declaredAt": "2025-12-31",
+      "publishedAt": "2026-03-26",
+      "total": 125717360000,
+      "totalUnit": "KRW(원), 본인·배우자·직계존비속 신고 합산, 신고가액(시가 아님)",
+      "stocks": [
+        {
+          "name": "안랩",
+          "shares": 1860000,
+          "value": 111786000000,
+          "owner": "본인"
+        }
+      ],
+      "digitalAssets": null,
+      "donations": null,
+      "donationsNote": "재산공개 항목 아님. 후원금은 정치자금법상 후원회 회계보고서(관할 선관위 열람·사본, 공고 후 3개월)로 별도 확인해야 하며 본 표본 미수집",
+      "blindTrust": null,
+      "blindTrustReviewTargetBySnapshot": true,
+      "sourceUrl": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20260325_0003564088",
+      "note": "증권 총액은 1,143억3,093만원으로 보도됐으나 배우자 명의 국채 20억4,493만원·금융채 5억원 포함이라 주식으로 넣지 않음. 국민의힘."
+    },
+    "박덕흠": {
+      "declaredAt": "2025-12-31",
+      "publishedAt": "2026-03-26",
+      "total": 54794520000,
+      "totalUnit": "KRW(원), 본인·배우자·직계존비속 신고 합산, 신고가액(시가 아님)",
+      "stocks": null,
+      "digitalAssets": null,
+      "donations": null,
+      "donationsNote": "재산공개 항목 아님. 후원금은 정치자금법상 후원회 회계보고서(관할 선관위 열람·사본, 공고 후 3개월)로 별도 확인해야 하며 본 표본 미수집",
+      "blindTrust": null,
+      "blindTrustReviewTargetBySnapshot": null,
+      "sourceUrl": "https://www.chosun.com/economy/economy_general/2026/03/26/MM3TINZYG5RTEZJXGNSWIZRXGE/?outputType=amp",
+      "note": "총액만 확인, 종목별 내역 미수집. 국민의힘."
+    },
+    "박정": {
+      "declaredAt": "2025-12-31",
+      "publishedAt": "2026-03-26",
+      "total": 37456680000,
+      "totalUnit": "KRW(원), 본인·배우자·직계존비속 신고 합산, 신고가액(시가 아님)",
+      "stocks": null,
+      "digitalAssets": null,
+      "donations": null,
+      "donationsNote": "재산공개 항목 아님. 후원금은 정치자금법상 후원회 회계보고서(관할 선관위 열람·사본, 공고 후 3개월)로 별도 확인해야 하며 본 표본 미수집",
+      "blindTrust": null,
+      "blindTrustReviewTargetBySnapshot": null,
+      "sourceUrl": "https://www.chosun.com/economy/economy_general/2026/03/26/MM3TINZYG5RTEZJXGNSWIZRXGE/?outputType=amp",
+      "note": "전수표는 374억5,669만원으로 1만원 차이 병기. 더불어민주당."
+    },
+    "고동진": {
+      "declaredAt": "2025-12-31",
+      "publishedAt": "2026-03-26",
+      "total": 37359750000,
+      "totalUnit": "KRW(원), 본인·배우자·직계존비속 신고 합산, 신고가액(시가 아님)",
+      "stocks": [
+        {
+          "name": "삼성전자",
+          "shares": 36000,
+          "value": 4316400000,
+          "owner": "본인"
+        },
+        {
+          "name": "삼성전자",
+          "shares": 13683,
+          "value": null,
+          "owner": "배우자",
+          "valueNote": "개별 가액 미확인(가족 증권 합계 75억88만원만 보도)"
+        },
+        {
+          "name": "삼성전자",
+          "shares": 12073,
+          "value": 1447550000,
+          "owner": "차남"
+        }
+      ],
+      "digitalAssets": null,
+      "donations": null,
+      "donationsNote": "재산공개 항목 아님. 후원금은 정치자금법상 후원회 회계보고서(관할 선관위 열람·사본, 공고 후 3개월)로 별도 확인해야 하며 본 표본 미수집",
+      "blindTrust": null,
+      "blindTrustReviewTargetBySnapshot": true,
+      "sourceUrl": "https://www.fnnews.com/news/202603260007333131",
+      "note": "전수표 총액은 373억5,976만원으로 1만원 차이 병기. 국민의힘."
+    },
+    "백종헌": {
+      "declaredAt": "2025-12-31",
+      "publishedAt": "2026-03-26",
+      "total": 31876620000,
+      "totalUnit": "KRW(원), 본인·배우자·직계존비속 신고 합산, 신고가액(시가 아님)",
+      "stocks": [
+        {
+          "name": "백산금속(비상장)",
+          "shares": 80000,
+          "value": null,
+          "owner": "본인"
+        },
+        {
+          "name": "경기은행(비상장)",
+          "shares": 10000,
+          "value": null,
+          "owner": "본인"
+        },
+        {
+          "name": "대동은행(비상장)",
+          "shares": 10000,
+          "value": null,
+          "owner": "본인"
+        },
+        {
+          "name": "동남은행(비상장)",
+          "shares": 10000,
+          "value": null,
+          "owner": "본인"
+        },
+        {
+          "name": "동화은행(비상장)",
+          "shares": 200,
+          "value": null,
+          "owner": "본인"
+        },
+        {
+          "name": "충청은행(비상장)",
+          "shares": 200,
+          "value": null,
+          "owner": "본인"
+        }
+      ],
+      "digitalAssets": null,
+      "donations": null,
+      "donationsNote": "재산공개 항목 아님. 후원금은 정치자금법상 후원회 회계보고서(관할 선관위 열람·사본, 공고 후 3개월)로 별도 확인해야 하며 본 표본 미수집",
+      "blindTrust": null,
+      "blindTrustReviewTargetBySnapshot": true,
+      "sourceUrl": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20260325_0003564088",
+      "note": "위 비상장 합계 111억3,632만원, 증권 총액 111억8,651만원으로 보도. 종목별 가액 분리 불가해 value=null. 국민의힘."
+    },
+    "윤상현": {
+      "declaredAt": "2025-12-31",
+      "publishedAt": "2026-03-26",
+      "total": 21800930000,
+      "totalUnit": "KRW(원), 본인·배우자·직계존비속 신고 합산, 신고가액(시가 아님)",
+      "stocks": [
+        {
+          "name": "삼성전자",
+          "shares": 700,
+          "value": 83930000,
+          "owner": "본인",
+          "valueNote": "신고액 '약 8,393만원' 보도 기준"
+        }
+      ],
+      "digitalAssets": null,
+      "donations": null,
+      "donationsNote": "재산공개 항목 아님. 후원금은 정치자금법상 후원회 회계보고서(관할 선관위 열람·사본, 공고 후 3개월)로 별도 확인해야 하며 본 표본 미수집",
+      "blindTrust": null,
+      "blindTrustReviewTargetBySnapshot": true,
+      "sourceUrl": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20260325_0003564088",
+      "note": "증권 총액 139억3,778만원(배우자 상장 50억562만원·비상장 86억1,753만원, 종목명 미확인이라 stocks에 넣지 않음). 전수표 총액은 218억94만원으로 1만원 차이 병기. 국민의힘."
+    },
+    "박충권": {
+      "declaredAt": "2025-12-31",
+      "publishedAt": "2026-03-26",
+      "total": 3383880000,
+      "totalUnit": "KRW(원), 본인·배우자·직계존비속 신고 합산, 신고가액(시가 아님)",
+      "stocks": null,
+      "digitalAssets": [
+        {
+          "name": "이더리움",
+          "quantity": 7.1353252,
+          "value": null,
+          "owner": "배우자"
+        },
+        {
+          "name": "디스체인",
+          "quantity": 7.1353252,
+          "value": null,
+          "owner": "배우자"
+        },
+        {
+          "name": "비트코인",
+          "quantity": 0.695,
+          "value": null,
+          "owner": "배우자"
+        }
+      ],
+      "donations": null,
+      "donationsNote": "재산공개 항목 아님. 후원금은 정치자금법상 후원회 회계보고서(관할 선관위 열람·사본, 공고 후 3개월)로 별도 확인해야 하며 본 표본 미수집",
+      "blindTrust": null,
+      "blindTrustReviewTargetBySnapshot": null,
+      "sourceUrl": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20260325_0003564136",
+      "note": "가상자산 합계 '1억2,000여만원'으로만 보도돼 종목별 value=null. 배우자 명의 주식 1억4,967만원(종목 미확인) 별도 보도. 국민의힘."
+    },
+    "최수진": {
+      "declaredAt": "2025-12-31",
+      "publishedAt": "2026-03-26",
+      "total": 6265220000,
+      "totalUnit": "KRW(원), 본인·배우자·직계존비속 신고 합산, 신고가액(시가 아님)",
+      "stocks": null,
+      "digitalAssets": null,
+      "donations": null,
+      "donationsNote": "재산공개 항목 아님. 후원금은 정치자금법상 후원회 회계보고서(관할 선관위 열람·사본, 공고 후 3개월)로 별도 확인해야 하며 본 표본 미수집",
+      "blindTrust": "변동사유에 '상장주식 매도 및 비상장주식 백지신탁' 기재(2026 공개 보도)",
+      "blindTrustReviewTargetBySnapshot": null,
+      "sourceUrl": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20260325_0003564088",
+      "note": "주식재산 10억9,685만원→1억7,686만원으로 감소 보도. 신탁 잔액·수탁기관 미확인. 국민의힘."
+    },
+    "정준호": {
+      "declaredAt": "2025-12-31",
+      "publishedAt": "2026-03-26",
+      "total": -1050310000,
+      "totalUnit": "KRW(원), 본인·배우자·직계존비속 신고 합산, 신고가액(시가 아님)",
+      "stocks": null,
+      "digitalAssets": null,
+      "donations": null,
+      "donationsNote": "재산공개 항목 아님. 후원금은 정치자금법상 후원회 회계보고서(관할 선관위 열람·사본, 공고 후 3개월)로 별도 확인해야 하며 본 표본 미수집",
+      "blindTrust": null,
+      "blindTrustReviewTargetBySnapshot": null,
+      "sourceUrl": "https://www.landnliberty.kr/assembly-tracker/assets.html",
+      "note": "287명 중 최저(채무로 마이너스). 더불어민주당."
+    }
+  }
+}
