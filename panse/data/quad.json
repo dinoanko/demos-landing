@@ -351,5 +351,32 @@
   },
   "rejection_rate": "24/79=30.4%",
   "source": "panse-triangle-2026-12-25/delta-1954/summary.json"
+ },
+ "hostCensus2054": {
+  "note": "호스트 3곳(bbakorea 403 진입불가·sinzi 부분·ktca 프레임형 부분) 순회, 전수 미완. 간선 후보 35행(4+24+7)은 후보층이며 본간선 합산 금지. sinzi 누적 선정 8,500여 명은 선정자이지 회원 아님, 회원수 빈칸. bbakorea 공지 0건은 없음이 아니라 403 진입 불가.",
+  "hosts": 3,
+  "edge_candidate_rows": 35,
+  "by_host": {
+   "bbakorea.org": 4,
+   "www.sinzi.or.kr": 24,
+   "www.ktca.or.kr": 7
+  },
+  "notices_collected": {
+   "bbakorea": 0,
+   "sinzi": 37,
+   "ktca": 0
+  },
+  "source": "org-census-2026-12-25/host-2054-*/summary.json"
+ },
+ "verification2054": {
+  "note": "19:54 host 후보 258행 감사. 승격가능 8건은 접촉후보라 본간선 합산 금지, 여섯 쌍 Δ 전부 0. 보류 병목은 날짜 빈칸, portfolio 중복 대조 불완전이라 반려율 과소 가능.",
+  "audited_rows": 258,
+  "verdicts": {
+   "승격가능-접촉후보": 8,
+   "보류": 193,
+   "반려": 57
+  },
+  "rejection_rate": "57/258=22.1%",
+  "source": "panse-triangle-2026-12-25/delta-2054/summary.json"
  }
 }
