@@ -1,14 +1,14 @@
 {
  "stats": {
   "generatedAt": "2026-12-25",
-  "total_rows": 1299,
+  "total_rows": 1315,
   "by_layer": {
-   "현직": 251,
-   "현직-실무": 868,
+   "현직": 255,
+   "현직-실무": 879,
+   "전관": 123,
    "공석": 23,
    "공석-미확인": 3,
-   "미확인-출석당시": 32,
-   "전관": 122
+   "미확인-출석당시": 32
   },
   "current_by_org_top": [
    [
@@ -190,6 +190,10 @@
     8
    ],
    [
+    "조달청",
+    8
+   ],
+   [
     "개인정보보호위원회",
     7
    ],
@@ -198,7 +202,11 @@
     7
    ],
    [
-    "조달청",
+    "산림청",
+    7
+   ],
+   [
+    "인사혁신처",
     7
    ],
    [
@@ -211,6 +219,10 @@
    ],
    [
     "기상청",
+    6
+   ],
+   [
+    "우주항공청",
     6
    ],
    [
@@ -234,24 +246,12 @@
     5
    ],
    [
-    "산림청",
-    5
-   ],
-   [
     "식품의약품안전처",
-    5
-   ],
-   [
-    "우주항공청",
     5
    ],
    [
     "해양경찰청",
     5
-   ],
-   [
-    "국가보훈부",
-    4
    ]
   ],
   "vacancies": [
@@ -371,8 +371,8 @@
     "note": "김규성 원장 2026-12-02 산업통상부 무역투자실장 전보(산업부 공식 인사발령), 박종섭 표준정책국장이 원장 직무대리(본체 기수록). 원장 본직 공석 행이 본체에 없어 신설"
    }
   ],
-  "current_with_source": 1116,
-  "current_total": 1119
+  "current_with_source": 1131,
+  "current_total": 1134
  },
  "people": [
   {
@@ -10879,12 +10879,12 @@
    "name": "박용수",
    "org": "인사혁신처",
    "title": "차장",
-   "layer": "현직-실무",
+   "layer": "전관",
    "issue": "공무원 인사·채용·윤리",
    "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=55637&type=view&spksort=1760&temsort=-1&&schwrd=무투표 당선",
    "date": "2026-12-25",
    "contact": "",
-   "note": "국회 행안위 국정감사 증인 명단(2025-10-15) 차장 표기라 현행 재확인 필요. 기존 행정안전부 사회재난대응국장 박용수와 동명이인 가능해 병합하지 않음",
+   "note": "2024-08-05~2025-11-28 재임(2차 출처 역대 차장 명단), 후임 김성훈 2025-11-28~. 공식 확인: 2026-12-03 정책브리핑 김성훈 차장 표기(https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792214), 2026-12-21 인사혁신처 보도자료도 김성훈 차장. 박용수 마지막 공식 표기 2025-08-01. 2026-12-26 05:54 배치에서 현직-실무→전관 정정. 행정안전부 사회재난대응국장 박용수와 동명이인 분리 유지.",
    "from_file": "delta-1854/additions.csv"
   },
   {
@@ -15962,6 +15962,198 @@
    "contact": "",
    "note": "정책브리핑 보도자료 사진 설명 표기; 본체 대통령비서실 이원재와 동명이인 분리",
    "from_file": "delta-0454-swarm/rows-new.csv"
+  },
+  {
+   "name": "송상훈",
+   "org": "법제처",
+   "title": "법제정보지원국장",
+   "layer": "현직-실무",
+   "issue": "국가법령정보·AI 법령비서",
+   "source_url": "https://korea.kr/news/policyNewsView.do?newsId=156770618",
+   "date": "2026-07-13",
+   "contact": "",
+   "note": "정책브리핑 AI 법령비서 시범서비스 브리핑 본인 직위 표기",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "박성희",
+   "org": "인사혁신처",
+   "title": "인사혁신국장",
+   "layer": "현직-실무",
+   "issue": "공직문화·인사혁신 우수사례",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789737&pWise=sub&pWiseSub=C2",
+   "date": "2026-11-18",
+   "contact": "",
+   "note": "정책브리핑 보도자료 원탁분과 좌장 표기",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "천지윤",
+   "org": "인사혁신처",
+   "title": "윤리복무국장",
+   "layer": "현직-실무",
+   "issue": "공무원 징계·복무·공직윤리",
+   "source_url": "https://m.korea.kr/briefing/policyBriefingView.do?newsId=156771878",
+   "date": "2026-07-23",
+   "contact": "",
+   "note": "정책브리핑 부처 브리핑 본인 직위 표기",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "오영열",
+   "org": "인사혁신처",
+   "title": "인사관리국장",
+   "layer": "현직-실무",
+   "issue": "공무원 성과관리·평가",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156790502",
+   "date": "2026-11-24",
+   "contact": "",
+   "note": "정책브리핑 보도자료 인용 표기",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "유승주",
+   "org": "인사혁신처",
+   "title": "기획조정관",
+   "layer": "현직-실무",
+   "issue": "인사행정 기획·국제협력",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156760238",
+   "date": "2026-05-07",
+   "contact": "",
+   "note": "정책브리핑 보도자료 면담 표기; 이후 전보 공식 확인 없음",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "장의순",
+   "org": "조달청",
+   "title": "공공물자국장",
+   "layer": "현직-실무",
+   "issue": "전략물자 비축·민관공동비축",
+   "source_url": "https://m.korea.kr/news/pressReleaseView.do?newsId=156789517&pWise=mSub&pWiseSub=C2",
+   "date": "2026-11-17",
+   "contact": "",
+   "note": "정책브리핑 보도자료 사진 설명·인용 표기",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "윤창문",
+   "org": "방위사업청",
+   "title": "국방기술개발보호국장",
+   "layer": "현직-실무",
+   "issue": "방산 수출입 허가·기술보호",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156761117",
+   "date": "2026-05-12",
+   "contact": "",
+   "note": "정책브리핑 보도자료 인용 표기; 이후 전보 공식 확인 없음",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "신상범",
+   "org": "국방기술품질원",
+   "title": "원장",
+   "layer": "현직",
+   "issue": "국방 표준화·품질",
+   "source_url": "https://m.korea.kr/news/pressReleaseView.do?newsId=156790881&pWise=mSub&pWiseSub=C3",
+   "date": "2026-11-26",
+   "contact": "",
+   "note": "정책브리핑 보도자료 기관장 표기",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "장지형",
+   "org": "국방기술품질원",
+   "title": "기술연구본부장",
+   "layer": "현직-실무",
+   "issue": "국방 표준 연구",
+   "source_url": "https://m.korea.kr/news/pressReleaseView.do?newsId=156790881&pWise=mSub&pWiseSub=C3",
+   "date": "2026-11-26",
+   "contact": "",
+   "note": "정책브리핑 보도자료 인용 표기",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "손재홍",
+   "org": "국방기술진흥연구소",
+   "title": "소장",
+   "layer": "현직",
+   "issue": "국방기술 산학연 정보요청",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156783640",
+   "date": "2026-09-30",
+   "contact": "",
+   "note": "정책브리핑 보도자료 기관장 표기",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "김진희",
+   "org": "우주항공청",
+   "title": "인공위성부문장",
+   "layer": "현직-실무",
+   "issue": "초소형위성·인공위성 개발",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156790344&gubun=pressRelease&pageIndex=1&repCode=",
+   "date": "2026-11-23",
+   "contact": "",
+   "note": "정책브리핑 보도자료 인용 표기",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "이상철",
+   "org": "한국항공우주연구원",
+   "title": "원장",
+   "layer": "현직",
+   "issue": "위성·항공우주 연구개발",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156790344&gubun=pressRelease&pageIndex=1&repCode=",
+   "date": "2026-11-23",
+   "contact": "",
+   "note": "정책브리핑 보도자료 기관장 표기",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "윤진환",
+   "org": "새만금개발청",
+   "title": "개발전략국장",
+   "layer": "현직-실무",
+   "issue": "새만금 개발전략·상수도 간선관로",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768249",
+   "date": "2026-06-25",
+   "contact": "",
+   "note": "정책브리핑 보도자료 인용 표기; 이후 전보 공식 확인 없음",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "나경균",
+   "org": "새만금개발공사",
+   "title": "사장",
+   "layer": "현직",
+   "issue": "새만금 개발사업·투자유치",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156783774",
+   "date": "2026-09-30",
+   "contact": "",
+   "note": "정책브리핑 보도자료 기관장 표기",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "도재영",
+   "org": "산림청",
+   "title": "중부지방산림청장",
+   "layer": "현직-실무",
+   "issue": "소나무재선충병 방제·국유림 관리",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795341",
+   "date": "2026-12-24",
+   "contact": "",
+   "note": "정책브리핑 보도자료 기관장 표기",
+   "from_file": "delta-0554-swarm/rows-new.csv"
+  },
+  {
+   "name": "이종수",
+   "org": "산림청",
+   "title": "남부지방산림청장",
+   "layer": "현직-실무",
+   "issue": "남부권 국유림·산림재난 관리",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156765093",
+   "date": "2026-06-04",
+   "contact": "",
+   "note": "정책브리핑 산림청 인사발령(2026-06-04자 국장급 전보); 본체 재정경제부 이종수와 동명이인 분리",
+   "from_file": "delta-0554-swarm/rows-new.csv"
   }
  ]
 }
