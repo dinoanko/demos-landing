@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-25",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 02:54 델타 +102건 병합(1129→1231, 전세사기·주거/통신요금·단통법/연금개혁/딥페이크/드론·UAM/주4.5일제/망사용료/택시·모빌리티 얇은 쟁점 8개), 언급 간선 후보 +80건(언급은 입장 아님). 막힘 8채널 유지.",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 03:54 델타 +94건 병합(1231→1325, 망사용료/OTT/프랜차이즈/플라스틱/스테이블코인/상법개정/기후/양곡법 얇은 쟁점 8개), 언급 간선 후보 +78건(언급은 입장 아님). 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 150,
+   "collected": 157,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 773,
+   "collected": 842,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 300,
+   "collected": 318,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -659,6 +659,440 @@
    ]
   },
   {
+   "issue": "상법개정·주주권(신규 후보)",
+   "posts": 29,
+   "platforms": {
+    "instagram": 21,
+    "facebook": 5,
+    "threads": 3
+   },
+   "stance": {
+    "neutral": 19,
+    "for": 2,
+    "concern": 2,
+    "oppose": 1,
+    "support": 5
+   },
+   "likes_known": 6631,
+   "comments_known": 435,
+   "top": [
+    {
+     "id": "soc-1289",
+     "issue": "상법개정·주주권(신규 후보)",
+     "platform": "instagram",
+     "author": "이상원",
+     "date": "2025-06-06",
+     "title": "상법개정 추진 정치 논평 영상",
+     "stance": "oppose",
+     "stance_ko": "반대",
+     "likes": 3200,
+     "comments": 300,
+     "url": "https://www.instagram.com/reel/DKjhg8VTouh/",
+     "mentions": [
+      "이재명",
+      "더불어민주당"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1291",
+     "issue": "상법개정·주주권(신규 후보)",
+     "platform": "instagram",
+     "author": "박주민",
+     "date": "2025-02-24",
+     "title": "이사 충실의무 상법개정 법사위 소위 통과",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 1400,
+     "comments": 11,
+     "url": "https://www.instagram.com/p/DGc3BImJ-gL/",
+     "mentions": [
+      "박주민",
+      "국회 법제사법위원회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1288",
+     "issue": "상법개정·주주권(신규 후보)",
+     "platform": "instagram",
+     "author": "헤이뉴스 Hey.News.JTBC",
+     "date": "2025-03-13",
+     "title": "상법 개정안 본회의 표결 전광판 기록",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 690,
+     "comments": 16,
+     "url": "https://www.instagram.com/p/DHISjdHzxEM/",
+     "mentions": [
+      "국회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "기후·탄소중립(신규 후보)",
+   "posts": 29,
+   "platforms": {
+    "facebook": 12,
+    "instagram": 17
+   },
+   "stance": {
+    "neutral": 17,
+    "for": 3,
+    "concern": 2,
+    "support": 6,
+    "oppose": 1
+   },
+   "likes_known": 30891,
+   "comments_known": 1315,
+   "top": [
+    {
+     "id": "soc-1308",
+     "issue": "기후·탄소중립(신규 후보)",
+     "platform": "instagram",
+     "author": "김소희",
+     "date": "2026-07-04",
+     "title": "민주당·환경단체 기후 논리 비판 영상",
+     "stance": "oppose",
+     "stance_ko": "반대",
+     "likes": 27000,
+     "comments": 340,
+     "url": "https://www.instagram.com/reel/DaW2hkJPKgb/",
+     "mentions": [
+      "김소희",
+      "더불어민주당"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1303",
+     "issue": "기후·탄소중립(신규 후보)",
+     "platform": "facebook",
+     "author": "이소영 중기부장관/국회의원",
+     "date": "2025-11-09",
+     "title": "2035 온실가스 감축목표 53~61% 합의 보도",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 1200,
+     "comments": 64,
+     "url": "https://www.facebook.com/imsoyoung.kr/posts/pfbid0gxkLH6yTSA5T4EaiWyv7SKp6JfFESuwsf1yiRSACsEi6Z6ZH8rNFuAejwG5rka9Sl",
+     "mentions": [
+      "이소영"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0370",
+     "issue": "기후·탄소중립(신규 후보)",
+     "platform": "facebook",
+     "author": "염태영",
+     "date": "2026-11-09",
+     "title": "기후행동의원모임 비상 활동 기록",
+     "stance": "for",
+     "likes": 400,
+     "comments": 64,
+     "url": "https://www.facebook.com/suwon.mayor/posts/pfbid0yrhjEhQCsycx1ybGBscgg5pSmpS6bgX19iSrHCbJT3E9t2xetqxYnkQ4ACnTZWKGl",
+     "mentions": [
+      "염태영"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "양곡법·쌀값(신규 후보)",
+   "posts": 28,
+   "platforms": {
+    "instagram": 13,
+    "facebook": 14,
+    "threads": 1
+   },
+   "stance": {
+    "neutral": 9,
+    "against": 1,
+    "for": 10,
+    "concern": 3,
+    "oppose": 5
+   },
+   "likes_known": 24781,
+   "comments_known": 1779,
+   "top": [
+    {
+     "id": "soc-1319",
+     "issue": "양곡법·쌀값(신규 후보)",
+     "platform": "instagram",
+     "author": "체크메이트",
+     "date": "2025-07-28",
+     "title": "양곡관리법 강행 통과 비판 영상",
+     "stance": "oppose",
+     "stance_ko": "반대",
+     "likes": 10000,
+     "comments": 710,
+     "url": "https://www.instagram.com/reel/DMpez8RzxwO/",
+     "mentions": [
+      "이재명",
+      "더불어민주당"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1325",
+     "issue": "양곡법·쌀값(신규 후보)",
+     "platform": "instagram",
+     "author": "🇰🇷 정치•유머 | 🌸 이느금",
+     "date": "2025-10-05",
+     "title": "쌀값 상승과 대북 지원 뉴스 해설",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 7200,
+     "comments": 570,
+     "url": "https://www.instagram.com/p/DPavPnDkmQ3/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1322",
+     "issue": "양곡법·쌀값(신규 후보)",
+     "platform": "instagram",
+     "author": "한국의목소리",
+     "date": "2025-08-18",
+     "title": "양곡법 등 법안 강행 처리 비판 영상",
+     "stance": "oppose",
+     "stance_ko": "반대",
+     "likes": 5300,
+     "comments": 260,
+     "url": "https://www.instagram.com/reel/DNfnwxSTo_n/",
+     "mentions": [
+      "이재명",
+      "윤석열"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "posts": 28,
+   "platforms": {
+    "instagram": 19,
+    "facebook": 5,
+    "threads": 4
+   },
+   "stance": {
+    "concern": 11,
+    "neutral": 14,
+    "for": 1,
+    "support": 2
+   },
+   "likes_known": 4110,
+   "comments_known": 385,
+   "top": [
+    {
+     "id": "soc-0930",
+     "issue": "프랜차이즈·가맹사업(신규 후보)",
+     "platform": "threads",
+     "author": "조성근",
+     "date": "2025-08-17",
+     "title": "하남돼지집 가맹점 분쟁 보도",
+     "stance": "concern",
+     "likes": 1100,
+     "comments": 35,
+     "url": "https://www.threads.com/@whtjdrms79/post/DNdJl-Rz4dD",
+     "mentions": [
+      "하남돼지집"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0937",
+     "issue": "프랜차이즈·가맹사업(신규 후보)",
+     "platform": "instagram",
+     "author": "JTBCNEWS",
+     "date": "2025-10-02",
+     "title": "메가커피 가맹점주 강요 의혹 보도",
+     "stance": "concern",
+     "likes": 460,
+     "comments": 39,
+     "url": "https://www.instagram.com/reel/DPTDf0KDxUJ/",
+     "mentions": [
+      "메가커피"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0932",
+     "issue": "프랜차이즈·가맹사업(신규 후보)",
+     "platform": "instagram",
+     "author": "중앙일보",
+     "date": "2025-09-03",
+     "title": "피자집 사건 본사 갑질 주장 보도",
+     "stance": "concern",
+     "likes": 350,
+     "comments": 9,
+     "url": "https://www.instagram.com/p/DOImQrMk_38/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "posts": 28,
+   "platforms": {
+    "instagram": 26,
+    "threads": 2
+   },
+   "stance": {
+    "concern": 5,
+    "neutral": 21,
+    "against": 1,
+    "for": 1
+   },
+   "likes_known": 30384,
+   "comments_known": 3947,
+   "top": [
+    {
+     "id": "soc-1063",
+     "issue": "플라스틱·일회용품 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "정치진담",
+     "date": "2025-12-19",
+     "title": "일회용 컵·빨대 규제 또 바뀐다, 정부 회의 영상",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 10000,
+     "comments": 640,
+     "url": "https://www.instagram.com/reel/DSbXDauksuJ/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1056",
+     "issue": "플라스틱·일회용품 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "Upinmagazine",
+     "date": "2025-12-25",
+     "title": "일회용 플라스틱컵 규제 뉴스 그래픽",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 2400,
+     "comments": 490,
+     "url": "https://www.instagram.com/p/DSrOwyek8ol/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1054",
+     "issue": "플라스틱·일회용품 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "eyesmag 아이즈매거진",
+     "date": "2025-12-18",
+     "title": "스타벅스 종이컵 규제 관련 보도",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 2200,
+     "comments": 87,
+     "url": "https://www.instagram.com/p/DSYZ3Mvk-1H/",
+     "mentions": [
+      "스타벅스"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "posts": 28,
+   "platforms": {
+    "facebook": 12,
+    "instagram": 14,
+    "threads": 2
+   },
+   "stance": {
+    "neutral": 23,
+    "concern": 2,
+    "for": 1,
+    "support": 2
+   },
+   "likes_known": 3390,
+   "comments_known": 464,
+   "top": [
+    {
+     "id": "soc-1102",
+     "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+     "platform": "instagram",
+     "author": "바이트",
+     "date": "2025-05-30",
+     "title": "이창용 한국은행 총재 원화 스테이블코인 입장 발언",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 2000,
+     "comments": 160,
+     "url": "https://www.instagram.com/reel/DKRSTDBTFbz/",
+     "mentions": [
+      "한국은행",
+      "이창용"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1276",
+     "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+     "platform": "facebook",
+     "author": "ByoungDug Min",
+     "date": "2026-06-25",
+     "title": "코인베이스 정책 담당 면담 등 미국 방문 기록",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 180,
+     "comments": 35,
+     "url": "https://www.facebook.com/anyangmin/posts/pfbid02sjh5uEqHHaLTiCLdPQ59shEbzqQmpzz2fACLB27U2JW5Wm1w4pzHFvQtxbpqdUUQl",
+     "mentions": [
+      "민병덕",
+      "코인베이스"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1285",
+     "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+     "platform": "instagram",
+     "author": "국민의힘",
+     "date": "2025-04-28",
+     "title": "국민의힘 디지털자산 7대 공약 홍보",
+     "stance": "support",
+     "stance_ko": "찬성",
+     "likes": 170,
+     "comments": 81,
+     "url": "https://www.instagram.com/p/DI-vj0bBg7x/",
+     "mentions": [
+      "국민의힘"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
    "issue": "온라인플랫폼/플랫폼 규제",
    "posts": 26,
    "platforms": {
@@ -916,6 +1350,79 @@
      "mentions": [
       "SR"
      ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "posts": 24,
+   "platforms": {
+    "facebook": 4,
+    "instagram": 17,
+    "threads": 3
+   },
+   "stance": {
+    "concern": 5,
+    "neutral": 14,
+    "support": 2,
+    "oppose": 3
+   },
+   "likes_known": 6155,
+   "comments_known": 388,
+   "top": [
+    {
+     "id": "soc-1238",
+     "issue": "OTT·온라인동영상 규제(신규 후보)",
+     "platform": "threads",
+     "author": "자유의 목소리",
+     "date": "2025-11-08",
+     "title": "유튜브·넷플릭스 대본 검열 논란 법안 비판",
+     "stance": "oppose",
+     "stance_ko": "반대",
+     "likes": 3600,
+     "comments": 200,
+     "url": "https://www.threads.com/@voice.of.freeeedom/post/DQxmfBPkl6E",
+     "mentions": [
+      "민형배",
+      "유튜브",
+      "넷플릭스"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1240",
+     "issue": "OTT·온라인동영상 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "이상봉",
+     "date": "2025-11-09",
+     "title": "OTT 콘텐츠 규제·문화 통제 비판",
+     "stance": "oppose",
+     "stance_ko": "반대",
+     "likes": 790,
+     "comments": 110,
+     "url": "https://www.instagram.com/reel/DQ1ZIgTkw9K/",
+     "mentions": [
+      "더불어민주당"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1247",
+     "issue": "OTT·온라인동영상 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "lingrongdang",
+     "date": "2025-09-15",
+     "title": "홀드백 법제화 영화산업 정책 해설",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 540,
+     "comments": 32,
+     "url": "https://www.instagram.com/p/DOmhymAkkNX/",
+     "mentions": [],
      "checked": "2026-12-26",
      "source": "social.search 공개검색"
     }
@@ -2938,211 +3445,6 @@
    ]
   },
   {
-   "issue": "상법개정·주주권(신규 후보)",
-   "posts": 16,
-   "platforms": {
-    "instagram": 10,
-    "facebook": 3,
-    "threads": 3
-   },
-   "stance": {
-    "neutral": 13,
-    "for": 2,
-    "concern": 1
-   },
-   "likes_known": 28,
-   "comments_known": 1,
-   "top": [
-    {
-     "id": "soc-0301",
-     "issue": "상법개정·주주권(신규 후보)",
-     "subissue": "",
-     "platform": "instagram",
-     "author": "우성제",
-     "date": "2026-12-22",
-     "title": "상법개정안과 자본시장 영향 애니메이션 해설",
-     "stance": "neutral",
-     "likes": 8,
-     "comments": null,
-     "url": "https://www.instagram.com/reel/DhOzPH4KUYB/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0290",
-     "issue": "상법개정·주주권(신규 후보)",
-     "subissue": "",
-     "platform": "instagram",
-     "author": "법무법인 YK official",
-     "date": "2026-12-02",
-     "title": "2025년 7월 통과 개정 상법 영향 해설",
-     "stance": "neutral",
-     "likes": 5,
-     "comments": null,
-     "url": "https://www.instagram.com/reel/DgbaMXdziaK/",
-     "mentions": [
-      "법무법인 YK"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0295",
-     "issue": "상법개정·주주권(신규 후보)",
-     "subissue": "",
-     "platform": "facebook",
-     "author": "조우성",
-     "date": "2026-12-14",
-     "title": "자회사 이사 보수한도 의결권 검토 의견서",
-     "stance": "neutral",
-     "likes": 4,
-     "comments": null,
-     "url": "https://www.facebook.com/groups/893364390130830/permalink/1151932180940715/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "기후·탄소중립(신규 후보)",
-   "posts": 16,
-   "platforms": {
-    "facebook": 9,
-    "instagram": 7
-   },
-   "stance": {
-    "neutral": 11,
-    "for": 3,
-    "concern": 2
-   },
-   "likes_known": 1418,
-   "comments_known": 122,
-   "top": [
-    {
-     "id": "soc-0370",
-     "issue": "기후·탄소중립(신규 후보)",
-     "platform": "facebook",
-     "author": "염태영",
-     "date": "2026-11-09",
-     "title": "기후행동의원모임 비상 활동 기록",
-     "stance": "for",
-     "likes": 400,
-     "comments": 64,
-     "url": "https://www.facebook.com/suwon.mayor/posts/pfbid0yrhjEhQCsycx1ybGBscgg5pSmpS6bgX19iSrHCbJT3E9t2xetqxYnkQ4ACnTZWKGl",
-     "mentions": [
-      "염태영"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0360",
-     "issue": "기후·탄소중립(신규 후보)",
-     "platform": "instagram",
-     "author": "국무총리실",
-     "date": "2026-12-09",
-     "title": "국가기후위기대응위원회 전체회의 사진",
-     "stance": "neutral",
-     "likes": 240,
-     "comments": 18,
-     "url": "https://www.instagram.com/p/DguMxMNEkZl/",
-     "mentions": [
-      "국무총리실"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0371",
-     "issue": "기후·탄소중립(신규 후보)",
-     "platform": "facebook",
-     "author": "플랜 1.5",
-     "date": "2026-11-15",
-     "title": "기후 거버넌스 패널 행사 기록",
-     "stance": "neutral",
-     "likes": 170,
-     "comments": 1,
-     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid034MwDUuJezCnSyeenHHBsYSSMU82oapYfGVEpiKdLWFdmuvdyzgrioVQ7z8HieWEal&id=100082397674993",
-     "mentions": [
-      "플랜 1.5"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "양곡법·쌀값(신규 후보)",
-   "posts": 16,
-   "platforms": {
-    "instagram": 4,
-    "facebook": 12
-   },
-   "stance": {
-    "neutral": 5,
-    "against": 1,
-    "for": 10
-   },
-   "likes_known": 1581,
-   "comments_known": 193,
-   "top": [
-    {
-     "id": "soc-0430",
-     "issue": "양곡법·쌀값(신규 후보)",
-     "platform": "facebook",
-     "author": "농림축산식품부장관 송미령",
-     "date": "2026-11-02",
-     "title": "송미령 장관 벼 수확 현장 방문 캐러셀",
-     "stance": "neutral",
-     "likes": 590,
-     "comments": 88,
-     "url": "https://www.facebook.com/mafra.song/posts/pfbid02h8NCdevaKwcXgSJzgycGWVwgzJvik6bLpLQQbtQEjS31gMFfvjxfouqk6pr28tael",
-     "mentions": [
-      "송미령",
-      "농림축산식품부"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0429",
-     "issue": "양곡법·쌀값(신규 후보)",
-     "platform": "instagram",
-     "author": "장수하늘소",
-     "date": "2026-11-15",
-     "title": "11·20 전국농민대회 공정가격 요구 전단 캐러셀",
-     "stance": "for",
-     "likes": 260,
-     "comments": 1,
-     "url": "https://www.instagram.com/p/DfvasDLkkan/",
-     "mentions": [
-      "전국농민회총연맹"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0437",
-     "issue": "양곡법·쌀값(신규 후보)",
-     "platform": "facebook",
-     "author": "임호선",
-     "date": "2026-11-17",
-     "title": "국회 농해수위 업무보고 생중계 영상",
-     "stance": "neutral",
-     "likes": 150,
-     "comments": 20,
-     "url": "https://www.facebook.com/reel/30350817331173768/",
-     "mentions": [
-      "국회 농림축산식품해양수산위원회"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
    "issue": "게임 확률형 규제(신규 후보)",
    "posts": 16,
    "platforms": {
@@ -3610,299 +3912,20 @@
    ]
   },
   {
-   "issue": "프랜차이즈·가맹사업(신규 후보)",
-   "posts": 15,
-   "platforms": {
-    "instagram": 8,
-    "facebook": 4,
-    "threads": 3
-   },
-   "stance": {
-    "concern": 11,
-    "neutral": 3,
-    "for": 1
-   },
-   "likes_known": 3008,
-   "comments_known": 299,
-   "top": [
-    {
-     "id": "soc-0930",
-     "issue": "프랜차이즈·가맹사업(신규 후보)",
-     "platform": "threads",
-     "author": "조성근",
-     "date": "2025-08-17",
-     "title": "하남돼지집 가맹점 분쟁 보도",
-     "stance": "concern",
-     "likes": 1100,
-     "comments": 35,
-     "url": "https://www.threads.com/@whtjdrms79/post/DNdJl-Rz4dD",
-     "mentions": [
-      "하남돼지집"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0937",
-     "issue": "프랜차이즈·가맹사업(신규 후보)",
-     "platform": "instagram",
-     "author": "JTBCNEWS",
-     "date": "2025-10-02",
-     "title": "메가커피 가맹점주 강요 의혹 보도",
-     "stance": "concern",
-     "likes": 460,
-     "comments": 39,
-     "url": "https://www.instagram.com/reel/DPTDf0KDxUJ/",
-     "mentions": [
-      "메가커피"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0932",
-     "issue": "프랜차이즈·가맹사업(신규 후보)",
-     "platform": "instagram",
-     "author": "중앙일보",
-     "date": "2025-09-03",
-     "title": "피자집 사건 본사 갑질 주장 보도",
-     "stance": "concern",
-     "likes": 350,
-     "comments": 9,
-     "url": "https://www.instagram.com/p/DOImQrMk_38/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "플라스틱·일회용품 규제(신규 후보)",
-   "posts": 15,
-   "platforms": {
-    "instagram": 15
-   },
-   "stance": {
-    "concern": 2,
-    "neutral": 11,
-    "against": 1,
-    "for": 1
-   },
-   "likes_known": 24666,
-   "comments_known": 3205,
-   "top": [
-    {
-     "id": "soc-1063",
-     "issue": "플라스틱·일회용품 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "정치진담",
-     "date": "2025-12-19",
-     "title": "일회용 컵·빨대 규제 또 바뀐다, 정부 회의 영상",
-     "stance": "concern",
-     "stance_ko": "우려",
-     "likes": 10000,
-     "comments": 640,
-     "url": "https://www.instagram.com/reel/DSbXDauksuJ/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1056",
-     "issue": "플라스틱·일회용품 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "Upinmagazine",
-     "date": "2025-12-25",
-     "title": "일회용 플라스틱컵 규제 뉴스 그래픽",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 2400,
-     "comments": 490,
-     "url": "https://www.instagram.com/p/DSrOwyek8ol/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1054",
-     "issue": "플라스틱·일회용품 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "eyesmag 아이즈매거진",
-     "date": "2025-12-18",
-     "title": "스타벅스 종이컵 규제 관련 보도",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 2200,
-     "comments": 87,
-     "url": "https://www.instagram.com/p/DSYZ3Mvk-1H/",
-     "mentions": [
-      "스타벅스"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-   "posts": 15,
-   "platforms": {
-    "facebook": 6,
-    "instagram": 8,
-    "threads": 1
-   },
-   "stance": {
-    "neutral": 12,
-    "concern": 2,
-    "for": 1
-   },
-   "likes_known": 2515,
-   "comments_known": 287,
-   "top": [
-    {
-     "id": "soc-1102",
-     "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-     "platform": "instagram",
-     "author": "바이트",
-     "date": "2025-05-30",
-     "title": "이창용 한국은행 총재 원화 스테이블코인 입장 발언",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 2000,
-     "comments": 160,
-     "url": "https://www.instagram.com/reel/DKRSTDBTFbz/",
-     "mentions": [
-      "한국은행",
-      "이창용"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1101",
-     "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-     "platform": "facebook",
-     "author": "ByoungDug Min",
-     "date": "2026-11-13",
-     "title": "국회 디지털자산 관련법 진행상황·글로벌 동향 행사",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 110,
-     "comments": 21,
-     "url": "https://www.facebook.com/anyangmin/posts/pfbid02QoQpRcaCC6Xwv65LcmXibjHVZ6BZnx3hH5MmgCmEjAKnsj9TQMewexGdERSQeoKzl",
-     "mentions": [
-      "민병덕"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1109",
-     "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-     "platform": "facebook",
-     "author": "ByoungDug Min",
-     "date": "2026-03-20",
-     "title": "민병덕 같은 스테이블코인 전혀 다른 접근, 한은·영란은행 비교",
-     "stance": "concern",
-     "stance_ko": "우려",
-     "likes": 94,
-     "comments": 6,
-     "url": "https://www.facebook.com/anyangmin/posts/pfbid0F7KDZnwiwMSmYcDBxhDe34g7SziQj7FGWmZMZc413RDj6rzuX4pUb6ybrrAaGz6el",
-     "mentions": [
-      "민병덕",
-      "한국은행"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "issue": "망사용료·네트워크(신규 후보)",
    "posts": 11,
    "platforms": {
-    "facebook": 2,
-    "instagram": 8,
-    "threads": 1
-   },
-   "stance": {
-    "concern": 3,
-    "neutral": 8
-   },
-   "likes_known": 626,
-   "comments_known": 13,
-   "top": [
-    {
-     "id": "soc-1123",
-     "issue": "OTT·온라인동영상 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "비즈니스 인사이트",
-     "date": "2025-01-24",
-     "title": "오징어게임2 이후 넷플릭스 한국 전략 보도",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 220,
-     "comments": null,
-     "url": "https://www.instagram.com/p/DFMDLnxvIq8/",
-     "mentions": [
-      "넷플릭스"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1124",
-     "issue": "OTT·온라인동영상 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "씨네21",
-     "date": "2026-02-03",
-     "title": "OTT 플랫폼 경쟁 관련 보도",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 110,
-     "comments": null,
-     "url": "https://www.instagram.com/p/DUSZUAUkXZZ/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1116",
-     "issue": "OTT·온라인동영상 규제(신규 후보)",
-     "platform": "facebook",
-     "author": "이훈기",
-     "date": "2026-09-15",
-     "title": "OTT 요금 급등, 유튜브 프리미엄·넷플릭스 인상 지적",
-     "stance": "concern",
-     "stance_ko": "우려",
-     "likes": 69,
-     "comments": 7,
-     "url": "https://www.facebook.com/hoongihoongi/posts/pfbid02isW8NnxnxBdNLXzYcb62VJdb29Z8H1GY9eZoWuhnP7fZ7F17kBCXANJ7YSoPTTk4l",
-     "mentions": [
-      "이훈기",
-      "넷플릭스",
-      "유튜브"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "망사용료·네트워크(신규 후보)",
-   "posts": 7,
-   "platforms": {
-    "instagram": 4,
+    "instagram": 6,
     "threads": 1,
-    "facebook": 2
+    "facebook": 4
    },
    "stance": {
-    "concern": 1,
-    "neutral": 5,
+    "concern": 4,
+    "neutral": 6,
     "for": 1
    },
-   "likes_known": 2478,
-   "comments_known": 182,
+   "likes_known": 2542,
+   "comments_known": 185,
    "top": [
     {
      "id": "soc-0906",
@@ -24085,6 +24108,1672 @@
    "mentions": [],
    "checked": "2026-12-26",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1232",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "author": "경제 시사 매거진 | 퍼스트인컴",
+   "date": "2026-04-29",
+   "title": "미국, 한국 망사용료 저격 보도 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 31,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DXssrEgkc4a/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1233",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "author": "Jong Hyuk Choi",
+   "date": "2026-04-12",
+   "title": "이재명 '망사용료법 문제점 있어 보인다' 캡처",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/groups/446817725700878/permalink/2691831891199439/",
+   "mentions": [
+    "이재명"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1234",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "author": "SECON / eGISEC / PIS FAIR / ISEC",
+   "date": "2025-10-20",
+   "title": "구글 망사용료 0원·3천억 원 논란 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 33,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DQBL_Qcgc4b/",
+   "mentions": [
+    "구글",
+    "최수진"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1235",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "author": "Jong Hyuk Choi",
+   "date": "2026-10-29",
+   "title": "망사용료와 이재명 심야 트윗 기사 캡처",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/groups/223111259028042/permalink/1847573106581841/",
+   "mentions": [
+    "이재명"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1236",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "국회노트",
+   "date": "2026-12-17",
+   "title": "OTT 진흥법(온라인 동영상 서비스 진흥법안) 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhC9HgoyLoI/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1237",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "황정아",
+   "date": "2026-01-05",
+   "title": "OTT 재난관리 의무·K콘텐츠 규제혁신법 대표발의",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 47,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DTHMLpcAUfE/",
+   "mentions": [
+    "황정아",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1238",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "threads",
+   "author": "자유의 목소리",
+   "date": "2025-11-08",
+   "title": "유튜브·넷플릭스 대본 검열 논란 법안 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 3600,
+   "comments": 200,
+   "url": "https://www.threads.com/@voice.of.freeeedom/post/DQxmfBPkl6E",
+   "mentions": [
+    "민형배",
+    "유튜브",
+    "넷플릭스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1239",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "자유대한민국(大韓民國)",
+   "date": "2025-11-12",
+   "title": "영화비디오법 개정안 OTT 대본 검열 주장",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 180,
+   "comments": 17,
+   "url": "https://www.instagram.com/reel/DQ837bKk-k6/",
+   "mentions": [
+    "민형배",
+    "유튜브",
+    "넷플릭스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1240",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "이상봉",
+   "date": "2025-11-09",
+   "title": "OTT 콘텐츠 규제·문화 통제 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 790,
+   "comments": 110,
+   "url": "https://www.instagram.com/reel/DQ1ZIgTkw9K/",
+   "mentions": [
+    "더불어민주당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1241",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "황정아",
+   "date": "2026-01-05",
+   "title": "OTT 재난관리 의무 K콘텐츠 규제혁신법 발의",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 64,
+   "comments": 7,
+   "url": "https://www.facebook.com/hwangspace/posts/pfbid028TUTDJvhjrWbYxhimmRz5GYCSsJoiFrBhkdokTUFgNsRYKesLTXAQU3WB56zaimsl",
+   "mentions": [
+    "황정아",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1242",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "Jae Choon Do",
+   "date": "2026-11-04",
+   "title": "방미통위 예산 OTT 지원·이용자 보호 축소 우려",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.facebook.com/jaechoon.do/posts/pfbid0Jd66FpsVj5UGWNa1ZNZjDmkzGVKHNvCpENaL5NCDgVN7eey6NCd78h8QHnK5fDh4l",
+   "mentions": [
+    "방송미디어통신위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1243",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "이해민",
+   "date": "2025-10-15",
+   "title": "OTT 요금 인상과 구글코리아 국감 질의",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 51,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DPy0KHbgbTL/",
+   "mentions": [
+    "이해민",
+    "구글코리아"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1244",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "threads",
+   "author": "KYNSYTE｜韓知洞",
+   "date": "2026-11-26",
+   "title": "OTT를 방송 규제 틀로 넣는 통합미디어법 논의",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.threads.com/@kynsyte_curation/post/DgMp3Q4lY_j",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1245",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "비즈니스플러스",
+   "date": "2025-09-25",
+   "title": "영화 홀드백 6개월 법안 보도",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DPBLP6CDpWL/",
+   "mentions": [
+    "임오경"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1246",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "씨네랩",
+   "date": "2026-08-27",
+   "title": "영화 홀드백 120~150일 논쟁 주간 뉴스",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 250,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DciTu9iCTGT/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1247",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "lingrongdang",
+   "date": "2025-09-15",
+   "title": "홀드백 법제화 영화산업 정책 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 540,
+   "comments": 32,
+   "url": "https://www.instagram.com/p/DOmhymAkkNX/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1248",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "KCA한국방송통신전파진흥원",
+   "date": "2025-07-30",
+   "title": "넷플릭스 한국 진출 10년 OTT 규제 변화",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DMuj2vUz3FB/",
+   "mentions": [
+    "넷플릭스",
+    "한국방송통신전파진흥원"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1249",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 국회",
+   "date": "2026-01-12",
+   "title": "가맹사업법 개정안 국회 법률 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 22,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DTZDUWhDnUF/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1250",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 공정거래위원회(공정위)",
+   "date": "2026-07-28",
+   "title": "가맹사업법 시행령 개정 공정위 안내",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 43,
+   "comments": 14,
+   "url": "https://www.instagram.com/reel/DbU3iGHhRIP/",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1251",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "author": "행동탐험가 | 이재영",
+   "date": "2025-12-11",
+   "title": "가맹사업법 통과 본사 대 점주 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 350,
+   "comments": 32,
+   "url": "https://www.instagram.com/p/DSHcHnJk1w2/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1252",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "author": "프랜차이즈 레이더 | 사장님만의 '데이터 전략실'",
+   "date": "2025-12-29",
+   "title": "10년 만의 가맹사업법 개정 요약",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 130,
+   "comments": 5,
+   "url": "https://www.instagram.com/p/DS13CNcD4x4/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1253",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "author": "권종훈",
+   "date": "2025-03-21",
+   "title": "2024 가맹사업법 구입강제품목 개정 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 14,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DHcvhGouWg7/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1254",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "author": "뉴스 속사정",
+   "date": "2026-12-07",
+   "title": "점주단체 협의 거부 시 과태료 여부 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgohcpxhFMs/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1255",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "author": "한민수",
+   "date": "2025-12-11",
+   "title": "가맹사업법 개정안 본회의 표결 기록",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 89,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DSHLXuBkuY6/",
+   "mentions": [
+    "한민수",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1256",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "author": "법무법인 상원 프랜차이즈 | 가맹변호사",
+   "date": "2026-10-07",
+   "title": "가맹사업법 과징금 고시 개정 브리핑",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DeLeacqzeYT/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1257",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "facebook",
+   "author": "이인영",
+   "date": "2025-12-11",
+   "title": "가맹사업법 등 민생법안 국회 통과 홍보",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 140,
+   "comments": 6,
+   "url": "https://www.facebook.com/bigbang1003/posts/pfbid032WhPfVy9HJPPN7LU5Pj9edVFZCwJntQkPqtewCqaoMxVrB4E2ui8GBd9PAhiHHvrl",
+   "mentions": [
+    "이인영",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1258",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "author": "프랜차이즈 레이더 | 사장님만의 '데이터 전략실'",
+   "date": "2025-06-17",
+   "title": "백종원 방지법 가맹사업법 개정안 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 88,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/DK_QYgqz8sx/",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1259",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "author": "프랜사이트 | 프랜차이즈 뉴스 & 인사이트",
+   "date": "2026-06-09",
+   "title": "가맹본부 필수품목 강제 금지법 시행",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DZWyNzuGStf/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1260",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "threads",
+   "author": "훈 | 인디피그먼트 · Indiepigment",
+   "date": "2026-12-14",
+   "title": "점주단체 협의 의무 가맹사업법 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": 1,
+   "url": "https://www.threads.com/@sunghoon_gj/post/Dg6fkbvDdSe",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1261",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "author": "더불어민주당",
+   "date": "2025-12-11",
+   "title": "민생법안 국회 통과 가맹사업법 홍보",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 220,
+   "comments": 19,
+   "url": "https://www.instagram.com/p/DSHSMHCEZZJ/",
+   "mentions": [
+    "더불어민주당",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1262",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "@글올림 | 좋은글귀 | 정보글귀 |운세글귀ㅣ재미글귀ㅣ",
+   "date": "2025-12-17",
+   "title": "일회용품 환경 규제 뉴스 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1200,
+   "comments": 260,
+   "url": "https://www.instagram.com/p/DSW8zmIE-3s/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1263",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "SNSJTV",
+   "date": "2025-12-18",
+   "title": "환경부 일회용품 규제 브리핑",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 22,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DSZWgAQiFMj/",
+   "mentions": [
+    "환경부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1264",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "threads",
+   "author": "홍수열",
+   "date": "2026-02-05",
+   "title": "캘리포니아 플라스틱 포장 EPR법 일정 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.threads.com/@hong.suyeol/post/DUVyldHCed2",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1265",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "마이민 | 최가현",
+   "date": "2025-12-18",
+   "title": "테이크아웃 컵 유료화 정부 정책 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1800,
+   "comments": 280,
+   "url": "https://www.instagram.com/p/DSYsP8CEsiA/",
+   "mentions": [
+    "스타벅스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1266",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "HIGH CUT 하이컷",
+   "date": "2025-12-17",
+   "title": "일회용컵 규제 정책 뉴스",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 840,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DSWzTVOgcGx/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1267",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "언니의 꿀팁",
+   "date": "2025-08-11",
+   "title": "탈플라스틱 일회용품 정책 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 580,
+   "comments": 25,
+   "url": "https://www.instagram.com/p/DNNm5oASuxT/",
+   "mentions": [
+    "스타벅스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1268",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "ARTART | 아트아트",
+   "date": "2026-01-03",
+   "title": "일회용컵 유료화 검토 정책 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1000,
+   "comments": 130,
+   "url": "https://www.instagram.com/p/DTB-6uckmde/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1269",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "𝟱𝘀𝗲𝗻𝘀𝗲𝘀 𝗺𝗮𝗴𝗮𝘇𝗶𝗻𝗲 | 파이브센스매거진",
+   "date": "2025-12-19",
+   "title": "일회용컵 무료 제공 종료 뉴스",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 12,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DSaMwhJkxqw/",
+   "mentions": [
+    "스타벅스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1270",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "threads",
+   "author": "국내 맞춤제작 전문 | 쇼케이스 냉장고 제조 회사 한성쇼케이스",
+   "date": "2026-05-14",
+   "title": "2026 환경 규제 시행 점주 긴급 안내",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3,
+   "comments": 1,
+   "url": "https://www.threads.com/@hansungtech/post/DYSHkm_ErRj",
+   "mentions": [
+    "환경부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1271",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "경제 공부 30초 요약",
+   "date": "2026-12-10",
+   "title": "일회용컵 규제와 카페 점주 부담 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgwwXj6hdBo/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1272",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "기후에너지환경부",
+   "date": "2025-12-26",
+   "title": "플라스틱 감축 종합대책 국민토론회 기록",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 85,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/DStZ5wgFJ_q/",
+   "mentions": [
+    "기후에너지환경부",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1273",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2025-12-19",
+   "title": "일회용컵 유료화 매출 감소 우려 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 170,
+   "comments": 35,
+   "url": "https://www.instagram.com/reel/DSbvGCHCVCW/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1274",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "코인덕🦆ㅣ코인•투자•경제분석",
+   "date": "2026-12-14",
+   "title": "플라스틱 감축 정책 전환 뉴스 요약",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dg7gv94Gc1t/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1275",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "author": "안도걸",
+   "date": "2026-09-17",
+   "title": "디지털자산기본법 시대 원화 스테이블코인 컨퍼런스",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 110,
+   "comments": 10,
+   "url": "https://www.facebook.com/ahndogeol/posts/pfbid0cUX4CVax4vPmkxEYNn3FGXwzJjDCSy7dwo7SVTjSrgdNq7hgdZsuhLgYhcejCSu6l",
+   "mentions": [
+    "안도걸"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1276",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "author": "ByoungDug Min",
+   "date": "2026-06-25",
+   "title": "코인베이스 정책 담당 면담 등 미국 방문 기록",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 180,
+   "comments": 35,
+   "url": "https://www.facebook.com/anyangmin/posts/pfbid02sjh5uEqHHaLTiCLdPQ59shEbzqQmpzz2fACLB27U2JW5Wm1w4pzHFvQtxbpqdUUQl",
+   "mentions": [
+    "민병덕",
+    "코인베이스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1277",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "author": "ByoungDug Min",
+   "date": "2026-04-17",
+   "title": "미국 스테이블코인 법안 국회 세미나",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 140,
+   "comments": 20,
+   "url": "https://www.facebook.com/anyangmin/posts/pfbid02FZ5rPRpuXCW2r8ML2kYcjYkvU54ubKBJBEM2EVwtzUXHUZu6Q3Z1D1zSNhdzKfyrl",
+   "mentions": [
+    "민병덕",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1278",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "민병덕",
+   "date": "2025-08-26",
+   "title": "디지털자산기본법 국회 심의 영상",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 19,
+   "comments": 5,
+   "url": "https://www.instagram.com/reel/DN0QcH4WKJ2/",
+   "mentions": [
+    "민병덕",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1279",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "서울경제_경제용",
+   "date": "2025-06-27",
+   "title": "미국 지니어스법과 한국 디지털자산기본법 비교",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 16,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DLYrHfsO11_/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1280",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "author": "SangYong Lee",
+   "date": "2026-11-26",
+   "title": "디지털자산기본법안 5대 핵심 변화 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 16,
+   "comments": null,
+   "url": "https://www.facebook.com/topicman/posts/pfbid0x8g8jKMXKz4iUH4Ef9hQCMEZQUfdzPfHwXbJKaQP2qPXWZmWjpwiUoae1WU225K1l",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1281",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "author": "ByoungDug Min",
+   "date": "2026-10-02",
+   "title": "디지털자산 미래 정책회의 기록",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 120,
+   "comments": 14,
+   "url": "https://www.facebook.com/anyangmin/posts/pfbid02chBgq5KLp2XnVNiuM8Ez2VgiUhsKp7pvxEgw9xTPVJwYfvFVyKdxUHSowMkWsSkPl",
+   "mentions": [
+    "민병덕"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1282",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "우성제",
+   "date": "2026-05-27",
+   "title": "스테이블코인 국제결제 확산과 한국 규제 과제",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DY0nuYME8sk/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1283",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "THECOINREPUBLIC",
+   "date": "2025-06-10",
+   "title": "스테이블코인 합법화 임박 정책 해설",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 16,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DKteUuJT5kM/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1284",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "author": "박희승",
+   "date": "2026-10-28",
+   "title": "가상자산 과세 민주당 정책협의 기록",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 76,
+   "comments": 12,
+   "url": "https://www.facebook.com/namwonphs/posts/pfbid0hTaszfYGSF6Kct4hwS3L887BZhqwBB9gnn7KsWGVNth5c2sPJiJittFKqrvs7oHRl",
+   "mentions": [
+    "박희승",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1285",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "국민의힘",
+   "date": "2025-04-28",
+   "title": "국민의힘 디지털자산 7대 공약 홍보",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 170,
+   "comments": 81,
+   "url": "https://www.instagram.com/p/DI-vj0bBg7x/",
+   "mentions": [
+    "국민의힘"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1286",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "혜연 | 경제 • 글로벌 • 프리랜서",
+   "date": "2026-11-17",
+   "title": "원화 스테이블코인 해설 영상",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 8,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Df2HPccSQAC/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1287",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "author": "실시간속보/화제/뉴스/포럼",
+   "date": "2026-11-25",
+   "title": "금융위 디지털자산기본법 공개 보도",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@fast_news_sokbo/post/DgJKSR-j0kj",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1288",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "헤이뉴스 Hey.News.JTBC",
+   "date": "2025-03-13",
+   "title": "상법 개정안 본회의 표결 전광판 기록",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 690,
+   "comments": 16,
+   "url": "https://www.instagram.com/p/DHISjdHzxEM/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1289",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "이상원",
+   "date": "2025-06-06",
+   "title": "상법개정 추진 정치 논평 영상",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 3200,
+   "comments": 300,
+   "url": "https://www.instagram.com/reel/DKjhg8VTouh/",
+   "mentions": [
+    "이재명",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1290",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "강진구",
+   "date": "2025-06-27",
+   "title": "상법개정안 주주 이익도 따져야 한다 기고",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 34,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DLaFPf7BfFk/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1291",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "박주민",
+   "date": "2025-02-24",
+   "title": "이사 충실의무 상법개정 법사위 소위 통과",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1400,
+   "comments": 11,
+   "url": "https://www.instagram.com/p/DGc3BImJ-gL/",
+   "mentions": [
+    "박주민",
+    "국회 법제사법위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1292",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "이소영 중기부장관/국회의원",
+   "date": "2025-02-16",
+   "title": "상법 개정 연재 예고 그래픽",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 260,
+   "comments": 9,
+   "url": "https://www.instagram.com/p/DGIhpqCPm6V/",
+   "mentions": [
+    "이소영"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1293",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "더불어민주당",
+   "date": "2025-02-27",
+   "title": "주주권 강화 상법 개정 논쟁 영상",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 640,
+   "comments": 35,
+   "url": "https://www.instagram.com/reel/DGjy7dNPoqW/",
+   "mentions": [
+    "더불어민주당",
+    "윤석열"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1294",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "법무법인 청출 | 기업법무 | 공정거래 | 형사 | 입찰 | 건설부동산",
+   "date": "2026-02-25",
+   "title": "2026년 시행 개정 상법 3대 변화 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 9,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DVKk8jnku3c/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1295",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "툰개미",
+   "date": "2025-06-30",
+   "title": "상법 개정 논쟁과 코스피 영향 만화 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 93,
+   "comments": 7,
+   "url": "https://www.instagram.com/p/DLgYaNWSuQt/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1296",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "법무법인 슈가스퀘어",
+   "date": "2025-10-04",
+   "title": "스타트업 CEO 상법 개정 유의점 인터뷰",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 8,
+   "comments": 27,
+   "url": "https://www.instagram.com/reel/DPYyqC5Ek9B/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1297",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "facebook",
+   "author": "유권덕",
+   "date": "2025-08-24",
+   "title": "2025년 7월 상법 개정 4대 변화 요약",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.facebook.com/yugwondeog/posts/pfbid035uNDpJXFp9LQrK6HaNkrLyJW72TLJ5H2RDYhjdq9E4c5FsbGNpRWMafrsHAZ6WTWl",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1298",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 법무부",
+   "date": "2025-07-22",
+   "title": "주주 보호 상법 개정 공포 법무부 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 51,
+   "comments": 19,
+   "url": "https://www.instagram.com/p/DMZiFYSR5tZ/",
+   "mentions": [
+    "법무부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1299",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "대한상공회의소 소플",
+   "date": "2025-07-25",
+   "title": "상법 개정 기업 영향 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 7,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DMguhHjyhaM/",
+   "mentions": [
+    "대한상공회의소"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1300",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "facebook",
+   "author": "조국혁신당",
+   "date": "2025-07-03",
+   "title": "상법 개정 입법성과 보고",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 210,
+   "comments": 4,
+   "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid02eiEyEASpH4EXTWaW27SyQnzY3S26KPfsU3NRwyhvotvfyfBJG9gTYFy2mbv68DpUl",
+   "mentions": [
+    "조국혁신당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1301",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "author": "기후에너지환경부",
+   "date": "2025-09-17",
+   "title": "탄소중립 지속가능 미래 환경부 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 360,
+   "comments": 320,
+   "url": "https://www.instagram.com/p/DOsiG-wgUMU/",
+   "mentions": [
+    "기후에너지환경부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1302",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "facebook",
+   "author": "김성환",
+   "date": "2026-09-02",
+   "title": "지역 전환 기후행동 공동결의 행사",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 120,
+   "comments": 18,
+   "url": "https://www.facebook.com/no1nowon/posts/pfbid0VSBQiYS7hYCnQ44tHsotx6T1GnHeG9SSAJxTUjmH9sUGiRTgKe8UnF5PL2A9DTdgl",
+   "mentions": [
+    "김성환"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1303",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "facebook",
+   "author": "이소영 중기부장관/국회의원",
+   "date": "2025-11-09",
+   "title": "2035 온실가스 감축목표 53~61% 합의 보도",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1200,
+   "comments": 64,
+   "url": "https://www.facebook.com/imsoyoung.kr/posts/pfbid0gxkLH6yTSA5T4EaiWyv7SKp6JfFESuwsf1yiRSACsEi6Z6ZH8rNFuAejwG5rka9Sl",
+   "mentions": [
+    "이소영"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1304",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "author": "기획예산처",
+   "date": "2026-12-17",
+   "title": "탄소중립 에너지 대전환 정부 홍보",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 15,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhCTA_Rnafl/",
+   "mentions": [
+    "기획예산처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1305",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "author": "기후에너지환경부",
+   "date": "2026-10-12",
+   "title": "K-GX 녹색전환 정부 홍보 영상",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 360,
+   "comments": 420,
+   "url": "https://www.instagram.com/reel/DeYYgUlNm_8/",
+   "mentions": [
+    "기후에너지환경부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1306",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 국무조정실·국무총리비서실",
+   "date": "2026-12-09",
+   "title": "국가 기후위기 대응위원회 전체회의 기록",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 43,
+   "comments": 8,
+   "url": "https://www.facebook.com/PrimeMinisterKR/posts/pfbid02Guj5tZ5v95ydc49ZWxjCfnEXSNFsoyvSsgdefVF6XVm1H3jingcM3uJQFsZSmHg1l",
+   "mentions": [
+    "국무조정실"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1307",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "author": "법제처",
+   "date": "2026-04-20",
+   "title": "온실가스 배출권거래법 개정 시행 웹툰",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 56,
+   "comments": 7,
+   "url": "https://www.instagram.com/p/DXV1jOrFC6C/",
+   "mentions": [
+    "법제처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1308",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "author": "김소희",
+   "date": "2026-07-04",
+   "title": "민주당·환경단체 기후 논리 비판 영상",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 27000,
+   "comments": 340,
+   "url": "https://www.instagram.com/reel/DaW2hkJPKgb/",
+   "mentions": [
+    "김소희",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1309",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "author": "중소벤처기업부(중기부)",
+   "date": "2025-01-21",
+   "title": "탄소중립 중소기업 지원 캠페인",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 28,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DFEVJYPSGfV/",
+   "mentions": [
+    "중소벤처기업부",
+    "산업통상자원부",
+    "환경부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1310",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "author": "이형일 부총리 겸 재정경제부 장관",
+   "date": "2026-10-07",
+   "title": "한국형 녹색대전환 K-GX 전략 발표",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 11,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DeMUG2gzAbP/",
+   "mentions": [
+    "이형일",
+    "재정경제부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1311",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "author": "상계동 국회의원 김성환",
+   "date": "2026-09-02",
+   "title": "기후 정책 행사 대한상의 기록",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 28,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DcxyMdGk8uO/",
+   "mentions": [
+    "김성환",
+    "대한상공회의소"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1312",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "author": "이소영 중기부장관/국회의원",
+   "date": "2025-08-20",
+   "title": "탄소중립기본법 개정안 발의 해설",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 220,
+   "comments": 14,
+   "url": "https://www.instagram.com/p/DNkuUuUPOIU/",
+   "mentions": [
+    "이소영"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1313",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "author": "위성곤",
+   "date": "2025-12-16",
+   "title": "2030 온실가스 감축목표 당정 간담회",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 32,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DSUqmxFiQHV/",
+   "mentions": [
+    "위성곤",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1314",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 국회",
+   "date": "2025-09-04",
+   "title": "양곡관리법 개정안 국회 법률 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 19,
+   "comments": 3,
+   "url": "https://www.instagram.com/reel/DOKQd1O5Lf7/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1315",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "author": "프로젝트 상식 | 우리 조금 더 생각해봅시다",
+   "date": "2026-10-17",
+   "title": "농업 개혁과 양곡관리법 논쟁 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 170,
+   "comments": 13,
+   "url": "https://www.instagram.com/p/DeloJmFIKO-/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1316",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "facebook",
+   "author": "신정훈",
+   "date": "2025-12-31",
+   "title": "2025년산 공공비축미곡 매입가격 최종 문서",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 200,
+   "comments": 20,
+   "url": "https://www.facebook.com/newnaju21/posts/pfbid02E3Pg3f7M7wYrn2SgmqKPtzkQLdNWVQkmihw4gdjvDUg1NxYF79b4mvgUEhi5Xbgfl",
+   "mentions": [
+    "신정훈"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1317",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "author": "모시레mosire",
+   "date": "2026-09-28",
+   "title": "2026 수확기 쌀값 안정·양곡관리법 개편 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dd0ELjviTQj/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1318",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "facebook",
+   "author": "이정훈",
+   "date": "2026-01-21",
+   "title": "양곡관리법 개정 팩트체크 영상",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 190,
+   "comments": 5,
+   "url": "https://www.facebook.com/reel/1215050020075774/",
+   "mentions": [
+    "이정훈",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1319",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "author": "체크메이트",
+   "date": "2025-07-28",
+   "title": "양곡관리법 강행 통과 비판 영상",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 10000,
+   "comments": 710,
+   "url": "https://www.instagram.com/reel/DMpez8RzxwO/",
+   "mentions": [
+    "이재명",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1320",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "threads",
+   "author": "문정훈",
+   "date": "2025-08-08",
+   "title": "양곡 정책 비판 신문 칼럼 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.threads.com/@siegmoon/post/DND3KOrhGWW",
+   "mentions": [
+    "문정훈"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1321",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "author": "연금개혁청년행동",
+   "date": "2025-08-08",
+   "title": "양곡법·농업소득안정법 통과 비판 영상",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 23,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DNDvuOBztgI/",
+   "mentions": [
+    "윤석열",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1322",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "author": "한국의목소리",
+   "date": "2025-08-18",
+   "title": "양곡법 등 법안 강행 처리 비판 영상",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 5300,
+   "comments": 260,
+   "url": "https://www.instagram.com/reel/DNfnwxSTo_n/",
+   "mentions": [
+    "이재명",
+    "윤석열"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1323",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "author": "슈하tv",
+   "date": "2025-08-05",
+   "title": "양곡관리법 통과 비판 해설 영상",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 47,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DM9knnCzCBt/",
+   "mentions": [
+    "이재명",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1324",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "author": "www.farmus.kr",
+   "date": "2025-06-09",
+   "title": "양곡관리법 개정 재추진 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 31,
+   "comments": 5,
+   "url": "https://www.instagram.com/reel/DKrPbgSREaP/",
+   "mentions": [
+    "이재명",
+    "박희승"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1325",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "author": "🇰🇷 정치•유머 | 🌸 이느금",
+   "date": "2025-10-05",
+   "title": "쌀값 상승과 대북 지원 뉴스 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 7200,
+   "comments": 570,
+   "url": "https://www.instagram.com/p/DPavPnDkmQ3/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -30108,12 +31797,714 @@
    "platform": "instagram",
    "date": "2025-12-05",
    "url": "https://www.instagram.com/reel/DR3s8A1kpiQ/"
+  },
+  {
+   "from_": "Jong Hyuk Choi",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-04-12",
+   "url": "https://www.facebook.com/groups/446817725700878/permalink/2691831891199439/"
+  },
+  {
+   "from_": "SECON / eGISEC / PIS FAIR / ISEC",
+   "to": "구글",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-10-20",
+   "url": "https://www.instagram.com/reel/DQBL_Qcgc4b/"
+  },
+  {
+   "from_": "SECON / eGISEC / PIS FAIR / ISEC",
+   "to": "최수진",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-10-20",
+   "url": "https://www.instagram.com/reel/DQBL_Qcgc4b/"
+  },
+  {
+   "from_": "Jong Hyuk Choi",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-29",
+   "url": "https://www.facebook.com/groups/223111259028042/permalink/1847573106581841/"
+  },
+  {
+   "from_": "국회노트",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/reel/DhC9HgoyLoI/"
+  },
+  {
+   "from_": "황정아",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-05",
+   "url": "https://www.instagram.com/p/DTHMLpcAUfE/"
+  },
+  {
+   "from_": "자유의 목소리",
+   "to": "민형배",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2025-11-08",
+   "url": "https://www.threads.com/@voice.of.freeeedom/post/DQxmfBPkl6E"
+  },
+  {
+   "from_": "자유의 목소리",
+   "to": "유튜브",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2025-11-08",
+   "url": "https://www.threads.com/@voice.of.freeeedom/post/DQxmfBPkl6E"
+  },
+  {
+   "from_": "자유의 목소리",
+   "to": "넷플릭스",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2025-11-08",
+   "url": "https://www.threads.com/@voice.of.freeeedom/post/DQxmfBPkl6E"
+  },
+  {
+   "from_": "자유대한민국(大韓民國)",
+   "to": "민형배",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-11-12",
+   "url": "https://www.instagram.com/reel/DQ837bKk-k6/"
+  },
+  {
+   "from_": "자유대한민국(大韓民國)",
+   "to": "유튜브",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-11-12",
+   "url": "https://www.instagram.com/reel/DQ837bKk-k6/"
+  },
+  {
+   "from_": "자유대한민국(大韓民國)",
+   "to": "넷플릭스",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-11-12",
+   "url": "https://www.instagram.com/reel/DQ837bKk-k6/"
+  },
+  {
+   "from_": "이상봉",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-11-09",
+   "url": "https://www.instagram.com/reel/DQ1ZIgTkw9K/"
+  },
+  {
+   "from_": "황정아",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-01-05",
+   "url": "https://www.facebook.com/hwangspace/posts/pfbid028TUTDJvhjrWbYxhimmRz5GYCSsJoiFrBhkdokTUFgNsRYKesLTXAQU3WB56zaimsl"
+  },
+  {
+   "from_": "Jae Choon Do",
+   "to": "방송미디어통신위원회",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-04",
+   "url": "https://www.facebook.com/jaechoon.do/posts/pfbid0Jd66FpsVj5UGWNa1ZNZjDmkzGVKHNvCpENaL5NCDgVN7eey6NCd78h8QHnK5fDh4l"
+  },
+  {
+   "from_": "이해민",
+   "to": "구글코리아",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-10-15",
+   "url": "https://www.instagram.com/p/DPy0KHbgbTL/"
+  },
+  {
+   "from_": "KYNSYTE｜韓知洞",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-11-26",
+   "url": "https://www.threads.com/@kynsyte_curation/post/DgMp3Q4lY_j"
+  },
+  {
+   "from_": "비즈니스플러스",
+   "to": "임오경",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-25",
+   "url": "https://www.instagram.com/reel/DPBLP6CDpWL/"
+  },
+  {
+   "from_": "KCA한국방송통신전파진흥원",
+   "to": "넷플릭스",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-30",
+   "url": "https://www.instagram.com/reel/DMuj2vUz3FB/"
+  },
+  {
+   "from_": "KCA한국방송통신전파진흥원",
+   "to": "한국방송통신전파진흥원",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-30",
+   "url": "https://www.instagram.com/reel/DMuj2vUz3FB/"
+  },
+  {
+   "from_": "대한민국 국회",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-12",
+   "url": "https://www.instagram.com/reel/DTZDUWhDnUF/"
+  },
+  {
+   "from_": "대한민국 공정거래위원회(공정위)",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-28",
+   "url": "https://www.instagram.com/reel/DbU3iGHhRIP/"
+  },
+  {
+   "from_": "한민수",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-11",
+   "url": "https://www.instagram.com/p/DSHLXuBkuY6/"
+  },
+  {
+   "from_": "이인영",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-12-11",
+   "url": "https://www.facebook.com/bigbang1003/posts/pfbid032WhPfVy9HJPPN7LU5Pj9edVFZCwJntQkPqtewCqaoMxVrB4E2ui8GBd9PAhiHHvrl"
+  },
+  {
+   "from_": "프랜차이즈 레이더 | 사장님만의 '데이터 전략실'",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-17",
+   "url": "https://www.instagram.com/p/DK_QYgqz8sx/"
+  },
+  {
+   "from_": "더불어민주당",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-11",
+   "url": "https://www.instagram.com/p/DSHSMHCEZZJ/"
+  },
+  {
+   "from_": "더불어민주당",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-11",
+   "url": "https://www.instagram.com/p/DSHSMHCEZZJ/"
+  },
+  {
+   "from_": "SNSJTV",
+   "to": "환경부",
+   "rel": "mentions",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-18",
+   "url": "https://www.instagram.com/reel/DSZWgAQiFMj/"
+  },
+  {
+   "from_": "마이민 | 최가현",
+   "to": "스타벅스",
+   "rel": "mentions",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-18",
+   "url": "https://www.instagram.com/p/DSYsP8CEsiA/"
+  },
+  {
+   "from_": "언니의 꿀팁",
+   "to": "스타벅스",
+   "rel": "mentions",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-11",
+   "url": "https://www.instagram.com/p/DNNm5oASuxT/"
+  },
+  {
+   "from_": "𝟱𝘀𝗲𝗻𝘀𝗲𝘀 𝗺𝗮𝗴𝗮𝘇𝗶𝗻𝗲 | 파이브센스매거진",
+   "to": "스타벅스",
+   "rel": "mentions",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-19",
+   "url": "https://www.instagram.com/reel/DSaMwhJkxqw/"
+  },
+  {
+   "from_": "국내 맞춤제작 전문 | 쇼케이스 냉장고 제조 회사 한성쇼케이스",
+   "to": "환경부",
+   "rel": "mentions",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-05-14",
+   "url": "https://www.threads.com/@hansungtech/post/DYSHkm_ErRj"
+  },
+  {
+   "from_": "기후에너지환경부",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "플라스틱·일회용품 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-26",
+   "url": "https://www.instagram.com/p/DStZ5wgFJ_q/"
+  },
+  {
+   "from_": "ByoungDug Min",
+   "to": "민병덕",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-06-25",
+   "url": "https://www.facebook.com/anyangmin/posts/pfbid02sjh5uEqHHaLTiCLdPQ59shEbzqQmpzz2fACLB27U2JW5Wm1w4pzHFvQtxbpqdUUQl"
+  },
+  {
+   "from_": "ByoungDug Min",
+   "to": "코인베이스",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-06-25",
+   "url": "https://www.facebook.com/anyangmin/posts/pfbid02sjh5uEqHHaLTiCLdPQ59shEbzqQmpzz2fACLB27U2JW5Wm1w4pzHFvQtxbpqdUUQl"
+  },
+  {
+   "from_": "ByoungDug Min",
+   "to": "민병덕",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-04-17",
+   "url": "https://www.facebook.com/anyangmin/posts/pfbid02FZ5rPRpuXCW2r8ML2kYcjYkvU54ubKBJBEM2EVwtzUXHUZu6Q3Z1D1zSNhdzKfyrl"
+  },
+  {
+   "from_": "ByoungDug Min",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-04-17",
+   "url": "https://www.facebook.com/anyangmin/posts/pfbid02FZ5rPRpuXCW2r8ML2kYcjYkvU54ubKBJBEM2EVwtzUXHUZu6Q3Z1D1zSNhdzKfyrl"
+  },
+  {
+   "from_": "민병덕",
+   "to": "민병덕",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-26",
+   "url": "https://www.instagram.com/reel/DN0QcH4WKJ2/"
+  },
+  {
+   "from_": "민병덕",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-26",
+   "url": "https://www.instagram.com/reel/DN0QcH4WKJ2/"
+  },
+  {
+   "from_": "ByoungDug Min",
+   "to": "민병덕",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-02",
+   "url": "https://www.facebook.com/anyangmin/posts/pfbid02chBgq5KLp2XnVNiuM8Ez2VgiUhsKp7pvxEgw9xTPVJwYfvFVyKdxUHSowMkWsSkPl"
+  },
+  {
+   "from_": "박희승",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-28",
+   "url": "https://www.facebook.com/namwonphs/posts/pfbid0hTaszfYGSF6Kct4hwS3L887BZhqwBB9gnn7KsWGVNth5c2sPJiJittFKqrvs7oHRl"
+  },
+  {
+   "from_": "실시간속보/화제/뉴스/포럼",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "date": "2026-11-25",
+   "url": "https://www.threads.com/@fast_news_sokbo/post/DgJKSR-j0kj"
+  },
+  {
+   "from_": "헤이뉴스 Hey.News.JTBC",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-13",
+   "url": "https://www.instagram.com/p/DHISjdHzxEM/"
+  },
+  {
+   "from_": "이상원",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-06",
+   "url": "https://www.instagram.com/reel/DKjhg8VTouh/"
+  },
+  {
+   "from_": "이상원",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-06",
+   "url": "https://www.instagram.com/reel/DKjhg8VTouh/"
+  },
+  {
+   "from_": "박주민",
+   "to": "박주민",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-02-24",
+   "url": "https://www.instagram.com/p/DGc3BImJ-gL/"
+  },
+  {
+   "from_": "박주민",
+   "to": "국회 법제사법위원회",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-02-24",
+   "url": "https://www.instagram.com/p/DGc3BImJ-gL/"
+  },
+  {
+   "from_": "이소영 중기부장관/국회의원",
+   "to": "이소영",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-02-16",
+   "url": "https://www.instagram.com/p/DGIhpqCPm6V/"
+  },
+  {
+   "from_": "더불어민주당",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-02-27",
+   "url": "https://www.instagram.com/reel/DGjy7dNPoqW/"
+  },
+  {
+   "from_": "더불어민주당",
+   "to": "윤석열",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-02-27",
+   "url": "https://www.instagram.com/reel/DGjy7dNPoqW/"
+  },
+  {
+   "from_": "유권덕",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-08-24",
+   "url": "https://www.facebook.com/yugwondeog/posts/pfbid035uNDpJXFp9LQrK6HaNkrLyJW72TLJ5H2RDYhjdq9E4c5FsbGNpRWMafrsHAZ6WTWl"
+  },
+  {
+   "from_": "대한민국 법무부",
+   "to": "법무부",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-22",
+   "url": "https://www.instagram.com/p/DMZiFYSR5tZ/"
+  },
+  {
+   "from_": "대한상공회의소 소플",
+   "to": "대한상공회의소",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-25",
+   "url": "https://www.instagram.com/p/DMguhHjyhaM/"
+  },
+  {
+   "from_": "이소영 중기부장관/국회의원",
+   "to": "이소영",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-11-09",
+   "url": "https://www.facebook.com/imsoyoung.kr/posts/pfbid0gxkLH6yTSA5T4EaiWyv7SKp6JfFESuwsf1yiRSACsEi6Z6ZH8rNFuAejwG5rka9Sl"
+  },
+  {
+   "from_": "대한민국 국무조정실·국무총리비서실",
+   "to": "국무조정실",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-09",
+   "url": "https://www.facebook.com/PrimeMinisterKR/posts/pfbid02Guj5tZ5v95ydc49ZWxjCfnEXSNFsoyvSsgdefVF6XVm1H3jingcM3uJQFsZSmHg1l"
+  },
+  {
+   "from_": "법제처",
+   "to": "법제처",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-20",
+   "url": "https://www.instagram.com/p/DXV1jOrFC6C/"
+  },
+  {
+   "from_": "김소희",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-04",
+   "url": "https://www.instagram.com/reel/DaW2hkJPKgb/"
+  },
+  {
+   "from_": "중소벤처기업부(중기부)",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-01-21",
+   "url": "https://www.instagram.com/p/DFEVJYPSGfV/"
+  },
+  {
+   "from_": "중소벤처기업부(중기부)",
+   "to": "산업통상자원부",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-01-21",
+   "url": "https://www.instagram.com/p/DFEVJYPSGfV/"
+  },
+  {
+   "from_": "중소벤처기업부(중기부)",
+   "to": "환경부",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-01-21",
+   "url": "https://www.instagram.com/p/DFEVJYPSGfV/"
+  },
+  {
+   "from_": "이형일 부총리 겸 재정경제부 장관",
+   "to": "이형일",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-07",
+   "url": "https://www.instagram.com/p/DeMUG2gzAbP/"
+  },
+  {
+   "from_": "이형일 부총리 겸 재정경제부 장관",
+   "to": "재정경제부",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-07",
+   "url": "https://www.instagram.com/p/DeMUG2gzAbP/"
+  },
+  {
+   "from_": "상계동 국회의원 김성환",
+   "to": "김성환",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-02",
+   "url": "https://www.instagram.com/p/DcxyMdGk8uO/"
+  },
+  {
+   "from_": "상계동 국회의원 김성환",
+   "to": "대한상공회의소",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-02",
+   "url": "https://www.instagram.com/p/DcxyMdGk8uO/"
+  },
+  {
+   "from_": "이소영 중기부장관/국회의원",
+   "to": "이소영",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-20",
+   "url": "https://www.instagram.com/p/DNkuUuUPOIU/"
+  },
+  {
+   "from_": "위성곤",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-16",
+   "url": "https://www.instagram.com/p/DSUqmxFiQHV/"
+  },
+  {
+   "from_": "대한민국 국회",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-04",
+   "url": "https://www.instagram.com/reel/DOKQd1O5Lf7/"
+  },
+  {
+   "from_": "이정훈",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-01-21",
+   "url": "https://www.facebook.com/reel/1215050020075774/"
+  },
+  {
+   "from_": "체크메이트",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-28",
+   "url": "https://www.instagram.com/reel/DMpez8RzxwO/"
+  },
+  {
+   "from_": "체크메이트",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-28",
+   "url": "https://www.instagram.com/reel/DMpez8RzxwO/"
+  },
+  {
+   "from_": "연금개혁청년행동",
+   "to": "윤석열",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-08",
+   "url": "https://www.instagram.com/reel/DNDvuOBztgI/"
+  },
+  {
+   "from_": "연금개혁청년행동",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-08",
+   "url": "https://www.instagram.com/reel/DNDvuOBztgI/"
+  },
+  {
+   "from_": "한국의목소리",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-18",
+   "url": "https://www.instagram.com/reel/DNfnwxSTo_n/"
+  },
+  {
+   "from_": "한국의목소리",
+   "to": "윤석열",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-18",
+   "url": "https://www.instagram.com/reel/DNfnwxSTo_n/"
+  },
+  {
+   "from_": "슈하tv",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-05",
+   "url": "https://www.instagram.com/reel/DM9knnCzCBt/"
+  },
+  {
+   "from_": "슈하tv",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-05",
+   "url": "https://www.instagram.com/reel/DM9knnCzCBt/"
+  },
+  {
+   "from_": "www.farmus.kr",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-09",
+   "url": "https://www.instagram.com/reel/DKrPbgSREaP/"
+  },
+  {
+   "from_": "www.farmus.kr",
+   "to": "박희승",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-09",
+   "url": "https://www.instagram.com/reel/DKrPbgSREaP/"
   }
  ],
  "totals": {
-  "posts": 1231,
+  "posts": 1325,
   "channels": 12,
   "collecting": 3,
-  "edges": 669
+  "edges": 747
  }
 }
