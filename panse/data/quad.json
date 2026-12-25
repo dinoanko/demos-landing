@@ -131,5 +131,67 @@
   "gov_entities_before": 148,
   "gov_entities_after": 146,
   "source": "bottleneck-log/2026-12-25-1654-gov-merge.csv + panse-held-edges-2026-12-25/edges-seminar-copresence.csv"
+ },
+ "govAxisStrict1654": {
+  "note": "held 접촉층(동석·공동주최·전관·임원진) 승격가능 쌍을 정부 축 정의 2층으로 재계량한 후보 레이어. 동석은 접촉이지 입장·동의가 아니며 기존 quad 간선 수(org-gov 0, company-gov 0)와 합산 금지. 본층=중앙행정기관+지자체, 하위층=공공기관·공기업+국책연구, 제외=대학·국회·기타. 산업통상자원부→산업통상부 병합 적용 후 수치.",
+  "org-gov": {
+   "본층": 2568,
+   "하위층": 999,
+   "제외": 62,
+   "전체": 3629
+  },
+  "company-gov": {
+   "본층": 1079,
+   "하위층": 350,
+   "제외": 22,
+   "전체": 1451
+  },
+  "gov_nodes_after_merge": 157,
+  "source": "panse-gov-edges-2026-12-25/delta-1654/summary.json"
+ },
+ "companyOrg1654": {
+  "note": "기업탭 114곳 소속 채움 로컬 대조. 접촉만 채워진 곳은 소속이 아니며 기존 기업-단체 간선 7,292와 합산 금지. 신규 임원 쌍 3개는 후보층.",
+  "company_tab_total": 114,
+  "filled_before": 33,
+  "filled_after": 75,
+  "filled_membership_basis": 35,
+  "filled_contact_only": 7,
+  "still_blank": 39,
+  "new_unique_pairs_vs_portfolio": 72,
+  "new_executive_pairs": 3,
+  "new_contact_pairs_already_in_held": 69,
+  "source": "panse-sixpair-edges-2026-12-25/delta-1654-company-org/summary.json",
+  "raw_summary_keys": [
+   "generated",
+   "basis",
+   "denominator",
+   "filled_before",
+   "empty_before",
+   "filled_after",
+   "empty_after",
+   "filled_sosok",
+   "filled_contact_only",
+   "still_blank",
+   "existing_unique_pairs_4902",
+   "new_unique_pairs",
+   "new_by_cat",
+   "new_by_source",
+   "companies_with_new_pairs",
+   "rejected",
+   "alias_filled",
+   "caveats"
+  ]
+ },
+ "hostCensus1654": {
+  "note": "호스트 3곳(www.phaidd.or.kr·kjccej.or.kr·www.gjmunin.or.kr) 순회, 전수 미완. 간선 후보 10건은 후보층이며 기존 간선 수와 합산 금지.",
+  "hosts": 3,
+  "edge_candidates": 10,
+  "by_pair": {
+   "기업-단체": 1,
+   "단체-의회": 1,
+   "단체-정부": 4,
+   "단체-단체": 4
+  },
+  "source": "org-census-2026-12-25/host-1654/summary.json"
  }
 }
