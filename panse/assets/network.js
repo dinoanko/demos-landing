@@ -189,19 +189,31 @@
         '</div>';
 
       /* ---- 세미나 로비 섹션 ---- */
-      var partnerRows = partners.map(function (p) {
-        var isLaw = p.k === '의원';
-        var nm;
-        if (isLaw) nm = '<a href="#" data-net="' + esc(p.n) + '">' + esc(p.n) + '</a>' + (p.p ? ' <span class="nm">' + esc(p.p) + '</span>' : '');
-        else if (p.m && p.k === '단체') nm = '<a href="#org/' + enc(p.n) + '">' + esc(p.n) + '</a>';
-        else nm = esc(p.n);
-        var via = [];
-        if ((p.v || []).indexOf('세미나 공동주최') >= 0) via.push('세미나 공동주최');
-        if ((p.v || []).indexOf('단체 접점') >= 0) via.push('단체 접점' + (p.ct ? ' · ' + p.ct : ''));
-        var role = p.role ? ' <span class="nm">(' + esc(p.role) + ')</span>' : '';
-        return '<tr><td>' + nm + '</td><td>' + kindBadge(p.k) + '</td><td class="sl-n">' + num(p.c) + '</td><td class="sl-via">' + esc(via.join(' / ')) + role + '</td></tr>';
-      }).join('');
-
+      function partnerRowsOf(list) {
+        return list.map(function (p) {
+          var isLaw = p.k === '의원';
+          var nm;
+          if (isLaw) nm = '<a href="#" data-net="' + esc(p.n) + '">' + esc(p.n) + '</a>' + (p.p ? ' <span class="nm">' + esc(p.p) + '</span>' : '');
+          else if (p.m && p.k === '단체') nm = '<a href="#org/' + enc(p.n) + '">' + esc(p.n) + '</a>';
+          else nm = esc(p.n);
+          var via = [];
+          if ((p.v || []).indexOf('세미나 공동주최') >= 0) via.push('세미나 공동주최');
+          if ((p.v || []).indexOf('단체 접점') >= 0) via.push('단체 접점' + (p.ct ? ' · ' + p.ct : ''));
+          var role = p.role ? ' <span class="nm">(' + esc(p.role) + ')</span>' : '';
+          return '<tr><td>' + nm + '</td><td>' + kindBadge(p.k) + '</td><td class="sl-n">' + num(p.c) + '</td><td class="sl-via">' + esc(via.join(' / ')) + role + '</td></tr>';
+        }).join('');
+      }
+      function partnerTable(list) {
+        return '<table class="sl-rank"><thead><tr><th>상대</th><th>구분</th><th>횟수</th><th>근거</th></tr></thead><tbody>' + partnerRowsOf(list) + '</tbody></table>';
+      }
+      var orgPartners = partners.filter(function (p) { return p.k !== '의원'; });
+      var lawPartners = partners.filter(function (p) { return p.k === '의원'; });
+      var rankBlock = '';
+      if (partners.length) {
+        rankBlock = '<h4>' + (hasHostPartners ? '세미나 공동주최 상대 랭킹' : '단체 접점 상대 랭킹') + ' <span class="sl-cnt">' + num(partners.length) + '곳</span></h4>' +
+          (orgPartners.length ? '<div class="sl-sub">외부 단체·기업·기관 <b>' + num(orgPartners.length) + '</b>곳</div>' + partnerTable(orgPartners) : '') +
+          (lawPartners.length ? '<div class="sl-sub">동료 의원 <b>' + num(lawPartners.length) + '</b>명</div>' + partnerTable(lawPartners) : '');
+      }
       var semHtml = semRows.map(function (s) {
         var hostTxt = (s.h || []).map(function (x) { return esc(x); }).join(' · ') + (s.ho ? ' 등' : '');
         var orgTxt = (s.orgs || []).map(function (o) {
@@ -214,7 +226,6 @@
           ' <span class="nm">' + esc(day(s.d)) + (s.pl ? ' · ' + esc(s.pl) : '') + (s.st ? ' · ' + esc(s.st) : '') + '</span></div>' +
           '<div class="sl-sem-m">공동주최 <b>' + hostTxt + '</b>' + (orgTxt ? '<br>외부 기관·단체 ' + orgTxt : '') + '</div></li>';
       }).join('');
-
       var conHtml = contacts.map(function (c) {
         var cu = safeUrl(c.u);
         return '<li class="sl-sem"><div class="sl-sem-t">' +
@@ -222,7 +233,6 @@
           ' <span class="nm">' + esc(day(c.d)) + ' · ' + esc(c.ty) + ' · ' + esc(c.org) + '</span></div>' +
           (c.iss ? '<div class="sl-sem-m">' + esc(c.iss) + '</div>' : '') + '</li>';
       }).join('');
-
       var cov = sl.coverage || {};
       var agg = cov.aggregate || {};
       var emptyLobby = '<div class="sl-empty"><b>공개 세미나 공동주최 기록 없음</b><br>' +
@@ -230,12 +240,8 @@
           ? '국회 정책세미나 전수 23,483건 집계에는 주최 ' + num(hostTotal) + '건으로 잡히지만, 개별 세미나 제목·일자·공동주최 상대가 붙는 공개 상세 표본(2026년 수집 278건)에는 이 의원 주최 세미나가 없습니다.'
           : '국회 정책세미나 전수 23,483건 집계에도 이 의원 주최 기록이 없습니다.') +
         '</div>';
-
       var seminarSection =
-        (partners.length
-          ? '<h4>' + (hasHostPartners ? '세미나 공동주최 상대 랭킹' : '단체 접점 상대 랭킹') + ' <span class="sl-cnt">' + num(partners.length) + '곳</span></h4>' +
-            '<table class="sl-rank"><thead><tr><th>상대</th><th>구분</th><th>횟수</th><th>근거</th></tr></thead><tbody>' + partnerRows + '</tbody></table>'
-          : '') +
+        rankBlock +
         (semRows.length
           ? '<h4>실제 세미나 — 제목·일자·출처 <span class="sl-cnt">' + num(semRows.length) + '건</span></h4><ul class="sl-sems">' + semHtml + '</ul>'
           : emptyLobby) +

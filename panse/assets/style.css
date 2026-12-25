@@ -1082,3 +1082,5 @@ details.audit-detail[open] summary::before { content:"－ "; }
 #lawmakers-15-22 table.lm-table td.sem-col .netnum { font-size: 14px; color: var(--accent); border-bottom-color: var(--accent); }
 .sem-bar { display: inline-block; height: 5px; background: var(--accent); vertical-align: middle; margin-left: 5px; max-width: 70px; }
 .netw-svg-wrap text { paint-order: stroke; stroke: var(--panel); stroke-width: 2.6px; stroke-linejoin: round; }
+.sl-sub { font-size: 11px; font-weight: 800; color: var(--ink-2); margin: 10px 0 3px; padding-bottom: 2px; border-bottom: 1px solid var(--line-strong); }
+.sl-sub b { font-family: var(--mono); color: var(--accent); }
