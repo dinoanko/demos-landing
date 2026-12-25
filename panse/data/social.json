@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-25",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 06:54 델타 +88건 병합(1496→1584, 노란봉투법/간호법/플랫폼노동/학교폭력/스토킹·교제폭력/자원순환/수소경제/바이오·신약 얇은 쟁점 8개 각 11건 보강), 언급 간선 후보 +88건(언급은 입장 아님). 막힘 8채널 유지.",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 07:54 델타 +88건 병합(1584→1672, 망사용료/사교육/식품원산지/공유숙박/병역/이민노동/AI저작권/선거제도 얇은 쟁점 8개 각 11건 보강), 언급 간선 후보 +88건(언급은 입장 아님). 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 172,
+   "collected": 182,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 1022,
+   "collected": 1088,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 382,
+   "collected": 394,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -877,6 +877,151 @@
    ]
   },
   {
+   "issue": "이민·외국인노동(신규 후보)",
+   "posts": 29,
+   "platforms": {
+    "instagram": 17,
+    "facebook": 11,
+    "threads": 1
+   },
+   "stance": {
+    "neutral": 9,
+    "for": 4,
+    "concern": 10,
+    "against": 1,
+    "explain": 5
+   },
+   "likes_known": 17981,
+   "comments_known": 844,
+   "top": [
+    {
+     "id": "soc-1647",
+     "issue": "이민·외국인노동(신규 후보)",
+     "platform": "facebook",
+     "author": "목포MBC News",
+     "date": "2025-09-19",
+     "title": "농업의 외국인 계절근로자 의존 심화 보도",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 7600,
+     "comments": 110,
+     "url": "https://www.facebook.com/mpmbcnews/videos/1790155808302075/",
+     "mentions": [
+      "목포MBC"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1642",
+     "issue": "이민·외국인노동(신규 후보)",
+     "platform": "instagram",
+     "author": "나경원",
+     "date": "2026-10-14",
+     "title": "국정감사에서 외국인 실업 관련 고용노동부 질의",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 6900,
+     "comments": 250,
+     "url": "https://www.instagram.com/reel/DeeUU_tyfN2/",
+     "mentions": [
+      "대한민국 고용노동부",
+      "대한민국 국회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1641",
+     "issue": "이민·외국인노동(신규 후보)",
+     "platform": "instagram",
+     "author": "정성호",
+     "date": "2026-03-03",
+     "title": "법무장관의 이민정책 관련 공식 발표",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 950,
+     "comments": 240,
+     "url": "https://www.instagram.com/p/DVbGTDCk0Ux/",
+     "mentions": [
+      "대한민국 법무부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "AI 저작권(신규 후보)",
+   "posts": 29,
+   "platforms": {
+    "instagram": 22,
+    "facebook": 4,
+    "threads": 3
+   },
+   "stance": {
+    "neutral": 10,
+    "concern": 8,
+    "for": 3,
+    "explain": 6,
+    "against": 2
+   },
+   "likes_known": 90197,
+   "comments_known": 3968,
+   "top": [
+    {
+     "id": "soc-0627",
+     "issue": "AI 저작권(신규 후보)",
+     "platform": "facebook",
+     "author": "Forks Over Knives",
+     "date": "2026-12-12",
+     "title": "앤트로픽 CEO·도서 학습 그래픽",
+     "stance": "concern",
+     "likes": 60000,
+     "comments": 2100,
+     "url": "https://www.facebook.com/forksoverknives/posts/pfbid0V3b89P69x7pRqZjBjtDDzUAmSRWzXpNwmiZ1AQiunyTmfAFWpuRtkXkdthLDxS7Nl",
+     "mentions": [
+      "앤트로픽"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 22:54 델타"
+    },
+    {
+     "id": "soc-0626",
+     "issue": "AI 저작권(신규 후보)",
+     "platform": "facebook",
+     "author": "Joseph Gordon-Levitt",
+     "date": "2026-05-26",
+     "title": "AI는 집단지성, 창작자 보상 주장 발언",
+     "stance": "concern",
+     "likes": 15000,
+     "comments": 820,
+     "url": "https://www.facebook.com/reel/981078787859790/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 22:54 델타"
+    },
+    {
+     "id": "soc-1659",
+     "issue": "AI 저작권(신규 후보)",
+     "platform": "instagram",
+     "author": "Sophia Smith Galer",
+     "date": "2025-03-21",
+     "title": "해적판 도서 데이터베이스 LibGen의 AI 학습 활용 문제 제기",
+     "stance": "against",
+     "stance_ko": "반대",
+     "likes": 2700,
+     "comments": 50,
+     "url": "https://www.instagram.com/reel/DHdZQSNIiQ9/",
+     "mentions": [
+      "LibGen"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
    "issue": "노인돌봄·장기요양(신규 후보)",
    "posts": 29,
    "platforms": {
@@ -940,6 +1085,148 @@
      "comments": 23,
      "url": "https://www.facebook.com/reel/1513988833152847/",
      "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "posts": 29,
+   "platforms": {
+    "instagram": 20,
+    "facebook": 5,
+    "youtube": 2,
+    "threads": 2
+   },
+   "stance": {
+    "neutral": 15,
+    "for": 3,
+    "explain": 7,
+    "against": 1,
+    "concern": 3
+   },
+   "likes_known": 35939,
+   "comments_known": 7219,
+   "top": [
+    {
+     "id": "soc-0838",
+     "issue": "병역·선택적 모병제(신규 후보)",
+     "platform": "instagram",
+     "author": "한국청년미디어",
+     "date": "2026-08-13",
+     "title": "선택적 모병제 관련 뉴스 클립",
+     "stance": "neutral",
+     "likes": 8400,
+     "comments": 1100,
+     "url": "https://www.instagram.com/reel/Db-AnV2BwXd/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 23:54 델타"
+    },
+    {
+     "id": "soc-1639",
+     "issue": "병역·선택적 모병제(신규 후보)",
+     "platform": "instagram",
+     "author": "해피업 이슈 유머",
+     "date": "2026-04-10",
+     "title": "군 인력 정책과 모병제 논의 캐러셀",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 4800,
+     "comments": 610,
+     "url": "https://www.instagram.com/p/DW7hyIUiQG5/",
+     "mentions": [
+      "대한민국 국방부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1638",
+     "issue": "병역·선택적 모병제(신규 후보)",
+     "platform": "instagram",
+     "author": "암행어사",
+     "date": "2026-08-14",
+     "title": "이재명 대통령 선택적 모병제 추진 게시",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 4500,
+     "comments": 380,
+     "url": "https://www.instagram.com/p/DcAnMUvR5s5/",
+     "mentions": [
+      "대한민국 정부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "posts": 29,
+   "platforms": {
+    "instagram": 22,
+    "threads": 7
+   },
+   "stance": {
+    "neutral": 16,
+    "concern": 9,
+    "explain": 3,
+    "for": 1
+   },
+   "likes_known": 9617,
+   "comments_known": 354,
+   "top": [
+    {
+     "id": "soc-0892",
+     "issue": "공유숙박·민박 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "Tingssam's Decoding Korea",
+     "date": "2025-06-04",
+     "title": "한국 정부 공유숙박 규제 안내",
+     "stance": "neutral",
+     "likes": 4900,
+     "comments": 140,
+     "url": "https://www.instagram.com/reel/DKdmfr6T1F0/",
+     "mentions": [
+      "에어비앤비"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0888",
+     "issue": "공유숙박·민박 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "여행에미치다",
+     "date": "2026-10-28",
+     "title": "에어비앤비 정책 변경 해설",
+     "stance": "neutral",
+     "likes": 1300,
+     "comments": 29,
+     "url": "https://www.instagram.com/p/DfBXr7YAetX/",
+     "mentions": [
+      "에어비앤비"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1621",
+     "issue": "공유숙박·민박 규제(신규 후보)",
+     "platform": "threads",
+     "author": "숙소열사",
+     "date": "2026-09-12",
+     "title": "불법숙박 신고에 대한 보건소 답변 공개",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 1200,
+     "comments": 61,
+     "url": "https://www.threads.com/@sookso_10_4/post/DdLaU7YjzuQ",
+     "mentions": [
+      "삼척시보건소"
+     ],
      "checked": "2026-12-26",
      "source": "social.search 공개검색"
     }
@@ -1020,6 +1307,79 @@
    ]
   },
   {
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "posts": 28,
+   "platforms": {
+    "facebook": 16,
+    "instagram": 11,
+    "threads": 1
+   },
+   "stance": {
+    "for": 12,
+    "neutral": 5,
+    "concern": 7,
+    "against": 1,
+    "explain": 3
+   },
+   "likes_known": 5294,
+   "comments_known": 602,
+   "top": [
+    {
+     "id": "soc-0491",
+     "issue": "선거제도·정치개혁(신규 후보)",
+     "platform": "facebook",
+     "author": "황교안 Hwang Kyo-ahn",
+     "date": "2026-11-28",
+     "title": "정치개혁 7: 비례대표 국회의원 숫자 확 줄이기",
+     "stance": "for",
+     "likes": 1700,
+     "comments": 310,
+     "url": "https://www.facebook.com/promisehwang/posts/pfbid0ULjk1paqJw26hMiYCz1YbbPWsofNUrpJdhS3tkCd1kABRNkEfoGsxeax2HddfWyul",
+     "mentions": [
+      "황교안"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1667",
+     "issue": "선거제도·정치개혁(신규 후보)",
+     "platform": "instagram",
+     "author": "용혜인",
+     "date": "2026-01-21",
+     "title": "국회 앞 정치개혁 촉구 시민 기자회견",
+     "stance": "for",
+     "stance_ko": "찬성",
+     "likes": 940,
+     "comments": 15,
+     "url": "https://www.instagram.com/p/DTwsj5kkrny/",
+     "mentions": [
+      "국회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1662",
+     "issue": "선거제도·정치개혁(신규 후보)",
+     "platform": "facebook",
+     "author": "조국",
+     "date": "2026-03-11",
+     "title": "조국혁신당 3Z정치개혁특위의 선거구 개편 인포그래픽",
+     "stance": "for",
+     "stance_ko": "찬성",
+     "likes": 420,
+     "comments": 7,
+     "url": "https://www.facebook.com/kukcho/posts/pfbid0AwPktoN8RNKMETcaF72fUrdUmQfbcygyurKFvi2aB3ZfZiLzttEwpfrQYpJ4VyBpl",
+     "mentions": [
+      "조국혁신당"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
    "issue": "프랜차이즈·가맹사업(신규 후보)",
    "posts": 28,
    "platforms": {
@@ -1088,6 +1448,76 @@
    ]
   },
   {
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "posts": 28,
+   "platforms": {
+    "instagram": 25,
+    "facebook": 1,
+    "threads": 2
+   },
+   "stance": {
+    "neutral": 11,
+    "concern": 8,
+    "against": 2,
+    "for": 1,
+    "explain": 6
+   },
+   "likes_known": 35845,
+   "comments_known": 11010,
+   "top": [
+    {
+     "id": "soc-1035",
+     "issue": "사교육·대학입시 개편(신규 후보)",
+     "platform": "instagram",
+     "author": "중앙일보",
+     "date": "2026-09-16",
+     "title": "대입 원서 마감 후 접수 취소 청원 2만 명 보도",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 4700,
+     "comments": 160,
+     "url": "https://www.instagram.com/p/DdWPJeHATEX/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1034",
+     "issue": "사교육·대학입시 개편(신규 후보)",
+     "platform": "instagram",
+     "author": "JTBCNEWS",
+     "date": "2025-08-28",
+     "title": "학교폭력 기록 대입 의무 반영 보도",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 4200,
+     "comments": 320,
+     "url": "https://www.instagram.com/reel/DN4xR5_gawl/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1605",
+     "issue": "사교육·대학입시 개편(신규 후보)",
+     "platform": "instagram",
+     "author": "비빔밥",
+     "date": "2026-08-03",
+     "title": "정부 대입 개편안을 비판하는 카드뉴스",
+     "stance": "against",
+     "stance_ko": "반대",
+     "likes": 3800,
+     "comments": 540,
+     "url": "https://www.instagram.com/p/DbkbVdiktOQ/",
+     "mentions": [
+      "정부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
    "issue": "플라스틱·일회용품 규제(신규 후보)",
    "posts": 28,
    "platforms": {
@@ -1149,6 +1579,77 @@
      "url": "https://www.instagram.com/p/DSYZ3Mvk-1H/",
      "mentions": [
       "스타벅스"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "posts": 28,
+   "platforms": {
+    "facebook": 2,
+    "instagram": 23,
+    "threads": 3
+   },
+   "stance": {
+    "neutral": 15,
+    "concern": 8,
+    "against": 1,
+    "explain": 4
+   },
+   "likes_known": 42800,
+   "comments_known": 4471,
+   "top": [
+    {
+     "id": "soc-1077",
+     "issue": "식품 원산지·안전 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "한국의목소리",
+     "date": "2025-10-06",
+     "title": "급식 원산지 인증제 폐지 계획 경고",
+     "stance": "against",
+     "stance_ko": "반대",
+     "likes": 24000,
+     "comments": 2100,
+     "url": "https://www.instagram.com/reel/DPchvZIE9PD/",
+     "mentions": [
+      "이재명"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1072",
+     "issue": "식품 원산지·안전 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "자유의날개",
+     "date": "2025-10-14",
+     "title": "쌀·돼지고기 혼합 원산지 표시 문제 제기",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 7000,
+     "comments": 670,
+     "url": "https://www.instagram.com/p/DPxvvrRE7HM/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1612",
+     "issue": "식품 원산지·안전 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "jk팩트체크",
+     "date": "2026-09-26",
+     "title": "광주 시장 원산지 표시 속임 현장 검증 보도",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 3200,
+     "comments": 220,
+     "url": "https://www.instagram.com/reel/DdwNC3Mp1cQ/",
+     "mentions": [
+      "원산지 표시제"
      ],
      "checked": "2026-12-26",
      "source": "social.search 공개검색"
@@ -1574,6 +2075,78 @@
      "url": "https://www.instagram.com/reel/DgaCRvNmX1g/",
      "mentions": [],
      "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "망사용료·네트워크(신규 후보)",
+   "posts": 26,
+   "platforms": {
+    "instagram": 15,
+    "threads": 4,
+    "facebook": 7
+   },
+   "stance": {
+    "concern": 9,
+    "neutral": 6,
+    "for": 1,
+    "explain": 10
+   },
+   "likes_known": 10481,
+   "comments_known": 266,
+   "top": [
+    {
+     "id": "soc-1587",
+     "issue": "망사용료·네트워크(신규 후보)",
+     "platform": "instagram",
+     "author": "Doug Sharpe",
+     "date": "2025-06-29",
+     "title": "오징어게임 흥행 이후 망사용료 분쟁 해설",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 7800,
+     "comments": 74,
+     "url": "https://www.instagram.com/reel/DLc0yQDJF2o/",
+     "mentions": [
+      "넷플릭스"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0906",
+     "issue": "망사용료·네트워크(신규 후보)",
+     "platform": "instagram",
+     "author": "이상휘",
+     "date": "2025-11-03",
+     "title": "과방위 국정감사 망사용료 질의",
+     "stance": "concern",
+     "likes": 1800,
+     "comments": 160,
+     "url": "https://www.instagram.com/reel/DQlV-BKkeN-/",
+     "mentions": [
+      "이상휘",
+      "과학기술정보통신부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0907",
+     "issue": "망사용료·네트워크(신규 후보)",
+     "platform": "instagram",
+     "author": "layer 레이어",
+     "date": "2025-10-13",
+     "title": "구글 망사용료 이슈 그래픽",
+     "stance": "neutral",
+     "likes": 430,
+     "comments": 19,
+     "url": "https://www.instagram.com/p/DPvckwcEuaE/",
+     "mentions": [
+      "구글"
+     ],
+     "checked": "2026-12-26",
      "source": "social.search 공개검색"
     }
    ]
@@ -4036,552 +4609,6 @@
       "테슬라"
      ],
      "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "이민·외국인노동(신규 후보)",
-   "posts": 18,
-   "platforms": {
-    "instagram": 9,
-    "facebook": 8,
-    "threads": 1
-   },
-   "stance": {
-    "neutral": 9,
-    "for": 2,
-    "concern": 6,
-    "against": 1
-   },
-   "likes_known": 469,
-   "comments_known": 26,
-   "top": [
-    {
-     "id": "soc-0486",
-     "issue": "이민·외국인노동(신규 후보)",
-     "platform": "facebook",
-     "author": "GB Ko",
-     "date": "2026-12-16",
-     "title": "외국인력 통합지원 로드맵 국회토론회 기록",
-     "stance": "neutral",
-     "likes": 75,
-     "comments": 3,
-     "url": "https://www.facebook.com/P.Kogibok/posts/pfbid0KCy5J9X2jwEPko3g797QRErkpWUMmNCKYv5iAiQzmpt4f7VptPRb9AJuntq27QiHl",
-     "mentions": [
-      "국회"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0474",
-     "issue": "이민·외국인노동(신규 후보)",
-     "platform": "facebook",
-     "author": "조국혁신당",
-     "date": "2026-11-06",
-     "title": "민생기병대 포천 이주노동자센터 현장 방문",
-     "stance": "for",
-     "likes": 73,
-     "comments": 3,
-     "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid0ZvrnpFfqoUsTcoYS9Z2kvyZwnmcJGiy1Cy6iAfQUyLBFG45Z7361xUHJJFLjrhHbl",
-     "mentions": [
-      "조국혁신당"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0484",
-     "issue": "이민·외국인노동(신규 후보)",
-     "platform": "instagram",
-     "author": "임미애",
-     "date": "2026-10-12",
-     "title": "국정감사 외국인 계절노동자 제도 질의",
-     "stance": "concern",
-     "likes": 62,
-     "comments": 2,
-     "url": "https://www.instagram.com/reel/DeYirPNtpsY/",
-     "mentions": [
-      "임미애",
-      "농림축산식품부"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "AI 저작권(신규 후보)",
-   "posts": 18,
-   "platforms": {
-    "instagram": 11,
-    "facebook": 4,
-    "threads": 3
-   },
-   "stance": {
-    "neutral": 10,
-    "concern": 7,
-    "for": 1
-   },
-   "likes_known": 82780,
-   "comments_known": 3198,
-   "top": [
-    {
-     "id": "soc-0627",
-     "issue": "AI 저작권(신규 후보)",
-     "platform": "facebook",
-     "author": "Forks Over Knives",
-     "date": "2026-12-12",
-     "title": "앤트로픽 CEO·도서 학습 그래픽",
-     "stance": "concern",
-     "likes": 60000,
-     "comments": 2100,
-     "url": "https://www.facebook.com/forksoverknives/posts/pfbid0V3b89P69x7pRqZjBjtDDzUAmSRWzXpNwmiZ1AQiunyTmfAFWpuRtkXkdthLDxS7Nl",
-     "mentions": [
-      "앤트로픽"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    },
-    {
-     "id": "soc-0626",
-     "issue": "AI 저작권(신규 후보)",
-     "platform": "facebook",
-     "author": "Joseph Gordon-Levitt",
-     "date": "2026-05-26",
-     "title": "AI는 집단지성, 창작자 보상 주장 발언",
-     "stance": "concern",
-     "likes": 15000,
-     "comments": 820,
-     "url": "https://www.facebook.com/reel/981078787859790/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    },
-    {
-     "id": "soc-0619",
-     "issue": "AI 저작권(신규 후보)",
-     "platform": "threads",
-     "author": "NPR",
-     "date": "2025-06-12",
-     "title": "디즈니·유니버설, 미드저니 저작권 소송 보도",
-     "stance": "neutral",
-     "likes": 1700,
-     "comments": 59,
-     "url": "https://www.threads.com/@npr/post/DK0GSkRoTh6",
-     "mentions": [
-      "디즈니",
-      "유니버설",
-      "미드저니"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    }
-   ]
-  },
-  {
-   "issue": "병역·선택적 모병제(신규 후보)",
-   "posts": 18,
-   "platforms": {
-    "instagram": 13,
-    "facebook": 3,
-    "youtube": 2
-   },
-   "stance": {
-    "neutral": 15,
-    "for": 3
-   },
-   "likes_known": 19680,
-   "comments_known": 3032,
-   "top": [
-    {
-     "id": "soc-0838",
-     "issue": "병역·선택적 모병제(신규 후보)",
-     "platform": "instagram",
-     "author": "한국청년미디어",
-     "date": "2026-08-13",
-     "title": "선택적 모병제 관련 뉴스 클립",
-     "stance": "neutral",
-     "likes": 8400,
-     "comments": 1100,
-     "url": "https://www.instagram.com/reel/Db-AnV2BwXd/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    },
-    {
-     "id": "soc-0839",
-     "issue": "병역·선택적 모병제(신규 후보)",
-     "platform": "instagram",
-     "author": "생활꿀통",
-     "date": "2026-08-14",
-     "title": "선택적 모병제 군 정책 뉴스 캐러셀",
-     "stance": "neutral",
-     "likes": 2300,
-     "comments": 520,
-     "url": "https://www.instagram.com/p/DcAnoT6k7dw/",
-     "mentions": [
-      "이재명"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    },
-    {
-     "id": "soc-0832",
-     "issue": "병역·선택적 모병제(신규 후보)",
-     "platform": "instagram",
-     "author": "IAM MAGAZINE | 아이엠 매거진",
-     "date": "2026-08-14",
-     "title": "신병교육대 입영 사진 게시",
-     "stance": "neutral",
-     "likes": 1700,
-     "comments": 78,
-     "url": "https://www.instagram.com/p/DcAu55lRzGf/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    }
-   ]
-  },
-  {
-   "issue": "공유숙박·민박 규제(신규 후보)",
-   "posts": 18,
-   "platforms": {
-    "instagram": 15,
-    "threads": 3
-   },
-   "stance": {
-    "neutral": 16,
-    "concern": 2
-   },
-   "likes_known": 8100,
-   "comments_known": 242,
-   "top": [
-    {
-     "id": "soc-0892",
-     "issue": "공유숙박·민박 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "Tingssam's Decoding Korea",
-     "date": "2025-06-04",
-     "title": "한국 정부 공유숙박 규제 안내",
-     "stance": "neutral",
-     "likes": 4900,
-     "comments": 140,
-     "url": "https://www.instagram.com/reel/DKdmfr6T1F0/",
-     "mentions": [
-      "에어비앤비"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0888",
-     "issue": "공유숙박·민박 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "여행에미치다",
-     "date": "2026-10-28",
-     "title": "에어비앤비 정책 변경 해설",
-     "stance": "neutral",
-     "likes": 1300,
-     "comments": 29,
-     "url": "https://www.instagram.com/p/DfBXr7YAetX/",
-     "mentions": [
-      "에어비앤비"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0894",
-     "issue": "공유숙박·민박 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "에크케",
-     "date": "2025-08-21",
-     "title": "국내 에어비앤비 숙소 41% 불법 보도",
-     "stance": "concern",
-     "likes": 1100,
-     "comments": 34,
-     "url": "https://www.instagram.com/p/DNmcPziSnHi/",
-     "mentions": [
-      "에어비앤비"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "선거제도·정치개혁(신규 후보)",
-   "posts": 17,
-   "platforms": {
-    "facebook": 11,
-    "instagram": 5,
-    "threads": 1
-   },
-   "stance": {
-    "for": 5,
-    "neutral": 5,
-    "concern": 6,
-    "against": 1
-   },
-   "likes_known": 1935,
-   "comments_known": 331,
-   "top": [
-    {
-     "id": "soc-0491",
-     "issue": "선거제도·정치개혁(신규 후보)",
-     "platform": "facebook",
-     "author": "황교안 Hwang Kyo-ahn",
-     "date": "2026-11-28",
-     "title": "정치개혁 7: 비례대표 국회의원 숫자 확 줄이기",
-     "stance": "for",
-     "likes": 1700,
-     "comments": 310,
-     "url": "https://www.facebook.com/promisehwang/posts/pfbid0ULjk1paqJw26hMiYCz1YbbPWsofNUrpJdhS3tkCd1kABRNkEfoGsxeax2HddfWyul",
-     "mentions": [
-      "황교안"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0494",
-     "issue": "선거제도·정치개혁(신규 후보)",
-     "platform": "instagram",
-     "author": "노회찬재단",
-     "date": "2026-10-08",
-     "title": "준연동형 비례제를 넘는 선거제도 개혁 대안 세미나",
-     "stance": "neutral",
-     "likes": 70,
-     "comments": null,
-     "url": "https://www.instagram.com/p/DeOZqBOAJq4/",
-     "mentions": [
-      "노회찬재단"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0495",
-     "issue": "선거제도·정치개혁(신규 후보)",
-     "platform": "facebook",
-     "author": "Munjong Yu",
-     "date": "2026-12-05",
-     "title": "지방자치 개혁과제: 청년 의무공천·여성 대표성",
-     "stance": "for",
-     "likes": 35,
-     "comments": 3,
-     "url": "https://www.facebook.com/munjong.yu.9/posts/pfbid02zeUWXUhhLx27bGzLvvp2NjFyoDQQjPwY95w1qEYWsW2tjUgVrubgBdoVtte3Lxuil",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "사교육·대학입시 개편(신규 후보)",
-   "posts": 17,
-   "platforms": {
-    "instagram": 14,
-    "facebook": 1,
-    "threads": 2
-   },
-   "stance": {
-    "neutral": 11,
-    "concern": 5,
-    "against": 1
-   },
-   "likes_known": 19976,
-   "comments_known": 9107,
-   "top": [
-    {
-     "id": "soc-1035",
-     "issue": "사교육·대학입시 개편(신규 후보)",
-     "platform": "instagram",
-     "author": "중앙일보",
-     "date": "2026-09-16",
-     "title": "대입 원서 마감 후 접수 취소 청원 2만 명 보도",
-     "stance": "concern",
-     "stance_ko": "우려",
-     "likes": 4700,
-     "comments": 160,
-     "url": "https://www.instagram.com/p/DdWPJeHATEX/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1034",
-     "issue": "사교육·대학입시 개편(신규 후보)",
-     "platform": "instagram",
-     "author": "JTBCNEWS",
-     "date": "2025-08-28",
-     "title": "학교폭력 기록 대입 의무 반영 보도",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 4200,
-     "comments": 320,
-     "url": "https://www.instagram.com/reel/DN4xR5_gawl/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1032",
-     "issue": "사교육·대학입시 개편(신규 후보)",
-     "platform": "instagram",
-     "author": "한국의목소리",
-     "date": "2026-11-04",
-     "title": "선행학습 금지법 비판 개관",
-     "stance": "against",
-     "stance_ko": "반대",
-     "likes": 2200,
-     "comments": 240,
-     "url": "https://www.instagram.com/p/DfUHL59E0LC/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "식품 원산지·안전 규제(신규 후보)",
-   "posts": 17,
-   "platforms": {
-    "facebook": 2,
-    "instagram": 14,
-    "threads": 1
-   },
-   "stance": {
-    "neutral": 15,
-    "concern": 1,
-    "against": 1
-   },
-   "likes_known": 33248,
-   "comments_known": 2921,
-   "top": [
-    {
-     "id": "soc-1077",
-     "issue": "식품 원산지·안전 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "한국의목소리",
-     "date": "2025-10-06",
-     "title": "급식 원산지 인증제 폐지 계획 경고",
-     "stance": "against",
-     "stance_ko": "반대",
-     "likes": 24000,
-     "comments": 2100,
-     "url": "https://www.instagram.com/reel/DPchvZIE9PD/",
-     "mentions": [
-      "이재명"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1072",
-     "issue": "식품 원산지·안전 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "자유의날개",
-     "date": "2025-10-14",
-     "title": "쌀·돼지고기 혼합 원산지 표시 문제 제기",
-     "stance": "concern",
-     "stance_ko": "우려",
-     "likes": 7000,
-     "comments": 670,
-     "url": "https://www.instagram.com/p/DPxvvrRE7HM/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1082",
-     "issue": "식품 원산지·안전 규제(신규 후보)",
-     "platform": "threads",
-     "author": "yyuuna",
-     "date": "2026-10-26",
-     "title": "식품 원산지 표시 대상 29개 품목 정리",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 1700,
-     "comments": 110,
-     "url": "https://www.threads.com/@ppzz_11223/post/De8gcskEqPF",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "망사용료·네트워크(신규 후보)",
-   "posts": 15,
-   "platforms": {
-    "instagram": 8,
-    "threads": 2,
-    "facebook": 5
-   },
-   "stance": {
-    "concern": 5,
-    "neutral": 6,
-    "for": 1,
-    "explain": 3
-   },
-   "likes_known": 2567,
-   "comments_known": 190,
-   "top": [
-    {
-     "id": "soc-0906",
-     "issue": "망사용료·네트워크(신규 후보)",
-     "platform": "instagram",
-     "author": "이상휘",
-     "date": "2025-11-03",
-     "title": "과방위 국정감사 망사용료 질의",
-     "stance": "concern",
-     "likes": 1800,
-     "comments": 160,
-     "url": "https://www.instagram.com/reel/DQlV-BKkeN-/",
-     "mentions": [
-      "이상휘",
-      "과학기술정보통신부"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0907",
-     "issue": "망사용료·네트워크(신규 후보)",
-     "platform": "instagram",
-     "author": "layer 레이어",
-     "date": "2025-10-13",
-     "title": "구글 망사용료 이슈 그래픽",
-     "stance": "neutral",
-     "likes": 430,
-     "comments": 19,
-     "url": "https://www.instagram.com/p/DPvckwcEuaE/",
-     "mentions": [
-      "구글"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1132",
-     "issue": "망사용료·네트워크(신규 후보)",
-     "platform": "facebook",
-     "author": "이해민",
-     "date": "2025-07-28",
-     "title": "공정한 망 이용 생태계 정책토론회 현장",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 130,
-     "comments": 2,
-     "url": "https://www.facebook.com/ok.haimin/posts/pfbid0dmxwSfEzK2Vw21xp7wfvgKANGthAhZuUzPoAdq3NMa6fgHEUL9vgPgY4HohT64Tzl",
-     "mentions": [
-      "이해민",
-      "국회"
-     ],
-     "checked": "2026-12-26",
      "source": "social.search 공개검색"
     }
    ]
@@ -30952,6 +30979,1606 @@
    ],
    "checked": "2026-12-26",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1585",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "author": "이해민",
+   "date": "2025-07-24",
+   "title": "공정한 망 이용 생태계 입법과제 토론회 촉구",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 38,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DMe8VdxPzda/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1586",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "author": "연세대학교 미디어법학회 언덕",
+   "date": "2026-11-22",
+   "title": "글로벌 CP와 망사용료 법적 분쟁 세션 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgBkzqTn7pP/",
+   "mentions": [
+    "구글",
+    "넷플릭스",
+    "메타"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1587",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "author": "Doug Sharpe",
+   "date": "2025-06-29",
+   "title": "오징어게임 흥행 이후 망사용료 분쟁 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 7800,
+   "comments": 74,
+   "url": "https://www.instagram.com/reel/DLc0yQDJF2o/",
+   "mentions": [
+    "넷플릭스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1588",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "threads",
+   "author": "전철수",
+   "date": "2026-05-05",
+   "title": "한국만 망사용료를 부담한다는 주장 브리핑",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 8,
+   "comments": null,
+   "url": "https://www.threads.com/@chulsu8782/post/DX8pOgakTZK",
+   "mentions": [
+    "AFP",
+    "로이터"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1589",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "author": "Jong Hyuk Choi",
+   "date": "2026-04-12",
+   "title": "이재명 망사용료법 문제점 있어 보인다 발언 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/groups/1041447197381796/permalink/1302802471246266/",
+   "mentions": [
+    "더불어민주당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1590",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "author": "Jong Hyuk Choi",
+   "date": "2026-10-29",
+   "title": "망 사용료가 뭐길래 중앙일보 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/groups/940850266264270/permalink/2991910931158183/",
+   "mentions": [
+    "중앙일보"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1591",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "author": "솔루션뉴스",
+   "date": "2026-05-03",
+   "title": "USTR 대표 의회 청문회 참석 장면",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DX258AmlqQ0/",
+   "mentions": [
+    "미국 무역대표부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1592",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "author": "무역킹",
+   "date": "2025-11-19",
+   "title": "한국 디지털법이 미국 기업을 차별하는지 논의",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DRPFGoFCH6L/",
+   "mentions": [
+    "미국 기업"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1593",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "author": "닷무브 | dot move",
+   "date": "2025-07-23",
+   "title": "망사용료 관련 뉴스 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 49,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DMcviXshEXl/",
+   "mentions": [
+    "망사용료"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1594",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "author": "유트랜스퍼Biz",
+   "date": "2026-04-28",
+   "title": "미국 측 망사용료 압박 관련 밈 게시",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DXqh1wuks7k/",
+   "mentions": [
+    "미국 무역대표부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1595",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "threads",
+   "author": "김태응",
+   "date": "2025-09-03",
+   "title": "망사용료법 관련 스레드 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.threads.com/@kt____________e/post/DOJOV-GkgqT",
+   "mentions": [
+    "망사용료법"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1596",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "author": "강대사대",
+   "date": "2026-06-10",
+   "title": "사교육을 대체할 공교육 방안 학생회 카드뉴스",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 15,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DZXpDBYCeq0/",
+   "mentions": [
+    "강원대학교"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1597",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "author": "하이파이브•애니하이 탁원장T",
+   "date": "2026-04-16",
+   "title": "2028학년도 대학입시 주요 변화 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2200,
+   "comments": 110,
+   "url": "https://www.instagram.com/reel/DXLkUcmjx8C/",
+   "mentions": [
+    "EBS"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1598",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "author": "공감과 사유의 곳간",
+   "date": "2026-08-21",
+   "title": "대입 개편이 사교육 의존을 줄일지 풍자한 만평",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DcSOCTcILY_/",
+   "mentions": [
+    "교육부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1599",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "author": "EBS",
+   "date": "2025-09-12",
+   "title": "소득계층별 대학 신입생 격차 다큐멘터리 예고",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3300,
+   "comments": 120,
+   "url": "https://www.instagram.com/reel/DOfBRkCASfJ/",
+   "mentions": [
+    "EBS"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1600",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "author": "김샘교육(김샘수학)",
+   "date": "2026-01-22",
+   "title": "정시 40% 유지 여부 등 대입 개편 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 14,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DTzjokFFJYw/",
+   "mentions": [
+    "교육부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1601",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "author": "에듀뉴스 edunews",
+   "date": "2026-04-15",
+   "title": "2028 대입 수능 자격시험화와 생기부 시대 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3700,
+   "comments": 660,
+   "url": "https://www.instagram.com/reel/DXJGtT2j1Ub/",
+   "mentions": [
+    "EBS"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1602",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "author": "해나쌤",
+   "date": "2026-12-18",
+   "title": "2027년 3월부터 달라지는 대입과 수능 절대평가 논의",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhEi7LWjudd/",
+   "mentions": [
+    "교육부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1603",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "author": "대구TOP교육",
+   "date": "2026-10-07",
+   "title": "국가교육위원회 대입 개편 속보 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1500,
+   "comments": 360,
+   "url": "https://www.instagram.com/p/DeLMYKuPhib/",
+   "mentions": [
+    "국가교육위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1604",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "author": "한눈에 경제",
+   "date": "2026-12-15",
+   "title": "수능 국어 수학 탐구 절대평가 확대 논의 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 130,
+   "comments": 21,
+   "url": "https://www.instagram.com/p/Dg-OKzGt5eb/",
+   "mentions": [
+    "국가교육위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1605",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "author": "비빔밥",
+   "date": "2026-08-03",
+   "title": "정부 대입 개편안을 비판하는 카드뉴스",
+   "stance": "against",
+   "stance_ko": "반대",
+   "likes": 3800,
+   "comments": 540,
+   "url": "https://www.instagram.com/p/DbkbVdiktOQ/",
+   "mentions": [
+    "정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1606",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "author": "조정훈",
+   "date": "2026-01-25",
+   "title": "국가교육위원회 대상 국회 질의 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1200,
+   "comments": 91,
+   "url": "https://www.instagram.com/reel/DTugkpMk9Lq/",
+   "mentions": [
+    "국가교육위원회",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1607",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "ASAP | 에이셉",
+   "date": "2026-10-03",
+   "title": "중국산 김치를 국산으로 속인 사례 지적",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 400,
+   "comments": 69,
+   "url": "https://www.instagram.com/p/DeCIhbwTQgJ/",
+   "mentions": [
+    "원산지 표시제"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1608",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "식품의약품안전처 (식약처)",
+   "date": "2026-12-10",
+   "title": "GMO 완전표시제 OX 퀴즈 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2300,
+   "comments": 1100,
+   "url": "https://www.instagram.com/p/DgwPxUuHDjX/",
+   "mentions": [
+    "식품의약품안전처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1609",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "한민규의 이슈분석",
+   "date": "2026-08-26",
+   "title": "중국산 배추 포름알데히드 검출과 정부 대응 지적",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1800,
+   "comments": 62,
+   "url": "https://www.instagram.com/reel/Dcf1WcCSMS4/",
+   "mentions": [
+    "정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1610",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "threads",
+   "author": "인사이트",
+   "date": "2026-03-08",
+   "title": "알레르기 표시 누락 제품 판매중단 명령 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.threads.com/@insight.co.kr/post/DVm2AagE59Z",
+   "mentions": [
+    "식품의약품안전처",
+    "이마트24"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1611",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "국립농산물품질관리원",
+   "date": "2026-03-05",
+   "title": "농식품 원산지 표시 위반 470개소 적발 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 12,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DVfqt3Yk9Q7/",
+   "mentions": [
+    "국립농산물품질관리원"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1612",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "jk팩트체크",
+   "date": "2026-09-26",
+   "title": "광주 시장 원산지 표시 속임 현장 검증 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3200,
+   "comments": 220,
+   "url": "https://www.instagram.com/reel/DdwNC3Mp1cQ/",
+   "mentions": [
+    "원산지 표시제"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1613",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "팩터 매거진",
+   "date": "2026-11-23",
+   "title": "12월 4일까지 원산지 표시 집중단속 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 100,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgEydx8h1Pl/",
+   "mentions": [
+    "원산지 표시제"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1614",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "힢헙 Hiphub",
+   "date": "2026-09-25",
+   "title": "시장 원산지 표시판 국산 표기 검증 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 340,
+   "comments": 10,
+   "url": "https://www.instagram.com/p/DdsceRCjRCY/",
+   "mentions": [
+    "원산지 표시제"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1615",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "광주MBC",
+   "date": "2026-11-13",
+   "title": "표고버섯 원산지 속임 대형 사건 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 16,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/Dfrrco4oZ6C/",
+   "mentions": [
+    "광주MBC"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1616",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "OMG FACT KR",
+   "date": "2026-11-04",
+   "title": "반찬가게 원산지 속임 의혹 JTBC 보도 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 280,
+   "comments": 51,
+   "url": "https://www.instagram.com/p/DfTUArlAe_F/",
+   "mentions": [
+    "JTBC"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1617",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "threads",
+   "author": "병금",
+   "date": "2026-10-13",
+   "title": "하나로마트 등 농협 관련 업체 원산지 표시 위반 현황 표",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1100,
+   "comments": 36,
+   "url": "https://www.threads.com/@byungkeum_/post/Deb0PROkua-",
+   "mentions": [
+    "하나로마트",
+    "농협"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1618",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "threads",
+   "author": "힐조스테이 Hillzo Stay",
+   "date": "2026-11-29",
+   "title": "농어촌민박 신고에서 등록으로 바뀌는 규제 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 16,
+   "comments": 3,
+   "url": "https://www.threads.com/@stay_hillzo/post/DgT0pbvEnTm",
+   "mentions": [
+    "지방자치단체"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1619",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "이안 | 공간으로 돈 버는 이야기",
+   "date": "2025-06-01",
+   "title": "에어비앤비 국내 예약 불법 여부 설명",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 15,
+   "comments": 41,
+   "url": "https://www.instagram.com/reel/DKWYfXsReiF/",
+   "mentions": [
+    "에어비앤비"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1620",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "KNL종합관리",
+   "date": "2026-09-29",
+   "title": "오피스텔 불법숙박으로 인한 관리 문제 제기",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 5,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/Dd2e1iiEwQo/",
+   "mentions": [
+    "KNL종합관리"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1621",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "threads",
+   "author": "숙소열사",
+   "date": "2026-09-12",
+   "title": "불법숙박 신고에 대한 보건소 답변 공개",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1200,
+   "comments": 61,
+   "url": "https://www.threads.com/@sookso_10_4/post/DdLaU7YjzuQ",
+   "mentions": [
+    "삼척시보건소"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1622",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "threads",
+   "author": "공이창 - 공유숙박맵",
+   "date": "2026-11-29",
+   "title": "허가 재사용 방지 규제 소문과 플랫폼 대응 우려",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@gongichang.space/post/DgTjgYNE-lw",
+   "mentions": [
+    "에어비앤비"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1623",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "법률사무소 하음",
+   "date": "2026-10-07",
+   "title": "임대주택 불법 공유숙박 전환 시 임대인 대응 안내",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 110,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DeLBc2zGknf/",
+   "mentions": [
+    "법률사무소 하음"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1624",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "에이밍ㅣAim.ing",
+   "date": "2025-08-30",
+   "title": "에어비앤비 불법숙소 규제 단속 설명",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 140,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DN-S4epEqPu/",
+   "mentions": [
+    "에어비앤비"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1625",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "threads",
+   "author": "다니엘",
+   "date": "2026-12-08",
+   "title": "미등록 숙소 중개 플랫폼 과태료 단속 안내",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.threads.com/@daniel.hostinkorea/post/Dgqj0K1kr5Q",
+   "mentions": [
+    "숙박 중개 플랫폼"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1626",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "더불어민주당 김교흥",
+   "date": "2025-09-22",
+   "title": "김교흥 의원 공유숙박 혁신 발언 영상",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 18,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DO5ZjeKEsLz/",
+   "mentions": [
+    "더불어민주당",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1627",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "김재원",
+   "date": "2026-10-18",
+   "title": "공유숙박 민원 2.7배 증가에도 정부 관리 공백 지적 기사 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DenybOTk3H6/",
+   "mentions": [
+    "정부",
+    "세계일보"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1628",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "정책 감시와 분석",
+   "date": "2026-08-07",
+   "title": "공중위생관리법 개정과 숙박 규제 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DbvDjMDvNnC/",
+   "mentions": [
+    "공중위생관리법"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1629",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2026-12-22",
+   "title": "3년 복무 시 최대 1억 원 선택적 모병제 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 350,
+   "comments": 100,
+   "url": "https://www.instagram.com/reel/DhPMxCqlLCM/",
+   "mentions": [
+    "JTBC"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1630",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "facebook",
+   "author": "이준규",
+   "date": "2026-06-26",
+   "title": "유승민 전 의원의 선택적 모병제 비판 공유",
+   "stance": "against",
+   "stance_ko": "반대",
+   "likes": 13,
+   "comments": null,
+   "url": "https://www.facebook.com/groups/273962126368130/permalink/2574834912947495/",
+   "mentions": [
+    "국민의힘",
+    "문화일보"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1631",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "instagram",
+   "author": "군만이",
+   "date": "2026-11-10",
+   "title": "2027년 선택적 모병제는 징병제 폐지가 아님을 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 61,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DfjA3CKEkpO/",
+   "mentions": [
+    "대한민국 국방부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1632",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "instagram",
+   "author": "쥬시이슈",
+   "date": "2026-10-13",
+   "title": "병무청장의 징병 관련 발언 논란",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2200,
+   "comments": 1300,
+   "url": "https://www.instagram.com/p/DeaZVavkiR5/",
+   "mentions": [
+    "병무청"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1633",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "instagram",
+   "author": "나우코리아 nowkorea",
+   "date": "2026-10-12",
+   "title": "병무청의 남성 징병 확대 계획 비판",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3300,
+   "comments": 1500,
+   "url": "https://www.instagram.com/p/DeZUFP7Cd9_/",
+   "mentions": [
+    "병무청"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1634",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "threads",
+   "author": "WIKITREE 위키트리",
+   "date": "2026-08-14",
+   "title": "징병 틀 유지하며 선택적 모병제 도입 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11,
+   "comments": 1,
+   "url": "https://www.threads.com/@wikitree/post/Db_-gxlE299",
+   "mentions": [
+    "위키트리"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1635",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "threads",
+   "author": "SBS뉴스",
+   "date": "2026-12-21",
+   "title": "3년 복무 1억 원 제안과 복잡한 계산 지적",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@sbsnews/post/DhNF2ocmEGn",
+   "mentions": [
+    "SBS뉴스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1636",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "facebook",
+   "author": "MBN",
+   "date": "2026-12-22",
+   "title": "현행 복무기간과 선택적 모병제 변화 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 24,
+   "comments": 5,
+   "url": "https://www.facebook.com/reel/1209050975399464/",
+   "mentions": [
+    "MBN"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1637",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "instagram",
+   "author": "IAM MAGAZINE | 아이엠 매거진",
+   "date": "2026-08-16",
+   "title": "내년 선택적 모병제 시행 계획 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1000,
+   "comments": 290,
+   "url": "https://www.instagram.com/reel/DcF8wQ7xZH4/",
+   "mentions": [
+    "대한민국 정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1638",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "instagram",
+   "author": "암행어사",
+   "date": "2026-08-14",
+   "title": "이재명 대통령 선택적 모병제 추진 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4500,
+   "comments": 380,
+   "url": "https://www.instagram.com/p/DcAnMUvR5s5/",
+   "mentions": [
+    "대한민국 정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1639",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "instagram",
+   "author": "해피업 이슈 유머",
+   "date": "2026-04-10",
+   "title": "군 인력 정책과 모병제 논의 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4800,
+   "comments": 610,
+   "url": "https://www.instagram.com/p/DW7hyIUiQG5/",
+   "mentions": [
+    "대한민국 국방부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1640",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "facebook",
+   "author": "Sungho Jung",
+   "date": "2026-06-19",
+   "title": "양주 외국인 계절근로와 이민정책 현장 방문",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 610,
+   "comments": 80,
+   "url": "https://www.facebook.com/JungSungho1/posts/pfbid0otyHkwW1f6VJdpMNKdQJQvpBqNdsvqR7KU4u6NeoYtQB3hGjb1SnKSy4sUKVEwc9l",
+   "mentions": [
+    "양주시"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1641",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "author": "정성호",
+   "date": "2026-03-03",
+   "title": "법무장관의 이민정책 관련 공식 발표",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 950,
+   "comments": 240,
+   "url": "https://www.instagram.com/p/DVbGTDCk0Ux/",
+   "mentions": [
+    "대한민국 법무부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1642",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "author": "나경원",
+   "date": "2026-10-14",
+   "title": "국정감사에서 외국인 실업 관련 고용노동부 질의",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 6900,
+   "comments": 250,
+   "url": "https://www.instagram.com/reel/DeeUU_tyfN2/",
+   "mentions": [
+    "대한민국 고용노동부",
+    "대한민국 국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1643",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "author": "안철수",
+   "date": "2026-09-07",
+   "title": "외국인 근로자 고용 관련 민생법안 홍보",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 190,
+   "comments": 13,
+   "url": "https://www.instagram.com/p/Dc-T5QeD-_j/",
+   "mentions": [
+    "국민의힘",
+    "대한민국 국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1644",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "author": "EPS 고용허가제 | 한국산업인력공단",
+   "date": "2026-04-09",
+   "title": "고용허가제 공식 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 71,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DW5nUtXDx0p/",
+   "mentions": [
+    "한국산업인력공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1645",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 법무부",
+   "date": "2025-08-14",
+   "title": "동포 체류 문턱을 낮추는 법무부 지원책 안내",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 58,
+   "comments": 45,
+   "url": "https://www.instagram.com/p/DNUL08PT7UA/",
+   "mentions": [
+    "대한민국 법무부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1646",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "author": "중앙일보 joongangilbo",
+   "date": "2026-10-28",
+   "title": "대통령의 외국인 근로자 발언 논란 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 130,
+   "comments": 28,
+   "url": "https://www.instagram.com/reel/DfBmdciDeYs/",
+   "mentions": [
+    "중앙일보",
+    "대한민국 정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1647",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "facebook",
+   "author": "목포MBC News",
+   "date": "2025-09-19",
+   "title": "농업의 외국인 계절근로자 의존 심화 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 7600,
+   "comments": 110,
+   "url": "https://www.facebook.com/mpmbcnews/videos/1790155808302075/",
+   "mentions": [
+    "목포MBC"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1648",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "author": "임미애",
+   "date": "2025-01-22",
+   "title": "이주노동자 100만 명 시대 국회 정책토론회",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 81,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DFHIa6YTiBX/",
+   "mentions": [
+    "대한민국 국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1649",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 농림축산식품부",
+   "date": "2026-10-08",
+   "title": "농업 외국인 근로자 고용 사업주 유의사항 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 22,
+   "comments": 1,
+   "url": "https://www.facebook.com/mafrakorea/posts/pfbid0c4FabGmkKCMS61szRdrDTh2AyY87LjkXm1SWadFTQr4LVyjMMmzWZoNbZ8NwehzRl",
+   "mentions": [
+    "대한민국 농림축산식품부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1650",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2025-07-26",
+   "title": "폭염 속 외국인 농업노동자 노동조건 취재",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 900,
+   "comments": 50,
+   "url": "https://www.instagram.com/reel/DMjebJfomNu/",
+   "mentions": [
+    "JTBC"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1651",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "author": "최혁진",
+   "date": "2026-12-22",
+   "title": "AI 음악과 저작권 보호를 촉구하는 국회 기자회견",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 330,
+   "comments": 7,
+   "url": "https://www.instagram.com/reel/DhPitYyMMyr/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1652",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "author": "한국음악저작권협회",
+   "date": "2026-12-01",
+   "title": "AI 시대 창작 기준과 창작자 권리를 묻는 음저협 캠페인",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 68,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DgZTveGE5YN/",
+   "mentions": [
+    "한국음악저작권협회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1653",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "author": "Official_eyelisten",
+   "date": "2026-08-04",
+   "title": "AI 활용 음악저작물 신고·등록 기준 개정 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 73,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DbnTJCKTmf5/",
+   "mentions": [
+    "한국음악저작권협회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1654",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "author": "ARTART | 아트아트",
+   "date": "2025-04-02",
+   "title": "한국음악저작권협회의 AI 음악 저작권 정책 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2000,
+   "comments": 37,
+   "url": "https://www.instagram.com/p/DH8PppGSHKJ/",
+   "mentions": [
+    "한국음악저작권협회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1655",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "author": "미친감성",
+   "date": "2026-11-30",
+   "title": "음저협이 AI 음악을 수용할 수밖에 없는 이유 설명",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 58,
+   "comments": 31,
+   "url": "https://www.instagram.com/reel/DgWwW8zSnLV/",
+   "mentions": [
+    "한국음악저작권협회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1656",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2026-11-30",
+   "title": "AI 제작곡의 지상파 음악방송 1위 논란 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1900,
+   "comments": 640,
+   "url": "https://www.instagram.com/reel/DgWf5IKANZL/",
+   "mentions": [
+    "JTBC"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1657",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "author": "한국산업은행",
+   "date": "2025-12-17",
+   "title": "AI 학습 데이터의 저작권 쟁점 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 23,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DSW2o8IAV6k/",
+   "mentions": [
+    "한국산업은행"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1658",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2025-02-26",
+   "title": "영국 음악인 1,000여 명의 AI 저작권 정책 반대 무음 앨범",
+   "stance": "against",
+   "stance_ko": "반대",
+   "likes": 190,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DGhOWcjo3H9/",
+   "mentions": [
+    "Spotify"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1659",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "author": "Sophia Smith Galer",
+   "date": "2025-03-21",
+   "title": "해적판 도서 데이터베이스 LibGen의 AI 학습 활용 문제 제기",
+   "stance": "against",
+   "stance_ko": "반대",
+   "likes": 2700,
+   "comments": 50,
+   "url": "https://www.instagram.com/reel/DHdZQSNIiQ9/",
+   "mentions": [
+    "LibGen"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1660",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "author": "한국음악저작권협회",
+   "date": "2025-09-23",
+   "title": "음악저작권 포럼 개최 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 27,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DO8DVqLE9wD/",
+   "mentions": [
+    "한국음악저작권협회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1661",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "author": "한국음악저작권협회",
+   "date": "2026-09-18",
+   "title": "AI 활용 음악 신탁 기준 마련 토론회 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 48,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/Dda-e6fk2nn/",
+   "mentions": [
+    "한국음악저작권협회",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1662",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "facebook",
+   "author": "조국",
+   "date": "2026-03-11",
+   "title": "조국혁신당 3Z정치개혁특위의 선거구 개편 인포그래픽",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 420,
+   "comments": 7,
+   "url": "https://www.facebook.com/kukcho/posts/pfbid0AwPktoN8RNKMETcaF72fUrdUmQfbcygyurKFvi2aB3ZfZiLzttEwpfrQYpJ4VyBpl",
+   "mentions": [
+    "조국혁신당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1663",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "조국혁신당",
+   "date": "2026-03-11",
+   "title": "개혁진보 4당과 정치개혁특위 위원장 면담",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 180,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DVvTzOtCVTx/",
+   "mentions": [
+    "조국혁신당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1664",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "facebook",
+   "author": "조국혁신당",
+   "date": "2026-03-02",
+   "title": "정치개혁 촉구 결의대회 안내",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 200,
+   "comments": 18,
+   "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid024fWAV43opeSwCUGERrbDX8ghnPNvvRBsvRcUh24sS8SLvHTx2HHKbqQvD4AudHFSl",
+   "mentions": [
+    "조국혁신당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1665",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "김병주",
+   "date": "2026-04-18",
+   "title": "지방선거 중대선거구제 일부 도입·광역 비례 확대 본회의 통과",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 190,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DXPTcHLFEGZ/",
+   "mentions": [
+    "국회",
+    "뉴스1"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1666",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "사회민주당",
+   "date": "2026-01-21",
+   "title": "내란을 막은 시민에게 정치개혁이 필요하다는 선거개혁 요구",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 23,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DTwxkfvE5Hd/",
+   "mentions": [
+    "사회민주당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1667",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "용혜인",
+   "date": "2026-01-21",
+   "title": "국회 앞 정치개혁 촉구 시민 기자회견",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 940,
+   "comments": 15,
+   "url": "https://www.instagram.com/p/DTwsj5kkrny/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1668",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "조국",
+   "date": "2026-04-02",
+   "title": "민주개혁진보 5당 원내대표 정치개혁 공동선언",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 370,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/DWnwkYmAZ4A/",
+   "mentions": [
+    "조국혁신당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1669",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2026-04-20",
+   "title": "지방의원 정수 80명 증원과 비례 비율 14% 확대 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 380,
+   "comments": 190,
+   "url": "https://www.instagram.com/reel/DXVfjx9k19C/",
+   "mentions": [
+    "국회",
+    "JTBC"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1670",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "facebook",
+   "author": "Kiin Lee",
+   "date": "2026-10-15",
+   "title": "개혁신당 비상대책위의 위성정당 창당 금지 내규 채택 예고",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 320,
+   "comments": 16,
+   "url": "https://www.facebook.com/kiin.lee/posts/pfbid035K4xxcDiPYGPhpuPmccWbRXmDFA7pySLs6KEnnufKV864kmhbYVrBbK2zNf9cUXZl",
+   "mentions": [
+    "개혁신당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1671",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "facebook",
+   "author": "정호희",
+   "date": "2026-09-13",
+   "title": "위성정당 제도 개선 필요성에도 진전이 없다는 기사 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 26,
+   "comments": null,
+   "url": "https://www.facebook.com/jeonghohui.2025/posts/pfbid0tkeFAHxy4f5kdoKez5Gu97GFChQmRFooAiZ4xHzaABxuwwdjg7MgiaPgoLsVBUYZl",
+   "mentions": [
+    "조선일보"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1672",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "facebook",
+   "author": "이장규",
+   "date": "2026-09-02",
+   "title": "위성정당과 연합정당 개념 구분을 둘러싼 비판",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 310,
+   "comments": 10,
+   "url": "https://www.facebook.com/leejangkyou/posts/pfbid0g7WdULpEAD3ExcU4yVNMfXV6tMtpVrcVSHjjho3Q25WzwDNtcoymVWRjjMgaC3gnl",
+   "mentions": [
+    "진보당",
+    "녹색정의당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -39720,12 +41347,804 @@
    "platform": "facebook",
    "date": "2026-09-09",
    "url": "https://www.facebook.com/choejaesu.493295/posts/pfbid0kJWR8iiSYPHfhtZb8syDtBTpewQVmD3VQKgUQqFHqDwirLAK7MQukXu53aVeABivl"
+  },
+  {
+   "from_": "이해민",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-24",
+   "url": "https://www.instagram.com/p/DMe8VdxPzda/"
+  },
+  {
+   "from_": "연세대학교 미디어법학회 언덕",
+   "to": "구글",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-22",
+   "url": "https://www.instagram.com/p/DgBkzqTn7pP/"
+  },
+  {
+   "from_": "Doug Sharpe",
+   "to": "넷플릭스",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-29",
+   "url": "https://www.instagram.com/reel/DLc0yQDJF2o/"
+  },
+  {
+   "from_": "전철수",
+   "to": "AFP",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "threads",
+   "date": "2026-05-05",
+   "url": "https://www.threads.com/@chulsu8782/post/DX8pOgakTZK"
+  },
+  {
+   "from_": "Jong Hyuk Choi",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-04-12",
+   "url": "https://www.facebook.com/groups/1041447197381796/permalink/1302802471246266/"
+  },
+  {
+   "from_": "Jong Hyuk Choi",
+   "to": "중앙일보",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-29",
+   "url": "https://www.facebook.com/groups/940850266264270/permalink/2991910931158183/"
+  },
+  {
+   "from_": "솔루션뉴스",
+   "to": "미국 무역대표부",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-05-03",
+   "url": "https://www.instagram.com/p/DX258AmlqQ0/"
+  },
+  {
+   "from_": "무역킹",
+   "to": "미국 기업",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-11-19",
+   "url": "https://www.instagram.com/reel/DRPFGoFCH6L/"
+  },
+  {
+   "from_": "닷무브 | dot move",
+   "to": "망사용료",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-23",
+   "url": "https://www.instagram.com/p/DMcviXshEXl/"
+  },
+  {
+   "from_": "유트랜스퍼Biz",
+   "to": "미국 무역대표부",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-28",
+   "url": "https://www.instagram.com/p/DXqh1wuks7k/"
+  },
+  {
+   "from_": "김태응",
+   "to": "망사용료법",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "threads",
+   "date": "2025-09-03",
+   "url": "https://www.threads.com/@kt____________e/post/DOJOV-GkgqT"
+  },
+  {
+   "from_": "강대사대",
+   "to": "강원대학교",
+   "rel": "mentions",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-06-10",
+   "url": "https://www.instagram.com/p/DZXpDBYCeq0/"
+  },
+  {
+   "from_": "하이파이브•애니하이 탁원장T",
+   "to": "EBS",
+   "rel": "mentions",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-16",
+   "url": "https://www.instagram.com/reel/DXLkUcmjx8C/"
+  },
+  {
+   "from_": "공감과 사유의 곳간",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-21",
+   "url": "https://www.instagram.com/p/DcSOCTcILY_/"
+  },
+  {
+   "from_": "EBS",
+   "to": "EBS",
+   "rel": "mentions",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-12",
+   "url": "https://www.instagram.com/reel/DOfBRkCASfJ/"
+  },
+  {
+   "from_": "김샘교육(김샘수학)",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-22",
+   "url": "https://www.instagram.com/p/DTzjokFFJYw/"
+  },
+  {
+   "from_": "에듀뉴스 edunews",
+   "to": "EBS",
+   "rel": "mentions",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-15",
+   "url": "https://www.instagram.com/reel/DXJGtT2j1Ub/"
+  },
+  {
+   "from_": "해나쌤",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-18",
+   "url": "https://www.instagram.com/p/DhEi7LWjudd/"
+  },
+  {
+   "from_": "대구TOP교육",
+   "to": "국가교육위원회",
+   "rel": "mentions",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-07",
+   "url": "https://www.instagram.com/p/DeLMYKuPhib/"
+  },
+  {
+   "from_": "한눈에 경제",
+   "to": "국가교육위원회",
+   "rel": "mentions",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-15",
+   "url": "https://www.instagram.com/p/Dg-OKzGt5eb/"
+  },
+  {
+   "from_": "비빔밥",
+   "to": "정부",
+   "rel": "mentions",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-03",
+   "url": "https://www.instagram.com/p/DbkbVdiktOQ/"
+  },
+  {
+   "from_": "조정훈",
+   "to": "국가교육위원회",
+   "rel": "mentions",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-25",
+   "url": "https://www.instagram.com/reel/DTugkpMk9Lq/"
+  },
+  {
+   "from_": "ASAP | 에이셉",
+   "to": "원산지 표시제",
+   "rel": "mentions",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-03",
+   "url": "https://www.instagram.com/p/DeCIhbwTQgJ/"
+  },
+  {
+   "from_": "식품의약품안전처 (식약처)",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-10",
+   "url": "https://www.instagram.com/p/DgwPxUuHDjX/"
+  },
+  {
+   "from_": "한민규의 이슈분석",
+   "to": "정부",
+   "rel": "mentions",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-26",
+   "url": "https://www.instagram.com/reel/Dcf1WcCSMS4/"
+  },
+  {
+   "from_": "인사이트",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-03-08",
+   "url": "https://www.threads.com/@insight.co.kr/post/DVm2AagE59Z"
+  },
+  {
+   "from_": "국립농산물품질관리원",
+   "to": "국립농산물품질관리원",
+   "rel": "mentions",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-05",
+   "url": "https://www.instagram.com/p/DVfqt3Yk9Q7/"
+  },
+  {
+   "from_": "jk팩트체크",
+   "to": "원산지 표시제",
+   "rel": "mentions",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-26",
+   "url": "https://www.instagram.com/reel/DdwNC3Mp1cQ/"
+  },
+  {
+   "from_": "팩터 매거진",
+   "to": "원산지 표시제",
+   "rel": "mentions",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-23",
+   "url": "https://www.instagram.com/reel/DgEydx8h1Pl/"
+  },
+  {
+   "from_": "힢헙 Hiphub",
+   "to": "원산지 표시제",
+   "rel": "mentions",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-25",
+   "url": "https://www.instagram.com/p/DdsceRCjRCY/"
+  },
+  {
+   "from_": "광주MBC",
+   "to": "광주MBC",
+   "rel": "mentions",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-13",
+   "url": "https://www.instagram.com/reel/Dfrrco4oZ6C/"
+  },
+  {
+   "from_": "OMG FACT KR",
+   "to": "JTBC",
+   "rel": "mentions",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-04",
+   "url": "https://www.instagram.com/p/DfTUArlAe_F/"
+  },
+  {
+   "from_": "병금",
+   "to": "하나로마트",
+   "rel": "mentions",
+   "issue": "식품 원산지·안전 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-10-13",
+   "url": "https://www.threads.com/@byungkeum_/post/Deb0PROkua-"
+  },
+  {
+   "from_": "힐조스테이 Hillzo Stay",
+   "to": "지방자치단체",
+   "rel": "mentions",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-11-29",
+   "url": "https://www.threads.com/@stay_hillzo/post/DgT0pbvEnTm"
+  },
+  {
+   "from_": "이안 | 공간으로 돈 버는 이야기",
+   "to": "에어비앤비",
+   "rel": "mentions",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-01",
+   "url": "https://www.instagram.com/reel/DKWYfXsReiF/"
+  },
+  {
+   "from_": "KNL종합관리",
+   "to": "KNL종합관리",
+   "rel": "mentions",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-29",
+   "url": "https://www.instagram.com/p/Dd2e1iiEwQo/"
+  },
+  {
+   "from_": "숙소열사",
+   "to": "삼척시보건소",
+   "rel": "mentions",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-09-12",
+   "url": "https://www.threads.com/@sookso_10_4/post/DdLaU7YjzuQ"
+  },
+  {
+   "from_": "공이창 - 공유숙박맵",
+   "to": "에어비앤비",
+   "rel": "mentions",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-11-29",
+   "url": "https://www.threads.com/@gongichang.space/post/DgTjgYNE-lw"
+  },
+  {
+   "from_": "법률사무소 하음",
+   "to": "법률사무소 하음",
+   "rel": "mentions",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-07",
+   "url": "https://www.instagram.com/p/DeLBc2zGknf/"
+  },
+  {
+   "from_": "에이밍ㅣAim.ing",
+   "to": "에어비앤비",
+   "rel": "mentions",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-30",
+   "url": "https://www.instagram.com/p/DN-S4epEqPu/"
+  },
+  {
+   "from_": "다니엘",
+   "to": "숙박 중개 플랫폼",
+   "rel": "mentions",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@daniel.hostinkorea/post/Dgqj0K1kr5Q"
+  },
+  {
+   "from_": "더불어민주당 김교흥",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-22",
+   "url": "https://www.instagram.com/reel/DO5ZjeKEsLz/"
+  },
+  {
+   "from_": "김재원",
+   "to": "정부",
+   "rel": "mentions",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-18",
+   "url": "https://www.instagram.com/p/DenybOTk3H6/"
+  },
+  {
+   "from_": "정책 감시와 분석",
+   "to": "공중위생관리법",
+   "rel": "mentions",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-07",
+   "url": "https://www.instagram.com/reel/DbvDjMDvNnC/"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "JTBC",
+   "rel": "mentions",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-22",
+   "url": "https://www.instagram.com/reel/DhPMxCqlLCM/"
+  },
+  {
+   "from_": "이준규",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-06-26",
+   "url": "https://www.facebook.com/groups/273962126368130/permalink/2574834912947495/"
+  },
+  {
+   "from_": "군만이",
+   "to": "대한민국 국방부",
+   "rel": "mentions",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-10",
+   "url": "https://www.instagram.com/p/DfjA3CKEkpO/"
+  },
+  {
+   "from_": "쥬시이슈",
+   "to": "병무청",
+   "rel": "mentions",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-13",
+   "url": "https://www.instagram.com/p/DeaZVavkiR5/"
+  },
+  {
+   "from_": "나우코리아 nowkorea",
+   "to": "병무청",
+   "rel": "mentions",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-12",
+   "url": "https://www.instagram.com/p/DeZUFP7Cd9_/"
+  },
+  {
+   "from_": "WIKITREE 위키트리",
+   "to": "위키트리",
+   "rel": "mentions",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-08-14",
+   "url": "https://www.threads.com/@wikitree/post/Db_-gxlE299"
+  },
+  {
+   "from_": "SBS뉴스",
+   "to": "SBS뉴스",
+   "rel": "mentions",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-21",
+   "url": "https://www.threads.com/@sbsnews/post/DhNF2ocmEGn"
+  },
+  {
+   "from_": "MBN",
+   "to": "MBN",
+   "rel": "mentions",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-22",
+   "url": "https://www.facebook.com/reel/1209050975399464/"
+  },
+  {
+   "from_": "IAM MAGAZINE | 아이엠 매거진",
+   "to": "대한민국 정부",
+   "rel": "mentions",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-16",
+   "url": "https://www.instagram.com/reel/DcF8wQ7xZH4/"
+  },
+  {
+   "from_": "암행어사",
+   "to": "대한민국 정부",
+   "rel": "mentions",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-14",
+   "url": "https://www.instagram.com/p/DcAnMUvR5s5/"
+  },
+  {
+   "from_": "해피업 이슈 유머",
+   "to": "대한민국 국방부",
+   "rel": "mentions",
+   "issue": "병역·선택적 모병제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-10",
+   "url": "https://www.instagram.com/p/DW7hyIUiQG5/"
+  },
+  {
+   "from_": "Sungho Jung",
+   "to": "양주시",
+   "rel": "mentions",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-06-19",
+   "url": "https://www.facebook.com/JungSungho1/posts/pfbid0otyHkwW1f6VJdpMNKdQJQvpBqNdsvqR7KU4u6NeoYtQB3hGjb1SnKSy4sUKVEwc9l"
+  },
+  {
+   "from_": "정성호",
+   "to": "대한민국 법무부",
+   "rel": "mentions",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-03",
+   "url": "https://www.instagram.com/p/DVbGTDCk0Ux/"
+  },
+  {
+   "from_": "나경원",
+   "to": "대한민국 고용노동부",
+   "rel": "mentions",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-14",
+   "url": "https://www.instagram.com/reel/DeeUU_tyfN2/"
+  },
+  {
+   "from_": "안철수",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-07",
+   "url": "https://www.instagram.com/p/Dc-T5QeD-_j/"
+  },
+  {
+   "from_": "EPS 고용허가제 | 한국산업인력공단",
+   "to": "한국산업인력공단",
+   "rel": "mentions",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-09",
+   "url": "https://www.instagram.com/reel/DW5nUtXDx0p/"
+  },
+  {
+   "from_": "대한민국 법무부",
+   "to": "대한민국 법무부",
+   "rel": "mentions",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-14",
+   "url": "https://www.instagram.com/p/DNUL08PT7UA/"
+  },
+  {
+   "from_": "중앙일보 joongangilbo",
+   "to": "중앙일보",
+   "rel": "mentions",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-28",
+   "url": "https://www.instagram.com/reel/DfBmdciDeYs/"
+  },
+  {
+   "from_": "목포MBC News",
+   "to": "목포MBC",
+   "rel": "mentions",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-09-19",
+   "url": "https://www.facebook.com/mpmbcnews/videos/1790155808302075/"
+  },
+  {
+   "from_": "임미애",
+   "to": "대한민국 국회",
+   "rel": "mentions",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-01-22",
+   "url": "https://www.instagram.com/p/DFHIa6YTiBX/"
+  },
+  {
+   "from_": "대한민국 농림축산식품부",
+   "to": "대한민국 농림축산식품부",
+   "rel": "mentions",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-08",
+   "url": "https://www.facebook.com/mafrakorea/posts/pfbid0c4FabGmkKCMS61szRdrDTh2AyY87LjkXm1SWadFTQr4LVyjMMmzWZoNbZ8NwehzRl"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "JTBC",
+   "rel": "mentions",
+   "issue": "이민·외국인노동(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-26",
+   "url": "https://www.instagram.com/reel/DMjebJfomNu/"
+  },
+  {
+   "from_": "최혁진",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-22",
+   "url": "https://www.instagram.com/reel/DhPitYyMMyr/"
+  },
+  {
+   "from_": "한국음악저작권협회",
+   "to": "한국음악저작권협회",
+   "rel": "mentions",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-01",
+   "url": "https://www.instagram.com/p/DgZTveGE5YN/"
+  },
+  {
+   "from_": "Official_eyelisten",
+   "to": "한국음악저작권협회",
+   "rel": "mentions",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-04",
+   "url": "https://www.instagram.com/p/DbnTJCKTmf5/"
+  },
+  {
+   "from_": "ARTART | 아트아트",
+   "to": "한국음악저작권협회",
+   "rel": "mentions",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-04-02",
+   "url": "https://www.instagram.com/p/DH8PppGSHKJ/"
+  },
+  {
+   "from_": "미친감성",
+   "to": "한국음악저작권협회",
+   "rel": "mentions",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-30",
+   "url": "https://www.instagram.com/reel/DgWwW8zSnLV/"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "JTBC",
+   "rel": "mentions",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-30",
+   "url": "https://www.instagram.com/reel/DgWf5IKANZL/"
+  },
+  {
+   "from_": "한국산업은행",
+   "to": "한국산업은행",
+   "rel": "mentions",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-17",
+   "url": "https://www.instagram.com/p/DSW2o8IAV6k/"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "Spotify",
+   "rel": "mentions",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-02-26",
+   "url": "https://www.instagram.com/reel/DGhOWcjo3H9/"
+  },
+  {
+   "from_": "Sophia Smith Galer",
+   "to": "LibGen",
+   "rel": "mentions",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-21",
+   "url": "https://www.instagram.com/reel/DHdZQSNIiQ9/"
+  },
+  {
+   "from_": "한국음악저작권협회",
+   "to": "한국음악저작권협회",
+   "rel": "mentions",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-23",
+   "url": "https://www.instagram.com/p/DO8DVqLE9wD/"
+  },
+  {
+   "from_": "한국음악저작권협회",
+   "to": "한국음악저작권협회",
+   "rel": "mentions",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-18",
+   "url": "https://www.instagram.com/p/Dda-e6fk2nn/"
+  },
+  {
+   "from_": "조국",
+   "to": "조국혁신당",
+   "rel": "mentions",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-03-11",
+   "url": "https://www.facebook.com/kukcho/posts/pfbid0AwPktoN8RNKMETcaF72fUrdUmQfbcygyurKFvi2aB3ZfZiLzttEwpfrQYpJ4VyBpl"
+  },
+  {
+   "from_": "조국혁신당",
+   "to": "조국혁신당",
+   "rel": "mentions",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-11",
+   "url": "https://www.instagram.com/p/DVvTzOtCVTx/"
+  },
+  {
+   "from_": "조국혁신당",
+   "to": "조국혁신당",
+   "rel": "mentions",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-03-02",
+   "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid024fWAV43opeSwCUGERrbDX8ghnPNvvRBsvRcUh24sS8SLvHTx2HHKbqQvD4AudHFSl"
+  },
+  {
+   "from_": "김병주",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-18",
+   "url": "https://www.instagram.com/p/DXPTcHLFEGZ/"
+  },
+  {
+   "from_": "사회민주당",
+   "to": "사회민주당",
+   "rel": "mentions",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-21",
+   "url": "https://www.instagram.com/p/DTwxkfvE5Hd/"
+  },
+  {
+   "from_": "용혜인",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-21",
+   "url": "https://www.instagram.com/p/DTwsj5kkrny/"
+  },
+  {
+   "from_": "조국",
+   "to": "조국혁신당",
+   "rel": "mentions",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-02",
+   "url": "https://www.instagram.com/p/DWnwkYmAZ4A/"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-20",
+   "url": "https://www.instagram.com/reel/DXVfjx9k19C/"
+  },
+  {
+   "from_": "Kiin Lee",
+   "to": "개혁신당",
+   "rel": "mentions",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-15",
+   "url": "https://www.facebook.com/kiin.lee/posts/pfbid035K4xxcDiPYGPhpuPmccWbRXmDFA7pySLs6KEnnufKV864kmhbYVrBbK2zNf9cUXZl"
+  },
+  {
+   "from_": "정호희",
+   "to": "조선일보",
+   "rel": "mentions",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-09-13",
+   "url": "https://www.facebook.com/jeonghohui.2025/posts/pfbid0tkeFAHxy4f5kdoKez5Gu97GFChQmRFooAiZ4xHzaABxuwwdjg7MgiaPgoLsVBUYZl"
+  },
+  {
+   "from_": "이장규",
+   "to": "진보당",
+   "rel": "mentions",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-09-02",
+   "url": "https://www.facebook.com/leejangkyou/posts/pfbid0g7WdULpEAD3ExcU4yVNMfXV6tMtpVrcVSHjjho3Q25WzwDNtcoymVWRjjMgaC3gnl"
   }
  ],
  "totals": {
-  "posts": 1584,
+  "posts": 1672,
   "channels": 12,
   "collecting": 3,
-  "edges": 974
+  "edges": 1062
  }
 }
