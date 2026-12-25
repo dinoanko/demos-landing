@@ -56,10 +56,20 @@
  "screen": "첫 화면 상단 네 축 지표 스트립: 여섯 쌍 간선 수와 빈 층을 표로. 단체 섹션 첫 질문은 어느 기업들의 통로인가가 아니라 이 단체가 기업·정부·의회와 어디서 만나는가. 기업·단체·정부·의회 섹션 동등 배치, 카드 나열 금지.",
  "priority": "스웜·병목 루프는 여섯 쌍 간선 Δ를 1순위로 실측한다. 단체 전수조사와 단체 축 간선(기업-단체·단체-의회·단체-정부)은 강등 없이 동등하게 센다.",
  "candidateLayer20261225": {
-  "note": "세미나 공동주최+증인 출석 정확일치 승격 후보(고유 쌍). 기업·정부 마스터 오염으로 라이브 그래프 미승격, quad 간선 수와 합산 금지.",
-  "org-assembly": 4879,
-  "company-assembly": 3622,
-  "gov-assembly": 839,
-  "source": "panse-sixpair-edges-2026-12-25/sixpair-edges-summary.json"
+  "note": "세미나 공동주최+증인 출석 정확일치 후보를 2026-12-25 14:54 오염 정제(기업 마스터 노조·공공기관·단체·대학·정부·언론 혼입, 정부 committee 국회 상임위 혼입, 출처 없음 반려). 승격 가능은 규칙상 오염 아님일 뿐 실체 검증 완료 아님. 라이브 그래프 미승격, quad 간선 수와 합산 금지.",
+  "org-assembly": 4451,
+  "company-assembly": 1083,
+  "gov-assembly": 745,
+  "denominator": {
+   "org-assembly": 4879,
+   "company-assembly": 3622,
+   "gov-assembly": 839
+  },
+  "rejected": {
+   "org-assembly": 428,
+   "company-assembly": 2539,
+   "gov-assembly": 94
+  },
+  "source": "panse-sixpair-edges-2026-12-25/clean-1454/summary.json"
  }
 }
