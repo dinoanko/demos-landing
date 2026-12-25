@@ -1,0 +1,1055 @@
+{
+ "generatedAt": "2026-12-25",
+ "note": "첫 수집은 씨딩 배치다. 반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다.",
+ "channels": [
+  {
+   "id": "x",
+   "name": "X",
+   "status": "blocked_no_api",
+   "collected": 0,
+   "method": "공식 API 키 필요, 공개 색인 시도에서 직접 게시물 0건",
+   "lawful": "API 약관 내 수집만"
+  },
+  {
+   "id": "threads",
+   "name": "스레드",
+   "status": "collecting",
+   "collected": 3,
+   "method": "연결 커넥터·social.search",
+   "lawful": "공개 게시물"
+  },
+  {
+   "id": "instagram",
+   "name": "인스타그램",
+   "status": "collecting",
+   "collected": 17,
+   "method": "연결 커넥터·social.search",
+   "lawful": "공개 게시물"
+  },
+  {
+   "id": "facebook",
+   "name": "페이스북",
+   "status": "collecting",
+   "collected": 4,
+   "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
+   "lawful": "공개 게시물"
+  },
+  {
+   "id": "youtube",
+   "name": "유튜브",
+   "status": "collecting_index",
+   "collected": 5,
+   "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
+   "lawful": "공식 API·공개 메타"
+  },
+  {
+   "id": "naver_cafe",
+   "name": "네이버 카페",
+   "status": "blocked_index",
+   "collected": 0,
+   "method": "공개 게시글만, 네이버 검색 API 키 필요. 첫 색인 시도 직접 URL 0건",
+   "lawful": "로그인 벽·회원 전용 제외, 게시판 전수 원칙"
+  },
+  {
+   "id": "naver_blog",
+   "name": "네이버 블로그",
+   "status": "blocked_index",
+   "collected": 0,
+   "method": "네이버 검색 API 키 필요. 첫 색인 시도 직접 URL 0건",
+   "lawful": "공개 게시물, RSS·검색 API"
+  },
+  {
+   "id": "daum_cafe",
+   "name": "다음 카페",
+   "status": "blocked_index",
+   "collected": 0,
+   "method": "공개 게시글 색인만, 첫 시도 직접 URL 0건",
+   "lawful": "로그인 벽 제외"
+  },
+  {
+   "id": "telegram",
+   "name": "텔레그램",
+   "status": "registry_needed",
+   "collected": 0,
+   "method": "공개 채널 명단 등록 후 t.me 공개 미리보기·공식 API",
+   "lawful": "공개 채널만"
+  },
+  {
+   "id": "discord",
+   "name": "디스코드",
+   "status": "consent_needed",
+   "collected": 0,
+   "method": "서버 소유자 동의+봇 초대 전에는 수집 제외",
+   "lawful": "동의 없는 서버 수집 금지"
+  },
+  {
+   "id": "reddit",
+   "name": "레딧",
+   "status": "blocked_no_api",
+   "collected": 0,
+   "method": "공식 API OAuth 필요, 한국어 색인 시도 0건",
+   "lawful": "API 약관 내"
+  },
+  {
+   "id": "tiktok",
+   "name": "틱톡",
+   "status": "blocked_no_api",
+   "collected": 0,
+   "method": "Research API 승인 필요",
+   "lawful": "공식 API만"
+  }
+ ],
+ "issues": [
+  {
+   "issue": "AI 기본법",
+   "posts": 13,
+   "platforms": {
+    "instagram": 7,
+    "threads": 2,
+    "facebook": 1,
+    "youtube": 3
+   },
+   "stance": {
+    "neutral": 7,
+    "concern": 6
+   },
+   "likes_known": 4593,
+   "comments_known": 1780,
+   "top": [
+    {
+     "id": "soc-0008",
+     "issue": "AI 기본법",
+     "platform": "instagram",
+     "author": "리나몬드",
+     "date": "2025-12-03",
+     "title": "AI 기본법 교육 요약 캐러셀",
+     "stance": "neutral",
+     "likes": 3500,
+     "comments": 1700,
+     "url": "https://www.instagram.com/p/DRy9MvpksN6/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0007",
+     "issue": "AI 기본법",
+     "platform": "instagram",
+     "author": "HYPEBEAST Korea",
+     "date": "2025-12-15",
+     "title": "한국, 내년 1월 세계 첫 AI법 전면 시행",
+     "stance": "neutral",
+     "likes": 680,
+     "comments": 74,
+     "url": "https://www.instagram.com/p/DSRCDt4AZXf/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0002",
+     "issue": "AI 기본법",
+     "platform": "instagram",
+     "author": "이돈호 변호사",
+     "date": "2026-01-21",
+     "title": "AI 기본법 시행 일정 해설 영상",
+     "stance": "neutral",
+     "likes": 250,
+     "comments": 3,
+     "url": "https://www.instagram.com/reel/DTwVLYqk1bG/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0001",
+     "issue": "AI 기본법",
+     "platform": "instagram",
+     "author": "과학기술정보통신부",
+     "date": "2026-02-11",
+     "title": "AI 기본법 단계별 안내 캐러셀",
+     "stance": "neutral",
+     "likes": 120,
+     "comments": 3,
+     "url": "https://www.instagram.com/p/DUmfJwUE6QK/",
+     "mentions": [
+      "과학기술정보통신부"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0004",
+     "issue": "AI 기본법",
+     "platform": "facebook",
+     "author": "김근태",
+     "date": "2026-01-28",
+     "title": "고영향 AI란 무엇인가 슬라이드",
+     "stance": "neutral",
+     "likes": 23,
+     "comments": null,
+     "url": "https://www.facebook.com/kyuntae23/posts/pfbid0jJdJFJhtWEr74n4m3ueJ4WjETU63YwguMEE1ZFvQeKYn8sJTBzFwGZkmkuAYKaWal",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "개인정보/정보보호",
+   "posts": 6,
+   "platforms": {
+    "instagram": 6
+   },
+   "stance": {
+    "neutral": 3,
+    "concern": 3
+   },
+   "likes_known": 11118,
+   "comments_known": 467,
+   "top": [
+    {
+     "id": "soc-0026",
+     "issue": "개인정보/정보보호",
+     "platform": "instagram",
+     "author": "힢헙 Hiphub",
+     "date": "2026-06-11",
+     "title": "쿠팡 개인정보 제재 보도 그래픽",
+     "stance": "concern",
+     "likes": 9600,
+     "comments": 230,
+     "url": "https://www.instagram.com/p/DZcsoZfGOcy/",
+     "mentions": [
+      "쿠팡",
+      "개인정보보호위원회"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0027",
+     "issue": "개인정보/정보보호",
+     "platform": "instagram",
+     "author": "이도경제 IDO",
+     "date": "2026-06-11",
+     "title": "쿠팡 개인정보 과징금 뉴스 그래픽",
+     "stance": "concern",
+     "likes": 1300,
+     "comments": 210,
+     "url": "https://www.instagram.com/p/DZcSE5ytPH8/",
+     "mentions": [
+      "쿠팡"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0028",
+     "issue": "개인정보/정보보호",
+     "platform": "instagram",
+     "author": "잇츠잍",
+     "date": "2026-01-19",
+     "title": "SKT 대규모 과징금 불복, 법으로 가자는 해설",
+     "stance": "concern",
+     "likes": 130,
+     "comments": 22,
+     "url": "https://www.instagram.com/p/DTsLfmfkp9H/",
+     "mentions": [
+      "SK텔레콤"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0029",
+     "issue": "개인정보/정보보호",
+     "platform": "instagram",
+     "author": "비즈니스 인사이트",
+     "date": "2026-06-11",
+     "title": "쿠팡 역대급 과징금 뉴스 업데이트",
+     "stance": "neutral",
+     "likes": 43,
+     "comments": 2,
+     "url": "https://www.instagram.com/p/DZbz_nnEXAI/",
+     "mentions": [
+      "쿠팡",
+      "개인정보보호위원회"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0024",
+     "issue": "개인정보/정보보호",
+     "platform": "instagram",
+     "author": "개인정보보호위원회",
+     "date": "2026-11-23",
+     "title": "사실은 이렇습니다: 보도 반박·설명 캐러셀",
+     "stance": "neutral",
+     "likes": 27,
+     "comments": 2,
+     "url": "https://www.instagram.com/p/DgFCoMsGu6q/",
+     "mentions": [
+      "개인정보보호위원회"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "노동/중대재해",
+   "posts": 10,
+   "platforms": {
+    "facebook": 3,
+    "instagram": 4,
+    "threads": 1,
+    "youtube": 2
+   },
+   "stance": {
+    "for": 2,
+    "against": 3,
+    "concern": 3,
+    "neutral": 2
+   },
+   "likes_known": 1281,
+   "comments_known": 70,
+   "top": [
+    {
+     "id": "soc-0017",
+     "issue": "노동/중대재해",
+     "platform": "instagram",
+     "author": "나경원",
+     "date": "2026-12-14",
+     "title": "경제6단체 청년 정년연장 반대 공동 기자회견",
+     "stance": "against",
+     "likes": 680,
+     "comments": 17,
+     "url": "https://www.instagram.com/reel/Dg7X1vzyBJ7/",
+     "mentions": [
+      "나경원",
+      "경제6단체"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0015",
+     "issue": "노동/중대재해",
+     "platform": "facebook",
+     "author": "나경원",
+     "date": "2026-11-30",
+     "title": "정년연장 공약 비판, 청년·비정규직에 혜택 없다",
+     "stance": "against",
+     "likes": 340,
+     "comments": 21,
+     "url": "https://www.facebook.com/nakw1963/posts/pfbid02R6ZsyQGzJE5vuZTsX7wY3v2humdKAdvmkrQRnoYJnmXG5GwkGMc6Wm8iKCXL4XZMl",
+     "mentions": [
+      "나경원"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0014",
+     "issue": "노동/중대재해",
+     "platform": "facebook",
+     "author": "이광재",
+     "date": "2026-12-07",
+     "title": "60세 정년과 65세 연금 사이 소득공백, 연장 미룰 수 없다",
+     "stance": "for",
+     "likes": 230,
+     "comments": 32,
+     "url": "https://www.facebook.com/kwangjae.today/posts/pfbid0VwnfeNjczfmxx9NVaRRKyKpvyUDp82zrE8euJk1phi6wRQY6Qsrp3Vdm4zBBLwx1l",
+     "mentions": [
+      "더불어민주당"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0020",
+     "issue": "노동/중대재해",
+     "platform": "instagram",
+     "author": "최지선",
+     "date": "2026-12-21",
+     "title": "65세 정년연장 찬성 vs 반대 청년 인터뷰",
+     "stance": "neutral",
+     "likes": 20,
+     "comments": null,
+     "url": "https://www.instagram.com/reel/DhNNsvShUw6/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0016",
+     "issue": "노동/중대재해",
+     "platform": "instagram",
+     "author": "교사노동조합연맹",
+     "date": "2026-11-25",
+     "title": "65세 정년연장 올해 안에, 국회 앞 집회",
+     "stance": "for",
+     "likes": 10,
+     "comments": null,
+     "url": "https://www.instagram.com/p/DgJXKjhEjoK/",
+     "mentions": [
+      "교사노동조합연맹"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  }
+ ],
+ "posts": [
+  {
+   "id": "soc-0001",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "과학기술정보통신부",
+   "date": "2026-02-11",
+   "title": "AI 기본법 단계별 안내 캐러셀",
+   "stance": "neutral",
+   "likes": 120,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DUmfJwUE6QK/",
+   "mentions": [
+    "과학기술정보통신부"
+   ],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0002",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "이돈호 변호사",
+   "date": "2026-01-21",
+   "title": "AI 기본법 시행 일정 해설 영상",
+   "stance": "neutral",
+   "likes": 250,
+   "comments": 3,
+   "url": "https://www.instagram.com/reel/DTwVLYqk1bG/",
+   "mentions": [],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0003",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "윤영식",
+   "date": "2026-12-19",
+   "title": "AI 기본법 관련 그래픽 게시",
+   "stance": "neutral",
+   "likes": 18,
+   "comments": null,
+   "url": "https://www.threads.com/@neo_osiki/post/DhHJInNjpHL",
+   "mentions": [],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0004",
+   "issue": "AI 기본법",
+   "platform": "facebook",
+   "author": "김근태",
+   "date": "2026-01-28",
+   "title": "고영향 AI란 무엇인가 슬라이드",
+   "stance": "neutral",
+   "likes": 23,
+   "comments": null,
+   "url": "https://www.facebook.com/kyuntae23/posts/pfbid0jJdJFJhtWEr74n4m3ueJ4WjETU63YwguMEE1ZFvQeKYn8sJTBzFwGZkmkuAYKaWal",
+   "mentions": [],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0005",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "뮤즈블라썸",
+   "date": "2026-12-17",
+   "title": "시행 1년·계도기간 종료 임박 해설",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhCCd_9gf0D/",
+   "mentions": [],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0006",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "ai.reboot.life",
+   "date": "2026-12-13",
+   "title": "과태료보다 비싼 것: CFO 노트, 마감·기록 부담",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dg4H7aihdmk/",
+   "mentions": [],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0007",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "HYPEBEAST Korea",
+   "date": "2025-12-15",
+   "title": "한국, 내년 1월 세계 첫 AI법 전면 시행",
+   "stance": "neutral",
+   "likes": 680,
+   "comments": 74,
+   "url": "https://www.instagram.com/p/DSRCDt4AZXf/",
+   "mentions": [],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0008",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "리나몬드",
+   "date": "2025-12-03",
+   "title": "AI 기본법 교육 요약 캐러셀",
+   "stance": "neutral",
+   "likes": 3500,
+   "comments": 1700,
+   "url": "https://www.instagram.com/p/DRy9MvpksN6/",
+   "mentions": [],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0009",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "박정인",
+   "date": "2026-12-18",
+   "title": "계도기간은 처벌 유예이지 의무 소멸이 아니다",
+   "stance": "concern",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.threads.com/@mrparksit/post/DhEvMv1G351",
+   "mentions": [],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0010",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "클로저 법률사무소",
+   "date": "2026-12-22",
+   "title": "계도기간에 기업이 남겨야 할 기록 3가지",
+   "stance": "concern",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhO1Qh4Cajq/",
+   "mentions": [],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0011",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "author": "TENOPA 뉴스",
+   "date": "2026-12-22",
+   "title": "AI 규제 2026 결산, 12월 18일 공청회·계도 연장 미정",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=2yOOYo_GmvY",
+   "mentions": [
+    "과학기술정보통신부"
+   ],
+   "checked": "2026-12-25",
+   "source": "공개 웹검색 색인"
+  },
+  {
+   "id": "soc-0012",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "author": "SBS",
+   "date": "2026-12-19",
+   "title": "내가 만든 영상에도 표시해야 하나, 애매하다는 반응",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=oVPiNw-kZOY",
+   "mentions": [],
+   "checked": "2026-12-25",
+   "source": "공개 웹검색 색인"
+  },
+  {
+   "id": "soc-0013",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "author": "InnerCircle",
+   "date": "2026-12-07",
+   "title": "기준이 없다, 계도 끝나면 어떻게 되나",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=OoUvH-3YRgY",
+   "mentions": [
+    "국회 과학기술정보방송통신위원회"
+   ],
+   "checked": "2026-12-25",
+   "source": "공개 웹검색 색인"
+  },
+  {
+   "id": "soc-0014",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "이광재",
+   "date": "2026-12-07",
+   "title": "60세 정년과 65세 연금 사이 소득공백, 연장 미룰 수 없다",
+   "stance": "for",
+   "likes": 230,
+   "comments": 32,
+   "url": "https://www.facebook.com/kwangjae.today/posts/pfbid0VwnfeNjczfmxx9NVaRRKyKpvyUDp82zrE8euJk1phi6wRQY6Qsrp3Vdm4zBBLwx1l",
+   "mentions": [
+    "더불어민주당"
+   ],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0015",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "나경원",
+   "date": "2026-11-30",
+   "title": "정년연장 공약 비판, 청년·비정규직에 혜택 없다",
+   "stance": "against",
+   "likes": 340,
+   "comments": 21,
+   "url": "https://www.facebook.com/nakw1963/posts/pfbid02R6ZsyQGzJE5vuZTsX7wY3v2humdKAdvmkrQRnoYJnmXG5GwkGMc6Wm8iKCXL4XZMl",
+   "mentions": [
+    "나경원"
+   ],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0016",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "교사노동조합연맹",
+   "date": "2026-11-25",
+   "title": "65세 정년연장 올해 안에, 국회 앞 집회",
+   "stance": "for",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgJXKjhEjoK/",
+   "mentions": [
+    "교사노동조합연맹"
+   ],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0017",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "나경원",
+   "date": "2026-12-14",
+   "title": "경제6단체 청년 정년연장 반대 공동 기자회견",
+   "stance": "against",
+   "likes": 680,
+   "comments": 17,
+   "url": "https://www.instagram.com/reel/Dg7X1vzyBJ7/",
+   "mentions": [
+    "나경원",
+    "경제6단체"
+   ],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0018",
+   "issue": "노동/중대재해",
+   "platform": "threads",
+   "author": "Saturday Pet",
+   "date": "2026-12-22",
+   "title": "고령자 혜택 vs 기업 44% 신규채용 축소 우려",
+   "stance": "concern",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.threads.com/@saturday_pet91/post/DhOon68H3g9",
+   "mentions": [],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0019",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "뉴스100",
+   "date": "2026-11-26",
+   "title": "중소기업 83.2% 법정연장보다 재고용 선택",
+   "stance": "against",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgNAtc8B2nK/",
+   "mentions": [],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0020",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "최지선",
+   "date": "2026-12-21",
+   "title": "65세 정년연장 찬성 vs 반대 청년 인터뷰",
+   "stance": "neutral",
+   "likes": 20,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhNNsvShUw6/",
+   "mentions": [],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0021",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "author": "YTN",
+   "date": "2026-12-03",
+   "title": "민주당 정년연장 발의, 노사 모두 반발",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=WZ_zrgU6kV4",
+   "mentions": [
+    "더불어민주당"
+   ],
+   "checked": "2026-12-25",
+   "source": "공개 웹검색 색인"
+  },
+  {
+   "id": "soc-0022",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "author": "YTN",
+   "date": "2026-12-02",
+   "title": "65세 정년연장 합의 무산, 민주 입법 강행",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=YA6wzxWBMRQ",
+   "mentions": [
+    "전국민주노동조합총연맹",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-25",
+   "source": "공개 웹검색 색인"
+  },
+  {
+   "id": "soc-0023",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "Park Kimun",
+   "date": "2026-11-27",
+   "title": "국회·정부·노사 논의, 찬반 논거 구조화",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02z3dddEuUxUWxRWPocJW6oaQg1hLkRUmBQCUv73fWkCJqmq49792aQxeRMLc1eCYvl&id=100011641213239",
+   "mentions": [],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0024",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "개인정보보호위원회",
+   "date": "2026-11-23",
+   "title": "사실은 이렇습니다: 보도 반박·설명 캐러셀",
+   "stance": "neutral",
+   "likes": 27,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DgFCoMsGu6q/",
+   "mentions": [
+    "개인정보보호위원회"
+   ],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0025",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "개인정보보호위원회",
+   "date": "2026-12-03",
+   "title": "해커 인용 보도에 대한 사실 설명",
+   "stance": "neutral",
+   "likes": 18,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DgeUHONEYX3/",
+   "mentions": [
+    "개인정보보호위원회"
+   ],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0026",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "힢헙 Hiphub",
+   "date": "2026-06-11",
+   "title": "쿠팡 개인정보 제재 보도 그래픽",
+   "stance": "concern",
+   "likes": 9600,
+   "comments": 230,
+   "url": "https://www.instagram.com/p/DZcsoZfGOcy/",
+   "mentions": [
+    "쿠팡",
+    "개인정보보호위원회"
+   ],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0027",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "이도경제 IDO",
+   "date": "2026-06-11",
+   "title": "쿠팡 개인정보 과징금 뉴스 그래픽",
+   "stance": "concern",
+   "likes": 1300,
+   "comments": 210,
+   "url": "https://www.instagram.com/p/DZcSE5ytPH8/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0028",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "잇츠잍",
+   "date": "2026-01-19",
+   "title": "SKT 대규모 과징금 불복, 법으로 가자는 해설",
+   "stance": "concern",
+   "likes": 130,
+   "comments": 22,
+   "url": "https://www.instagram.com/p/DTsLfmfkp9H/",
+   "mentions": [
+    "SK텔레콤"
+   ],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-0029",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2026-06-11",
+   "title": "쿠팡 역대급 과징금 뉴스 업데이트",
+   "stance": "neutral",
+   "likes": 43,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DZbz_nnEXAI/",
+   "mentions": [
+    "쿠팡",
+    "개인정보보호위원회"
+   ],
+   "checked": "2026-12-25",
+   "source": "social.search 공개검색"
+  }
+ ],
+ "edges": [
+  {
+   "from_": "과학기술정보통신부",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2026-02-11",
+   "url": "https://www.instagram.com/p/DUmfJwUE6QK/"
+  },
+  {
+   "from_": "TENOPA 뉴스",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=2yOOYo_GmvY"
+  },
+  {
+   "from_": "InnerCircle",
+   "to": "국회 과학기술정보방송통신위원회",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=OoUvH-3YRgY"
+  },
+  {
+   "from_": "이광재",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "date": "2026-12-07",
+   "url": "https://www.facebook.com/kwangjae.today/posts/pfbid0VwnfeNjczfmxx9NVaRRKyKpvyUDp82zrE8euJk1phi6wRQY6Qsrp3Vdm4zBBLwx1l"
+  },
+  {
+   "from_": "나경원",
+   "to": "나경원",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "date": "2026-11-30",
+   "url": "https://www.facebook.com/nakw1963/posts/pfbid02R6ZsyQGzJE5vuZTsX7wY3v2humdKAdvmkrQRnoYJnmXG5GwkGMc6Wm8iKCXL4XZMl"
+  },
+  {
+   "from_": "교사노동조합연맹",
+   "to": "교사노동조합연맹",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-11-25",
+   "url": "https://www.instagram.com/p/DgJXKjhEjoK/"
+  },
+  {
+   "from_": "나경원",
+   "to": "나경원",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-12-14",
+   "url": "https://www.instagram.com/reel/Dg7X1vzyBJ7/"
+  },
+  {
+   "from_": "나경원",
+   "to": "경제6단체",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-12-14",
+   "url": "https://www.instagram.com/reel/Dg7X1vzyBJ7/"
+  },
+  {
+   "from_": "YTN",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "date": "2026-12-03",
+   "url": "https://www.youtube.com/watch?v=WZ_zrgU6kV4"
+  },
+  {
+   "from_": "YTN",
+   "to": "전국민주노동조합총연맹",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "date": "2026-12-02",
+   "url": "https://www.youtube.com/watch?v=YA6wzxWBMRQ"
+  },
+  {
+   "from_": "YTN",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "date": "2026-12-02",
+   "url": "https://www.youtube.com/watch?v=YA6wzxWBMRQ"
+  },
+  {
+   "from_": "개인정보보호위원회",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-11-23",
+   "url": "https://www.instagram.com/p/DgFCoMsGu6q/"
+  },
+  {
+   "from_": "개인정보보호위원회",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-12-03",
+   "url": "https://www.instagram.com/p/DgeUHONEYX3/"
+  },
+  {
+   "from_": "힢헙 Hiphub",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-06-11",
+   "url": "https://www.instagram.com/p/DZcsoZfGOcy/"
+  },
+  {
+   "from_": "힢헙 Hiphub",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-06-11",
+   "url": "https://www.instagram.com/p/DZcsoZfGOcy/"
+  },
+  {
+   "from_": "이도경제 IDO",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-06-11",
+   "url": "https://www.instagram.com/p/DZcSE5ytPH8/"
+  },
+  {
+   "from_": "잇츠잍",
+   "to": "SK텔레콤",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-01-19",
+   "url": "https://www.instagram.com/p/DTsLfmfkp9H/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-06-11",
+   "url": "https://www.instagram.com/p/DZbz_nnEXAI/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-06-11",
+   "url": "https://www.instagram.com/p/DZbz_nnEXAI/"
+  }
+ ],
+ "totals": {
+  "posts": 29,
+  "channels": 12,
+  "collecting": 4,
+  "edges": 19
+ }
+}
