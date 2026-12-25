@@ -378,5 +378,32 @@
   },
   "rejection_rate": "57/258=22.1%",
   "source": "panse-triangle-2026-12-25/delta-2054/summary.json"
+ },
+ "hostCensus2154": {
+  "note": "호스트 3곳(rank114 한국사과연합회·118 한국자원재활용협회·120 한국종자협회) 순회, 전수 미완(429 rate limit·게시판 추출 실패·하위링크 미확정). 간선 후보 행은 후보층이며 본간선과 합산 금지. 회원수는 충돌 병기·빈칸 유지, 단정 금지.",
+  "hosts": 3,
+  "edge_candidate_rows": 36,
+  "by_host": {
+   "host-2154-kapple": 9,
+   "host-2154-jawon": 13,
+   "host-2154-kosaseed": 14
+  },
+  "notices_collected": {
+   "kapple": "55 제목(공지10/89·보도10/12·농사정보10/407 등, 429로 나머지 484 미수집)",
+   "jawon": "0/분모미확정(게시판 추출실패+429)",
+   "kosaseed": "0/분모미확정(게시판11종, 하위메뉴18 URL 미확정)"
+  },
+  "source": "org-census-2026-12-25/host-2154-*/summary.json"
+ },
+ "verification2154": {
+  "note": "20:54 host 후보 35행 감사. 승격가능 12행(고유쌍11)은 접촉후보라 본간선 합산 금지, 여섯 쌍 Δ 전부 0. 날짜 빈칸 7/35, portfolio 중복 대조 부분이라 반려율 과소 가능.",
+  "audited_rows": 35,
+  "verdicts": {
+   "보류": 19,
+   "승격가능-접촉후보": 12,
+   "반려": 4
+  },
+  "rejection_rate": "4/35=11.4%",
+  "source": "panse-triangle-2026-12-25/delta-2154/summary.json"
  }
 }
