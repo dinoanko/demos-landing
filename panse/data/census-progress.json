@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25",
+ "generatedAt": "2026-12-26",
  "orgsTotal": 9809,
  "websiteHeld": 2112,
  "status": {
@@ -7,8 +7,8 @@
   "대기": 7791,
   "채널부분-재순회대기": 164,
   "배정": 54,
-  "심층부분-재순회대기": 30,
-  "채널조사완료-심층대기": 178,
+  "심층부분-재순회대기": 33,
+  "채널조사완료-심층대기": 175,
   "주소확보-순회대기": 1501
  },
  "addressConfirmedNew": 197,
@@ -438,5 +438,24 @@
   "hosts": 3,
   "edge_candidate_rows": 86,
   "note": "rank126 게시판 51,907건 전수미완, rank127 부분완료, rank128 봇차단. 후보층 본간선 합산 금지, 여섯 쌍 Δ 전부 0."
+ },
+ "swarm0054": {
+  "hosts": 3,
+  "ranks": [
+   129,
+   130,
+   131
+  ],
+  "edge_candidate_rows": 1588,
+  "live_edges_delta": 0,
+  "social_posts": 1003,
+  "social_delta": 135,
+  "social_edges": 527,
+  "govkol_rows": 1252,
+  "govkol_delta": 13,
+  "registry_total": 18504,
+  "queue_total": 18413,
+  "approval_pending": 1,
+  "note": "rank131 한국웹에이전시협회 2024-04 한국디지털에이전시협회 명칭변경 확인. 후보층 합산 금지."
  }
 }
