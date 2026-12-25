@@ -1084,3 +1084,48 @@ details.audit-detail[open] summary::before { content:"－ "; }
 .netw-svg-wrap text { paint-order: stroke; stroke: var(--panel); stroke-width: 2.6px; stroke-linejoin: round; }
 .sl-sub { font-size: 11px; font-weight: 800; color: var(--ink-2); margin: 10px 0 3px; padding-bottom: 2px; border-bottom: 1px solid var(--line-strong); }
 .sl-sub b { font-family: var(--mono); color: var(--accent); }
+
+/* ---------- 2026-12-26 의원 연결망 v4 · 의원→협회·단체→기업 2홉 (network.js v4) ---------- */
+.sl-chip[data-slchip="twohop"].active { background: var(--accent); border-color: var(--accent); }
+.sl-hero-note { font-size: 10.5px; color: var(--muted); line-height: 1.55; margin-top: 7px; padding-top: 6px; border-top: 1px dotted var(--line-strong); }
+.sl-map-cap { font-size: 11px; color: var(--muted); line-height: 1.55; margin: 0 0 4px; }
+.sl-map-cap b { color: var(--ink-2); }
+.sl-toggles { display: flex; flex-direction: column; gap: 2px; margin: -2px 0 12px; }
+.sl-toggles .sl-toggle { margin: 0; }
+.sl-branch { border: 1px solid var(--line); border-left: 3px solid #D97706; background: var(--panel); padding: 7px 10px 6px; margin: 0 0 8px; }
+.sl-branch-h { font-size: 12px; line-height: 1.5; margin-bottom: 3px; }
+.sl-branch-h b { font-size: 12.5px; }
+.sl-branch-h .sl-arrow { color: var(--accent); font-weight: 800; margin: 0 2px; }
+.sl-branch .sl-cotab { margin-bottom: 2px; }
+.sl-branch .sl-cotab td { font-size: 11.5px; }
+.sl-more { appearance: none; border: 1px dashed var(--line-strong); background: transparent; color: var(--ink-2); font: inherit; font-size: 11px; font-weight: 700; padding: 3px 8px; margin: 4px 0 2px; cursor: pointer; }
+.sl-more:hover { border-color: var(--accent); color: var(--accent); }
+.sl-rest { margin-top: 4px; border-top: 1px dotted var(--line); padding-top: 4px; }
+.sl-rest-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 3px 6px; }
+.sl-rest-list li { border: 1px solid var(--line); background: var(--paper); padding: 1px 6px; font-size: 11px; line-height: 1.6; border-bottom: 1px solid var(--line); width: auto; }
+.sl-rest-list li .nm { font-size: 9.5px; }
+.sl-note-sm { font-size: 11px; color: var(--muted); line-height: 1.6; margin: 2px 0 6px; }
+details.sl-cobill { border: 1px solid var(--line-strong); background: var(--panel); padding: 6px 10px; margin: 6px 0; }
+details.sl-cobill summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 700; color: var(--ink-2); }
+details.sl-cobill summary::-webkit-details-marker { display: none; }
+details.sl-cobill summary::before { content: "＋"; font-family: var(--mono); font-size: 11px; color: var(--accent); }
+details.sl-cobill[open] summary::before { content: "－"; }
+details.sl-cobill summary:hover { color: var(--ink); }
+details.sl-cobill h4 { margin: 10px 0 4px; }
+details.sl-cobill ul { list-style: none; margin: 0; padding: 0; }
+details.sl-cobill li { padding: 4px 0; border-bottom: 1px dotted var(--line); font-size: 12px; }
+details.sl-cobill li a { color: var(--ink-2); text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+.netw-svg-wrap .n-org { font-size: 10px; font-weight: 800; fill: var(--ink); }
+.netw-svg-wrap .n-plus { font-size: 8.5px; font-weight: 700; fill: #D97706; }
+.netw-svg-wrap .n-peer { font-size: 8.5px; font-weight: 700; fill: #0E7A5F; }
+.netw-svg-wrap .n-leaf { font-size: 8.6px; font-weight: 600; fill: var(--ink-2); }
+.netw-svg-wrap .n-center { font-size: 12.5px; font-weight: 800; fill: var(--ink); }
+.netw-svg-wrap .n-sec { font-size: 8px; fill: var(--muted); }
+.netw-svg-wrap .n-org-g:hover .n-org { fill: var(--accent); }
+.sl-sec-legend { font-size: 10px; color: var(--muted); line-height: 1.6; padding: 0 10px 8px; border-top: 1px dotted var(--line); }
+.sl-sec-legend b { color: var(--ink-2); font-weight: 700; }
+@media (max-width: 640px) {
+  .netw-svg-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .netw-svg-wrap svg { min-width: 680px; }
+  .netw-legend, .sl-sec-legend { min-width: 0; }
+}
