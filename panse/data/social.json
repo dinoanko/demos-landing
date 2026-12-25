@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-25",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 01:54 델타 +126건 병합(1003→1129, 건강보험·약가/사교육·대입/지역화폐·민생지원금/플라스틱·일회용품/식품 원산지·안전/아파트 하자·건설안전/스테이블코인·디지털자산기본법/OTT 규제 신규 후보 쟁점 8개), 언급 간선 후보 +62건(언급은 입장 아님). 막힘 8채널 유지.",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 02:54 델타 +102건 병합(1129→1231, 전세사기·주거/통신요금·단통법/연금개혁/딥페이크/드론·UAM/주4.5일제/망사용료/택시·모빌리티 얇은 쟁점 8개), 언급 간선 후보 +80건(언급은 입장 아님). 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 143,
+   "collected": 150,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 691,
+   "collected": 773,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 287,
+   "collected": 300,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -376,6 +376,75 @@
    ]
   },
   {
+   "issue": "연금개혁(신규 후보)",
+   "posts": 33,
+   "platforms": {
+    "instagram": 29,
+    "facebook": 1,
+    "threads": 3
+   },
+   "stance": {
+    "concern": 5,
+    "neutral": 28
+   },
+   "likes_known": 8301,
+   "comments_known": 922,
+   "top": [
+    {
+     "id": "soc-1209",
+     "issue": "연금개혁(신규 후보)",
+     "platform": "instagram",
+     "author": "생활꿀통",
+     "date": "2026-07-16",
+     "title": "국민연금 보험료 인상 급여 차감 뉴스 캐러셀",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 1400,
+     "comments": 430,
+     "url": "https://www.instagram.com/p/Da1MjxCk6uo/",
+     "mentions": [
+      "국민연금공단"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1210",
+     "issue": "연금개혁(신규 후보)",
+     "platform": "instagram",
+     "author": "경제&라이프스타일 매거진 | 에크케",
+     "date": "2025-03-20",
+     "title": "국민연금 개편 정보 그래픽",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 1400,
+     "comments": 150,
+     "url": "https://www.instagram.com/p/DHZ7W9Uymfj/",
+     "mentions": [
+      "국민연금공단"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1220",
+     "issue": "연금개혁(신규 후보)",
+     "platform": "instagram",
+     "author": "박보큐",
+     "date": "2025-12-30",
+     "title": "국민연금 납부액 rough 계산표 그래픽",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 1200,
+     "comments": 31,
+     "url": "https://www.instagram.com/p/DS4O5BFkq2l/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
    "issue": "방송·언론 규제(신규 후보)",
    "posts": 33,
    "platforms": {
@@ -443,6 +512,148 @@
       "KBS"
      ],
      "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "통신요금·단통법(신규 후보)",
+   "posts": 31,
+   "platforms": {
+    "instagram": 28,
+    "facebook": 1,
+    "threads": 2
+   },
+   "stance": {
+    "neutral": 27,
+    "concern": 4
+   },
+   "likes_known": 15052,
+   "comments_known": 1612,
+   "top": [
+    {
+     "id": "soc-0770",
+     "issue": "통신요금·단통법(신규 후보)",
+     "platform": "instagram",
+     "author": "eyesmag 아이즈매거진",
+     "date": "2026-04-09",
+     "title": "이동통신 3사 로고 그래픽 게시",
+     "stance": "neutral",
+     "likes": 4200,
+     "comments": 55,
+     "url": "https://www.instagram.com/p/DW5OwYCiYLO/",
+     "mentions": [
+      "KT",
+      "SK텔레콤",
+      "LG유플러스"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 23:54 델타"
+    },
+    {
+     "id": "soc-1174",
+     "issue": "통신요금·단통법(신규 후보)",
+     "platform": "instagram",
+     "author": "트립고잉 tripgoing",
+     "date": "2025-06-24",
+     "title": "단통법 조형물 사진 뉴스 게시",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 3500,
+     "comments": 76,
+     "url": "https://www.instagram.com/p/DLRBFnITcgG/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1157",
+     "issue": "통신요금·단통법(신규 후보)",
+     "platform": "instagram",
+     "author": "ARTART | 아트아트",
+     "date": "2024-12-29",
+     "title": "단통법 폐지 정책 변화 해설 캐러셀",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 2000,
+     "comments": 19,
+     "url": "https://www.instagram.com/p/DEJzNiVSdDF/",
+     "mentions": [
+      "KT"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "전세사기·주거(신규 후보)",
+   "posts": 29,
+   "platforms": {
+    "instagram": 21,
+    "threads": 2,
+    "facebook": 6
+   },
+   "stance": {
+    "concern": 3,
+    "neutral": 21,
+    "for": 5
+   },
+   "likes_known": 13636,
+   "comments_known": 1985,
+   "top": [
+    {
+     "id": "soc-0262",
+     "issue": "전세사기·주거(신규 후보)",
+     "subissue": "",
+     "platform": "instagram",
+     "author": "JTBCNEWS",
+     "date": "2026-12-18",
+     "title": "전세사기 피해자 몰래 보증금 소송 변호사 의혹 보도",
+     "stance": "concern",
+     "likes": 4600,
+     "comments": 380,
+     "url": "https://www.instagram.com/reel/DhFwe_9DAim/",
+     "mentions": [
+      "JTBC"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1138",
+     "issue": "전세사기·주거(신규 후보)",
+     "platform": "facebook",
+     "author": "이재명",
+     "date": "2026-10-06",
+     "title": "전세사기 피해자 금융지원 시행령 개정 발표",
+     "stance": "for",
+     "stance_ko": "찬성",
+     "likes": 3900,
+     "comments": 740,
+     "url": "https://www.facebook.com/jaemyunglee/posts/pfbid0hrdPmRniKmmCzevVot3DBYhUdNqPukpsokixU6TXgEqvUoxR88MZNA4rseGKLccml",
+     "mentions": [
+      "이재명"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1134",
+     "issue": "전세사기·주거(신규 후보)",
+     "platform": "facebook",
+     "author": "대한민국 정부",
+     "date": "2026-11-10",
+     "title": "전세사기 피해자 최소보장제 정부 인포그래픽",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 1200,
+     "comments": 34,
+     "url": "https://www.facebook.com/hipolicy/posts/pfbid0EJ26QiQqUj9YFvoaxkFoe1SuAAQULsoN6eRYGA7KHFwJXkcDXUxzhStRUw4UDtYsl",
+     "mentions": [
+      "대한민국 정부"
+     ],
+     "checked": "2026-12-26",
      "source": "social.search 공개검색"
     }
    ]
@@ -711,6 +922,146 @@
    ]
   },
   {
+   "issue": "딥페이크 규제(신규 후보)",
+   "posts": 23,
+   "platforms": {
+    "instagram": 19,
+    "threads": 3,
+    "facebook": 1
+   },
+   "stance": {
+    "concern": 5,
+    "neutral": 17,
+    "for": 1
+   },
+   "likes_known": 6139,
+   "comments_known": 738,
+   "top": [
+    {
+     "id": "soc-1179",
+     "issue": "딥페이크 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "JTBCNEWS",
+     "date": "2026-07-30",
+     "title": "중학생 딥페이크 성범죄 실태 보도",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 4600,
+     "comments": 660,
+     "url": "https://www.instagram.com/reel/DbZ8WjLDLq7/",
+     "mentions": [
+      "JTBC"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0375",
+     "issue": "딥페이크 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "박은정",
+     "date": "2026-11-26",
+     "title": "텔레그램 딥페이크 성범죄 경찰 대응 보도 공유",
+     "stance": "concern",
+     "likes": 830,
+     "comments": 17,
+     "url": "https://www.instagram.com/p/DgL_8FhkmBM/",
+     "mentions": [
+      "텔레그램"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1178",
+     "issue": "딥페이크 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "대한민국 정부",
+     "date": "2026-08-21",
+     "title": "디지털성범죄·불법사이트 단속 정부 그래픽",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 390,
+     "comments": 36,
+     "url": "https://www.instagram.com/p/DcS4OBqnZ8u/",
+     "mentions": [
+      "대한민국 정부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "드론·UAM 규제(신규 후보)",
+   "posts": 23,
+   "platforms": {
+    "instagram": 14,
+    "facebook": 6,
+    "threads": 3
+   },
+   "stance": {
+    "neutral": 19,
+    "concern": 4
+   },
+   "likes_known": 511,
+   "comments_known": 27,
+   "top": [
+    {
+     "id": "soc-1197",
+     "issue": "드론·UAM 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "TS 교통안전서포터즈",
+     "date": "2025-08-25",
+     "title": "UAM 도심항공교통 해설 캐러셀",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 170,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/DNwj2tq5Owk/",
+     "mentions": [
+      "한국교통안전공단"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1196",
+     "issue": "드론·UAM 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "대한민국 기상청",
+     "date": "2026-09-01",
+     "title": "K-UAM 정밀 기상기술 홍보 인포그래픽",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 77,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/DcvSj57x2bT/",
+     "mentions": [
+      "기상청"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1191",
+     "issue": "드론·UAM 규제(신규 후보)",
+     "platform": "facebook",
+     "author": "김태훈",
+     "date": "2026-08-01",
+     "title": "공역 통합관리 체계 정비 필요성 인포그래픽",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 64,
+     "comments": 6,
+     "url": "https://www.facebook.com/maverick.thkim/posts/pfbid02tFNeXzSJfk32eWzvpPUzconbXZ1pbdXzq2psvy4VNtReAUXwtct92pGn9wH5kEgXl",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
    "issue": "담배·전자담배 규제(신규 후보)",
    "posts": 23,
    "platforms": {
@@ -971,6 +1322,69 @@
      ],
      "checked": "2026-12-25",
      "source": "social.search 공개검색 23:54 델타"
+    }
+   ]
+  },
+  {
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "posts": 21,
+   "platforms": {
+    "instagram": 18,
+    "facebook": 2,
+    "threads": 1
+   },
+   "stance": {
+    "for": 4,
+    "neutral": 16,
+    "concern": 1
+   },
+   "likes_known": 12642,
+   "comments_known": 1264,
+   "top": [
+    {
+     "id": "soc-0994",
+     "issue": "주4.5일제·근로시간(신규 후보)",
+     "platform": "instagram",
+     "author": "ARTART 아트아트",
+     "date": "2026-07-22",
+     "title": "주4.5일제 실험 해설",
+     "stance": "neutral",
+     "likes": 3700,
+     "comments": 130,
+     "url": "https://www.instagram.com/p/DbGJ6L_ErrB/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0997",
+     "issue": "주4.5일제·근로시간(신규 후보)",
+     "platform": "instagram",
+     "author": "자취생으로 살아남기",
+     "date": "2025-09-18",
+     "title": "정부 근로시간 단축·주4.5일제 개혁안",
+     "stance": "neutral",
+     "likes": 2300,
+     "comments": 160,
+     "url": "https://www.instagram.com/p/DOu7_FKkio-/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0995",
+     "issue": "주4.5일제·근로시간(신규 후보)",
+     "platform": "instagram",
+     "author": "KBS NEWS 광주",
+     "date": "2026-11-30",
+     "title": "근로시간 단축 임금 유지 기업 보도",
+     "stance": "for",
+     "likes": 1500,
+     "comments": 320,
+     "url": "https://www.instagram.com/reel/DgWRt3ehWY2/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
     }
    ]
   },
@@ -1305,6 +1719,70 @@
      ],
      "checked": "2026-12-25",
      "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "posts": 19,
+   "platforms": {
+    "instagram": 10,
+    "facebook": 6,
+    "threads": 3
+   },
+   "stance": {
+    "neutral": 16,
+    "against": 1,
+    "for": 1,
+    "concern": 1
+   },
+   "likes_known": 14685,
+   "comments_known": 820,
+   "top": [
+    {
+     "id": "soc-0712",
+     "issue": "택시·모빌리티 요금(신규 후보)",
+     "platform": "instagram",
+     "author": "BRAINFILLER | 브레인필러",
+     "date": "2026-11-16",
+     "title": "택시 기본요금 4800→5600 인상 보도",
+     "stance": "neutral",
+     "likes": 5300,
+     "comments": 160,
+     "url": "https://www.instagram.com/p/DfyRNsimslF/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 22:54 델타"
+    },
+    {
+     "id": "soc-0699",
+     "issue": "택시·모빌리티 요금(신규 후보)",
+     "platform": "instagram",
+     "author": "Feedo I 피도",
+     "date": "2026-11-15",
+     "title": "택시 미터기·교통 체증 사진 게시",
+     "stance": "neutral",
+     "likes": 4400,
+     "comments": 430,
+     "url": "https://www.instagram.com/p/DfwQzcwRBXv/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 22:54 델타"
+    },
+    {
+     "id": "soc-0700",
+     "issue": "택시·모빌리티 요금(신규 후보)",
+     "platform": "instagram",
+     "author": "경상도 매거진 | 대구 부산 울산 창원 경북 경남",
+     "date": "2025-02-20",
+     "title": "대구 택시 요금 뉴스 그래픽",
+     "stance": "neutral",
+     "likes": 3600,
+     "comments": 120,
+     "url": "https://www.instagram.com/p/DGSK_SpTGDP/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 22:54 델타"
     }
    ]
   },
@@ -3132,70 +3610,6 @@
    ]
   },
   {
-   "issue": "택시·모빌리티 요금(신규 후보)",
-   "posts": 15,
-   "platforms": {
-    "instagram": 6,
-    "facebook": 6,
-    "threads": 3
-   },
-   "stance": {
-    "neutral": 12,
-    "against": 1,
-    "for": 1,
-    "concern": 1
-   },
-   "likes_known": 14332,
-   "comments_known": 811,
-   "top": [
-    {
-     "id": "soc-0712",
-     "issue": "택시·모빌리티 요금(신규 후보)",
-     "platform": "instagram",
-     "author": "BRAINFILLER | 브레인필러",
-     "date": "2026-11-16",
-     "title": "택시 기본요금 4800→5600 인상 보도",
-     "stance": "neutral",
-     "likes": 5300,
-     "comments": 160,
-     "url": "https://www.instagram.com/p/DfyRNsimslF/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    },
-    {
-     "id": "soc-0699",
-     "issue": "택시·모빌리티 요금(신규 후보)",
-     "platform": "instagram",
-     "author": "Feedo I 피도",
-     "date": "2026-11-15",
-     "title": "택시 미터기·교통 체증 사진 게시",
-     "stance": "neutral",
-     "likes": 4400,
-     "comments": 430,
-     "url": "https://www.instagram.com/p/DfwQzcwRBXv/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    },
-    {
-     "id": "soc-0700",
-     "issue": "택시·모빌리티 요금(신규 후보)",
-     "platform": "instagram",
-     "author": "경상도 매거진 | 대구 부산 울산 창원 경북 경남",
-     "date": "2025-02-20",
-     "title": "대구 택시 요금 뉴스 그래픽",
-     "stance": "neutral",
-     "likes": 3600,
-     "comments": 120,
-     "url": "https://www.instagram.com/p/DGSK_SpTGDP/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    }
-   ]
-  },
-  {
    "issue": "프랜차이즈·가맹사업(신규 후보)",
    "posts": 15,
    "platforms": {
@@ -3404,267 +3818,6 @@
    ]
   },
   {
-   "issue": "연금개혁(신규 후보)",
-   "posts": 13,
-   "platforms": {
-    "instagram": 10,
-    "facebook": 1,
-    "threads": 2
-   },
-   "stance": {
-    "concern": 2,
-    "neutral": 11
-   },
-   "likes_known": 89,
-   "comments_known": 3,
-   "top": [
-    {
-     "id": "soc-0249",
-     "issue": "연금개혁(신규 후보)",
-     "subissue": "",
-     "platform": "instagram",
-     "author": "박수영",
-     "date": "2026-12-16",
-     "title": "국민연금공단 배경 연금개혁 논평",
-     "stance": "concern",
-     "likes": 61,
-     "comments": 2,
-     "url": "https://www.instagram.com/reel/DhAPjMyxFr3/",
-     "mentions": [
-      "국민연금공단"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0251",
-     "issue": "연금개혁(신규 후보)",
-     "subissue": "",
-     "platform": "facebook",
-     "author": "국민연금공단",
-     "date": "2026-12-23",
-     "title": "2027 달라지는 국민연금 제도 공식 안내",
-     "stance": "neutral",
-     "likes": 16,
-     "comments": null,
-     "url": "https://www.facebook.com/proNPS/posts/pfbid0wvtw3tsVHbWLCDYqP3GwbZyKbtTw9hVRv2XR5tMTgAzA6bFuLnF5jgKAD3ZbUfbEl",
-     "mentions": [
-      "국민연금공단"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0250",
-     "issue": "연금개혁(신규 후보)",
-     "subissue": "",
-     "platform": "instagram",
-     "author": "썰렁 복지",
-     "date": "2026-12-17",
-     "title": "2026 국민연금 어떻게 바뀌었나 해설",
-     "stance": "neutral",
-     "likes": 10,
-     "comments": null,
-     "url": "https://www.instagram.com/reel/DhDFRe2si8v/",
-     "mentions": [
-      "국민연금공단"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "딥페이크 규제(신규 후보)",
-   "posts": 12,
-   "platforms": {
-    "instagram": 10,
-    "threads": 2
-   },
-   "stance": {
-    "concern": 4,
-    "neutral": 8
-   },
-   "likes_known": 868,
-   "comments_known": 26,
-   "top": [
-    {
-     "id": "soc-0375",
-     "issue": "딥페이크 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "박은정",
-     "date": "2026-11-26",
-     "title": "텔레그램 딥페이크 성범죄 경찰 대응 보도 공유",
-     "stance": "concern",
-     "likes": 830,
-     "comments": 17,
-     "url": "https://www.instagram.com/p/DgL_8FhkmBM/",
-     "mentions": [
-      "텔레그램"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0380",
-     "issue": "딥페이크 규제(신규 후보)",
-     "platform": "threads",
-     "author": "호세의참교육",
-     "date": "2026-12-19",
-     "title": "딥페이크 공유만 해도 처벌 경고 공유",
-     "stance": "concern",
-     "likes": 16,
-     "comments": 7,
-     "url": "https://www.threads.com/@goatttegiantsv3/post/DhHG4YoD2xz",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0378",
-     "issue": "딥페이크 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "하놀",
-     "date": "2026-11-26",
-     "title": "국회 발의 법안 2건 요약 캐러셀",
-     "stance": "neutral",
-     "likes": 10,
-     "comments": 1,
-     "url": "https://www.instagram.com/p/DgNJaIiEwND/",
-     "mentions": [
-      "국회"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "드론·UAM 규제(신규 후보)",
-   "posts": 12,
-   "platforms": {
-    "instagram": 7,
-    "facebook": 3,
-    "threads": 2
-   },
-   "stance": {
-    "neutral": 9,
-    "concern": 3
-   },
-   "likes_known": 91,
-   "comments_known": 9,
-   "top": [
-    {
-     "id": "soc-0725",
-     "issue": "드론·UAM 규제(신규 후보)",
-     "platform": "threads",
-     "author": "바로띄워",
-     "date": "2026-12-10",
-     "title": "한국 드론 합법 비행 승인 어려움 경험담",
-     "stance": "concern",
-     "likes": 28,
-     "comments": 7,
-     "url": "https://www.threads.com/@baro_drone/post/DgwxoaCkxyz",
-     "mentions": [
-      "육군 9사단"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    },
-    {
-     "id": "soc-0717",
-     "issue": "드론·UAM 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "세종경찰청",
-     "date": "2026-10-29",
-     "title": "세종 노드론존 무단비행 처벌 안내",
-     "stance": "neutral",
-     "likes": 27,
-     "comments": 1,
-     "url": "https://www.instagram.com/p/DfERRezIDqC/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    },
-    {
-     "id": "soc-0714",
-     "issue": "드론·UAM 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "정읍시의회",
-     "date": "2025-10-21",
-     "title": "정읍시의회 드론 정책 제안 인포그래픽",
-     "stance": "neutral",
-     "likes": 12,
-     "comments": null,
-     "url": "https://www.instagram.com/p/DQD1RXZAWlj/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    }
-   ]
-  },
-  {
-   "issue": "주4.5일제·근로시간(신규 후보)",
-   "posts": 12,
-   "platforms": {
-    "instagram": 11,
-    "facebook": 1
-   },
-   "stance": {
-    "for": 4,
-    "neutral": 8
-   },
-   "likes_known": 10291,
-   "comments_known": 1050,
-   "top": [
-    {
-     "id": "soc-0994",
-     "issue": "주4.5일제·근로시간(신규 후보)",
-     "platform": "instagram",
-     "author": "ARTART 아트아트",
-     "date": "2026-07-22",
-     "title": "주4.5일제 실험 해설",
-     "stance": "neutral",
-     "likes": 3700,
-     "comments": 130,
-     "url": "https://www.instagram.com/p/DbGJ6L_ErrB/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0997",
-     "issue": "주4.5일제·근로시간(신규 후보)",
-     "platform": "instagram",
-     "author": "자취생으로 살아남기",
-     "date": "2025-09-18",
-     "title": "정부 근로시간 단축·주4.5일제 개혁안",
-     "stance": "neutral",
-     "likes": 2300,
-     "comments": 160,
-     "url": "https://www.instagram.com/p/DOu7_FKkio-/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0995",
-     "issue": "주4.5일제·근로시간(신규 후보)",
-     "platform": "instagram",
-     "author": "KBS NEWS 광주",
-     "date": "2026-11-30",
-     "title": "근로시간 단축 임금 유지 기업 보도",
-     "stance": "for",
-     "likes": 1500,
-     "comments": 320,
-     "url": "https://www.instagram.com/reel/DgWRt3ehWY2/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
    "issue": "OTT·온라인동영상 규제(신규 후보)",
    "posts": 11,
    "platforms": {
@@ -3736,150 +3889,20 @@
    ]
   },
   {
-   "issue": "통신요금·단통법(신규 후보)",
-   "posts": 10,
-   "platforms": {
-    "instagram": 9,
-    "facebook": 1
-   },
-   "stance": {
-    "neutral": 9,
-    "concern": 1
-   },
-   "likes_known": 5890,
-   "comments_known": 1465,
-   "top": [
-    {
-     "id": "soc-0770",
-     "issue": "통신요금·단통법(신규 후보)",
-     "platform": "instagram",
-     "author": "eyesmag 아이즈매거진",
-     "date": "2026-04-09",
-     "title": "이동통신 3사 로고 그래픽 게시",
-     "stance": "neutral",
-     "likes": 4200,
-     "comments": 55,
-     "url": "https://www.instagram.com/p/DW5OwYCiYLO/",
-     "mentions": [
-      "KT",
-      "SK텔레콤",
-      "LG유플러스"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    },
-    {
-     "id": "soc-0773",
-     "issue": "통신요금·단통법(신규 후보)",
-     "platform": "instagram",
-     "author": "대한민국 정부",
-     "date": "2026-01-09",
-     "title": "맞춤형 통신요금제 추천 안내 그래픽",
-     "stance": "neutral",
-     "likes": 1300,
-     "comments": 1400,
-     "url": "https://www.instagram.com/p/DTSHPs2kni1/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    },
-    {
-     "id": "soc-0777",
-     "issue": "통신요금·단통법(신규 후보)",
-     "platform": "instagram",
-     "author": "비즈니스 인사이트",
-     "date": "2025-01-16",
-     "title": "정부 알뜰폰 경쟁 강화 계획 보도",
-     "stance": "neutral",
-     "likes": 130,
-     "comments": 3,
-     "url": "https://www.instagram.com/p/DE305bkPpcN/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    }
-   ]
-  },
-  {
-   "issue": "전세사기·주거(신규 후보)",
+   "issue": "망사용료·네트워크(신규 후보)",
    "posts": 7,
    "platforms": {
-    "instagram": 6,
-    "threads": 1
-   },
-   "stance": {
-    "concern": 2,
-    "neutral": 5
-   },
-   "likes_known": 4605,
-   "comments_known": 381,
-   "top": [
-    {
-     "id": "soc-0262",
-     "issue": "전세사기·주거(신규 후보)",
-     "subissue": "",
-     "platform": "instagram",
-     "author": "JTBCNEWS",
-     "date": "2026-12-18",
-     "title": "전세사기 피해자 몰래 보증금 소송 변호사 의혹 보도",
-     "stance": "concern",
-     "likes": 4600,
-     "comments": 380,
-     "url": "https://www.instagram.com/reel/DhFwe_9DAim/",
-     "mentions": [
-      "JTBC"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0264",
-     "issue": "전세사기·주거(신규 후보)",
-     "subissue": "",
-     "platform": "instagram",
-     "author": "최종추천 | 전세사기·생활꿀팁",
-     "date": "2026-12-20",
-     "title": "2026-11-13 시행 전세사기 특별법 해설",
-     "stance": "neutral",
-     "likes": 2,
-     "comments": null,
-     "url": "https://www.instagram.com/reel/DhKo3gLgp1c/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0267",
-     "issue": "전세사기·주거(신규 후보)",
-     "subissue": "",
-     "platform": "threads",
-     "author": "직노20퍼센트",
-     "date": "2026-12-18",
-     "title": "전세사기 피해자 신청, 보증금 5억원 이하 핵심",
-     "stance": "neutral",
-     "likes": 2,
-     "comments": 1,
-     "url": "https://www.threads.com/@sameasever2/post/DhEJsIPCVnO",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "망사용료·네트워크(신규 후보)",
-   "posts": 3,
-   "platforms": {
-    "instagram": 2,
-    "threads": 1
+    "instagram": 4,
+    "threads": 1,
+    "facebook": 2
    },
    "stance": {
     "concern": 1,
-    "neutral": 1,
+    "neutral": 5,
     "for": 1
    },
-   "likes_known": 2250,
-   "comments_known": 179,
+   "likes_known": 2478,
+   "comments_known": 182,
    "top": [
     {
      "id": "soc-0906",
@@ -3917,17 +3940,21 @@
      "source": "social.search 공개검색"
     },
     {
-     "id": "soc-0908",
+     "id": "soc-1132",
      "issue": "망사용료·네트워크(신규 후보)",
-     "platform": "threads",
-     "author": "Kingsman",
-     "date": "2026-04-28",
-     "title": "인터넷 요금은 망 이용 대가라는 주장",
-     "stance": "for",
-     "likes": 20,
-     "comments": null,
-     "url": "https://www.threads.com/@kingsman_1270/post/DXrSJJliZKa",
-     "mentions": [],
+     "platform": "facebook",
+     "author": "이해민",
+     "date": "2025-07-28",
+     "title": "공정한 망 이용 생태계 정책토론회 현장",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 130,
+     "comments": 2,
+     "url": "https://www.facebook.com/ok.haimin/posts/pfbid0dmxwSfEzK2Vw21xp7wfvgKANGthAhZuUzPoAdq3NMa6fgHEUL9vgPgY4HohT64Tzl",
+     "mentions": [
+      "이해민",
+      "국회"
+     ],
      "checked": "2026-12-26",
      "source": "social.search 공개검색"
     }
@@ -22283,6 +22310,1781 @@
    "mentions": [],
    "checked": "2026-12-26",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1130",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "author": "이해민",
+   "date": "2025-07-24",
+   "title": "공정한 망 이용 생태계 조성을 위한 정책토론회 포스터",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 94,
+   "comments": 1,
+   "url": "https://www.facebook.com/ok.haimin/posts/pfbid0hu2Sy4iYg4FruYAJpfKGtB31YMiKFwunCDVDkRZGXf66Y6vDnzvUXBSQ7haw9cGAl",
+   "mentions": [
+    "이해민",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1131",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "author": "솔내시스템(주)",
+   "date": "2025-09-02",
+   "title": "망 사용료 논쟁 1분 해설(도로 비유)",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DOE5LZej8x3/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1132",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "author": "이해민",
+   "date": "2025-07-28",
+   "title": "공정한 망 이용 생태계 정책토론회 현장",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 130,
+   "comments": 2,
+   "url": "https://www.facebook.com/ok.haimin/posts/pfbid0dmxwSfEzK2Vw21xp7wfvgKANGthAhZuUzPoAdq3NMa6fgHEUL9vgPgY4HohT64Tzl",
+   "mentions": [
+    "이해민",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1133",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "author": "마르크스 사이비종교",
+   "date": "2025-05-12",
+   "title": "전기통신사업법 일부개정안 의안 현황 캡처",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DJhi2OWzt4o/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1134",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 정부",
+   "date": "2026-11-10",
+   "title": "전세사기 피해자 최소보장제 정부 인포그래픽",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1200,
+   "comments": 34,
+   "url": "https://www.facebook.com/hipolicy/posts/pfbid0EJ26QiQqUj9YFvoaxkFoe1SuAAQULsoN6eRYGA7KHFwJXkcDXUxzhStRUw4UDtYsl",
+   "mentions": [
+    "대한민국 정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1135",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "author": "염태영",
+   "date": "2026-04-23",
+   "title": "전세사기특별법 개정안 본회의 처리 기록",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 490,
+   "comments": 80,
+   "url": "https://www.facebook.com/suwon.mayor/posts/pfbid02f9vVbCPt2Z2LEAhW5SVYj7QZTBT7qmV9hmvZtKuyzY97oDyWwX84iZvR9hw5xZi7l",
+   "mentions": [
+    "염태영",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1136",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "author": "우원식",
+   "date": "2026-06-25",
+   "title": "전세사기특별법 개정안 평가 토론회",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 610,
+   "comments": 29,
+   "url": "https://www.facebook.com/wonshikw/posts/pfbid0AfTyqrQAJMM88SupaoPvHNVeY1xgzWzaMeDPMS3NeCCchNerxriXaTnE5mDWmcHFl",
+   "mentions": [
+    "우원식",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1137",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "염태영",
+   "date": "2025-03-06",
+   "title": "전세사기특별법 연장 촉구 브리핑",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 110,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DG2roMSpBJo/",
+   "mentions": [
+    "염태영"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1138",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "author": "이재명",
+   "date": "2026-10-06",
+   "title": "전세사기 피해자 금융지원 시행령 개정 발표",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 3900,
+   "comments": 740,
+   "url": "https://www.facebook.com/jaemyunglee/posts/pfbid0hrdPmRniKmmCzevVot3DBYhUdNqPukpsokixU6TXgEqvUoxR88MZNA4rseGKLccml",
+   "mentions": [
+    "이재명"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1139",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 정부",
+   "date": "2026-11-10",
+   "title": "전세사기 피해자 최소보장제 안내 포스터",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 130,
+   "comments": 7,
+   "url": "https://www.instagram.com/p/Dfjkdg9NerT/",
+   "mentions": [
+    "대한민국 정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1140",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "flow | 플로우",
+   "date": "2026-05-06",
+   "title": "전세사기 보증금 1/3 국가지원 특별법 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 100,
+   "comments": 31,
+   "url": "https://www.instagram.com/p/DX_UGWyk_Zt/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1141",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "재정경제부",
+   "date": "2026-11-18",
+   "title": "전세사기 피해자 최소보장제 해설 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 35,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/Df3VncuPQJk/",
+   "mentions": [
+    "재정경제부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1142",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "author": "윤종오",
+   "date": "2026-04-23",
+   "title": "전세사기 보증금 1/3 국가보장 특별법 본회의 통과 기사 공유",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 50,
+   "comments": 2,
+   "url": "https://www.facebook.com/jongo21/posts/pfbid0e5Td1wCdC8AbU29WqwmPPgjidHdz1qE831B4ZxrHSsTK791aqALzvAxU17mtZgxFl",
+   "mentions": [
+    "윤종오",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1143",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "KTV 국민방송",
+   "date": "2026-10-22",
+   "title": "전세사기 피해자 지원 정책 발표",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 120,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DeyZXErjXvc/",
+   "mentions": [
+    "KTV 국민방송"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1144",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "언니의 노트",
+   "date": "2026-10-18",
+   "title": "전세사기 피해자 보증금 1/3 국가지원 안내",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 170,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DeopzbZAcCd/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1145",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "author": "정책주간지 K-공감",
+   "date": "2026-11-26",
+   "title": "전세사기 피해자 최소보장제 인포그래픽",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 470,
+   "comments": 4,
+   "url": "https://www.facebook.com/wegonggam/posts/pfbid02WS4no7iaRJcd7EV4TBoQohPVfPQhgjxAsfmwH1NAfhELNRb4vE5FamAcFvFkgzM6l",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1146",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "threads",
+   "author": "까칠한 김대표",
+   "date": "2026-04-23",
+   "title": "전세사기특별법 개정안 182명 전원 찬성 통과 소식",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 19,
+   "comments": 2,
+   "url": "https://www.threads.com/@11kellykim/post/DXeDdRgky_M",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1147",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "국토교통부(국토부)",
+   "date": "2026-11-10",
+   "title": "전세사기 피해자 최소보장제 시행 안내",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 37,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/Dfi1iZFD725/",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1148",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "집 변호사 해결사 쪼변",
+   "date": "2026-05-08",
+   "title": "개정 전세사기특별법 해설(국가 지급 구조)",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 32,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DYEPqx0CevU/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1149",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "뉴웨이즈 NEWWAYS",
+   "date": "2026-04-30",
+   "title": "전세 보증금 1/3 보장 법안 30초 브리핑",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 57,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DXvTcaECizu/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1150",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "부산광역시",
+   "date": "2025-03-28",
+   "title": "전세사기 예방 부산시 공익광고",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 180,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DHvI5VxTlVi/",
+   "mentions": [
+    "부산광역시"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1151",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "layer 레이어",
+   "date": "2026-02-27",
+   "title": "전세사기 피해자 연속 사망 추모 집회",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 870,
+   "comments": 640,
+   "url": "https://www.instagram.com/p/DVPl0vaEnBI/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1152",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 법무부",
+   "date": "2026-01-22",
+   "title": "전세사기 예방 숏폼 드라마",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 17,
+   "comments": 4,
+   "url": "https://www.instagram.com/reel/DTzhfnuk55N/",
+   "mentions": [
+    "법무부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1153",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "착한언니복덕방",
+   "date": "2026-10-13",
+   "title": "전세사기 피해자 지원 확대 안내(국토부 자료)",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 14,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dea1QYcklD7/",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1154",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "염태영",
+   "date": "2026-04-23",
+   "title": "전세사기특별법 본회의 발언 기록 공유",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 80,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DXeCx_cEvws/",
+   "mentions": [
+    "염태영",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1155",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "경상도 매거진",
+   "date": "2025-06-02",
+   "title": "전세사기·깡통전세 피해자 구제 특별법 제정 촉구 시위",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 340,
+   "comments": 15,
+   "url": "https://www.instagram.com/p/DKYa-ZpTM4M/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1156",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "eyesmag 아이즈매거진",
+   "date": "2025-07-18",
+   "title": "단통법 폐지 정책 발표와 LG유플러스 매장",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1900,
+   "comments": 12,
+   "url": "https://www.instagram.com/p/DMO0dQ4JiMt/",
+   "mentions": [
+    "LG유플러스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1157",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "ARTART | 아트아트",
+   "date": "2024-12-29",
+   "title": "단통법 폐지 정책 변화 해설 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 2000,
+   "comments": 19,
+   "url": "https://www.instagram.com/p/DEJzNiVSdDF/",
+   "mentions": [
+    "KT"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1158",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "이짓매거진 izitmag",
+   "date": "2024-12-26",
+   "title": "단통법 폐지 관련 통신 매장 현장",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 280,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DECPtXzSkP4/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1159",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "KTV 국민방송",
+   "date": "2025-07-20",
+   "title": "22일 단통법 폐지 뉴스 영상",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 110,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DMUS1Ocxs9s/",
+   "mentions": [
+    "KTV 국민방송"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1160",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "자취생으로 살아남기 Magazine",
+   "date": "2024-12-28",
+   "title": "단통법 폐지 통신정책 뉴스 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 390,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DEHKtnmJWLP/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1161",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "공짜텔레콤신집사",
+   "date": "2024-12-28",
+   "title": "단통법 폐지로 초고가 요금제 등장 위험 경고",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 29,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DEHRraURRQv/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1162",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "옆커폰 | 통신비 비교 플랫폼",
+   "date": "2025-07-22",
+   "title": "단통법 폐지 지원금 해방 안내 그래픽",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 28,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DMZ6bazxuX_/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1163",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "아파트 LAP",
+   "date": "2025-07-19",
+   "title": "단통법 11년 만에 폐지 인포그래픽",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 230,
+   "comments": 7,
+   "url": "https://www.instagram.com/p/DMSi_fSy96I/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1164",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "지금24 | 지원금24",
+   "date": "2025-07-22",
+   "title": "단통법 폐지 속보 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 240,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/DMZQTbsP_Ro/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1165",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "모두의성지",
+   "date": "2025-05-21",
+   "title": "단통법 폐지 전 구매 대기 조언 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 80,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DJ7yb6TzE56/",
+   "mentions": [
+    "SK텔레콤",
+    "LG유플러스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1166",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "유머패밀리 blue",
+   "date": "2025-07-22",
+   "title": "11년 만에 단통법 폐지 소식",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 24,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DMZcyTDyxlw/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1167",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "인티삼",
+   "date": "2025-11-21",
+   "title": "단통법 폐지 후 휴대전화 가격 인하 여부 질문",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DRTYcHfEku7/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1168",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "layer 레이어",
+   "date": "2025-07-18",
+   "title": "통신 3사 매장 현장과 단통법 폐지",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 22,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DMOxTq3yn_p/",
+   "mentions": [
+    "KT",
+    "SK텔레콤",
+    "LG유플러스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1169",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "임영남",
+   "date": "2025-07-22",
+   "title": "단통법 폐지 그래픽 공유",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 13,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DMZFaJwyJPR/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1170",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "phonefact",
+   "date": "2026-12-25",
+   "title": "단통법 폐지 1년 뒤 휴대폰 요금 인상 원인 분석",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhWrt8JOIlL/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1171",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "시대신문",
+   "date": "2025-07-22",
+   "title": "단통법 폐지 해설 영상(2014 시행·2025 폐지)",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DMaQQCOgvXM/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1172",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2024-12-28",
+   "title": "단통법 폐지 보도 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 310,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/DEHHeQyyy2x/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1173",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "threads",
+   "author": "flow | 플로우",
+   "date": "2025-07-13",
+   "title": "단통법 폐지 소비자 브리핑 인포그래픽",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@flow.itself/post/DMCFmFmTUYi",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1174",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "트립고잉 tripgoing",
+   "date": "2025-06-24",
+   "title": "단통법 조형물 사진 뉴스 게시",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 3500,
+   "comments": 76,
+   "url": "https://www.instagram.com/p/DLRBFnITcgG/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1175",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "threads",
+   "author": "마석 휴대폰매장 폰앤통신",
+   "date": "2026-12-17",
+   "title": "판매점 지원금 상한 부활 여부 팩트체크",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": 2,
+   "url": "https://www.threads.com/@phone____114/post/DhDAtZgo17o",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1176",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "author": "칠칠이네",
+   "date": "2025-07-24",
+   "title": "단통법 폐지 11년 규제 종료 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DMd4MH9zPoK/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1177",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 법무부",
+   "date": "2024-12-30",
+   "title": "딥페이크 디지털성범죄 강화법 안내(소지 처벌)",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 89,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DELz_J9Bdn1/",
+   "mentions": [
+    "법무부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1178",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 정부",
+   "date": "2026-08-21",
+   "title": "디지털성범죄·불법사이트 단속 정부 그래픽",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 390,
+   "comments": 36,
+   "url": "https://www.instagram.com/p/DcS4OBqnZ8u/",
+   "mentions": [
+    "대한민국 정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1179",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2026-07-30",
+   "title": "중학생 딥페이크 성범죄 실태 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 4600,
+   "comments": 660,
+   "url": "https://www.instagram.com/reel/DbZ8WjLDLq7/",
+   "mentions": [
+    "JTBC"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1180",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "관찰자 시점",
+   "date": "2026-07-28",
+   "title": "딥페이크 관련 신설 조항 입법 문서 공유",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 48,
+   "comments": 9,
+   "url": "https://www.instagram.com/p/DbVDKSfxnK3/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1181",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 방송미디어통신위원회(방미통위)",
+   "date": "2025-01-20",
+   "title": "안전한 디지털 이용환경 조성 안내 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 15,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DFCqWxYCrnx/",
+   "mentions": [
+    "방송미디어통신위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1182",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "ReSET",
+   "date": "2026-08-31",
+   "title": "아동·청소년 보호법 등 딥페이크 관련 3개 법안 캠페인",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 85,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DcsdNrduB4e/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1183",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "threads",
+   "author": "AI 개발일지",
+   "date": "2026-12-03",
+   "title": "EU AI법 누디파이어 앱 금지 조항 시행 소식",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@aceys227/post/Dge3VRaFLRg",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1184",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 법무부(Ministry of Justice)",
+   "date": "2025-05-30",
+   "title": "디지털성범죄 강력 대응 법무현답 안내",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": 3,
+   "url": "https://www.facebook.com/mojkorea/posts/pfbid02792we7dQx5krCqUH7AVtMyAEciGYFp5QriECmeSqBgWvj8WidQiRFaupoFAzxTx5l",
+   "mentions": [
+    "법무부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1185",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 방송미디어통신위원회(방미통위)",
+   "date": "2026-08-06",
+   "title": "디지털성범죄 대응 인포그래픽",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DbrbLAxklnK/",
+   "mentions": [
+    "방송미디어통신위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1186",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "KTV 국민방송",
+   "date": "2025-04-24",
+   "title": "디지털성범죄 피해자 지원센터 안내",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 14,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DI0bsTtRtaF/",
+   "mentions": [
+    "디지털성범죄피해자지원센터"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1187",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "골고루팀",
+   "date": "2025-12-04",
+   "title": "딥페이크 영상 시청 형사처벌 여부 법률 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 15,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DR2F8UMjajV/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1188",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "법제처",
+   "date": "2026-11-02",
+   "title": "도심항공교통법 시행 안내 만화 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 42,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/DfOb2NSEml7/",
+   "mentions": [
+    "법제처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1189",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 법제처",
+   "date": "2026-11-02",
+   "title": "도심항공교통법 시행 인포그래픽",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 14,
+   "comments": 3,
+   "url": "https://www.facebook.com/Moleg.Korea/posts/pfbid0vwXoVBHCbjpaSxEsmnZFXR9d4gDGXu6BhNmVHbm7aZ2GDL7YMUE5vkbjaYmrnJggl",
+   "mentions": [
+    "법제처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1190",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "멍뭉이",
+   "date": "2026-04-23",
+   "title": "한준호 의원 항공안전기술법 개정안 통과 소식 공유",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 7,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DXeXHLwkWDY/",
+   "mentions": [
+    "한준호",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1191",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "김태훈",
+   "date": "2026-08-01",
+   "title": "공역 통합관리 체계 정비 필요성 인포그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 64,
+   "comments": 6,
+   "url": "https://www.facebook.com/maverick.thkim/posts/pfbid02tFNeXzSJfk32eWzvpPUzconbXZ1pbdXzq2psvy4VNtReAUXwtct92pGn9wH5kEgXl",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1192",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "김영도",
+   "date": "2026-07-30",
+   "title": "UAM eVTOL 실증 시연 현장",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": 1,
+   "url": "https://www.facebook.com/gim.yeongdo.962911/posts/pfbid0BwjT57EaMLbuuUrH7QfyDsXXPuMw4SvSUuZ3Ta14xYWMxt41S3Cpnwhx3ysansHol",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1193",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "threads",
+   "author": "바로띄워",
+   "date": "2026-11-28",
+   "title": "250g 미만 드론도 걸리는 규제 3가지 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.threads.com/@baro_drone/post/DgSPIawEbWr",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1194",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "2026 드론·도심항공모빌리티 박람회",
+   "date": "2026-10-28",
+   "title": "2026 드론·UAM 박람회·포럼 안내",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 8,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfBKrqyEqrr/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1195",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "한국교통연구원(KOTI)",
+   "date": "2026-09-16",
+   "title": "UAM 하늘택시 계획 KOTI 리포트 인포그래픽",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 31,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DdVmzL_E_M5/",
+   "mentions": [
+    "한국교통연구원"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1196",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 기상청",
+   "date": "2026-09-01",
+   "title": "K-UAM 정밀 기상기술 홍보 인포그래픽",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 77,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DcvSj57x2bT/",
+   "mentions": [
+    "기상청"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1197",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "TS 교통안전서포터즈",
+   "date": "2025-08-25",
+   "title": "UAM 도심항공교통 해설 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 170,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DNwj2tq5Owk/",
+   "mentions": [
+    "한국교통안전공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1198",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "디엔온",
+   "date": "2026-11-24",
+   "title": "개정 항공안전법 드론 규제 인포그래픽",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgGwOX0T0e3/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1199",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "instagram",
+   "author": "언니의 꿀팁",
+   "date": "2025-09-22",
+   "title": "123대 국정과제 근로시간 단축·주4.5일제 제안 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1000,
+   "comments": 64,
+   "url": "https://www.instagram.com/p/DO5k031EkhC/",
+   "mentions": [
+    "국무조정실"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1200",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "instagram",
+   "author": "채미 | 사업하는 ENFP",
+   "date": "2025-06-21",
+   "title": "이재명 정부 근로시간 단축 로드맵 요약 공유",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 110,
+   "comments": 6,
+   "url": "https://www.instagram.com/reel/DLKUN5vxCKw/",
+   "mentions": [
+    "이재명"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1201",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "instagram",
+   "author": "오늘하루꿀팁",
+   "date": "2025-10-09",
+   "title": "근로시간 단축·주4.5일제 도입 계획 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 290,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DPlWnwAlam-/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1202",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "instagram",
+   "author": "매일경제 공식 계정",
+   "date": "2025-09-17",
+   "title": "근로시간 단축 노동정책 뉴스 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 100,
+   "comments": 12,
+   "url": "https://www.instagram.com/p/DOswZbvEcWC/",
+   "mentions": [
+    "매일경제"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1203",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "facebook",
+   "author": "김영훈 고용노동부장관",
+   "date": "2026-12-03",
+   "title": "고용노동부 근로시간 관련 회의 기록",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 42,
+   "comments": 12,
+   "url": "https://www.facebook.com/ministerhoon/posts/pfbid02ARGvSqksVcV7mCQ7drSMw5gfVsxXhuXHRXB6aaSEdWoxVjMYZ6cEeNcT6WQyCQuxl",
+   "mentions": [
+    "김영훈",
+    "고용노동부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1204",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "threads",
+   "author": "prum",
+   "date": "2026-12-06",
+   "title": "주4.5일제 확대 추진 기사 공유",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 12,
+   "comments": null,
+   "url": "https://www.threads.com/@asonizes/post/Dgknv-0n3SC",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1205",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "instagram",
+   "author": "지식에디트",
+   "date": "2025-06-24",
+   "title": "주4.5일제 정말 시행되나 해설 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 580,
+   "comments": 110,
+   "url": "https://www.instagram.com/p/DLRQzYHxWdc/",
+   "mentions": [
+    "이재명"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1206",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "instagram",
+   "author": "오늘의 광진",
+   "date": "2025-05-01",
+   "title": "주4.5일제 근무 개편 가능성 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 200,
+   "comments": 7,
+   "url": "https://www.instagram.com/p/DJGRSyRytr3/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1207",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "instagram",
+   "author": "쿠독매거진",
+   "date": "2025-09-19",
+   "title": "근로시간 단축 논의 속 사무실 풍경 사진 게시",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 17,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DOxcFBHk4Ur/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1208",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 보건복지부(복지부)",
+   "date": "2025-12-01",
+   "title": "국민연금 4대 변화·보험료율 해설 영상",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 110,
+   "comments": 9,
+   "url": "https://www.instagram.com/reel/DRtC2OCkiK6/",
+   "mentions": [
+    "보건복지부",
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1209",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "생활꿀통",
+   "date": "2026-07-16",
+   "title": "국민연금 보험료 인상 급여 차감 뉴스 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1400,
+   "comments": 430,
+   "url": "https://www.instagram.com/p/Da1MjxCk6uo/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1210",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "경제&라이프스타일 매거진 | 에크케",
+   "date": "2025-03-20",
+   "title": "국민연금 개편 정보 그래픽",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1400,
+   "comments": 150,
+   "url": "https://www.instagram.com/p/DHZ7W9Uymfj/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1211",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "국민연금공단",
+   "date": "2025-12-02",
+   "title": "2026 국민연금 개편 브리핑 영상",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 120,
+   "comments": 4,
+   "url": "https://www.instagram.com/reel/DRvpqHekpmY/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1212",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "인슈뉴스",
+   "date": "2025-12-05",
+   "title": "2026 국민연금 개혁 보험료 9.5% 해설 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 460,
+   "comments": 95,
+   "url": "https://www.instagram.com/p/DR4QB2dj7A7/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1213",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "헤이뉴스 Hey.News.JTBC",
+   "date": "2025-03-20",
+   "title": "국민연금법 개정안 대안 표결 전광판",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 620,
+   "comments": 63,
+   "url": "https://www.instagram.com/p/DHal3lUzl_S/",
+   "mentions": [
+    "국회",
+    "JTBC"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1214",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "놓치면 손해 지원금",
+   "date": "2026-11-09",
+   "title": "국민연금 보험료율 13% 인상 계획 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 48,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DfhLQO1ja3L/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1215",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "경제여우",
+   "date": "2025-03-24",
+   "title": "2025 국민연금 개편 30대 해설 영상",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1100,
+   "comments": 48,
+   "url": "https://www.instagram.com/reel/DHlYr3OSaPV/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1216",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "중앙일보 joongangilbo",
+   "date": "2026-01-01",
+   "title": "2026 국민연금 변화 해설 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 190,
+   "comments": 30,
+   "url": "https://www.instagram.com/p/DS-Hw6rjcph/",
+   "mentions": [
+    "중앙일보",
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1217",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2025-12-05",
+   "title": "국민연금 보험료율 인상 보도 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 110,
+   "comments": 11,
+   "url": "https://www.instagram.com/p/DR3T4hqEte_/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1218",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "티비조선",
+   "date": "2026-12-14",
+   "title": "국민연금 수익률 반토막·보험료 인상 뉴스 클립",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 20,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/Dg7GaB9kqmR/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1219",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "김희연",
+   "date": "2025-03-25",
+   "title": "국민연금 개편에 청년 부담 우려 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 18,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DHn0k-TvczH/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1220",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "박보큐",
+   "date": "2025-12-30",
+   "title": "국민연금 납부액 rough 계산표 그래픽",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1200,
+   "comments": 31,
+   "url": "https://www.instagram.com/p/DS4O5BFkq2l/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1221",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "에이밍ㅣAim.ing",
+   "date": "2025-03-21",
+   "title": "국민연금 보험료율 단계 인상 해설 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 21,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DHdNhM6yhot/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1222",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "국민연금공단",
+   "date": "2025-04-25",
+   "title": "연금교실 2기 복지부·공단 공동 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 69,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DI26KxOT2lT/",
+   "mentions": [
+    "국민연금공단",
+    "보건복지부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1223",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "HIGH CUT 하이컷",
+   "date": "2025-06-30",
+   "title": "국민연금 보험료 최대 1만8천원 인상 헤드라인",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1000,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DLgYu1hB1uk/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1224",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "threads",
+   "author": "투자 오마카세",
+   "date": "2026-12-09",
+   "title": "2027년 국민연금 보험료율 9.5%→10% 영향 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 24,
+   "comments": 7,
+   "url": "https://www.threads.com/@investor_omakase/post/DgutA8Mk7fq",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1225",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "KTV 국민방송",
+   "date": "2025-06-30",
+   "title": "7월부터 국민연금 보험료 인상 뉴스",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 99,
+   "comments": 7,
+   "url": "https://www.instagram.com/reel/DLhK5gFxDJ5/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1226",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "네이버페이",
+   "date": "2025-12-19",
+   "title": "2026 국민연금 변화 머니스토리 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 63,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DScD2PBCY6Q/",
+   "mentions": [
+    "네이버페이",
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1227",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 보건복지부(복지부)",
+   "date": "2025-03-20",
+   "title": "개정 국민연금법 2026 시행 안내 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 140,
+   "comments": 22,
+   "url": "https://www.instagram.com/p/DHatkxdPbqd/",
+   "mentions": [
+    "보건복지부",
+    "국민연금공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1228",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "author": "TBC 뉴스",
+   "date": "2025-12-05",
+   "title": "지역 택시 요금 변경 브리핑",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 57,
+   "comments": 8,
+   "url": "https://www.instagram.com/reel/DR3s8A1kpiQ/",
+   "mentions": [
+    "TBC"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1229",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "author": "최홍철",
+   "date": "2025-07-02",
+   "title": "택시 할증·기본요금 4800원 해설 영상",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 240,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DLmVCQ1vY2a/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1230",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "author": "김태준",
+   "date": "2026-12-19",
+   "title": "청주권 택시 요금 개정 공지(기본 4700원)",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 6,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DhGGc3Qxqoq/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1231",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "author": "호옹스",
+   "date": "2026-11-16",
+   "title": "택시 요금체계 개편안·불금 할증 해설 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 50,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dfyt1AXk9oH/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -27586,12 +29388,732 @@
    "platform": "instagram",
    "date": "2026-12-21",
    "url": "https://www.instagram.com/p/DhMerErju0g/"
+  },
+  {
+   "from_": "이해민",
+   "to": "이해민",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-07-24",
+   "url": "https://www.facebook.com/ok.haimin/posts/pfbid0hu2Sy4iYg4FruYAJpfKGtB31YMiKFwunCDVDkRZGXf66Y6vDnzvUXBSQ7haw9cGAl"
+  },
+  {
+   "from_": "이해민",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-07-24",
+   "url": "https://www.facebook.com/ok.haimin/posts/pfbid0hu2Sy4iYg4FruYAJpfKGtB31YMiKFwunCDVDkRZGXf66Y6vDnzvUXBSQ7haw9cGAl"
+  },
+  {
+   "from_": "이해민",
+   "to": "이해민",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-07-28",
+   "url": "https://www.facebook.com/ok.haimin/posts/pfbid0dmxwSfEzK2Vw21xp7wfvgKANGthAhZuUzPoAdq3NMa6fgHEUL9vgPgY4HohT64Tzl"
+  },
+  {
+   "from_": "이해민",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-07-28",
+   "url": "https://www.facebook.com/ok.haimin/posts/pfbid0dmxwSfEzK2Vw21xp7wfvgKANGthAhZuUzPoAdq3NMa6fgHEUL9vgPgY4HohT64Tzl"
+  },
+  {
+   "from_": "마르크스 사이비종교",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-05-12",
+   "url": "https://www.instagram.com/reel/DJhi2OWzt4o/"
+  },
+  {
+   "from_": "대한민국 정부",
+   "to": "대한민국 정부",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-10",
+   "url": "https://www.facebook.com/hipolicy/posts/pfbid0EJ26QiQqUj9YFvoaxkFoe1SuAAQULsoN6eRYGA7KHFwJXkcDXUxzhStRUw4UDtYsl"
+  },
+  {
+   "from_": "염태영",
+   "to": "염태영",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-04-23",
+   "url": "https://www.facebook.com/suwon.mayor/posts/pfbid02f9vVbCPt2Z2LEAhW5SVYj7QZTBT7qmV9hmvZtKuyzY97oDyWwX84iZvR9hw5xZi7l"
+  },
+  {
+   "from_": "염태영",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-04-23",
+   "url": "https://www.facebook.com/suwon.mayor/posts/pfbid02f9vVbCPt2Z2LEAhW5SVYj7QZTBT7qmV9hmvZtKuyzY97oDyWwX84iZvR9hw5xZi7l"
+  },
+  {
+   "from_": "우원식",
+   "to": "우원식",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-06-25",
+   "url": "https://www.facebook.com/wonshikw/posts/pfbid0AfTyqrQAJMM88SupaoPvHNVeY1xgzWzaMeDPMS3NeCCchNerxriXaTnE5mDWmcHFl"
+  },
+  {
+   "from_": "우원식",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-06-25",
+   "url": "https://www.facebook.com/wonshikw/posts/pfbid0AfTyqrQAJMM88SupaoPvHNVeY1xgzWzaMeDPMS3NeCCchNerxriXaTnE5mDWmcHFl"
+  },
+  {
+   "from_": "염태영",
+   "to": "염태영",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-06",
+   "url": "https://www.instagram.com/reel/DG2roMSpBJo/"
+  },
+  {
+   "from_": "이재명",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-06",
+   "url": "https://www.facebook.com/jaemyunglee/posts/pfbid0hrdPmRniKmmCzevVot3DBYhUdNqPukpsokixU6TXgEqvUoxR88MZNA4rseGKLccml"
+  },
+  {
+   "from_": "대한민국 정부",
+   "to": "대한민국 정부",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-10",
+   "url": "https://www.instagram.com/p/Dfjkdg9NerT/"
+  },
+  {
+   "from_": "재정경제부",
+   "to": "재정경제부",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-18",
+   "url": "https://www.instagram.com/p/Df3VncuPQJk/"
+  },
+  {
+   "from_": "윤종오",
+   "to": "윤종오",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-04-23",
+   "url": "https://www.facebook.com/jongo21/posts/pfbid0e5Td1wCdC8AbU29WqwmPPgjidHdz1qE831B4ZxrHSsTK791aqALzvAxU17mtZgxFl"
+  },
+  {
+   "from_": "윤종오",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-04-23",
+   "url": "https://www.facebook.com/jongo21/posts/pfbid0e5Td1wCdC8AbU29WqwmPPgjidHdz1qE831B4ZxrHSsTK791aqALzvAxU17mtZgxFl"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "KTV 국민방송",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-22",
+   "url": "https://www.instagram.com/p/DeyZXErjXvc/"
+  },
+  {
+   "from_": "까칠한 김대표",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "threads",
+   "date": "2026-04-23",
+   "url": "https://www.threads.com/@11kellykim/post/DXeDdRgky_M"
+  },
+  {
+   "from_": "국토교통부(국토부)",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-10",
+   "url": "https://www.instagram.com/p/Dfi1iZFD725/"
+  },
+  {
+   "from_": "뉴웨이즈 NEWWAYS",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-30",
+   "url": "https://www.instagram.com/reel/DXvTcaECizu/"
+  },
+  {
+   "from_": "부산광역시",
+   "to": "부산광역시",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-28",
+   "url": "https://www.instagram.com/reel/DHvI5VxTlVi/"
+  },
+  {
+   "from_": "대한민국 법무부",
+   "to": "법무부",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-22",
+   "url": "https://www.instagram.com/reel/DTzhfnuk55N/"
+  },
+  {
+   "from_": "착한언니복덕방",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-13",
+   "url": "https://www.instagram.com/p/Dea1QYcklD7/"
+  },
+  {
+   "from_": "염태영",
+   "to": "염태영",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-23",
+   "url": "https://www.instagram.com/reel/DXeCx_cEvws/"
+  },
+  {
+   "from_": "염태영",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-23",
+   "url": "https://www.instagram.com/reel/DXeCx_cEvws/"
+  },
+  {
+   "from_": "eyesmag 아이즈매거진",
+   "to": "LG유플러스",
+   "rel": "mentions",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-18",
+   "url": "https://www.instagram.com/p/DMO0dQ4JiMt/"
+  },
+  {
+   "from_": "ARTART | 아트아트",
+   "to": "KT",
+   "rel": "mentions",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "date": "2024-12-29",
+   "url": "https://www.instagram.com/p/DEJzNiVSdDF/"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "KTV 국민방송",
+   "rel": "mentions",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-20",
+   "url": "https://www.instagram.com/reel/DMUS1Ocxs9s/"
+  },
+  {
+   "from_": "모두의성지",
+   "to": "SK텔레콤",
+   "rel": "mentions",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-05-21",
+   "url": "https://www.instagram.com/p/DJ7yb6TzE56/"
+  },
+  {
+   "from_": "모두의성지",
+   "to": "LG유플러스",
+   "rel": "mentions",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-05-21",
+   "url": "https://www.instagram.com/p/DJ7yb6TzE56/"
+  },
+  {
+   "from_": "layer 레이어",
+   "to": "KT",
+   "rel": "mentions",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-18",
+   "url": "https://www.instagram.com/p/DMOxTq3yn_p/"
+  },
+  {
+   "from_": "layer 레이어",
+   "to": "SK텔레콤",
+   "rel": "mentions",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-18",
+   "url": "https://www.instagram.com/p/DMOxTq3yn_p/"
+  },
+  {
+   "from_": "layer 레이어",
+   "to": "LG유플러스",
+   "rel": "mentions",
+   "issue": "통신요금·단통법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-18",
+   "url": "https://www.instagram.com/p/DMOxTq3yn_p/"
+  },
+  {
+   "from_": "대한민국 법무부",
+   "to": "법무부",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2024-12-30",
+   "url": "https://www.instagram.com/p/DELz_J9Bdn1/"
+  },
+  {
+   "from_": "대한민국 정부",
+   "to": "대한민국 정부",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-21",
+   "url": "https://www.instagram.com/p/DcS4OBqnZ8u/"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "JTBC",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-30",
+   "url": "https://www.instagram.com/reel/DbZ8WjLDLq7/"
+  },
+  {
+   "from_": "관찰자 시점",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-28",
+   "url": "https://www.instagram.com/p/DbVDKSfxnK3/"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회(방미통위)",
+   "to": "방송미디어통신위원회",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-01-20",
+   "url": "https://www.instagram.com/p/DFCqWxYCrnx/"
+  },
+  {
+   "from_": "ReSET",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-31",
+   "url": "https://www.instagram.com/p/DcsdNrduB4e/"
+  },
+  {
+   "from_": "대한민국 법무부(Ministry of Justice)",
+   "to": "법무부",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-05-30",
+   "url": "https://www.facebook.com/mojkorea/posts/pfbid02792we7dQx5krCqUH7AVtMyAEciGYFp5QriECmeSqBgWvj8WidQiRFaupoFAzxTx5l"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회(방미통위)",
+   "to": "방송미디어통신위원회",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-06",
+   "url": "https://www.instagram.com/p/DbrbLAxklnK/"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "디지털성범죄피해자지원센터",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-04-24",
+   "url": "https://www.instagram.com/p/DI0bsTtRtaF/"
+  },
+  {
+   "from_": "법제처",
+   "to": "법제처",
+   "rel": "mentions",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-02",
+   "url": "https://www.instagram.com/p/DfOb2NSEml7/"
+  },
+  {
+   "from_": "대한민국 법제처",
+   "to": "법제처",
+   "rel": "mentions",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-02",
+   "url": "https://www.facebook.com/Moleg.Korea/posts/pfbid0vwXoVBHCbjpaSxEsmnZFXR9d4gDGXu6BhNmVHbm7aZ2GDL7YMUE5vkbjaYmrnJggl"
+  },
+  {
+   "from_": "멍뭉이",
+   "to": "한준호",
+   "rel": "mentions",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-23",
+   "url": "https://www.instagram.com/p/DXeXHLwkWDY/"
+  },
+  {
+   "from_": "멍뭉이",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-23",
+   "url": "https://www.instagram.com/p/DXeXHLwkWDY/"
+  },
+  {
+   "from_": "한국교통연구원(KOTI)",
+   "to": "한국교통연구원",
+   "rel": "mentions",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-16",
+   "url": "https://www.instagram.com/p/DdVmzL_E_M5/"
+  },
+  {
+   "from_": "대한민국 기상청",
+   "to": "기상청",
+   "rel": "mentions",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-01",
+   "url": "https://www.instagram.com/p/DcvSj57x2bT/"
+  },
+  {
+   "from_": "TS 교통안전서포터즈",
+   "to": "한국교통안전공단",
+   "rel": "mentions",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-25",
+   "url": "https://www.instagram.com/p/DNwj2tq5Owk/"
+  },
+  {
+   "from_": "언니의 꿀팁",
+   "to": "국무조정실",
+   "rel": "mentions",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-22",
+   "url": "https://www.instagram.com/p/DO5k031EkhC/"
+  },
+  {
+   "from_": "채미 | 사업하는 ENFP",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-21",
+   "url": "https://www.instagram.com/reel/DLKUN5vxCKw/"
+  },
+  {
+   "from_": "매일경제 공식 계정",
+   "to": "매일경제",
+   "rel": "mentions",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-17",
+   "url": "https://www.instagram.com/p/DOswZbvEcWC/"
+  },
+  {
+   "from_": "김영훈 고용노동부장관",
+   "to": "김영훈",
+   "rel": "mentions",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-03",
+   "url": "https://www.facebook.com/ministerhoon/posts/pfbid02ARGvSqksVcV7mCQ7drSMw5gfVsxXhuXHRXB6aaSEdWoxVjMYZ6cEeNcT6WQyCQuxl"
+  },
+  {
+   "from_": "김영훈 고용노동부장관",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-03",
+   "url": "https://www.facebook.com/ministerhoon/posts/pfbid02ARGvSqksVcV7mCQ7drSMw5gfVsxXhuXHRXB6aaSEdWoxVjMYZ6cEeNcT6WQyCQuxl"
+  },
+  {
+   "from_": "지식에디트",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "주4.5일제·근로시간(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-24",
+   "url": "https://www.instagram.com/p/DLRQzYHxWdc/"
+  },
+  {
+   "from_": "대한민국 보건복지부(복지부)",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-01",
+   "url": "https://www.instagram.com/reel/DRtC2OCkiK6/"
+  },
+  {
+   "from_": "대한민국 보건복지부(복지부)",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-01",
+   "url": "https://www.instagram.com/reel/DRtC2OCkiK6/"
+  },
+  {
+   "from_": "생활꿀통",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-16",
+   "url": "https://www.instagram.com/p/Da1MjxCk6uo/"
+  },
+  {
+   "from_": "경제&라이프스타일 매거진 | 에크케",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-20",
+   "url": "https://www.instagram.com/p/DHZ7W9Uymfj/"
+  },
+  {
+   "from_": "국민연금공단",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-02",
+   "url": "https://www.instagram.com/reel/DRvpqHekpmY/"
+  },
+  {
+   "from_": "인슈뉴스",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-05",
+   "url": "https://www.instagram.com/p/DR4QB2dj7A7/"
+  },
+  {
+   "from_": "헤이뉴스 Hey.News.JTBC",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-20",
+   "url": "https://www.instagram.com/p/DHal3lUzl_S/"
+  },
+  {
+   "from_": "헤이뉴스 Hey.News.JTBC",
+   "to": "JTBC",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-20",
+   "url": "https://www.instagram.com/p/DHal3lUzl_S/"
+  },
+  {
+   "from_": "놓치면 손해 지원금",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-09",
+   "url": "https://www.instagram.com/reel/DfhLQO1ja3L/"
+  },
+  {
+   "from_": "경제여우",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-24",
+   "url": "https://www.instagram.com/reel/DHlYr3OSaPV/"
+  },
+  {
+   "from_": "중앙일보 joongangilbo",
+   "to": "중앙일보",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-01",
+   "url": "https://www.instagram.com/p/DS-Hw6rjcph/"
+  },
+  {
+   "from_": "중앙일보 joongangilbo",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-01",
+   "url": "https://www.instagram.com/p/DS-Hw6rjcph/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-05",
+   "url": "https://www.instagram.com/p/DR3T4hqEte_/"
+  },
+  {
+   "from_": "티비조선",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-14",
+   "url": "https://www.instagram.com/reel/Dg7GaB9kqmR/"
+  },
+  {
+   "from_": "에이밍ㅣAim.ing",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-21",
+   "url": "https://www.instagram.com/p/DHdNhM6yhot/"
+  },
+  {
+   "from_": "국민연금공단",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-04-25",
+   "url": "https://www.instagram.com/p/DI26KxOT2lT/"
+  },
+  {
+   "from_": "국민연금공단",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-04-25",
+   "url": "https://www.instagram.com/p/DI26KxOT2lT/"
+  },
+  {
+   "from_": "HIGH CUT 하이컷",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-30",
+   "url": "https://www.instagram.com/p/DLgYu1hB1uk/"
+  },
+  {
+   "from_": "투자 오마카세",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@investor_omakase/post/DgutA8Mk7fq"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-30",
+   "url": "https://www.instagram.com/reel/DLhK5gFxDJ5/"
+  },
+  {
+   "from_": "네이버페이",
+   "to": "네이버페이",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-19",
+   "url": "https://www.instagram.com/p/DScD2PBCY6Q/"
+  },
+  {
+   "from_": "네이버페이",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-19",
+   "url": "https://www.instagram.com/p/DScD2PBCY6Q/"
+  },
+  {
+   "from_": "대한민국 보건복지부(복지부)",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-20",
+   "url": "https://www.instagram.com/p/DHatkxdPbqd/"
+  },
+  {
+   "from_": "대한민국 보건복지부(복지부)",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-20",
+   "url": "https://www.instagram.com/p/DHatkxdPbqd/"
+  },
+  {
+   "from_": "TBC 뉴스",
+   "to": "TBC",
+   "rel": "mentions",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-05",
+   "url": "https://www.instagram.com/reel/DR3s8A1kpiQ/"
   }
  ],
  "totals": {
-  "posts": 1129,
+  "posts": 1231,
   "channels": 12,
   "collecting": 3,
-  "edges": 589
+  "edges": 669
  }
 }
