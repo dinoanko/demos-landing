@@ -18,7 +18,7 @@
     '.pi-foot a{color:#111315;font-weight:700;text-decoration:none}.pi-foot a:hover{text-decoration:underline}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
   function gradeCls(g) { return g.charAt(0) === 'A' ? 'a' : g.charAt(0) === 'B' ? 'b' : 'c'; }
-  fetch('data/pay-insights.json').then(function (r) { return r.json(); }).then(function (d) {
+  fetch('data/pay-insights.json' + (window.PANSE_V ? '?v=' + window.PANSE_V : '')).then(function (r) { return r.json(); }).then(function (d) {
     var sec = document.createElement('section');
     sec.className = 'pi-sec'; sec.id = 'pay-insights';
     sec.setAttribute('aria-label', '돈 내고 볼 인사이트 10');
@@ -31,7 +31,14 @@
         '<div class="pi-foot"><span>' + esc(it.src) + '</span><a href="' + esc(it.link) + '">' + esc(it.linkLabel) + ' →</a></div></article>';
     }).join('');
     sec.innerHTML = '<div class="pi-head"><h2>돈 내고 볼 인사이트 10</h2><p>' + esc(d.note) + ' 기준일 ' + esc(d.generatedAt) + '</p></div><div class="pi-grid">' + cards + '</div>';
-    var nav = document.getElementById('viewtabs');
-    if (nav && nav.parentNode) nav.parentNode.insertBefore(sec, nav);
+    /* 2026-12-26: 메인 첫 화면을 정돈된 브리핑으로 바꾸면서 '돈 내고 볼 인사이트 10'은 ⑥ 횡단 분석(view-insights) 안으로 이동 */
+    var ins = document.getElementById('view-insights');
+    if (ins) {
+      var head = ins.querySelector('.view-head');
+      if (head && head.nextSibling) ins.insertBefore(sec, head.nextSibling); else ins.insertBefore(sec, ins.firstChild);
+    } else {
+      var nav = document.getElementById('viewtabs');
+      if (nav && nav.parentNode) nav.parentNode.insertBefore(sec, nav);
+    }
   }).catch(function () {});
 })();

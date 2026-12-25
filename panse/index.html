@@ -3,59 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>판세 PANSE — 단체·기업·의안·입장이 한 화면에 이어지는 한국규제데이터</title>
+  <title>Pansé 판세 — 오늘의 규제 트렌드 · 한국규제데이터</title>
   <meta name="description" content="내 회사가 회비를 내는 협회가 어느 조항에 반대 성명을 냈고, 그 조항을 누가 대표발의했는지 — 기업과 정부·의회의 관계가 한 화면에 이어진다. 단체는 기업이 손대는 통로다. 101개 공개 소스에서 자동 수집한 판세 공개 데이터 스냅샷.">
   <meta name="theme-color" content="#0C0E11">
-  <meta property="og:title" content="판세 PANSE — 한국규제데이터 공개 스냅샷">
+  <meta property="og:title" content="Pansé 판세 — 오늘의 규제 트렌드 · 한국규제데이터">
   <meta property="og:description" content="단체·기업·의안·입장이 한 화면에 이어진다. 규제 뉴스 3,504건 · 단체 DB 9,809곳 · 기업 포트폴리오 4,377곳 · 의안 3,558 · 입장 원장 4,368행.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="assets/favicon.svg?v=20261225-2315" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=20261225-2315">
-  </head>
+  <link rel="icon" href="assets/favicon.svg?v=20261226-0115" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261226-0115">
+</head>
 <body>
 <a class="skip-link" href="#app">본문으로 건너뛰기</a>
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="#radar" aria-label="판세 — 오늘의 쟁점 레이더">
-      <span class="brand-mark" aria-hidden="true">판</span>
-      <span class="brand-name">판세</span>
-      <span class="brand-en">PANSE</span>
+    <a class="brand" href="#brief" aria-label="Pansé — 판세 홈">
+      <svg class="brand-sym" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <rect width="64" height="64" rx="12" fill="#0B0D10"/>
+        <rect x="14" y="14" width="36" height="5" fill="#F3F0E8"/>
+        <rect x="14" y="29" width="24" height="5" fill="#C43D22"/>
+        <rect x="14" y="44" width="36" height="5" fill="#F3F0E8"/>
+      </svg>
+      <span class="brand-word" lang="fr">Pansé</span>
+      <span class="brand-tag">한국규제데이터</span>
     </a>
+    <nav class="axisnav" id="axisnav" aria-label="판세 6축 메뉴">
+      <button type="button" class="ax active" data-axis="brief" data-default="brief"><span class="ax-no">①</span>브리핑</button>
+      <button type="button" class="ax" data-axis="quad" data-default="quad"><span class="ax-no">②</span>4축 6쌍 맵</button>
+      <button type="button" class="ax" data-axis="bills" data-default="bills"><span class="ax-no">③</span>입법·조항</button>
+      <button type="button" class="ax" data-axis="stance" data-default="shifts"><span class="ax-no">④</span>입장·검수</button>
+      <button type="button" class="ax" data-axis="player" data-default="orgs"><span class="ax-no">⑤</span>플레이어</button>
+      <button type="button" class="ax" data-axis="work" data-default="workspace"><span class="ax-no">⑥</span>워크스페이스</button>
+    </nav>
     <div class="topbar-live" title="자동 수집 파이프라인 스냅샷">
       <span class="live-dot" aria-hidden="true"></span>
       <span class="live-label">LIVE SNAPSHOT</span>
-      <span class="live-time" id="live-time">2026-12-24 18:37 KST</span>
+      <span class="live-time" id="live-time">2026-12-25 08:38 KST</span>
     </div>
   </div>
 </header>
 
-<section class="hero" aria-label="판세 소개">
-  <div class="hero-inner">
-    <div class="hero-eyebrow"><span class="rule" aria-hidden="true"></span>KOREAN REGULATORY INTELLIGENCE · PUBLIC DATA SNAPSHOT</div>
-    <h1>내 회사가 회비를 내는 협회가 어느 조항에 <em>반대 성명</em>을 냈고, 그 조항을 누가 <em>대표발의</em>했는지 — 단체·기업·의안·입장이 한 화면에 이어진다.</h1>
-    <p class="hero-sub">101개 공개 소스에서 자동 수집한 규제 뉴스, 국회 의안, 단체 공식 입장을 출처 URL·날짜·원문 인용과 함께 연결했습니다. 공식 출처가 있는 공개 데이터만 수록하며, 비공개 자료·개인 연락처는 담지 않습니다.</p>
-    <div class="hero-stats" id="hero-stats" aria-label="데이터 스냅샷 요약"></div>
-  </div>
-</section>
+<div id="summary-strip" class="summary-strip" aria-label="핵심 요약 스트립"></div>
 
-<section id="triangle-strip" aria-label="기업 단체 정부 의회 네 축 매핑"></section>
-
-<nav class="viewtabs" id="viewtabs" role="tablist" aria-label="판세 보기">
+<nav class="viewtabs" id="viewtabs" role="tablist" aria-label="판세 보기 (6축 하위 탭)">
   <div class="viewtabs-inner">
-    <button class="vt active" role="tab" id="tab-radar" aria-controls="view-radar" aria-selected="true" data-view="radar"><span class="vt-no">01</span>오늘의 쟁점 레이더</button>
-    <button class="vt" role="tab" id="tab-orgs" aria-controls="view-orgs" aria-selected="false" data-view="orgs"><span class="vt-no">02</span>단체 DB 9,809곳</button>
-    <button class="vt" role="tab" id="tab-bills" aria-controls="view-bills" aria-selected="false" data-view="bills"><span class="vt-no">03</span>의안 &amp; 입장</button>
-    <button class="vt" role="tab" id="tab-shifts" aria-controls="view-shifts" aria-selected="false" data-view="shifts"><span class="vt-no">04</span>입장 원장 &amp; 반전 검수</button>
-    <button class="vt" role="tab" id="tab-companies" aria-controls="view-companies" aria-selected="false" data-view="companies"><span class="vt-no">05</span>기업 포트폴리오</button>
-    <button class="vt" role="tab" id="tab-graph" aria-controls="view-graph" aria-selected="false" data-view="graph"><span class="vt-no">06</span>관계망 그래프</button>
-    <button class="vt" role="tab" id="tab-insights" aria-controls="view-insights" aria-selected="false" data-view="insights"><span class="vt-no">07</span>횡단 분석</button>
-    <button class="vt" role="tab" id="tab-assembly" aria-controls="view-assembly" aria-selected="false" data-view="assembly"><span class="vt-no">08</span>국회·조항·추계</button>
-    <button class="vt" role="tab" id="tab-people" aria-controls="view-people" aria-selected="false" data-view="people"><span class="vt-no">09</span>사람·의원·채용</button>
-    <button class="vt" role="tab" id="tab-research" aria-controls="view-research" aria-selected="false" data-view="research"><span class="vt-no">10</span>조사 층·네트워크</button>
-    <button class="vt" role="tab" id="tab-workspace" aria-controls="view-workspace" aria-selected="false" data-view="workspace"><span class="vt-no">11</span>내 작업실</button>
-    <button class="vt" role="tab" id="tab-bgov" aria-controls="view-bgov" aria-selected="false" data-view="bgov"><span class="vt-no">12</span>BGOV형 인텔리전스</button>
-    <button class="vt" role="tab" id="tab-cross" aria-controls="view-cross" aria-selected="false" data-view="cross"><span class="vt-no">13</span>의원×업권 과방위 1호</button>
+    <button class="vt active" role="tab" id="tab-brief" aria-controls="view-brief" aria-selected="true" data-view="brief" data-axis="brief"><span class="vt-no">1-1</span>브리핑</button>
+    <button class="vt" role="tab" id="tab-radar" aria-controls="view-radar" aria-selected="false" data-view="radar" data-axis="brief"><span class="vt-no">1-2</span>오늘의 쟁점 레이더</button>
+    <button class="vt" role="tab" id="tab-quad" aria-controls="view-quad" aria-selected="false" data-view="quad" data-axis="quad"><span class="vt-no">2-1</span>4축 6쌍 맵</button>
+    <button class="vt" role="tab" id="tab-graph" aria-controls="view-graph" aria-selected="false" data-view="graph" data-axis="quad"><span class="vt-no">2-2</span>관계망 그래프</button>
+    <button class="vt" role="tab" id="tab-research" aria-controls="view-research" aria-selected="false" data-view="research" data-axis="quad"><span class="vt-no">2-3</span>조사 층·네트워크</button>
+    <button class="vt" role="tab" id="tab-bills" aria-controls="view-bills" aria-selected="false" data-view="bills" data-axis="bills"><span class="vt-no">3-1</span>의안 &amp; 입장</button>
+    <button class="vt" role="tab" id="tab-assembly" aria-controls="view-assembly" aria-selected="false" data-view="assembly" data-axis="bills"><span class="vt-no">3-2</span>국회·조항·추계</button>
+    <button class="vt" role="tab" id="tab-shifts" aria-controls="view-shifts" aria-selected="false" data-view="shifts" data-axis="stance"><span class="vt-no">4-1</span>입장 원장 &amp; 반전 검수</button>
+    <button class="vt" role="tab" id="tab-orgs" aria-controls="view-orgs" aria-selected="false" data-view="orgs" data-axis="player"><span class="vt-no">5-1</span>단체 DB</button>
+    <button class="vt" role="tab" id="tab-companies" aria-controls="view-companies" aria-selected="false" data-view="companies" data-axis="player"><span class="vt-no">5-2</span>기업 포트폴리오</button>
+    <button class="vt" role="tab" id="tab-people" aria-controls="view-people" aria-selected="false" data-view="people" data-axis="player"><span class="vt-no">5-3</span>사람·의원·정부</button>
+    <button class="vt" role="tab" id="tab-cross" aria-controls="view-cross" aria-selected="false" data-view="cross" data-axis="player"><span class="vt-no">5-4</span>의원×업권 과방위 1호</button>
+    <button class="vt" role="tab" id="tab-workspace" aria-controls="view-workspace" aria-selected="false" data-view="workspace" data-axis="work"><span class="vt-no">6-1</span>내 작업실</button>
+    <button class="vt" role="tab" id="tab-insights" aria-controls="view-insights" aria-selected="false" data-view="insights" data-axis="work"><span class="vt-no">6-2</span>횡단 분석</button>
+    <button class="vt" role="tab" id="tab-bgov" aria-controls="view-bgov" aria-selected="false" data-view="bgov" data-axis="work"><span class="vt-no">6-3</span>BGOV형 인텔리전스</button>
   </div>
 </nav>
 
@@ -65,7 +71,14 @@
     <p>판세 데이터 스냅샷을 불러오는 중…</p>
   </div>
 
-  <!-- 01 · RADAR -->
+  <!-- 1-1 · BRIEF (메인: 캐릿 규제트렌드 × Bloomberg Government) -->
+  <section class="view" id="view-brief" role="tabpanel" aria-labelledby="tab-brief">
+    <div id="brief-root">
+      <div class="brief-loading">오늘의 규제 트렌드를 불러오는 중…</div>
+    </div>
+  </section>
+
+  <!-- 1-2 · RADAR -->
   <section class="view" id="view-radar" role="tabpanel" aria-labelledby="tab-radar">
     <div class="view-head">
       <div>
@@ -265,7 +278,18 @@
     <button id="comp-more" class="more-btn" type="button" hidden></button>
   </section>
 
-  <!-- 06 · GRAPH -->
+  <!-- 2-1 · QUAD (4축 6쌍 맵 + 드릴다운) -->
+  <section class="view" id="view-quad" role="tabpanel" aria-labelledby="tab-quad">
+    <div class="view-head">
+      <div>
+        <h2>4축 6쌍 맵 — 기업 × 단체 × 정부 × 의회</h2>
+        <p>네 축을 동등한 축으로 놓고 여섯 쌍(4C2)의 간선을 셉니다. <b>모든 숫자를 누르면</b> 그 쌍의 근거 행·층별 보유량·출처·날짜가 드로어로 열립니다. 접촉·재정 후보층은 입장이 아니며 본간선과 합산하지 않습니다.</p>
+      </div>
+    </div>
+    <section id="triangle-strip" aria-label="기업 단체 정부 의회 네 축 매핑"></section>
+  </section>
+
+  <!-- 2-2 · GRAPH -->
   <section class="view" id="view-graph" role="tabpanel" aria-labelledby="tab-graph">
     <div class="view-head">
       <div>
@@ -312,7 +336,7 @@
 
 <footer class="footer">
   <div class="footer-inner">
-    <div class="footer-brand">판세 <span>PANSE — 한국규제데이터</span></div>
+    <div class="footer-brand"><span class="footer-word">Pansé</span> 판세 <span>한국규제데이터</span></div>
     <p class="footer-note">공식 출처 URL·날짜가 있는 공개 데이터만 수록합니다. 수록된 뉴스 제목·인용문은 원문 출처이며, 판세는 어떤 편집자의 의견도 덧붙이지 않습니다. 개인 연락처·비공개 내부 자료는 포함하지 않습니다.</p>
     <div class="footer-cols">
       <div>
@@ -336,24 +360,28 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 판세(Panse) · 공개 데이터 데모</span>
+      <span>© 2026 Pansé (판세) · 공개 데이터 데모</span>
       <span>모든 데이터는 저장 시점 스냅샷이며, 원문 출처가 기준입니다.</span>
     </div>
   </div>
 </footer>
 
-<script>window.PANSE_V='20261225-2315';</script>
-<script src="assets/merge.js?v=20261225-2315"></script>
-<script src="assets/profile.js?v=20261225-2315"></script>
-<script src="assets/bgov.js?v=20261225-2315"></script>
-<script src="assets/cross.js?v=20261225-2315"></script>
-<script src="assets/graph2.js?v=20261225-2315"></script>
-<script src="assets/app.js?v=20261225-2315"></script>
-<script src="assets/value.js?v=20261225-2315"></script>
-<script src="assets/triangle.js?v=20261225-1454"></script>
-<script src="assets/insight-embed.js?v=20261225-2315"></script>
-<script src="assets/social.js?v=20261225-2315"></script>
-<script src="assets/gov-kol.js"></script>
-<script src="assets/lawmakers.js?v=20261225-1220"></script>
+<script>window.PANSE_V='20261226-0115';</script>
+<script src="assets/merge.js?v=20261226-0115"></script>
+<script src="assets/profile.js?v=20261226-0115"></script>
+<script src="assets/bgov.js?v=20261226-0115"></script>
+<script src="assets/cross.js?v=20261226-0115"></script>
+<script src="assets/graph2.js?v=20261226-0115"></script>
+<script src="assets/app.js?v=20261226-0115"></script>
+<script src="assets/value.js?v=20261226-0115"></script>
+<script src="assets/quad.js?v=20261226-0115"></script>
+<script src="assets/triangle.js?v=20261226-0115"></script>
+<script src="assets/insight-embed.js?v=20261226-0115"></script>
+<script src="assets/social.js?v=20261226-0115"></script>
+<script src="assets/gov-kol.js?v=20261226-0115"></script>
+<script src="assets/lawmakers.js?v=20261226-0115"></script>
+<script src="assets/network.js?v=20261226-0115"></script>
+<script src="assets/pay-insights.js?v=20261226-0115"></script>
+<script src="assets/brief.js?v=20261226-0115"></script>
 </body>
 </html>

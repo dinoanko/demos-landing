@@ -6,12 +6,28 @@ function fmt(n){return Number(n||0).toLocaleString('en-US');}
 function bars(rows,max){return rows.map(function(r){return '<div class="mg-row"><span>'+esc(r[0])+'</span><i><b style="width:'+Math.max(2,Math.round(r[1]/max*100))+'%"></b></i><em>'+fmt(r[1])+'</em></div>';}).join('');}
 function card(t,body){return '<section class="mg-card"><h3>'+esc(t)+'</h3>'+body+'</section>';}
 var CACHE={};
+/* 2026-12-26: 조항 묶음 10개에 실제 현행 조제목 병기 — 법제처 국가법령정보센터 DRF lawService 실측
+   (조세특례제한법 법률 제21467호 시행 2026-09-18 · 지방세특례제한법 시행 2026-06-02 · 확인 2026-12-26) */
+window.PANSE_CLAUSE_TITLE = {
+  '조세특례제한법 제10조': '연구ㆍ인력개발비에 대한 세액공제',
+  '조세특례제한법 제24조': '통합투자세액공제',
+  '조세특례제한법 제126조의2': '신용카드 등 사용금액에 대한 소득공제',
+  '조세특례제한법 제105조': '부가가치세 영세율의 적용',
+  '조세특례제한법 제25조의6': '영상콘텐츠 제작비용에 대한 세액공제',
+  '조세특례제한법 제106조의2': '농업ㆍ임업ㆍ어업용 및 연안여객선박용 석유류에 대한 부가가치세 등의 감면 등',
+  '조세특례제한법 제100조의35': '현행 조문 없음 — 개정안 신설 제안 조항(국내생산 관련 세액공제)',
+  '지방세특례제한법 제6조': '자경농민의 농지 등에 대한 감면',
+  '조세특례제한법 제104조의36': '한국산업은행의 첨단전략산업기금 출연 시 손금산입 특례',
+  '조세특례제한법 제72조': '조합법인 등에 대한 법인세 과세특례'
+};
+function clauseKw(name){ return window.PANSE_CLAUSE_TITLE[name] || ''; }
+function netNum(name, n){ return '<button type="button" class="netnum' + (Number(n||0) === 0 ? ' zero' : '') + '" data-net="' + esc(name) + '" title="' + esc(name) + ' 연결 네트워크 맵 열기">' + fmt(n) + '</button>'; }
 function load(name){if(!CACHE[name])CACHE[name]=fetch('data/'+name+'.json'+(window.PANSE_V?'?v='+window.PANSE_V:''),{cache:'no-cache'}).then(function(r){return r.json();});return CACHE[name];}
 window.PANSE_MERGE={
  assembly:function(el){load('internal').then(function(d){var b=d.bills,f=d.fiscal,c=d.clauseBundles;
   el.innerHTML='<div class="mg-grid">'
   +card('의안 전수 집계 (내부 DB)','<p class="mg-big">'+fmt(b.total)+'건 · 발의자 간선 '+fmt(b.proposerEdges)+'</p>'+bars(b.byAge.map(function(r){return [r[0]+'대',r[1]];}),23655)+'<p class="mg-note">'+esc(b.note)+' 쟁점 매칭 '+fmt(b.matchedBills)+'건, 미매칭 '+fmt(b.unmatchedBills)+'건.</p>')
-  +card('조항 쟁점 묶음 '+c.total+'개','<p>'+esc(c.coverage.scope)+' · 대상 '+fmt(c.coverage.targetBills)+' · 조항 추출 '+fmt(c.coverage.extractedBills)+'</p><table class="mg-table"><tr><th>묶음</th><th>의안</th><th>대표발의 의원</th><th>계류</th></tr>'+c.top.map(function(r){return '<tr><td><a class="pf-link" href="#clause/'+encodeURIComponent(r[0])+'">'+esc(r[0])+'</a></td><td>'+r[1]+'</td><td>'+r[2]+'</td><td>'+r[3]+'</td></tr>';}).join('')+'</table><p class="mg-note">법률 단위가 아니라 조항이 어떻게 고쳐지는가로 묶는다.</p>')
+  +card('조항 쟁점 묶음 '+c.total+'개','<p>'+esc(c.coverage.scope)+' · 대상 '+fmt(c.coverage.targetBills)+' · 조항 추출 '+fmt(c.coverage.extractedBills)+'</p><table class="mg-table"><tr><th>묶음 (현행 조제목)</th><th>의안</th><th>대표발의 의원</th><th>계류</th></tr>'+c.top.map(function(r){return '<tr><td><a class="pf-link" href="#clause/'+encodeURIComponent(r[0])+'" title="'+esc(r[0])+'">'+esc(r[0])+'</a>'+(clauseKw(r[0])?'<br><span class="cl-kw">('+esc(clauseKw(r[0]))+')</span>':'')+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td><td>'+r[3]+'</td></tr>';}).join('')+'</table><p class="mg-note">법률 단위가 아니라 조항이 어떻게 고쳐지는가로 묶는다. 괄호 안은 법제처 국가법령정보센터 현행 조제목 실측 — 조세특례제한법(법률 제21467호, 시행 2026-09-18)·지방세특례제한법(시행 2026-06-02), 확인 2026-12-26. 제100조의35는 현행 조문이 없어 신설 제안 조항으로 표기한다.</p>')
   +card('법안 비용추계 (추정)',bars(f.byBand,75861)+bars(f.byDirection,75861)+'<p class="mg-note">'+esc(f.note)+' 공식 추계 '+f.officialCount+'건, 구간 적중 '+f.validation.inBand+'/'+f.validation.compared+'.</p>')
   +card('주간 판세 리포트','<p>'+esc(d.weekly.label)+'</p><ul>'+d.weekly.battles.map(function(r){return '<li>'+esc(r[0])+' <span class="mg-chip">'+esc(r[1])+'</span></li>';}).join('')+'</ul><h4>말과 행동 간격</h4><ul>'+d.weekly.sayDoGap.map(function(r){return '<li>'+esc(r[0])+' — '+esc(r[1])+' / '+esc(r[2])+'</li>';}).join('')+'</ul>')
   +'</div>';});},
@@ -22,7 +38,7 @@ window.PANSE_MERGE={
   +card('채용 진행 중 '+d.counts.jobsOpen+'건','<ul>'+d.jobsOpen.map(function(r){return '<li><a href="'+esc(r[3])+'" target="_blank" rel="noopener">'+esc(r[0])+' — '+esc(r[1])+'</a> <span class="mg-chip">마감 '+esc(r[2])+'</span></li>';}).join('')+'</ul>')
   +'</div>';
   function render(q){var rows=d.lawmakers.filter(function(m){return !q||(m.name+m.party+m.committee+m.district).indexOf(q)>=0;}).slice(0,60);
-   document.getElementById('mg-lm').innerHTML='<p class="mg-note">현직 의원 '+d.lawmakers.length+'명 중 '+rows.length+'명 표시. 공동발의는 동의가 아니다.</p><table class="mg-table"><tr><th>의원</th><th>정당</th><th>상임위</th><th>지역구</th><th>대표발의</th><th>공동발의</th></tr>'+rows.map(function(m){return '<tr><td><b><a class="pf-link" href="#lawmaker/'+m.id+'">'+esc(m.name)+'</a></b> '+esc(m.terms)+'</td><td>'+esc(m.party)+'</td><td>'+esc(m.committee)+'</td><td>'+esc(m.district)+'</td><td>'+fmt(m.repBillCount)+'</td><td>'+fmt(m.coBillCount)+'</td></tr>';}).join('')+'</table>';}
+   document.getElementById('mg-lm').innerHTML='<p class="mg-note">현직 의원 '+d.lawmakers.length+'명 중 '+rows.length+'명 표시. 공동발의는 동의가 아니다.</p><table class="mg-table"><tr><th>의원</th><th>정당</th><th>상임위</th><th>지역구</th><th>대표발의</th><th>공동발의</th></tr>'+rows.map(function(m){return '<tr><td><b><a class="pf-link" href="#lawmaker/'+m.id+'">'+esc(m.name)+'</a></b> '+esc(m.terms)+'</td><td>'+esc(m.party)+'</td><td>'+esc(m.committee)+'</td><td>'+esc(m.district)+'</td><td>'+netNum(m.name,m.repBillCount)+'</td><td>'+netNum(m.name,m.coBillCount)+'</td></tr>';}).join('')+'</table>';}
   render('');document.getElementById('mg-lm-q').addEventListener('input',function(e){render(e.target.value.trim());});});},
  research:function(el){Promise.all([load('internal'),load('org-hierarchy'),load('statement-edges'),load('declaration-signatories'),load('decrees'),load('org-directions'),load('channels'),load('org-taxonomy'),load('sponsor-edges')]).then(function(a){var d=a[0];
   el.innerHTML='<div class="mg-grid">'

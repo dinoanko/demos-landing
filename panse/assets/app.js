@@ -4,7 +4,8 @@
 (function () {
   'use strict';
 
-  var VIEWS = ['radar', 'orgs', 'bills', 'shifts', 'companies', 'graph', 'insights', 'assembly', 'people', 'research', 'workspace', 'bgov', 'cross', 'profile'];
+  var VIEWS = ['brief', 'radar', 'quad', 'orgs', 'bills', 'shifts', 'companies', 'graph', 'insights', 'assembly', 'people', 'research', 'workspace', 'bgov', 'cross', 'profile'];
+  var AXIS_OF = { brief: 'brief', radar: 'brief', quad: 'quad', graph: 'quad', research: 'quad', bills: 'bills', assembly: 'bills', shifts: 'stance', orgs: 'player', companies: 'player', people: 'player', cross: 'player', workspace: 'work', insights: 'work', bgov: 'work' };
   var LABEL_KO = { for: '찬성', conditional_for: '조건부 찬성', concern: '우려', against: '반대', neutral: '중립' };
   var LABEL_ORDER = ['for', 'conditional_for', 'concern', 'against', 'neutral'];
   var LABEL_COLOR = { for: '#0E7A5F', conditional_for: '#1D5DC4', concern: '#A86B0E', against: '#BE2E1E', neutral: '#766F62' };
@@ -13,7 +14,7 @@
   var LEDGER_ORDER = ['for', 'conditional_for', 'concern', 'against', 'neutral', 'propose', 'monitor'];
   var LEDGER_COLOR = { for: '#0E7A5F', conditional_for: '#1D5DC4', concern: '#A86B0E', against: '#BE2E1E', neutral: '#766F62', propose: '#3D5A80', monitor: '#9A9484' };
   var STANCE_MAP = { '찬성': 'for', '반대': 'against', '수정요구': 'concern', '건의': 'propose', '모니터링': 'monitor', '동향': 'monitor' };
-  var TAB_DATA = { radar: [], orgs: ['orgs'], bills: ['bills', 'stances'], shifts: ['stances', 'org-issues'], companies: ['companies', 'portfolio'], graph: [], insights: ['insights'], assembly: [], people: [], research: [], workspace: [], cross: [], profile: [] };
+  var TAB_DATA = { brief: ['meta', 'news'], radar: [], quad: [], orgs: ['orgs'], bills: ['bills', 'stances'], shifts: ['stances', 'org-issues'], companies: ['companies', 'portfolio'], graph: [], insights: ['insights'], assembly: [], people: [], research: [], workspace: [], cross: [], profile: [] };
   var KIND_KO = { members: '회원사', press: '보도자료', greeting: '인사', bylaws: '정관' };
   var STATUS_KO = {
     ok: ['스냅샷 OK', 'ok'], ok_minimal: ['최소 스냅샷', 'partial'], timeout: ['타임아웃', 'fail'],
@@ -129,7 +130,8 @@
       { n: fmtInt(c.stances), l: '입장 후보', s: '통합 원장 ' + fmtInt(c.ledgerMerged) + '행 · 4요소 누락 ' + c.stanceMissing4 },
       { n: fmtInt(sa.total || c.shifts), l: '입장 반전 검수', s: '확정 ' + (sa.confirmed || 0) + ' · 후보 ' + (sa.candidate || 0) + ' · 오탐 제외 ' + (sa.excluded || 0) }
     ];
-    $('#hero-stats').innerHTML = items.map(function (it) {
+    var hs = $('#hero-stats');
+    if (hs) hs.innerHTML = items.map(function (it) {
       return '<div class="hs-item"><div class="hs-num">' + esc(it.n) + '</div><div class="hs-label">' + esc(it.l) + '</div><div class="hs-sub">' + esc(it.s) + '</div></div>';
     }).join('');
     var lt = $('#live-time'); if (lt) lt.textContent = DATA.meta.snapshotLabel;
@@ -190,7 +192,7 @@
   function viewFromHash() {
     if (window.PANSE_PROFILE && window.PANSE_PROFILE.parseHash()) return 'profile';
     var h = (location.hash || '').replace(/^#/, '');
-    return VIEWS.indexOf(h) >= 0 && h !== 'profile' ? h : 'radar';
+    return VIEWS.indexOf(h) >= 0 && h !== 'profile' ? h : 'brief';
   }
 
   function initTabs() {
@@ -203,18 +205,36 @@
         else activateView(v, false);
       });
     });
+    // 6축 상단 내비게이션: 각 축의 기본 화면으로 이동
+    $all('.ax').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var d = btn.getAttribute('data-default') || btn.getAttribute('data-axis');
+        if (location.hash !== '#' + d) location.hash = d;
+        else activateView(d, false);
+      });
+    });
     window.addEventListener('hashchange', function () { activateView(viewFromHash(), false); });
   }
 
   function activateView(v, initial) {
-    if (VIEWS.indexOf(v) < 0) v = 'radar';
+    if (VIEWS.indexOf(v) < 0) v = 'brief';
     state.view = v;
+    var axis = AXIS_OF[v] || null;
     $all('.vt').forEach(function (btn) {
       var on = btn.getAttribute('data-view') === v;
+      var sameAxis = !axis || btn.getAttribute('data-axis') === axis;
       btn.classList.toggle('active', on);
       btn.setAttribute('aria-selected', on ? 'true' : 'false');
       btn.tabIndex = on ? 0 : -1;
+      btn.hidden = !sameAxis;
     });
+    $all('.ax').forEach(function (btn) {
+      var on = btn.getAttribute('data-axis') === axis;
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-current', on ? 'page' : 'false');
+    });
+    var tabsEl = $('#viewtabs');
+    if (tabsEl) tabsEl.style.visibility = axis ? '' : 'hidden';
     VIEWS.forEach(function (name) {
       var sec = document.getElementById('view-' + name);
       if (sec) sec.classList.toggle('active', name === v);
@@ -224,6 +244,8 @@
     var need = TAB_DATA[v] || [];
     ensure(need).then(function () {
       if (state.view !== v) return;
+      if (v === 'brief' && window.PANSE_BRIEF) window.PANSE_BRIEF.render();
+      if (v === 'quad' && window.PANSE_QUAD) window.PANSE_QUAD.render();
       if (v === 'orgs' && !INITED.orgs) { INITED.orgs = true; initOrgs(); }
       if (v === 'bills' && !INITED.bills) { INITED.bills = true; initBills(); }
       if (v === 'shifts' && !INITED.shifts) { INITED.shifts = true; initShifts(); }
@@ -235,8 +257,7 @@
       if (v === 'graph' && window.PANSE_GRAPH) window.PANSE_GRAPH.render();
     }).catch(function (err) { console.error('[panse] view load failed', v, err); });
     if (!initial) {
-      // 랜딩(hero)으로 되돌아가지 않게 탭 바 바로 아래, 선택한 뷰 머리부터 보여준다.
-      var tabsEl = $('#viewtabs');
+      // 랜딩으로 되돌아가지 않게 탭 바 바로 아래, 선택한 뷰 머리부터 보여준다.
       var y = tabsEl ? tabsEl.getBoundingClientRect().top + window.pageYOffset - 56 : 0;
       window.scrollTo(0, Math.max(0, y));
     }

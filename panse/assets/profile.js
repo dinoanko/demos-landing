@@ -68,7 +68,9 @@
       '<h2>' + esc(title) + '</h2>' + (sub ? '<p class="pf-sub">' + sub + '</p>' : '') +
       (stats && stats.length ? '<div class="pf-stats">' + stats.map(function (s) { return '<div><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + '</span></div>'; }).join('') + '</div>' : '') +
       (actions || '') + '</div>';
-  }
+  }  function clauseKw(name) { var m = window.PANSE_CLAUSE_TITLE || {}; return m[name] || ''; }
+  function clauseLabel(name) { var kw = clauseKw(name); return link('clause', name, name) + (kw ? ' <span class="cl-kw">(' + esc(kw) + ')</span>' : ''); }
+
   function normName(s) { return String(s || '').replace(/\s*\([^)]*\)\s*/g, '').replace(/\s+/g, '').toLowerCase(); }
 
   /* ---------------------------------------------------------- indexes */
@@ -433,7 +435,7 @@
         return billLink(b) + ' <span class="pf-meta">' + esc(b.stage || '') + ' · ' + (b.committee ? link('committee', b.committee, b.committee) : '') + ' · 의안번호 ' + esc(b.no || '') + '</span>' + src(b.url, b.date);
       }), 30), '전체 대표·공동발의 전수는 위 집계 숫자가 기준입니다.') +
       section('조항 묶음 접점', clauses.length, list(clauses.map(function (c) {
-        return link('clause', c[0], c[0]) + ' <span class="pf-meta">의안 ' + c[1] + '건 · 대표발의 의원 ' + c[2] + '명 · 계류 ' + c[3] + '건</span>';
+        return clauseLabel(c[0]) + ' <span class="pf-meta">의안 ' + c[1] + '건 · 대표발의 의원 ' + c[2] + '명 · 계류 ' + c[3] + '건</span>';
       })), '조항 묶음 상위 10개입니다. 의원별 조항 연결 전수는 아직 공개 데이터에 없습니다.') +
       section('증인·참고인·진술인 쌍', witness.length, list(witness.map(function (w) {
         return personLink(w['상대이름']) + ' <span class="pf-meta">' + esc(w['상대구분']) + (w['상대소속'] ? ' · ' + esc(w['상대소속']) : '') + (w['상대직위'] ? ' ' + esc(w['상대직위']) : '') +
@@ -606,7 +608,7 @@
     var statute = name.replace(/\s*제.*$/, '');
     var bills = (d.bills && d.bills.bills || []).filter(function (b) { return b.title.indexOf(statute) >= 0; });
     var ledger = (d.orgIssues && d.orgIssues.rows || []).filter(function (r) { return (r[5] || '').indexOf(statute) >= 0; });
-    return head('clause', name, '조항이 어떻게 고쳐지는가로 묶은 원자 쟁점',
+    return head('clause', name + (clauseKw(name) ? ' (' + clauseKw(name) + ')' : ''), '조항이 어떻게 고쳐지는가로 묶은 원자 쟁점' + (clauseKw(name) ? ' · 현행 조제목: ' + clauseKw(name) : ''),
       [[fmt(top ? top[1] : 0), '묶음 의안'], [fmt(top ? top[2] : 0), '대표발의 의원'], [fmt(top ? top[3] : 0), '계류'], [fmt(cb.total || 0), '전체 묶음']]) +
       '<div class="pf-grid">' +
       section('묶음 정보', null, kv([
@@ -621,7 +623,7 @@
         return orgLink(ix, r[0]) + ' — ' + ledgerItem(ix, r);
       }), 30), '조항이 특정되지 않은 근거는 이 묶음 찬반으로 세지 않습니다.') +
       section('다른 조항 묶음', (cb.top || []).length, list((cb.top || []).map(function (c) {
-        return link('clause', c[0], c[0]) + ' <span class="pf-meta">의안 ' + c[1] + '건 · 계류 ' + c[3] + '건</span>';
+        return link('clause', c[0], c[0]) + (clauseKw(c[0]) ? ' <span class="cl-kw">(' + esc(clauseKw(c[0])) + ')</span>' : '') + ' <span class="pf-meta">의안 ' + c[1] + '건 · 계류 ' + c[3] + '건</span>';
       }))) +
       '</div>';
   }
@@ -650,7 +652,7 @@
         return esc(day(h.obs)) + ' · ' + esc(h.stage || '') + (h.proc && h.proc !== h.stage ? ' · ' + esc(h.proc) : '');
       })) + '</div>' : '')) +
       section('조항 묶음', clauses.length, list(clauses.map(function (c) {
-        return link('clause', c[0], c[0]) + ' <span class="pf-meta">의안 ' + c[1] + '건 · 계류 ' + c[3] + '건</span>';
+        return link('clause', c[0], c[0]) + (clauseKw(c[0]) ? ' <span class="cl-kw">(' + esc(clauseKw(c[0])) + ')</span>' : '') + ' <span class="pf-meta">의안 ' + c[1] + '건 · 계류 ' + c[3] + '건</span>';
       }))) +
       section('단체 입장 근거 (법률명 기준)', ledger.length, list(ledger.map(function (r) {
         return orgLink(ix, r[0]) + ' — ' + ledgerItem(ix, r);

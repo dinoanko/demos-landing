@@ -58,11 +58,27 @@ function frontPage() {
 var SUB_KEY = 'panse_bgov_subs_v1';
 function stageKind(s) {
   s = String(s || '');
+  // 2026-12-26: '위원회:대안반영폐기(2026-12-21)' 처럼 날짜별로 쪼개진 행을 한 줄 '대안반영폐기 (흡수)'로 통합
+  if (s.indexOf('대안반영폐기') >= 0) return '대안반영폐기 (흡수)';
   if (s.indexOf('입법예고') === 0) return '입법예고';
   if (s.indexOf('계류') === 0) return '상임위 계류';
-  if (s.indexOf('본회의') === 0) return '본회의';
-  if (s.indexOf('처리') === 0) return '처리 완료';
+  if (s.indexOf('본회의') === 0) return '본회의 (수정·원안가결)';
+  if (s.indexOf('처리') === 0) return '처리 완료 (원안·수정·철회)';
+  if (s.indexOf('위원회:') === 0) return '위원회 단계';
+  if (s.indexOf('시드') === 0) return '과거 이력 시드';
   return s || '미확인';
+}
+function daanBreak(bills) {
+  var bySrc = {}, byDate = {};
+  bills.forEach(function (b) {
+    var s = String(b.stage || '');
+    if (s.indexOf('대안반영폐기') < 0) return;
+    var src = s.indexOf('위원회:') === 0 ? '위원회 단계' : '처리 단계';
+    bySrc[src] = (bySrc[src] || 0) + 1;
+    var m = s.match(/\((\d{4}-\d{2}-\d{2})\)/);
+    if (m) byDate[m[1]] = (byDate[m[1]] || 0) + 1;
+  });
+  return { bySrc: bySrc, byDate: byDate };
 }
 function billRow(b) {
   var hist = (b.hist || []).slice().sort(function (x, y) { return String(x.obs).localeCompare(String(y.obs)); });
@@ -82,8 +98,20 @@ function renderTracking(el, bills) {
   var byKind = {};
   bills.forEach(function (b) { var k = stageKind(b.stage); byKind[k] = (byKind[k] || 0) + 1; });
   var max = Math.max.apply(null, Object.keys(byKind).map(function (k) { return byKind[k]; }).concat([1]));
+  var dn = daanBreak(bills);
+  function mgRow(k) {
+    return '<span>' + esc(k) + '</span><i><b style="width:' + Math.round(byKind[k] / max * 100) + '%"></b></i><em>' + fmt(byKind[k]) + '</em>';
+  }
   var dist = Object.keys(byKind).sort(function (x, y) { return byKind[y] - byKind[x]; }).map(function (k) {
-    return '<div class="mg-row"><span>' + esc(k) + '</span><i><b style="width:' + Math.round(byKind[k] / max * 100) + '%"></b></i><em>' + fmt(byKind[k]) + '</em></div>';
+    if (k === '대안반영폐기 (흡수)') {
+      var dates = Object.keys(dn.byDate).sort(function (a, b) { return String(b).localeCompare(String(a)); });
+      var srcs = Object.keys(dn.bySrc).map(function (s) { return '<span class="mg-chip">' + esc(s) + ' ' + fmt(dn.bySrc[s]) + '</span>'; }).join(' ');
+      return '<details class="mg-dn"><summary class="mg-row">' + mgRow(k) + '</summary>' +
+        '<div class="mg-dn-body">' + srcs +
+        ' <span class="mg-note">날짜별(상위 8): ' + dates.slice(0, 8).map(function (d) { return esc(d) + ' ' + fmt(dn.byDate[d]); }).join(' · ') +
+        (dates.length > 8 ? ' …' : '') + '</span></div></details>';
+    }
+    return '<div class="mg-row">' + mgRow(k) + '</div>';
   }).join('');
   function matched() {
     if (!subs.length) return [];
@@ -96,7 +124,7 @@ function renderTracking(el, bills) {
     var m = matched();
     el.innerHTML =
       card('입법 추적 — 발의부터 처리까지', dist,
-        '의안 ' + fmt(bills.length) + '건 단계 분포. 대안반영폐기는 교착이 아니라 흡수로 분리해 읽습니다. 법률 단위 통계는 기술적 통계입니다.')
+        '의안 ' + fmt(bills.length) + '건 단계 분포. 대안반영폐기는 날짜별로 쪼개지 않고 <b>대안반영폐기 (흡수) 한 줄</b>로 합쳐 읽습니다(행을 누르면 처리·위원회 단계와 날짜별 내역 펼침). 교착이 아니라 흡수입니다. 법률 단위 통계는 기술적 통계입니다.')
       + card('내 알림 구독 (이 브라우저에만 저장)',
         '<div class="mg-controls"><input id="bg-sub-q" placeholder="키워드 · 상임위 · 발의자 (예: 정무위원회, 플랫폼)">'
         + '<button id="bg-sub-add" type="button">구독 추가</button></div>'
