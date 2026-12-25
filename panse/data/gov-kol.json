@@ -1,10 +1,10 @@
 {
  "stats": {
   "generatedAt": "2026-12-25",
-  "total_rows": 1252,
+  "total_rows": 1265,
   "by_layer": {
    "현직": 250,
-   "현직-실무": 822,
+   "현직-실무": 835,
    "공석": 23,
    "공석-미확인": 3,
    "미확인-출석당시": 32,
@@ -178,11 +178,15 @@
     10
    ],
    [
-    "방송미디어통신위원회",
-    8
+    "외교부",
+    10
    ],
    [
-    "외교부",
+    "질병관리청",
+    10
+   ],
+   [
+    "방송미디어통신위원회",
     8
    ],
    [
@@ -207,6 +211,10 @@
    ],
    [
     "국세청",
+    5
+   ],
+   [
+    "농촌진흥청",
     5
    ],
    [
@@ -243,14 +251,6 @@
    ],
    [
     "원자력안전위원회",
-    3
-   ],
-   [
-    "인사혁신처",
-    3
-   ],
-   [
-    "해양경찰청",
     3
    ]
   ],
@@ -371,8 +371,8 @@
     "note": "김규성 원장 2026-12-02 산업통상부 무역투자실장 전보(산업부 공식 인사발령), 박종섭 표준정책국장이 원장 직무대리(본체 기수록). 원장 본직 공석 행이 본체에 없어 신설"
    }
   ],
-  "current_with_source": 1069,
-  "current_total": 1072
+  "current_with_source": 1082,
+  "current_total": 1085
  },
  "people": [
   {
@@ -15398,6 +15398,162 @@
    "contact": "",
    "note": "직위 정정: 본체 보건복지부 연금정책관 행 교체용. 2026-12-23 실장급 승진 인사 발표(연합뉴스), 발령일자는 2026-12-28로 보도돼 발령 전 정정 예정 행임을 명시. 연금정책관 후임은 미확인",
    "from_file": "delta-0054-swarm/additions.csv"
+  },
+  {
+   "name": "남재환",
+   "org": "질병관리청",
+   "title": "국립보건연구원장",
+   "layer": "현직-실무",
+   "issue": "보건의료 연구·감염병 연구 총괄",
+   "source_url": "https://health.assembly.go.kr/flexer/out/file_nacms/BCMT2002/202609/93dbe224a7b743088fc7ffaa0d7a7171.hwp.files/Sections1.html",
+   "date": "2026-09-29",
+   "contact": "",
+   "note": "국회 보건복지위원회 2026년도 국정감사 기관증인 명단(2026-09-29, 질병관리청 18인) 공식 명단. 본체 질병관리청은 청장·차장·기획조정관·본부장 4명뿐이라 국장급 빈칸 충원. 국감 이후 교체 색인 미확인 병기",
+   "from_file": "delta-0154-swarm/rows-new.csv"
+  },
+  {
+   "name": "김은진",
+   "org": "질병관리청",
+   "title": "질병데이터과학분석관",
+   "layer": "현직-실무",
+   "issue": "질병 데이터 과학·분석",
+   "source_url": "https://health.assembly.go.kr/flexer/out/file_nacms/BCMT2002/202609/93dbe224a7b743088fc7ffaa0d7a7171.hwp.files/Sections1.html",
+   "date": "2026-09-29",
+   "contact": "",
+   "note": "국회 보건복지위원회 2026년도 국정감사 기관증인 명단(2026-09-29, 질병관리청 18인) 공식 명단. 본체 질병관리청은 청장·차장·기획조정관·본부장 4명뿐이라 국장급 빈칸 충원. 국감 이후 교체 색인 미확인 병기",
+   "from_file": "delta-0154-swarm/rows-new.csv"
+  },
+  {
+   "name": "홍정익",
+   "org": "질병관리청",
+   "title": "감염병정책국장",
+   "layer": "현직-실무",
+   "issue": "감염병 예방·관리 정책",
+   "source_url": "https://health.assembly.go.kr/flexer/out/file_nacms/BCMT2002/202609/93dbe224a7b743088fc7ffaa0d7a7171.hwp.files/Sections1.html",
+   "date": "2026-09-29",
+   "contact": "",
+   "note": "국회 보건복지위원회 2026년도 국정감사 기관증인 명단(2026-09-29, 질병관리청 18인) 공식 명단. 본체 질병관리청은 청장·차장·기획조정관·본부장 4명뿐이라 국장급 빈칸 충원. 국감 이후 교체 색인 미확인 병기",
+   "from_file": "delta-0154-swarm/rows-new.csv"
+  },
+  {
+   "name": "최홍석",
+   "org": "질병관리청",
+   "title": "감염병위기관리국장",
+   "layer": "현직-실무",
+   "issue": "감염병 위기 대응·관리",
+   "source_url": "https://health.assembly.go.kr/flexer/out/file_nacms/BCMT2002/202609/93dbe224a7b743088fc7ffaa0d7a7171.hwp.files/Sections1.html",
+   "date": "2026-09-29",
+   "contact": "",
+   "note": "국회 보건복지위원회 2026년도 국정감사 기관증인 명단(2026-09-29, 질병관리청 18인) 공식 명단. 본체 질병관리청은 청장·차장·기획조정관·본부장 4명뿐이라 국장급 빈칸 충원. 국감 이후 교체 색인 미확인 병기",
+   "from_file": "delta-0154-swarm/rows-new.csv"
+  },
+  {
+   "name": "김갑정",
+   "org": "질병관리청",
+   "title": "진단분석국장",
+   "layer": "현직-실무",
+   "issue": "감염병 진단·병원체 분석",
+   "source_url": "https://health.assembly.go.kr/flexer/out/file_nacms/BCMT2002/202609/93dbe224a7b743088fc7ffaa0d7a7171.hwp.files/Sections1.html",
+   "date": "2026-09-29",
+   "contact": "",
+   "note": "국회 보건복지위원회 2026년도 국정감사 기관증인 명단(2026-09-29, 질병관리청 18인) 공식 명단. 본체 질병관리청은 청장·차장·기획조정관·본부장 4명뿐이라 국장급 빈칸 충원. 국감 이후 교체 색인 미확인 병기",
+   "from_file": "delta-0154-swarm/rows-new.csv"
+  },
+  {
+   "name": "정통령",
+   "org": "질병관리청",
+   "title": "의료안전예방국장",
+   "layer": "현직-실무",
+   "issue": "예방접종·의료안전 예방",
+   "source_url": "https://health.assembly.go.kr/flexer/out/file_nacms/BCMT2002/202609/93dbe224a7b743088fc7ffaa0d7a7171.hwp.files/Sections1.html",
+   "date": "2026-09-29",
+   "contact": "",
+   "note": "국회 보건복지위원회 2026년도 국정감사 기관증인 명단(2026-09-29, 질병관리청 18인) 공식 명단. 본체 질병관리청은 청장·차장·기획조정관·본부장 4명뿐이라 국장급 빈칸 충원. 국감 이후 교체 색인 미확인 병기",
+   "from_file": "delta-0154-swarm/rows-new.csv"
+  },
+  {
+   "name": "오진희",
+   "org": "질병관리청",
+   "title": "만성질환관리국장",
+   "layer": "현직-실무",
+   "issue": "만성질환 예방·관리",
+   "source_url": "https://health.assembly.go.kr/flexer/out/file_nacms/BCMT2002/202609/93dbe224a7b743088fc7ffaa0d7a7171.hwp.files/Sections1.html",
+   "date": "2026-09-29",
+   "contact": "",
+   "note": "국회 보건복지위원회 2026년도 국정감사 기관증인 명단(2026-09-29, 질병관리청 18인) 공식 명단. 본체 질병관리청은 청장·차장·기획조정관·본부장 4명뿐이라 국장급 빈칸 충원. 국감 이후 교체 색인 미확인 병기",
+   "from_file": "delta-0154-swarm/rows-new.csv"
+  },
+  {
+   "name": "최종희",
+   "org": "질병관리청",
+   "title": "건강위해대응관",
+   "layer": "현직-실무",
+   "issue": "건강위해 요인 대응",
+   "source_url": "https://health.assembly.go.kr/flexer/out/file_nacms/BCMT2002/202609/93dbe224a7b743088fc7ffaa0d7a7171.hwp.files/Sections1.html",
+   "date": "2026-09-29",
+   "contact": "",
+   "note": "국회 보건복지위원회 2026년도 국정감사 기관증인 명단(2026-09-29, 질병관리청 18인) 공식 명단. 본체 질병관리청은 청장·차장·기획조정관·본부장 4명뿐이라 국장급 빈칸 충원. 국감 이후 교체 색인 미확인 병기",
+   "from_file": "delta-0154-swarm/rows-new.csv"
+  },
+  {
+   "name": "최광호",
+   "org": "농촌진흥청",
+   "title": "기술협력국장",
+   "layer": "현직-실무",
+   "issue": "농업기술 국제협력·KOPIA 해외농업기술개발",
+   "source_url": "https://www.rda.go.kr/board/board.do?mode=view&prgId=day_farmprmninfoEntry&dataNo=100000814381",
+   "date": "2026-11-25",
+   "contact": "",
+   "note": "농촌진흥청 공식 보도자료(2026-11-25 개발협력의 날 포상) 최광호 기술협력국장 명시",
+   "from_file": "delta-0154-swarm/rows-new.csv"
+  },
+  {
+   "name": "이상봉",
+   "org": "농촌진흥청",
+   "title": "대변인",
+   "layer": "현직-실무",
+   "issue": "농업기술 정책 홍보·언론 대응",
+   "source_url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156791431",
+   "date": "2026-11-30",
+   "contact": "",
+   "note": "정책브리핑 농촌진흥청 정례브리핑(2026-11-30 주간) 이상봉 대변인 명시",
+   "from_file": "delta-0154-swarm/rows-new.csv"
+  },
+  {
+   "name": "방혜선",
+   "org": "농촌진흥청",
+   "title": "연구정책국장",
+   "layer": "현직-실무",
+   "issue": "농업 연구개발 정책·연구 기획",
+   "source_url": "https://www.aflnews.co.kr/news/articleView.html?idxno=329481",
+   "date": "2026-12-26",
+   "contact": "",
+   "note": "농수축산신문 인터뷰 방혜선 연구정책국장 명시(2차 출처, 공식 확인 필요). 기사 일자 색인 미표기라 확인일 2026-12-26으로 표기",
+   "from_file": "delta-0154-swarm/rows-new.csv"
+  },
+  {
+   "name": "박형철",
+   "org": "외교부",
+   "title": "유럽국장",
+   "layer": "현직-실무",
+   "issue": "유럽 지역 외교·EU 산업정책 대응",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198596969&tblKey=GMN",
+   "date": "2026-11-26",
+   "contact": "",
+   "note": "외교부 공식 보도자료(2026-11-26 배포) 박형철 유럽국장 튀르키예 방문 명시. 2026-11-28 독일 방문 보도자료도 동일 직위",
+   "from_file": "delta-0154-swarm/rows-new.csv"
+  },
+  {
+   "name": "권재환",
+   "org": "외교부",
+   "title": "아세안국장",
+   "layer": "현직-실무",
+   "issue": "한-아세안 포괄적 전략동반자 관계·지역협력",
+   "source_url": "https://mobile.newsis.com/view/NISX20261209_0003901784",
+   "date": "2026-12-09",
+   "contact": "",
+   "note": "뉴시스 2026-12-09 외교부 발표 인용 권재환 아세안국장 명시. 위키백과 아세안국장 이동기 표기와 충돌해 최신 보도 기준 병기, 공식 조직도 대조 필요",
+   "from_file": "delta-0154-swarm/rows-new.csv"
   }
  ]
 }
