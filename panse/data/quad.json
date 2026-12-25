@@ -232,5 +232,44 @@
   "candidate_companies": 15,
   "no_candidate": 24,
   "source": "panse-triangle-2026-12-25/delta-1754/company-tab-fill.csv"
+ },
+ "hostCensus1854": {
+  "note": "호스트 3곳(chicken·kahpa·ikeee) 순회, 전수 미완(게시판 JS·링크 미추출, chicken 메인 DNS 타임아웃). 간선 후보 행은 후보층이며 본간선과 합산 금지. 임원소속기업은 회원사 단정 금지.",
+  "hosts": 3,
+  "edge_candidate_rows": 79,
+  "unique_pairs": 77,
+  "by_host": {
+   "www.chicken.or.kr": 8,
+   "www.kahpa.or.kr": 34,
+   "www.ikeee.org": 37
+  },
+  "by_pair": {
+   "단체-사람": 22,
+   "단체-단체": 6,
+   "단체-정부": 10,
+   "기업-단체": 39,
+   "단체-의회": 1,
+   "단체-기업/기관": 1
+  },
+  "date_blank_rows": 71,
+  "source": "org-census-2026-12-25/host-1854-*/summary.json"
+ },
+ "verification1854": {
+  "note": "17:54 host 후보 77+companyTab 후보 40행 감사. 승격가능 4건은 접촉후보라 본간선 합산 금지, 여섯 쌍 Δ 전부 0. kofeed 회원 53·companyTab B 12쌍은 기존 portfolio 고유쌍 중복.",
+  "audited_rows": 117,
+  "verdicts": {
+   "반려": 87,
+   "보류": 18,
+   "승격가능-접촉후보": 4,
+   "반려-신규승격": 8
+  },
+  "rejection_rate": "95/117=81.2%",
+  "promotion_contact_candidates": 4,
+  "company_tab_fill_valid": {
+   "pairs": 8,
+   "companies": 6,
+   "note": "우리은행2·녹십자1·신용보증기금1(공공기관 표시)·코난테크놀로지1·하나은행2·한화시스템1. 확인일 인정 조건, 본간선 Δ 0"
+  },
+  "source": "panse-triangle-2026-12-25/delta-1854/summary.json"
  }
 }
