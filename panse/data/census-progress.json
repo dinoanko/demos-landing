@@ -5,10 +5,10 @@
  "status": {
   "완료": 91,
   "대기": 7791,
-  "채널부분-재순회대기": 163,
+  "채널부분-재순회대기": 164,
   "배정": 54,
-  "심층부분-재순회대기": 28,
-  "채널조사완료-심층대기": 181,
+  "심층부분-재순회대기": 30,
+  "채널조사완료-심층대기": 178,
   "주소확보-순회대기": 1501
  },
  "addressConfirmedNew": 197,
@@ -407,5 +407,36 @@
   "delta_live": 0,
   "kosaseed_promotion_candidates_conservative": 48,
   "note": "중복3·변형보류4·공공기관1 제외, 라이브 전수대조 전 합산 금지"
+ },
+ "registry2354": {
+  "entities_total": 18504,
+  "queue_total": 18413,
+  "by_status": {
+   "채널조사완료-심층대기": 176,
+   "채널부분-재순회대기": 156,
+   "심층부분-재순회대기": 30,
+   "주소확보-순회대기": 194,
+   "완료": 91
+  },
+  "note": "ledger rank126-128 이동 반영(심층대기181→178, 채널부분163→164, 심층부분28→30). registry 상태수는 JAMS 재분류·중복명으로 ledger와 다름."
+ },
+ "social2354": {
+  "posts": 868,
+  "delta": 120,
+  "edges": 440,
+  "channels_collecting": 4,
+  "channels_blocked": 8
+ },
+ "govkol2354": {
+  "rows": 1239,
+  "current": 1059,
+  "vacancies": 23,
+  "delta_added": 5,
+  "replaced": 1
+ },
+ "hostCensus2354": {
+  "hosts": 3,
+  "edge_candidate_rows": 86,
+  "note": "rank126 게시판 51,907건 전수미완, rank127 부분완료, rank128 봇차단. 후보층 본간선 합산 금지, 여섯 쌍 Δ 전부 0."
  }
 }
