@@ -7,8 +7,8 @@
   "대기": 7791,
   "채널부분-재순회대기": 164,
   "배정": 54,
-  "심층부분-재순회대기": 33,
-  "채널조사완료-심층대기": 175,
+  "심층부분-재순회대기": 36,
+  "채널조사완료-심층대기": 172,
   "주소확보-순회대기": 1501
  },
  "addressConfirmedNew": 197,
@@ -457,5 +457,36 @@
   "queue_total": 18413,
   "approval_pending": 1,
   "note": "rank131 한국웹에이전시협회 2024-04 한국디지털에이전시협회 명칭변경 확인. 후보층 합산 금지."
+ },
+ "host0154": {
+  "hosts": 3,
+  "edge_candidate_rows": 108,
+  "complete": 0,
+  "note": "kampa 접속불가·culinary 목록전수209·ceo-korea sitemap895, 전부 부분"
+ },
+ "social0154": {
+  "posts": 1129,
+  "delta": 126,
+  "edges": 589,
+  "channels_collecting": 3,
+  "channels_blocked": 8
+ },
+ "govKol0154": {
+  "rows": 1265,
+  "delta": 13,
+  "current_total": 1085,
+  "vacancy_filled_confirmed": 0
+ },
+ "sixPair0154": {
+  "live_edges": {
+   "company-org": 7292,
+   "org-assembly": 236,
+   "org-gov": 0,
+   "company-gov": 0,
+   "company-assembly": 19,
+   "gov-assembly": 356
+  },
+  "delta_live": 0,
+  "note": "호스트 간선후보 108행 후보층, 본간선 합산 금지"
  }
 }
