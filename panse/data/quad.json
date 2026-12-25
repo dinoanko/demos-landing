@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 03:54 KST",
+ "generatedAt": "2026-12-26 04:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -611,6 +611,37 @@
    }
   ],
   "edge_candidate_rows_total": 20,
+  "live_edges_delta": 0
+ },
+ "hostCensus0454": {
+  "note": "2026-12-26 04:54 호스트 3곳(rank147 kmfa·148 kodas·149 ksdt, 신규 호스트 상한 3 준수, 신규 승인 카드 0건, 기존 ksnre 카드 1건 대기 유지). 간선 후보 26행(기업5·정부2·단체9·사람10·의회0)은 후보층, 본간선 합산 금지. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": [
+   {
+    "rank": 147,
+    "org": "한국금융학회",
+    "host": "www.kmfa.or.kr",
+    "verdict": "부분확인",
+    "edge_candidate_rows": 14,
+    "note": "게시판 분모 전체미확인/확인0, 회장 표기 충돌 병기, 회원명단·정관 미확인"
+   },
+   {
+    "rank": 148,
+    "org": "한국디자인경영협회",
+    "host": "www.kodas.or.kr",
+    "verdict": "미확인-접속실패",
+    "edge_candidate_rows": 1,
+    "note": "실체 미확인, 유사단체 동일성 확정 필요"
+   },
+   {
+    "rank": 149,
+    "org": "한국반도체디스플레이기술학회",
+    "host": "www.ksdt.kr",
+    "verdict": "부분확인",
+    "edge_candidate_rows": 11,
+    "note": "게시판 분모 전체미확인/확인1, 회원명단·정관·후원사 미확인"
+   }
+  ],
+  "edge_candidate_rows_total": 26,
   "live_edges_delta": 0
  }
 }
