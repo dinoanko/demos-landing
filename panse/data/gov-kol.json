@@ -1,10 +1,10 @@
 {
  "stats": {
   "generatedAt": "2026-12-25",
-  "total_rows": 1285,
+  "total_rows": 1299,
   "by_layer": {
    "현직": 251,
-   "현직-실무": 854,
+   "현직-실무": 868,
    "공석": 23,
    "공석-미확인": 3,
    "미확인-출석당시": 32,
@@ -202,7 +202,19 @@
     7
    ],
    [
+    "경찰청",
+    6
+   ],
+   [
     "관세청",
+    6
+   ],
+   [
+    "기상청",
+    6
+   ],
+   [
+    "지식재산처",
     6
    ],
    [
@@ -234,23 +246,11 @@
     5
    ],
    [
-    "경찰청",
-    4
+    "해양경찰청",
+    5
    ],
    [
     "국가보훈부",
-    4
-   ],
-   [
-    "기상청",
-    4
-   ],
-   [
-    "성평등가족부",
-    4
-   ],
-   [
-    "해양경찰청",
     4
    ]
   ],
@@ -371,8 +371,8 @@
     "note": "김규성 원장 2026-12-02 산업통상부 무역투자실장 전보(산업부 공식 인사발령), 박종섭 표준정책국장이 원장 직무대리(본체 기수록). 원장 본직 공석 행이 본체에 없어 신설"
    }
   ],
-  "current_with_source": 1102,
-  "current_total": 1105
+  "current_with_source": 1116,
+  "current_total": 1119
  },
  "people": [
   {
@@ -15794,6 +15794,174 @@
    "contact": "",
    "note": "고용노동부 누리집 근로복지공단 공식 보도자료(2026-12-10) 추혜선 상임감사 발언 표기",
    "from_file": "delta-0354-swarm/rows-new.csv"
+  },
+  {
+   "name": "정재숙",
+   "org": "병무청",
+   "title": "병역자원국장",
+   "layer": "현직-실무",
+   "issue": "병역자원·병역판정·병역면탈 사후관리",
+   "source_url": "https://m.korea.kr/briefing/policyBriefingView.do?newsId=156791161",
+   "date": "2026-11-27",
+   "contact": "",
+   "note": "정책브리핑 부처 브리핑에서 본인 직위 표기",
+   "from_file": "delta-0454-swarm/rows-new.csv"
+  },
+  {
+   "name": "최정효",
+   "org": "병무청",
+   "title": "입영동원국장",
+   "layer": "현직-실무",
+   "issue": "현역 입영·병력동원훈련",
+   "source_url": "https://m.korea.kr/briefing/policyBriefingView.do?newsId=156746217",
+   "date": "2026-02-26",
+   "contact": "",
+   "note": "정책브리핑 부처 브리핑 본인 표기; 이후 전보 공식 확인 없음",
+   "from_file": "delta-0454-swarm/rows-new.csv"
+  },
+  {
+   "name": "남궁재용",
+   "org": "새만금개발청",
+   "title": "개발사업국장",
+   "layer": "현직-실무",
+   "issue": "새만금 개발사업·수변도시·스마트도시",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156757753",
+   "date": "2026-04-24",
+   "contact": "",
+   "note": "정책브리핑 보도자료 인용 표기; 이후 전보 공식 확인 없음",
+   "from_file": "delta-0454-swarm/rows-new.csv"
+  },
+  {
+   "name": "김동주",
+   "org": "우정사업본부",
+   "title": "예금사업단장",
+   "layer": "현직-실무",
+   "issue": "우체국예금·은행대리업·금융편의",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156770669",
+   "date": "2026-07-13",
+   "contact": "",
+   "note": "정책브리핑 보도자료 참석자·인용 표기(행사일 기준)",
+   "from_file": "delta-0454-swarm/rows-new.csv"
+  },
+  {
+   "name": "이은영",
+   "org": "인사혁신처",
+   "title": "인재정보기획관",
+   "layer": "현직-실무",
+   "issue": "국가인재데이터베이스·핵심인재 확보",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198598118&tblKey=GMN",
+   "date": "2026-11-27",
+   "contact": "",
+   "note": "정책브리핑 보도자료 원문 인용 표기",
+   "from_file": "delta-0454-swarm/rows-new.csv"
+  },
+  {
+   "name": "곽삼주",
+   "org": "재외동포청",
+   "title": "교류협력국장",
+   "layer": "현직-실무",
+   "issue": "재외동포 교류협력·교육문화·차세대",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156768795",
+   "date": "2026-06-30",
+   "contact": "",
+   "note": "정책브리핑 인사 보도자료",
+   "from_file": "delta-0454-swarm/rows-new.csv"
+  },
+  {
+   "name": "박진환",
+   "org": "지식재산처",
+   "title": "지식재산분쟁대응국장",
+   "layer": "현직-실무",
+   "issue": "지식재산 분쟁 예방·대응·영업비밀 보호",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792691",
+   "date": "2026-12-08",
+   "contact": "",
+   "note": "정책브리핑 보도자료 인용 표기",
+   "from_file": "delta-0454-swarm/rows-new.csv"
+  },
+  {
+   "name": "김기범",
+   "org": "지식재산처",
+   "title": "특허심판원장",
+   "layer": "현직-실무",
+   "issue": "특허·상표 심판",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156788266",
+   "date": "2026-11-06",
+   "contact": "",
+   "note": "정책브리핑 보도자료 인용 표기",
+   "from_file": "delta-0454-swarm/rows-new.csv"
+  },
+  {
+   "name": "이호조",
+   "org": "지식재산처",
+   "title": "화학생명심사국장",
+   "layer": "현직-실무",
+   "issue": "화학·생명 분야 특허심사",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156788267",
+   "date": "2026-11-06",
+   "contact": "",
+   "note": "정책브리핑 보도자료 인용 표기",
+   "from_file": "delta-0454-swarm/rows-new.csv"
+  },
+  {
+   "name": "고평기",
+   "org": "경찰청",
+   "title": "생활안전교통국장",
+   "layer": "현직-실무",
+   "issue": "생활안전·교통안전·음주운전 단속",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198599427&tblKey=GMN",
+   "date": "2026-11-30",
+   "contact": "",
+   "note": "경찰청 보도자료 원문(정책브리핑) 인용 표기",
+   "from_file": "delta-0454-swarm/rows-new.csv"
+  },
+  {
+   "name": "홍석기",
+   "org": "경찰청",
+   "title": "국가수사본부장",
+   "layer": "현직-실무",
+   "issue": "국가수사 총괄",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156769605",
+   "date": "2026-07-06",
+   "contact": "",
+   "note": "정책브리핑 취임 보도자료",
+   "from_file": "delta-0454-swarm/rows-new.csv"
+  },
+  {
+   "name": "김성진",
+   "org": "기상청",
+   "title": "지진화산국장",
+   "layer": "현직-실무",
+   "issue": "지진·화산 감시·정책",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156751334",
+   "date": "2026-03-27",
+   "contact": "",
+   "note": "정책브리핑 인사발령; 본체 금융위 김성진과 동명이인 분리",
+   "from_file": "delta-0454-swarm/rows-new.csv"
+  },
+  {
+   "name": "하종철",
+   "org": "기상청",
+   "title": "수치예보센터장",
+   "layer": "현직-실무",
+   "issue": "수치예보 모델·예보 기술",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768431",
+   "date": "2026-06-29",
+   "contact": "",
+   "note": "정책브리핑 인사발령(6.29자)",
+   "from_file": "delta-0454-swarm/rows-new.csv"
+  },
+  {
+   "name": "이원재",
+   "org": "해양경찰청",
+   "title": "장비기술국장",
+   "layer": "현직-실무",
+   "issue": "함정·장비 기술·전파통신 협력",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156780333",
+   "date": "2026-09-04",
+   "contact": "",
+   "note": "정책브리핑 보도자료 사진 설명 표기; 본체 대통령비서실 이원재와 동명이인 분리",
+   "from_file": "delta-0454-swarm/rows-new.csv"
   }
  ]
 }
