@@ -28,6 +28,17 @@
           '단체 ↔ 의회 ' + num(cand['org-assembly']) + ' · 기업 ↔ 의회 ' + num(cand['company-assembly']) +
           ' · 정부 ↔ 의회 ' + num(cand['gov-assembly']) + ' 고유 쌍. ' + esc(cand.note) + '</p>';
       }
+      var dl = d.displayLayers, dlHtml = '';
+      if (dl && dl.layers) {
+        var colors = { 'contact': '#2563eb', 'contact-sub': '#7c3aed', 'fiscal': '#b45309' };
+        dlHtml = '<div style="margin:12px 0 0;font-size:13px;line-height:1.5">' +
+          '<strong>빈 층 층별 표기</strong> <span style="opacity:.75">(' + esc(dl.asOf) + ' · ' + esc(dl.rule) + ')</span>' +
+          dl.layers.map(function (L) {
+            return '<div style="border-left:3px solid ' + (colors[L.kind] || '#888') + ';padding:4px 0 4px 10px;margin-top:6px">' +
+              esc(L.label) + '<br><strong>단체 ↔ 정부 ' + num(L['org-gov']) + '쌍 · 기업 ↔ 정부 ' + num(L['company-gov']) + '쌍</strong>' +
+              ' <span style="opacity:.75">' + esc(L.note) + '</span></div>';
+          }).join('') + '</div>';
+      }
       host.innerHTML =
         '<div style="max-width:1200px;margin:0 auto;padding:18px 20px 6px">' +
         '<div style="font-size:12px;letter-spacing:.14em;opacity:.65">메인 매핑 · ' + esc(d.generatedAt) + ' 실측</div>' +
@@ -38,7 +49,7 @@
         '<th style="padding:4px 8px 4px 0">쌍</th><th style="padding:4px 8px;text-align:right">간선</th>' +
         '<th style="padding:4px 8px">상태</th><th style="padding:4px 0 4px 8px">근거·빈 층 사유</th></tr></thead>' +
         '<tbody>' + rows + '</tbody></table></div>' +
-        candHtml +
+        candHtml + dlHtml +
         '</div>';
     })
     .catch(function () { host.innerHTML = ''; });
