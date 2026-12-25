@@ -88,7 +88,14 @@
   "org-assembly": 18280,
   "company-assembly": 6651,
   "gov-assembly": 11885,
-  "source": "panse-held-edges-2026-12-25/summary.json"
+  "source": "panse-held-edges-2026-12-25/summary.json",
+  "deprecated": true,
+  "display": false,
+  "superseded_by": [
+   "govAxisStrict1654(단체-정부 본층 2,568·하위층 999·전체 3,629 / 기업-정부 본층 1,079·하위층 350·전체 1,451)",
+   "govMergeRecheck1754(held 합집합 병합 후 단체-정부 3,627·기업-정부 1,451·정부-의회 10,676)"
+  ],
+  "deprecation_note": "2026-12-25 19:54 deprecated: 병합 전 옛 값이라 표시 금지. gov-assembly 11,885는 govMergeRecheck1754 합집합 분모 10,722와도 스코프가 달라 재계량 전 인용 금지"
  },
  "govEdgesCandidate1554": {
   "note": "빈 층 신규 발굴(보유분 중복 129쌍 제거). 본체는 보조사업자-교부기관 층이라 동석 접촉층과 합산 금지. A=마스터 정확일치/실명 명단, B=패턴 분류(실체검증 아님), C=입법예고 의견 제출 계획 단계.",
@@ -130,7 +137,8 @@
   },
   "gov_entities_before": 148,
   "gov_entities_after": 146,
-  "source": "bottleneck-log/2026-12-25-1654-gov-merge.csv + panse-held-edges-2026-12-25/edges-seminar-copresence.csv"
+  "source": "bottleneck-log/2026-12-25-1654-gov-merge.csv + panse-held-edges-2026-12-25/edges-seminar-copresence.csv",
+  "gov_entities_scope": "동석(copresence) 층만, 옛이름 5쌍 병합 후 146(병합 전 148)"
  },
  "govAxisStrict1654": {
   "note": "held 접촉층(동석·공동주최·전관·임원진) 승격가능 쌍을 정부 축 정의 2층으로 재계량한 후보 레이어. 동석은 접촉이지 입장·동의가 아니며 기존 quad 간선 수(org-gov 0, company-gov 0)와 합산 금지. 본층=중앙행정기관+지자체, 하위층=공공기관·공기업+국책연구, 제외=대학·국회·기타. 산업통상자원부→산업통상부 병합 적용 후 수치.",
@@ -147,7 +155,10 @@
    "전체": 1451
   },
   "gov_nodes_after_merge": 157,
-  "source": "panse-gov-edges-2026-12-25/delta-1654/summary.json"
+  "source": "panse-gov-edges-2026-12-25/delta-1654/summary.json",
+  "gov_nodes_scope": "held 합집합(동석+공동주최+전관+임원진) 전체 층, 산업통상자원부→산업통상부 1쌍만 병합 후 157(병합 전 158). 층별: 본층 64·하위층 75·제외 18",
+  "merge_scope_note": "병합 적용은 산업통상자원부→산업통상부 1쌍뿐(270쌍 remap·중복 61쌍 제거·노드 -1). 나머지 옛이름 4쌍(인권위원회·전라북도·강원도·서울시)과 환경부→기후에너지환경부는 미적용. 따라서 본층 2,568·전체 3,629는 부분 병합 수치",
+  "scope_distinction_note": "동석만 strict 본층 2,543(govAxisMerge1654.strict_central_local_after_merge, 5쌍 병합) vs held 전체 본층 2,568(govAxisStrict1654, 1쌍 병합)은 분모·병합 범위 모두 다름. 동시 노출 시 라벨 분리 필수"
  },
  "companyOrg1654": {
   "note": "기업탭 114곳 소속 채움 로컬 대조. 접촉만 채워진 곳은 소속이 아니며 기존 기업-단체 간선 7,292와 합산 금지. 신규 임원 쌍 3개는 후보층.",
@@ -224,7 +235,8 @@
    10676
   ],
   "subsidy_candidate_collapse": 0,
-  "source": "panse-triangle-2026-12-25/delta-1754/summary.json"
+  "source": "panse-triangle-2026-12-25/delta-1754/summary.json",
+  "merge_scope_note": "옛 부처명 5쌍 적용 재계량(held 합집합 3,661→3,627). 환경부→기후에너지환경부 추가 병합과 strict 층 재계량은 미실시라 govAxisStrict1654 전체 3,629와 동시 확정 표시 금지"
  },
  "companyTab1754": {
   "note": "기업탭 빈칸 39곳 로컬 재대조. 확인일만 있는 소속 후보 12쌍/10곳은 인정 여부 미결이라 filled 75 유지, 본간선 합산 금지.",
@@ -271,5 +283,73 @@
    "note": "우리은행2·녹십자1·신용보증기금1(공공기관 표시)·코난테크놀로지1·하나은행2·한화시스템1. 확인일 인정 조건, 본간선 Δ 0"
   },
   "source": "panse-triangle-2026-12-25/delta-1854/summary.json"
+ },
+ "gov_nodes_reconciliation_1954": "146 vs 157 차이는 오류가 아니라 분모 층 차이(동석만 vs held 합집합)+병합 범위 차이(5쌍 vs 1쌍). 두 수를 같은 지표로 병기 금지, 표시 시 스코프 라벨 필수",
+ "recompute_required_1954": "옛이름 5쌍+환경부→기후에너지환경부 전부 적용해 govAxisStrict(본층/하위층/제외)와 held 합집합을 한 번에 재계량한 뒤에야 첫 화면 확정 수치로 표시. merge-map '보류' 표기는 오기라 '확정'으로 정정",
+ "entity_label_corrections_1954": [
+  {
+   "entity": "한국생산성본부",
+   "label": "공공연계기관(public_linked_org)",
+   "note": "공공기관 아님. 정부축 본층·하위층에서 제외(제외/기타 22쌍, delta-1654 audit_corrections). 공공기관으로 표기 금지"
+  },
+  {
+   "entity": "영화진흥위원회",
+   "label": "기타공공기관(하위층)",
+   "note": "중앙행정기관에서 하위층 공공기관으로 재분류 7쌍 유지"
+  }
+ ],
+ "display_layer_labels_1954": {
+  "headline_order": [
+   "입장 간선 0 (단체-정부·기업-정부) — 0은 없음이 아니라 측정 규칙상 입장 간선 미집계",
+   "접촉 후보(본층) 단체-정부 2,568 · 기업-정부 1,079",
+   "재정 후보 단체-정부 609 · 기업-정부 2,303"
+  ],
+  "contact_label": "접촉(동석·공동주최·전관·임원진) — 입장·동의 아님(후보)",
+  "fiscal_label": "재정 관계(보조사업자–교부기관) — 입장 아님(후보). 등급 A 289 실명명단 정확일치 · B 2,621 패턴분류(실체검증 아님) · C 2",
+  "rules": [
+   "세 층 별도 행·다른 색, 합산 금지",
+   "접촉·재정 라벨 줄에 '간선' 단어 금지",
+   "합집합(4,237·3,754) 화면 표시 금지(분모 재확인 전)",
+   "하위층(단체-정부 999·기업-정부 350) 별도 행, 본층과 합산 금지. 제외 62·22는 집계 밖",
+   "층별 Δ 병기(직전 회차 대비, 미계량 시 빈칸)",
+   "각 숫자 옆 기준 시각·정의 1줄, 모바일 3층 접힘 기본값",
+   "데이터 커밋마다 PANSE_V 토큰 갱신(예 20261225-1954)"
+  ],
+  "anko_condition6_check": {
+   "별도행_다른색": "데이터 층 분리됨, 색·행은 UI 적용 필요(quad만으로 미반영)",
+   "합산금지": "quad note들에 명기됨, 본 패치 라벨로 재확인",
+   "라벨에_간선_금지": "현재 quad 후보층 note에는 '간선' 단어 포함 — 표시 라벨은 본 블록으로 교체 필요",
+   "보조금_등급_병기": "govEdgesCandidate1554 grade_A/B/C 이미 있음",
+   "하위층_별도행": "govAxisStrict1654 하위층 수치 있음",
+   "합집합_화면금지": "합집합 수치는 quad에 없음(노출 안 됨) 유지",
+   "층별_Δ": "quad에 없음 — 다음 재계량 시 추가 필요"
+  }
+ },
+ "hostCensus1954": {
+  "note": "호스트 3곳(kkja·cleanmeat·kasfi) 순회, 전수 미완(게시판 본문·첨부·명단 일부 미추출, cleanmeat 429). 간선 후보 258행은 후보층이며 본간선과 합산 금지. cleanmeat 회원사 고유71곳은 보도자료 총71과 일치, kasfi 임원소속22곳·kkja 홈표기156은 회원수 단정 금지.",
+  "hosts": 3,
+  "edge_candidate_rows": 258,
+  "by_host": {
+   "www.kkja.org": 23,
+   "www.cleanmeat.or.kr": 138,
+   "www.kasfi.or.kr": 97
+  },
+  "notices_collected": {
+   "kkja": 70,
+   "cleanmeat": 1008,
+   "kasfi": 758
+  },
+  "source": "org-census-2026-12-25/host-1954-*/summary.json"
+ },
+ "verification1954": {
+  "note": "18:54 host 후보 79행 감사. 승격가능 1건은 접촉후보라 본간선 합산 금지, 여섯 쌍 Δ 전부 0. 날짜 빈칸 71/79가 병목, portfolio 중복 대조 미실시라 반려율 과소 가능.",
+  "audited_rows": 79,
+  "verdicts": {
+   "보류": 54,
+   "반려": 24,
+   "승격가능-접촉후보": 1
+  },
+  "rejection_rate": "24/79=30.4%",
+  "source": "panse-triangle-2026-12-25/delta-1954/summary.json"
  }
 }
