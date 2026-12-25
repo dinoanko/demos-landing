@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 06:54 KST",
+ "generatedAt": "2026-12-26 07:54 KST",
  "orgsTotal": 9809,
  "websiteHeld": 2112,
  "status": {
@@ -7,8 +7,8 @@
   "대기": 7791,
   "채널부분-재순회대기": 164,
   "배정": 54,
-  "심층부분-재순회대기": 51,
-  "채널조사완료-심층대기": 157,
+  "심층부분-재순회대기": 54,
+  "채널조사완료-심층대기": 154,
   "주소확보-순회대기": 1501
  },
  "addressConfirmedNew": 197,
@@ -572,5 +572,24 @@
   "note": "rank156 tvba 인간확인 보안절차로 부분확인, 157 kasfi 기존 전수 승계+보강, 159 kaib 부분확인. 간선후보 354행 후보층 합산 금지. 여섯 쌍 본간선 Δ 전부 0. 승인 카드 대기 0건. 정부KOL 국민연금공단 16행은 2027-01-01자 발령 예정 명시.",
   "registry_total": 18504,
   "queue_total": 18413
+ },
+ "swarm0754": {
+  "hosts": 3,
+  "ranks": [
+   160,
+   161,
+   164
+  ],
+  "edge_candidate_rows": 390,
+  "live_edges_delta": 0,
+  "social_posts": 1672,
+  "social_delta": 88,
+  "social_edges": 1062,
+  "govkol_rows": 1351,
+  "govkol_delta": 17,
+  "current_total": 1170,
+  "vacancy_fills_confirmed": 0,
+  "approval_pending": 0,
+  "note": "rank160 kimta·161 kogrape·164 giva 전부 부분확인. 간선후보 390행 후보층 합산 금지. 여섯 쌍 본간선 Δ 전부 0. 승인 카드 대기 0건. 정부KOL 한국에너지공단 17행은 2027-01-01자 발령 예정. 이동훈 2행 동명이인 확정 병기."
  }
 }
