@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-25",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 04:54 델타 +83건 병합(1325→1408, 망사용료/게임확률형/방산수출/노인돌봄/농어업직불금/건강보험약가/지역화폐/아파트하자 얇은 쟁점 8개), 언급 간선 후보 +51건(언급은 입장 아님). 막힘 8채널 유지.",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 05:54 델타 +88건 병합(1408→1496, 노란봉투법/간호법/플랫폼노동/학교폭력/스토킹·교제폭력/자원순환/수소경제/바이오·신약 얇은 쟁점 8개 각 11건), 언급 간선 후보 +88건(언급은 입장 아님). 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 159,
+   "collected": 164,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 909,
+   "collected": 968,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 332,
+   "collected": 356,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -4003,6 +4003,567 @@
      "mentions": [
       "이해민",
       "국회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "posts": 11,
+   "platforms": {
+    "instagram": 11
+   },
+   "stance": {
+    "explain": 5,
+    "for": 3,
+    "against": 3
+   },
+   "likes_known": 61040,
+   "comments_known": 4681,
+   "top": [
+    {
+     "id": "soc-1411",
+     "issue": "노란봉투법·노동조합법(신규 후보)",
+     "platform": "instagram",
+     "author": "체크메이트",
+     "date": "2025-08-24",
+     "title": "노란봉투법 국회 통과 현장 영상",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 25000,
+     "comments": 1900,
+     "url": "https://www.instagram.com/reel/DNuQxsL5g35/",
+     "mentions": [
+      "국회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1418",
+     "issue": "노란봉투법·노동조합법(신규 후보)",
+     "platform": "instagram",
+     "author": "신지은 | 경제와썸타다",
+     "date": "2025-07-30",
+     "title": "노란봉투법 핵심 쟁점 해설 영상",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 18000,
+     "comments": 1200,
+     "url": "https://www.instagram.com/reel/DMu6j6uzcBG/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1414",
+     "issue": "노란봉투법·노동조합법(신규 후보)",
+     "platform": "instagram",
+     "author": "자유대학",
+     "date": "2025-08-24",
+     "title": "노동조합법 개정안 표결 결과 게시",
+     "stance": "against",
+     "stance_ko": "반대",
+     "likes": 7000,
+     "comments": 850,
+     "url": "https://www.instagram.com/p/DNuCzkMwnBi/",
+     "mentions": [
+      "국회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "간호법·의료인력(신규 후보)",
+   "posts": 11,
+   "platforms": {
+    "facebook": 2,
+    "instagram": 9
+   },
+   "stance": {
+    "for": 5,
+    "explain": 6
+   },
+   "likes_known": 26983,
+   "comments_known": 702,
+   "top": [
+    {
+     "id": "soc-1425",
+     "issue": "간호법·의료인력(신규 후보)",
+     "platform": "instagram",
+     "author": "국회의원 이수진",
+     "date": "2025-07-07",
+     "title": "간호사 1인당 적정 환자수 법제화 발언 영상",
+     "stance": "for",
+     "stance_ko": "찬성",
+     "likes": 22000,
+     "comments": 520,
+     "url": "https://www.instagram.com/reel/DLyoy-iPURj/",
+     "mentions": [
+      "이수진",
+      "국회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1424",
+     "issue": "간호법·의료인력(신규 후보)",
+     "platform": "instagram",
+     "author": "Shin Hyoung Park. RN. AUMC.",
+     "date": "2025-07-12",
+     "title": "간호사 1인당 환자수 법제화 국회 기자회견 기록",
+     "stance": "for",
+     "stance_ko": "찬성",
+     "likes": 2500,
+     "comments": 35,
+     "url": "https://www.instagram.com/p/DL-SRLaJY-m/",
+     "mentions": [
+      "국회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1421",
+     "issue": "간호법·의료인력(신규 후보)",
+     "platform": "instagram",
+     "author": "대한간호협회",
+     "date": "2026-07-30",
+     "title": "간호법 개정과 이수진 의원 활동 그래픽",
+     "stance": "for",
+     "stance_ko": "찬성",
+     "likes": 1100,
+     "comments": 65,
+     "url": "https://www.instagram.com/p/DbaUssInTdi/",
+     "mentions": [
+      "대한간호협회",
+      "이수진"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "posts": 11,
+   "platforms": {
+    "facebook": 7,
+    "instagram": 4
+   },
+   "stance": {
+    "explain": 5,
+    "for": 6
+   },
+   "likes_known": 1391,
+   "comments_known": 56,
+   "top": [
+    {
+     "id": "soc-1432",
+     "issue": "플랫폼노동·특수고용(신규 후보)",
+     "platform": "facebook",
+     "author": "정원오",
+     "date": "2026-01-21",
+     "title": "일하는 사람 권리 기본법 추진 환영 게시",
+     "stance": "for",
+     "stance_ko": "찬성",
+     "likes": 750,
+     "comments": 30,
+     "url": "https://www.facebook.com/kindchongwono/posts/pfbid0bsqZC4N8g8b4BkyQEovyXE2m98PSScbgNAVN5WCFnvHuF8RBU7NEi88Ux6rxAzREl",
+     "mentions": [
+      "정원오"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1435",
+     "issue": "플랫폼노동·특수고용(신규 후보)",
+     "platform": "instagram",
+     "author": "정원오",
+     "date": "2026-01-21",
+     "title": "플랫폼노동자 보호 기본법 보도 공유",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 340,
+     "comments": 12,
+     "url": "https://www.instagram.com/p/DTwHWhJkzUE/",
+     "mentions": [
+      "정원오"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1431",
+     "issue": "플랫폼노동·특수고용(신규 후보)",
+     "platform": "facebook",
+     "author": "ByoungDug Min",
+     "date": "2026-07-10",
+     "title": "배달라이더 노동자성 첫 판결 사설 공유",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 83,
+     "comments": 11,
+     "url": "https://www.facebook.com/anyangmin/posts/pfbid0KgUbadoRBW5UvViZaaJewgygrherHKLoVgzUKKdNShcbHD2Krm7QjVnesSofSygcl",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "학교폭력·학폭(신규 후보)",
+   "posts": 11,
+   "platforms": {
+    "instagram": 7,
+    "facebook": 2,
+    "threads": 2
+   },
+   "stance": {
+    "explain": 10,
+    "concern": 1
+   },
+   "likes_known": 4680,
+   "comments_known": 495,
+   "top": [
+    {
+     "id": "soc-1444",
+     "issue": "학교폭력·학폭(신규 후보)",
+     "platform": "instagram",
+     "author": "지금핫플",
+     "date": "2026-12-21",
+     "title": "교육부 학교폭력 강화 대책 보도 캐러셀",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 2400,
+     "comments": 350,
+     "url": "https://www.instagram.com/p/DhMkMzIkig_/",
+     "mentions": [
+      "교육부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1447",
+     "issue": "학교폭력·학폭(신규 후보)",
+     "platform": "instagram",
+     "author": "교육 읽어주는 남자",
+     "date": "2026-12-21",
+     "title": "학교폭력 처리 변경점 5가지 해설 영상",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 1900,
+     "comments": 91,
+     "url": "https://www.instagram.com/reel/DhNPXEsBVKl/",
+     "mentions": [
+      "교육부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1445",
+     "issue": "학교폭력·학폭(신규 후보)",
+     "platform": "instagram",
+     "author": "국회의원 백승아",
+     "date": "2026-03-18",
+     "title": "초등 저학년 학교폭력 처벌에서 화해로 정책 전환 기사 공유",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 150,
+     "comments": 25,
+     "url": "https://www.instagram.com/p/DWAyUT8CQD6/",
+     "mentions": [
+      "백승아"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "posts": 11,
+   "platforms": {
+    "facebook": 3,
+    "threads": 2,
+    "instagram": 6
+   },
+   "stance": {
+    "explain": 6,
+    "for": 1,
+    "concern": 4
+   },
+   "likes_known": 1606,
+   "comments_known": 97,
+   "top": [
+    {
+     "id": "soc-1462",
+     "issue": "스토킹·교제폭력(신규 후보)",
+     "platform": "instagram",
+     "author": "김용민",
+     "date": "2026-03-31",
+     "title": "피해자 직접 접근금지 신청 스토킹처벌법 본회의 통과 기사 공유",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 900,
+     "comments": 13,
+     "url": "https://www.instagram.com/p/DWiile_ifT9/",
+     "mentions": [
+      "김용민",
+      "국회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1461",
+     "issue": "스토킹·교제폭력(신규 후보)",
+     "platform": "instagram",
+     "author": "중앙일보",
+     "date": "2025-08-12",
+     "title": "경찰 교제폭력 대응 강화 보도 캐러셀",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 200,
+     "comments": 5,
+     "url": "https://www.instagram.com/p/DNPdmPlpcVI/",
+     "mentions": [
+      "경찰"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1459",
+     "issue": "스토킹·교제폭력(신규 후보)",
+     "platform": "instagram",
+     "author": "한국여성의전화",
+     "date": "2026-12-10",
+     "title": "교제폭력 정책 행사 기록 캐러셀",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 170,
+     "comments": 2,
+     "url": "https://www.instagram.com/p/DgwlFuqEtrL/",
+     "mentions": [
+      "한국여성의전화"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "posts": 11,
+   "platforms": {
+    "instagram": 8,
+    "facebook": 2,
+    "threads": 1
+   },
+   "stance": {
+    "explain": 9,
+    "concern": 2
+   },
+   "likes_known": 747,
+   "comments_known": 178,
+   "top": [
+    {
+     "id": "soc-1472",
+     "issue": "자원순환·폐기물 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "아파트 LAP",
+     "date": "2026-12-13",
+     "title": "종이팩 분리배출 의무화 안내 인포그래픽",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 250,
+     "comments": 75,
+     "url": "https://www.instagram.com/p/Dg4pweWSpU_/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1473",
+     "issue": "자원순환·폐기물 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "기후에너지환경부",
+     "date": "2025-09-17",
+     "title": "순환경제 생태계 조성 계획 안내",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 160,
+     "comments": 89,
+     "url": "https://www.instagram.com/p/DOsZsiDgWZv/",
+     "mentions": [
+      "환경부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1465",
+     "issue": "자원순환·폐기물 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "삼성전자 뉴스룸",
+     "date": "2026-09-04",
+     "title": "자원 재활용 공정 소개 그래픽",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 120,
+     "comments": 5,
+     "url": "https://www.instagram.com/p/Dc2jTFaEekz/",
+     "mentions": [
+      "삼성전자"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "수소경제·수소법(신규 후보)",
+   "posts": 11,
+   "platforms": {
+    "facebook": 4,
+    "instagram": 7
+   },
+   "stance": {
+    "explain": 10,
+    "for": 1
+   },
+   "likes_known": 858,
+   "comments_known": 73,
+   "top": [
+    {
+     "id": "soc-1479",
+     "issue": "수소경제·수소법(신규 후보)",
+     "platform": "facebook",
+     "author": "안호영",
+     "date": "2026-02-27",
+     "title": "수소버스 앞 정책 현장 기록",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 590,
+     "comments": 54,
+     "url": "https://www.facebook.com/ahnho065/posts/pfbid0ubgLum7yaaamnSwbFTL9cT7aFLVQJjHoT8eGMLVxxqwC79JKq1H3zoKP36cAH29Dl",
+     "mentions": [
+      "안호영"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1475",
+     "issue": "수소경제·수소법(신규 후보)",
+     "platform": "facebook",
+     "author": "이종배",
+     "date": "2026-11-04",
+     "title": "수소의 날 기념식·세계수소엑스포 개막 기록",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 60,
+     "comments": 16,
+     "url": "https://www.facebook.com/victoryleejb/posts/pfbid08oTJCmVMGNE9dpKj4gCQagyR9Q6yN8UNmFRibk82oQGzq5aLVtF5obZMJrzMU1ZWl",
+     "mentions": [
+      "이종배"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1483",
+     "issue": "수소경제·수소법(신규 후보)",
+     "platform": "instagram",
+     "author": "기후에너지환경부",
+     "date": "2026-01-07",
+     "title": "2026 수소차·수소충전 인프라 지원사업 안내",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 42,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/DTMh29vElxC/",
+     "mentions": [
+      "기후에너지환경부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "바이오·신약 규제(신규 후보)",
+   "posts": 11,
+   "platforms": {
+    "instagram": 7,
+    "facebook": 4
+   },
+   "stance": {
+    "explain": 11
+   },
+   "likes_known": 563,
+   "comments_known": 35,
+   "top": [
+    {
+     "id": "soc-1495",
+     "issue": "바이오·신약 규제(신규 후보)",
+     "platform": "facebook",
+     "author": "김정관 산업부 장관",
+     "date": "2026-10-14",
+     "title": "춘천 바이오산업 육성 현장 행사 기록",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 220,
+     "comments": 29,
+     "url": "https://www.facebook.com/motirminister/posts/pfbid0eAZzWSGqHb5932KpCwPPNQDMrKk3o7H39qwHBoyB5sSWZtbFgDAvysxfqcM1zQZTl",
+     "mentions": [
+      "김정관",
+      "산업통상부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1486",
+     "issue": "바이오·신약 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "식품의약품안전처",
+     "date": "2026-05-20",
+     "title": "바이오의약품 허가기간 240일 단축 규제개혁 영상",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 100,
+     "comments": null,
+     "url": "https://www.instagram.com/reel/DYjhhLlvv5z/",
+     "mentions": [
+      "식품의약품안전처"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1492",
+     "issue": "바이오·신약 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "대한민국 보건복지부",
+     "date": "2026-10-26",
+     "title": "규제합리화를 통한 바이오 혁신 가속 안내",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 61,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/De8EI5ik6O1/",
+     "mentions": [
+      "보건복지부"
      ],
      "checked": "2026-12-26",
      "source": "social.search 공개검색"
@@ -27221,6 +27782,1576 @@
    ],
    "checked": "2026-12-26",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1409",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "우원식",
+   "date": "2025-08-25",
+   "title": "국회의장 노란봉투법 본회의 통과 선언 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 550,
+   "comments": 12,
+   "url": "https://www.instagram.com/reel/DNw5OQ00iFH/",
+   "mentions": [
+    "우원식",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1410",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "헤이뉴스 Hey.News.JTBC",
+   "date": "2025-08-24",
+   "title": "노동조합법 개정안 본회의 표결 전광판 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2300,
+   "comments": 260,
+   "url": "https://www.instagram.com/p/DNt_MkT5g0G/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1411",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "체크메이트",
+   "date": "2025-08-24",
+   "title": "노란봉투법 국회 통과 현장 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 25000,
+   "comments": 1900,
+   "url": "https://www.instagram.com/reel/DNuQxsL5g35/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1412",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "한민수",
+   "date": "2025-08-24",
+   "title": "노란봉투법 본회의 통과 캐러셀",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 310,
+   "comments": 13,
+   "url": "https://www.instagram.com/p/DNuAtnM5LJo/",
+   "mentions": [
+    "한민수",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1413",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "이재정",
+   "date": "2025-08-24",
+   "title": "노란봉투법 통과 입법 성과 게시",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 140,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DNuSXhL4mLf/",
+   "mentions": [
+    "이재정"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1414",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "자유대학",
+   "date": "2025-08-24",
+   "title": "노동조합법 개정안 표결 결과 게시",
+   "stance": "against",
+   "stance_ko": "반대",
+   "likes": 7000,
+   "comments": 850,
+   "url": "https://www.instagram.com/p/DNuCzkMwnBi/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1415",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "한국의목소리",
+   "date": "2025-08-24",
+   "title": "노란봉투법 통과·시행 시기 논평 영상",
+   "stance": "against",
+   "stance_ko": "반대",
+   "likes": 6200,
+   "comments": 370,
+   "url": "https://www.instagram.com/reel/DNvPzfdZkK9/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1416",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "비주얼매거진",
+   "date": "2025-08-20",
+   "title": "경제6단체 노조법 개정 반대 집회 보도",
+   "stance": "against",
+   "stance_ko": "반대",
+   "likes": 770,
+   "comments": 37,
+   "url": "https://www.instagram.com/p/DNj6Acbv_-G/",
+   "mentions": [
+    "경제6단체"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1417",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "정의당",
+   "date": "2025-08-24",
+   "title": "노란봉투법 본회의 통과 환영 그래픽",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 490,
+   "comments": 9,
+   "url": "https://www.instagram.com/p/DNt_KPAZGJp/",
+   "mentions": [
+    "정의당",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1418",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "신지은 | 경제와썸타다",
+   "date": "2025-07-30",
+   "title": "노란봉투법 핵심 쟁점 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 18000,
+   "comments": 1200,
+   "url": "https://www.instagram.com/reel/DMu6j6uzcBG/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1419",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "ETC",
+   "date": "2025-08-24",
+   "title": "노란봉투법 찬성 183표 통과 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 280,
+   "comments": 29,
+   "url": "https://www.instagram.com/p/DNu78Aq5seo/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1420",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "facebook",
+   "author": "이수진",
+   "date": "2026-07-30",
+   "title": "간호법 관련 국회 기자회견 게시",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 110,
+   "comments": 16,
+   "url": "https://www.facebook.com/lsj545/posts/pfbid0cqVPkNq9PrekKcv4bq1h7xNpFNPZvoeFgxJwrSZjWoKvWYLqTzyPqGHzkFRaRxE1l",
+   "mentions": [
+    "이수진"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1421",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "author": "대한간호협회",
+   "date": "2026-07-30",
+   "title": "간호법 개정과 이수진 의원 활동 그래픽",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 1100,
+   "comments": 65,
+   "url": "https://www.instagram.com/p/DbaUssInTdi/",
+   "mentions": [
+    "대한간호협회",
+    "이수진"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1422",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "author": "간호사 찐빵",
+   "date": "2026-12-09",
+   "title": "의료인력·간호법 관련 입법 동향 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 54,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/Dgt5BKbGG8R/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1423",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "author": "강명성",
+   "date": "2026-11-10",
+   "title": "간호법 시행 뒤 간호사 제도 변화 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 210,
+   "comments": 24,
+   "url": "https://www.instagram.com/p/Dfjbi1EHMKX/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1424",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "author": "Shin Hyoung Park. RN. AUMC.",
+   "date": "2025-07-12",
+   "title": "간호사 1인당 환자수 법제화 국회 기자회견 기록",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 2500,
+   "comments": 35,
+   "url": "https://www.instagram.com/p/DL-SRLaJY-m/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1425",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "author": "국회의원 이수진",
+   "date": "2025-07-07",
+   "title": "간호사 1인당 적정 환자수 법제화 발언 영상",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 22000,
+   "comments": 520,
+   "url": "https://www.instagram.com/reel/DLyoy-iPURj/",
+   "mentions": [
+    "이수진",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1426",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 보건복지부",
+   "date": "2025-10-01",
+   "title": "보건복지부 입법·행정예고 보도자료 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 95,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DPQIiiRDKZy/",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1427",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "facebook",
+   "author": "대한간호협회",
+   "date": "2026-07-30",
+   "title": "간호법 개정안 법사위 통과 안내",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 54,
+   "comments": 1,
+   "url": "https://www.facebook.com/KoreaNurses/posts/pfbid03A3c33upjMyC8TeHFtG2PGJJursoZ7QiAYh3yaYz14yMvv2qwMVuTqKU1sbe3tqAl",
+   "mentions": [
+    "대한간호협회",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1428",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "author": "간호사연구소 | 한동수",
+   "date": "2026-08-21",
+   "title": "간호법 개정안 국회 통과 기사 공유 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 410,
+   "comments": 29,
+   "url": "https://www.instagram.com/p/DcSdZP6kU9I/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1429",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "author": "대한간호대학학생협회",
+   "date": "2025-07-31",
+   "title": "알기 쉬운 간호법 설명 웹툰 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 160,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DMwLzx6TC9s/",
+   "mentions": [
+    "대한간호대학학생협회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1430",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "author": "전현희",
+   "date": "2025-11-18",
+   "title": "2025 간호정책 선포식 참석 기록",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 290,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/DRLgSsQkwuy/",
+   "mentions": [
+    "전현희"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1431",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "facebook",
+   "author": "ByoungDug Min",
+   "date": "2026-07-10",
+   "title": "배달라이더 노동자성 첫 판결 사설 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 83,
+   "comments": 11,
+   "url": "https://www.facebook.com/anyangmin/posts/pfbid0KgUbadoRBW5UvViZaaJewgygrherHKLoVgzUKKdNShcbHD2Krm7QjVnesSofSygcl",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1432",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "facebook",
+   "author": "정원오",
+   "date": "2026-01-21",
+   "title": "일하는 사람 권리 기본법 추진 환영 게시",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 750,
+   "comments": 30,
+   "url": "https://www.facebook.com/kindchongwono/posts/pfbid0bsqZC4N8g8b4BkyQEovyXE2m98PSScbgNAVN5WCFnvHuF8RBU7NEi88Ux6rxAzREl",
+   "mentions": [
+    "정원오"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1433",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "facebook",
+   "author": "민주노총",
+   "date": "2026-10-26",
+   "title": "플랫폼·특수고용 노동자 권리 집회 포스터",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 27,
+   "comments": 1,
+   "url": "https://www.facebook.com/ekctu/posts/pfbid0VkWqQmgLKKM4peV2EdyUJnUi5qT7F4TxYGhqUFteXqHzaTYuXwkD7fi54KiV7mrrl",
+   "mentions": [
+    "민주노총"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1434",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "facebook",
+   "author": "김주환",
+   "date": "2026-11-04",
+   "title": "플랫폼·긱 노동자 권리 집회 기록",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 67,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0qxteUU5GGzWRz97LFg6Z1znN22g8hwYFXiKFgFnedCC41WL9KhF7Qd8z4nErJbHTl&id=100028984110555",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1435",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "instagram",
+   "author": "정원오",
+   "date": "2026-01-21",
+   "title": "플랫폼노동자 보호 기본법 보도 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 340,
+   "comments": 12,
+   "url": "https://www.instagram.com/p/DTwHWhJkzUE/",
+   "mentions": [
+    "정원오"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1436",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "facebook",
+   "author": "윤종오",
+   "date": "2026-07-09",
+   "title": "배달라이더 노동자성 인정 판결 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 28,
+   "comments": null,
+   "url": "https://www.facebook.com/jongo21/posts/pfbid0uEi9yca9VhPen2GVmpbxt7u2vc1Bd3DwnrpCzSakCKVj7awFahXfP84yFVar4yirl",
+   "mentions": [
+    "윤종오"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1437",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "instagram",
+   "author": "민주노총 제주본부",
+   "date": "2026-04-01",
+   "title": "특고·플랫폼 최저임금 확대적용 성명",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DWlIADGD2EF/",
+   "mentions": [
+    "민주노총 제주본부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1438",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "facebook",
+   "author": "오민규",
+   "date": "2025-04-29",
+   "title": "플랫폼 특수고용 프리랜서 토론회 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 59,
+   "comments": 2,
+   "url": "https://www.facebook.com/omingyu.163964/posts/pfbid0dzmYn3RXLzy9EVLGToRaSASS3Ea2qRpThcsSCu2C1uJ2dM4F1hFAxZprimURTVNMl",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1439",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "facebook",
+   "author": "박정훈",
+   "date": "2026-01-21",
+   "title": "국회 앞 노동권 보장 촉구 집회 기록",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 28,
+   "comments": null,
+   "url": "https://www.facebook.com/bagjeonghun.961629/posts/pfbid02sp36HjhVT2Yc7EXdMAWpZQWDVYYyxL11kJagfodUempVGk88NkxKpSeAAs4jaYkgl",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1440",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "instagram",
+   "author": "한국여성노동자회",
+   "date": "2026-03-04",
+   "title": "특수고용·플랫폼 노동자 권리보장 토론회 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DVcxOfaEpxV/",
+   "mentions": [
+    "한국여성노동자회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1441",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "instagram",
+   "author": "민중언론 참세상",
+   "date": "2026-11-05",
+   "title": "플랫폼·배달 노동자 노동자성 인정 촉구 시위 보도",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfVvkvVksM4/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1442",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 교육부",
+   "date": "2026-12-21",
+   "title": "학교폭력 사안처리 제도 개선방안 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 60,
+   "comments": 14,
+   "url": "https://www.instagram.com/p/DhMki_UHcSD/",
+   "mentions": [
+    "교육부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1443",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 교육부",
+   "date": "2026-12-21",
+   "title": "학교폭력 사안처리 제도 개선방안 발표",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 25,
+   "comments": 7,
+   "url": "https://www.facebook.com/ourmoekr/posts/pfbid02Zxjr6SZT3udMcWNgDMJwcqmUeajGEivTkhB9wdEzfs4YmDUYL3z37fRRyrQBPBBml",
+   "mentions": [
+    "교육부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1444",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "author": "지금핫플",
+   "date": "2026-12-21",
+   "title": "교육부 학교폭력 강화 대책 보도 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2400,
+   "comments": 350,
+   "url": "https://www.instagram.com/p/DhMkMzIkig_/",
+   "mentions": [
+    "교육부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1445",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "author": "국회의원 백승아",
+   "date": "2026-03-18",
+   "title": "초등 저학년 학교폭력 처벌에서 화해로 정책 전환 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 150,
+   "comments": 25,
+   "url": "https://www.instagram.com/p/DWAyUT8CQD6/",
+   "mentions": [
+    "백승아"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1446",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 교육부",
+   "date": "2025-05-01",
+   "title": "학교폭력 예방·대응 변화 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 79,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DJGElGXJVt4/",
+   "mentions": [
+    "교육부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1447",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "author": "교육 읽어주는 남자",
+   "date": "2026-12-21",
+   "title": "학교폭력 처리 변경점 5가지 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1900,
+   "comments": 91,
+   "url": "https://www.instagram.com/reel/DhNPXEsBVKl/",
+   "mentions": [
+    "교육부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1448",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "author": "푸우 브리핑",
+   "date": "2026-12-21",
+   "title": "고교 학교폭력 대입 반영 안내 게시",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 27,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhNhyhBh180/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1449",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "threads",
+   "author": "킨센스",
+   "date": "2026-12-22",
+   "title": "학교폭력 조치사항 개선안 총정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 13,
+   "comments": 3,
+   "url": "https://www.threads.com/@jinsun3289/post/DhPXxa_n02s",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1450",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "threads",
+   "author": "Professional Jung",
+   "date": "2026-12-21",
+   "title": "교육부 학교폭력 정책 제안 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": 1,
+   "url": "https://www.threads.com/@professional_jung/post/DhNBFRsGga4",
+   "mentions": [
+    "교육부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1451",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "author": "비교원",
+   "date": "2026-12-23",
+   "title": "교육부 학폭 기록·대입 개선안 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 7,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhR8eXNnH37/",
+   "mentions": [
+    "교육부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1452",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "facebook",
+   "author": "MBN",
+   "date": "2026-12-22",
+   "title": "합격 뒤 학교폭력 시 대학 합격취소 정책 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 9,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/2194819401405700/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1453",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 법무부",
+   "date": "2026-12-17",
+   "title": "스토킹처벌법 개정안 신규 행위유형 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 12,
+   "comments": 40,
+   "url": "https://www.facebook.com/mojkorea/posts/pfbid02XczbswGC82CsJfgJJYGJ7vNYrS5tomeHKFs3b49bx5zwH59wdV7mvnhgqR7wVkJ6l",
+   "mentions": [
+    "법무부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1454",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "threads",
+   "author": "대한민국 법무부",
+   "date": "2026-12-17",
+   "title": "그것이 스토킹이다 법무부 공익 애니메이션",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.threads.com/@ministry_of_justice_korea/post/DhC0UIjkduE",
+   "mentions": [
+    "법무부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1455",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "facebook",
+   "author": "조인철",
+   "date": "2026-07-21",
+   "title": "GPS 추적기 부착 스토킹 처벌 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 55,
+   "comments": 8,
+   "url": "https://www.facebook.com/incheul.cho.5/posts/pfbid0nBpxkpqwgJ5jtbLdf8HURLiB8MWjzakvnNgqnsCQuXpTauinNGuExHokYPV7Y4Kgl",
+   "mentions": [
+    "조인철"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1456",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "instagram",
+   "author": "김남희",
+   "date": "2026-03-31",
+   "title": "스토킹 관련 법안 통과 안내 인포그래픽",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 19,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DWiyO8_k0MC/",
+   "mentions": [
+    "김남희"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1457",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 법무부",
+   "date": "2026-12-17",
+   "title": "스토킹 사례 법무부 공익 애니메이션 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 37,
+   "comments": 11,
+   "url": "https://www.instagram.com/reel/DhCzZdhxve9/",
+   "mentions": [
+    "법무부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1458",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "facebook",
+   "author": "김미애",
+   "date": "2026-12-04",
+   "title": "관계범죄 피해자 권리강화 TF 첫 회의 보고",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 52,
+   "comments": 3,
+   "url": "https://www.facebook.com/lawyerkimmiae/posts/pfbid02VPnZqbVzMYThVFPdFVPuaEegSmV881Yve58vV48CzvPtD7dS7pCnJE7p7vueNF2Yl",
+   "mentions": [
+    "김미애",
+    "국민의힘"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1459",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "instagram",
+   "author": "한국여성의전화",
+   "date": "2026-12-10",
+   "title": "교제폭력 정책 행사 기록 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 170,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DgwlFuqEtrL/",
+   "mentions": [
+    "한국여성의전화"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1460",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "threads",
+   "author": "인사이트",
+   "date": "2025-08-01",
+   "title": "고위험 스토커 보복행위 처벌·전자발찌 방안 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 140,
+   "comments": 14,
+   "url": "https://www.threads.com/@insight.co.kr/post/DMzWrqizcD0",
+   "mentions": [
+    "경찰"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1461",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "instagram",
+   "author": "중앙일보",
+   "date": "2025-08-12",
+   "title": "경찰 교제폭력 대응 강화 보도 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 200,
+   "comments": 5,
+   "url": "https://www.instagram.com/p/DNPdmPlpcVI/",
+   "mentions": [
+    "경찰"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1462",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "instagram",
+   "author": "김용민",
+   "date": "2026-03-31",
+   "title": "피해자 직접 접근금지 신청 스토킹처벌법 본회의 통과 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 900,
+   "comments": 13,
+   "url": "https://www.instagram.com/p/DWiile_ifT9/",
+   "mentions": [
+    "김용민",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1463",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "instagram",
+   "author": "이주희",
+   "date": "2026-11-11",
+   "title": "더불어민주당 교제폭력범죄 대책 특위 회의 기록",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 11,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfmPic4meGu/",
+   "mentions": [
+    "이주희",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1464",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "기후에너지환경부",
+   "date": "2026-01-08",
+   "title": "폐기물관리법 하위법령 현장 중심 개선 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 39,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DTPM5qgkjAp/",
+   "mentions": [
+    "기후에너지환경부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1465",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "삼성전자 뉴스룸",
+   "date": "2026-09-04",
+   "title": "자원 재활용 공정 소개 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 120,
+   "comments": 5,
+   "url": "https://www.instagram.com/p/Dc2jTFaEekz/",
+   "mentions": [
+    "삼성전자"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1466",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "한국환경산업기술원",
+   "date": "2026-11-09",
+   "title": "2026 순환경제 규제샌드박스 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.facebook.com/keitipr/posts/pfbid02jSUnCQrd5m3Mw6tS4HiqG8cmUoMrBweMAHvtT7mKMGrkk42gXDpNFNuRsS8bwFXil",
+   "mentions": [
+    "한국환경산업기술원",
+    "기후에너지환경부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1467",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "기후에너지환경부",
+   "date": "2025-07-31",
+   "title": "수도권 자원순환파크 후보지 공모 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 99,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DMwt7uxzFjk/",
+   "mentions": [
+    "환경부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1468",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "테라사이클코리아",
+   "date": "2026-01-06",
+   "title": "매립지 폐기물 문제 안내 그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 10,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DTKS9m8kW-A/",
+   "mentions": [
+    "테라사이클코리아"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1469",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "한국환경산업기술원",
+   "date": "2025-12-08",
+   "title": "2025 순환경제 규제샌드박스 행사 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 21,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DR-7aKdgRHC/",
+   "mentions": [
+    "기후에너지환경부",
+    "한국환경산업기술원"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1470",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "기후에너지환경부",
+   "date": "2026-10-04",
+   "title": "폐의약품 올바른 배출 방법 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 37,
+   "comments": 3,
+   "url": "https://www.facebook.com/mceekorea/posts/pfbid02DkYkRFHMR38iUybRqoR2qDPLdmkzc3uxo95HSW6JhR4XQKefmvsSjmSBzHqPLQ6gl",
+   "mentions": [
+    "기후에너지환경부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1471",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "물질만능주의",
+   "date": "2026-11-13",
+   "title": "개정 폐기물관리법 시행 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 6,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DfqNagpk8Mq/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1472",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "아파트 LAP",
+   "date": "2026-12-13",
+   "title": "종이팩 분리배출 의무화 안내 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 250,
+   "comments": 75,
+   "url": "https://www.instagram.com/p/Dg4pweWSpU_/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1473",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "기후에너지환경부",
+   "date": "2025-09-17",
+   "title": "순환경제 생태계 조성 계획 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 160,
+   "comments": 89,
+   "url": "https://www.instagram.com/p/DOsZsiDgWZv/",
+   "mentions": [
+    "환경부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1474",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "threads",
+   "author": "홍수열",
+   "date": "2026-01-22",
+   "title": "생활폐기물 재활용업 허가 제외 조항 문제제기",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2,
+   "comments": 1,
+   "url": "https://www.threads.com/@hong.suyeol/post/DTzSfGNCetN",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1475",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "facebook",
+   "author": "이종배",
+   "date": "2026-11-04",
+   "title": "수소의 날 기념식·세계수소엑스포 개막 기록",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 60,
+   "comments": 16,
+   "url": "https://www.facebook.com/victoryleejb/posts/pfbid08oTJCmVMGNE9dpKj4gCQagyR9Q6yN8UNmFRibk82oQGzq5aLVtF5obZMJrzMU1ZWl",
+   "mentions": [
+    "이종배"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1476",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "author": "중소벤처기업부",
+   "date": "2025-12-08",
+   "title": "암모니아 기반 상용 수소생산 개시 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 23,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DR_ohOdkuCP/",
+   "mentions": [
+    "중소벤처기업부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1477",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "author": "김소희",
+   "date": "2026-12-22",
+   "title": "국회 수소경제 포럼 참석 기록",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 40,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhO7BBWI5ci/",
+   "mentions": [
+    "김소희",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1478",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "author": "산업통상부",
+   "date": "2025-03-14",
+   "title": "에너지위원회 회의 개최 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 25,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DHKy4p8vOx0/",
+   "mentions": [
+    "산업통상부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1479",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "facebook",
+   "author": "안호영",
+   "date": "2026-02-27",
+   "title": "수소버스 앞 정책 현장 기록",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 590,
+   "comments": 54,
+   "url": "https://www.facebook.com/ahnho065/posts/pfbid0ubgLum7yaaamnSwbFTL9cT7aFLVQJjHoT8eGMLVxxqwC79JKq1H3zoKP36cAH29Dl",
+   "mentions": [
+    "안호영"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1480",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "facebook",
+   "author": "기후에너지환경부",
+   "date": "2026-10-29",
+   "title": "수소차 보급·충전소 구축 정책 설명",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 25,
+   "comments": null,
+   "url": "https://www.facebook.com/mceekorea/posts/pfbid02sp2Ccwp729FatV6YQkJYY3P3GX9GVuKzMHgP5ruXLKgPZtmkTuW2TRynbUUxYXw4l",
+   "mentions": [
+    "기후에너지환경부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1481",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "author": "김성환",
+   "date": "2026-02-12",
+   "title": "수소 관련 법안 본회의 통과 안내",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 15,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DUpnWHSk6cp/",
+   "mentions": [
+    "김성환"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1482",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "author": "한국가스안전공사",
+   "date": "2026-11-30",
+   "title": "수소경제 홍보 캠페인 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 17,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DgWEZEGk5LB/",
+   "mentions": [
+    "한국가스안전공사"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1483",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "author": "기후에너지환경부",
+   "date": "2026-01-07",
+   "title": "2026 수소차·수소충전 인프라 지원사업 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 42,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DTMh29vElxC/",
+   "mentions": [
+    "기후에너지환경부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1484",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "facebook",
+   "author": "한국동서발전 공식페이스북",
+   "date": "2026-08-28",
+   "title": "청정수소 인증 기술교류회 보도 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.facebook.com/ewp.powerian/posts/pfbid0WcYfDtBEY2cdRs4wbRBRc71w7khczfb5gXX3fStGB5U42eWD4dTmPYfsa163tGnhl",
+   "mentions": [
+    "한국동서발전"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1485",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "author": "한국석유관리원",
+   "date": "2026-01-08",
+   "title": "수소의 날 교육 캠페인 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DTOuscuEs_c/",
+   "mentions": [
+    "한국석유관리원"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1486",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "식품의약품안전처",
+   "date": "2026-05-20",
+   "title": "바이오의약품 허가기간 240일 단축 규제개혁 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 100,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DYjhhLlvv5z/",
+   "mentions": [
+    "식품의약품안전처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1487",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 식품의약품안전처",
+   "date": "2026-10-19",
+   "title": "첨단바이오의약품 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 14,
+   "comments": 1,
+   "url": "https://www.facebook.com/mfds/posts/pfbid0E1J9UwpzjdrNdbucfSfQmkQFPnfKsueduShaZRuoM8YLwdGNBf7VNWnMB2vDH1Vfl",
+   "mentions": [
+    "식품의약품안전처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1488",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "오유경 식약처장",
+   "date": "2026-10-23",
+   "title": "규제합리화위원회 전체회의 참석 기록",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 28,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/De1BIt5jyDP/",
+   "mentions": [
+    "오유경",
+    "식품의약품안전처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1489",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 식품의약품안전처",
+   "date": "2026-10-29",
+   "title": "바이오시밀러 평가 가이드라인 전면개정 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 12,
+   "comments": null,
+   "url": "https://www.facebook.com/mfds/posts/pfbid02EKKYqDmxQ6DgPEbkMQc9n2aHJyMPfA77G8vZFi3jTb6ea8Rid5V4XgTLHsDvX1v9l",
+   "mentions": [
+    "식품의약품안전처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1490",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 식품의약품안전처",
+   "date": "2026-10-19",
+   "title": "의료제품 허가·심사 혁신 안내 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 14,
+   "comments": 1,
+   "url": "https://www.facebook.com/mfds/posts/pfbid0hSvaUdLQnoxQDH9PoV6zEB6cLiBDDCzbWXpdhwNh5QraxMKW1xLmdQhRy3spsNoNl",
+   "mentions": [
+    "식품의약품안전처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1491",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "식품의약품안전처",
+   "date": "2025-12-10",
+   "title": "GIFT 허가심사 혁신 안내 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 26,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DSEuOTugUa5/",
+   "mentions": [
+    "식품의약품안전처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1492",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 보건복지부",
+   "date": "2026-10-26",
+   "title": "규제합리화를 통한 바이오 혁신 가속 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 61,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/De8EI5ik6O1/",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1493",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "식품의약품안전평가원",
+   "date": "2026-05-28",
+   "title": "첨단바이오의약품 개발자 규제상담 서비스 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DY4YNlfMV-0/",
+   "mentions": [
+    "식품의약품안전평가원"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1494",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "식품의약품안전처",
+   "date": "2026-02-23",
+   "title": "바이오 안전기준 정책 안내 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 31,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DVFhOvQDadE/",
+   "mentions": [
+    "식품의약품안전처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1495",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "김정관 산업부 장관",
+   "date": "2026-10-14",
+   "title": "춘천 바이오산업 육성 현장 행사 기록",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 220,
+   "comments": 29,
+   "url": "https://www.facebook.com/motirminister/posts/pfbid0eAZzWSGqHb5932KpCwPPNQDMrKk3o7H39qwHBoyB5sSWZtbFgDAvysxfqcM1zQZTl",
+   "mentions": [
+    "김정관",
+    "산업통상부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1496",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "식품의약품안전처",
+   "date": "2026-01-06",
+   "title": "2026 식약처 주요업무 바이오 안전 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 54,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DTJmbociCGB/",
+   "mentions": [
+    "식품의약품안전처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -34405,12 +36536,804 @@
    "platform": "instagram",
    "date": "2025-08-13",
    "url": "https://www.instagram.com/p/DNSToZ_y8e9/"
+  },
+  {
+   "from_": "우원식",
+   "to": "우원식",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-25",
+   "url": "https://www.instagram.com/reel/DNw5OQ00iFH/"
+  },
+  {
+   "from_": "우원식",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-25",
+   "url": "https://www.instagram.com/reel/DNw5OQ00iFH/"
+  },
+  {
+   "from_": "헤이뉴스 Hey.News.JTBC",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-24",
+   "url": "https://www.instagram.com/p/DNt_MkT5g0G/"
+  },
+  {
+   "from_": "체크메이트",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-24",
+   "url": "https://www.instagram.com/reel/DNuQxsL5g35/"
+  },
+  {
+   "from_": "한민수",
+   "to": "한민수",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-24",
+   "url": "https://www.instagram.com/p/DNuAtnM5LJo/"
+  },
+  {
+   "from_": "한민수",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-24",
+   "url": "https://www.instagram.com/p/DNuAtnM5LJo/"
+  },
+  {
+   "from_": "이재정",
+   "to": "이재정",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-24",
+   "url": "https://www.instagram.com/p/DNuSXhL4mLf/"
+  },
+  {
+   "from_": "자유대학",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-24",
+   "url": "https://www.instagram.com/p/DNuCzkMwnBi/"
+  },
+  {
+   "from_": "비주얼매거진",
+   "to": "경제6단체",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-20",
+   "url": "https://www.instagram.com/p/DNj6Acbv_-G/"
+  },
+  {
+   "from_": "정의당",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-24",
+   "url": "https://www.instagram.com/p/DNt_KPAZGJp/"
+  },
+  {
+   "from_": "정의당",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-24",
+   "url": "https://www.instagram.com/p/DNt_KPAZGJp/"
+  },
+  {
+   "from_": "ETC",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-24",
+   "url": "https://www.instagram.com/p/DNu78Aq5seo/"
+  },
+  {
+   "from_": "이수진",
+   "to": "이수진",
+   "rel": "mentions",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-07-30",
+   "url": "https://www.facebook.com/lsj545/posts/pfbid0cqVPkNq9PrekKcv4bq1h7xNpFNPZvoeFgxJwrSZjWoKvWYLqTzyPqGHzkFRaRxE1l"
+  },
+  {
+   "from_": "대한간호협회",
+   "to": "대한간호협회",
+   "rel": "mentions",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-30",
+   "url": "https://www.instagram.com/p/DbaUssInTdi/"
+  },
+  {
+   "from_": "대한간호협회",
+   "to": "이수진",
+   "rel": "mentions",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-30",
+   "url": "https://www.instagram.com/p/DbaUssInTdi/"
+  },
+  {
+   "from_": "Shin Hyoung Park. RN. AUMC.",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-12",
+   "url": "https://www.instagram.com/p/DL-SRLaJY-m/"
+  },
+  {
+   "from_": "국회의원 이수진",
+   "to": "이수진",
+   "rel": "mentions",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-07",
+   "url": "https://www.instagram.com/reel/DLyoy-iPURj/"
+  },
+  {
+   "from_": "국회의원 이수진",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-07",
+   "url": "https://www.instagram.com/reel/DLyoy-iPURj/"
+  },
+  {
+   "from_": "대한민국 보건복지부",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-10-01",
+   "url": "https://www.instagram.com/p/DPQIiiRDKZy/"
+  },
+  {
+   "from_": "대한간호협회",
+   "to": "대한간호협회",
+   "rel": "mentions",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-07-30",
+   "url": "https://www.facebook.com/KoreaNurses/posts/pfbid03A3c33upjMyC8TeHFtG2PGJJursoZ7QiAYh3yaYz14yMvv2qwMVuTqKU1sbe3tqAl"
+  },
+  {
+   "from_": "대한간호협회",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-07-30",
+   "url": "https://www.facebook.com/KoreaNurses/posts/pfbid03A3c33upjMyC8TeHFtG2PGJJursoZ7QiAYh3yaYz14yMvv2qwMVuTqKU1sbe3tqAl"
+  },
+  {
+   "from_": "간호사연구소 | 한동수",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-21",
+   "url": "https://www.instagram.com/p/DcSdZP6kU9I/"
+  },
+  {
+   "from_": "대한간호대학학생협회",
+   "to": "대한간호대학학생협회",
+   "rel": "mentions",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-31",
+   "url": "https://www.instagram.com/p/DMwLzx6TC9s/"
+  },
+  {
+   "from_": "전현희",
+   "to": "전현희",
+   "rel": "mentions",
+   "issue": "간호법·의료인력(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-11-18",
+   "url": "https://www.instagram.com/p/DRLgSsQkwuy/"
+  },
+  {
+   "from_": "정원오",
+   "to": "정원오",
+   "rel": "mentions",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-01-21",
+   "url": "https://www.facebook.com/kindchongwono/posts/pfbid0bsqZC4N8g8b4BkyQEovyXE2m98PSScbgNAVN5WCFnvHuF8RBU7NEi88Ux6rxAzREl"
+  },
+  {
+   "from_": "민주노총",
+   "to": "민주노총",
+   "rel": "mentions",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-26",
+   "url": "https://www.facebook.com/ekctu/posts/pfbid0VkWqQmgLKKM4peV2EdyUJnUi5qT7F4TxYGhqUFteXqHzaTYuXwkD7fi54KiV7mrrl"
+  },
+  {
+   "from_": "정원오",
+   "to": "정원오",
+   "rel": "mentions",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-21",
+   "url": "https://www.instagram.com/p/DTwHWhJkzUE/"
+  },
+  {
+   "from_": "윤종오",
+   "to": "윤종오",
+   "rel": "mentions",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-07-09",
+   "url": "https://www.facebook.com/jongo21/posts/pfbid0uEi9yca9VhPen2GVmpbxt7u2vc1Bd3DwnrpCzSakCKVj7awFahXfP84yFVar4yirl"
+  },
+  {
+   "from_": "민주노총 제주본부",
+   "to": "민주노총 제주본부",
+   "rel": "mentions",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-01",
+   "url": "https://www.instagram.com/p/DWlIADGD2EF/"
+  },
+  {
+   "from_": "박정훈",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-01-21",
+   "url": "https://www.facebook.com/bagjeonghun.961629/posts/pfbid02sp36HjhVT2Yc7EXdMAWpZQWDVYYyxL11kJagfodUempVGk88NkxKpSeAAs4jaYkgl"
+  },
+  {
+   "from_": "한국여성노동자회",
+   "to": "한국여성노동자회",
+   "rel": "mentions",
+   "issue": "플랫폼노동·특수고용(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-04",
+   "url": "https://www.instagram.com/p/DVcxOfaEpxV/"
+  },
+  {
+   "from_": "대한민국 교육부",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-21",
+   "url": "https://www.instagram.com/p/DhMki_UHcSD/"
+  },
+  {
+   "from_": "대한민국 교육부",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-21",
+   "url": "https://www.facebook.com/ourmoekr/posts/pfbid02Zxjr6SZT3udMcWNgDMJwcqmUeajGEivTkhB9wdEzfs4YmDUYL3z37fRRyrQBPBBml"
+  },
+  {
+   "from_": "지금핫플",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-21",
+   "url": "https://www.instagram.com/p/DhMkMzIkig_/"
+  },
+  {
+   "from_": "국회의원 백승아",
+   "to": "백승아",
+   "rel": "mentions",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-18",
+   "url": "https://www.instagram.com/p/DWAyUT8CQD6/"
+  },
+  {
+   "from_": "대한민국 교육부",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-05-01",
+   "url": "https://www.instagram.com/p/DJGElGXJVt4/"
+  },
+  {
+   "from_": "교육 읽어주는 남자",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-21",
+   "url": "https://www.instagram.com/reel/DhNPXEsBVKl/"
+  },
+  {
+   "from_": "Professional Jung",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-21",
+   "url": "https://www.threads.com/@professional_jung/post/DhNBFRsGga4"
+  },
+  {
+   "from_": "비교원",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-23",
+   "url": "https://www.instagram.com/reel/DhR8eXNnH37/"
+  },
+  {
+   "from_": "대한민국 법무부",
+   "to": "법무부",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-17",
+   "url": "https://www.facebook.com/mojkorea/posts/pfbid02XczbswGC82CsJfgJJYGJ7vNYrS5tomeHKFs3b49bx5zwH59wdV7mvnhgqR7wVkJ6l"
+  },
+  {
+   "from_": "대한민국 법무부",
+   "to": "법무부",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-17",
+   "url": "https://www.threads.com/@ministry_of_justice_korea/post/DhC0UIjkduE"
+  },
+  {
+   "from_": "조인철",
+   "to": "조인철",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-07-21",
+   "url": "https://www.facebook.com/incheul.cho.5/posts/pfbid0nBpxkpqwgJ5jtbLdf8HURLiB8MWjzakvnNgqnsCQuXpTauinNGuExHokYPV7Y4Kgl"
+  },
+  {
+   "from_": "김남희",
+   "to": "김남희",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-31",
+   "url": "https://www.instagram.com/p/DWiyO8_k0MC/"
+  },
+  {
+   "from_": "대한민국 법무부",
+   "to": "법무부",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/reel/DhCzZdhxve9/"
+  },
+  {
+   "from_": "김미애",
+   "to": "김미애",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-04",
+   "url": "https://www.facebook.com/lawyerkimmiae/posts/pfbid02VPnZqbVzMYThVFPdFVPuaEegSmV881Yve58vV48CzvPtD7dS7pCnJE7p7vueNF2Yl"
+  },
+  {
+   "from_": "김미애",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-04",
+   "url": "https://www.facebook.com/lawyerkimmiae/posts/pfbid02VPnZqbVzMYThVFPdFVPuaEegSmV881Yve58vV48CzvPtD7dS7pCnJE7p7vueNF2Yl"
+  },
+  {
+   "from_": "한국여성의전화",
+   "to": "한국여성의전화",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-10",
+   "url": "https://www.instagram.com/p/DgwlFuqEtrL/"
+  },
+  {
+   "from_": "인사이트",
+   "to": "경찰",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "threads",
+   "date": "2025-08-01",
+   "url": "https://www.threads.com/@insight.co.kr/post/DMzWrqizcD0"
+  },
+  {
+   "from_": "중앙일보",
+   "to": "경찰",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-12",
+   "url": "https://www.instagram.com/p/DNPdmPlpcVI/"
+  },
+  {
+   "from_": "김용민",
+   "to": "김용민",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-31",
+   "url": "https://www.instagram.com/p/DWiile_ifT9/"
+  },
+  {
+   "from_": "김용민",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-31",
+   "url": "https://www.instagram.com/p/DWiile_ifT9/"
+  },
+  {
+   "from_": "이주희",
+   "to": "이주희",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-11",
+   "url": "https://www.instagram.com/p/DfmPic4meGu/"
+  },
+  {
+   "from_": "이주희",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-11",
+   "url": "https://www.instagram.com/p/DfmPic4meGu/"
+  },
+  {
+   "from_": "기후에너지환경부",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-08",
+   "url": "https://www.instagram.com/p/DTPM5qgkjAp/"
+  },
+  {
+   "from_": "삼성전자 뉴스룸",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-04",
+   "url": "https://www.instagram.com/p/Dc2jTFaEekz/"
+  },
+  {
+   "from_": "한국환경산업기술원",
+   "to": "한국환경산업기술원",
+   "rel": "mentions",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-09",
+   "url": "https://www.facebook.com/keitipr/posts/pfbid02jSUnCQrd5m3Mw6tS4HiqG8cmUoMrBweMAHvtT7mKMGrkk42gXDpNFNuRsS8bwFXil"
+  },
+  {
+   "from_": "한국환경산업기술원",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-09",
+   "url": "https://www.facebook.com/keitipr/posts/pfbid02jSUnCQrd5m3Mw6tS4HiqG8cmUoMrBweMAHvtT7mKMGrkk42gXDpNFNuRsS8bwFXil"
+  },
+  {
+   "from_": "기후에너지환경부",
+   "to": "환경부",
+   "rel": "mentions",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-31",
+   "url": "https://www.instagram.com/p/DMwt7uxzFjk/"
+  },
+  {
+   "from_": "테라사이클코리아",
+   "to": "테라사이클코리아",
+   "rel": "mentions",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-06",
+   "url": "https://www.instagram.com/p/DTKS9m8kW-A/"
+  },
+  {
+   "from_": "한국환경산업기술원",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-08",
+   "url": "https://www.instagram.com/p/DR-7aKdgRHC/"
+  },
+  {
+   "from_": "한국환경산업기술원",
+   "to": "한국환경산업기술원",
+   "rel": "mentions",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-08",
+   "url": "https://www.instagram.com/p/DR-7aKdgRHC/"
+  },
+  {
+   "from_": "기후에너지환경부",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-04",
+   "url": "https://www.facebook.com/mceekorea/posts/pfbid02DkYkRFHMR38iUybRqoR2qDPLdmkzc3uxo95HSW6JhR4XQKefmvsSjmSBzHqPLQ6gl"
+  },
+  {
+   "from_": "기후에너지환경부",
+   "to": "환경부",
+   "rel": "mentions",
+   "issue": "자원순환·폐기물 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-17",
+   "url": "https://www.instagram.com/p/DOsZsiDgWZv/"
+  },
+  {
+   "from_": "이종배",
+   "to": "이종배",
+   "rel": "mentions",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-04",
+   "url": "https://www.facebook.com/victoryleejb/posts/pfbid08oTJCmVMGNE9dpKj4gCQagyR9Q6yN8UNmFRibk82oQGzq5aLVtF5obZMJrzMU1ZWl"
+  },
+  {
+   "from_": "중소벤처기업부",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-08",
+   "url": "https://www.instagram.com/p/DR_ohOdkuCP/"
+  },
+  {
+   "from_": "김소희",
+   "to": "김소희",
+   "rel": "mentions",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhO7BBWI5ci/"
+  },
+  {
+   "from_": "김소희",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhO7BBWI5ci/"
+  },
+  {
+   "from_": "산업통상부",
+   "to": "산업통상부",
+   "rel": "mentions",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-14",
+   "url": "https://www.instagram.com/p/DHKy4p8vOx0/"
+  },
+  {
+   "from_": "안호영",
+   "to": "안호영",
+   "rel": "mentions",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-02-27",
+   "url": "https://www.facebook.com/ahnho065/posts/pfbid0ubgLum7yaaamnSwbFTL9cT7aFLVQJjHoT8eGMLVxxqwC79JKq1H3zoKP36cAH29Dl"
+  },
+  {
+   "from_": "기후에너지환경부",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-29",
+   "url": "https://www.facebook.com/mceekorea/posts/pfbid02sp2Ccwp729FatV6YQkJYY3P3GX9GVuKzMHgP5ruXLKgPZtmkTuW2TRynbUUxYXw4l"
+  },
+  {
+   "from_": "김성환",
+   "to": "김성환",
+   "rel": "mentions",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-12",
+   "url": "https://www.instagram.com/p/DUpnWHSk6cp/"
+  },
+  {
+   "from_": "한국가스안전공사",
+   "to": "한국가스안전공사",
+   "rel": "mentions",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-30",
+   "url": "https://www.instagram.com/p/DgWEZEGk5LB/"
+  },
+  {
+   "from_": "기후에너지환경부",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-07",
+   "url": "https://www.instagram.com/p/DTMh29vElxC/"
+  },
+  {
+   "from_": "한국동서발전 공식페이스북",
+   "to": "한국동서발전",
+   "rel": "mentions",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-08-28",
+   "url": "https://www.facebook.com/ewp.powerian/posts/pfbid0WcYfDtBEY2cdRs4wbRBRc71w7khczfb5gXX3fStGB5U42eWD4dTmPYfsa163tGnhl"
+  },
+  {
+   "from_": "한국석유관리원",
+   "to": "한국석유관리원",
+   "rel": "mentions",
+   "issue": "수소경제·수소법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-08",
+   "url": "https://www.instagram.com/p/DTOuscuEs_c/"
+  },
+  {
+   "from_": "식품의약품안전처",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-05-20",
+   "url": "https://www.instagram.com/reel/DYjhhLlvv5z/"
+  },
+  {
+   "from_": "대한민국 식품의약품안전처",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-19",
+   "url": "https://www.facebook.com/mfds/posts/pfbid0E1J9UwpzjdrNdbucfSfQmkQFPnfKsueduShaZRuoM8YLwdGNBf7VNWnMB2vDH1Vfl"
+  },
+  {
+   "from_": "오유경 식약처장",
+   "to": "오유경",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-23",
+   "url": "https://www.instagram.com/p/De1BIt5jyDP/"
+  },
+  {
+   "from_": "오유경 식약처장",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-23",
+   "url": "https://www.instagram.com/p/De1BIt5jyDP/"
+  },
+  {
+   "from_": "대한민국 식품의약품안전처",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-29",
+   "url": "https://www.facebook.com/mfds/posts/pfbid02EKKYqDmxQ6DgPEbkMQc9n2aHJyMPfA77G8vZFi3jTb6ea8Rid5V4XgTLHsDvX1v9l"
+  },
+  {
+   "from_": "대한민국 식품의약품안전처",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-19",
+   "url": "https://www.facebook.com/mfds/posts/pfbid0hSvaUdLQnoxQDH9PoV6zEB6cLiBDDCzbWXpdhwNh5QraxMKW1xLmdQhRy3spsNoNl"
+  },
+  {
+   "from_": "식품의약품안전처",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-10",
+   "url": "https://www.instagram.com/p/DSEuOTugUa5/"
+  },
+  {
+   "from_": "대한민국 보건복지부",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-26",
+   "url": "https://www.instagram.com/p/De8EI5ik6O1/"
+  },
+  {
+   "from_": "식품의약품안전평가원",
+   "to": "식품의약품안전평가원",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-05-28",
+   "url": "https://www.instagram.com/reel/DY4YNlfMV-0/"
+  },
+  {
+   "from_": "식품의약품안전처",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-23",
+   "url": "https://www.instagram.com/p/DVFhOvQDadE/"
+  },
+  {
+   "from_": "김정관 산업부 장관",
+   "to": "김정관",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-14",
+   "url": "https://www.facebook.com/motirminister/posts/pfbid0eAZzWSGqHb5932KpCwPPNQDMrKk3o7H39qwHBoyB5sSWZtbFgDAvysxfqcM1zQZTl"
+  },
+  {
+   "from_": "김정관 산업부 장관",
+   "to": "산업통상부",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-14",
+   "url": "https://www.facebook.com/motirminister/posts/pfbid0eAZzWSGqHb5932KpCwPPNQDMrKk3o7H39qwHBoyB5sSWZtbFgDAvysxfqcM1zQZTl"
+  },
+  {
+   "from_": "식품의약품안전처",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-06",
+   "url": "https://www.instagram.com/p/DTJmbociCGB/"
   }
  ],
  "totals": {
-  "posts": 1408,
+  "posts": 1496,
   "channels": 12,
   "collecting": 3,
-  "edges": 798
+  "edges": 886
  }
 }
