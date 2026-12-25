@@ -545,7 +545,7 @@
       if (host) host.innerHTML += statHtml([
         { n: fmtInt(ch.orgs) + '곳', l: '채널 전수조사 점검 (' + esc(ch.generatedAt || '') + ')' },
         { n: fmtInt(ch.channelsConfirmed) + '칸', l: '채널 URL 확인' },
-        { n: fmtInt((ch.blanks || []).length) + '칸', l: '빈칸 · 사유 기록' }
+        { n: fmtInt(ch.blanksCount != null ? ch.blanksCount : (ch.blanks || []).length) + '칸', l: '빈칸 · 사유 기록' }
       ]);
       renderOrgs();
     }).catch(function (err) { console.error('[panse] channels load failed', err); });
