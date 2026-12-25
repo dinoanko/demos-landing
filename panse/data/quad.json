@@ -70,6 +70,33 @@
    "company-assembly": 2539,
    "gov-assembly": 94
   },
-  "source": "panse-sixpair-edges-2026-12-25/clean-1454/summary.json"
+  "source": "panse-sixpair-edges-2026-12-25/clean-1454/summary.json",
+  "verified1554": {
+   "note": "2026-12-25 15:54 실체검증: A=마스터 명단 정확일치+대표 출처 URL·날짜(독립 실체검증 아님, 단체 A 중 등록부 미검증 층 2,056쌍 포함). 공동주최·증인 출석은 접촉 간선으로 분리 표기, 라이브 간선 수와 합산 금지. 기업 오염 잔존 0, 법무법인 세종 표기 중복 4쌍 보류.",
+   "org-assembly_A": 4451,
+   "company-assembly_A": 1079,
+   "gov-assembly_A": 745,
+   "rejected_C": 4,
+   "source": "panse-sixpair-edges-2026-12-25/verify-1554/summary.json"
+  }
+ },
+ "heldContactLayer20261225": {
+  "note": "보유 데이터 연결(세미나 동석·공동주최·전관·임원진) 승격가능 고유 쌍. 동석은 접촉이지 입장·동의가 아니며 기존 간선과 같은 무게로 합산 금지. 정부 축은 공공기관 포함 정의.",
+  "company-org": 975,
+  "org-gov": 3661,
+  "company-gov": 1480,
+  "org-assembly": 18280,
+  "company-assembly": 6651,
+  "gov-assembly": 11885,
+  "source": "panse-held-edges-2026-12-25/summary.json"
+ },
+ "govEdgesCandidate1554": {
+  "note": "빈 층 신규 발굴(보유분 중복 129쌍 제거). 본체는 보조사업자-교부기관 층이라 동석 접촉층과 합산 금지. A=마스터 정확일치/실명 명단, B=패턴 분류(실체검증 아님), C=입법예고 의견 제출 계획 단계.",
+  "org-gov": 609,
+  "company-gov": 2303,
+  "grade_A": 289,
+  "grade_B": 2621,
+  "grade_C": 2,
+  "source": "panse-gov-edges-2026-12-25/delta-1554/summary.json"
  }
 }
