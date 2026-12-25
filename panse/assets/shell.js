@@ -112,8 +112,48 @@
         '<p class="dash-note">막대: 찬성·반대·우려·건의. 건의는 방향이 아니라 요청입니다.</p></section>' +
         '<section class="dash-card"><div class="dash-sec-head"><h3>아직 빈칸인 곳</h3><a href="#research">조사 층 →</a></div><ul class="dlist gaps">' + gaps + '</ul>' +
         '<p class="dash-note">빈칸은 없음이 아닙니다. 출처·날짜 없으면 채우지 않습니다.</p></section>' +
+        '</div>' +
+        '<div class="dash-cols">' +
+        '<section class="dash-card"><div class="dash-sec-head"><h3>내 워치리스트</h3><span>이 브라우저에 저장 · 알림은 기관판에서</span></div>' +
+        '<form id="watch-form" class="watch-form"><select id="watch-type" aria-label="종류"><option value="org">단체</option><option value="company">기업</option><option value="lawmaker">의원</option><option value="issue">쟁점</option></select>' +
+        '<input id="watch-q" type="search" placeholder="감시할 이름 추가" autocomplete="off" aria-label="워치리스트 추가"><button type="submit">추가</button></form>' +
+        '<ul class="dlist watch-list" id="watch-list"></ul>' +
+        '<p class="dash-note">검색만 있는 DB는 한 번 보고 끝납니다. 워치리스트에 넣은 대상의 새 입장·의안·성명은 기관판 알림으로 이어집니다.</p></section>' +
+        '<section class="dash-card paywall"><div class="dash-sec-head"><h3>기관판 — 깊이를 팝니다</h3><span>데모 뒤 견적</span></div>' +
+        '<ul class="dlist">' +
+        '<li><b>역사 깊이</b><small>무료 공개 층은 최근 스냅샷, 기관판은 입장·성명·세미나 전 이력과 반전 검수 원장 전체</small></li>' +
+        '<li><b>신선도</b><small>공개 층은 하루 3회 스냅샷, 기관판은 워치리스트 대상 변경 알림</small></li>' +
+        '<li><b>내보내기·API</b><small>교차 필터 결과 CSV·API·MCP. 기능을 숨기지 않고 깊이·횟수로 가릅니다</small></li></ul>' +
+        '<p class="dash-note">개인 트랙은 없습니다. 기관·기업 전용이며 가격은 데모 뒤 견적입니다.</p>' +
+        '<a class="demo-cta" href="#waitlist-email" data-demo>기관 데모 신청 →</a></section>' +
         '</div>';
 
+      var WKEY='panse-watchlist';
+      function watch(){ try{return JSON.parse(localStorage.getItem(WKEY)||'[]');}catch(e){return[];} }
+      function renderWatch(){
+        var items=watch(), ul=dash.querySelector('#watch-list');
+        ul.innerHTML=items.length?items.map(function(w,i){
+          return '<li><a href="#'+esc(w.t)+'/'+enc(w.n)+'">'+esc(w.n)+'</a> <small>'+esc(w.t)+'</small>'+
+          '<button type="button" class="watch-x" data-i="'+i+'" aria-label="삭제">×</button></li>';
+        }).join(''):'<li><small>아직 비어 있습니다. 우리 회사·경쟁 협회·담당 의원을 넣어두세요.</small></li>';
+      }
+      renderWatch();
+      dash.querySelector('#watch-form').addEventListener('submit',function(e){
+        e.preventDefault();
+        var q=dash.querySelector('#watch-q').value.trim(); if(!q)return;
+        var items=watch(); items.unshift({t:dash.querySelector('#watch-type').value,n:q});
+        localStorage.setItem(WKEY,JSON.stringify(items.slice(0,50)));
+        dash.querySelector('#watch-q').value=''; renderWatch();
+      });
+      dash.querySelector('#watch-list').addEventListener('click',function(e){
+        var b=e.target.closest('.watch-x'); if(!b)return;
+        var items=watch(); items.splice(Number(b.getAttribute('data-i')),1);
+        localStorage.setItem(WKEY,JSON.stringify(items)); renderWatch();
+      });
+      var demo=dash.querySelector('[data-demo]');
+      if(demo)demo.addEventListener('click',function(){
+        setTimeout(function(){var el=document.getElementById('waitlist-email');if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.focus();}},50);
+      });
       dash.querySelector('.aud').addEventListener('click', function (e) {
         var btn = e.target.closest('button[data-aud]'); if (!btn) return;
         dash.querySelectorAll('.aud button').forEach(function (b) { b.classList.toggle('on', b === btn); });

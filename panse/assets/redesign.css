@@ -171,3 +171,16 @@ a{ text-underline-offset:2px }
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media print{.viewtabs,.topbar,.aud,.gs-form{display:none!important}main,.hero,.footer{margin-left:0}}
+
+/* 벤치마크 반영: 워치리스트·유료 경계·데모 */
+.watch-form{display:flex;gap:6px;margin-bottom:6px}
+.watch-form select,.watch-form input,.watch-form button{height:38px;border:1px solid var(--line-strong);border-radius:4px;background:#fff;font:inherit;font-size:13px}
+.watch-form input{flex:1;min-width:0;padding:0 10px}
+.watch-form button{padding:0 14px;background:var(--ink);color:#fff;border-color:var(--ink);font-weight:700;cursor:pointer}
+.watch-list li{display:flex;align-items:center;gap:8px}
+.watch-list small{display:inline;margin:0}
+.watch-x{margin-left:auto;border:0;background:none;font-size:17px;color:var(--muted);cursor:pointer;padding:2px 6px}
+.paywall{border-top:3px solid var(--accent)}
+.demo-cta{display:inline-block;margin-top:12px;background:var(--accent);color:#fff;text-decoration:none;
+  font-weight:800;font-size:13.5px;padding:10px 16px;border-radius:4px}
+.demo-cta:hover{background:#A93217}
