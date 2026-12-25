@@ -409,5 +409,30 @@
  "verification2154b": {
   "note": "스웜 검증 워커 별도 감사: host-2054 35행 승격가능 2(ktca 단체-정부 수행기관, 기업마당 공식공고)·보류 30·반려 3, 반려율 8.6%. 병목 루프 감사(승격가능 접촉후보 12)와 기준 차이 병기. 어느 쪽도 본간선 합산 안 함, 여섯 쌍 Δ 전부 0.",
   "source": "goals/goal-11/hidden_files/bottleneck-log/2026-12-25-2154-edge-audit.md"
+ },
+ "hostCensus2254": {
+  "note": "호스트 3곳(rank104 한국폐기물협회 색인우회 회원150/167·기업회원17 미확정, rank121 한국사회적기업중앙협의회 접속불가·색인0, rank122 한국화원협회 162페이지·공지96/96 전수·첨부120 본문 미판독·회원명단 로그인벽). 간선 후보 194행(162+0+32)은 후보층이며 본간선 합산 금지. rank990은 rank122 동일 단체 중복행 병합 제안.",
+  "hosts": 3,
+  "edge_candidate_rows": 194,
+  "by_host": {
+   "host-2254-kwaste": 162,
+   "host-2254-ikose": 0,
+   "host-2254-koreaftd": 32
+  },
+  "notices_collected": {
+   "kwaste": "4건 색인(분모 미확정, 최신번호 6415)",
+   "ikose": "0/미상 접속불가",
+   "koreaftd": "96/96 전수"
+  },
+  "source": "org-census-2026-12-25/host-2254-*/"
+ },
+ "verification2254": {
+  "note": "kosaseed 회원56 감사 2건 충돌 병기: 스웜 감사는 승격가능55·반려1(1.8%)이나 병목 감사가 company-org-edges 기존7쌍에서 정확중복3·표기변형보류4를 찾아 신규 승격후보48로 정정. 보수 기준 48 후보, 라이브 그래프 7,292 전수 대조 파일 부재로 본간선 Δ0, 합산 금지. 공공기관1 재분류.",
+  "audited_rows": 56,
+  "promotion_candidates_conservative": 48,
+  "exact_duplicates": 3,
+  "variant_holds": 4,
+  "rejected_public_org": 1,
+  "source": "goal-11 bottleneck-log 2026-12-25-2254.md + 2026-12-25-2254-kosaseed-audit.md"
  }
 }
