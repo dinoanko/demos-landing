@@ -5,9 +5,9 @@
  "status": {
   "완료": 91,
   "대기": 7791,
-  "채널부분-재순회대기": 154,
+  "채널부분-재순회대기": 157,
   "배정": 54,
-  "채널조사완료-심층대기": 193,
+  "채널조사완료-심층대기": 190,
   "주소확보-순회대기": 1502,
   "심층부분-재순회대기": 24
  },
@@ -148,5 +148,71 @@
   "unique_pairs": 77,
   "complete": 0,
   "note": "chicken·kahpa·ikeee 부분 순회, 게시판 분모 미확인"
+ },
+ "registry1954": {
+  "entities_total": 18504,
+  "by_type": {
+   "committee": 220,
+   "company": 4433,
+   "gov": 2,
+   "lawmaker": 2119,
+   "ministry": 54,
+   "org": 9809,
+   "person": 1867
+  },
+  "by_status": {
+   "대기-아카이빙전": 7194,
+   "아카이빙완료-델타대기": 1,
+   "식별완료-델타대기": 1500,
+   "대기": 7779,
+   "ROBOTS차단-공식API대기": 1329,
+   "채널조사완료-심층대기": 188,
+   "채널부분-재순회대기": 149,
+   "주소확보-순회대기": 195,
+   "완료": 91,
+   "배정": 54,
+   "심층부분-재순회대기": 24
+  },
+  "with_website": 2161,
+  "queue_total": 18413,
+  "note": "ledger rank108-110 채널부분-재순회대기 이동 반영. 완료 91 유지, 전수 완료 아님."
+ },
+ "sixPair1954": {
+  "live_edges": {
+   "company-org": 7292,
+   "org-assembly": 236,
+   "org-gov": 0,
+   "company-gov": 0,
+   "company-assembly": 19,
+   "gov-assembly": 356
+  },
+  "delta_live": 0,
+  "audit_rows": 79,
+  "rejection_rate": "24/79=30.4%",
+  "promotion_contact_candidates": 1,
+  "note": "승격가능 1건은 접촉후보라 본간선 합산 금지"
+ },
+ "social1954": {
+  "posts": 404,
+  "delta": 64,
+  "edges": 201,
+  "channels_collecting": 4,
+  "channels_blocked": 8
+ },
+ "govKol1954": {
+  "rows": 1218,
+  "delta": 39,
+  "current_total": 1041,
+  "vacancy_filled_confirmed": 0
+ },
+ "host1954": {
+  "hosts": 3,
+  "edge_candidate_rows": 258,
+  "by_host": {
+   "www.kkja.org": 23,
+   "www.cleanmeat.or.kr": 138,
+   "www.kasfi.or.kr": 97
+  },
+  "note": "전수 미완, 후보층 본간선 합산 금지"
  }
 }
