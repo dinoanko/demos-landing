@@ -581,5 +581,36 @@
   ],
   "edge_candidate_rows_total": 62,
   "live_edges_delta": 0
+ },
+ "hostCensus0354": {
+  "note": "2026-12-26 03:54 호스트 3곳(rank142 kaed·145 koreadima·146 poultry, 신규 호스트 상한 3 준수, 신규 승인 카드 0건, 기존 ksnre 카드 1건 대기 유지). 간선 후보 20행(기업6·정부5·단체7·사람2·의회0)은 후보층, 본간선 합산 금지. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": [
+   {
+    "rank": 142,
+    "org": "한국장애인기업협회",
+    "host": "www.kaed.or.kr",
+    "verdict": "부분확인",
+    "edge_candidate_rows": 4,
+    "note": "공지 36/15·자유게시판 34/15, 회원명단·임원진·정관 미확인"
+   },
+   {
+    "rank": 145,
+    "org": "한국유통경영학회",
+    "host": "koreadima.or.kr",
+    "verdict": "부분확인",
+    "edge_candidate_rows": 13,
+    "note": "2026 임원명단·정관·후원·MOU 확인, 회원명단 비공개, 게시판 분모 미확정"
+   },
+   {
+    "rank": 146,
+    "org": "대한양계협회",
+    "host": "www.poultry.or.kr",
+    "verdict": "부분확인-게시판차단",
+    "edge_candidate_rows": 3,
+    "note": "robots Disallow /bbs/, 게시판 미순회, 대표공지 7건"
+   }
+  ],
+  "edge_candidate_rows_total": 20,
+  "live_edges_delta": 0
  }
 }
