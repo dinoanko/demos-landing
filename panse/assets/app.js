@@ -215,6 +215,7 @@
       if (sec) sec.classList.toggle('active', name === v);
     });
     if (v === 'profile' && window.PANSE_PROFILE) window.PANSE_PROFILE.render();
+    if (v === 'orgs') loadChannels();
     var need = TAB_DATA[v] || [];
     ensure(need).then(function () {
       if (state.view !== v) return;
@@ -531,6 +532,25 @@
     renderOrgs();
   }
 
+  var channelsRequested = false;
+  function loadChannels() {
+    if (channelsRequested) return;
+    channelsRequested = true;
+    ensure(['orgs']).then(function(){ return fetchJson('channels'); }).then(function (ch) {
+      DATA.channels = ch;
+      var byOrg = {};
+      (ch.channels || []).forEach(function (c) { (byOrg[c.org] = byOrg[c.org] || []).push(c); });
+      DATA.orgs.orgs.forEach(function (o) { o._channels = byOrg[o.name] || []; });
+      var host = $('#orgs-head-stats');
+      if (host) host.innerHTML += statHtml([
+        { n: fmtInt(ch.orgs) + '곳', l: '채널 전수조사 점검 (' + esc(ch.generatedAt || '') + ')' },
+        { n: fmtInt(ch.channelsConfirmed) + '칸', l: '채널 URL 확인' },
+        { n: fmtInt((ch.blanks || []).length) + '칸', l: '빈칸 · 사유 기록' }
+      ]);
+      renderOrgs();
+    }).catch(function (err) { console.error('[panse] channels load failed', err); });
+  }
+
   function orgPass(o, f) {
     if (f.scope === 'top100' && !o.top100) return false;
     if (f.scope === 'deep' && o.top100) return false;
@@ -581,6 +601,8 @@
     if (o.members) metaBits.push('<span class="meta">회원 ' + esc(o.members) + '</span>');
     if (o.region) metaBits.push('<span class="meta">' + esc(o.region) + '</span>');
 
+    var chan = o._channels || [];
+    var chanHtml = chan.length ? '<div class="kl-group"><b>공홈 채널 ' + chan.length + '칸 확인</b>' + chan.map(function (c) { return '<a href="' + esc(safeUrl(c.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(c.channel_type) + (c.total_count ? ' <span class="kl-anchor">' + esc(c.total_count) + '건</span>' : '') + ' <span class="kl-anchor">↗ ' + esc(host(c.url)) + '</span></a>'; }).join('') + '</div>' : '';
     var detail = '';
     if (o.top100) {
       var groups = [];
@@ -625,7 +647,7 @@
       '</div>' +
       (chips.length ? '<div class="chips org-chips">' + chips.join('') + '</div>' : '') +
       '<details class="org-details" data-orgname="' + esc(o.name) + '"><summary>프로필 · 쟁점 · 포트폴리오 · 사람 · 기사 보기</summary>' +
-      '<div class="org-detail-body">' + detail +
+      '<div class="org-detail-body">' + detail + chanHtml +
       '<div class="org-live" data-org-live><span class="org-desc">불러오는 중…</span></div>' +
       '</div></details>' +
       '</div></article>';
