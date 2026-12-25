@@ -1022,3 +1022,63 @@ details.audit-detail[open] summary::before { content:"－ "; }
 
 /* ---------- 2026-12-26 푸터 Pansé 워드마크 ---------- */
 .footer-word { font-family: "Libre Caslon Text", "Libre Caslon Display", Georgia, "Nanum Myeongjo", "Noto Serif KR", "Times New Roman", serif; font-size: 24px; font-weight: 700; letter-spacing: -0.01em; color: #F3F0E8; }
+
+/* ---------- 2026-12-26 의원 세미나 로비 (network.js v3 · 세미나 공동주최 우선) ---------- */
+.sl-hero { border: 1px solid var(--line-strong); border-left: 4px solid var(--accent); background: var(--panel); padding: 10px 12px 8px; margin: 0 0 10px; }
+.sl-hero-t { font-size: 12.5px; font-weight: 800; letter-spacing: -0.01em; color: var(--ink); }
+.sl-hero-t span { font-weight: 500; color: var(--muted); font-size: 11px; margin-left: 4px; }
+.sl-hero-grid { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 6px; }
+.sl-hero-grid div b { font-family: var(--mono); font-size: 19px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; display: block; }
+.sl-hero-grid div span { font-size: 10.5px; color: var(--muted); }
+.sl-hero-grid div span small { font-size: 9.5px; }
+.sl-chips { display: flex; flex-wrap: wrap; gap: 5px; margin: 2px 0 8px; }
+.sl-chip { appearance: none; border: 1px solid var(--line-strong); background: var(--panel); color: var(--ink-2); font: inherit; font-size: 12px; font-weight: 700; padding: 6px 10px; cursor: pointer; display: inline-flex; align-items: baseline; gap: 5px; white-space: nowrap; }
+.sl-chip i { font-style: normal; font-family: var(--mono); font-size: 10.5px; color: var(--faint); font-weight: 700; }
+.sl-chip:hover { border-color: var(--ink); }
+.sl-chip.active { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.sl-chip.active i { color: #FF8A66; }
+.sl-chip[data-slchip="seminar"].active { background: var(--accent); border-color: var(--accent); }
+.sl-toggle { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--muted); margin: -4px 0 10px; cursor: pointer; }
+.sl-toggle input { margin: 0; }
+.sl-sec h4 .sl-cnt { font-family: var(--mono); font-size: 10px; letter-spacing: 0; color: var(--accent); font-weight: 700; margin-left: 4px; }
+.sl-rank { width: 100%; border-collapse: collapse; font-size: 12px; margin-bottom: 4px; }
+.sl-rank th { text-align: left; font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.06em; color: var(--muted); padding: 4px 6px 4px 0; border-bottom: 1px solid var(--line-strong); }
+.sl-rank td { padding: 5px 6px 5px 0; border-bottom: 1px dotted var(--line); vertical-align: top; line-height: 1.45; }
+.sl-rank a { color: var(--ink-2); text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+.sl-rank a:hover { color: var(--accent); }
+.sl-rank .sl-n { font-family: var(--mono); font-weight: 700; text-align: right; white-space: nowrap; }
+.sl-rank .sl-via { font-size: 10.5px; color: var(--faint); }
+.slb { display: inline-block; font-size: 9.5px; font-weight: 700; padding: 0 4px; border: 1px solid var(--line-strong); white-space: nowrap; line-height: 1.55; }
+.slb-law { border-color: #A9C9BD; color: #0E7A5F; background: #EAF5F0; }
+.slb-org { border-color: #E2A591; color: #8E2A16; background: #FBEFE9; }
+.slb-com { border-color: #A9BCD8; color: #1E4E8C; background: #EDF3FB; }
+.slb-gov { border-color: #C9C2A8; color: #5A4B16; background: #F8F4E4; }
+.slb-cmt { border-color: #BFB8AA; color: #5E584B; background: #F2EFE8; }
+.slb-party { border-color: #C9B7D6; color: #5B3A72; background: #F6F0FA; }
+.slb-ass { border-color: #A9BCD8; color: #1E4E8C; background: #EDF3FB; }
+.slb-un { border-style: dashed; border-color: #9A9488; color: #6B655A; background: #F4F1EA; }
+.netw-list ul.sl-sems { margin: 0; }
+.netw-list li.sl-sem { padding: 7px 0; }
+.sl-sem-t { font-size: 12.5px; line-height: 1.5; }
+.sl-sem-m { font-size: 11px; color: var(--muted); line-height: 1.6; margin-top: 2px; }
+.sl-sem-m a { color: var(--ink-2); }
+.sl-foot { font-size: 10.5px; color: var(--faint); line-height: 1.6; margin: 10px 0 0; }
+.sl-empty { border: 1px dashed var(--line-strong); background: var(--panel); padding: 10px 12px; font-size: 12px; color: var(--muted); line-height: 1.6; margin: 4px 0 6px; }
+.sl-empty b { color: var(--ink); }
+.netw-svg-wrap .n-lobby { font-size: 11.5px; font-weight: 700; fill: var(--ink); }
+.netw-svg-wrap .n-sec { font-size: 9px; fill: var(--muted); }
+.netw-legend i.ln { width: 14px; height: 2px; border-radius: 0; }
+
+/* 의원 전수 표 — 세미나 주최 열 강조·정렬 */
+.lm-tools { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-left: 8px; }
+.lm-tools button { appearance: none; border: 1px solid var(--line-strong); background: var(--panel); font: inherit; font-size: 11.5px; font-weight: 700; padding: 3px 8px; cursor: pointer; }
+.lm-tools button.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.lm-tools .lm-search { height: 28px; border: 1px solid var(--line-strong); background: var(--panel); padding: 0 8px; font: inherit; font-size: 12px; width: 130px; }
+#lawmakers-15-22 table.lm-table { border-collapse: collapse; font-size: 13px; }
+#lawmakers-15-22 table.lm-table th { text-align: left; font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.04em; color: var(--muted); padding: 5px 8px 5px 0; border-bottom: 1px solid var(--line-strong); white-space: nowrap; }
+#lawmakers-15-22 table.lm-table td { padding: 6px 8px 6px 0; border-bottom: 1px dotted var(--line); vertical-align: middle; }
+#lawmakers-15-22 table.lm-table td.sem-col, #lawmakers-15-22 table.lm-table th.sem-col { background: #FBF1E9; padding-left: 8px; }
+#lawmakers-15-22 table.lm-table th.sem-col { color: var(--accent); font-weight: 800; }
+#lawmakers-15-22 table.lm-table td.sem-col .netnum { font-size: 14px; color: var(--accent); border-bottom-color: var(--accent); }
+.sem-bar { display: inline-block; height: 5px; background: var(--accent); vertical-align: middle; margin-left: 5px; max-width: 70px; }
+.netw-svg-wrap text { paint-order: stroke; stroke: var(--panel); stroke-width: 2.6px; stroke-linejoin: round; }
