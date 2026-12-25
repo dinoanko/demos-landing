@@ -6,7 +6,7 @@ function fmt(n){return Number(n||0).toLocaleString('en-US');}
 function bars(rows,max){return rows.map(function(r){return '<div class="mg-row"><span>'+esc(r[0])+'</span><i><b style="width:'+Math.max(2,Math.round(r[1]/max*100))+'%"></b></i><em>'+fmt(r[1])+'</em></div>';}).join('');}
 function card(t,body){return '<section class="mg-card"><h3>'+esc(t)+'</h3>'+body+'</section>';}
 var CACHE={};
-function load(name){if(!CACHE[name])CACHE[name]=fetch('data/'+name+'.json',{cache:'no-cache'}).then(function(r){return r.json();});return CACHE[name];}
+function load(name){if(!CACHE[name])CACHE[name]=fetch('data/'+name+'.json'+(window.PANSE_V?'?v='+window.PANSE_V:''),{cache:'no-cache'}).then(function(r){return r.json();});return CACHE[name];}
 window.PANSE_MERGE={
  assembly:function(el){load('internal').then(function(d){var b=d.bills,f=d.fiscal,c=d.clauseBundles;
   el.innerHTML='<div class="mg-grid">'

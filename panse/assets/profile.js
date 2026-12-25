@@ -14,7 +14,7 @@
   function host(u) { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } }
   function day(d) { return d ? String(d).slice(0, 10) : ''; }
   function load(name) {
-    if (!CACHE[name]) CACHE[name] = fetch('data/' + name + '.json', {}).then(function (r) {
+    if (!CACHE[name]) CACHE[name] = fetch('data/' + name + '.json' + (window.PANSE_V ? '?v=' + window.PANSE_V : ''), {}).then(function (r) {
       if (!r.ok) throw new Error(name + ' HTTP ' + r.status); return r.json();
     }).catch(function (e) { CACHE[name] = null; throw e; });
     return CACHE[name];

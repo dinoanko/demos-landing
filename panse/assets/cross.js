@@ -50,7 +50,7 @@ var LABEL_KO = { for: '찬성', conditional_for: '조건부 찬성', concern: '�
 function render(el) {
   if (!el) return;
   el.innerHTML = '<p class="cx-sub">과방위 × 플랫폼·AI 교차 데이터를 불러오는 중…</p>';
-  if (!CACHE) CACHE = fetch('data/cross.json', { cache: 'no-cache' }).then(function (r) {
+  if (!CACHE) CACHE = fetch('data/cross.json' + (window.PANSE_V ? '?v=' + window.PANSE_V : ''), { cache: 'no-cache' }).then(function (r) {
     if (!r.ok) throw new Error('cross ' + r.status); return r.json();
   });
   CACHE.then(function (d) { el.innerHTML = html(d); }).catch(function (e) {

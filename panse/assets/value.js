@@ -36,7 +36,7 @@
     }).join('') + '</div>';
   }
 
-  fetch('data/density.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
+  fetch('data/density.json' + (window.PANSE_V ? '?v=' + window.PANSE_V : ''), { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
     var cs = d.companies.stats;
     /* 기업 포트폴리오 — 타겟 첫 질문: 내 회사가 돈 내는 협회가 우리한테 불리한 입장 냈나 */
     panel('companies', '먼저 볼 것 — 내 회사 충돌 경보',

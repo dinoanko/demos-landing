@@ -67,7 +67,7 @@
     return items.map(function (it) { return '<div class="vstat"><b>' + esc(it.n) + '</b><span>' + esc(it.l) + '</span></div>'; }).join('');
   }
   function fetchJson(name) {
-    return fetch('data/' + name + '.json', { cache: 'no-cache' }).then(function (r) {
+    return fetch('data/' + name + '.json' + (window.PANSE_V ? '?v=' + window.PANSE_V : ''), { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) throw new Error(name + ' HTTP ' + r.status);
       return r.json();
     });

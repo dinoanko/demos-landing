@@ -336,7 +336,7 @@
     if (G.inited) { resize(); draw(); return; }
     G.inited = true;
     G.canvas = $('#graph-canvas'); G.ctx = G.canvas.getContext('2d'); G.wrap = $('#graph-canvas-wrap');
-    fetch('data/graph2.json', { cache: 'no-cache' }).then(function (r) {
+    fetch('data/graph2.json' + (window.PANSE_V ? '?v=' + window.PANSE_V : ''), { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) throw new Error('graph2 HTTP ' + r.status);
       return r.json();
     }).then(function (d) {

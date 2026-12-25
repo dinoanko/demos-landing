@@ -6,7 +6,7 @@
 'use strict';
 var CACHE = {};
 function load(name) {
-  if (!CACHE[name]) CACHE[name] = fetch('data/' + name + '.json', { cache: 'no-cache' })
+  if (!CACHE[name]) CACHE[name] = fetch('data/' + name + '.json' + (window.PANSE_V ? '?v=' + window.PANSE_V : ''), { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error(name + ' ' + r.status); return r.json(); });
   return CACHE[name];
 }
