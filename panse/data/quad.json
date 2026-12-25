@@ -193,5 +193,44 @@
    "단체-단체": 4
   },
   "source": "org-census-2026-12-25/host-1654/summary.json"
+ },
+ "hostCensus1754": {
+  "note": "호스트 3곳(kofeed·kavia·kwaste) 순회, 전수 미완(kwaste 정책 차단, 나머지 게시판 링크 미추출). 간선 후보 77건(kofeed 61·kavia 16)은 후보층이며 본간선과 합산 금지.",
+  "hosts": 3,
+  "edge_candidates": 77,
+  "by_host": {
+   "www.kofeed.org": 61,
+   "www.kavia.org": 16,
+   "kwaste.or.kr": 0
+  },
+  "source": "org-census-2026-12-25/host-1754-*/summary.json"
+ },
+ "govMergeRecheck1754": {
+  "note": "옛 부처명 병합 5쌍을 공동주최·전관·임원진·보조금후보 층에 적용 재계량. 후보층 수치이며 본간선(단체-정부 0·기업-정부 0)과 합산 금지.",
+  "org_gov_union_cohost_former_exec": [
+   214,
+   203
+  ],
+  "org_gov_held_union": [
+   3661,
+   3627
+  ],
+  "company_gov_held_union": [
+   1480,
+   1451
+  ],
+  "gov_assembly_held_union": [
+   10722,
+   10676
+  ],
+  "subsidy_candidate_collapse": 0,
+  "source": "panse-triangle-2026-12-25/delta-1754/summary.json"
+ },
+ "companyTab1754": {
+  "note": "기업탭 빈칸 39곳 로컬 재대조. 확인일만 있는 소속 후보 12쌍/10곳은 인정 여부 미결이라 filled 75 유지, 본간선 합산 금지.",
+  "blank": 39,
+  "candidate_companies": 15,
+  "no_candidate": 24,
+  "source": "panse-triangle-2026-12-25/delta-1754/company-tab-fill.csv"
  }
 }
