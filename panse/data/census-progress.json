@@ -32,5 +32,58 @@
   "statementsEvents": 6710,
   "moneyDecrees": 10453
  },
- "note": "전수 판정 장부화 완료, 게시판 본문·주소 미발견·JAMS robots 차단은 재순회 큐. 100% 실체 완주가 아님."
+ "note": "전수 판정 장부화 완료, 게시판 본문·주소 미발견·JAMS robots 차단은 재순회 큐. 100% 실체 완주가 아님.",
+ "registry1454": {
+  "entities_total": 18504,
+  "by_type": {
+   "committee": 220,
+   "company": 4433,
+   "gov": 2,
+   "lawmaker": 2119,
+   "ministry": 54,
+   "org": 9809,
+   "person": 1867
+  },
+  "by_status": {
+   "대기-아카이빙전": 7194,
+   "아카이빙완료-델타대기": 1,
+   "식별완료-델타대기": 1500,
+   "대기": 7779,
+   "ROBOTS차단-공식API대기": 1329,
+   "채널조사완료-심층대기": 196,
+   "채널부분-재순회대기": 139,
+   "주소확보-순회대기": 197,
+   "완료": 91,
+   "배정": 54,
+   "심층부분-재순회대기": 24
+  },
+  "with_website": 2161,
+  "queue_total": 18413,
+  "queue_registry_mismatch": 0,
+  "note": "큐에만 있던 의원 코딩 1500+정부KOL 2를 entity-extra-seed.csv로 보존해 장부 동기화. 의원 중복 층 합산 금지."
+ },
+ "sixPair1454": {
+  "live_edges": {
+   "company-org": 7292,
+   "org-assembly": 236,
+   "org-gov": 0,
+   "company-gov": 0,
+   "company-assembly": 19,
+   "gov-assembly": 356
+  },
+  "delta_live": 0,
+  "candidate_clean_promotable": {
+   "org-assembly": 4451,
+   "company-assembly": 1083,
+   "gov-assembly": 745
+  },
+  "note": "후보 정제 완료, 실체 검증 전 라이브 승격 안 함"
+ },
+ "social1454": {
+  "posts": 72,
+  "delta": 36,
+  "edges": 34,
+  "channels_collecting": 4,
+  "channels_blocked": 8
+ }
 }
