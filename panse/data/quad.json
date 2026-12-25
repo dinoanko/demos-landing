@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 02:54 KST",
+ "generatedAt": "2026-12-26 03:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -549,6 +549,37 @@
    }
   ],
   "edge_candidate_rows_total": 108,
+  "live_edges_delta": 0
+ },
+ "hostCensus0254": {
+  "note": "2026-12-26 02:54 호스트 3곳(rank138 kocona·139 jahwal·141 kosoa, 신규 호스트 상한 3 준수, 신규 승인 카드 0건, 기존 ksnre 카드 1건 대기 유지). 간선 후보 62행은 후보층, 본간선 합산 금지. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": [
+   {
+    "rank": 138,
+    "org": "한국콘텐츠산업학회",
+    "host": "kocona.or.kr",
+    "verdict": "부분 완료·대상명 불일치",
+    "edge_candidate_rows": 62,
+    "note": "사이트 실체 사단법인 한국콘텐츠학회, 임원 208명, 회원명단 부재, 게시판 분모 미확정"
+   },
+   {
+    "rank": 139,
+    "org": "한국지역자활센터협회",
+    "host": "www.jahwal.or.kr",
+    "verdict": "차단",
+    "edge_candidate_rows": 0,
+    "note": "인간인증으로 robots·홈 도달 불가, 라이브브라우저 재순회 필요"
+   },
+   {
+    "rank": 141,
+    "org": "한국플랫폼입점사업자협회",
+    "host": "www.kosoa.or.kr",
+    "verdict": "차단",
+    "edge_candidate_rows": 0,
+    "note": "인간확인 페이지 반환·https 연결종료, 라이브브라우저 재순회 필요"
+   }
+  ],
+  "edge_candidate_rows_total": 62,
   "live_edges_delta": 0
  }
 }
