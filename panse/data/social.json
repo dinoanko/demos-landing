@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-25",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 03:54 델타 +94건 병합(1231→1325, 망사용료/OTT/프랜차이즈/플라스틱/스테이블코인/상법개정/기후/양곡법 얇은 쟁점 8개), 언급 간선 후보 +78건(언급은 입장 아님). 막힘 8채널 유지.",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 04:54 델타 +83건 병합(1325→1408, 망사용료/게임확률형/방산수출/노인돌봄/농어업직불금/건강보험약가/지역화폐/아파트하자 얇은 쟁점 8개), 언급 간선 후보 +51건(언급은 입장 아님). 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 157,
+   "collected": 159,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 842,
+   "collected": 909,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 318,
+   "collected": 332,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -587,6 +587,75 @@
    ]
   },
   {
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "posts": 30,
+   "platforms": {
+    "instagram": 28,
+    "facebook": 2
+   },
+   "stance": {
+    "neutral": 8,
+    "concern": 17,
+    "support": 4,
+    "explain": 1
+   },
+   "likes_known": 8133,
+   "comments_known": 778,
+   "top": [
+    {
+     "id": "soc-1383",
+     "issue": "아파트 하자·건설안전(신규 후보)",
+     "platform": "instagram",
+     "author": "쪼아쀼",
+     "date": "2025-12-03",
+     "title": "신축 아파트 사전점검 하자 경험 웹툰 캐러셀",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 1800,
+     "comments": 180,
+     "url": "https://www.instagram.com/p/DRyy0p9EWl2/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1403",
+     "issue": "아파트 하자·건설안전(신규 후보)",
+     "platform": "instagram",
+     "author": "김영훈",
+     "date": "2026-11-28",
+     "title": "고용노동부 중소 건설현장 불시 안전점검 영상",
+     "stance": "support",
+     "stance_ko": "찬성",
+     "likes": 1600,
+     "comments": 230,
+     "url": "https://www.instagram.com/reel/DgRtplPzHoZ/",
+     "mentions": [
+      "고용노동부",
+      "김영훈"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1089",
+     "issue": "아파트 하자·건설안전(신규 후보)",
+     "platform": "instagram",
+     "author": "flow",
+     "date": "2025-10-20",
+     "title": "아파트 하자판정 TOP10 건설사 순위 인포그래픽",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 1200,
+     "comments": 120,
+     "url": "https://www.instagram.com/p/DQBgDXeExOo/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
    "issue": "전세사기·주거(신규 후보)",
    "posts": 29,
    "platforms": {
@@ -803,6 +872,75 @@
       "염태영"
      ],
      "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "posts": 29,
+   "platforms": {
+    "instagram": 17,
+    "facebook": 11,
+    "threads": 1
+   },
+   "stance": {
+    "neutral": 9,
+    "concern": 4,
+    "for": 4,
+    "explain": 9,
+    "support": 3
+   },
+   "likes_known": 8546,
+   "comments_known": 262,
+   "top": [
+    {
+     "id": "soc-0802",
+     "issue": "노인돌봄·장기요양(신규 후보)",
+     "platform": "instagram",
+     "author": "전현희",
+     "date": "2025-12-26",
+     "title": "노인 돌봄 현장·정책 게시 캐러셀",
+     "stance": "neutral",
+     "likes": 2500,
+     "comments": 32,
+     "url": "https://www.instagram.com/p/DSuR7cPEbg5/",
+     "mentions": [
+      "전현희"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 23:54 델타"
+    },
+    {
+     "id": "soc-1396",
+     "issue": "노인돌봄·장기요양(신규 후보)",
+     "platform": "instagram",
+     "author": "복지중개사 | 노른자인생",
+     "date": "2025-12-14",
+     "title": "요양보호사 보상 변경 안내 영상",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 2500,
+     "comments": 26,
+     "url": "https://www.instagram.com/reel/DSOP-P9D2JL/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1393",
+     "issue": "노인돌봄·장기요양(신규 후보)",
+     "platform": "facebook",
+     "author": "복지팩트",
+     "date": "2025-11-21",
+     "title": "2026 요양보호사 제도 대개편 안내 영상",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 1300,
+     "comments": 23,
+     "url": "https://www.facebook.com/reel/1513988833152847/",
+     "mentions": [],
+     "checked": "2026-12-26",
      "source": "social.search 공개검색"
     }
    ]
@@ -1093,6 +1231,219 @@
    ]
   },
   {
+   "issue": "방산수출·방위산업(신규 후보)",
+   "posts": 27,
+   "platforms": {
+    "facebook": 11,
+    "instagram": 14,
+    "threads": 2
+   },
+   "stance": {
+    "neutral": 13,
+    "concern": 2,
+    "for": 1,
+    "support": 9,
+    "explain": 2
+   },
+   "likes_known": 23702,
+   "comments_known": 554,
+   "top": [
+    {
+     "id": "soc-1345",
+     "issue": "방산수출·방위산업(신규 후보)",
+     "platform": "instagram",
+     "author": "이재명",
+     "date": "2025-04-17",
+     "title": "국방과학연구소 방문 캐러셀 게시",
+     "stance": "support",
+     "stance_ko": "찬성",
+     "likes": 21000,
+     "comments": 460,
+     "url": "https://www.instagram.com/p/DIiu1wbhvIX/",
+     "mentions": [
+      "이재명",
+      "국방과학연구소"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1347",
+     "issue": "방산수출·방위산업(신규 후보)",
+     "platform": "instagram",
+     "author": "김병주",
+     "date": "2025-09-19",
+     "title": "K-방산 의제 관련 본인 게시 공유 캐러셀",
+     "stance": "support",
+     "stance_ko": "찬성",
+     "likes": 470,
+     "comments": 2,
+     "url": "https://www.instagram.com/p/DOxpqj3klPR/",
+     "mentions": [
+      "김병주"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1341",
+     "issue": "방산수출·방위산업(신규 후보)",
+     "platform": "instagram",
+     "author": "대한민국 국방부",
+     "date": "2025-08-02",
+     "title": "한-폴란드 K2 전차 방산협력 행사 캐러셀",
+     "stance": "support",
+     "stance_ko": "찬성",
+     "likes": 340,
+     "comments": 29,
+     "url": "https://www.instagram.com/p/DM15Bo4vXjE/",
+     "mentions": [
+      "국방부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "농어업·직불금(신규 후보)",
+   "posts": 27,
+   "platforms": {
+    "instagram": 20,
+    "facebook": 7
+   },
+   "stance": {
+    "neutral": 12,
+    "concern": 4,
+    "explain": 10,
+    "support": 1
+   },
+   "likes_known": 1175,
+   "comments_known": 67,
+   "top": [
+    {
+     "id": "soc-0825",
+     "issue": "농어업·직불금(신규 후보)",
+     "platform": "instagram",
+     "author": "대한민국 정부",
+     "date": "2025-12-02",
+     "title": "농촌 활성화 국정과제 홍보 영상",
+     "stance": "neutral",
+     "likes": 270,
+     "comments": 9,
+     "url": "https://www.instagram.com/reel/DRvnVwADcJG/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 23:54 델타"
+    },
+    {
+     "id": "soc-1356",
+     "issue": "농어업·직불금(신규 후보)",
+     "platform": "instagram",
+     "author": "농림축산식품부",
+     "date": "2025-04-07",
+     "title": "공익직불제 교육 웹툰 캐러셀",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 210,
+     "comments": 14,
+     "url": "https://www.instagram.com/p/DII1a41y_EN/",
+     "mentions": [
+      "농림축산식품부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0818",
+     "issue": "농어업·직불금(신규 후보)",
+     "platform": "facebook",
+     "author": "임미애",
+     "date": "2026-10-22",
+     "title": "농림축산식품부 국정감사 게시",
+     "stance": "neutral",
+     "likes": 180,
+     "comments": 12,
+     "url": "https://www.facebook.com/akekdeor/posts/pfbid02JpSPdvEHQun7KLwgLWUMn7YU9UsU65xPVmF7QA82fAbP5LsRJToZBWYVjWqFpESKl",
+     "mentions": [
+      "임미애",
+      "농림축산식품부"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 23:54 델타"
+    }
+   ]
+  },
+  {
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "posts": 27,
+   "platforms": {
+    "instagram": 25,
+    "threads": 1,
+    "facebook": 1
+   },
+   "stance": {
+    "neutral": 14,
+    "concern": 2,
+    "explain": 10,
+    "support": 1
+   },
+   "likes_known": 30573,
+   "comments_known": 24744,
+   "top": [
+    {
+     "id": "soc-1041",
+     "issue": "지역화폐·민생지원금(신규 후보)",
+     "platform": "instagram",
+     "author": "지금24",
+     "date": "2025-06-16",
+     "title": "이재명 민생회복 소비쿠폰 정책 설명",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 12000,
+     "comments": 2400,
+     "url": "https://www.instagram.com/reel/DK9CHSCvw2z/",
+     "mentions": [
+      "이재명"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1042",
+     "issue": "지역화폐·민생지원금(신규 후보)",
+     "platform": "instagram",
+     "author": "이현아 세무사",
+     "date": "2025-07-20",
+     "title": "민생회복지원금 신청·사용 설명",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 5300,
+     "comments": 130,
+     "url": "https://www.instagram.com/reel/DMU-BCvT3zq/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1040",
+     "issue": "지역화폐·민생지원금(신규 후보)",
+     "platform": "instagram",
+     "author": "경이롭다",
+     "date": "2025-07-20",
+     "title": "민생회복지원금 신청 주의사항 설명",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 3800,
+     "comments": 13000,
+     "url": "https://www.instagram.com/reel/DMVFdiVv0iv/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
    "issue": "온라인플랫폼/플랫폼 규제",
    "posts": 26,
    "platforms": {
@@ -1153,6 +1504,77 @@
      "mentions": [],
      "checked": "2026-12-25",
      "source": "social.search 공개검색 16:54 델타"
+    }
+   ]
+  },
+  {
+   "issue": "게임 확률형 규제(신규 후보)",
+   "posts": 26,
+   "platforms": {
+    "instagram": 18,
+    "threads": 6,
+    "facebook": 2
+   },
+   "stance": {
+    "concern": 6,
+    "neutral": 12,
+    "support": 2,
+    "explain": 6
+   },
+   "likes_known": 3425,
+   "comments_known": 240,
+   "top": [
+    {
+     "id": "soc-1333",
+     "issue": "게임 확률형 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "layer 레이어",
+     "date": "2026-01-29",
+     "title": "넥슨 사옥 사진과 확률형 아이템 관련 문구 게시",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 1700,
+     "comments": 130,
+     "url": "https://www.instagram.com/p/DUE5ICtkpbp/",
+     "mentions": [
+      "넥슨"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1328",
+     "issue": "게임 확률형 규제(신규 후보)",
+     "platform": "facebook",
+     "author": "김성회",
+     "date": "2025-12-23",
+     "title": "확률형 아이템 불공정 행위 근절 법안 발의 설명",
+     "stance": "support",
+     "stance_ko": "찬성",
+     "likes": 1000,
+     "comments": 54,
+     "url": "https://www.facebook.com/sunghoiseankim/posts/pfbid02T2gYHfndrNFSKUm5nNgRvymTRGE9879ngL5dXzPEt419Asv71hrGzcz4fBgZPJQSl",
+     "mentions": [
+      "김성회",
+      "문화체육관광부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0451",
+     "issue": "게임 확률형 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "스브스뉴스",
+     "date": "2026-12-01",
+     "title": "확률이 0%일 수 있는 가챠 실태 소비자 사례",
+     "stance": "concern",
+     "likes": 310,
+     "comments": 16,
+     "url": "https://www.instagram.com/reel/DgaCRvNmX1g/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
     }
    ]
   },
@@ -1281,6 +1703,76 @@
      "mentions": [
       "전국장애인차별철폐연대"
      ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "posts": 25,
+   "platforms": {
+    "instagram": 16,
+    "facebook": 7,
+    "threads": 2
+   },
+   "stance": {
+    "concern": 9,
+    "neutral": 8,
+    "against": 3,
+    "explain": 2,
+    "oppose": 3
+   },
+   "likes_known": 3566,
+   "comments_known": 498,
+   "top": [
+    {
+     "id": "soc-1367",
+     "issue": "건강보험·약가 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "동공이 약사",
+     "date": "2025-04-12",
+     "title": "건강보험 약가 책정 애니메이션 해설 영상",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 1700,
+     "comments": 21,
+     "url": "https://www.instagram.com/reel/DIUtLJczqbi/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1016",
+     "issue": "건강보험·약가 규제(신규 후보)",
+     "platform": "facebook",
+     "author": "한국경제신문",
+     "date": "2026-08-02",
+     "title": "국민건강보험 관련 발언 보도 그래픽",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 1100,
+     "comments": 420,
+     "url": "https://www.facebook.com/hankyungmedia/posts/pfbid02QFXofAm5cvP6h1ayK5ufqWch64dy2iyL5xTjdfpvA9YKfKqe2raHCgSkZdKEsNUcl",
+     "mentions": [
+      "국민건강보험공단"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1401",
+     "issue": "건강보험·약가 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "하루라도편히자고싶다",
+     "date": "2026-12-04",
+     "title": "안연고 품절 재입고 정부 호소 영상",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 390,
+     "comments": 48,
+     "url": "https://www.instagram.com/reel/DghmcBjT072/",
+     "mentions": [],
      "checked": "2026-12-26",
      "source": "social.search 공개검색"
     }
@@ -3445,487 +3937,21 @@
    ]
   },
   {
-   "issue": "게임 확률형 규제(신규 후보)",
-   "posts": 16,
+   "issue": "망사용료·네트워크(신규 후보)",
+   "posts": 15,
    "platforms": {
-    "instagram": 9,
-    "threads": 6,
-    "facebook": 1
-   },
-   "stance": {
-    "concern": 4,
-    "neutral": 12
-   },
-   "likes_known": 344,
-   "comments_known": 23,
-   "top": [
-    {
-     "id": "soc-0451",
-     "issue": "게임 확률형 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "스브스뉴스",
-     "date": "2026-12-01",
-     "title": "확률이 0%일 수 있는 가챠 실태 소비자 사례",
-     "stance": "concern",
-     "likes": 310,
-     "comments": 16,
-     "url": "https://www.instagram.com/reel/DgaCRvNmX1g/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0439",
-     "issue": "게임 확률형 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "스브스뉴스",
-     "date": "2026-12-02",
-     "title": "최애 아이템 확률 공개 요구 가챠 뉴스",
-     "stance": "concern",
-     "likes": 24,
-     "comments": 1,
-     "url": "https://www.instagram.com/reel/DgbfGiHHLcZ/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0442",
-     "issue": "게임 확률형 규제(신규 후보)",
-     "platform": "facebook",
-     "author": "김정태",
-     "date": "2026-11-17",
-     "title": "EU 확률형 아이템 규제 강화·K게임 수익모델 경보 공유",
-     "stance": "concern",
-     "likes": 7,
-     "comments": 1,
-     "url": "https://www.facebook.com/JungTae.Gim/posts/pfbid028EukQ6EkY5GxKF1en3zrSan4M7kWvXfdoHa3jdqM9G9frZBD4j1CxTQjBrRkaGnhl",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "방산수출·방위산업(신규 후보)",
-   "posts": 16,
-   "platforms": {
-    "facebook": 9,
-    "instagram": 5,
-    "threads": 2
-   },
-   "stance": {
-    "neutral": 13,
-    "concern": 2,
-    "for": 1
-   },
-   "likes_known": 608,
-   "comments_known": 28,
-   "top": [
-    {
-     "id": "soc-0538",
-     "issue": "방산수출·방위산업(신규 후보)",
-     "platform": "instagram",
-     "author": "방위사업청(방사청)",
-     "date": "2026-12-01",
-     "title": "K-방산 GPS 궤도수정 신관 기술 홍보 캐러셀",
-     "stance": "neutral",
-     "likes": 150,
-     "comments": 5,
-     "url": "https://www.instagram.com/p/DgY52HeH7JM/",
-     "mentions": [
-      "방위사업청"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0537",
-     "issue": "방산수출·방위산업(신규 후보)",
-     "platform": "facebook",
-     "author": "황명선",
-     "date": "2026-12-18",
-     "title": "국방혁신기업 성과발표·5기 선정식 참석 기록",
-     "stance": "for",
-     "likes": 140,
-     "comments": 13,
-     "url": "https://www.facebook.com/hms1best/posts/pfbid0qLsoPYyEp49Mrbh9mXLR7BRSoTDHQZD4PGWvxQUZ5iwr17k9z6NkDdjCkiFfRaZel",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0527",
-     "issue": "방산수출·방위산업(신규 후보)",
-     "platform": "facebook",
-     "author": "유용원",
-     "date": "2026-12-06",
-     "title": "한화-재외공관장 글로벌 방산전략 대화 기록",
-     "stance": "neutral",
-     "likes": 120,
-     "comments": 1,
-     "url": "https://www.facebook.com/bemilM/posts/pfbid02Nevb5xDuEi5KVKyzpRAPWHYW2FtFaukGCKbCS4HeSFs3awsRzMo3FMt5fLp66mR5l",
-     "mentions": [
-      "한화",
-      "외교부"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "노인돌봄·장기요양(신규 후보)",
-   "posts": 16,
-   "platforms": {
-    "instagram": 9,
-    "facebook": 6,
-    "threads": 1
-   },
-   "stance": {
-    "neutral": 9,
-    "concern": 3,
-    "for": 4
-   },
-   "likes_known": 3879,
-   "comments_known": 155,
-   "top": [
-    {
-     "id": "soc-0802",
-     "issue": "노인돌봄·장기요양(신규 후보)",
-     "platform": "instagram",
-     "author": "전현희",
-     "date": "2025-12-26",
-     "title": "노인 돌봄 현장·정책 게시 캐러셀",
-     "stance": "neutral",
-     "likes": 2500,
-     "comments": 32,
-     "url": "https://www.instagram.com/p/DSuR7cPEbg5/",
-     "mentions": [
-      "전현희"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    },
-    {
-     "id": "soc-0801",
-     "issue": "노인돌봄·장기요양(신규 후보)",
-     "platform": "facebook",
-     "author": "Sungho Jung",
-     "date": "2026-12-15",
-     "title": "노인 돌봄 국가책임 강화 국회 정책토론회",
-     "stance": "for",
-     "likes": 400,
-     "comments": 95,
-     "url": "https://www.facebook.com/JungSungho1/posts/pfbid024rgTFypYSLF8JUsAnJ1TGjE54kiz4nJCPM9R8PKiFkfuUFeX9VGrWZBP7QsetWdDl",
-     "mentions": [
-      "국회"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    },
-    {
-     "id": "soc-0803",
-     "issue": "노인돌봄·장기요양(신규 후보)",
-     "platform": "instagram",
-     "author": "한지아",
-     "date": "2026-01-08",
-     "title": "돌봄 정책 논의 회의 사진 캐러셀",
-     "stance": "neutral",
-     "likes": 310,
-     "comments": 9,
-     "url": "https://www.instagram.com/p/DTPtU6lERi8/",
-     "mentions": [
-      "한지아"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    }
-   ]
-  },
-  {
-   "issue": "농어업·직불금(신규 후보)",
-   "posts": 16,
-   "platforms": {
-    "instagram": 10,
-    "facebook": 6
-   },
-   "stance": {
-    "neutral": 12,
-    "concern": 4
-   },
-   "likes_known": 734,
-   "comments_known": 43,
-   "top": [
-    {
-     "id": "soc-0825",
-     "issue": "농어업·직불금(신규 후보)",
-     "platform": "instagram",
-     "author": "대한민국 정부",
-     "date": "2025-12-02",
-     "title": "농촌 활성화 국정과제 홍보 영상",
-     "stance": "neutral",
-     "likes": 270,
-     "comments": 9,
-     "url": "https://www.instagram.com/reel/DRvnVwADcJG/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    },
-    {
-     "id": "soc-0818",
-     "issue": "농어업·직불금(신규 후보)",
-     "platform": "facebook",
-     "author": "임미애",
-     "date": "2026-10-22",
-     "title": "농림축산식품부 국정감사 게시",
-     "stance": "neutral",
-     "likes": 180,
-     "comments": 12,
-     "url": "https://www.facebook.com/akekdeor/posts/pfbid02JpSPdvEHQun7KLwgLWUMn7YU9UsU65xPVmF7QA82fAbP5LsRJToZBWYVjWqFpESKl",
-     "mentions": [
-      "임미애",
-      "농림축산식품부"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    },
-    {
-     "id": "soc-0822",
-     "issue": "농어업·직불금(신규 후보)",
-     "platform": "facebook",
-     "author": "대한민국 농림축산식품부",
-     "date": "2026-10-06",
-     "title": "농지 전수조사 팩트체크 그래픽",
-     "stance": "neutral",
-     "likes": 83,
-     "comments": 15,
-     "url": "https://www.facebook.com/mafrakorea/posts/pfbid021LdpQVi7SkbY3T9TUFAwSQaqeqGJ9hZEJU8Fz2NsYeMuzBgzTQzGgn4CFauWmgTYl",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    }
-   ]
-  },
-  {
-   "issue": "건강보험·약가 규제(신규 후보)",
-   "posts": 16,
-   "platforms": {
-    "instagram": 11,
-    "facebook": 4,
-    "threads": 1
+    "instagram": 8,
+    "threads": 2,
+    "facebook": 5
    },
    "stance": {
     "concern": 5,
-    "neutral": 8,
-    "against": 3
-   },
-   "likes_known": 1260,
-   "comments_known": 422,
-   "top": [
-    {
-     "id": "soc-1016",
-     "issue": "건강보험·약가 규제(신규 후보)",
-     "platform": "facebook",
-     "author": "한국경제신문",
-     "date": "2026-08-02",
-     "title": "국민건강보험 관련 발언 보도 그래픽",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 1100,
-     "comments": 420,
-     "url": "https://www.facebook.com/hankyungmedia/posts/pfbid02QFXofAm5cvP6h1ayK5ufqWch64dy2iyL5xTjdfpvA9YKfKqe2raHCgSkZdKEsNUcl",
-     "mentions": [
-      "국민건강보험공단"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1005",
-     "issue": "건강보험·약가 규제(신규 후보)",
-     "platform": "facebook",
-     "author": "Sun Min Kim",
-     "date": "2026-03-26",
-     "title": "14년 만의 약가 개편, 제네릭 기준 53.5%에서 최소 45%로",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 64,
-     "comments": null,
-     "url": "https://www.facebook.com/kimsunmin.sarah/posts/pfbid02hKxNGWyU8GALZMuVKs8bBX6qx4dRVr8Ln9GT56keECiH5dWqEH3TAv3YStD6NLQpl",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1007",
-     "issue": "건강보험·약가 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "KNAPS 한국약학대학생연합",
-     "date": "2025-02-02",
-     "title": "해외 약가 비교 재평가 정책 교육 캐러셀",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 41,
-     "comments": null,
-     "url": "https://www.instagram.com/p/DFj0GmuSkW4/",
-     "mentions": [
-      "한국약학대학생연합"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "지역화폐·민생지원금(신규 후보)",
-   "posts": 16,
-   "platforms": {
-    "instagram": 15,
-    "threads": 1
-   },
-   "stance": {
-    "neutral": 14,
-    "concern": 2
-   },
-   "likes_known": 25820,
-   "comments_known": 17524,
-   "top": [
-    {
-     "id": "soc-1041",
-     "issue": "지역화폐·민생지원금(신규 후보)",
-     "platform": "instagram",
-     "author": "지금24",
-     "date": "2025-06-16",
-     "title": "이재명 민생회복 소비쿠폰 정책 설명",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 12000,
-     "comments": 2400,
-     "url": "https://www.instagram.com/reel/DK9CHSCvw2z/",
-     "mentions": [
-      "이재명"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1042",
-     "issue": "지역화폐·민생지원금(신규 후보)",
-     "platform": "instagram",
-     "author": "이현아 세무사",
-     "date": "2025-07-20",
-     "title": "민생회복지원금 신청·사용 설명",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 5300,
-     "comments": 130,
-     "url": "https://www.instagram.com/reel/DMU-BCvT3zq/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1040",
-     "issue": "지역화폐·민생지원금(신규 후보)",
-     "platform": "instagram",
-     "author": "경이롭다",
-     "date": "2025-07-20",
-     "title": "민생회복지원금 신청 주의사항 설명",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 3800,
-     "comments": 13000,
-     "url": "https://www.instagram.com/reel/DMVFdiVv0iv/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "아파트 하자·건설안전(신규 후보)",
-   "posts": 16,
-   "platforms": {
-    "instagram": 14,
-    "facebook": 2
-   },
-   "stance": {
-    "neutral": 8,
-    "concern": 8
-   },
-   "likes_known": 2694,
-   "comments_known": 207,
-   "top": [
-    {
-     "id": "soc-1089",
-     "issue": "아파트 하자·건설안전(신규 후보)",
-     "platform": "instagram",
-     "author": "flow",
-     "date": "2025-10-20",
-     "title": "아파트 하자판정 TOP10 건설사 순위 인포그래픽",
-     "stance": "concern",
-     "stance_ko": "우려",
-     "likes": 1200,
-     "comments": 120,
-     "url": "https://www.instagram.com/p/DQBgDXeExOo/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1093",
-     "issue": "아파트 하자·건설안전(신규 후보)",
-     "platform": "instagram",
-     "author": "규동산",
-     "date": "2026-11-30",
-     "title": "DL이앤씨 영업정지 그래픽 보도",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 560,
-     "comments": 26,
-     "url": "https://www.instagram.com/p/DgWxg0WEhSP/",
-     "mentions": [
-      "DL이앤씨"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1090",
-     "issue": "아파트 하자·건설안전(신규 후보)",
-     "platform": "facebook",
-     "author": "염태영",
-     "date": "2026-10-09",
-     "title": "수원 아이파크시티 외장 패널 탈락 현장점검",
-     "stance": "concern",
-     "stance_ko": "우려",
-     "likes": 300,
-     "comments": 28,
-     "url": "https://www.facebook.com/suwon.mayor/posts/pfbid0yCu7PAgA5fB8PtBPaAmSQAECfhu8RsMBCvDaQP7FqW46XrV9JzypmwvQ8BrBRRgul",
-     "mentions": [
-      "염태영"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "망사용료·네트워크(신규 후보)",
-   "posts": 11,
-   "platforms": {
-    "instagram": 6,
-    "threads": 1,
-    "facebook": 4
-   },
-   "stance": {
-    "concern": 4,
     "neutral": 6,
-    "for": 1
+    "for": 1,
+    "explain": 3
    },
-   "likes_known": 2542,
-   "comments_known": 185,
+   "likes_known": 2567,
+   "comments_known": 190,
    "top": [
     {
      "id": "soc-0906",
@@ -25774,6 +25800,1427 @@
    "mentions": [],
    "checked": "2026-12-26",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1326",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "author": "김진경",
+   "date": "2026-04-29",
+   "title": "미국 무역대표부 망사용료 관련 발언 요약 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 23,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DXtdHmJDZal/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1327",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "author": "Jong Hyuk Choi",
+   "date": "2026-11-01",
+   "title": "이재명 망사용료 관련 과거 게시 캡처 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.facebook.com/groups/940850266264270/permalink/2995134970835779/",
+   "mentions": [
+    "이재명"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1328",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "김성회",
+   "date": "2025-12-23",
+   "title": "확률형 아이템 불공정 행위 근절 법안 발의 설명",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 1000,
+   "comments": 54,
+   "url": "https://www.facebook.com/sunghoiseankim/posts/pfbid02T2gYHfndrNFSKUm5nNgRvymTRGE9879ngL5dXzPEt419Asv71hrGzcz4fBgZPJQSl",
+   "mentions": [
+    "김성회",
+    "문화체육관광부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1329",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "김성회",
+   "date": "2025-12-23",
+   "title": "확률형 아이템 허위광고 매출 3% 과징금 추진 기사 공유",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 140,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/DSmn9Orkw8g/",
+   "mentions": [
+    "김성회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1330",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "법제처",
+   "date": "2025-12-10",
+   "title": "게임산업진흥법 확률형 아이템 개정 캐러셀 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 46,
+   "comments": 14,
+   "url": "https://www.instagram.com/p/DSEGYOPgWA6/",
+   "mentions": [
+    "법제처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1331",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "김승환 변호사 (곰변)",
+   "date": "2025-09-22",
+   "title": "확률형 아이템 기고문 공유 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 62,
+   "comments": 7,
+   "url": "https://www.instagram.com/p/DO5K4x_kUcS/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1332",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "키움증권 공식 인스타그램",
+   "date": "2025-04-23",
+   "title": "그랜드체이스 클래식 확률형 규제 조치 뉴스 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 29,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DIxYmSwy1P_/",
+   "mentions": [
+    "키움증권"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1333",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "layer 레이어",
+   "date": "2026-01-29",
+   "title": "넥슨 사옥 사진과 확률형 아이템 관련 문구 게시",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1700,
+   "comments": 130,
+   "url": "https://www.instagram.com/p/DUE5ICtkpbp/",
+   "mentions": [
+    "넥슨"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1334",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2025-09-09",
+   "title": "공정위 게임사 3곳 기만행위 제재 보도 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 22,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DOXnVoQkmwu/",
+   "mentions": [
+    "공정거래위원회",
+    "컴투스홀딩스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1335",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "조덕재",
+   "date": "2025-10-15",
+   "title": "게임산업법 개정과 확률형 아이템 규제 칼럼 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 75,
+   "comments": 5,
+   "url": "https://www.instagram.com/p/DP0eq7KEaT0/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1336",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "연합법률학회 리드 LEAD",
+   "date": "2026-10-28",
+   "title": "확률은 공개했지만 신뢰는 잃었다 게임 정책 뉴스",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfBzjaxkvux/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1337",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "게임어제",
+   "date": "2025-04-27",
+   "title": "식품 경품 확률형 아이템 게임산업법 개정 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DI8beUgyij5/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1338",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "author": "방위사업청(방사청)",
+   "date": "2026-09-11",
+   "title": "방위사업청 방산 홍보 그래픽 게시",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 220,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DdIGcZTmS_8/",
+   "mentions": [
+    "방위사업청"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1339",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "author": "경제&라이프스타일 매거진 | 에크케",
+   "date": "2026-03-30",
+   "title": "K-방산 수출 근황 연도별 수출액 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 190,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DWf1kTSEX2q/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1340",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "facebook",
+   "author": "김장호",
+   "date": "2026-10-27",
+   "title": "2026 구미 방위산업 파트너십 행사 사진 시리즈",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 150,
+   "comments": 16,
+   "url": "https://www.facebook.com/jangho.kim.944/posts/pfbid0fPLv6HwJTuj4ePWRmudacrSQCwK73Fq665Lg9NFGob5FaCsBMqVKydj3esRwQZLzl",
+   "mentions": [
+    "김장호"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1341",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 국방부",
+   "date": "2025-08-02",
+   "title": "한-폴란드 K2 전차 방산협력 행사 캐러셀",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 340,
+   "comments": 29,
+   "url": "https://www.instagram.com/p/DM15Bo4vXjE/",
+   "mentions": [
+    "국방부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1342",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "author": "윤 | 대외활동",
+   "date": "2026-11-12",
+   "title": "K-방산 SWOT 분석 인포그래픽 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 24,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/Dfoqo7JEl-3/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1343",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "author": "LIG Defense&Aerospace",
+   "date": "2026-02-11",
+   "title": "KAI와 LIG 업무협약 체결식 게시",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 120,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DUnLEkGk1Hp/",
+   "mentions": [
+    "한국항공우주산업",
+    "LIG넥스원"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1344",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "author": "KTV 국민방송",
+   "date": "2026-02-21",
+   "title": "천무 유럽 확산 K-무기 뉴스 영상",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 330,
+   "comments": 11,
+   "url": "https://www.instagram.com/reel/DVAsQqOAT9M/",
+   "mentions": [
+    "KTV국민방송"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1345",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "author": "이재명",
+   "date": "2025-04-17",
+   "title": "국방과학연구소 방문 캐러셀 게시",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 21000,
+   "comments": 460,
+   "url": "https://www.instagram.com/p/DIiu1wbhvIX/",
+   "mentions": [
+    "이재명",
+    "국방과학연구소"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1346",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2025-12-30",
+   "title": "한화에어로스페이스 천무 폴란드 세 번째 수출계약 보도",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 120,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DS4wZv2ki_7/",
+   "mentions": [
+    "한화에어로스페이스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1347",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "author": "김병주",
+   "date": "2025-09-19",
+   "title": "K-방산 의제 관련 본인 게시 공유 캐러셀",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 470,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DOxpqj3klPR/",
+   "mentions": [
+    "김병주"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1348",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "facebook",
+   "author": "유용원",
+   "date": "2026-09-28",
+   "title": "국회 K-방산 발전 정책세미나 포스터 게시",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 130,
+   "comments": 2,
+   "url": "https://www.facebook.com/bemilM/posts/pfbid02yNkPZBKr2ELWAHfBmFu85aWMZn1hLBn2a9QHAiFfvtbGg67ZqMSkmNXRUdXzwv5Fl",
+   "mentions": [
+    "유용원"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1349",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "facebook",
+   "author": "국민건강보험",
+   "date": "2026-10-19",
+   "title": "장기요양병원 동행 시범사업 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 37,
+   "comments": null,
+   "url": "https://www.facebook.com/nhis.korea/posts/pfbid02ifujq91koUK1wps2hX2p55J4fFCJvRFxMjCY99U7hVg7qRXZ6BoGnd7mu5QL8Vuol",
+   "mentions": [
+    "국민건강보험공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1350",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "instagram",
+   "author": "국민건강보험",
+   "date": "2026-09-23",
+   "title": "노인장기요양보험 공익광고 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 72,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/Ddnk0vnTfrJ/",
+   "mentions": [
+    "국민건강보험공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1351",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "instagram",
+   "author": "제주돌봄삼촌",
+   "date": "2026-12-24",
+   "title": "2027 장기요양 제도 변경 안내 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhVEc5MvsDH/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1352",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "instagram",
+   "author": "국민건강보험",
+   "date": "2026-01-09",
+   "title": "2026년 달라지는 장기요양 제도 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 160,
+   "comments": 5,
+   "url": "https://www.instagram.com/p/DTRbs0vDJzo/",
+   "mentions": [
+    "국민건강보험공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1353",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "instagram",
+   "author": "오늘알아야할것",
+   "date": "2026-11-01",
+   "title": "2027 국민장기요양보험 변경 계획 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DfLoV-pMQAH/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1354",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "instagram",
+   "author": "국민건강보험",
+   "date": "2025-05-12",
+   "title": "장기요양기관 부당청구 예방 캠페인 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 170,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DJiTXFpyK07/",
+   "mentions": [
+    "국민건강보험공단"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1355",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "facebook",
+   "author": "류혜영",
+   "date": "2026-04-08",
+   "title": "지역사회 통합돌봄 시행 뉴스 그래픽 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8,
+   "comments": null,
+   "url": "https://www.facebook.com/lyuhyeyeong.328437/posts/pfbid021eThcG3spu521aeatT1comPJHJh69H4NxcTZf5v3kHWmiADw7eRfugi4A7dWpxZVl",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1356",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "author": "농림축산식품부",
+   "date": "2025-04-07",
+   "title": "공익직불제 교육 웹툰 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 210,
+   "comments": 14,
+   "url": "https://www.instagram.com/p/DII1a41y_EN/",
+   "mentions": [
+    "농림축산식품부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1357",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "author": "배영광 영광군 알리미",
+   "date": "2026-03-03",
+   "title": "2026 농업 직불금 신청 시작 안내 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DVagTgoiZiG/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1358",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "author": "서산시",
+   "date": "2026-12-11",
+   "title": "농업인 직불금 안내 캐러셀 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 49,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgzJG_5ipSm/",
+   "mentions": [
+    "서산시"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1359",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 농림축산식품부",
+   "date": "2026-10-14",
+   "title": "공익직불제 홍보 영상 모두의 일상을 풍요롭게",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 21,
+   "comments": 5,
+   "url": "https://www.facebook.com/reel/2231761537718642/",
+   "mentions": [
+    "농림축산식품부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1360",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "author": "송다경",
+   "date": "2025-02-25",
+   "title": "공익직불제 설명 교육 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 140,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DGfm241zNMe/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1361",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "author": "장흥군",
+   "date": "2026-03-11",
+   "title": "2026 기본형 공익직불금 신청 안내 포스터",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DVujFxJkpol/",
+   "mentions": [
+    "장흥군"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1362",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "author": "e 매거진",
+   "date": "2026-11-16",
+   "title": "농업인 직불금 2조3788억 지급 농외소득 기준 완화 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfxI53hE2AP/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1363",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "author": "익음",
+   "date": "2026-12-06",
+   "title": "2026 기본형 공익직불제 설명 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dgm7Y7fEach/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1364",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "author": "혼삶로그",
+   "date": "2026-09-15",
+   "title": "2026 공익직불금 교육부터 지급일까지 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DdSzoMRoMiv/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1365",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "author": "pola_roidpub",
+   "date": "2026-11-15",
+   "title": "2026 기본형 공익직불 농외소득 기준 상향 브리핑",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfwsDVdEi7B/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1366",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "author": "박우리",
+   "date": "2026-11-12",
+   "title": "농업 지원금 지급 시작 정책브리핑 정보 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dfosq7mktAm/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1367",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "동공이 약사",
+   "date": "2025-04-12",
+   "title": "건강보험 약가 책정 애니메이션 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1700,
+   "comments": 21,
+   "url": "https://www.instagram.com/reel/DIUtLJczqbi/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1368",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "이정환",
+   "date": "2026-01-02",
+   "title": "제네릭 약가인하 시 3.6조원 손실 뉴스 그래픽 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 19,
+   "comments": 1,
+   "url": "https://www.facebook.com/ijeonghwan.792521/posts/pfbid0k3sdqZae93Ua4qES8JX98s2EBdP2UFsreKZ5XPAdiFedW2uLUyWFsWZGLNXESP2Gl",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1369",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "식약신문",
+   "date": "2025-12-24",
+   "title": "무너지는 제약산업 흔들리는 국민건강 토론회 게시",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 7,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DSoGWtRkszv/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1370",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "행동하는간호사회",
+   "date": "2026-03-18",
+   "title": "약가제도는 환자·시민 위해 운영돼야 한다는 성명",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DWBDGAckQ0x/",
+   "mentions": [
+    "행동하는간호사회",
+    "보건복지부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1371",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "한지아",
+   "date": "2026-01-26",
+   "title": "국회 약가제도 개편 정책토론회 사진 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 170,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DT9-VDgkdYy/",
+   "mentions": [
+    "한지아"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1372",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "author": "안산시",
+   "date": "2025-09-18",
+   "title": "민생회복 소비쿠폰 2차 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 120,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DOuZnvaDy8/",
+   "mentions": [
+    "안산시",
+    "행정안전부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1373",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "author": "월급쟁이부자들",
+   "date": "2025-06-27",
+   "title": "민생지원금 소개 정보 만화 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1300,
+   "comments": 96,
+   "url": "https://www.instagram.com/p/DLYvI6nTWdy/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1374",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "author": "피드코리아",
+   "date": "2026-03-31",
+   "title": "민생지원금 3차 전 국민 지급 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2100,
+   "comments": 6900,
+   "url": "https://www.instagram.com/p/DWisvjMmPZa/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1375",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "author": "세상이슈",
+   "date": "2026-08-06",
+   "title": "지역화폐 관련 매일경제 뉴스 그래픽 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 13,
+   "comments": 11,
+   "url": "https://www.instagram.com/p/DbsXEVCRdNX/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1376",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2025-05-01",
+   "title": "지자체 황금연휴 경기부양 남해군 지급 보도 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 85,
+   "comments": 5,
+   "url": "https://www.instagram.com/p/DJFw2RzBon3/",
+   "mentions": [
+    "남해군"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1377",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 정부",
+   "date": "2025-07-11",
+   "title": "민생회복 소비쿠폰 공식 홍보 영상",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 240,
+   "comments": 16,
+   "url": "https://www.instagram.com/reel/DL9jiLhNFdC/",
+   "mentions": [
+    "대한민국정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1378",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "author": "김재식",
+   "date": "2026-12-25",
+   "title": "설 민생지원금 전 국민 지급 여부 경제 브리핑 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhWAHZDKPVs/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1379",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "author": "집업페이",
+   "date": "2026-07-07",
+   "title": "추석 전 지자체 민생지원금 재지급 이슈 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 14,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DaesLWGBEqt/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1380",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "facebook",
+   "author": "구창회",
+   "date": "2026-04-10",
+   "title": "이재명 정부 3차 민생지원금 최대 60만원 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 880,
+   "comments": 190,
+   "url": "https://www.facebook.com/reel/2160852708019138/",
+   "mentions": [
+    "이재명"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1381",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "author": "민쓰언니",
+   "date": "2026-12-19",
+   "title": "설 민생지원금 수령액과 대상 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhGxrTYO0cW/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1382",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "author": "JJOMI",
+   "date": "2026-03-22",
+   "title": "경상남도 민생지원금 1인 10만원 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DWLUcvakVvK/",
+   "mentions": [
+    "경상남도"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1383",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "author": "쪼아쀼",
+   "date": "2025-12-03",
+   "title": "신축 아파트 사전점검 하자 경험 웹툰 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1800,
+   "comments": 180,
+   "url": "https://www.instagram.com/p/DRyy0p9EWl2/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1384",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "author": "부동산집사 | 부집",
+   "date": "2026-08-14",
+   "title": "김포 신축 아파트 테라스 붕괴 MBC 뉴스 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 760,
+   "comments": 77,
+   "url": "https://www.instagram.com/reel/DcAs0AQzyCi/",
+   "mentions": [
+    "MBC"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1385",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2026-03-23",
+   "title": "호반건설 공용부 사전점검 캠페인 보도 캐러셀",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 96,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DWNYVPZE3_Z/",
+   "mentions": [
+    "호반건설"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1386",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "author": "보배드림",
+   "date": "2025-11-12",
+   "title": "준공 아파트 심각한 건설 하자 국민일보 기사 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 710,
+   "comments": 74,
+   "url": "https://www.instagram.com/p/DQ8bdaeElFb/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1387",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "author": "부동산컨설턴트",
+   "date": "2026-12-23",
+   "title": "신축 아파트 품질 리스크 사례 경고 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 13,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DhQ-fXgurnL/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1388",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "author": "서울주택도시개발공사",
+   "date": "2025-04-02",
+   "title": "건설현장 안전점검 사진 캐러셀 게시",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 27,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DH7V2bBTj6_/",
+   "mentions": [
+    "서울주택도시개발공사"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1389",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "author": "KS구조엔지니어링",
+   "date": "2026-08-08",
+   "title": "신축 아파트 균열·누수 하자 뉴스 해설 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DbxVK91RvXU/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1390",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "author": "에이피티 법률사무소",
+   "date": "2026-11-03",
+   "title": "신축 2년 아파트 하자 법률 상담 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DfRPSumOt2g/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1391",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "author": "좋은규제시민포럼",
+   "date": "2026-11-25",
+   "title": "전기통신사업법 개정안 규제 입법 모니터링 비판 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DgKH47cExPM/",
+   "mentions": [
+    "좋은규제시민포럼"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1392",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "threads",
+   "author": "khalifa",
+   "date": "2026-12-11",
+   "title": "통신·플랫폼 사업자 소비자 구제계획 법안 해설 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": 2,
+   "url": "https://www.threads.com/@rea_startups/post/DgzU7q9Etzp",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1393",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "facebook",
+   "author": "복지팩트",
+   "date": "2025-11-21",
+   "title": "2026 요양보호사 제도 대개편 안내 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1300,
+   "comments": 23,
+   "url": "https://www.facebook.com/reel/1513988833152847/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1394",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "instagram",
+   "author": "어르신을부탁해 재가복지센터",
+   "date": "2025-11-13",
+   "title": "재가요양보호사 처우개선 국회 토론회 영상",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 11,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DQ9jxf0k8TC/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1395",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "facebook",
+   "author": "한지희",
+   "date": "2026-10-28",
+   "title": "장기요양요원 처우개선 노동 브리핑 캐러셀",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 37,
+   "comments": null,
+   "url": "https://www.facebook.com/79hanji/posts/pfbid0TLqV7GHtT9Y24Qcbe9zoBRn9j5hTo3Yvt3j6Ar15P6G6yjSsCvvCesXs1865bjcWl",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1396",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "instagram",
+   "author": "복지중개사 | 노른자인생",
+   "date": "2025-12-14",
+   "title": "요양보호사 보상 변경 안내 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2500,
+   "comments": 26,
+   "url": "https://www.instagram.com/reel/DSOP-P9D2JL/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1397",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "instagram",
+   "author": "시니어세상",
+   "date": "2026-11-03",
+   "title": "2027 장기요양요원 처우개선 5가지 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 360,
+   "comments": 46,
+   "url": "https://www.instagram.com/reel/DfRwwU2hzUH/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1398",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "facebook",
+   "author": "경기도장기요양요원지원센터",
+   "date": "2026-12-14",
+   "title": "장기요양요원 처우개선 간담회 캐러셀",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.facebook.com/ggscwsc/posts/pfbid02cKMh4rybtAjZUSefk4rygf66Y8F6LwBdoCXxEa65Ft6nmAL3ZxZk5Wp3Tmituo2jl",
+   "mentions": [
+    "경기도장기요양요원지원센터"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1399",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "Kang-Bok Lee",
+   "date": "2026-02-12",
+   "title": "제네릭 약가 인하와 신약 혁신 역설 인포그래픽",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 9,
+   "comments": 2,
+   "url": "https://www.facebook.com/kangbok.lee.9/posts/pfbid0PWcJmdHueLeTaFWF6CRP38SN2sN9zcXbWYpGTPmgdud2vsDNULpyD7q2a8ZhKyCgl",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1400",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "건약",
+   "date": "2026-03-30",
+   "title": "급속 약가 개편 탈선 경고 일러스트 게시",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.facebook.com/pharmacists.korean/posts/pfbid026jSLZfb9MSa9fRNiLUGrHzhvts5GQPEFBrwjmd9dTLLbdmFKkego8khoMpeH1kobl",
+   "mentions": [
+    "건강사회를위한약사회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1401",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "하루라도편히자고싶다",
+   "date": "2026-12-04",
+   "title": "안연고 품절 재입고 정부 호소 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 390,
+   "comments": 48,
+   "url": "https://www.instagram.com/reel/DghmcBjT072/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1402",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "threads",
+   "author": "시스",
+   "date": "2026-04-21",
+   "title": "테프라 의약품 공급 중단과 대체약 긴급 브리핑",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 7,
+   "comments": null,
+   "url": "https://www.threads.com/@dhashap_/post/DXYnzZpCakE",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1403",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "author": "김영훈",
+   "date": "2026-11-28",
+   "title": "고용노동부 중소 건설현장 불시 안전점검 영상",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 1600,
+   "comments": 230,
+   "url": "https://www.instagram.com/reel/DgRtplPzHoZ/",
+   "mentions": [
+    "고용노동부",
+    "김영훈"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1404",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 고용노동부",
+   "date": "2026-09-30",
+   "title": "가을 지붕·태양광 보수 추락 위험 안전 안내 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 46,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/Dd5NmeVDwrb/",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1405",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2025-09-12",
+   "title": "포스코이앤씨 사망사고 뒤 건설현장 불시점검 뉴스",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 150,
+   "comments": 5,
+   "url": "https://www.instagram.com/reel/DOfty3wDTXX/",
+   "mentions": [
+    "포스코이앤씨",
+    "JTBC"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1406",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 고용노동부",
+   "date": "2025-09-15",
+   "title": "노동안전 종합대책 발표 안내 캐러셀",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 110,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DOniP9aDsgE/",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1407",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2026-06-12",
+   "title": "신안산선 건설 사망사고 연속 보도 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 80,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DZeTbHUk2WQ/",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1408",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2025-08-13",
+   "title": "DL건설 사망사고 뒤 DL이앤씨 긴급점검 보도 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 42,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DNSToZ_y8e9/",
+   "mentions": [
+    "DL이앤씨",
+    "DL건설"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -32499,12 +33946,471 @@
    "platform": "instagram",
    "date": "2025-06-09",
    "url": "https://www.instagram.com/reel/DKrPbgSREaP/"
+  },
+  {
+   "from_": "Jong Hyuk Choi",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-01",
+   "url": "https://www.facebook.com/groups/940850266264270/permalink/2995134970835779/"
+  },
+  {
+   "from_": "김성회",
+   "to": "김성회",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-12-23",
+   "url": "https://www.facebook.com/sunghoiseankim/posts/pfbid02T2gYHfndrNFSKUm5nNgRvymTRGE9879ngL5dXzPEt419Asv71hrGzcz4fBgZPJQSl"
+  },
+  {
+   "from_": "김성회",
+   "to": "문화체육관광부",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-12-23",
+   "url": "https://www.facebook.com/sunghoiseankim/posts/pfbid02T2gYHfndrNFSKUm5nNgRvymTRGE9879ngL5dXzPEt419Asv71hrGzcz4fBgZPJQSl"
+  },
+  {
+   "from_": "김성회",
+   "to": "김성회",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-23",
+   "url": "https://www.instagram.com/p/DSmn9Orkw8g/"
+  },
+  {
+   "from_": "법제처",
+   "to": "법제처",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-10",
+   "url": "https://www.instagram.com/p/DSEGYOPgWA6/"
+  },
+  {
+   "from_": "키움증권 공식 인스타그램",
+   "to": "키움증권",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-04-23",
+   "url": "https://www.instagram.com/p/DIxYmSwy1P_/"
+  },
+  {
+   "from_": "layer 레이어",
+   "to": "넥슨",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-29",
+   "url": "https://www.instagram.com/p/DUE5ICtkpbp/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-09",
+   "url": "https://www.instagram.com/p/DOXnVoQkmwu/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "컴투스홀딩스",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-09",
+   "url": "https://www.instagram.com/p/DOXnVoQkmwu/"
+  },
+  {
+   "from_": "방위사업청(방사청)",
+   "to": "방위사업청",
+   "rel": "mentions",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-11",
+   "url": "https://www.instagram.com/p/DdIGcZTmS_8/"
+  },
+  {
+   "from_": "김장호",
+   "to": "김장호",
+   "rel": "mentions",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-27",
+   "url": "https://www.facebook.com/jangho.kim.944/posts/pfbid0fPLv6HwJTuj4ePWRmudacrSQCwK73Fq665Lg9NFGob5FaCsBMqVKydj3esRwQZLzl"
+  },
+  {
+   "from_": "대한민국 국방부",
+   "to": "국방부",
+   "rel": "mentions",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-02",
+   "url": "https://www.instagram.com/p/DM15Bo4vXjE/"
+  },
+  {
+   "from_": "LIG Defense&Aerospace",
+   "to": "한국항공우주산업",
+   "rel": "mentions",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-11",
+   "url": "https://www.instagram.com/p/DUnLEkGk1Hp/"
+  },
+  {
+   "from_": "LIG Defense&Aerospace",
+   "to": "LIG넥스원",
+   "rel": "mentions",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-11",
+   "url": "https://www.instagram.com/p/DUnLEkGk1Hp/"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "KTV국민방송",
+   "rel": "mentions",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-21",
+   "url": "https://www.instagram.com/reel/DVAsQqOAT9M/"
+  },
+  {
+   "from_": "이재명",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-04-17",
+   "url": "https://www.instagram.com/p/DIiu1wbhvIX/"
+  },
+  {
+   "from_": "이재명",
+   "to": "국방과학연구소",
+   "rel": "mentions",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-04-17",
+   "url": "https://www.instagram.com/p/DIiu1wbhvIX/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "한화에어로스페이스",
+   "rel": "mentions",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-30",
+   "url": "https://www.instagram.com/p/DS4wZv2ki_7/"
+  },
+  {
+   "from_": "김병주",
+   "to": "김병주",
+   "rel": "mentions",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-19",
+   "url": "https://www.instagram.com/p/DOxpqj3klPR/"
+  },
+  {
+   "from_": "유용원",
+   "to": "유용원",
+   "rel": "mentions",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-09-28",
+   "url": "https://www.facebook.com/bemilM/posts/pfbid02yNkPZBKr2ELWAHfBmFu85aWMZn1hLBn2a9QHAiFfvtbGg67ZqMSkmNXRUdXzwv5Fl"
+  },
+  {
+   "from_": "국민건강보험",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-19",
+   "url": "https://www.facebook.com/nhis.korea/posts/pfbid02ifujq91koUK1wps2hX2p55J4fFCJvRFxMjCY99U7hVg7qRXZ6BoGnd7mu5QL8Vuol"
+  },
+  {
+   "from_": "국민건강보험",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-23",
+   "url": "https://www.instagram.com/reel/Ddnk0vnTfrJ/"
+  },
+  {
+   "from_": "국민건강보험",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-09",
+   "url": "https://www.instagram.com/p/DTRbs0vDJzo/"
+  },
+  {
+   "from_": "국민건강보험",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-05-12",
+   "url": "https://www.instagram.com/p/DJiTXFpyK07/"
+  },
+  {
+   "from_": "농림축산식품부",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-04-07",
+   "url": "https://www.instagram.com/p/DII1a41y_EN/"
+  },
+  {
+   "from_": "서산시",
+   "to": "서산시",
+   "rel": "mentions",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-11",
+   "url": "https://www.instagram.com/p/DgzJG_5ipSm/"
+  },
+  {
+   "from_": "대한민국 농림축산식품부",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-14",
+   "url": "https://www.facebook.com/reel/2231761537718642/"
+  },
+  {
+   "from_": "장흥군",
+   "to": "장흥군",
+   "rel": "mentions",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-11",
+   "url": "https://www.instagram.com/p/DVujFxJkpol/"
+  },
+  {
+   "from_": "행동하는간호사회",
+   "to": "행동하는간호사회",
+   "rel": "mentions",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-18",
+   "url": "https://www.instagram.com/p/DWBDGAckQ0x/"
+  },
+  {
+   "from_": "행동하는간호사회",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-18",
+   "url": "https://www.instagram.com/p/DWBDGAckQ0x/"
+  },
+  {
+   "from_": "한지아",
+   "to": "한지아",
+   "rel": "mentions",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-26",
+   "url": "https://www.instagram.com/p/DT9-VDgkdYy/"
+  },
+  {
+   "from_": "안산시",
+   "to": "안산시",
+   "rel": "mentions",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-18",
+   "url": "https://www.instagram.com/p/DOuZnvaDy8/"
+  },
+  {
+   "from_": "안산시",
+   "to": "행정안전부",
+   "rel": "mentions",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-18",
+   "url": "https://www.instagram.com/p/DOuZnvaDy8/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "남해군",
+   "rel": "mentions",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-05-01",
+   "url": "https://www.instagram.com/p/DJFw2RzBon3/"
+  },
+  {
+   "from_": "대한민국 정부",
+   "to": "대한민국정부",
+   "rel": "mentions",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-11",
+   "url": "https://www.instagram.com/reel/DL9jiLhNFdC/"
+  },
+  {
+   "from_": "구창회",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-04-10",
+   "url": "https://www.facebook.com/reel/2160852708019138/"
+  },
+  {
+   "from_": "JJOMI",
+   "to": "경상남도",
+   "rel": "mentions",
+   "issue": "지역화폐·민생지원금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-22",
+   "url": "https://www.instagram.com/p/DWLUcvakVvK/"
+  },
+  {
+   "from_": "부동산집사 | 부집",
+   "to": "MBC",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-14",
+   "url": "https://www.instagram.com/reel/DcAs0AQzyCi/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "호반건설",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-23",
+   "url": "https://www.instagram.com/p/DWNYVPZE3_Z/"
+  },
+  {
+   "from_": "서울주택도시개발공사",
+   "to": "서울주택도시개발공사",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-04-02",
+   "url": "https://www.instagram.com/p/DH7V2bBTj6_/"
+  },
+  {
+   "from_": "좋은규제시민포럼",
+   "to": "좋은규제시민포럼",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-25",
+   "url": "https://www.instagram.com/p/DgKH47cExPM/"
+  },
+  {
+   "from_": "경기도장기요양요원지원센터",
+   "to": "경기도장기요양요원지원센터",
+   "rel": "mentions",
+   "issue": "노인돌봄·장기요양(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-14",
+   "url": "https://www.facebook.com/ggscwsc/posts/pfbid02cKMh4rybtAjZUSefk4rygf66Y8F6LwBdoCXxEa65Ft6nmAL3ZxZk5Wp3Tmituo2jl"
+  },
+  {
+   "from_": "건약",
+   "to": "건강사회를위한약사회",
+   "rel": "mentions",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-03-30",
+   "url": "https://www.facebook.com/pharmacists.korean/posts/pfbid026jSLZfb9MSa9fRNiLUGrHzhvts5GQPEFBrwjmd9dTLLbdmFKkego8khoMpeH1kobl"
+  },
+  {
+   "from_": "김영훈",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-28",
+   "url": "https://www.instagram.com/reel/DgRtplPzHoZ/"
+  },
+  {
+   "from_": "김영훈",
+   "to": "김영훈",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-28",
+   "url": "https://www.instagram.com/reel/DgRtplPzHoZ/"
+  },
+  {
+   "from_": "대한민국 고용노동부",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-30",
+   "url": "https://www.instagram.com/p/Dd5NmeVDwrb/"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "포스코이앤씨",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-12",
+   "url": "https://www.instagram.com/reel/DOfty3wDTXX/"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "JTBC",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-12",
+   "url": "https://www.instagram.com/reel/DOfty3wDTXX/"
+  },
+  {
+   "from_": "대한민국 고용노동부",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-15",
+   "url": "https://www.instagram.com/p/DOniP9aDsgE/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "DL이앤씨",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-13",
+   "url": "https://www.instagram.com/p/DNSToZ_y8e9/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "DL건설",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-13",
+   "url": "https://www.instagram.com/p/DNSToZ_y8e9/"
   }
  ],
  "totals": {
-  "posts": 1325,
+  "posts": 1408,
   "channels": 12,
   "collecting": 3,
-  "edges": 747
+  "edges": 798
  }
 }
