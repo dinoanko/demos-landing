@@ -1,0 +1,36 @@
+{
+ "generatedAt": "2026-12-25",
+ "orgsTotal": 9809,
+ "websiteHeld": 2112,
+ "status": {
+  "완료": 91,
+  "대기": 7791,
+  "채널조사완료-심층대기": 198,
+  "배정": 54,
+  "주소확보-순회대기": 1504,
+  "채널부분-재순회대기": 147,
+  "심층부분-재순회대기": 24
+ },
+ "addressConfirmedNew": 197,
+ "channelsConfirmedPassed": 753,
+ "channelsCheckedCorrected": 19114,
+ "channelsRejectRate": 0.274,
+ "deepRowsLoaded": 7861,
+ "deepRejectRate": 0.114,
+ "boardRows": {
+  "press": 32214,
+  "events": 38087,
+  "all": 9690,
+  "statements": 601
+ },
+ "entityRows": {
+  "companies": 4428,
+  "lawmakers": 302,
+  "people": 1778,
+  "committees": 11394,
+  "issues": 8234,
+  "statementsEvents": 6710,
+  "moneyDecrees": 10453
+ },
+ "note": "전수 판정 장부화 완료, 게시판 본문·주소 미발견·JAMS robots 차단은 재순회 큐. 100% 실체 완주가 아님."
+}
