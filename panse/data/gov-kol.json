@@ -1,10 +1,10 @@
 {
  "stats": {
   "generatedAt": "2026-12-25",
-  "total_rows": 1276,
+  "total_rows": 1285,
   "by_layer": {
-   "현직": 250,
-   "현직-실무": 846,
+   "현직": 251,
+   "현직-실무": 854,
    "공석": 23,
    "공석-미확인": 3,
    "미확인-출석당시": 32,
@@ -250,7 +250,7 @@
     4
    ],
    [
-    "소방청",
+    "해양경찰청",
     4
    ]
   ],
@@ -371,8 +371,8 @@
     "note": "김규성 원장 2026-12-02 산업통상부 무역투자실장 전보(산업부 공식 인사발령), 박종섭 표준정책국장이 원장 직무대리(본체 기수록). 원장 본직 공석 행이 본체에 없어 신설"
    }
   ],
-  "current_with_source": 1093,
-  "current_total": 1096
+  "current_with_source": 1102,
+  "current_total": 1105
  },
  "people": [
   {
@@ -15686,6 +15686,114 @@
    "contact": "",
    "note": "정책브리핑 방위사업청 공식 보도자료 담당부서 책임자 정범승 국장 표기",
    "from_file": "delta-0254-swarm/rows-new.csv"
+  },
+  {
+   "name": "금창섭",
+   "org": "법제처",
+   "title": "법제조정정책관",
+   "layer": "현직-실무",
+   "issue": "의원입법 검토·법제 조정",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792162",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "정책브리핑 법제처 공식 보도자료(2026-12-03 입법 세미나) 금창섭 법제조정정책관 발언 표기",
+   "from_file": "delta-0354-swarm/rows-new.csv"
+  },
+  {
+   "name": "최형욱",
+   "org": "행정중심복합도시건설청",
+   "title": "차장",
+   "layer": "현직-실무",
+   "issue": "세종 행정수도·중앙행정기관 이전",
+   "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=156784995",
+   "date": "2026-10-13",
+   "contact": "",
+   "note": "정책브리핑 2차 중앙행정기관 이전 브리핑(2026-10-13) 최형욱 행복청 차장 답변 표기; 2026-12-15 세종시 제공 사진 설명에서도 차장 확인",
+   "from_file": "delta-0354-swarm/rows-new.csv"
+  },
+  {
+   "name": "홍순민",
+   "org": "행정중심복합도시건설청",
+   "title": "시설사업국장",
+   "layer": "현직-실무",
+   "issue": "중앙행정기관 청사 건립·시설사업",
+   "source_url": "https://www.naacc.go.kr/WEB/contents/N3050100000.do?schM=view&id=79988&schBcid=naacc_normal19",
+   "date": "2026-12-09",
+   "contact": "",
+   "note": "행복청 공식 홈페이지 보도자료 상세(2026-12-09 신청사 건립 예산 확보); 홍순민 시설사업국장 발언은 같은 보도자료 전재 기사로 확인",
+   "from_file": "delta-0354-swarm/rows-new.csv"
+  },
+  {
+   "name": "박인환",
+   "org": "우정사업본부",
+   "title": "본부장",
+   "layer": "현직",
+   "issue": "우편·우체국금융·은행대리업",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156788599",
+   "date": "2026-11-10",
+   "contact": "",
+   "note": "정책브리핑 행안부·우정사업본부 공식 보도자료(2026-11-10) 박인환 우정사업본부장 발언 표기",
+   "from_file": "delta-0354-swarm/rows-new.csv"
+  },
+  {
+   "name": "류승수",
+   "org": "재외동포청",
+   "title": "기획조정관",
+   "layer": "현직-실무",
+   "issue": "재외동포 정책 기획·예산 조정",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789127&repCode=B00024&repCodeType=정부부처&pWiseMinistry=ministryNews",
+   "date": "2026-11-13",
+   "contact": "",
+   "note": "정책브리핑 재외동포청 공식 인사 보도자료(2026-11-13) 신임 기획조정관 류승수 표기",
+   "from_file": "delta-0354-swarm/rows-new.csv"
+  },
+  {
+   "name": "송요훈",
+   "org": "방송미디어통신심의위원회",
+   "title": "사무총장",
+   "layer": "현직-실무",
+   "issue": "방송·통신 콘텐츠 심의 사무 총괄·디지털성범죄 대응",
+   "source_url": "https://m.korea.kr/multi/policyPhotoView.do?bbsKey=71943",
+   "date": "2026-06-09",
+   "contact": "",
+   "note": "정책브리핑 범정부 디지털 성범죄 대응 협의체 킥오프 사진 설명(촬영일 2026-06-09) 송요훈 사무총장 표기; 2026-04-16 초대 사무총장 임명 보도 병기",
+   "from_file": "delta-0354-swarm/rows-new.csv"
+  },
+  {
+   "name": "빈현준",
+   "org": "국가데이터처",
+   "title": "사회통계국장",
+   "layer": "현직-실무",
+   "issue": "고용·인구 등 사회통계 발표",
+   "source_url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156793960",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "정책브리핑 부처 브리핑 2026년 11월 고용동향(2026-12-16) 빈현준 사회통계국장 브리핑 표기",
+   "from_file": "delta-0354-swarm/rows-new.csv"
+  },
+  {
+   "name": "임재수",
+   "org": "해양경찰청",
+   "title": "경비국장",
+   "layer": "현직-실무",
+   "issue": "해양경비·해상교통안전",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156786874&pageIndex=1&repCodeType=&repCode=&startDate=2025-10-28&endDate=2026-10-28&srchWord=&period=",
+   "date": "2026-10-28",
+   "contact": "",
+   "note": "정책브리핑 해양경찰청 공식 보도자료(2026-10-28) 사진 설명 경비국장 임재수 표기",
+   "from_file": "delta-0354-swarm/rows-new.csv"
+  },
+  {
+   "name": "추혜선",
+   "org": "근로복지공단",
+   "title": "상임감사",
+   "layer": "현직-실무",
+   "issue": "공단 감사·산재보험급여 미지급 점검",
+   "source_url": "https://moel.go.kr/common/downloadFile.do?file_seq=20261201326&bbs_seq=20390&bbs_id=12&file_ext=pdf",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "고용노동부 누리집 근로복지공단 공식 보도자료(2026-12-10) 추혜선 상임감사 발언 표기",
+   "from_file": "delta-0354-swarm/rows-new.csv"
   }
  ]
 }
