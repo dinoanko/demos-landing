@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 00:03 KST",
+ "generatedAt": "2026-12-26 01:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -483,5 +483,39 @@
    "akppe": "0/미상 봇차단"
   },
   "source": "org-census-2026-12-25/host-2354-*/"
+ },
+ "hostCensus0054": {
+  "note": "2026-12-26 00:54 호스트 3곳(rank129 ksnre·130 krgosiwon·131 kwaa, 신규 호스트 상한 3 준수, 승인 카드 대기 0→POST 승인 1건 발생). 간선 후보 행은 후보층이며 본간선과 합산 금지. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": [
+   {
+    "rank": 129,
+    "org": "한국신ㆍ재생에너지학회",
+    "host": "ksnre.or.kr",
+    "verdict": "부분 완료",
+    "edge_candidate_rows": 50,
+    "notices": 1457,
+    "note": "게시판 11종 전수 본문수집, 특별회원사 35곳(공공14·기업13·협회재단연구소8), 위원회 임원명단 POST 승인차단, 첨부 1,371링크 본문 미완"
+   },
+   {
+    "rank": 130,
+    "org": "한국고시원협회",
+    "host": "krgosiwon.org",
+    "verdict": "부분 완료",
+    "edge_candidate_rows": 60,
+    "notices_listed": 1183,
+    "note": "게시판 17종 목록 전수, 상세 300건 로그인벽, 회원수 옛 표기 9,200 단정 금지, 회비 표기 충돌 병기"
+   },
+   {
+    "rank": 131,
+    "org": "(사)한국웹에이전시협회",
+    "host": "kwaa.or.kr",
+    "verdict": "부분 완료",
+    "edge_candidate_rows": 1478,
+    "members_measured": 557,
+    "note": "2024-04 (사)한국디지털에이전시협회(KDAA) 명칭변경 확인(ledger 옛 이름), 회원 실측 557 vs 주장 529 충돌, 일반회원 511 현역판정 불가, 포트폴리오 클라이언트 826 분류외"
+   }
+  ],
+  "edge_candidate_rows_total": 1588,
+  "live_edges_delta": 0
  }
 }
