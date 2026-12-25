@@ -5,15 +5,15 @@
   function esc(v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return ESC[c]; }); }
   function fmt(n) { return Number(n || 0).toLocaleString('en-US'); }
   function enc(s) { return encodeURIComponent(s); }
-  var css = '.va-panel{border:1px solid #111315;background:#fffdf7;margin:18px 0;padding:18px}' +
-    '.va-panel h3{margin:0 0 4px;font-size:19px}.va-q{font-size:14px;color:#444;margin:0 0 12px}' +
+  var css = '.va-panel{border:1px solid #1E242B;background:#FFFFFF;margin:18px 0;padding:18px}' +
+    '.va-panel h3{margin:0 0 4px;font-size:19px}.va-q{font-size:14px;color:#3D4750;margin:0 0 12px}' +
     '.va-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}' +
-    '.va-card{border:1px solid #ddd6c8;padding:12px;background:#fff}.va-card h4{margin:0 0 8px;font-size:13px;letter-spacing:.02em}' +
-    '.va-row{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-top:1px dotted #ddd;font-size:13px}' +
-    '.va-row a{color:#111315;text-decoration:none;font-weight:600}.va-row a:hover{text-decoration:underline}' +
-    '.va-num{white-space:nowrap;color:#BE2E1E;font-weight:700}.va-sub{font-size:12px;color:#766F62;margin-top:8px;line-height:1.5}' +
-    '.va-kpis{display:flex;flex-wrap:wrap;gap:18px;margin:10px 0}.va-kpi b{font-size:22px;display:block}.va-kpi span{font-size:12px;color:#766F62}' +
-    '.va-bar{height:8px;background:#eee7d8;margin:4px 0 8px}.va-bar i{display:block;height:100%;background:#0E7A5F}';
+    '.va-card{border:1px solid #DDD7CE;padding:12px;background:#FFFFFF}.va-card h4{margin:0 0 8px;font-size:13px;letter-spacing:.02em}' +
+    '.va-row{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-top:1px dotted #DDD7CE;font-size:13px}' +
+    '.va-row a{color:#1E242B;text-decoration:none;font-weight:600}.va-row a:hover{text-decoration:underline}' +
+    '.va-num{white-space:nowrap;color:#9C5447;font-weight:700}.va-sub{font-size:12px;color:#7C7A74;margin-top:8px;line-height:1.5}' +
+    '.va-kpis{display:flex;flex-wrap:wrap;gap:18px;margin:10px 0}.va-kpi b{font-size:22px;display:block}.va-kpi span{font-size:12px;color:#7C7A74}' +
+    '.va-bar{height:8px;background:#EFECE6;margin:4px 0 8px}.va-bar i{display:block;height:100%;background:#4F6F62}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   function rows(items) {

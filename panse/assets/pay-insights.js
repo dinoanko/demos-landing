@@ -5,17 +5,17 @@
   function esc(v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return ESC[c]; }); }
   var css = '.pi-sec{max-width:1240px;margin:0 auto;padding:28px 20px 8px}' +
     '.pi-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;margin-bottom:6px}' +
-    '.pi-head h2{margin:0;font-size:26px;letter-spacing:-.02em}.pi-head p{margin:0;color:#5b5648;font-size:14px}' +
+    '.pi-head h2{margin:0;font-size:26px;letter-spacing:-.02em}.pi-head p{margin:0;color:#3D4750;font-size:14px}' +
     '.pi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;margin-top:16px}' +
-    '.pi-card{border:1px solid #ddd6c8;background:#fffdf7;padding:16px;display:flex;flex-direction:column;gap:8px}' +
-    '.pi-top{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#766F62}' +
-    '.pi-grade{font-weight:800;padding:2px 8px;border:1px solid #111315}.pi-grade.a{background:#0E7A5F;color:#fff;border-color:#0E7A5F}' +
-    '.pi-grade.b{background:#F3E9CF}.pi-grade.c{background:#fff;color:#BE2E1E;border-color:#BE2E1E}' +
+    '.pi-card{border:1px solid #DDD7CE;background:#FFFFFF;padding:16px;display:flex;flex-direction:column;gap:8px}' +
+    '.pi-top{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#7C7A74}' +
+    '.pi-grade{font-weight:800;padding:2px 8px;border:1px solid #1E242B}.pi-grade.a{background:#4F6F62;color:#FFFFFF;border-color:#4F6F62}' +
+    '.pi-grade.b{background:#F5F0E5}.pi-grade.c{background:#FFFFFF;color:#9C5447;border-color:#9C5447}' +
     '.pi-card h3{margin:0;font-size:18px;line-height:1.35;letter-spacing:-.01em}' +
-    '.pi-q{font-size:14px;color:#333}.pi-nums{font-size:14px;line-height:1.55;background:#fff;border-left:3px solid #BE2E1E;padding:8px 10px}' +
-    '.pi-why{font-size:13px;color:#444;line-height:1.55}.pi-caveat{font-size:12px;color:#766F62;line-height:1.5}' +
-    '.pi-foot{margin-top:auto;display:flex;justify-content:space-between;gap:10px;font-size:12px;color:#766F62;border-top:1px dotted #ddd6c8;padding-top:10px}' +
-    '.pi-foot a{color:#111315;font-weight:700;text-decoration:none}.pi-foot a:hover{text-decoration:underline}';
+    '.pi-q{font-size:14px;color:#2E3740}.pi-nums{font-size:14px;line-height:1.55;background:#FFFFFF;border-left:3px solid #9C5447;padding:8px 10px}' +
+    '.pi-why{font-size:13px;color:#3D4750;line-height:1.55}.pi-caveat{font-size:12px;color:#7C7A74;line-height:1.5}' +
+    '.pi-foot{margin-top:auto;display:flex;justify-content:space-between;gap:10px;font-size:12px;color:#7C7A74;border-top:1px dotted #DDD7CE;padding-top:10px}' +
+    '.pi-foot a{color:#1E242B;font-weight:700;text-decoration:none}.pi-foot a:hover{text-decoration:underline}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
   function gradeCls(g) { return g.charAt(0) === 'A' ? 'a' : g.charAt(0) === 'B' ? 'b' : 'c'; }
   fetch('data/pay-insights.json' + (window.PANSE_V ? '?v=' + window.PANSE_V : '')).then(function (r) { return r.json(); }).then(function (d) {

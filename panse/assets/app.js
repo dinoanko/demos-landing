@@ -8,11 +8,11 @@
   var AXIS_OF = { brief: 'brief', radar: 'brief', quad: 'quad', graph: 'quad', research: 'quad', bills: 'bills', assembly: 'bills', shifts: 'stance', orgs: 'player', companies: 'player', people: 'player', cross: 'player', workspace: 'work', insights: 'work', bgov: 'work' };
   var LABEL_KO = { for: '찬성', conditional_for: '조건부 찬성', concern: '우려', against: '반대', neutral: '중립' };
   var LABEL_ORDER = ['for', 'conditional_for', 'concern', 'against', 'neutral'];
-  var LABEL_COLOR = { for: '#0E7A5F', conditional_for: '#1D5DC4', concern: '#A86B0E', against: '#BE2E1E', neutral: '#766F62' };
+  var LABEL_COLOR = { for: '#4F6F62', conditional_for: '#4F6D85', concern: '#9E7D3F', against: '#9C5447', neutral: '#7C7A74' };
   // 1층 입장 원장 라벨(파이프라인 5종 + 단체 DB 2종)
   var LEDGER_LABEL = { for: '찬성', conditional_for: '조건부 찬성', concern: '우려·수정요구', against: '반대', neutral: '중립', propose: '건의', monitor: '모니터링·동향' };
   var LEDGER_ORDER = ['for', 'conditional_for', 'concern', 'against', 'neutral', 'propose', 'monitor'];
-  var LEDGER_COLOR = { for: '#0E7A5F', conditional_for: '#1D5DC4', concern: '#A86B0E', against: '#BE2E1E', neutral: '#766F62', propose: '#3D5A80', monitor: '#9A9484' };
+  var LEDGER_COLOR = { for: '#4F6F62', conditional_for: '#4F6D85', concern: '#9E7D3F', against: '#9C5447', neutral: '#7C7A74', propose: '#26405A', monitor: '#8E8B84' };
   var STANCE_MAP = { '찬성': 'for', '반대': 'against', '수정요구': 'concern', '건의': 'propose', '모니터링': 'monitor', '동향': 'monitor' };
   var TAB_DATA = { brief: ['meta', 'news'], radar: [], quad: [], orgs: ['orgs'], bills: ['bills', 'stances'], shifts: ['stances', 'org-issues'], companies: ['companies', 'portfolio'], graph: [], insights: ['insights'], assembly: [], people: [], research: [], workspace: [], cross: [], profile: [] };
   var KIND_KO = { members: '회원사', press: '보도자료', greeting: '인사', bylaws: '정관' };
@@ -28,8 +28,8 @@
     anmyu_news_csv: '뉴스·행사 수집', official_statement: '공식 보도자료', statement: '공식 입장문'
   };
   var TYPE_KO = { issue: '쟁점', org: '단체', company: '기업', bill: '의안' };
-  var TYPE_COLOR = { issue: '#111315', org: '#C63D22', company: '#1E4E8C', bill: '#6F7C4F' };
-  var LINK_RGB = { 'org-issue': '198,61,34', 'company-issue': '30,78,140', 'org-company': '110,103,92', 'bill-issue': '111,124,79' };
+  var TYPE_COLOR = { issue: '#1E242B', org: '#9C5447', company: '#4F6D85', bill: '#4F6F62' };
+  var LINK_RGB = { 'org-issue': '156,84,71', 'company-issue': '79,109,133', 'org-company': '124,122,116', 'bill-issue': '79,111,98' };
   var LINK_REST = { 'org-issue': 165, 'company-issue': 132, 'org-company': 108, 'bill-issue': 100 };
 
   var DATA = {};
@@ -448,7 +448,7 @@
       '<div style="margin-top:12px;border-top:1px dashed var(--line);padding-top:10px">' +
       run.byCategory.map(function (c) {
         return '<div class="bar-row"><span class="bl">' + esc(c.ko) + '</span><span class="bn">' + c.feeds + '피드 · ' + fmtInt(c.items) + '건</span>' +
-          '<span class="bar"><i style="width:' + Math.max(4, Math.round(c.feeds / run.sourcesConfigured * 100)) + '%;background:#928C7F"></i></span></div>';
+          '<span class="bar"><i style="width:' + Math.max(4, Math.round(c.feeds / run.sourcesConfigured * 100)) + '%;background:#687078"></i></span></div>';
       }).join('') +
       '</div></div>';
 
@@ -466,7 +466,7 @@
     html += '<div class="card"><h4>단체 × 기업 동시 언급<span>같은 기사에 등장</span></h4>' +
       (oc.length ? '<ul class="rank-list">' + oc.map(function (l) {
         var a = nodeLabel[l.s] || l.s.replace(/^o:/, ''), b = nodeLabel[l.t] || l.t.replace(/^c:/, '');
-        return '<li><span class="rn">' + esc(a) + ' <span style="color:#928C7F">×</span> ' + esc(b) + '</span><span class="rc">' + fmtInt(l.w) + '건</span></li>';
+        return '<li><span class="rn">' + esc(a) + ' <span style="color:#687078">×</span> ' + esc(b) + '</span><span class="rc">' + fmtInt(l.w) + '건</span></li>';
       }).join('') + '</ul>'
         : '<p class="card-lead">아직 동시 언급 사례가 없습니다.</p>') +
       '<p class="card-lead" style="margin:10px 0 0;color:var(--faint);font-size:11.5px">노란 테두리 단체 칩과 파란 기업 칩을 누르면 각 탭으로 이동합니다.</p></div>';
@@ -900,7 +900,7 @@
       '<dl class="st-elems">' +
       '<dt>출처</dt><dd><a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(host(s.url) || '원문') + ' ↗</a></dd>' +
       '<dt>날짜</dt><dd>' + esc(s.date) + '</dd>' +
-      '<dt>근거</dt><dd>' + esc(s.basis) + ' <span class="mono" style="color:#928c7f">· 자동추출 ' + esc(s.conf) + ' · 검수 후보</span></dd>' +
+      '<dt>근거</dt><dd>' + esc(s.basis) + ' <span class="mono" style="color:#687078">· 자동추출 ' + esc(s.conf) + ' · 검수 후보</span></dd>' +
       '</dl></article>';
   }
 
@@ -1605,7 +1605,7 @@
     for (i = 0; i < G.activeLinks.length; i++) {
       var l = G.activeLinks[i];
       var on = focus ? (l.s === focus || l.t === focus) : false;
-      var rgb = LINK_RGB[l.k] || '120,114,102';
+      var rgb = LINK_RGB[l.k] || '124,122,116';
       var alpha = focus ? (on ? 0.85 : 0.055) : (l.k === 'org-company' ? 0.28 : 0.3);
       var width = (on ? 1.4 + Math.min(2.2, Math.log2(1 + l.w) * 0.5) : 0.65 + Math.min(1.2, Math.log2(1 + l.w) * 0.25)) / Math.min(1.6, Math.max(0.8, k));
       ctx.beginPath();
@@ -1624,12 +1624,12 @@
       ctx.globalAlpha = dim ? 0.16 : 1;
       ctx.beginPath();
       ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
-      ctx.fillStyle = TYPE_COLOR[n.t] || '#111';
+      ctx.fillStyle = TYPE_COLOR[n.t] || '#1E242B';
       ctx.fill();
       if (n.id === G.selected) {
         ctx.beginPath();
         ctx.arc(n.x, n.y, n.r + 3 / k, 0, Math.PI * 2);
-        ctx.strokeStyle = '#111315';
+        ctx.strokeStyle = '#1E242B';
         ctx.lineWidth = 1.6 / k;
         ctx.stroke();
       } else if (G.hover && n.id === G.hover.id) {
@@ -1663,14 +1663,14 @@
         var ty = nn.y + nn.r + fs * 0.95;
         ctx.lineWidth = 3 / k; ctx.strokeStyle = 'rgba(251,249,243,0.92)';
         ctx.strokeText(label, nn.x, ty);
-        ctx.fillStyle = '#111315';
+        ctx.fillStyle = '#1E242B';
         ctx.fillText(label, nn.x, ty);
       } else {
         ctx.textAlign = 'left';
         var tx = nn.x + nn.r + 4 / k, ly = nn.y + 0.5 / k;
         ctx.lineWidth = 3 / k; ctx.strokeStyle = 'rgba(251,249,243,0.92)';
         ctx.strokeText(label, tx, ly);
-        ctx.fillStyle = isFocus ? '#111315' : (nn.t === 'org' ? '#7A2A17' : (nn.t === 'company' ? '#1E4E8C' : '#4E5836'));
+        ctx.fillStyle = isFocus ? '#1E242B' : (nn.t === 'org' ? '#7E3E34' : (nn.t === 'company' ? '#4F6D85' : '#3B5448'));
         ctx.fillText(label, tx, ly);
       }
     }
@@ -1725,11 +1725,11 @@
   function renderGraphDetail(n) {
     var detailEl = $('#graph-detail');
     if (!n) {
-      detailEl.innerHTML = '<div class="gd-empty">노드를 클릭하면 여기에 정보와 연결이 표시됩니다.<br><br>굵은 원일수록 연결이 많은 쟁점, 오렌지는 단체, 파랑은 기업, 올리브는 의안입니다.</div>';
+      detailEl.innerHTML = '<div class="gd-empty">노드를 클릭하면 여기에 정보와 연결이 표시됩니다.<br><br>굵은 원일수록 연결이 많은 쟁점, 테라코타빛은 단체, 청회색은 기업, 세이지빛은 의안입니다.</div>';
       return;
     }
     var m = n.m || {};
-    var html = '<div class="gd-type" style="color:' + (TYPE_COLOR[n.t] || '#C43D22') + '">' + TYPE_KO[n.t] + '</div>';
+    var html = '<div class="gd-type" style="color:' + (TYPE_COLOR[n.t] || '#9C5447') + '">' + TYPE_KO[n.t] + '</div>';
     html += '<div class="gd-title">' + esc(n.l) + '</div>';
 
     html += '<dl class="gd-meta">';
@@ -1779,7 +1779,7 @@
       else if (sub.length > 18) sub = sub.slice(0, 18);
       html += '<div class="gd-sec">' + (t === 'bill' ? '최근 의안 ' : '연결된 ' + TYPE_KO[t] + ' ') + sub.length + (t === 'bill' ? '건' : '') + '</div><div class="gd-neigh">' +
         sub.map(function (x) {
-          return '<button type="button" data-node="' + esc(x.n.id) + '"><span><i class="gd-dot" style="background:' + (TYPE_COLOR[x.n.t] || '#999') + '"></i>' + esc(x.n.l) + '</span><span class="w">' + x.w + '</span></button>';
+          return '<button type="button" data-node="' + esc(x.n.id) + '"><span><i class="gd-dot" style="background:' + (TYPE_COLOR[x.n.t] || '#687078') + '"></i>' + esc(x.n.l) + '</span><span class="w">' + x.w + '</span></button>';
         }).join('') + '</div>';
     });
 

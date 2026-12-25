@@ -16,19 +16,19 @@ function src(url, label) {
   if (!url || url === '#') return '<span class="mg-chip">출처 미확인</span>';
   return '<a href="' + esc(safeUrl(url)) + '" target="_blank" rel="noopener">' + esc(label || '원문') + '</a>';
 }
-var css = '.cx-panel{border:1px solid #111315;background:#fffdf7;margin:18px 0;padding:18px}' +
-  '.cx-panel h3{margin:0 0 4px;font-size:19px}.cx-q{font-size:14px;color:#444;margin:0 0 12px;line-height:1.6}' +
+var css = '.cx-panel{border:1px solid #1E242B;background:#FFFFFF;margin:18px 0;padding:18px}' +
+  '.cx-panel h3{margin:0 0 4px;font-size:19px}.cx-q{font-size:14px;color:#3D4750;margin:0 0 12px;line-height:1.6}' +
   '.cx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}' +
-  '.cx-card{border:1px solid #ddd6c8;padding:12px;background:#fff}.cx-card h4{margin:0 0 8px;font-size:13px}' +
-  '.cx-row{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-top:1px dotted #ddd;font-size:13px;line-height:1.5}' +
-  '.cx-row a{color:#111315;font-weight:600}.cx-num{white-space:nowrap;color:#BE2E1E;font-weight:700}' +
-  '.cx-sub{font-size:12px;color:#766F62;margin-top:8px;line-height:1.6}' +
-  '.cx-kpis{display:flex;flex-wrap:wrap;gap:18px;margin:10px 0}.cx-kpi b{font-size:22px;display:block}.cx-kpi span{font-size:12px;color:#766F62}' +
-  '.cx-table{width:100%;border-collapse:collapse;font-size:13px}.cx-table th,.cx-table td{border-top:1px solid #e5ded0;padding:6px 8px;text-align:left;vertical-align:top;line-height:1.5}' +
-  '.cx-table th{font-size:12px;color:#766F62}.cx-scroll{overflow-x:auto}' +
-  '.cx-chip{display:inline-block;border:1px solid #ddd6c8;border-radius:999px;padding:1px 8px;font-size:11px;margin:1px 2px;background:#fff}' +
-  '.cx-against{color:#BE2E1E;font-weight:700}.cx-concern{color:#A86B0E;font-weight:700}.cx-for{color:#0E7A5F;font-weight:700}' +
-  '.cx-empty{color:#b7b0a1}';
+  '.cx-card{border:1px solid #DDD7CE;padding:12px;background:#FFFFFF}.cx-card h4{margin:0 0 8px;font-size:13px}' +
+  '.cx-row{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-top:1px dotted #DDD7CE;font-size:13px;line-height:1.5}' +
+  '.cx-row a{color:#1E242B;font-weight:600}.cx-num{white-space:nowrap;color:#9C5447;font-weight:700}' +
+  '.cx-sub{font-size:12px;color:#7C7A74;margin-top:8px;line-height:1.6}' +
+  '.cx-kpis{display:flex;flex-wrap:wrap;gap:18px;margin:10px 0}.cx-kpi b{font-size:22px;display:block}.cx-kpi span{font-size:12px;color:#7C7A74}' +
+  '.cx-table{width:100%;border-collapse:collapse;font-size:13px}.cx-table th,.cx-table td{border-top:1px solid #DDD7CE;padding:6px 8px;text-align:left;vertical-align:top;line-height:1.5}' +
+  '.cx-table th{font-size:12px;color:#7C7A74}.cx-scroll{overflow-x:auto}' +
+  '.cx-chip{display:inline-block;border:1px solid #DDD7CE;border-radius:999px;padding:1px 8px;font-size:11px;margin:1px 2px;background:#FFFFFF}' +
+  '.cx-against{color:#9C5447;font-weight:700}.cx-concern{color:#9E7D3F;font-weight:700}.cx-for{color:#4F6F62;font-weight:700}' +
+  '.cx-empty{color:#C7BEB2}';
 var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
 function kpis(items) {

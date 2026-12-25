@@ -163,3 +163,14 @@ python3 -m http.server 8000
 - **중복 통합 실측 (#57)**: 김남근 = 협회→기업 근거 385행 → 공유노드 367개(중복 18 통합: 현대자동차 3개 협회(경총·경제인협·무역) → 1노드, 카카오·삼성전자·두나무·네이버·LG전자·대한항공·롯데그룹·종근당 등 16곳이 2개 협회 → 1노드) · 협회 중복 통합 0 · 11개 협회 전체 598링크 → 고유 기업 577곳.
 - 표: `교집합 허브 — 협회 2곳 이상` 17곳 · `계열사 클러스터 (명칭 기반 계열 추정)` 27개 그룹 · 협회별 2홉 기업 전체 목록(기존). 공동발의 강등(#42)·정직 라벨(#43) 유지.
 - 캐시버스터 `PANSE_V='20261226-0800'`, 데스크톱 드로어 `#netw` 폭 1180px(가독성), 모바일 100vw.
+
+## 2026-12-26 판세 전체 팬톤 팔레트 톤앤매너 개편 (`PANSE_V` `20261226-0820`)
+
+상진 님 텔레그램 지시(**"색이 좀 요란해 · 전체적으로 톤앤매너를 좀 조정해줘 팬톤 팔레트들을 참고해서"**) 반영. 원색 빨강/주황/형광초록/쨍한 파랑/보라를 전부 걷어내고 **저채도 에디토리얼 팬톤 팔레트**(Bloomberg Government × FT × Kinfolk 절제미)로 전 화면을 통일했습니다.
+
+- **Canvas / Base**: 페이지 `#F5F3EF` (Cloud Dancer · Warm Alabaster) · 카드·표·그래프 면 `#FFFFFF` (Pure Paper) · 서브 면 `#EFECE6` · 헤어라인 `#DDD7CE` / 강한 구분선 `#C7BEB2` · 본문 잉크 `#1E242B` (Inkwell Charcoal) · 보조 `#57606A` · 메타 `#687078`.
+- **Brand / Primary**: 주 브랜드·활성 탭·버튼·포커스 `#26405A` (Classic Blue / Mood Indigo · 호버 `#1B2F44` · 틴트 `#E9EEF2`) — 상단 활성 탭 밑줄, LIVE 점, 1PICK 강조, 링크 호버, 푸터·로고 블록까지 일괄. Pansé 세 줄 로고의 가운데 줄은 `#D7B49E`(모카 틴트).
+- **Semantic Accents (저채도 팬톤)**: 협회·단체 / HIGH·반대 **Marsala** `#9C5447`(틴트 `#F4EAE8`) · 계열사 클러스터·보조 강조 **Mocha Mousse** `#A47864`(틴트 `#F3ECE8`) · 정부·기관 / 주의·수정요구 **Antique Ochre** `#9E7D3F`(틴트 `#F5F0E5`) · 기업 / 정보·발의 **Muted Steel Blue** `#4F6D85`(틴트 `#EBF0F4`) · 찬성·동료 의원·성공 **Sage / Eucalyptus** `#4F6F62`(틴트 `#EBF1EE`) · 중립·미대조·모니터링 **Warm Slate** `#7C7A74`(틴트 `#EFEEEA`).
+- **가독성(WCAG AA)**: 흰 글씨가 얹히는 작은 배지는 채도만 낮추면 3.8:1로 떨어지므로 같은 계열의 더 짙은 잉크를 사용 — 수정요구 `#876B34`, 중립 `#6E6C66`, 모니터링 `#75736C`, 모카 `#7F5A49`. 색 계열 위 작은 텍스트도 `#7A5F2C`(ochre) · `#7E3E34`(marsala) · `#3B5367`(steel) · `#3B5448`(sage) · `#5F5D58`(slate)로 4.5:1 이상 확보.
+- **파일 전수 교체**: `assets/style.css` `:root` 재정의 + 하드코딩 원색 전량(201건), `assets/network.js`(힘기반 캔버스 — 배경 `#FAF8F5`, 엣지 얇고 반투명(0.40/0.85/0.55), 노드 스트로크 `#FAF8F5`, 허브 링 Antique Ochre, 계열 점선·hull Mocha Mousse, 범례·문구의 '금색/보라' → '오커/모카'), `assets/app.js`(관계망 4유형·라벨·LINK_RGB), `assets/graph2.js`(11차원 TYPE_COLOR·EDGE_RGB), `assets/quad.js`·`cross.js`·`value.js`·`insight-embed.js`·`pay-insights.js`(주입 CSS), `assets/logo.svg`·`favicon.svg`, `index.html`(인라인 심볼·theme-color).
+- **캐시버스터**: `window.PANSE_V='20261226-0820'` + 모든 스크립트·스타일·favicon `?v=20261226-0820`.
