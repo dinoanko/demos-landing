@@ -1,10 +1,10 @@
 {
  "stats": {
   "generatedAt": "2026-12-25",
-  "total_rows": 1334,
+  "total_rows": 1351,
   "by_layer": {
    "현직": 258,
-   "현직-실무": 895,
+   "현직-실무": 912,
    "전관": 123,
    "공석": 23,
    "공석-미확인": 3,
@@ -166,6 +166,10 @@
     17
    ],
    [
+    "한국에너지공단",
+    17
+   ],
+   [
     "국민연금공단",
     16
    ],
@@ -247,10 +251,6 @@
    ],
    [
     "농촌진흥청",
-    5
-   ],
-   [
-    "식품의약품안전처",
     5
    ]
   ],
@@ -371,8 +371,8 @@
     "note": "김규성 원장 2026-12-02 산업통상부 무역투자실장 전보(산업부 공식 인사발령), 박종섭 표준정책국장이 원장 직무대리(본체 기수록). 원장 본직 공석 행이 본체에 없어 신설"
    }
   ],
-  "current_with_source": 1150,
-  "current_total": 1153
+  "current_with_source": 1167,
+  "current_total": 1170
  },
  "people": [
   {
@@ -5460,7 +5460,7 @@
    "source_url": "https://slownews.net/audit/2026/20261013_DxM41ksvI8g/source.html",
    "date": "2026-12-25",
    "contact": "",
-   "note": "2026-10-13 정무위 국정감사 증인 선서·간부 소개 명단 기준, 2026-11~12월 실장·국장급 인사 보도 대조(경제조정실장 교체 외 변경 확인 없음)",
+   "note": "2026-10-13 정무위 국정감사 증인 선서·간부 소개 명단 기준, 2026-11~12월 실장·국장급 인사 보도 대조(경제조정실장 교체 외 변경 확인 없음) | 동명이인 확정(2026-12-26 대조: 국조실 이동훈 1972생·고려대 행정 vs 금융위 이동훈 1971생·서울대 경제, 행시44회 동기, 병합 금지)",
    "from_file": "from-working1.csv"
   },
   {
@@ -7752,7 +7752,7 @@
    "source_url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261224_0003923726",
    "date": "2026-12-24",
    "contact": "",
-   "note": "2026-12-28자 임명 보도 ; 2026-12-24 임명 12-28자; 후임 대변인 인선까지 대변인 겸직 | 규제기관",
+   "note": "2026-12-28자 임명 보도 ; 2026-12-24 임명 12-28자; 후임 대변인 인선까지 대변인 겸직 | 규제기관 | 동명이인 확정(2026-12-26 대조: 국조실 이동훈 1972생·고려대 행정 vs 금융위 이동훈 1971생·서울대 경제, 행시44회 동기, 병합 금지)",
    "from_file": "from-working2.csv"
   },
   {
@@ -16382,6 +16382,210 @@
    "contact": "",
    "note": "교육부·국립국제교육원 제3차 특수외국어 교육 진흥 기본계획 보도자료 원장 표기(정책브리핑)",
    "from_file": "delta-0654-swarm/rows-new.csv"
+  },
+  {
+   "name": "김성훈",
+   "org": "한국에너지공단",
+   "title": "기획조정처장",
+   "layer": "현직-실무",
+   "issue": "공단 기획·조정·예산",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것; 본체 동명이인 1행(인사혁신처/차장)과 병합 금지",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "김상준",
+   "org": "한국에너지공단",
+   "title": "풍력총괄처장",
+   "layer": "현직-실무",
+   "issue": "풍력 보급 총괄",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "김익표",
+   "org": "한국에너지공단",
+   "title": "재생보급지원사업처장",
+   "layer": "현직-실무",
+   "issue": "재생에너지 보급 지원사업",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "양정훈",
+   "org": "한국에너지공단",
+   "title": "햇빛소득융자처장",
+   "layer": "현직-실무",
+   "issue": "햇빛소득 융자",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "김진호",
+   "org": "한국에너지공단",
+   "title": "계약시장처장 직무대리",
+   "layer": "현직-실무",
+   "issue": "계약시장 운영",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "김진수",
+   "org": "한국에너지공단",
+   "title": "재생보급추진처장",
+   "layer": "현직-실무",
+   "issue": "재생에너지 보급 추진",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "권태흔",
+   "org": "한국에너지공단",
+   "title": "해상풍력정책처장",
+   "layer": "현직-실무",
+   "issue": "해상풍력 정책",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "양덕환",
+   "org": "한국에너지공단",
+   "title": "해상풍력산업처장",
+   "layer": "현직-실무",
+   "issue": "해상풍력 산업",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "김대환",
+   "org": "한국에너지공단",
+   "title": "수요효율정책처장",
+   "layer": "현직-실무",
+   "issue": "에너지 수요효율 정책",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "임도연",
+   "org": "한국에너지공단",
+   "title": "산업에너지처장",
+   "layer": "현직-실무",
+   "issue": "산업부문 에너지효율",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "백길남",
+   "org": "한국에너지공단",
+   "title": "건물에너지처장",
+   "layer": "현직-실무",
+   "issue": "건물부문 에너지효율",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "고유승",
+   "org": "한국에너지공단",
+   "title": "수송에너지처장",
+   "layer": "현직-실무",
+   "issue": "수송부문 에너지효율",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "최국영",
+   "org": "한국에너지공단",
+   "title": "효율기술처장",
+   "layer": "현직-실무",
+   "issue": "에너지효율 기술",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "이영섭",
+   "org": "한국에너지공단",
+   "title": "국제협력처장 직무대리",
+   "layer": "현직-실무",
+   "issue": "국제협력",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "한승희",
+   "org": "한국에너지공단",
+   "title": "에너지복지처장",
+   "layer": "현직-실무",
+   "issue": "에너지복지·바우처",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "김양현",
+   "org": "한국에너지공단",
+   "title": "자금융자처장",
+   "layer": "현직-실무",
+   "issue": "에너지 자금 융자",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
+  },
+  {
+   "name": "정종일",
+   "org": "한국에너지공단",
+   "title": "글로벌안전검사기술처장",
+   "layer": "현직-실무",
+   "issue": "안전검사 기술·글로벌",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376550",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "한국에너지공단 공식 보도자료 '한국에너지공단 인사'(2026-12-23 등록, 공식 목록 확인) 부서장 전보, 2027-01-01자 발령 예정; 병합 시 발령일 전에는 예정으로 읽을 것",
+   "from_file": "delta-0754-swarm/rows-new.csv"
   }
  ]
 }
