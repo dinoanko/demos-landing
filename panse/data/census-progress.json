@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 05:54 KST",
+ "generatedAt": "2026-12-26 06:54 KST",
  "orgsTotal": 9809,
  "websiteHeld": 2112,
  "status": {
@@ -7,8 +7,8 @@
   "대기": 7791,
   "채널부분-재순회대기": 164,
   "배정": 54,
-  "심층부분-재순회대기": 48,
-  "채널조사완료-심층대기": 160,
+  "심층부분-재순회대기": 51,
+  "채널조사완료-심층대기": 157,
   "주소확보-순회대기": 1501
  },
  "addressConfirmedNew": 197,
@@ -551,5 +551,26 @@
   "queue_total": 18413,
   "approval_pending": 1,
   "note": "rank151 참여연대·152 환경운동연합 부분확인, 153 한국시니어클럽협회 홈페이지 무응답. 간선후보 116행 후보층 합산 금지. 여섯 쌍 본간선 Δ 전부 0. ksnre 승인 카드 1건 대기 유지. 인사혁신처 박용수 차장 행 전관 정정(후임 김성훈 공식 확인)."
+ },
+ "swarm0654": {
+  "hosts": 3,
+  "ranks": [
+   156,
+   157,
+   159
+  ],
+  "edge_candidate_rows": 354,
+  "live_edges_delta": 0,
+  "social_posts": 1584,
+  "social_delta": 88,
+  "social_edges": 974,
+  "govkol_rows": 1334,
+  "govkol_delta": 19,
+  "current_total": 1153,
+  "vacancy_fills_confirmed": 0,
+  "approval_pending": 0,
+  "note": "rank156 tvba 인간확인 보안절차로 부분확인, 157 kasfi 기존 전수 승계+보강, 159 kaib 부분확인. 간선후보 354행 후보층 합산 금지. 여섯 쌍 본간선 Δ 전부 0. 승인 카드 대기 0건. 정부KOL 국민연금공단 16행은 2027-01-01자 발령 예정 명시.",
+  "registry_total": 18504,
+  "queue_total": 18413
  }
 }
