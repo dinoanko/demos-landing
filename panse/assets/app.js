@@ -93,17 +93,20 @@
 
   function boot() {
     var bootEl = $('#boot');
+    // 메뉴는 데이터 로드와 무관하게 먼저 바인딩한다. meta/news fetch가 느리거나
+    // 실패해도 탭 클릭으로 화면은 바뀌어야 한다.
+    initTabs();
+    activateView(viewFromHash(), true);
     ensure(['meta', 'news'])
       .then(function () {
         initHero();
-        initTabs();
         initRadar();
         initFooter();
         initWaitlist();
         initShortcuts();
 
         if (bootEl) bootEl.style.display = 'none';
-        activateView(viewFromHash(), true);
+        activateView(state.view, true);
       })
       .catch(function (err) {
         console.error('[panse] data load failed', err);
@@ -191,6 +194,8 @@
   }
 
   function initTabs() {
+    if (INITED.tabs) return;
+    INITED.tabs = true;
     $all('.vt').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var v = btn.getAttribute('data-view');
@@ -230,8 +235,10 @@
       if (v === 'graph' && window.PANSE_GRAPH) window.PANSE_GRAPH.render();
     }).catch(function (err) { console.error('[panse] view load failed', v, err); });
     if (!initial) {
-      var heroEl = $('.hero');
-      window.scrollTo(0, heroEl ? Math.max(0, heroEl.offsetHeight) : 0);
+      // 랜딩(hero)으로 되돌아가지 않게 탭 바 바로 아래, 선택한 뷰 머리부터 보여준다.
+      var tabsEl = $('#viewtabs');
+      var y = tabsEl ? tabsEl.getBoundingClientRect().top + window.pageYOffset - 56 : 0;
+      window.scrollTo(0, Math.max(0, y));
     }
   }
 
