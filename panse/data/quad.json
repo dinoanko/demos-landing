@@ -98,5 +98,38 @@
   "grade_B": 2621,
   "grade_C": 2,
   "source": "panse-gov-edges-2026-12-25/delta-1554/summary.json"
+ },
+ "govAxisMerge1654": {
+  "note": "2026-12-25 16:54 병목루프: 동석 접촉층 정부 노드 옛이름·약칭 병합(산업통상자원부→산업통상부, 인권위원회→국가인권위원회, 전라북도→전북특별자치도, 강원도→강원특별자치도, 서울시→서울특별시) 후 재계량. 한국생산성본부·영화진흥위원회는 중앙행정기관에서 공공기관 층으로 재분류. 접촉층이라 본 간선(0)과 합산 금지, 정부 축 정의 확정 전 후보 표기.",
+  "copresence_promotable_after_merge": {
+   "org-gov": {
+    "before": 3610,
+    "after_merge": 3583,
+    "collapsed": 27
+   },
+   "company-gov": {
+    "before": 1480,
+    "after_merge": 1451,
+    "collapsed": 29
+   },
+   "gov-assembly": {
+    "before": 10463,
+    "after_merge": 10417,
+    "collapsed": 46
+   }
+  },
+  "strict_central_local_after_merge": {
+   "org-gov": {
+    "pairs": 2543,
+    "events_ge2": 1041
+   },
+   "company-gov": {
+    "pairs": 1079,
+    "events_ge2": 317
+   }
+  },
+  "gov_entities_before": 148,
+  "gov_entities_after": 146,
+  "source": "bottleneck-log/2026-12-25-1654-gov-merge.csv + panse-held-edges-2026-12-25/edges-seminar-copresence.csv"
  }
 }
