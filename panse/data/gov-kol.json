@@ -1,10 +1,10 @@
 {
  "stats": {
   "generatedAt": "2026-12-25",
-  "total_rows": 1239,
+  "total_rows": 1252,
   "by_layer": {
    "현직": 250,
-   "현직-실무": 809,
+   "현직-실무": 822,
    "공석": 23,
    "공석-미확인": 3,
    "미확인-출석당시": 32,
@@ -32,11 +32,11 @@
     47
    ],
    [
-    "국토교통부",
-    46
+    "보건복지부",
+    47
    ],
    [
-    "보건복지부",
+    "국토교통부",
     46
    ],
    [
@@ -106,11 +106,11 @@
     49
    ],
    [
-    "국토교통부",
-    43
+    "보건복지부",
+    44
    ],
    [
-    "보건복지부",
+    "국토교통부",
     43
    ],
    [
@@ -198,6 +198,10 @@
     6
    ],
    [
+    "국가유산청",
+    5
+   ],
+   [
     "국방부",
     5
    ],
@@ -206,7 +210,15 @@
     5
    ],
    [
+    "산림청",
+    5
+   ],
+   [
     "식품의약품안전처",
+    5
+   ],
+   [
+    "우주항공청",
     5
    ],
    [
@@ -240,18 +252,6 @@
    [
     "해양경찰청",
     3
-   ],
-   [
-    "국가데이터처",
-    2
-   ],
-   [
-    "농촌진흥청",
-    2
-   ],
-   [
-    "우정사업본부",
-    2
    ]
   ],
   "vacancies": [
@@ -371,8 +371,8 @@
     "note": "김규성 원장 2026-12-02 산업통상부 무역투자실장 전보(산업부 공식 인사발령), 박종섭 표준정책국장이 원장 직무대리(본체 기수록). 원장 본직 공석 행이 본체에 없어 신설"
    }
   ],
-  "current_with_source": 1056,
-  "current_total": 1059
+  "current_with_source": 1069,
+  "current_total": 1072
  },
  "people": [
   {
@@ -15242,6 +15242,162 @@
    "contact": "",
    "note": "김규성 원장 2026-12-02 산업통상부 무역투자실장 전보(산업부 공식 인사발령), 박종섭 표준정책국장이 원장 직무대리(본체 기수록). 원장 본직 공석 행이 본체에 없어 신설",
    "from_file": "delta-2354-swarm/additions.csv"
+  },
+  {
+   "name": "채수희",
+   "org": "국가유산청",
+   "title": "기획조정관",
+   "layer": "현직-실무",
+   "issue": "국가유산 정책 기획·예산·조직 총괄",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156741468&pWise=mSub&pWiseSub=C9",
+   "date": "2026-01-27",
+   "contact": "",
+   "note": "정책브리핑 국가유산청 공식 인사발령(2026-01-27자 국장급 전보). 본체 국가유산청은 청장·차장 2명뿐이라 실무 국장급 빈칸 충원. 이후 국장급 전보 색인에서 교체 확인 안 됨",
+   "from_file": "delta-0054-swarm/additions.csv"
+  },
+  {
+   "name": "이길배",
+   "org": "국가유산청",
+   "title": "유산정책국장",
+   "layer": "현직-실무",
+   "issue": "국가유산 정책·제도·역사왜곡 대응 총괄",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156741468&pWise=mSub&pWiseSub=C9",
+   "date": "2026-01-27",
+   "contact": "",
+   "note": "정책브리핑 국가유산청 공식 인사발령(2026-01-27자). 2026-12-15 국가유산청 보도자료도 유산정책국장 주재 전담팀을 명시하나 성명은 미표기라 현직 유지 근거는 발령+후속 교체 색인 없음으로 병기",
+   "from_file": "delta-0054-swarm/additions.csv"
+  },
+  {
+   "name": "윤순호",
+   "org": "국가유산청",
+   "title": "문화유산국장",
+   "layer": "현직-실무",
+   "issue": "문화유산 보존·수리·발굴 정책",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156741468&pWise=mSub&pWiseSub=C9",
+   "date": "2026-01-27",
+   "contact": "",
+   "note": "정책브리핑 국가유산청 공식 인사발령(2026-01-27자 국장급 전보). 이후 교체 색인 미확인",
+   "from_file": "delta-0054-swarm/additions.csv"
+  },
+  {
+   "name": "황권순",
+   "org": "국가유산청",
+   "title": "무형유산국장",
+   "layer": "현직-실무",
+   "issue": "무형유산 전승·활용 정책",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156741468&pWise=mSub&pWiseSub=C9",
+   "date": "2026-01-27",
+   "contact": "",
+   "note": "정책브리핑 국가유산청 공식 인사발령(2026-01-27자 국장급 전보). 이후 교체 색인 미확인",
+   "from_file": "delta-0054-swarm/additions.csv"
+  },
+  {
+   "name": "장홍태",
+   "org": "우주항공청",
+   "title": "기획조정관",
+   "layer": "현직-실무",
+   "issue": "우주항공 정책 기획·예산·국회 대응 총괄",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156763110",
+   "date": "2026-05-22",
+   "contact": "",
+   "note": "정책브리핑 우주항공청 공식 인사(2026-05-22자 국장급 승진). 본체 우주항공청은 청장·차장 2명뿐이라 실무 국장급 빈칸 충원",
+   "from_file": "delta-0054-swarm/additions.csv"
+  },
+  {
+   "name": "이효희",
+   "org": "우주항공청",
+   "title": "우주항공산업국장",
+   "layer": "현직-실무",
+   "issue": "우주항공 산업 육성·기업 지원",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156763110",
+   "date": "2026-05-22",
+   "contact": "",
+   "note": "정책브리핑 우주항공청 공식 인사(2026-05-22자 국장급 승진)",
+   "from_file": "delta-0054-swarm/additions.csv"
+  },
+  {
+   "name": "이재흔",
+   "org": "우주항공청",
+   "title": "우주항공정책국장",
+   "layer": "현직-실무",
+   "issue": "우주항공 정책·국제협력·규범",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788726",
+   "date": "2026-11-16",
+   "contact": "",
+   "note": "정책브리핑 우주항공청 공식 국장급 인사(2026-11-10 발표, 11-16자)",
+   "from_file": "delta-0054-swarm/additions.csv"
+  },
+  {
+   "name": "한창헌",
+   "org": "우주항공청",
+   "title": "항공혁신부문장",
+   "layer": "현직-실무",
+   "issue": "항공 혁신·도심항공교통 정책",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156738678",
+   "date": "2026-01-01",
+   "contact": "",
+   "note": "정책브리핑 우주항공청 공식 국과장급 인사(2026-01-01자 국장급). 기준일이 오래돼 후속 교체 여부는 색인에서 확인 안 됨을 병기",
+   "from_file": "delta-0054-swarm/additions.csv"
+  },
+  {
+   "name": "임영석",
+   "org": "산림청",
+   "title": "기획조정관",
+   "layer": "현직-실무",
+   "issue": "산림 정책 기획·예산·청렴 총괄",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156773652",
+   "date": "2026-08-07",
+   "contact": "",
+   "note": "정책브리핑 산림청 공식 인사발령(2026-08-07자 국장급 승진). 2026-12-10·12-15 산림청 보도자료에서도 임영석 기획조정관 현직 확인. 본체 산림청은 청장·차장 2명뿐",
+   "from_file": "delta-0054-swarm/additions.csv"
+  },
+  {
+   "name": "이광호",
+   "org": "산림청",
+   "title": "산림보호국장",
+   "layer": "현직-실무",
+   "issue": "산불·산림병해충·산림재난 대응",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156741574",
+   "date": "2026-01-28",
+   "contact": "",
+   "note": "정책브리핑 산림청 공식 인사발령(2026-01-28자 국장급 전보). 본체 국가교육위원회 상임위원 이광호와 동명이인으로 병합 금지, 별도 인물 행",
+   "from_file": "delta-0054-swarm/additions.csv"
+  },
+  {
+   "name": "이상익",
+   "org": "산림청",
+   "title": "산림산업정책국장",
+   "layer": "현직-실무",
+   "issue": "임업·목재산업·국유림 경영 정책",
+   "source_url": "https://www.pcafrp.go.kr/boardDownload.es?mid=a10402000000&bid=0001&list_no=2343&seq=2",
+   "date": "2026-06-25",
+   "contact": "",
+   "note": "농어업·농어촌특별위원회 공식 보도자료(2026-06-25) 산림청 산림산업정책국장 이상익 명시. 이후 교체 색인 미확인 병기",
+   "from_file": "delta-0054-swarm/additions.csv"
+  },
+  {
+   "name": "조영희",
+   "org": "산림청",
+   "title": "산림복지국장",
+   "layer": "현직-실무",
+   "issue": "산림복지·휴양·산지관리 정책",
+   "source_url": "https://m.korea.kr/news/pressReleaseView.do?newsId=156790077&pWise=mSub&pWiseSub=C5",
+   "date": "2026-11-20",
+   "contact": "",
+   "note": "정책브리핑 산림청 공식 보도자료(2026-11-20) 조영희 산림복지국장 명시, 2026-10-28 산림복지 공공기관 통합 보도자료에서도 동일 직위",
+   "from_file": "delta-0054-swarm/additions.csv"
+  },
+  {
+   "name": "손호준",
+   "org": "보건복지부",
+   "title": "인구·사회서비스정책실장",
+   "layer": "현직-실무",
+   "issue": "인구정책·사회서비스·돌봄 정책 총괄",
+   "source_url": "https://www.yna.co.kr/view/AKR20261223111700530",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "직위 정정: 본체 보건복지부 연금정책관 행 교체용. 2026-12-23 실장급 승진 인사 발표(연합뉴스), 발령일자는 2026-12-28로 보도돼 발령 전 정정 예정 행임을 명시. 연금정책관 후임은 미확인",
+   "from_file": "delta-0054-swarm/additions.csv"
   }
  ]
 }
