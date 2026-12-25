@@ -1,0 +1,67 @@
+{
+ "generatedAt": "2026-12-25",
+ "checked": "2026-12-25 13:54 KST 배치",
+ "rule": "정규화 후 정확 일치만 검증 매칭. 공동주최·증인 출석은 입장·동의가 아니다. 약칭·절단·옛이름은 미대조로 남겼다.",
+ "merged_unique_pairs": {
+  "org-assembly": 4879,
+  "company-assembly": 3622,
+  "gov-assembly": 839,
+  "overlap_both_sources": 110
+ },
+ "seminar": {
+  "denominator_host_rows": 22585,
+  "classified": {
+   "미대조": 18142,
+   "단체": 2772,
+   "충돌-보류": 557,
+   "기업": 822,
+   "정부": 292
+  },
+  "cohost_pairs": {
+   "company-assembly": 1904,
+   "gov-assembly": 653,
+   "org-assembly": 4484
+  },
+  "unmatched_ratio": 0.8033
+ },
+ "witness": {
+  "denominator_pairs": 29173,
+  "affiliation_filled": 28271,
+  "by_class": {
+   "org": {
+    "unique_affiliations": 95,
+    "unique_edges": 453
+   },
+   "company": {
+    "unique_affiliations": 305,
+    "unique_edges": 1735
+   },
+   "gov": {
+    "unique_affiliations": 19,
+    "unique_edges": 221
+   },
+   "충돌-보류": {
+    "unique_affiliations": 33,
+    "unique_edges": 0
+   },
+   "미대조": {
+    "unique_affiliations": 4301,
+    "unique_edges": 0
+   }
+  },
+  "unmatched_rate": 0.8231
+ },
+ "caveats": [
+  "기업 마스터(entity-registry company 4,433)에 노조·연구원·지방정부·대학·정부 부처가 섞여 company-assembly 3,622쌍은 마스터 기준 분류이며 기업 실체 검증이 아니다. 정제 전 라이브 그래프 승격 금지.",
+  "정부 마스터 committee에 국회 상임위가 섞여 gov-assembly 839쌍 일부는 의회 내부일 수 있다.",
+  "충돌-보류(세미나 557행, 증인 663쌍)는 승격 제외. 증인 충돌 중 company+gov 519쌍은 부처가 기업 마스터에 중복 등재된 것.",
+  "미대조 세미나 80.3%·증인 82.3%: 약칭·옛이름·절단·마스터 미수록. 약칭/옛이름 매핑표가 다음 병목.",
+  "quad.json 기존 간선 수(내부 그래프 pairKinds)와 정의가 달라 합산하지 않았다. 이 파일은 승격 후보 층이다."
+ ],
+ "files": [
+  "seminar-host-classified.csv",
+  "seminar-cohost-edges.csv",
+  "witness-affiliation-classified.csv",
+  "witness-edges.csv"
+ ]
+}
