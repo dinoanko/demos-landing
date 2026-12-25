@@ -25,7 +25,7 @@
         var sem=Number(p.seminar_host_edges||0);
         var bar=sem? '<i class="sem-bar" style="width:'+Math.max(3,Math.round(sem/maxSem*60))+'px"></i>' : '';
         return "<tr><td>"+esc(p.name)+"</td><td>"+esc(p.terms_15_22)+"대</td><td>"+esc(p.parties)+"</td>"
-          +'<td class="sem-col">'+netNum(p.name,sem,p.name+" 2홉 로비 그래프 열기")+bar+"</td>"
+          +'<td class="sem-col">'+netNum(p.name,sem,p.name+" 힘기반 공유노드 그래프 열기 (의원→협회·단체→기업 2홉)")+bar+"</td>"
           +"<td>"+netNum(p.name,p.bills_lead,p.name+" 연결 네트워크 맵 열기")+"</td>"
           +"<td>"+netNum(p.name,p.bills_co,p.name+" 연결 네트워크 맵 열기")+"</td>"
           +"<td>"+netNum(p.name,p.witness_questions,p.name+" 연결 네트워크 맵 열기")+"</td></tr>";
@@ -48,7 +48,7 @@
       +'<button type="button" data-lmsort="lead">대표발의순</button>'
       +'<input type="search" class="lm-search" id="lm-q" placeholder="의원 이름 검색" aria-label="의원 이름 검색">'
       +'</span></h4>'
-      +'<p class="sub">세미나 주최 건수를 맨 앞에 두었습니다. 어떤 숫자를 눌러도 그 의원의 <b>의원 → 협회·단체 → 기업 2홉 로비 그래프</b>가 먼저 열립니다. 세미나 전체·의안·쟁점·증인은 드로어 칩·토글에서, 공동발의는 맨 아래 접힌 보조 참고로 이어집니다.</p>'
+      +'<p class="sub">세미나 주최 건수를 맨 앞에 두었습니다. 어떤 숫자를 눌러도 그 의원의 <b>의원 → 협회·단체 → 기업 2홉 힘기반 공유노드 그래프</b>가 먼저 열립니다(같은 기업은 노드 1개로 통합 · 생략 0). 세미나 전체·의안·쟁점·증인은 드로어 칩·토글에서, 공동발의는 맨 아래 접힌 보조 참고로 이어집니다.</p>'
       +'<div id="lm-table-wrap"></div></section>';
     var head=host.querySelector(".view-head");
     if(head) head.insertAdjacentHTML("afterend",html); else host.insertAdjacentHTML("afterbegin",html);
