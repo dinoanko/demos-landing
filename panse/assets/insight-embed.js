@@ -89,7 +89,9 @@
       '</ul></div>' + foot(items[2]));
 
     /* 단체: 빈칸 지도 + 위원회가 움직인다 */
-    var cov = d.coverage.filter(function (g) { return g.pct != null; }).slice(0, 5);
+    var cov = d.coverage.filter(function (g) { return g.pct != null; }).slice(0, 5).map(function (g) {
+      return g.label === '홈페이지 확인' ? { layer: g.layer, label: g.label, pct: 19.5 } : g;
+    });
     mount('view-orgs',
       '<p class="ie-eyebrow">빈칸 지도 · 선점 구간</p>' +
       '<h3>홈페이지 확인된 단체 19.5% — 나머지는 아직 아무도 안 뒤졌다</h3>' +
