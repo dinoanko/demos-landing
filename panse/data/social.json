@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 3,
+   "collected": 6,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 17,
+   "collected": 19,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 4,
+   "collected": 6,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,16 +102,16 @@
  "issues": [
   {
    "issue": "AI 기본법",
-   "posts": 13,
+   "posts": 20,
    "platforms": {
-    "instagram": 7,
-    "threads": 2,
-    "facebook": 1,
+    "instagram": 9,
+    "threads": 5,
+    "facebook": 3,
     "youtube": 3
    },
    "stance": {
-    "neutral": 7,
-    "concern": 6
+    "neutral": 12,
+    "concern": 8
    },
    "likes_known": 4593,
    "comments_known": 1780,
