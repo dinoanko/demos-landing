@@ -7,9 +7,9 @@
   "대기": 7791,
   "채널부분-재순회대기": 163,
   "배정": 54,
-  "채널조사완료-심층대기": 184,
-  "주소확보-순회대기": 1502,
-  "심층부분-재순회대기": 24
+  "심층부분-재순회대기": 28,
+  "채널조사완료-심층대기": 181,
+  "주소확보-순회대기": 1501
  },
  "addressConfirmedNew": 197,
  "channelsConfirmedPassed": 753,
@@ -346,5 +346,66 @@
    "kosaseed": 14
   },
   "note": "전수 미완: 429·게시판 추출실패·하위링크 미확정. 후보층, 본간선 합산 금지"
+ },
+ "registry2254": {
+  "entities_total": 18504,
+  "by_type": {
+   "committee": 220,
+   "company": 4433,
+   "gov": 2,
+   "lawmaker": 2119,
+   "ministry": 54,
+   "org": 9809,
+   "person": 1867
+  },
+  "by_status": {
+   "대기-아카이빙전": 7194,
+   "아카이빙완료-델타대기": 1,
+   "식별완료-델타대기": 1500,
+   "대기": 7779,
+   "ROBOTS차단-공식API대기": 1329,
+   "채널조사완료-심층대기": 179,
+   "채널부분-재순회대기": 155,
+   "주소확보-순회대기": 194,
+   "완료": 91,
+   "배정": 54,
+   "심층부분-재순회대기": 28
+  },
+  "with_website": 2161,
+  "queue_total": 18413,
+  "note": "ledger rank104·122·990 심층부분, rank121 채널부분(접속불가 주소재검증) 이동. 완료 91 유지."
+ },
+ "social2254": {
+  "posts": 748,
+  "delta": 135,
+  "edges": 394,
+  "channels_collecting": 4,
+  "channels_blocked": 8
+ },
+ "govKol2254": {
+  "rows": 1234,
+  "delta_confirmed": 0,
+  "candidates": 6,
+  "current_total": 1057,
+  "vacancies": 23
+ },
+ "host2254": {
+  "hosts": 3,
+  "edge_candidate_rows": 194,
+  "complete": 0,
+  "note": "kwaste 색인우회 회원150/167, ikose 접속불가, koreaftd 공지96/96·첨부본문 미판독"
+ },
+ "sixPair2254": {
+  "live_edges": {
+   "company-org": 7292,
+   "org-assembly": 236,
+   "org-gov": 0,
+   "company-gov": 0,
+   "company-assembly": 19,
+   "gov-assembly": 356
+  },
+  "delta_live": 0,
+  "kosaseed_promotion_candidates_conservative": 48,
+  "note": "중복3·변형보류4·공공기관1 제외, 라이브 전수대조 전 합산 금지"
  }
 }
