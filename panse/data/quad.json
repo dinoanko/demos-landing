@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 01:54 KST",
+ "generatedAt": "2026-12-26 02:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -516,6 +516,39 @@
    }
   ],
   "edge_candidate_rows_total": 1588,
+  "live_edges_delta": 0
+ },
+ "hostCensus0154": {
+  "note": "2026-12-26 01:54 호스트 3곳(rank133 kampa·135 culinary·136 ceo-korea, 신규 호스트 상한 3 준수, 신규 승인 카드 0건, 기존 ksnre 카드 1건 대기 유지). 간선 후보 108행은 후보층, 본간선 합산 금지. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": [
+   {
+    "rank": 133,
+    "org": "한국자율제조플랫폼협회",
+    "host": "kampa.or.kr",
+    "verdict": "부분 완료",
+    "edge_candidate_rows": 27,
+    "note": "호스트 HTTPS 접속불가, 회원 명명 17곳(명시 11), 주장 34개와 실측 분리"
+   },
+   {
+    "rank": 135,
+    "org": "한국조리학회",
+    "host": "culinary.re.kr",
+    "verdict": "부분 완료",
+    "edge_candidate_rows": 34,
+    "notices_listed": 209,
+    "note": "게시판 3종 목록 전수, 본문 4건, 429로 추가 본문 중단, 회원 2,000여 명 주장만 기록"
+   },
+   {
+    "rank": 136,
+    "org": "한국중소기업발전협회",
+    "host": "ceo-korea.org",
+    "verdict": "부분 완료",
+    "edge_candidate_rows": 47,
+    "sitemap_urls": 895,
+    "note": "sitemap 전수, 임직원 13명, 회원명단 부재·회원수 미공개, 상세 본문 858건 미완"
+   }
+  ],
+  "edge_candidate_rows_total": 108,
   "live_edges_delta": 0
  }
 }
