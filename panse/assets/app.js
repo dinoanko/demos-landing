@@ -952,22 +952,9 @@
   }
 
   function initShifts() {
-    var shifts = DATA.stances.shifts, stances = DATA.stances.stances;
+    var shifts = DATA.stances.shifts;
     var audit = DATA.stances.shiftAudit || {};
 
-    // matrix aggregation (파이프라인 입장 265)
-    var byIssue = {};
-    stances.forEach(function (s) {
-      var r = byIssue[s.issue] || (byIssue[s.issue] = { issue: s.issue, total: 0, counts: {}, orgs: {} });
-      r.total++; r.counts[s.label] = (r.counts[s.label] || 0) + 1;
-      var om = r.orgs[s.label] || (r.orgs[s.label] = {});
-      om[s.org] = (om[s.org] || 0) + 1;
-    });
-    var rows = Object.keys(byIssue).map(function (k) { return byIssue[k]; }).sort(function (a, b) { return b.total - a.total; });
-    state._matrix = rows;
-    var splitCount = rows.filter(function (r) {
-      return ((r.counts.for || 0) + (r.counts.conditional_for || 0)) > 0 && ((r.counts.against || 0) + (r.counts.concern || 0)) > 0;
-    }).length;
 
     var c = DATA.meta.counts;
     $('#shifts-head-stats').innerHTML = statHtml([
@@ -1013,36 +1000,6 @@
     // ---- 단체 DB 부모 쟁점 ----
     renderParents();
 
-    // ---- 파이프라인 입장 265 진영 지형 ----
-    $('#matrix-legend').innerHTML = LABEL_ORDER.map(function (k) {
-      return '<span><i style="background:' + LABEL_COLOR[k] + '"></i>' + LABEL_KO[k] + '</span>';
-    }).join('') + '<span style="color:var(--accent)">찬반 공존 = 찬성·조건부와 우려·반대가 같은 쟁점에 공존</span>';
-
-    var mx = $('#issue-matrix');
-    mx.innerHTML = rows.map(function (r, idx) {
-      var isSplit = ((r.counts.for || 0) + (r.counts.conditional_for || 0)) > 0 && ((r.counts.against || 0) + (r.counts.concern || 0)) > 0;
-      var bar = LABEL_ORDER.filter(function (l) { return r.counts[l]; }).map(function (l) {
-        var pct = (r.counts[l] / r.total * 100).toFixed(1);
-        return '<i style="width:' + pct + '%;background:' + LABEL_COLOR[l] + '" title="' + LABEL_KO[l] + ' ' + r.counts[l] + '"></i>';
-      }).join('');
-      var detail = LABEL_ORDER.filter(function (l) { return r.counts[l]; }).map(function (l) {
-        var orgs = Object.keys(r.orgs[l]).sort(function (a, b) { return r.orgs[l][b] - r.orgs[l][a]; });
-        return '<div class="mx-group"><span class="label-pill lp-' + l + ' mx-label">' + LABEL_KO[l] + ' ' + r.counts[l] + '</span>' +
-          '<span class="mx-orgs">' + orgs.map(function (o) { return esc(o) + (r.orgs[l][o] > 1 ? ' <span class="mono" style="font-size:10px;color:#928c7f">×' + r.orgs[l][o] + '</span>' : ''); }).join(' · ') + '</span></div>';
-      }).join('');
-      return '<div class="matrix-row" data-idx="' + idx + '">' +
-        '<button type="button" class="matrix-btn" aria-expanded="false">' +
-        '<span class="matrix-name">' + esc(r.issue) + (isSplit ? '<span class="split-flag">분화</span>' : '') + '</span>' +
-        '<span class="matrix-bar">' + bar + '</span>' +
-        '<span class="matrix-total">' + r.total + '</span></button>' +
-        '<div class="matrix-detail">' + detail + '</div></div>';
-    }).join('');
-    mx.addEventListener('click', function (e) {
-      var btn = e.target.closest('.matrix-btn'); if (!btn) return;
-      var row = btn.closest('.matrix-row');
-      var open = row.classList.toggle('open');
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
   }
 
   function filteredLedger() {

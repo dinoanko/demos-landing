@@ -17,7 +17,7 @@
   function shortTs(ts) { ts = String(ts || ''); return ts.length >= 16 ? ts.slice(5, 10).replace('-', '.') + ' ' + ts.slice(11, 16) : ts.slice(0, 10); }
   function day(d) { return String(d || '').slice(0, 10).replace(/-/g, '.'); }
 
-  var state = { chip: '', urg: 'HM', q: '', page: 1, size: 10 };
+  var state = { chip: '', urg: 'HM', q: '', page: 1, size: 10, pickOpen: false, wkLabel: '' };
   var CTX = null;
   var BUILT = false;
   var NEWS = [];
@@ -63,7 +63,7 @@
     var host = document.getElementById('brief-chips');
     if (!host) return;
     var trends = CTX.ins.trend || [];
-    host.innerHTML = '<span class="bwk">트렌드 키워드</span>' +
+    host.innerHTML = '<span class="bwk">트렌드 키워드로 좁히기</span>' +
       '<button type="button" class="bchip' + (state.chip === '' ? ' active' : '') + '" data-chip="">전체 <span class="c">' + trends.length + '</span></button>' +
       trends.map(function (t) {
         return '<button type="button" class="bchip' + (state.chip === t.slug ? ' active' : '') + '" data-chip="' + esc(t.slug) + '">' + esc(t.ko) +
@@ -71,79 +71,262 @@
       }).join('');
   }
 
-  /* ---------------- 1PICK 카드 (캐릿 규제트렌드형) ---------------- */
-  function orgHitsFor(issueKo) {
-    var tokens = String(issueKo).split(/[\/·]/).map(function (x) { return x.trim(); }).filter(Boolean);
-    var out = (CTX.orgIssues.parents || []).filter(function (p) {
-      var hay = (p.name || '') + ' ' + (p.law || '');
-      return tokens.some(function (t) { return hay.indexOf(t) >= 0; });
+  /* ---------------- 오늘의 픽 — 20~30개 흐르는 레일 (핵심 한 줄 헤드라인) ---------------- */
+  var PICKS = [];
+  var WEEKS = [];
+  var SLBL = { for: '찬성', conditional_for: '조건부 찬성', concern: '우려', against: '반대', neutral: '중립' };
+  var WLBL = { '찬성': 'for', '조건부 찬성': 'conditional_for', '수정요구': 'concern', '반대': 'against', '건의': 'propose', '모니터링': 'monitor', '동향': 'monitor' };
+  var W_W = { '반대': 5, '수정요구': 4, '찬성': 3, '모니터링': 2, '건의': 1 };
+  var STOPW = {};
+  '정부 국회 기업 산업 시장 경제 내년 올해 오늘 이번 규제 법안 관련 대한 위한 통해 발의 대표발의 입법예고 개정 시행령 위원회 협회 기자 전체 뉴스 속보 종합 단독 사설 민생 정치 사회 국민'.split(' ').forEach(function (w) { STOPW[w] = 1; });
+  var NEWS_NOISE = ['시의회', '구의회', '정례회', '인사청문', '특검', '탄핵', '사설', '특징주', '마켓톡스', '증시', '뉴스새벽배송', '오늘장', '여론조사', '칼럼', '구청장', '군수', '경찰서', '소방서', '대학교', '캠퍼스', '축제', '선거', '후보', '수상', '취업'];
+  var NEWS_BOOST = ['규제', '개정', '시행령', '시행규칙', '과징금', '제재', '입법', '법안', '발의', '협회', '공정위', '개인정보', '반도체', '수출통제', '일몰', '행정예고', '고시', '처분', '위반', '불공정', '담합', '보호', '피해', '유출', '침해', '기준', '요건'];
+  var BILL_WORDS = ['의료', '경찰', '출입국', '표시·광고', '방송', '건설', '항공', '주민등록', '형법', '소송', '재해', '보험', '노동', '개인정보', '디지털', '금융', '환경', '에너지', '교육', '보건', '아동', '장애', '고용'];
+
+  function tidy(s) { return String(s == null ? '' : s).replace(/\s+/g, ' ').trim(); }
+  function clip(s, n) { s = tidy(s); return s.length > n ? s.slice(0, n - 1).replace(/[\s,·…]+$/, '') + '…' : s; }
+  function day2(iso) { return String(iso || '').slice(5, 10).replace('-', '.'); }
+  function kstDay(ms) { return new Date(ms + 9 * 3600 * 1000).toISOString().slice(0, 10); }
+  function addDay(iso, n) { return kstDay(Date.parse(iso + 'T00:00:00+09:00') + n * 86400000); }
+  function hostOf(u) { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } }
+  function contentTokens(t) {
+    var out = {};
+    tidy(t).replace(/[^0-9A-Za-z가-힣\s]/g, ' ').split(/\s+/).forEach(function (w) {
+      if (w.length >= 2 && !STOPW[w]) out[w] = 1;
     });
-    out.sort(function (a, b) { return (b.orgN || 0) - (a.orgN || 0); });
     return out;
   }
+  function shareTokens(a, b) { var n = 0; for (var k in a) if (b[k]) n++; return n; }
 
-  function pickCard(t, idx) {
-    var issueKo = issueKoOf(t.slug) || t.ko;
-    var arts = CTX.news.filter(function (a) { return (a.iss || []).indexOf(issueKo) >= 0; });
-    var u = { High: 0, Med: 0, Low: 0 };
-    arts.forEach(function (a) { if (u[a.u] != null) u[a.u]++; });
-    var sorted = arts.slice().sort(function (a, b) { return String(b.ts).localeCompare(String(a.ts)); });
-    var hi = sorted.filter(function (a) { return a.u === 'High'; })[0] || sorted[0];
-    var billHits = CTX.bills.filter(function (b) { return (b.issues || []).indexOf(issueKo) >= 0; })
-      .sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
-    var orgHits = orgHitsFor(issueKo).slice(0, 2);
-    var tags = '';
-    billHits.slice(0, 2).forEach(function (b) {
-      tags += '<span class="chip issue"><a href="#bill/' + enc(b.id) + '" title="' + esc(b.title) + '">' + esc(b.title.length > 26 ? b.title.slice(0, 26) + '…' : b.title) + '</a></span>';
+  var EVENT_W = { '제재/조사': 8, '입법/시행령': 4, '정책/보도자료': -6, '성명/의견서': -3, '세미나/토론회': -8, '일반뉴스': -4 };
+  function newsScore(a) {
+    var s = (Number(a.sc) || 0) * 10 + (EVENT_W[a.e] || 0), t = a.t || '';
+    NEWS_BOOST.forEach(function (k) { if (t.indexOf(k) >= 0) s += 3; });
+    NEWS_NOISE.forEach(function (k) { if (t.indexOf(k) >= 0) s -= 50; });
+    if (t.indexOf('입법예고') >= 0) s -= 100;
+    if ((a.iss || []).length) s += 15;
+    return s;
+  }
+  function billSalience(b) {
+    var t = b.title || '', s = 0;
+    BILL_WORDS.forEach(function (k) { if (t.indexOf(k) >= 0) s += 10; });
+    return s;
+  }
+  function billHeadline(b) {
+    var t = tidy(b.title);
+    if ((b.stage || '').indexOf('입법예고') === 0) {
+      return (b.proposer || b.committee || '정부') + ', 「' + t.replace(/\s*재?입법예고\s*$/, '') + '」 입법예고';
+    }
+    var isAmend = /일부개정법률안\s*$/.test(t);
+    var core = t.replace(/\s*일부개정법률안\s*$/, '').replace(/\s*법률안\s*$/, '');
+    var kind = isAmend ? '개정안' : '법안';
+    var who = b.proposer === '정부' ? '정부' : ((b.proposer || '') + ' 의원');
+    return who + ', 「' + core + '」 ' + kind + ' 발의';
+  }
+
+  function buildPicks() {
+    var snapMs = Date.parse(CTX.meta.snapshotIso || CTX.meta.generatedAt || '') || Date.now();
+    var DAY0 = kstDay(snapMs);
+    var snapKey = String(CTX.meta.snapshotIso || '').slice(0, 16);
+    var from2 = addDay(DAY0, -1);
+    var out = [];
+
+    /* ① High 규제 뉴스 — 최근 2일, 쟁점 태그 있음, 점수순 · 같은 사건은 한 장만 */
+    var news = CTX.news.filter(function (a) {
+      var d = String(a.ts || '').slice(0, 10);
+      if (a.u !== 'High') return false;
+      if (d < from2 || d > DAY0) return false;
+      if (snapKey && String(a.ts || '').slice(0, 16) > snapKey) return false;
+      return (a.iss || []).length > 0;
     });
-    orgHits.forEach(function (p) {
-      (p.orgs || []).slice(0, 1).forEach(function (o) {
-        tags += '<span class="chip org"><a href="#org/' + enc(o) + '" title="' + esc(p.name) + '">' + esc(o) + '</a></span>';
+    news.sort(function (x, y) { return newsScore(y) - newsScore(x) || String(y.ts).localeCompare(String(x.ts)); });
+    var taken = [];
+    news.forEach(function (a) {
+      if (taken.length >= 12) return;
+      var A = contentTokens(a.t);
+      if (taken.some(function (p) { return shareTokens(A, contentTokens(p.t)) >= 2; })) return;
+      taken.push(a);
+    });
+    taken.forEach(function (a) {
+      out.push({
+        cls: 'news', cat: 'HIGH 뉴스', head: clip(a.t, 96),
+        why: 'High 신호 · ' + (a.e || '뉴스') + ((a.iss || []).length ? ' · ' + a.iss.join(' · ') : ''),
+        src: a.o || '', date: day2(a.ts), href: a.url, iss: a.iss || []
       });
     });
-    if (billHits.length > 2) tags += '<span class="tl">법안 +' + (billHits.length - 2) + '</span>';
-    var whyText = hi ? '최신 ' + esc(hi.u) + ' “' + esc(hi.t.length > 84 ? hi.t.slice(0, 84) + '…' : hi.t) + '” — ' + esc(hi.o || '') + ' · ' + esc(shortTs(hi.ts)) : '최근 기사 없음';
-    return '<article class="bp-card">' +
-      '<div class="bp-top"><span class="bp-no">' + (idx + 1 < 10 ? '0' : '') + (idx + 1) + '</span>' +
-      '<span class="bp-badge">1PICK · 규제 트렌드</span><span class="bp-ratio">×' + esc(t.ratio) + '</span></div>' +
-      '<h3 class="bp-h"><button type="button" data-chip="' + esc(t.slug) + '">' + esc(issueKo) + ' — 최신 런 ' + num(t.latest) + '건, 평시 대비 ×' + esc(t.ratio) + '</button></h3>' +
-      '<p class="bp-line">전체 ' + num(t.all) + '건 중 최신 런 ' + num(t.latest) + '건 · High ' + num(u.High) + ' · Med ' + num(u.Med) + ' · Low ' + num(u.Low) + ' · 관련 의안 ' + num(billHits.length) + '건</p>' +
-      '<p class="bp-why"><b>왜 지금</b>' + whyText + '</p>' +
-      '<div class="bp-tags"><span class="tl">법안</span>' + (tags || '<span class="tl">태그된 의안 없음</span>') + '</div>' +
-      '<div class="bp-src">근거 news.json ' + num(arts.length) + '건 · bills.json ' + num(billHits.length) + '건 · 스냅샷 ' + esc(CTX.meta.snapshotLabel || '') + '</div>' +
-      '</article>';
+
+    /* ② 입법예고 — 부처별 1장 */
+    var notices = CTX.bills.filter(function (b) { return (b.stage || '').indexOf('입법예고') === 0 && b.date >= from2; });
+    notices.sort(function (x, y) {
+      var sx = ((x.issues || []).length ? 20 : 0) + (x.title.indexOf('시행령') >= 0 ? 5 : 0);
+      var sy = ((y.issues || []).length ? 20 : 0) + (y.title.indexOf('시행령') >= 0 ? 5 : 0);
+      return sy - sx || String(y.date).localeCompare(String(x.date)) || String(x.no || '').localeCompare(String(y.no || ''));
+    });
+    var seenDept = {}, nNotice = 0;
+    notices.forEach(function (b) {
+      if (nNotice >= 4) return;
+      var dept = b.proposer || b.committee || '';
+      if (seenDept[dept]) return;
+      seenDept[dept] = 1; nNotice++;
+      out.push({
+        cls: 'notice', cat: '입법예고', head: billHeadline(b),
+        why: '정부 입법예고 의견 수렴 · ' + (b.no || '') + ' · 소관 ' + dept,
+        src: dept, date: day2(b.date), href: b.url, iss: b.issues || []
+      });
+    });
+
+    /* ③ 의안 발의 — 최근 발의, 발의자별 1장 */
+    var sobi = CTX.bills.filter(function (b) { return b.stage === '계류의안' && b.date >= from2 && b.proposer && b.proposer !== '정부'; });
+    sobi.sort(function (x, y) {
+      return billSalience(y) - billSalience(x) || String(y.date).localeCompare(String(x.date)) || String(x.no || '').localeCompare(String(y.no || ''));
+    });
+    var seenProp = {}, nBill = 0;
+    sobi.forEach(function (b) {
+      if (nBill >= 4) return;
+      if (seenProp[b.proposer]) return;
+      seenProp[b.proposer] = 1; nBill++;
+      out.push({
+        cls: 'bill', cat: '의안 발의', head: billHeadline(b),
+        why: '최신 발의 · 국회 의안정보시스템' + (b.no ? ' · 의안번호 ' + b.no : ''),
+        src: (b.proposer || '') + ' 의원', date: day2(b.date), href: b.url, iss: b.issues || []
+      });
+    });
+
+    /* ④ 단체 상세 포인트 — 반대 2 · 수정요구 2 · 건의 2 (단체별 1장) */
+    var from5 = addDay(DAY0, -5);
+    var orows = (CTX.orgIssues.rows || []).filter(function (r) { return r[7] && r[7] >= from5 && r[7] <= DAY0; });
+    orows = orows.slice().sort(function (a, b) {
+      return (W_W[b[3]] || 0) - (W_W[a[3]] || 0) || String(b[7]).localeCompare(String(a[7]));
+    });
+    var quota = { '반대': 2, '수정요구': 2, '건의': 2 };
+    var usedOrg = {};
+    Object.keys(quota).forEach(function (lab) {
+      var c = 0;
+      orows.forEach(function (r) {
+        if (c >= quota[lab] || r[3] !== lab || usedOrg[r[0]]) return;
+        usedOrg[r[0]] = 1; c++;
+        var p = CTX.orgIssues.parents[r[1]];
+        var parts = [];
+        if (r[5]) parts.push('대상 ' + r[5]);
+        if (p && p.name && p.name !== r[5]) parts.push('쟁점 ' + p.name);
+        out.push({
+          cls: 'org', cat: '단체 ' + r[3], head: r[0] + ', “' + clip(r[2], 42) + '” ' + r[3],
+          why: parts.join(' · ') || '단체 DB 쟁점 원장',
+          src: '단체 DB 쟁점 원장 · ' + (r[8] || '출처'), date: day2(r[7]), href: r[6], iss: []
+        });
+      });
+    });
+
+    /* ⑤ 최신 단체 입장 — 최근 3일, 비중립, 단체별 1장 */
+    var from3 = addDay(DAY0, -2);
+    var sts = (CTX.stances.stances || []).filter(function (s) {
+      var q = tidy(s.quote);
+      var orgHint = ['노조', '노총', '연맹', '지부', '조합'].some(function (k) { return (s.org || '').indexOf(k) >= 0; });
+      if (q.indexOf('노조') >= 0 && !orgHint) return false;
+      return s.date >= from3 && s.label !== 'neutral' && q.length <= 120 && q.indexOf('팟캐스트') < 0 && q.indexOf('유튜브') < 0;
+    });
+    sts = sts.slice().sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
+    var usedSt = {}, nSt = 0;
+    sts.forEach(function (s) {
+      if (nSt >= 3 || usedSt[s.org]) return;
+      usedSt[s.org] = 1; nSt++;
+      out.push({
+        cls: 'stance', cat: '단체 입장 · ' + (SLBL[s.label] || s.label), head: clip(s.quote, 96),
+        why: s.org + ' · ' + (s.issue || '') + (s.billRef ? ' · ' + s.billRef : ''),
+        src: '파이프라인 4요소 입장 · ' + (hostOf(s.url) || '원문'), date: day2(s.date), href: s.url, iss: s.issue ? [s.issue] : []
+      });
+    });
+
+    PICKS = out;
+  }
+
+  function pickMatchesChip(p, slug) {
+    var tr = (CTX.ins.trend || []).filter(function (t) { return t.slug === slug; })[0];
+    var ko = issueKoOf(slug) || (tr ? tr.ko : '');
+    var keys = [ko, tr ? tr.ko : ''].filter(function (k, i, a) { return k && a.indexOf(k) === i; });
+    return (p.iss || []).some(function (i) {
+      return keys.some(function (k) { return i === k || i.indexOf(k) === 0 || k.indexOf(i) === 0; });
+    });
+  }
+
+  function pickCardHTML(p, idx) {
+    var ext = /^https?:\/\//i.test(p.href || '');
+    return '<a class="pk-card pk-' + esc(p.cls) + '" href="' + esc(safeUrl(p.href)) + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' +
+      '<div class="pk-top"><span class="pk-cat pk-cat-' + esc(p.cls) + '">' + esc(p.cat) + '</span><span class="pk-date">' + esc(p.date) + '</span></div>' +
+      '<h3 class="pk-h">' + esc(p.head) + '</h3>' +
+      '<p class="pk-why"><b>왜 지금</b>' + esc(p.why) + '</p>' +
+      '<div class="pk-src"><span>' + esc(p.src) + '</span><span class="pk-no">' + (idx + 1 < 10 ? '0' : '') + (idx + 1) + '</span></div>' +
+      '</a>';
   }
 
   function renderPicks() {
     var host = document.getElementById('brief-picks');
     if (!host) return;
-    var trends = CTX.ins.trend || [];
-    var sel = state.chip ? trends.filter(function (t) { return t.slug === state.chip; }) : trends.slice(0, 3);
-    host.className = 'bp-grid' + (sel.length === 1 ? ' single' : '');
-    host.innerHTML = sel.map(function (t, i) { return pickCard(t, i); }).join('');
+    var list = state.chip ? PICKS.filter(function (p) { return pickMatchesChip(p, state.chip); }) : PICKS;
+    host.className = 'pk-rail' + (state.pickOpen ? ' open' : '');
+    host.innerHTML = list.length ? list.map(pickCardHTML).join('') : '<div class="empty">이 키워드에 해당하는 오늘의 픽이 없습니다. <button type="button" class="text-btn" data-chip="">전체 보기</button></div>';
+    var count = document.getElementById('brief-pick-count');
+    if (count) count.textContent = state.chip ? (list.length + ' / ' + PICKS.length + '개 · 키워드 필터') : (PICKS.length + '개 카드');
+    var tg = document.getElementById('pk-toggle');
+    if (tg) { tg.hidden = list.length === 0; tg.textContent = state.pickOpen ? '레일로 접기' : '전체 펼치기'; }
   }
 
-  /* ---------------- 핫 쟁점 큐레이션 그리드 ---------------- */
-  function renderHot() {
-    var host = document.getElementById('brief-hot');
+  /* ---------------- 주간 상세 포인트 — 3행 흐르는 그리드 ---------------- */
+  function buildWeeks() {
+    var snapMs = Date.parse(CTX.meta.snapshotIso || CTX.meta.generatedAt || '') || Date.now();
+    var DAY0 = kstDay(snapMs);
+    var from7 = addDay(DAY0, -7);
+    var seen = {}, capped = {}, out = [];
+    var rows = (CTX.orgIssues.rows || []).filter(function (r) { return r[7] && r[7] >= from7 && r[7] <= DAY0; });
+    rows = rows.slice().sort(function (a, b) {
+      return (W_W[b[3]] || 0) - (W_W[a[3]] || 0) || String(b[7]).localeCompare(String(a[7]));
+    });
+    for (var i = 0; i < rows.length && out.length < 36; i++) {
+      var r = rows[i];
+      var key = r[0] + '|' + tidy(r[2]).replace(/[\s·.,'"“”‘’()\-–—]/g, '');
+      if (seen[key]) continue;
+      seen[key] = 1;
+      if ((capped[r[0]] || 0) >= 4) continue;
+      capped[r[0]] = (capped[r[0]] || 0) + 1;
+      var p = CTX.orgIssues.parents[r[1]];
+      out.push({ label: r[3], org: r[0], point: tidy(r[2]), rule: r[5] || '', parent: p ? p.name : '', date: r[7], url: r[6], srcType: r[8] || '출처', law: p ? p.law : '' });
+    }
+    WEEKS = out;
+  }
+
+  function weekCardHTML(w) {
+    var ext = /^https?:\/\//i.test(w.url || '');
+    var lk = WLBL[w.label] || 'concern';
+    return '<a class="wk-card wk-' + esc(lk) + '" href="' + esc(safeUrl(w.url)) + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' +
+      '<div class="wk-top"><span class="label-pill lp-' + esc(lk) + '">' + esc(w.label) + '</span>' +
+      (w.parent ? '<span class="wk-parent" title="' + esc(w.parent) + '">' + esc(clip(w.parent, 22)) + '</span>' : '') +
+      '<span class="wk-date">' + esc(day2(w.date)) + '</span></div>' +
+      '<h3 class="wk-h">' + esc(w.org) + ', “' + esc(clip(w.point, 44)) + '” ' + esc(w.label) + '</h3>' +
+      '<p class="wk-why"><b>대상</b>' + esc(clip(w.rule || w.law || w.parent || '단체 DB 쟁점 원장', 44)) + '</p>' +
+      '<div class="wk-src">' + esc(w.srcType) + ' · ' + esc((w.org || '').length > 14 ? w.org.slice(0, 13) + '…' : w.org) + '</div>' +
+      '</a>';
+  }
+
+  function renderWeeks() {
+    var host = document.getElementById('brief-weekly');
     if (!host) return;
-    var split = (CTX.density.issues.split || []).slice(0, 8);
-    var tokens = state.chip ? (issueKoOf(state.chip) || '').split(/[\/·]/).filter(Boolean) : [];
-    var cards = split.map(function (s, i) {
-      var tot = Math.max(1, (s.for || 0) + (s.against || 0) + (s.concern || 0) + (s.propose || 0) + (s.monitor || 0));
-      function w(n) { return (n / tot * 100).toFixed(1); }
-      var hit = tokens.length && tokens.some(function (t) { return ((s.name || '') + ' ' + (s.law || '')).indexOf(t) >= 0; });
-      var orgs = (s.orgs || []).slice(0, 3).map(function (o) { return '<a href="#org/' + enc(o) + '">' + esc(o) + '</a>'; }).join(' · ');
-      return '<article class="hot-card"' + (hit ? ' style="border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)"' : '') + '>' +
-        '<div class="hot-top"><span class="hot-rank">' + (i + 1 < 10 ? '0' : '') + (i + 1) + '</span>' +
-        '<span class="hot-name"><a href="#issue/' + enc(s.name) + '">' + esc(s.name) + '</a></span>' + (s.split ? '<span class="hot-flag">찬반 공존</span>' : '') + '</div>' +
-        (s.law ? '<div class="hot-law">' + esc(s.law) + '</div>' : '') +
-        '<div class="hot-bar" aria-hidden="true"><i style="width:' + w(s.against) + '%;background:var(--against)"></i><i style="width:' + w(s.concern) + '%;background:var(--concern)"></i><i style="width:' + w(s.for) + '%;background:var(--for)"></i><i style="width:' + w(s.propose) + '%;background:#3D5A80"></i><i style="width:' + w(s.monitor) + '%;background:#9A9484"></i></div>' +
-        '<div class="hot-legend"><span>찬 ' + num(s.for) + '</span><span>반 ' + num(s.against) + '</span><span>우려 ' + num(s.concern) + '</span><span>건의 ' + num(s.propose) + (s.monitor ? ' · 모니터 ' + num(s.monitor) : '') + '</span></div>' +
-        '<div class="hot-orgs">단체 ' + num(s.orgN) + '곳 · 입장 ' + num(s.kidN) + ' · 기사 ' + num(s.evN) + '<br>' + orgs + ((s.orgs || []).length > 3 ? ' <span class="nm">+' + ((s.orgs || []).length - 3) + '</span>' : '') + '</div>' +
-        '</article>';
-    }).join('');
-    host.innerHTML = cards || '<div class="empty">핫 쟁점 데이터가 없습니다.</div>';
+    var list = state.wkLabel ? WEEKS.filter(function (w) { return w.label === state.wkLabel; }) : WEEKS;
+    host.innerHTML = list.length ? list.map(weekCardHTML).join('') : '<div class="empty">해당하는 상세 포인트가 없습니다.</div>';
+    var sub = document.getElementById('brief-week-sub');
+    if (sub) sub.textContent = (state.wkLabel ? state.wkLabel + ' ' + list.length + '건' : '전체 ' + WEEKS.length + '개 포인트') + ' · 3행 흐르는 그리드 — 좌우로 스크롤';
+    var chips = document.querySelectorAll('#brief-week-chips [data-wl]');
+    for (var i = 0; i < chips.length; i++) chips[i].classList.toggle('active', (chips[i].getAttribute('data-wl') || '') === (state.wkLabel || ''));
+  }
+
+  function renderWeekChips() {
+    var host = document.getElementById('brief-week-chips');
+    if (!host) return;
+    var order = ['반대', '수정요구', '찬성', '모니터링', '건의'];
+    var cnt = {}; WEEKS.forEach(function (w) { cnt[w.label] = (cnt[w.label] || 0) + 1; });
+    host.innerHTML = '<button type="button" class="wk-chip' + (state.wkLabel ? '' : ' active') + '" data-wl="">전체 ' + WEEKS.length + '</button>' +
+      order.filter(function (k) { return cnt[k]; }).map(function (k) {
+        return '<button type="button" class="wk-chip" data-wl="' + esc(k) + '">' + esc(k) + ' ' + cnt[k] + '</button>';
+      }).join('');
   }
 
   /* ---------------- BGOV 뉴스 피드 ---------------- */
@@ -242,13 +425,13 @@
       '<div style="margin-top:6px"><a class="text-btn" href="#quad">4축 6쌍 맵 전체 →</a></div></section>' +
       '<section class="rail-card"><h3>최근 의안 <small>LATEST BILLS</small></h3><ul class="rail-bills">' +
       recent.map(function (b) {
-        return '<li><a href="#bill/' + enc(b.id) + '">' + esc(b.title) + '</a><span class="rb-meta">' + esc(b.stage || '단계 미상') + ' · ' + esc(b.committee || '') + ' · ' + esc(day(b.date)) + '</span></li>';
+        return '<li><a href="#bill/' + enc(b.id) + '">' + esc(billHeadline(b)) + '</a><span class="rb-meta">' + [b.stage || '단계 미상', b.committee, day(b.date)].filter(Boolean).map(esc).join(' · ') + '</span></li>';
       }).join('') + '</ul></section>';
   }
 
   /* ---------------- 전체 렌더 ---------------- */
   function paintDynamic() {
-    renderChips(); renderPicks(); renderHot(); state.page = 1; renderNews();
+    renderChips(); renderPicks(); state.page = 1; renderNews();
   }
 
   function build() {
@@ -257,32 +440,42 @@
     root.innerHTML =
       '<div class="brief-wrap">' +
       '<header class="brief-mast">' +
-      '<div class="brief-eyebrow">PANSÉ BRIEF <span class="dot"></span> 오늘의 규제 트렌드 <span class="dot"></span> <span class="mut">스냅샷 <span id="brief-snap"></span></span></div>' +
-      '<h1>오늘 가장 먼저 읽을 <em>규제 트렌드</em> — 키워드, 1픽, 그리고 근거.</h1>' +
-      '<p class="brief-sub">101개 공개 소스에서 자동 수집한 규제 뉴스 · 국회 의안 · 단체 입장을 <b>트렌드 → 왜 지금 → 근거(뉴스·의안·단체)</b> 순으로 정리했습니다. 모든 제목과 숫자는 원문 출처 URL·날짜로 연결되며, 출처 없는 값은 빈칸으로 둡니다.</p>' +
+      '<div class="brief-eyebrow">PANSÉ BRIEF <span class="dot"></span> 오늘의 규제 픽 <span class="dot"></span> <span class="mut">스냅샷 <span id="brief-snap"></span></span></div>' +
+      '<h1>오늘의 규제 픽 — <em>누가 · 무엇을 · 왜</em> 바꾸려는지, 한 줄로.</h1>' +
+      '<p class="brief-sub">101개 공개 소스에서 자동 수집한 High 규제 뉴스 · 입법예고 · 의안 발의 · 단체 건의와 입장을 <b>누가 · 무엇을 · 왜 바꾸려는지</b> 한 줄 헤드라인으로 정리했습니다. 원문 법안명·기관·날짜·출처는 작은 글씨로 아래에 두었고, 모든 카드는 원문 출처 URL로 연결됩니다.</p>' +
       '</header>' +
       '<div class="brief-chips" id="brief-chips" role="group" aria-label="트렌드 키워드"></div>' +
-      '<section aria-label="오늘의 1픽"><div class="blk-head"><h2>오늘의 1PICK — 규제 트렌드 헤드라인</h2><span class="sub">최신 런 점유율 배수 순 · 카드를 누르면 그 키워드로 좁힙니다</span></div><div id="brief-picks" class="bp-grid"></div></section>' +
-      '<section aria-label="핫 쟁점"><div class="blk-head"><h2>주간 핫 쟁점 — 단체 입장이 갈리는 조항</h2><span class="sub" id="brief-hot-sub"></span></div><div id="brief-hot" class="hot-grid"></div></section>' +
+      '<section aria-label="오늘의 픽"><div class="blk-head"><h2>오늘의 픽 — 지금 움직이는 규제·입법 신호</h2><span class="sub"><span id="brief-pick-count"></span> · 카드를 누르면 원문으로 이동</span></div>' +
+      '<div class="pk-wrap"><div id="brief-picks" class="pk-rail"></div></div>' +
+      '<div class="pk-foot"><span class="sub" id="pk-foot-sub"></span><button type="button" class="text-btn" id="pk-toggle">전체 펼치기</button></div></section>' +
+      '<section aria-label="주간 상세 포인트"><div class="blk-head"><h2>주간 상세 포인트 — 이번 주 단체가 움직인 개별 조항</h2><span class="sub" id="brief-week-sub"></span></div>' +
+      '<div class="brief-week-chips" id="brief-week-chips" role="group" aria-label="입장 라벨 필터"></div>' +
+      '<div id="brief-weekly" class="wk-grid"></div></section>' +
       '<div class="bgov-layout"><section id="brief-news" aria-label="규제·입법 뉴스 피드"></section>' +
       '<aside class="brief-rail" id="brief-rail" aria-label="의안·입법 캘린더와 추적 스트립"></aside></div>' +
       '</div>';
     var snap = document.getElementById('brief-snap');
     if (snap) snap.textContent = CTX.meta.snapshotLabel || '';
-    var hs = document.getElementById('brief-hot-sub');
-    if (hs) hs.textContent = '단체 입장 원장 기준 상위 8개 · 부모 쟁점 ' + num((CTX.orgIssues.stats || {}).parents || 0) + ' · 찬반 공존 ' + num((CTX.orgIssues.stats || {}).withOpposing || 0) + ' · 막대: 반대·우려·찬성·건의·모니터';
     renderStrip();
+    buildPicks();
+    buildWeeks();
+    var fc = { news: 0, notice: 0, bill: 0, org: 0, stance: 0 };
+    PICKS.forEach(function (p) { fc[p.cls] = (fc[p.cls] || 0) + 1; });
+    var foot = document.getElementById('pk-foot-sub');
+    if (foot) foot.textContent = 'HIGH 뉴스 ' + fc.news + ' · 입법예고 ' + fc.notice + ' · 의안 발의 ' + fc.bill + ' · 단체 포인트 ' + fc.org + ' · 단체 입장 ' + fc.stance + ' — 최근 2~5일 스냅샷 기준';
+    renderWeekChips();
     paintDynamic();
+    renderWeeks();
     renderRail();
   }
 
   function render() {
     if (BUILT) { return; }
     BUILT = true;
-    Promise.all([get('meta'), get('news'), get('insights'), get('bills'), get('density'), get('quad'), get('org-issues')])
+    Promise.all([get('meta'), get('news'), get('insights'), get('bills'), get('density'), get('quad'), get('org-issues'), get('stances')])
       .then(function (res) {
         CTX = {
-          meta: res[0], ins: res[2], bills: res[3].bills || [], density: res[4], quad: res[5], orgIssues: res[6],
+          meta: res[0], ins: res[2], bills: res[3].bills || [], density: res[4], quad: res[5], orgIssues: res[6], stances: res[7],
           news: (res[1].articles || []).filter(function (a) { return a.ts; })
         };
         NEWS = CTX.news;
@@ -296,14 +489,19 @@
   }
 
   document.addEventListener('click', function (e) {
+    var tg = e.target.closest && e.target.closest('#pk-toggle');
+    if (tg) { state.pickOpen = !state.pickOpen; renderPicks(); return; }
+    var wl = e.target.closest && e.target.closest('#brief-week-chips [data-wl]');
+    if (wl) { state.wkLabel = wl.getAttribute('data-wl') || ''; renderWeeks(); return; }
+  });
+
+  document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-chip]');
     if (!b) return;
     if (!document.getElementById('brief-root') || !b.closest('#brief-root')) return;
     var v = b.getAttribute('data-chip');
     state.chip = (state.chip === v) ? '' : v;
     paintDynamic();
-    var y = document.getElementById('view-brief');
-    if (y && b.closest('.bp-card')) window.scrollTo(0, Math.max(0, y.getBoundingClientRect().top + window.pageYOffset - 40));
   });
 
   window.PANSE_BRIEF = { render: render };
