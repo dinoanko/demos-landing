@@ -58,6 +58,19 @@
   function orgColor(k) { return ORG_COLOR[k] || '#9C5447'; }
   function kindLabel(k) { return k === '미대조' ? '주최명 · 마스터 미대조' : (k === '단체' ? '협회·단체' : k); }
 
+  /* 연구단체 · 당 위원회·TF · 원내외 모임 (안뮤 batch1·2·3 2026-12-26 · 안코 검수)
+     팬톤 저채도 팔레트: 연구단체 Classic Blue · 당 위원회 Antique Ochre · 당 TF Mocha · 원내외 모임 Sage · 기타 Warm Slate */
+  var LGCAT = {
+    research_group: { label: '연구단체', color: '#26405A', soft: '#E9EEF2', bucket: 'rg' },
+    party_committee: { label: '당 위원회', color: '#9E7D3F', soft: '#F5F0E5', bucket: 'pc' },
+    party_tf: { label: '당 TF', color: '#A47864', soft: '#F3ECE8', bucket: 'pc' },
+    external_forum: { label: '원내외 모임', color: '#4F6F62', soft: '#EBF1EE', bucket: 'ex' },
+    other: { label: '기타 모임', color: '#7C7A74', soft: '#EFEEEA', bucket: 'ex' }
+  };
+  function lgCat(c) { return LGCAT[c] || LGCAT.other; }
+  function lgBadge(c) { var m = lgCat(c); return '<span class="lg-badge lg-b-' + esc(c || 'other') + '">' + esc(m.label) + '</span>'; }
+  function lgEvBadge(g) { return g === 'official' ? '<span class="lg-ev lg-ev-off">공식</span>' : '<span class="lg-ev lg-ev-pr">보도</span>'; }
+
   /* ---------- #57 정규화: 같은 법인/기업명·같은 협회는 무조건 노드 1개 ---------- */
   function stripCorp(s) {
     s = String(s == null ? '' : s);
@@ -165,10 +178,10 @@
     var simLinks = links.map(function (l) { return { source: l.s, target: l.t, kind: l.kind }; });
     var sim = d3.forceSimulation(nodes)
       .force('link', d3.forceLink(simLinks).id(function (d) { return d.id; })
-        .distance(function (l) { return l.kind === 'law-org' ? 100 : (l.kind === 'org-co' ? 36 : (l.kind === 'group' ? 22 : 70)); })
-        .strength(function (l) { return l.kind === 'law-org' ? 0.45 : (l.kind === 'org-co' ? 0.7 : (l.kind === 'group' ? 0.22 : 0.25)); }))
+        .distance(function (l) { return l.kind === 'law-org' ? 100 : (l.kind === 'org-co' ? 36 : (l.kind === 'group' ? 22 : (l.kind === 'law-grp' ? 96 : (l.kind === 'grp-peer' ? 34 : 70)))); })
+        .strength(function (l) { return l.kind === 'law-org' ? 0.45 : (l.kind === 'org-co' ? 0.7 : (l.kind === 'group' ? 0.22 : (l.kind === 'law-grp' ? 0.4 : (l.kind === 'grp-peer' ? 0.26 : 0.25)))); }))
       .force('charge', d3.forceManyBody().strength(function (d) {
-        return d.type === 'law' ? -520 : (d.type === 'org' ? -300 : (d.type === 'co' ? (d.ext ? -20 : -22) : -60));
+        return d.type === 'law' ? -520 : (d.type === 'org' ? -300 : (d.type === 'co' ? (d.ext ? -20 : -22) : (d.type === 'grp' ? -260 : (d.type === 'lpeer' ? -36 : -60))));
       }).theta(0.9).distanceMax(300))
       .force('collide', d3.forceCollide(function (d) { return d.r + 1.8; }).iterations(1))
       .force('x', d3.forceX(function () { return W / 2; }).strength(0.045))
@@ -290,8 +303,8 @@
         var lit = !hi || (hi[l.s] && hi[l.t]);
         var lw = l.kind === 'law-org' ? (0.9 + Math.min(l.w || 1, 3) * 0.55)
           : (l.kind === 'org-co' ? (0.55 + Math.min((l.w || 1) - 1, 2) * 0.30)
-            : (l.kind === 'group' ? 1.0 : 0.8));
-        var la = l.kind === 'org-co' ? 0.40 : (l.kind === 'law-org' ? 0.85 : (l.kind === 'group' ? 0.55 : 0.60));
+            : (l.kind === 'group' ? 1.0 : (l.kind === 'law-grp' ? 1.5 : (l.kind === 'grp-peer' ? 0.7 : 0.8))));
+        var la = l.kind === 'org-co' ? 0.40 : (l.kind === 'law-org' ? 0.85 : (l.kind === 'group' ? 0.55 : (l.kind === 'law-grp' ? 0.8 : (l.kind === 'grp-peer' ? 0.42 : 0.60))));
         ctx.globalAlpha = lit ? la : 0.07;
         ctx.strokeStyle = l.color || '#8E8B84';
         ctx.lineWidth = Math.max(0.45, lw * k);
@@ -321,7 +334,7 @@
         } else {
           ctx.fillStyle = n.color || '#8E8B84';
           ctx.fill();
-          if (n.type === 'org' || n.type === 'law' || n.type === 'peer') {
+          if (n.type === 'org' || n.type === 'law' || n.type === 'peer' || n.type === 'grp' || n.type === 'lpeer') {
             ctx.strokeStyle = '#FAF8F5';
             ctx.lineWidth = Math.max(1, 1.3 * k);
             if (n.dash) ctx.setLineDash([2.5, 2]);
@@ -374,8 +387,8 @@
       var labels = [];
       nodes.forEach(function (n) {
         if (hi && !hi[n.id]) return;
-        if (!hi && !showAll && !(n.type === 'law' || n.type === 'org' || n.type === 'peer' || (n.type === 'co' && n.deg >= 2))) return;
-        var pr = (st.sel && st.sel.id === n.id) ? 0 : (n.type === 'law' ? 1 : n.type === 'org' ? 2 : (n.type === 'co' && n.deg >= 3 ? 3 : (n.type === 'co' && n.deg >= 2 ? 4 : (n.type === 'peer' ? 5 : 6))));
+        if (!hi && !showAll && !(n.type === 'law' || n.type === 'org' || n.type === 'peer' || n.type === 'grp' || n.type === 'lpeer' || (n.type === 'co' && n.deg >= 2))) return;
+        var pr = (st.sel && st.sel.id === n.id) ? 0 : (n.type === 'law' ? 1 : (n.type === 'grp' ? 1 : (n.type === 'org' ? 2 : (n.type === 'co' && n.deg >= 3 ? 3 : (n.type === 'co' && n.deg >= 2 ? 4 : (n.type === 'peer' ? 5 : (n.type === 'lpeer' ? 5 : 6)))))));
         labels.push({ n: n, pr: pr });
       });
       labels.sort(function (a, b) { return a.pr - b.pr || ((b.n.deg || 0) - (a.n.deg || 0)); });
@@ -393,6 +406,10 @@
           ctx.textAlign = 'left';
         } else if (n.type === 'org') {
           put(clip(n.label, 16), tx, ty, '800 10.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#1E242B', force);
+        } else if (n.type === 'grp') {
+          put(clip(n.label, 18), tx, ty, '800 10.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#1E242B', force);
+        } else if (n.type === 'lpeer') {
+          put(clip(n.label, 8), tx, ty, '700 10px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#4F6F62', false);
         } else if (n.type === 'peer') {
           put(clip(n.label, 8), tx, ty, '700 10px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#4F6F62', false);
         } else if (n.type === 'sec') {
@@ -423,8 +440,14 @@
     /* ---------- 상세 패널 ---------- */
     function renderDetail(n) {
       if (!n) {
+        if (data.mode === 'groups') {
+          detail.innerHTML = '<div class="fg-dhint">노드를 클릭하면 소속 의원 명단·직책·근거 URL이 열립니다. ' +
+            '이 의원의 모임 <b>' + num(data.nGrp) + '</b>곳 → 같은 모임에 함께한 동료 의원 <b>' + num(data.nPeer) + '</b>명(여러 모임에 겹치면 공유노드 1개로 모입니다). 생략 0. ' +
+            '가운데 진한 원 = 이 의원 · 모임 원 = 분류별 색(연구단체 Classic Blue · 당 위원회 Antique Ochre · 당 TF Mocha · 원내외 모임 Sage) · 작은 초록 원 = 동료 의원.</div>';
+          return;
+        }
         detail.innerHTML = '<div class="fg-dhint">노드를 클릭하거나 검색창에 기업·협회·그룹 이름을 입력하세요. ' +
-          '노드 <b>' + num(nodes.length) + '</b>개(2홉 기업 ' + num(data.nCo2hop) + ' · 계열 참고 ' + num(data.nExt) + ' · 협회·기관 ' + num(data.nOrg) + ' · 의원 1)와 엣지 <b>' + num(links.length) + '</b>개를 모두 그렸습니다 — <b>생략 0</b>. ' +
+          '노드 <b>' + num(nodes.length) + '</b>개(2홉 기업 ' + num(data.nCo2hop) + ' · 계열 참고 ' + num(data.nExt) + ' · 협회·기관 ' + num(data.nOrg) + ' · 의원 1' + (data.nGrp ? ' · 연구단체·모임 ' + num(data.nGrp) : '') + ')와 엣지 <b>' + num(links.length) + '</b>개를 모두 그렸습니다 — <b>생략 0</b>. ' +
           '오커(황토) 링 = 협회 2곳 이상에 걸친 교집합 허브 · 모카 점선/할로 = 같은 그룹 계열(명칭 기반 계열 추정) · 모카 점선 원 = 이 의원 2홉 밖 계열 참고.</div>';
         return;
       }
@@ -469,14 +492,55 @@
         detail.innerHTML = '<h5>' + esc(n.label) + ' <span class="slb slb-law">동료 의원</span></h5><div class="fg-drow">세미나 공동주최 ' + num(n.count) + '회 — 공동발의는 보좌진 네트워크라 기본 지도에서 뺐습니다.</div>';
         return;
       }
+      if (n.type === 'grp') {
+        var gg = n.g || {}, cc = lgCat(gg.category);
+        var lc = data.lg || {};
+        var all = (lc.byGid || {})[gg.id] || [];
+        var mine = (lc.myGroups || []).filter(function (x) { return x.gid === gg.id; })[0] || {};
+        var me = lc.me || data.lawName || '';
+        var heads = all.filter(function (x) { return x.role === '대표의원' || x.role === '위원장'; });
+        var rcnt = {};
+        all.forEach(function (x) { rcnt[x.role_original || x.role] = (rcnt[x.role_original || x.role] || 0) + 1; });
+        var rstr = Object.keys(rcnt).map(function (k) { return k + ' ' + rcnt[k]; }).join(' · ');
+        var mrows = all.map(function (m) {
+          var su = safeUrl(m.source_url);
+          return '<tr><td>' + (m.name === me ? '<b>' + esc(m.name) + '</b> <span class="nm">이 의원</span>' : '<a href="#" data-net="' + esc(m.name) + '">' + esc(m.name) + '</a>') + '</td>' +
+            '<td>' + esc(m.party || '') + '</td><td>' + esc(m.role_original || m.role) + (m.role_original && m.role && m.role_original !== m.role ? ' <span class="nm">(' + esc(m.role) + ')</span>' : '') + '</td>' +
+            '<td>' + lgEvBadge(m.evidence_grade) + '</td>' +
+            '<td class="sl-via">' + (su ? '<a href="' + esc(su) + '" target="_blank" rel="noopener noreferrer">출처 ↗</a>' : '') + ' · ' + esc(day(m.as_of)) + '</td></tr>';
+        }).join('');
+        detail.innerHTML = '<h5>' + esc(gg.name) + ' ' + lgBadge(gg.category) + (gg.party ? ' <span class="lg-party">' + esc(gg.party) + '</span>' : '') + '</h5>' +
+          '<div class="fg-drow">이 의원 직책 <b>' + esc(mine.role_original || mine.role || '') + '</b>' +
+          (mine.role_original && mine.role && mine.role_original !== mine.role ? ' <span class="nm">(enum ' + esc(mine.role) + ')</span>' : '') +
+          ' · 소속 의원 <b>' + num(all.length) + '</b>명 (동료 <b>' + num(Math.max(0, all.length - 1)) + '</b>명) · 기준일 ' + esc(day(gg.as_of)) + '</div>' +
+          '<div class="fg-drow">' + (heads.length ? '대표·위원장: <b>' + esc(heads.map(function (x) { return x.name; }).join(' · ')) + '</b>' : '대표·위원장 공개 인선 없음') +
+          (rstr ? ' <span class="nm">— ' + esc(rstr) + '</span>' : '') + '</div>' +
+          '<table class="fg-tab"><thead><tr><th>의원</th><th>정당</th><th>직책 (원문)</th><th>근거</th><th>출처 · 기준일</th></tr></thead><tbody>' + mrows + '</tbody></table>' +
+          '<div class="fg-drow nm">' + (gg.official_page ? '출처: 국회 공식 의원연구단체 상세 페이지' : (gg.source2_url || (all[0] && all[0].source2_url) ? '출처: 언론 교차 2건' : '출처: 언론·공식 페이지')) + ' · ' + esc(gg.category_raw || '') + ' · 공식=공식 페이지·보도자료, 보도=언론 기사 확인</div>';
+        return;
+      }
+      if (n.type === 'lpeer') {
+        var lrows = (n.links || []).map(function (l) {
+          var su = safeUrl(l.url);
+          return '<li>' + esc(l.gname) + ' ' + lgBadge(l.cat) + ' <span class="nm">' + esc(l.role) + (l.party ? ' · ' + esc(l.party) : '') + ' · ' + esc(day(l.as_of)) + '</span>' + (su ? ' <a href="' + esc(su) + '" target="_blank" rel="noopener noreferrer">출처 ↗</a>' : '') + '</li>';
+        }).join('');
+        detail.innerHTML = '<h5>' + esc(n.label) + ' <span class="slb slb-law">동료 의원</span></h5>' +
+          '<div class="fg-drow">이 의원과 같은 모임 <b>' + num(n.links.length) + '</b>곳 — 여러 모임에 겹치면 공유노드 1개로 모입니다.</div>' +
+          '<ul class="lg-peer-links">' + lrows + '</ul>' +
+          '<div class="fg-drow"><a href="#" data-net="' + esc(n.label) + '">' + esc(n.label) + ' 의원 연결망 열기 →</a></div>';
+        return;
+      }
       detail.innerHTML = '<h5>' + esc(n.full || n.label) + '</h5><div class="fg-drow">' + esc(n.kindL || '') + (n.count != null ? ' · ' + num(n.count) : '') + '</div>';
     }
 
     /* ---------- 상태/툴팁/선택 ---------- */
     function updateStatus() {
-      var b = ['노드 ' + num(nodes.length) + ' (2홉 기업 ' + num(data.nCo2hop) + ' · 계열 참고 ' + num(data.nExt) + ' · 협회·기관 ' + num(data.nOrg) + ' · 의원 1' +
-        (data.nPeer ? ' · 동료 의원 ' + num(data.nPeer) : '') + (data.nSec ? ' · 보조 ' + num(data.nSec) : '') + ')',
+      var stg = data.mode === 'groups'
+        ? ['노드 ' + num(nodes.length) + ' (모임 ' + num(data.nGrp) + ' · 동료 의원 ' + num(data.nPeer) + ' · 의원 1)', '엣지 ' + num(links.length), '생략 0']
+        : ['노드 ' + num(nodes.length) + ' (2홉 기업 ' + num(data.nCo2hop) + ' · 계열 참고 ' + num(data.nExt) + ' · 협회·기관 ' + num(data.nOrg) + ' · 의원 1' +
+        (data.nGrp ? ' · 연구단체·모임 ' + num(data.nGrp) : '') + (data.nPeer ? ' · 동료 의원 ' + num(data.nPeer) : '') + (data.nSec ? ' · 보조 ' + num(data.nSec) : '') + ')',
         '엣지 ' + num(links.length), '생략 0'];
+      var b = stg;
       if (st.search) b.push('검색 "' + st.searchQ + '" → ' + st.search.length + '개 일치' + (st.sel ? ' · 선택 ' + st.sel.label : ''));
       if (st.group && clusterById[st.group]) b.push('그룹 필터: ' + clusterById[st.group].group.label + ' (' + clusterById[st.group].members.length + '개 노드 · 명칭 기반 계열 추정)');
       if (st.sel) b.push('선택: ' + st.sel.label + (st.sel.type === 'co' && !st.sel.ext ? ' · 협회 ' + st.sel.deg + '곳' : ''));
@@ -489,6 +553,11 @@
       for (var i = 0; i < chips.length; i++) chips[i].classList.toggle('active', (chips[i].getAttribute('data-fggrp') || '') === (id || ''));
     }
     function tipHtml(n) {
+      if (n.type === 'grp') {
+        var tc = lgCat(n.g && n.g.category);
+        return '<b>' + esc(n.label) + '</b> <span class="tt-m">' + esc(tc.label) + (n.g && n.g.party ? ' · ' + esc(n.g.party) : '') + ' · 소속 ' + num(n.deg) + '명</span>';
+      }
+      if (n.type === 'lpeer') return '<b>' + esc(n.label) + '</b> <span class="tt-m">동료 의원 · 같은 모임 ' + n.deg + '곳</span>';
       if (n.type === 'co') {
         if (n.ext) return '<b>' + esc(n.label) + '</b><br><span class="tt-m">계열 참고(2홉 밖) · ' + esc(n.group.label) + ' · 명칭 기반 계열 추정</span>';
         return '<b>' + esc(n.label) + '</b> <span class="tt-m">기업 · 협회 ' + n.deg + '곳' + (n.deg >= 2 ? ' · 공유 허브' : '') + '</span>' +
@@ -559,6 +628,8 @@
         if (n.type === 'co' && n.label.toLowerCase().indexOf(ql) >= 0) add(n);
         else if (n.type === 'org' && ((n.label || '').toLowerCase().indexOf(ql) >= 0 || (n.names || []).some(function (x) { return x.toLowerCase().indexOf(ql) >= 0; }))) add(n);
         else if (n.type === 'peer' && n.label.indexOf(q) >= 0) add(n);
+        else if (n.type === 'grp' && (n.label || '').toLowerCase().indexOf(ql) >= 0) add(n);
+        else if (n.type === 'lpeer' && n.label.indexOf(q) >= 0) add(n);
       });
       st.search = hits.length ? hits : null;
       st.group = null;
@@ -791,6 +862,9 @@
         return {
           nodes: nodes.length, links: links.length, clusters: clusters.map(function (c) { return { id: c.id, label: c.group.label, n: c.members.length, members: c.members.map(function (m) { return m.label; }) }; }),
           nCo2hop: data.nCo2hop, nExt: data.nExt, nOrg: data.nOrg, nPeer: data.nPeer || 0, nSec: data.nSec || 0,
+          mode: data.mode || 'twohop', nGrp: data.nGrp || 0,
+          grpNodes: nodes.filter(function (n) { return n.type === 'grp'; }).map(function (n) { return { label: n.label, cat: n.g ? n.g.category : '', n: n.deg }; }),
+          lpeerNodes: nodes.filter(function (n) { return n.type === 'lpeer'; }).map(function (n) { return n.label; }),
           sel: st.sel ? st.sel.label : null, group: st.group, search: st.search ? st.search.length : 0, labels: st.labels,
           k: tf.k, W: W, H: H, d3: !!(d3 && d3.forceSimulation),
           coNodes: nodes.filter(function (n) { return n.type === 'co' && !n.ext; }).map(function (n) { return { label: n.label, deg: n.deg, aliases: n.aliases || [] }; }),
@@ -811,8 +885,19 @@
     var drw = drawer();
     if (!drw) return;
     drw.open('의원 연결망 · FORCE GRAPH', name, '의원 → 협회·단체 → 기업 2홉 관계를 불러오는 중…', '<div class="dq-empty">불러오는 중입니다…</div>');
-    Promise.all([get('bills'), get('lawmakers'), get('internal'), get('graph2'), get('witness-pairs'), get('seminars'), get('cross'), get('seminar-lobby'), get('org-company-branches')]).then(function (res) {
-      var bills = res[0].bills || [], law = res[1], internal = res[2], g = res[3], wp = res[4], sm = res[5], cross = res[6], sl = res[7] || {}, br = res[8] || {};
+    Promise.all([get('bills'), get('lawmakers'), get('internal'), get('graph2'), get('witness-pairs'), get('seminars'), get('cross'), get('seminar-lobby'), get('org-company-branches'), get('lawmaker-groups')]).then(function (res) {
+      var bills = res[0].bills || [], law = res[1], internal = res[2], g = res[3], wp = res[4], sm = res[5], cross = res[6], sl = res[7] || {}, br = res[8] || {}, lg = res[9] || {};
+
+      /* ---- 연구단체 · 당 위원회·TF · 원내외 모임 (lawmaker-groups.json — 안뮤 batch1·2·3 2026-12-26 · 안코 검수) ---- */
+      var lgGroups = lg.groups || [], lgMem = lg.memberships || [];
+      var lgById = {}; lgGroups.forEach(function (x) { lgById[x.id] = x; });
+      var lgByGid = {}; lgMem.forEach(function (m) { (lgByGid[m.gid] = lgByGid[m.gid] || []).push(m); });
+      var myGroups = lgMem.filter(function (m) { return m.name === name; });
+      var myGids = []; myGroups.forEach(function (m) { if (myGids.indexOf(m.gid) < 0 && lgById[m.gid]) myGids.push(m.gid); });
+      var lgCount = { research_group: 0, party_committee: 0, party_tf: 0, external_forum: 0, other: 0 };
+      myGids.forEach(function (gid) { var cc = lgCat(lgById[gid].category); lgCount[lgById[gid].category] = (lgCount[lgById[gid].category] || 0) + 1; void cc; });
+      var lgPC = lgCount.party_committee + lgCount.party_tf;
+      var lgEXT = lgCount.external_forum + lgCount.other;
       var person = (law.persons || []).filter(function (p) { return p.name === name; })[0] || null;
       var cur = (internal.lawmakers || []).filter(function (m) { return m.name === name; })[0] || null;
       var myBills = bills.filter(function (b) { return b.proposer === name; }).sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
@@ -1024,7 +1109,7 @@
       committees.slice(0, 1).forEach(function (c) { secondNodes.push({ kind: 'committee', kindLabel: '위원회', label: trunc(c, 11), full: c }); });
 
       /* ---- 그래프 데이터 빌더 ---- */
-      function buildGraph(showPeers, showSecond) {
+      function buildGraph(showPeers, showSecond, showGroups) {
         var ns = [], ls = [];
         var lawId = 'law:' + name;
         ns.push({ id: lawId, type: 'law', label: name, r: 15, color: '#1E242B' });
@@ -1069,16 +1154,59 @@
           ns.push({ id: id, type: 'sec', label: sd.label, full: sd.full, kindL: sd.kindLabel, r: 3.4, color: KIND[sd.kind] ? KIND[sd.kind].color : '#8E8B84', count: sd.count });
           ls.push({ s: lawId, t: id, kind: 'law-sec', w: 1, color: KIND[sd.kind] ? KIND[sd.kind].color : '#8E8B84', dash: true });
         });
+        var nGrp = 0;
+        if (showGroups) myGids.forEach(function (gid) {
+          var gg = lgById[gid]; if (!gg) return;
+          var cc = lgCat(gg.category);
+          nGrp++;
+          ns.push({ id: 'grp:' + gid, type: 'grp', label: gg.name, g: gg, r: 6.5 + Math.min(gg.n || 1, 20) * 0.16, color: cc.color, deg: gg.n || 1 });
+          ls.push({ s: lawId, t: 'grp:' + gid, kind: 'law-grp', w: 1, color: cc.color });
+        });
         return {
           nodes: ns, links: ls, clusters: clusters, lawName: name,
-          nCo2hop: nTwoHop, nExt: nExt, nOrg: nOrg, nPeer: nPeer, nSec: nSec,
+          nCo2hop: nTwoHop, nExt: nExt, nOrg: nOrg, nPeer: nPeer, nSec: nSec, nGrp: nGrp,
+          lg: { byGid: lgByGid, myGroups: myGroups, me: name },
           nOrgCoPairs: linkTotal, nGroupEdges: ls.filter(function (l) { return l.kind === 'group'; }).length
         };
+      }
+
+      /* ---- 연구단체·당 위원회·원내외 모임 전용 그래프 (모임 탭) ----
+         의원 → 모임(분류별 색) → 같은 모임 동료 의원(공유노드 1개로 통합). 생략 0. */
+      function buildLgGraph(bucket) {
+        var gids = myGids.filter(function (gid) { var gg = lgById[gid]; return gg && (!bucket || lgCat(gg.category).bucket === bucket); });
+        var ns = [], ls = [];
+        var lawId = 'law:' + name;
+        ns.push({ id: lawId, type: 'law', label: name, r: 15, color: '#1E242B' });
+        var peers = {}, porder = [];
+        gids.forEach(function (gid) {
+          var gg = lgById[gid], cc = lgCat(gg.category);
+          var all = lgByGid[gid] || [];
+          ns.push({ id: 'grp:' + gid, type: 'grp', label: gg.name, g: gg, r: 8 + Math.min(all.length, 20) * 0.22, color: cc.color, deg: all.length });
+          ls.push({ s: lawId, t: 'grp:' + gid, kind: 'law-grp', w: 1, color: cc.color });
+          all.forEach(function (m) {
+            if (m.name === name) return;
+            var pid = 'lpeer:' + m.name;
+            if (!peers[pid]) { peers[pid] = { id: pid, type: 'lpeer', label: m.name, r: 4.4, color: '#4F6F62', deg: 0, links: [] }; porder.push(pid); }
+            peers[pid].deg++;
+            peers[pid].links.push({ gid: gid, gname: gg.name, cat: gg.category, role: m.role_original || m.role, party: m.party || gg.party || '', grade: m.evidence_grade, url: m.source_url, as_of: m.as_of });
+            ls.push({ s: 'grp:' + gid, t: pid, kind: 'grp-peer', w: 1, color: cc.color });
+          });
+        });
+        porder.forEach(function (pid) { ns.push(peers[pid]); });
+        return { nodes: ns, links: ls, clusters: [], lawName: name, mode: 'groups', nCo2hop: 0, nExt: 0, nOrg: 0, nGrp: gids.length, nPeer: porder.length, nSec: 0, lg: { byGid: lgByGid, myGroups: myGroups, me: name } };
       }
 
       /* ---- 상단 요약 (숫자 뜻 분리·정직) ---- */
       var hero = '<div class="sl-hero">' +
         '<div class="sl-hero-t">의원 → 협회·단체 → 기업 힘기반 공유노드 그래프 <span>2홉 연결 전원을 생략 없이 — 같은 기업은 노드 1개로 합치고, 다수 협회 교집합 허브는 오커 링, 같은 그룹 계열사는 점선·클러스터로 묶습니다(명칭 기반 계열 추정)</span></div>' +
+        '<div class="lg-strip" aria-label="연구단체·당 위원회·모임 요약 숫자 배지">' +
+        '<span class="lg-k lg-k-rg"><i></i>연구단체 <b>' + num(lgCount.research_group) + '</b></span>' +
+        '<span class="lg-dot">·</span>' +
+        '<span class="lg-k lg-k-pc"><i></i>당 위원회/TF <b>' + num(lgPC) + '</b></span>' +
+        '<span class="lg-dot">·</span>' +
+        '<span class="lg-k lg-k-ex"><i></i>모임 <b>' + num(lgEXT) + '</b></span>' +
+        '<span class="lg-strip-n">안뮤 batch1·2·3 2026-12-26 · 공식 상세 페이지 재대조 · 출처 URL·기준일은 <b>연구단체·당 모임</b> 탭</span>' +
+        '</div>' +
         '<div class="sl-hero-grid">' +
         '<div><b>' + num(nOrg) + '</b><span>연결 협회·기관</span></div>' +
         '<div><b>' + num(nTwoHop) + '</b><span>2홉 공유노드 <small>(협회 ' + num(nWithBranch) + '곳 경유 · 중복 ' + num(companyDupMerged + orgDupMerged) + ' 통합)</small></span></div>' +
@@ -1087,6 +1215,9 @@
         '<div><b>' + num(lawPartners.length) + '</b><span>동료 의원</span></div>' +
         '<div><b>' + num(semRows.length) + '</b><span>공개 상세 세미나</span></div>' +
         '<div><b>' + num(hostTotal) + '</b><span>전수 주최' + (topRank ? ' · 상위 ' + num(topRank) + '위' : '') + '</span></div>' +
+        '<div><b>' + num(lgCount.research_group) + '</b><span>연구단체</span></div>' +
+        '<div><b>' + num(lgPC) + '</b><span>당 위원회·TF</span></div>' +
+        '<div><b>' + num(lgEXT) + '</b><span>원내외 모임</span></div>' +
         '</div>' +
         '<div class="sl-hero-note">표본 상세 ' + num(semRows.length) + '건 기준 (전수 ' + num(hostTotal) + '건의 나머지 상대 쌍은 공개 export 대기) · 2홉 기업은 협회→기업 공개 포트폴리오(근거 ' + num((br.meta && br.meta.portfolio && br.meta.portfolio.evidence_rows) || 5958) + '행) 기준 · ' +
         '협회→기업 근거 ' + num(linkRows) + '행을 정규화(㈜·주식회사·공백·가운뎃점·괄호·별칭)해 공유노드 ' + num(nTwoHop) + '개로 통합(중복 ' + num(companyDupMerged) + ' · 협회 중복 ' + num(orgDupMerged) + ') — 생략 0, 2홉 밖 계열 참고 ' + num(nExt) + '개 별도 표시.</div>' +
@@ -1095,6 +1226,7 @@
       /* ---- 1차 선택 칩 (공동발의는 맨 끝 보조) ---- */
       var chips = '<div class="sl-chips" role="tablist" aria-label="연결 근거 필터 — 기본 협회→기업 힘기반">' +
         '<button type="button" class="sl-chip active" data-slchip="twohop" role="tab" aria-selected="true">협회→기업 힘기반 <i>' + num(nTwoHop) + '</i></button>' +
+        '<button type="button" class="sl-chip" data-slchip="groups" role="tab" aria-selected="false">연구단체·당 모임 <i>' + num(myGids.length) + '</i></button>' +
         '<button type="button" class="sl-chip" data-slchip="seminar" role="tab" aria-selected="false">세미나 전체(동료 포함) <i>' + num(partners.length) + '</i></button>' +
         '<button type="button" class="sl-chip" data-slchip="bills" role="tab" aria-selected="false">의안/쟁점 <i>' + num(myBills.length + issues.length) + '</i></button>' +
         '<button type="button" class="sl-chip" data-slchip="witness" role="tab" aria-selected="false">증인 <i>' + num(wit.length) + '</i></button>' +
@@ -1121,6 +1253,7 @@
         '<div class="fg-toolbar">' +
         '<input class="fg-q" type="search" placeholder="기업·협회·그룹 검색 (예: 카카오)" aria-label="그래프 검색 — 기업·협회·그룹" autocomplete="off">' +
         '<div class="fg-btns">' +
+        '<button type="button" class="fg-gtoggle" data-fgtoggle="groups" aria-pressed="false" title="이 의원의 연구단체·당 위원회·TF·원내외 모임 노드를 2홉 그래프에 함께 표시 — 기본은 꺼짐(2홉을 깔끔하게)">연구단체·모임</button>' +
         '<button type="button" data-fgz="in" aria-label="확대">＋</button>' +
         '<button type="button" data-fgz="out" aria-label="축소">－</button>' +
         '<button type="button" data-fgz="fit">맞춤</button>' +
@@ -1145,6 +1278,71 @@
         '<div class="fg-detail" id="sl-fg-detail" aria-live="polite"></div>' +
         groupChipsRow + hubChipsRow;
       var graphUI = '<div class="fg-wrap" id="sl-fg">' + fgInner + '</div>';
+
+      /* ---- 연구단체 · 당 위원회·TF · 원내외 모임 전용 탭 (모임 네트워크) ---- */
+      var lgInner =
+        '<div class="fg-toolbar">' +
+        '<input class="fg-q" type="search" placeholder="모임·동료 의원 검색 (예: 연구단체 이름)" aria-label="모임 그래프 검색 — 모임·동료 의원" autocomplete="off">' +
+        '<div class="fg-btns">' +
+        '<button type="button" data-fgz="in" aria-label="확대">＋</button>' +
+        '<button type="button" data-fgz="out" aria-label="축소">－</button>' +
+        '<button type="button" data-fgz="fit">맞춤</button>' +
+        '<button type="button" data-fglab="hub" class="active">라벨 허브만</button>' +
+        '<button type="button" data-fglab="all">라벨 전체</button>' +
+        '</div>' +
+        '</div>' +
+        '<div class="fg-status" id="sl-lg-status">모임 그래프를 준비하는 중…</div>' +
+        '<div class="fg-stage"><canvas class="fg-canvas" role="img" aria-label="' + esc(name) + ' 의원 연구단체·당 위원회·원내외 모임 네트워크"></canvas><div class="fg-tip" hidden></div></div>' +
+        '<div class="fg-legend">' +
+        '<span><i style="background:#1E242B"></i>의원(중심)</span>' +
+        '<span><i style="background:#26405A"></i>연구단체</span>' +
+        '<span><i style="background:#9E7D3F"></i>당 위원회</span>' +
+        '<span><i style="background:#A47864"></i>당 TF</span>' +
+        '<span><i style="background:#4F6F62"></i>원내외 모임</span>' +
+        '<span><i style="background:#7C7A74"></i>기타 모임</span>' +
+        '<span><i style="background:#4F6F62"></i>동료 의원(같은 모임 — 공유노드)</span>' +
+        '</div>' +
+        '<div class="fg-detail" id="sl-lg-detail" aria-live="polite"></div>';
+
+      var lgChipRow = '<div class="fg-chips-row lg-chiprow" role="group" aria-label="모임 분류 필터 — 연구단체·당 위원회·원내외 모임">' +
+        '<span class="fg-lbl">모임 분류</span>' +
+        '<button type="button" class="fg-cchip lg-cchip active" data-lgchip="">전체<i>' + num(myGids.length) + '</i></button>' +
+        '<button type="button" class="fg-cchip lg-cchip" data-lgchip="rg">연구단체<i>' + num(lgCount.research_group) + '</i></button>' +
+        '<button type="button" class="fg-cchip lg-cchip" data-lgchip="pc">당 위원회·TF<i>' + num(lgPC) + '</i></button>' +
+        '<button type="button" class="fg-cchip lg-cchip" data-lgchip="ex">원내외 모임<i>' + num(lgEXT) + '</i></button>' +
+        '</div>';
+
+      var lgListRows = myGids.map(function (gid) {
+        var gg = lgById[gid], all = lgByGid[gid] || [];
+        var mine = myGroups.filter(function (x) { return x.gid === gid; })[0] || {};
+        var heads = all.filter(function (x) { return x.role === '대표의원' || x.role === '위원장'; }).map(function (x) { return x.name; });
+        var memLi = all.map(function (m) {
+          var su = safeUrl(m.source_url);
+          return '<li>' + (m.name === name ? '<b>' + esc(m.name) + '</b> <span class="nm">이 의원</span>' : '<a href="#" data-net="' + esc(m.name) + '">' + esc(m.name) + '</a>') +
+            ' <span class="nm">' + esc(m.party || '') + ' · ' + esc(m.role_original || m.role) + ' · ' + esc(day(m.as_of)) + '</span>' +
+            (su ? ' <a href="' + esc(su) + '" target="_blank" rel="noopener noreferrer">출처 ↗</a>' : '') + '</li>';
+        }).join('');
+        return '<tr>' +
+          '<td><b>' + esc(gg.name) + '</b>' + (gg.party ? ' <span class="nm">' + esc(gg.party) + '</span>' : '') + '</td>' +
+          '<td>' + lgBadge(gg.category) + '</td>' +
+          '<td>' + esc(mine.role_original || mine.role || '') + '</td>' +
+          '<td class="sl-n">' + num(Math.max(0, all.length - 1)) + '명</td>' +
+          '<td class="sl-via">' + (heads.length ? '대표·위원장 ' + esc(heads.join(' · ')) : '—') + ' · ' + esc(day(gg.as_of)) + '</td>' +
+          '</tr>' +
+          '<tr class="lg-memrow"><td colspan="5"><details class="lg-det"><summary>소속 의원 ' + num(all.length) + '명 — 직책·근거 URL</summary><ul class="lg-memlist">' + memLi + '</ul></details></td></tr>';
+      }).join('');
+
+      var lgList = myGids.length
+        ? '<h4>이 의원 소속 모임 — 연구단체·당 위원회·TF·원내외 모임 <span class="sl-cnt">' + num(myGids.length) + '곳 · 연구단체 ' + num(lgCount.research_group) + ' · 당 위원회/TF ' + num(lgPC) + ' · 모임 ' + num(lgEXT) + '</span></h4>' +
+          '<div class="sl-scroll"><table class="sl-rank lg-tab"><thead><tr><th>모임</th><th>분류</th><th>내 직책</th><th>동료 의원</th><th>대표·위원장 · 기준일</th></tr></thead><tbody>' + lgListRows + '</tbody></table></div>'
+        : '<div class="sl-empty"><b>공개 데이터 기준 연구단체·당 위원회·모임 소속이 확인되지 않았습니다 (0곳)</b><br>안뮤 batch1·2·3(2026-12-26) 188개 단체·1,041행에서 이 의원 이름과 일치하는 행이 없습니다 — 이름 기준 대조라 동명이인·개명은 분리되지 않습니다.</div>';
+
+      var groupsSection =
+        '<h4>연구단체 · 당 위원회·TF · 원내외 모임 <span class="sl-cnt">연구단체 ' + num(lgCount.research_group) + ' · 당 위원회/TF ' + num(lgPC) + ' · 모임 ' + num(lgEXT) + ' · 단체 ' + num(myGids.length) + '곳</span></h4>' +
+        '<p class="sl-note-sm">의원이 어느 <b>국회 의원연구단체</b>·<b>정당 위원회·TF</b>·<b>원내외 모임</b>에 어느 직책으로 묶여 있는지 보여줍니다. 모임 노드를 누르면 같은 단체 동료 의원 명단·직책·근거 URL이 열립니다. Batch1 연구단체 68곳은 국회 공식 상세 페이지(reSeqNo) 명단을 정본으로 재대조했고, 페이지 명단이 빈 4곳만 Open API 명단 기준입니다. Batch2·3는 2출처 교차·보도 확인분만 있습니다(전수 아님).</p>' +
+        lgChipRow +
+        '<div class="fg-wrap" id="sl-lg">' + lgInner + '</div>' +
+        lgList;
 
       /* ---- 표: 교집합 허브 + 계열 클러스터 요약 ---- */
       var hubTable = hubs.length
@@ -1334,6 +1532,7 @@
         chips +
         '<div class="netw-list" id="sl-list">' +
         '<section class="sl-sec" data-slg="twohop">' + twohopSection + '</section>' +
+        '<section class="sl-sec" data-slg="groups" style="display:none">' + groupsSection + '</section>' +
         '<section class="sl-sec" data-slg="seminar" style="display:none">' + seminarSection + '</section>' +
         '<section class="sl-sec" data-slg="bills" style="display:none">' + billsSection + '</section>' +
         '<section class="sl-sec" data-slg="witness" style="display:none">' + witnessSection + '</section>' +
@@ -1346,16 +1545,43 @@
       var fgHost = drw.body.querySelector('#sl-fg');
       var chkP = drw.body.querySelector('#sl-peers');
       var chkS = drw.body.querySelector('#sl-second');
+      var showGroupsOn = false;
       var fg = null;
       function mountGraph() {
         if (fg && fg.destroy) fg.destroy();
         fgHost.innerHTML = fgInner;   /* 버튼·칩·캔버스 전부 새로 만들어 리스너 중복을 막는다 */
-        fg = forceGraph(fgHost, function () { return buildGraph(!!(chkP && chkP.checked), !!(chkS && chkS.checked)); });
+        var gt = fgHost.querySelector('[data-fgtoggle="groups"]');
+        if (gt) {
+          gt.classList.toggle('active', showGroupsOn);
+          gt.setAttribute('aria-pressed', showGroupsOn ? 'true' : 'false');
+          gt.textContent = showGroupsOn ? '연구단체·모임 ON' : '연구단체·모임';
+          gt.addEventListener('click', function () { showGroupsOn = !showGroupsOn; mountGraph(); });
+        }
+        fg = forceGraph(fgHost, function () { return buildGraph(!!(chkP && chkP.checked), !!(chkS && chkS.checked), showGroupsOn); });
         window.__PANSE_FG = fg;
       }
       mountGraph();
       if (chkP) chkP.addEventListener('change', mountGraph);
       if (chkS) chkS.addEventListener('change', mountGraph);
+
+      /* ---------- 연구단체·당 모임 전용 그래프 마운트 ---------- */
+      var lgHost = drw.body.querySelector('#sl-lg');
+      var lgFg = null, lgChip = '';
+      function mountLg() {
+        if (lgFg && lgFg.destroy) lgFg.destroy();
+        lgHost.innerHTML = lgInner;
+        lgFg = forceGraph(lgHost, function () { return buildLgGraph(lgChip); });
+        window.__PANSE_LG = lgFg;
+      }
+      var lgChipEls = drw.body.querySelectorAll('[data-lgchip]');
+      lgChipEls.forEach(function (c) {
+        c.addEventListener('click', function () {
+          lgChip = c.getAttribute('data-lgchip') || '';
+          lgChipEls.forEach(function (x) { x.classList.toggle('active', x === c); });
+          mountLg();
+          setTimeout(function () { if (lgFg) lgFg.resize(); }, 30);
+        });
+      });
 
       /* +M곳 펼치기 (목록) */
       function expandOrg(orgName, scroll) {
@@ -1424,6 +1650,7 @@
           sec.style.display = (g === chip) ? '' : 'none';
         });
         if (chip === 'twohop' && fg) setTimeout(function () { fg.resize(); }, 30);
+        if (chip === 'groups') setTimeout(function () { if (!lgFg) mountLg(); else lgFg.resize(); }, 30);
       }
       chipEls.forEach(function (c) { c.addEventListener('click', function () { applyChip(c.getAttribute('data-slchip')); }); });
       applyChip('twohop');

@@ -1267,3 +1267,40 @@ details.sl-cobill li a { color: var(--ink-2); text-decoration: none; border-bott
 .fg-hubtab th:nth-child(2), .fg-hubtab td:nth-child(2) { white-space: nowrap; }
 /* 힘기반 그래프 드로어만 데스크톱에서 넓게 (노드 395개 가독성) — 모바일은 100vw 그대로 */
 #netw.drw { width: min(1180px, 100vw); }
+
+/* ---------- 연구단체·당 위원회·원내외 모임 (2026-12-26 lawmaker-groups 검수 번들) ---------- */
+.lg-strip { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 8px; margin-top: 6px; font-size: 11.5px; color: var(--ink-2); }
+.lg-strip b { font-family: var(--mono); font-size: 13px; font-weight: 800; }
+.lg-strip .lg-k { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; }
+.lg-strip .lg-k i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.lg-strip .lg-k-rg i { background: #26405A; }
+.lg-strip .lg-k-pc i { background: #9E7D3F; }
+.lg-strip .lg-k-ex i { background: #4F6F62; }
+.lg-strip .lg-dot { color: var(--faint); }
+.lg-strip .lg-strip-n { font-size: 10px; color: var(--muted); margin-left: 4px; }
+.lg-badge { display: inline-block; font-size: 9.5px; font-weight: 800; padding: 0 5px; border: 1px solid transparent; white-space: nowrap; }
+.lg-b-research_group { background: #E9EEF2; color: #26405A; border-color: #B9C7D3; }
+.lg-b-party_committee { background: #F5F0E5; color: #7A5F2C; border-color: #D8C49A; }
+.lg-b-party_tf { background: #F3ECE8; color: #7F5A49; border-color: #DDBFAE; }
+.lg-b-external_forum { background: #EBF1EE; color: #3B5448; border-color: #B8CDC4; }
+.lg-b-other { background: #EFEEEA; color: #5F5D58; border-color: #CFCCC4; }
+.lg-ev { display: inline-block; font-size: 9.5px; font-weight: 800; padding: 0 4px; border: 1px solid transparent; white-space: nowrap; }
+.lg-ev-off { background: #E9EEF2; color: #26405A; border-color: #B9C7D3; }
+.lg-ev-pr { background: #F5F0E5; color: #7A5F2C; border-color: #D8C49A; }
+.lg-party { font-size: 10.5px; font-weight: 600; color: var(--muted); }
+.fg-btns button.fg-gtoggle { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.fg-btns button.fg-gtoggle.active { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+.lg-chiprow { border-top: 0; padding-left: 0; padding-right: 0; }
+.fg-cchip.lg-cchip.active { background: var(--accent); border-color: var(--accent); }
+.lg-tab { min-width: 640px; }
+.lg-tab .lg-memrow td { border-bottom: 1px solid var(--line); padding: 0 5px 4px 0; }
+.lg-det summary { cursor: pointer; font-size: 10.5px; color: var(--muted); }
+.lg-memlist { margin: 4px 0 2px; padding-left: 16px; font-size: 11px; }
+.lg-memlist li { margin: 2px 0; }
+.lg-peer-links { margin: 4px 0 2px; padding-left: 16px; font-size: 11.5px; }
+.lg-peer-links li { margin: 3px 0; }
+#sl-lg .fg-stage { height: 560px; }
+@media (max-width: 640px) {
+  #sl-lg .fg-stage { height: 400px; }
+  .lg-tab { min-width: 560px; }
+}
