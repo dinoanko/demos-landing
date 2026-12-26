@@ -94,8 +94,8 @@
       var pkList = (internal && internal.network && internal.network.pairKinds) || [];
       if (pkList.length) {
         pk = '<p class="quad-cand"><b>내부 네트워크 pairKinds 전수</b> — ' + pkList.map(function (r) {
-          return esc(r[0]) + ' ' + num(r[1]);
-        }).join(' · ') + ' (노드 ' + num(internal.network.nodes) + ' · 간선 ' + num(internal.network.edges) + '). ' + esc(internal.network.note || '') + '</p>';
+          return esc(r[0]) + ' <button type="button" class="qstatic metric-num" data-metric="quad.pairkind" data-kind="' + esc(r[0]) + '" data-value="' + num(r[1]) + '" title="지표 설명 보기">' + num(r[1]) + '</button>';
+        }).join(' · ') + ' (노드 <button type="button" class="qstatic metric-num" data-metric="quad.netNodes" data-value="' + num(internal.network.nodes) + '" title="지표 설명 보기">' + num(internal.network.nodes) + '</button> · 간선 <button type="button" class="qstatic metric-num" data-metric="quad.netEdges" data-value="' + num(internal.network.edges) + '" title="지표 설명 보기">' + num(internal.network.edges) + '</button>). ' + esc(internal.network.note || '') + '</p>';
       }
       host.innerHTML = '<div class="quad-wrap">' +
         '<div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap"><div class="drw-eyebrow">MAIN MAPPING · ' + esc(q.generatedAt) + ' 실측</div></div>' +

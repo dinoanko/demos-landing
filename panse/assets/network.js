@@ -2542,8 +2542,10 @@
         host.innerHTML = '<div class="og-empty"><b>0곳(공개 명단 미확인)</b> — 공개 확인된 회원사·소속 기업, 접점 의원, 쟁점 입장, 임원·인물, 산하·연계·연대·후원 기록이 이 단체에는 아직 없습니다. 공개 수집분이 없다는 뜻이지 연결이 없다는 뜻은 아닙니다. <span class="nm">(portfolio.json 100개 단체 · seminar-lobby.json · org-issues.json 100개 단체 · people.json 487개 단체 · org-hierarchy.json · statement-edges.json · sponsor-edges.json · 확인 2026-12-26)</span></div>';
         return;
       }
+      var ogName = esc(model.name);
+      function ogNum(key, n) { return '<button type="button" class="og-num metric-num" data-metric="' + key + '" data-org="' + ogName + '" data-value="' + num(n) + '" title="지표 설명 보기">' + num(n) + '</button>'; }
       host.innerHTML = '<div class="og-sum">' +
-        '<span><b>' + num(model.cos.length) + '</b> 기업</span><span><b>' + num(model.lms.length) + '</b> 접점 의원</span><span><b>' + num(model.iss.length) + '</b> 쟁점</span><span><b>' + num(model.psn.length) + '</b> 인물</span><span><b>' + num(model.hier.length + model.stmt.length) + '</b> 연계·연대 단체</span>' + (model.spon.length ? '<span><b>' + num(model.spon.length) + '</b> 후원·MOU</span>' : '') + '<span><b>' + num(model.groups.length) + '</b> 계열 클러스터(추정)</span>' +
+        '<span>' + ogNum('org.co', model.cos.length) + ' 기업</span><span>' + ogNum('org.lm', model.lms.length) + ' 접점 의원</span><span>' + ogNum('org.iss', model.iss.length) + ' 쟁점</span><span>' + ogNum('org.psn', model.psn.length) + ' 인물</span><span>' + ogNum('org.rel', model.hier.length + model.stmt.length) + ' 연계·연대 단체</span>' + (model.spon.length ? '<span>' + ogNum('org.spon', model.spon.length) + ' 후원·MOU</span>' : '') + '<span>' + ogNum('org.groups', model.groups.length) + ' 계열 클러스터(추정)</span>' +
         '<button type="button" class="og-openbtn" data-orgnet="' + esc(model.name) + '">드로어로 크게 보기 ↗</button></div>' +
         '<div class="og-mount"></div>';
       var mh = host.querySelector('.og-mount');

@@ -66,7 +66,11 @@
       '<span class="pf-type">' + esc(TYPE_KO[type] || type) + ' 프로파일</span>' +
       '<button type="button" class="pf-share" data-pf-share>링크 복사</button></div>' +
       '<h2>' + esc(title) + '</h2>' + (sub ? '<p class="pf-sub">' + sub + '</p>' : '') +
-      (stats && stats.length ? '<div class="pf-stats">' + stats.map(function (s) { return '<div><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + '</span></div>'; }).join('') + '</div>' : '') +
+      (stats && stats.length ? '<div class="pf-stats">' + stats.map(function (s) {
+        if (Array.isArray(s)) return '<div><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + '</span></div>';
+        if (!s) return '';
+        return '<div><button type="button" class="pf-num metric-num" data-metric="' + esc(s.m) + '"' + (s.org ? ' data-org="' + esc(s.org) + '"' : '') + ' data-value="' + esc(s.v) + '" title="지표 설명 보기">' + esc(s.v) + '</button><span>' + esc(s.l) + '</span></div>';
+      }).join('') + '</div>' : '') +
       (actions || '') + '</div>';
   }  function clauseKw(name) { var m = window.PANSE_CLAUSE_TITLE || {}; return m[name] || ''; }
   function clauseLabel(name) { var kw = clauseKw(name); return link('clause', name, name) + (kw ? ' <span class="cl-kw">(' + esc(kw) + ')</span>' : ''); }
@@ -309,8 +313,8 @@
       '<div data-orgnet-mount data-orgnet-name="' + esc(name) + '"><div class="og-loading">네트워크 분석을 불러오는 중…</div></div></section>';
 
     return head('org', name, [o && o.cluster, o && o.region, o && o.verif].filter(Boolean).map(esc).join(' · '),
-      [[fmt(chans.length) + '/' + chanTypes.length, '확인 채널'], [fmt(stmt.length + briefing.length), '성명·브리핑 안건'], [fmt(dirCom.length + committees.length), '위원회'],
-       [fmt(hierReal.length + hierIn.length), '위계 간선'], [fmt(sponsor.length), '후원·MOU'], [fmt(port.length), '포트폴리오 기업 연결']]) +
+      [{ v: fmt(chans.length) + '/' + chanTypes.length, l: '확인 채널', m: 'org.channels', org: name }, { v: fmt(stmt.length + briefing.length), l: '성명·브리핑 안건', m: 'org.stmt', org: name }, { v: fmt(dirCom.length + committees.length), l: '위원회', m: 'org.com', org: name },
+       { v: fmt(hierReal.length + hierIn.length), l: '위계 간선', m: 'org.hier', org: name }, { v: fmt(sponsor.length), l: '후원·MOU', m: 'org.spon', org: name }, { v: fmt(port.length), l: '포트폴리오 기업 연결', m: 'org.port', org: name }]) +
       '<div class="pf-grid">' + netSec + dirStrip +
       section('채널 지도 — 공홈 게시판 9종', chans.length, chanBody,
         '보도자료·성명·주간브리핑·위원회·산하단체·회원·임원진·행사·채용. 빈칸은 없다는 뜻이 아니라 확인 못 했다는 뜻이며 사유를 같이 적습니다.') +

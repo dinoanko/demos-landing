@@ -45,16 +45,19 @@
     });
     CTX.counts = { pending: pending, plenary: plenary, daan: daan, processedOther: processedOther, notice: notice };
     var edgeTotal = (CTX.quad.pairs || []).reduce(function (s, p) { return s + Number(p.edges || 0); }, 0);
+    function mini(key, val) { return '<button type="button" class="mini-m" data-metric="' + key + '" data-value="' + esc(val) + '" title="지표 설명 보기">' + esc(val) + '</button>'; }
     var items = [
-      { href: '#radar', n: num(c.articles), l: '규제 뉴스', s: 'High ' + num(c.high) + ' · Med ' + num(c.med) + ' · Low ' + num(c.low) },
-      { href: '#bills', n: num(c.bills), l: '의안·입법', s: '계류 ' + num(pending) + ' · 본회의 ' + num(plenary) + ' · 대안반영폐기(흡수) ' + num(daan) },
-      { href: '#orgs', n: num(c.orgs), l: '단체 DB', s: '검증 완료 ' + num(c.orgsVerifDone) + ' · 홈페이지 ' + num(c.orgsWithWebsite) },
-      { href: '#companies', n: num(c.portfolioCompanies), l: '기업 포트폴리오', s: '단체-기업 ' + num(c.portfolioPairs) + '쌍 · 뉴스 매칭 ' + num(c.companies) + '곳' },
-      { href: '#shifts', n: num(c.ledgerMerged), l: '입장 원장', s: '반전 검수 ' + num(c.shifts || ((c.auditConfirmed || 0) + (c.auditCandidate || 0) + (c.auditExcluded || 0))) + ' (확정 ' + num(c.auditConfirmed || 0) + ' · 후보 ' + num(c.auditCandidate || 0) + ')' },
-      { href: '#quad', n: num(edgeTotal), l: '4축 6쌍 간선', s: '여섯 쌍 본간선 합 · 후보층 별도' }
+      { m: 'news.total', href: '#radar', n: num(c.articles), l: '규제 뉴스', sub: 'High ' + mini('news.high', num(c.high)) + ' · Med ' + mini('news.med', num(c.med)) + ' · Low ' + mini('news.low', num(c.low)) },
+      { m: 'bills.total', href: '#bills', n: num(c.bills), l: '의안·입법', sub: '계류 ' + mini('bills.pending', num(pending)) + ' · 본회의 ' + mini('bills.plenary', num(plenary)) + ' · 대안반영폐기(흡수) ' + mini('bills.daan', num(daan)) },
+      { m: 'orgs.total', href: '#orgs', n: num(c.orgs), l: '단체 DB', sub: '검증 완료 ' + mini('orgs.verified', num(c.orgsVerifDone)) + ' · 홈페이지 ' + mini('orgs.website', num(c.orgsWithWebsite)) },
+      { m: 'portfolio.companies', href: '#companies', n: num(c.portfolioCompanies), l: '기업 포트폴리오', sub: '단체-기업 ' + mini('portfolio.pairs', num(c.portfolioPairs)) + '쌍 · 뉴스 매칭 ' + mini('companies.news', num(c.companies)) + '곳' },
+      { m: 'ledger.merged', href: '#shifts', n: num(c.ledgerMerged), l: '입장 원장', sub: '반전 검수 ' + mini('shifts.audit', num(c.shifts || ((c.auditConfirmed || 0) + (c.auditCandidate || 0) + (c.auditExcluded || 0)))) + ' (확정 ' + mini('shifts.confirmed', num(c.auditConfirmed || 0)) + ' · 후보 ' + mini('shifts.candidate', num(c.auditCandidate || 0)) + ')' },
+      { m: 'quad.edges', href: '#quad', n: num(edgeTotal), l: '4축 6쌍 간선', sub: '여섯 쌍 본간선 합 · 후보층 별도' }
     ];
     host.innerHTML = '<div class="summary-strip-inner">' + items.map(function (it) {
-      return '<a class="ss-item" href="' + it.href + '"><span class="ss-n">' + esc(it.n) + '</span><span class="ss-l">' + esc(it.l) + '</span><span class="ss-s">' + esc(it.s) + '</span></a>';
+      return '<div class="ss-item"><button type="button" class="ss-n metric-num" data-metric="' + it.m + '" data-value="' + esc(it.n) + '" title="지표 설명 보기">' + esc(it.n) + '</button>' +
+        '<a class="ss-l" href="' + it.href + '" title="' + esc(it.l) + ' 탭으로 이동">' + esc(it.l) + '</a>' +
+        '<span class="ss-s">' + it.sub + '</span></div>';
     }).join('') + '</div>';
   }
 
@@ -64,10 +67,10 @@
     if (!host) return;
     var trends = CTX.ins.trend || [];
     host.innerHTML = '<span class="bwk">트렌드 키워드로 좁히기</span>' +
-      '<button type="button" class="bchip' + (state.chip === '' ? ' active' : '') + '" data-chip="">전체 <span class="c">' + trends.length + '</span></button>' +
+      '<button type="button" class="bchip' + (state.chip === '' ? ' active' : '') + '" data-chip="">전체 <span class="c" data-metric="trend.all" data-value="' + trends.length + '" title="지표 설명 보기">' + trends.length + '</span></button>' +
       trends.map(function (t) {
         return '<button type="button" class="bchip' + (state.chip === t.slug ? ' active' : '') + '" data-chip="' + esc(t.slug) + '">' + esc(t.ko) +
-          '<span class="r">×' + esc(t.ratio) + '</span><span class="c">' + num(t.latest) + '건</span></button>';
+          '<span class="r">×' + esc(t.ratio) + '</span><span class="c" data-metric="trend" data-slug="' + esc(t.slug) + '" data-ko="' + esc(t.ko) + '" data-value="' + esc(num(t.latest)) + '" data-ratio="' + esc(t.ratio) + '" title="지표 설명 보기 — 클릭하면 정의와 샘플">' + num(t.latest) + '건</span></button>';
       }).join('');
   }
 
@@ -266,7 +269,10 @@
     host.className = 'pk-rail' + (state.pickOpen ? ' open' : '');
     host.innerHTML = list.length ? list.map(pickCardHTML).join('') : '<div class="empty">이 키워드에 해당하는 오늘의 픽이 없습니다. <button type="button" class="text-btn" data-chip="">전체 보기</button></div>';
     var count = document.getElementById('brief-pick-count');
-    if (count) count.textContent = state.chip ? (list.length + ' / ' + PICKS.length + '개 · 키워드 필터') : (PICKS.length + '개 카드');
+    if (count) {
+      if (state.chip) count.innerHTML = '<button type="button" class="metric-num" data-metric="brief.picks" data-value="' + list.length + '" title="지표 설명 보기">' + list.length + '</button> / ' + PICKS.length + '개 · 키워드 필터';
+      else count.innerHTML = '<button type="button" class="metric-num" data-metric="brief.picks" data-value="' + PICKS.length + '" title="지표 설명 보기">' + PICKS.length + '</button>개 카드';
+    }
     var tg = document.getElementById('pk-toggle');
     if (tg) { tg.hidden = list.length === 0; tg.textContent = state.pickOpen ? '레일로 접기' : '전체 펼치기'; }
   }
@@ -411,10 +417,10 @@
     host.innerHTML =
       '<section class="rail-card"><h3>의안·입법 캘린더 <small>TRACKING STRIP</small></h3>' +
       '<div class="rail-kpis">' +
-      '<div class="rk"><b>' + num(CTX.bills.length) + '</b><span>발의·접수</span></div>' +
-      '<div class="rk"><b>' + num(k.pending) + '</b><span>계류</span></div>' +
-      '<div class="rk"><b>' + num(k.plenary) + '</b><span>본회의</span></div>' +
-      '<div class="rk acc"><b>' + num(k.daan) + '</b><span>대안반영폐기 (흡수)</span></div>' +
+      '<div class="rk"><button type="button" class="rk-num metric-num" data-metric="bills.total" data-value="' + num(CTX.bills.length) + '" title="지표 설명 보기">' + num(CTX.bills.length) + '</button><span>발의·접수</span></div>' +
+      '<div class="rk"><button type="button" class="rk-num metric-num" data-metric="bills.pending" data-value="' + num(k.pending) + '" title="지표 설명 보기">' + num(k.pending) + '</button><span>계류</span></div>' +
+      '<div class="rk"><button type="button" class="rk-num metric-num" data-metric="bills.plenary" data-value="' + num(k.plenary) + '" title="지표 설명 보기">' + num(k.plenary) + '</button><span>본회의</span></div>' +
+      '<div class="rk acc"><button type="button" class="rk-num metric-num" data-metric="bills.daan" data-value="' + num(k.daan) + '" title="지표 설명 보기">' + num(k.daan) + '</button><span>대안반영폐기 (흡수)</span></div>' +
       '</div>' +
       '<div class="rail-da"><details><summary>대안반영폐기 (흡수) ' + num(k.daan) + '건 — 날짜별 아님, 한 줄로 통합 · 내역 펼치기</summary>' +
       '<table><tbody>' + srcRows + '<tr><td>입법예고 진행</td><td>' + num(k.notice) + '</td></tr><tr><td>그 외 처리 (원안·수정가결·철회)</td><td>' + num(k.processedOther) + '</td></tr></tbody></table>' +
@@ -462,7 +468,8 @@
     var fc = { news: 0, notice: 0, bill: 0, org: 0, stance: 0 };
     PICKS.forEach(function (p) { fc[p.cls] = (fc[p.cls] || 0) + 1; });
     var foot = document.getElementById('pk-foot-sub');
-    if (foot) foot.textContent = 'HIGH 뉴스 ' + fc.news + ' · 입법예고 ' + fc.notice + ' · 의안 발의 ' + fc.bill + ' · 단체 포인트 ' + fc.org + ' · 단체 입장 ' + fc.stance + ' — 최근 2~5일 스냅샷 기준';
+    function pcat(cat, n) { return '<button type="button" class="mini-m" data-metric="brief.pickscat" data-cat="' + cat + '" data-value="' + n + '" title="지표 설명 보기">' + n + '</button>'; }
+    if (foot) foot.innerHTML = 'HIGH 뉴스 ' + pcat('news', fc.news) + ' · 입법예고 ' + pcat('notice', fc.notice) + ' · 의안 발의 ' + pcat('bill', fc.bill) + ' · 단체 포인트 ' + pcat('org', fc.org) + ' · 단체 입장 ' + pcat('stance', fc.stance) + ' — 최근 2~5일 스냅샷 기준';
     renderWeekChips();
     paintDynamic();
     renderWeeks();
@@ -504,5 +511,5 @@
     paintDynamic();
   });
 
-  window.PANSE_BRIEF = { render: render };
+  window.PANSE_BRIEF = { render: render, picks: function () { return PICKS; } };
 })();

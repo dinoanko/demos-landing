@@ -148,10 +148,10 @@
       '<div class="panel-head"><h3>22대 전체 의원 디렉터리 — ' + fmt(ROWS.length) + '명 전수</h3>' +
       '<span class="sub">이름·정당·상임위·지역구 · 세미나 접점 · 연구단체/당 위원회/모임 · 대표·공동발의 — 숫자 클릭 시 의원 힘기반 연결망 드로어 즉시 오픈</span></div>' +
       '<div class="am-strip" role="list" aria-label="22대 전체 의원 요약 스트립">' +
-      '<span role="listitem"><b>' + fmt(ROWS.length) + '</b> 전체 의원</span>' +
-      '<span role="listitem"><b>' + fmt(semN) + '</b> 세미나 접점 보유</span>' +
-      '<span role="listitem"><b>' + fmt(grpN) + '</b> 연구단체/모임 소속</span>' +
-      '<span role="listitem" title="2홉 기업 연결 = 단체 접점 중 공개 기업 포트폴리오 보유 단체 경유 — ' + fmt(ROWS.length) + '명 중 ' + fmt(twoN) + '명">2홉 기업 연결 <b id="am-twohop-count">' + fmt(twoN) + '</b>명 <span class="am-den">/ ' + fmt(ROWS.length) + '명</span></span>' +
+      '<span role="listitem"><button type="button" class="am-num metric-num" data-metric="people.total" data-value="' + fmt(ROWS.length) + '" title="지표 설명 보기">' + fmt(ROWS.length) + '</button> 전체 의원</span>' +
+      '<span role="listitem"><button type="button" class="am-num metric-num" data-metric="people.sem" data-value="' + fmt(semN) + '" title="지표 설명 보기">' + fmt(semN) + '</button> 세미나 접점 보유</span>' +
+      '<span role="listitem"><button type="button" class="am-num metric-num" data-metric="people.grp" data-value="' + fmt(grpN) + '" title="지표 설명 보기">' + fmt(grpN) + '</button> 연구단체/모임 소속</span>' +
+      '<span role="listitem" title="2홉 기업 연결 = 단체 접점 중 공개 기업 포트폴리오 보유 단체 경유 — ' + fmt(ROWS.length) + '명 중 ' + fmt(twoN) + '명">2홉 기업 연결 <button type="button" id="am-twohop-count" class="am-num metric-num" data-metric="people.two" data-value="' + fmt(twoN) + '" title="지표 설명 보기 — 2홉 기업 연결 의원 정의와 목록">' + fmt(twoN) + '</button>명 <span class="am-den">/ <button type="button" class="am-den-btn metric-num" data-metric="people.total" data-value="' + fmt(ROWS.length) + '" title="전체 의원 — 지표 설명">' + fmt(ROWS.length) + '</button>명</span></span>' +
       '</div>' +
       '<div class="am-controls">' +
       '<input id="am-q" type="search" placeholder="이름 · 지역구 · 상임위 · 정당 검색" aria-label="의원 검색" autocomplete="off">' +

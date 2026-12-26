@@ -65,7 +65,12 @@
   }
   function fmtDay(d) { return d ? String(d).slice(0, 10).replace(/-/g, '.') : ''; }
   function statHtml(items) {
-    return items.map(function (it) { return '<div class="vstat"><b>' + esc(it.n) + '</b><span>' + esc(it.l) + '</span></div>'; }).join('');
+    return items.map(function (it) {
+      var n = it.m
+        ? '<button type="button" class="vstat-num metric-num" data-metric="' + esc(it.m) + '" data-value="' + esc(it.n) + '" title="지표 설명 보기">' + esc(it.n) + '</button>'
+        : '<b>' + esc(it.n) + '</b>';
+      return '<div class="vstat">' + n + '<span>' + esc(it.l) + '</span></div>';
+    }).join('');
   }
   function fetchJson(name) {
     return fetch('data/' + name + '.json' + (window.PANSE_V ? '?v=' + window.PANSE_V : ''), { cache: 'no-cache' }).then(function (r) {
@@ -343,10 +348,10 @@
     });
 
     $('#radar-head-stats').innerHTML = statHtml([
-      { n: fmtInt(DATA.meta.counts.articles), l: '수집 뉴스' },
-      { n: fmtInt(DATA.meta.counts.high), l: 'High 신호' },
-      { n: DATA.meta.counts.companies + '곳', l: '기업 매칭' },
-      { n: DATA.meta.counts.sourcesOk + '/' + DATA.meta.counts.sources, l: '소스 정상' }
+      { n: fmtInt(DATA.meta.counts.articles), l: '수집 뉴스', m: 'news.total' },
+      { n: fmtInt(DATA.meta.counts.high), l: 'High 신호', m: 'news.high' },
+      { n: DATA.meta.counts.companies + '곳', l: '기업 매칭', m: 'companies.news' },
+      { n: DATA.meta.counts.sourcesOk + '/' + DATA.meta.counts.sources, l: '소스 정상', m: 'sources.ok' }
     ]);
 
     renderRadarInsight();
@@ -528,7 +533,7 @@
     /* 12-26 로컬 6종 통합 — `네트워크 보유 N곳` 필터(기본 전체 보기 · 클릭 시 노드 ≥1 단체만) */
     var netHost = $('#org-net-filter');
     if (netHost) {
-      netHost.innerHTML = '<button type="button" class="pill" data-netonly="1" aria-pressed="false" title="힘기반 그래프에 노드가 1개 이상 그려지는 단체만 표시 — 기업·의원·쟁점·인물·산하·연대·후원 (orgnet-index.json = buildOrgModel 과 동일 규칙)">네트워크 보유 <span class="n">' + fmtInt(netCount) + '</span>곳</button>';
+      netHost.innerHTML = '<button type="button" class="pill" data-netonly="1" aria-pressed="false" title="힘기반 그래프에 노드가 1개 이상 그려지는 단체만 표시 — 기업·의원·쟁점·인물·산하·연대·후원 (orgnet-index.json = buildOrgModel 과 동일 규칙)">네트워크 보유 <span class="n" data-metric="orgs.net" data-value="' + fmtInt(netCount) + '" title="지표 설명 보기 — 클릭하면 정의와 보유 단체 목록이 열립니다">' + fmtInt(netCount) + '</span>곳</button>';
       netHost.addEventListener('click', function (e) {
         var b = e.target.closest('button[data-netonly]'); if (!b) return;
         state.org.netOnly = !state.org.netOnly;
@@ -571,12 +576,12 @@
 
     var c = DATA.meta.counts;
     $('#orgs-head-stats').innerHTML = statHtml([
-      { n: fmtInt(c.orgs), l: '단체 DB' },
-      { n: fmtInt(netCount) + '곳', l: '네트워크 보유(노드 ≥1)' },
-      { n: fmtInt(c.orgsVerifDone), l: '검증 완료' },
-      { n: fmtInt(c.orgsWithWebsite), l: '홈페이지' },
-      { n: fmtInt(c.orgsSnapshot), l: '스냅샷' },
-      { n: fmtInt(c.orgKeyLinks), l: '핵심 링크' }
+      { n: fmtInt(c.orgs), l: '단체 DB', m: 'orgs.total' },
+      { n: fmtInt(netCount) + '곳', l: '네트워크 보유(노드 ≥1)', m: 'orgs.net' },
+      { n: fmtInt(c.orgsVerifDone), l: '검증 완료', m: 'orgs.verified' },
+      { n: fmtInt(c.orgsWithWebsite), l: '홈페이지', m: 'orgs.website' },
+      { n: fmtInt(c.orgsSnapshot), l: '스냅샷', m: 'orgs.snapshot' },
+      { n: fmtInt(c.orgKeyLinks), l: '핵심 링크', m: 'orgs.keylinks' }
     ]);
     renderOrgs();
   }
@@ -592,9 +597,9 @@
       DATA.orgs.orgs.forEach(function (o) { o._channels = byOrg[o.name] || []; });
       var host = $('#orgs-head-stats');
       if (host) host.innerHTML += statHtml([
-        { n: fmtInt(ch.orgs) + '곳', l: '채널 전수조사 점검 (' + esc(ch.generatedAt || '') + ')' },
-        { n: fmtInt(ch.channelsConfirmed) + '칸', l: '채널 URL 확인' },
-        { n: fmtInt(ch.blanksCount != null ? ch.blanksCount : (ch.blanks || []).length) + '칸', l: '빈칸 · 사유 기록' }
+        { n: fmtInt(ch.orgs) + '곳', l: '채널 전수조사 점검 (' + esc(ch.generatedAt || '') + ')', m: 'orgs.channelsOrg' },
+        { n: fmtInt(ch.channelsConfirmed) + '칸', l: '채널 URL 확인', m: 'orgs.channelsUrl' },
+        { n: fmtInt(ch.blanksCount != null ? ch.blanksCount : (ch.blanks || []).length) + '칸', l: '빈칸 · 사유 기록', m: 'orgs.channelsBlank' }
       ]);
       renderOrgs();
     }).catch(function (err) { console.error('[panse] channels load failed', err); });
@@ -852,9 +857,9 @@
 
     var c = DATA.meta.counts;
     $('#bills-head-stats').innerHTML = statHtml([
-      { n: fmtInt(c.bills), l: '의안' },
+      { n: fmtInt(c.bills), l: '의안', m: 'bills.total' },
       { n: fmtInt(c.stageHistory), l: '단계 이력' },
-      { n: fmtInt(c.stances), l: '입장 후보' },
+      { n: fmtInt(c.stances), l: '입장 후보', m: 'stances.total' },
       { n: c.stanceMissing4, l: '4요소 누락' }
     ]);
     $('#bills-sub').textContent = '국회 ' + fmtInt(c.billAssembly) + ' · 입법예고 ' + fmtInt(c.billNotice) + ' · 시드 ' + fmtInt(c.billSeed);
@@ -985,10 +990,10 @@
 
     var c = DATA.meta.counts;
     $('#shifts-head-stats').innerHTML = statHtml([
-      { n: fmtInt(audit.total || shifts.length), l: '검수 대상' },
+      { n: fmtInt(audit.total || shifts.length), l: '검수 대상', m: 'shifts.audit' },
       { n: (audit.confirmed || 0) + ' · ' + (audit.candidate || 0) + ' · ' + (audit.excluded || 0), l: '확정 · 후보 · 제외' },
-      { n: fmtInt(c.ledgerMerged), l: '통합 입장 원장' },
-      { n: fmtInt(c.orgIssueParents), l: '부모 쟁점' }
+      { n: fmtInt(c.ledgerMerged), l: '통합 입장 원장', m: 'ledger.merged' },
+      { n: fmtInt(c.orgIssueParents), l: '부모 쟁점', m: 'ledger.parents' }
     ]);
     $('#shift-stats').innerHTML = [
       { n: audit.confirmed || 0, l: '확정 승격 (4조건 전부 통과)' },
@@ -1177,11 +1182,11 @@
 
     var c = DATA.meta.counts, ps = DATA.meta.portfolioStats || {};
     $('#comp-head-stats').innerHTML = statHtml([
-      { n: fmtInt(all.length), l: '기업 (포트폴리오+뉴스)' },
-      { n: fmtInt(c.portfolioCompanies), l: '포트폴리오 기업' },
-      { n: fmtInt(ps.multi2 || 0), l: '2개 이상 단체' },
-      { n: fmtInt(c.companies), l: '뉴스 매칭' },
-      { n: fmtInt(c.portfolioPairs), l: '단체-기업 쌍' }
+      { n: fmtInt(all.length), l: '기업 (포트폴리오+뉴스)', m: 'companies.all' },
+      { n: fmtInt(c.portfolioCompanies), l: '포트폴리오 기업', m: 'portfolio.companies' },
+      { n: fmtInt(ps.multi2 || 0), l: '2개 이상 단체', m: 'companies.multi2' },
+      { n: fmtInt(c.companies), l: '뉴스 매칭', m: 'companies.news' },
+      { n: fmtInt(c.portfolioPairs), l: '단체-기업 쌍', m: 'portfolio.pairs' }
     ]);
     renderCompanies();
   }
@@ -1267,10 +1272,10 @@
     var ins = DATA.insights;
     var c = DATA.meta.counts;
     $('#insights-head-stats').innerHTML = statHtml([
-      { n: fmtInt(ins.meta.currentArticles), l: '뉴스' },
-      { n: fmtInt(ins.meta.currentBills), l: '의안' },
-      { n: fmtInt(ins.meta.currentStances), l: '입장 후보' },
-      { n: fmtInt(c.portfolioCompanies), l: '기업 포트폴리오' }
+      { n: fmtInt(ins.meta.currentArticles), l: '뉴스', m: 'news.total' },
+      { n: fmtInt(ins.meta.currentBills), l: '의안', m: 'bills.total' },
+      { n: fmtInt(ins.meta.currentStances), l: '입장 후보', m: 'stances.total' },
+      { n: fmtInt(c.portfolioCompanies), l: '기업 포트폴리오', m: 'portfolio.companies' }
     ]);
 
     var h = '';
