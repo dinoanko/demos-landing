@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 12:54 KST",
+ "generatedAt": "2026-12-26 13:54 KST",
  "orgsTotal": 9809,
  "websiteHeld": 2112,
  "status": {
@@ -718,5 +718,19 @@
   "registry_total": 18504,
   "queue_total": 18413,
   "note": "rank183 kohea·184 incheonip(게시판 목록전수)·186 kblockchain(한국웹3블록체인협회 리브랜딩) 전부 부분확인. 간선후보 69행 후보층 합산 금지. 여섯 쌍 본간선 Δ 전부 0. 승인 카드 대기 0건. 정부KOL 한국철도공사 실무층 13행(2026-12-14 인사발령 전재 출처, 공식 원문 대조 필요), 공석 23곳 충원 0곳."
+ },
+ "bottleneck1354": {
+  "queue_status_synced": 3,
+  "unmatched_orgs": 0,
+  "ledger_status": {
+   "완료": 91,
+   "대기": 7791,
+   "채널부분-재순회대기": 164,
+   "배정": 54,
+   "심층부분-재순회대기": 69,
+   "채널조사완료-심층대기": 139,
+   "주소확보-순회대기": 1501
+  },
+  "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
  }
 }
