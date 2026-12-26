@@ -892,7 +892,7 @@
       samples: function (ctx, d) {
         var x = orgCom(ctx, d); var out = [];
         x.dir.forEach(function (c) { out.push({ t: c['위원회'] || '', s: [c['분야'], c['위원장'] ? '위원장 ' + c['위원장'] + (c['위원장_소속'] ? '(' + c['위원장_소속'] + ')' : '') : '', c['소관팀']].filter(Boolean).join(' · '), k: 'url', id: c['출처URL'] }); });
-        x.hier.forEach(function (e) { out.push({ t: e.child_org, s: [e.hierarchy_type, '위계 간선'].filter(Boolean).join(' · '), k: 'org', id: e.child_org }); });
+        x.hier.forEach(function (e) { out.push({ t: e.child_org || ('(하위 단체명 미확인 — ' + (e.hierarchy_type || '위원회') + ')'), s: [e.hierarchy_type, '위계 간선', e.note ? String(e.note).slice(0, 44) : ''].filter(Boolean).join(' · '), k: e.child_org ? 'org' : 'url', id: e.child_org || e.evidence_url }); });
         return out.slice(0, 20);
       },
       tab: { hash: 'research', label: '조사 층·네트워크 탭으로 이동' }
@@ -963,7 +963,7 @@
     var names = orgNamesOf(ctx, d); var dir = [], hier = [];
     ((d['org-directions'] || {}).committees || []).forEach(function (c) { if (inNames(names, c['단체'])) dir.push(c); });
     ((d['org-hierarchy'] || {}).edges || []).forEach(function (e) {
-      if (!inNames(names, e.parent_org) || !e.child_org) return;
+      if (!inNames(names, e.parent_org)) return;
       if (/위원회|협의회|분과|TF/.test(e.hierarchy_type || '') || /위원회|협의회/.test(e.child_org || '')) hier.push(e);
     });
     return { dir: dir, hier: hier };
