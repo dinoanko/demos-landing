@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27 06:54 KST",
+ "generatedAt": "2026-12-27 07:54 KST",
  "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-27 03:54: threads/instagram/facebook /tmp 복구 후 재시도 성공 신규 56건(instagram28·facebook23·threads5), 언급간선 +30, 막힘 8채널 유지(반응 없음 아님)",
  "channels": [
   {
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 300,
+   "collected": 325,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 1845,
+   "collected": 1889,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 649,
+   "collected": 665,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 97,
+   "collected": 124,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -102,10 +102,10 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 110,
+   "posts": 114,
    "platforms": {
-    "facebook": 28,
-    "instagram": 55,
+    "facebook": 29,
+    "instagram": 58,
     "threads": 18,
     "youtube": 9
    },
@@ -114,13 +114,13 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 20,
+    "해설": 24,
     "우려": 7,
     "반대": 1,
     "찬성": 3
    },
-   "likes_known": 1736,
-   "comments_known": 96,
+   "likes_known": 4246,
+   "comments_known": 327,
    "top": [
     {
      "id": "soc-0017",
@@ -178,10 +178,10 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 74,
+   "posts": 76,
    "platforms": {
-    "instagram": 32,
-    "threads": 22,
+    "instagram": 33,
+    "threads": 23,
     "facebook": 16,
     "youtube": 4
    },
@@ -190,11 +190,11 @@
     "concern": 10,
     "against": 1,
     "우려": 3,
-    "해설": 14,
+    "해설": 16,
     "반대": 1
    },
-   "likes_known": 4628,
-   "comments_known": 1784,
+   "likes_known": 4632,
+   "comments_known": 1785,
    "top": [
     {
      "id": "soc-0008",
@@ -625,8 +625,8 @@
     "우려": 8,
     "explain": 5
    },
-   "likes_known": 4025,
-   "comments_known": 272,
+   "likes_known": 4030,
+   "comments_known": 275,
    "top": [
     {
      "id": "soc-1333",
@@ -761,21 +761,21 @@
   },
   {
    "issue": "가계대출·DSR 규제(신규 후보)",
-   "posts": 57,
+   "posts": 63,
    "platforms": {
-    "instagram": 53,
-    "threads": 3,
+    "instagram": 58,
+    "threads": 4,
     "facebook": 1
    },
    "stance": {
     "neutral": 20,
     "concern": 8,
     "우려": 6,
-    "해설": 15,
+    "해설": 21,
     "explain": 8
    },
-   "likes_known": 16727,
-   "comments_known": 7275,
+   "likes_known": 16738,
+   "comments_known": 7282,
    "top": [
     {
      "id": "soc-2044",
@@ -4576,8 +4576,8 @@
     "해설": 9,
     "우려": 7
    },
-   "likes_known": 11242,
-   "comments_known": 471,
+   "likes_known": 13785,
+   "comments_known": 1212,
    "top": [
     {
      "id": "soc-0026",
@@ -4650,8 +4650,8 @@
     "반대": 7,
     "찬성": 3
    },
-   "likes_known": 25732,
-   "comments_known": 1826,
+   "likes_known": 25751,
+   "comments_known": 1828,
    "top": [
     {
      "id": "soc-1319",
@@ -4727,8 +4727,8 @@
     "우려": 5,
     "반대": 2
    },
-   "likes_known": 14375,
-   "comments_known": 912,
+   "likes_known": 32717,
+   "comments_known": 1427,
    "top": [
     {
      "id": "soc-2156",
@@ -4787,20 +4787,20 @@
   },
   {
    "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-   "posts": 58,
+   "posts": 61,
    "platforms": {
     "facebook": 21,
-    "instagram": 29,
-    "threads": 8
+    "instagram": 30,
+    "threads": 10
    },
    "stance": {
-    "해설": 49,
+    "해설": 52,
     "우려": 5,
     "찬성": 3,
     "반대": 1
    },
-   "likes_known": 3670,
-   "comments_known": 489,
+   "likes_known": 4031,
+   "comments_known": 517,
    "top": [
     {
      "id": "soc-1102",
@@ -5100,6 +5100,77 @@
      ],
      "checked": "2026-12-27",
      "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+    }
+   ]
+  },
+  {
+   "issue": "개인정보·쿠팡",
+   "posts": 6,
+   "platforms": {
+    "facebook": 2,
+    "instagram": 3,
+    "threads": 1
+   },
+   "stance": {
+    "우려": 2,
+    "해설": 4
+   },
+   "likes_known": 372,
+   "comments_known": 6,
+   "top": [
+    {
+     "id": "delta-0754-001",
+     "issue": "개인정보·쿠팡",
+     "platform": "facebook",
+     "author": "김경호",
+     "date": "2026-12-23",
+     "title": "쿠팡 개인정보 유출 3,755만 명·법원 확인 신청 33,449명 비판",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 290,
+     "comments": 5,
+     "url": "https://www.facebook.com/gimgyeongho.77332/posts/pfbid0UgJFigbJziuwreoHRnkqGHgRayq3Qr8YSLRzNfwrvRPajt5odxJ7cHAmTiezUrFzl",
+     "mentions": [
+      "쿠팡"
+     ],
+     "checked": "2026-12-27",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "delta-0754-002",
+     "issue": "개인정보·쿠팡",
+     "platform": "facebook",
+     "author": "김경호",
+     "date": "2026-12-23",
+     "title": "쿠팡 개인정보 보호 실패 비판",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 82,
+     "comments": 1,
+     "url": "https://www.facebook.com/jacgkim/posts/pfbid0B9SeReFkwtmUQ16TD3jcoN2kUGyNUEGFxoGtkZtTF9u7KDpSk5Lm839eyefbue6Yl",
+     "mentions": [
+      "쿠팡"
+     ],
+     "checked": "2026-12-27",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "delta-0754-003",
+     "issue": "개인정보·쿠팡",
+     "platform": "instagram",
+     "author": "대한민국인사고과",
+     "date": "2026-12-26",
+     "title": "서영교 집단소송법 재발의 해설",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": null,
+     "comments": null,
+     "url": "https://www.instagram.com/reel/DhZyKwOCSdE/",
+     "mentions": [
+      "서영교"
+     ],
+     "checked": "2026-12-27",
+     "source": "social.search 공개검색"
     }
    ]
   }
@@ -55293,6 +55364,356 @@
    "mentions": [],
    "checked": "2026-12-27",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-001",
+   "issue": "개인정보·쿠팡",
+   "platform": "facebook",
+   "author": "김경호",
+   "date": "2026-12-23",
+   "title": "쿠팡 개인정보 유출 3,755만 명·법원 확인 신청 33,449명 비판",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 290,
+   "comments": 5,
+   "url": "https://www.facebook.com/gimgyeongho.77332/posts/pfbid0UgJFigbJziuwreoHRnkqGHgRayq3Qr8YSLRzNfwrvRPajt5odxJ7cHAmTiezUrFzl",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-002",
+   "issue": "개인정보·쿠팡",
+   "platform": "facebook",
+   "author": "김경호",
+   "date": "2026-12-23",
+   "title": "쿠팡 개인정보 보호 실패 비판",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 82,
+   "comments": 1,
+   "url": "https://www.facebook.com/jacgkim/posts/pfbid0B9SeReFkwtmUQ16TD3jcoN2kUGyNUEGFxoGtkZtTF9u7KDpSk5Lm839eyefbue6Yl",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-003",
+   "issue": "개인정보·쿠팡",
+   "platform": "instagram",
+   "author": "대한민국인사고과",
+   "date": "2026-12-26",
+   "title": "서영교 집단소송법 재발의 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhZyKwOCSdE/",
+   "mentions": [
+    "서영교"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-004",
+   "issue": "개인정보·쿠팡",
+   "platform": "instagram",
+   "author": "국민원고",
+   "date": "2026-12-25",
+   "title": "KB국민카드 개인정보 유출 소송 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhWlxQAH16T/",
+   "mentions": [
+    "KB국민카드"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-005",
+   "issue": "개인정보·쿠팡",
+   "platform": "instagram",
+   "author": "소셜에이블랩",
+   "date": "2026-12-21",
+   "title": "쿠팡 유출 보상 쿠폰 5만 원 논란 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhNATz7q8sW/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-006",
+   "issue": "개인정보·쿠팡",
+   "platform": "threads",
+   "author": "대한민국인사고과",
+   "date": "2026-12-26",
+   "title": "서영교 집단소송법 재발의 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@koreaappraisal/post/DhZwvqdxnfC",
+   "mentions": [
+    "서영교"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-007",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "author": "머니볼",
+   "date": "2026-12-22",
+   "title": "원화 스테이블코인 발행 주체·자금 보관 질의",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@moneyball7979/post/DhPoGjRGyzI",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-008",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "author": "Mark Kim",
+   "date": "2026-12-22",
+   "title": "카카오페이 스테이블코인 관련 게시",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 2,
+   "url": "https://www.threads.com/@keemdhk/post/DhO7ZqimEV8",
+   "mentions": [
+    "카카오페이"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-009",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "어쩌다 트레이더",
+   "date": "2026-12-23",
+   "title": "원화 스테이블코인 2027 규제 일정 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhQOAu7DuzD/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-010",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "재테크rpg",
+   "date": "2026-12-21",
+   "title": "대출 한도 차이 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": 3,
+   "url": "https://www.instagram.com/reel/DhMOAmNTMIO/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-011",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "삐약툰",
+   "date": "2026-12-22",
+   "title": "2027년 상반기 스트레스 DSR 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhOrF65hLo_/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-012",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "threads",
+   "author": "ECON LAB",
+   "date": "2026-12-22",
+   "title": "지방 주담대 대출 한도 유지 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@econ_lab_kr/post/DhPeyEtgeS_",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-013",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "TAISOO",
+   "date": "2026-12-26",
+   "title": "연소득 6천만 원 주담대 한도·스트레스 DSR 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhaHE0Wv7YB/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-014",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "빠꼼이의 인생설계",
+   "date": "2026-12-26",
+   "title": "2027 대출 규제 D-6 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhZJ7EJpRqA/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-015",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "정인픽",
+   "date": "2026-12-25",
+   "title": "연소득 5천만 원 주담대 한도 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhW0yHNhYsL/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-016",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "김지훈",
+   "date": "2026-12-21",
+   "title": "AI 기본법 표시 없는 생성물 과태료 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@cold_zero44/post/DhMD7P2ifHf",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-017",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "픽앤플레이",
+   "date": "2026-12-23",
+   "title": "AI 기본법 표시 의무 오해 3가지 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhR8JJ3z3xX/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-018",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "김연웅",
+   "date": "2026-12-26",
+   "title": "중대재해처벌법 1호 사건 항소심 브리핑",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/gim.yeon.ung.27873/posts/pfbid02UH9RQCcEGWYDJr4jzbxhamSUXRTrRp6aA7AkwuBWZi4EoDsYCNqNRnb8HMUvbDa2l",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-019",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "컨설턴트0619",
+   "date": "2026-12-26",
+   "title": "중대재해처벌법 기업 리스크 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhaItQrqUBs/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-020",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "김연웅",
+   "date": "2026-12-23",
+   "title": "대구지법 중대재해처벌법 벌금·CEO 실형 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhRZt7iEgor/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754-021",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "safety_report_",
+   "date": "2026-12-20",
+   "title": "산업안전법 사업주·현장 조직 역할 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DhKiftvs2cD/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -76211,14 +76632,77 @@
    "platform": "instagram",
    "date": "2026-12-22",
    "url": "https://www.instagram.com/p/DhPp808jhL_/"
+  },
+  {
+   "from_": "김경호",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보·쿠팡",
+   "platform": "facebook",
+   "date": "2026-12-23",
+   "url": "https://www.facebook.com/gimgyeongho.77332/posts/pfbid0UgJFigbJziuwreoHRnkqGHgRayq3Qr8YSLRzNfwrvRPajt5odxJ7cHAmTiezUrFzl"
+  },
+  {
+   "from_": "김경호",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보·쿠팡",
+   "platform": "facebook",
+   "date": "2026-12-23",
+   "url": "https://www.facebook.com/jacgkim/posts/pfbid0B9SeReFkwtmUQ16TD3jcoN2kUGyNUEGFxoGtkZtTF9u7KDpSk5Lm839eyefbue6Yl"
+  },
+  {
+   "from_": "대한민국인사고과",
+   "to": "서영교",
+   "rel": "mentions",
+   "issue": "개인정보·쿠팡",
+   "platform": "instagram",
+   "date": "2026-12-26",
+   "url": "https://www.instagram.com/reel/DhZyKwOCSdE/"
+  },
+  {
+   "from_": "국민원고",
+   "to": "KB국민카드",
+   "rel": "mentions",
+   "issue": "개인정보·쿠팡",
+   "platform": "instagram",
+   "date": "2026-12-25",
+   "url": "https://www.instagram.com/p/DhWlxQAH16T/"
+  },
+  {
+   "from_": "소셜에이블랩",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보·쿠팡",
+   "platform": "instagram",
+   "date": "2026-12-21",
+   "url": "https://www.instagram.com/reel/DhNATz7q8sW/"
+  },
+  {
+   "from_": "대한민국인사고과",
+   "to": "서영교",
+   "rel": "mentions",
+   "issue": "개인정보·쿠팡",
+   "platform": "threads",
+   "date": "2026-12-26",
+   "url": "https://www.threads.com/@koreaappraisal/post/DhZwvqdxnfC"
+  },
+  {
+   "from_": "Mark Kim",
+   "to": "카카오페이",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-22",
+   "url": "https://www.threads.com/@keemdhk/post/DhO7ZqimEV8"
   }
  ],
  "totals": {
-  "posts": 2982,
+  "posts": 3003,
   "channels": 12,
   "collecting": 4,
-  "edges": 2324,
-  "generatedAt": "2026-12-27 06:54 KST",
-  "last_delta_note": "2026-12-27 06:54 KST instagram16·threads4·facebook2 신규 22건, 언급간선 +6, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 2331,
+  "generatedAt": "2026-12-27 07:54 KST",
+  "last_delta_note": "2026-12-27 07:54 KST instagram13·threads5·facebook3 신규 21건, 언급간선 +7, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
