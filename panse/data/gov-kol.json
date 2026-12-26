@@ -1,10 +1,10 @@
 {
  "stats": {
   "generatedAt": "2026-12-25",
-  "total_rows": 1429,
+  "total_rows": 1442,
   "by_layer": {
    "현직": 258,
-   "현직-실무": 990,
+   "현직-실무": 1003,
    "전관": 123,
    "공석": 23,
    "공석-미확인": 3,
@@ -186,6 +186,10 @@
     16
    ],
    [
+    "한국철도공사",
+    13
+   ],
+   [
     "중소벤처기업부",
     11
    ],
@@ -248,10 +252,6 @@
    [
     "지식재산처",
     6
-   ],
-   [
-    "국가유산청",
-    5
    ]
   ],
   "vacancies": [
@@ -371,8 +371,8 @@
     "note": "김규성 원장 2026-12-02 산업통상부 무역투자실장 전보(산업부 공식 인사발령), 박종섭 표준정책국장이 원장 직무대리(본체 기수록). 원장 본직 공석 행이 본체에 없어 신설"
    }
   ],
-  "current_with_source": 1245,
-  "current_total": 1248
+  "current_with_source": 1258,
+  "current_total": 1261
  },
  "people": [
   {
@@ -17522,6 +17522,162 @@
    "contact": "",
    "note": "2026-02-03 발표 인사 보임, 시행(효력일) 2026-02-09(SBS 인사 전재에 시행일 표기, 국민일보 명단 일치). KISA 공식 홈페이지 인사 원문 URL은 검색 색인에서 직접 확인하지 못해 전재 출처로 표기. 2026-12-17~22 KISA 공식 보도자료·개인정보처리방침(2026-09-29/10-02 시행)에서 이동근·오진영·박용규·황보성 현직 재확인, 후속 본부장·단장 인사 색인 없음. 신태규 본부장(2026-12-03 전자문서 유공, 담당 본부 미표기)은 직위 특정 불가로 미포함",
    "from_file": "delta-1154-swarm/rows-new.csv"
+  },
+  {
+   "name": "장미경",
+   "org": "한국철도공사",
+   "title": "재무경영실장",
+   "layer": "현직-실무",
+   "issue": "재무·경영관리",
+   "source_url": "https://www.redaily.co.kr/news/articleView.html?idxno=18573",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "본부장·실단장 인사발령(12월 14일자) 보도. 철도경제신문 전재성 인사 보도, 공식 인사발령 원문 대조 필요",
+   "from_file": "delta-1254-swarm/rows-new.csv"
+  },
+  {
+   "name": "박찬조",
+   "org": "한국철도공사",
+   "title": "물류사업본부장",
+   "layer": "현직-실무",
+   "issue": "물류사업",
+   "source_url": "https://www.redaily.co.kr/news/articleView.html?idxno=18573",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "본부장·실단장 인사발령(12월 14일자) 보도. 개방형직위 물류사업본부장 최종선발 2026-12-01(잡알리오) 후 발령으로 보임",
+   "from_file": "delta-1254-swarm/rows-new.csv"
+  },
+  {
+   "name": "김태락",
+   "org": "한국철도공사",
+   "title": "수도권서부본부장",
+   "layer": "현직-실무",
+   "issue": "수도권서부 지역본부 운영·안전",
+   "source_url": "https://www.redaily.co.kr/news/articleView.html?idxno=18573",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "본부장·실단장 인사발령(12월 14일자) 보도. 전 강원본부장으로 알려진 동명이인 여부 병기 필요",
+   "from_file": "delta-1254-swarm/rows-new.csv"
+  },
+  {
+   "name": "김용래",
+   "org": "한국철도공사",
+   "title": "강원본부장",
+   "layer": "현직-실무",
+   "issue": "강원 지역본부 운영·안전",
+   "source_url": "https://www.portalnews.co.kr/news/article.html?no=2641815",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "제20대 강원본부장 취임 보도자료 전재(뉴스출처 한국철도공사 강원본부). 전 감사기획처장",
+   "from_file": "delta-1254-swarm/rows-new.csv"
+  },
+  {
+   "name": "백영종",
+   "org": "한국철도공사",
+   "title": "충북본부장",
+   "layer": "현직-실무",
+   "issue": "충북 지역본부 운영·안전",
+   "source_url": "https://www.daejonilbo.com/news/articleView.html?idxno=2320827",
+   "date": "2026-12-15",
+   "contact": "",
+   "note": "제3대 충북본부장 취임 보도(코레일 충북본부 제공 사진). 전 수도권서부본부장",
+   "from_file": "delta-1254-swarm/rows-new.csv"
+  },
+  {
+   "name": "천명호",
+   "org": "한국철도공사",
+   "title": "전남본부장",
+   "layer": "현직-실무",
+   "issue": "전남 지역본부 운영·안전",
+   "source_url": "https://www.redaily.co.kr/news/articleView.html?idxno=18573",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "본부장·실단장 인사발령(12월 14일자) 보도. 취임 보도 별도 미확인",
+   "from_file": "delta-1254-swarm/rows-new.csv"
+  },
+  {
+   "name": "노춘호",
+   "org": "한국철도공사",
+   "title": "대구본부장",
+   "layer": "현직-실무",
+   "issue": "대구 지역본부 운영·안전",
+   "source_url": "https://www.yna.co.kr/view/AKR20261215082900053",
+   "date": "2026-12-15",
+   "contact": "",
+   "note": "제5대 대구본부장 취임, 코레일 대구본부 발표 인용 연합뉴스. 전 인재개발원장",
+   "from_file": "delta-1254-swarm/rows-new.csv"
+  },
+  {
+   "name": "백승진",
+   "org": "한국철도공사",
+   "title": "인재개발원장",
+   "layer": "현직-실무",
+   "issue": "인재개발·교육",
+   "source_url": "https://www.redaily.co.kr/news/articleView.html?idxno=18573",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "본부장·실단장 인사발령(12월 14일자) 보도",
+   "from_file": "delta-1254-swarm/rows-new.csv"
+  },
+  {
+   "name": "이기철",
+   "org": "한국철도공사",
+   "title": "부산철도차량정비단장",
+   "layer": "현직-실무",
+   "issue": "철도차량 정비",
+   "source_url": "https://www.redaily.co.kr/news/articleView.html?idxno=18573",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "본부장·실단장 인사발령(12월 14일자) 보도",
+   "from_file": "delta-1254-swarm/rows-new.csv"
+  },
+  {
+   "name": "강석진",
+   "org": "한국철도공사",
+   "title": "경북본부장",
+   "layer": "현직-실무",
+   "issue": "경북 지역본부 운영·안전",
+   "source_url": "https://www.yjinews.com/news/articleViewAmp.html?idxno=94004",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "경북본부 지역사회공헌 표창 보도에서 본부장 재직 확인(2026-12-21 행사)",
+   "from_file": "delta-1254-swarm/rows-new.csv"
+  },
+  {
+   "name": "김광모",
+   "org": "한국철도공사",
+   "title": "미래부문장",
+   "layer": "현직-실무",
+   "issue": "미래사업·철도부지 개발",
+   "source_url": "https://www.etoday.co.kr/news/view/2664193",
+   "date": "2026-12-22",
+   "contact": "",
+   "note": "부산역 주차빌딩·승무원 숙사 민간사업자 공모 보도에서 미래부문장 재직 확인. 전 대전충남본부장으로 알려진 동명이인 여부 병기 필요",
+   "from_file": "delta-1254-swarm/rows-new.csv"
+  },
+  {
+   "name": "양태훈",
+   "org": "한국철도공사",
+   "title": "철도연구원장",
+   "layer": "현직-실무",
+   "issue": "철도 미래전략·연구",
+   "source_url": "https://www.fnnews.com/news/202611251002140136",
+   "date": "2026-11-25",
+   "contact": "",
+   "note": "코레일·한국철도학회 미래철도 학술세미나 보도(코레일 발표 기반)에서 연구원장 재직 확인",
+   "from_file": "delta-1254-swarm/rows-new.csv"
+  },
+  {
+   "name": "권세곤",
+   "org": "한국철도공사",
+   "title": "철도연구원 기술연구처장",
+   "layer": "현직-실무",
+   "issue": "철도 기술연구",
+   "source_url": "https://www.redaily.co.kr/news/articleView.html?idxno=18505",
+   "date": "2026-11-24",
+   "contact": "",
+   "note": "미래철도 학술세미나(2026-11-24) 보도에서 기술연구처장 재직 확인. 날짜는 행사일 기준",
+   "from_file": "delta-1254-swarm/rows-new.csv"
   }
  ]
 }
