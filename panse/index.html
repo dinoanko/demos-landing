@@ -9,8 +9,8 @@
   <meta property="og:title" content="Pansé 판세 — 오늘의 규제 트렌드 · 한국규제데이터">
   <meta property="og:description" content="단체·기업·의안·입장이 한 화면에 이어진다. 규제 뉴스 3,504건 · 단체 DB 9,809곳 · 기업 포트폴리오 4,377곳 · 의안 3,558 · 입장 원장 4,368행.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="assets/favicon.svg?v=20261226-1715" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=20261226-1715">
+  <link rel="icon" href="assets/favicon.svg?v=20261226-1735" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261226-1735">
 </head>
 <body>
 <a class="skip-link" href="#app">본문으로 건너뛰기</a>
@@ -35,6 +35,11 @@
       <button type="button" class="ax" data-axis="player" data-default="orgs"><span class="ax-no">⑤</span>플레이어</button>
       <button type="button" class="ax" data-axis="work" data-default="workspace"><span class="ax-no">⑥</span>워크스페이스</button>
     </nav>
+    <button type="button" class="gsearch-trigger" id="gsearch-trigger" aria-haspopup="dialog" aria-controls="gsearch-modal" aria-label="판세 통합 검색 — 단체·의원·기업·인물·의안·쟁점·뉴스 (⌘K 또는 Ctrl+K, /)" title="통합 검색 — ⌘K / Ctrl+K / /">
+      <svg class="gsearch-ico" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.6" cy="8.6" r="5.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.8 12.8L17 17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span class="gsearch-txt">통합 검색</span>
+      <kbd class="gsearch-kbd">⌘K</kbd>
+    </button>
     <div class="topbar-live" title="자동 수집 파이프라인 스냅샷">
       <span class="live-dot" aria-hidden="true"></span>
       <span class="live-label">LIVE SNAPSHOT</span>
@@ -91,7 +96,7 @@
       <div class="feed-col">
         <div class="controls">
           <div class="search-wrap">
-            <input id="news-q" type="search" placeholder="제목 · 단체 · 기업 · 쟁점 검색  (단축키 /)" autocomplete="off" aria-label="뉴스 검색">
+            <input id="news-q" type="search" placeholder="제목 · 단체 · 기업 · 쟁점 검색" autocomplete="off" aria-label="뉴스 검색">
           </div>
           <div class="seg" id="news-urgency" role="group" aria-label="신호 등급"></div>
           <select id="news-evt" aria-label="이벤트 유형"></select>
@@ -360,27 +365,28 @@
   </div>
 </footer>
 
-<script>window.PANSE_V='20261226-1715';</script>
-<script src="assets/merge.js?v=20261226-1715"></script>
-<script src="assets/profile.js?v=20261226-1715"></script>
-<script src="assets/bgov.js?v=20261226-1715"></script>
-<script src="assets/cross.js?v=20261226-1715"></script>
-<script src="assets/graph2.js?v=20261226-1715"></script>
-<script src="assets/app.js?v=20261226-1715"></script>
-<script src="assets/value.js?v=20261226-1715"></script>
-<script src="assets/quad.js?v=20261226-1715"></script>
-<script src="assets/triangle.js?v=20261226-1715"></script>
-<script src="assets/insight-embed.js?v=20261226-1715"></script>
-<script src="assets/social.js?v=20261226-1715"></script>
-<script src="assets/gov-kol.js?v=20261226-1715"></script>
-<script src="assets/lawmakers.js?v=20261226-1715"></script>
-<script src="assets/vendor/d3-quadtree.min.js?v=20261226-1715"></script>
-<script src="assets/vendor/d3-dispatch.min.js?v=20261226-1715"></script>
-<script src="assets/vendor/d3-timer.min.js?v=20261226-1715"></script>
-<script src="assets/vendor/d3-force.min.js?v=20261226-1715"></script>
-<script src="assets/network.js?v=20261226-1715"></script>
-<script src="assets/allmembers.js?v=20261226-1715"></script>
-<script src="assets/pay-insights.js?v=20261226-1715"></script>
-<script src="assets/brief.js?v=20261226-1715"></script>
+<script>window.PANSE_V='20261226-1735';</script>
+<script src="assets/merge.js?v=20261226-1735"></script>
+<script src="assets/profile.js?v=20261226-1735"></script>
+<script src="assets/bgov.js?v=20261226-1735"></script>
+<script src="assets/cross.js?v=20261226-1735"></script>
+<script src="assets/graph2.js?v=20261226-1735"></script>
+<script src="assets/app.js?v=20261226-1735"></script>
+<script src="assets/value.js?v=20261226-1735"></script>
+<script src="assets/quad.js?v=20261226-1735"></script>
+<script src="assets/triangle.js?v=20261226-1735"></script>
+<script src="assets/insight-embed.js?v=20261226-1735"></script>
+<script src="assets/social.js?v=20261226-1735"></script>
+<script src="assets/gov-kol.js?v=20261226-1735"></script>
+<script src="assets/lawmakers.js?v=20261226-1735"></script>
+<script src="assets/vendor/d3-quadtree.min.js?v=20261226-1735"></script>
+<script src="assets/vendor/d3-dispatch.min.js?v=20261226-1735"></script>
+<script src="assets/vendor/d3-timer.min.js?v=20261226-1735"></script>
+<script src="assets/vendor/d3-force.min.js?v=20261226-1735"></script>
+<script src="assets/network.js?v=20261226-1735"></script>
+<script src="assets/allmembers.js?v=20261226-1735"></script>
+<script src="assets/pay-insights.js?v=20261226-1735"></script>
+<script src="assets/brief.js?v=20261226-1735"></script>
+<script src="assets/search.js?v=20261226-1735"></script>
 </body>
 </html>
