@@ -1,0 +1,94 @@
+{
+ "rows": [
+  {
+   "queue": "1_questioning_attitude",
+   "branch": "anmyu/questioning-attitude-full-20261226",
+   "branch_verified": true,
+   "numerator": 6038865,
+   "denominator": 6038865,
+   "note": "parquet 분할 13파일+summary-full 실재. utterance_id 중복 수정·집계 4종은 별도 작업 진행중이라 완료 단정 금지",
+   "source_url": "https://github.com/dinoanko/demos-landing/tree/anmyu/questioning-attitude-full-20261226/panse/data-incoming/questioning-attitude-full-20261226",
+   "as_of": "2026-12-26"
+  },
+  {
+   "queue": "2_missing_4axes",
+   "branch": "anmyu/missing-4axes-20261226",
+   "branch_verified": true,
+   "numerator": 5,
+   "denominator": 5,
+   "note": "axis a/b/c/d csv 5파일 실재(세미나22585·증인483·deep589·channels301+ 목표 대비 행수는 파일별 검수 필요)",
+   "source_url": "https://github.com/dinoanko/demos-landing/tree/anmyu/missing-4axes-20261226/panse/data-incoming/missing-4axes-20261226",
+   "as_of": "2026-12-26"
+  },
+  {
+   "queue": "3_dues_financials",
+   "branch": "anmyu/dues-financials-20261226",
+   "branch_verified": true,
+   "numerator": 50,
+   "denominator": 1370,
+   "note": "핵심 50대 완료 보고, rank51~deep1370 확장 진행중",
+   "source_url": "https://github.com/dinoanko/demos-landing/tree/anmyu/dues-financials-20261226/panse/data-incoming/dues-financials-20261226",
+   "as_of": "2026-12-26"
+  },
+  {
+   "queue": "4_cross_elite",
+   "branch": "anmyu/cross-elite-20261226",
+   "branch_verified": true,
+   "numerator": 3,
+   "denominator": "미확정",
+   "note": "BatchA/B1/B2 파일 실재, B2~전수 확장 진행중",
+   "source_url": "https://github.com/dinoanko/demos-landing/tree/anmyu/cross-elite-20261226/panse/data-incoming/cross-elite-20261226",
+   "as_of": "2026-12-26"
+  },
+  {
+   "queue": "5_employees_members",
+   "branch": "anmyu/employees-members-20261226",
+   "branch_verified": true,
+   "numerator": 2390,
+   "denominator": 4428,
+   "note": "기업 종사자 국민연금 기준 54.0%, 잔여 확장 진행중. ALIO 브랜치 별도 실재",
+   "source_url": "https://github.com/dinoanko/demos-landing/tree/anmyu/employees-members-20261226/panse/data-incoming/employees-members-20261226",
+   "as_of": "2026-12-26"
+  },
+  {
+   "queue": "6_independent_directors",
+   "branch": "anmyu/independent-directors-20261226",
+   "branch_verified": true,
+   "numerator": 1,
+   "denominator": 4033,
+   "note": "파일 7013B 실재(초기/골든 단계로 보임), S1~S3 전수 진행중. 분모는 10년 외연 기업수 보고값",
+   "source_url": "https://github.com/dinoanko/demos-landing/tree/anmyu/independent-directors-20261226/panse/data-incoming/independent-directors-20261226",
+   "as_of": "2026-12-26"
+  },
+  {
+   "queue": "7_org_profiling_10layer",
+   "branch": "미확인",
+   "branch_verified": false,
+   "numerator": 0,
+   "denominator": 1370,
+   "note": "전용 브랜치 GitHub branches 목록에서 미확인, 골든 sobo112부터 진행 예정 보고",
+   "source_url": "https://github.com/dinoanko/demos-landing/branches",
+   "as_of": "2026-12-26"
+  },
+  {
+   "queue": "extra_alio",
+   "branch": "anmyu/alio-20261226",
+   "branch_verified": true,
+   "numerator": 355,
+   "denominator": 355,
+   "note": "ALIO 지정현황 355행 적재 보고, csv/json 실재",
+   "source_url": "https://github.com/dinoanko/demos-landing/tree/anmyu/alio-20261226/panse/data-incoming/alio-20261226",
+   "as_of": "2026-12-26"
+  },
+  {
+   "queue": "extra_gov_axis",
+   "branch": "anmyu/gov-axis-full-20261226",
+   "branch_verified": false,
+   "numerator": 0,
+   "denominator": 5,
+   "note": "브랜치 404 실측, 정부축 5개 과제 미납품",
+   "source_url": "https://github.com/dinoanko/demos-landing/branches",
+   "as_of": "2026-12-26"
+  }
+ ]
+}
