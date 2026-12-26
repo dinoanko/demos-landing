@@ -290,6 +290,7 @@ button.chip.org:hover { background: #E5D0CB; }
 button.chip.co:hover { background: #DCE5EC; }
 .chip.tag { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.03em; }
 .chip.plain { border-color: var(--line); color: var(--muted); }
+.chip.net { border-color: #B4CFCB; color: #3E6461; background: #EAF1F0; }
 
 /* insight cards */
 .card { border: 1px solid var(--line); background: var(--panel); border-radius: 2px; padding: 15px 15px 13px; }
@@ -1307,6 +1308,11 @@ details.sl-cobill li a { color: var(--ink-2); text-decoration: none; border-bott
 
 /* ===== #74 협회 네트워크 (org mode · force graph) · #75 22대 전체 의원 디렉터리 (2026-12-26) ===== */
 .slb-iss { border-color: #D9CBA6; color: #7A5F2C; background: #F5F0E5; }
+/* 12-26 로컬 6종 통합 — 인물·산하·연대·후원 배지 */
+.slb-psn { border-color: #CDBCCC; color: #5E4B69; background: #F1ECF3; }
+.slb-hier { border-color: #B4CFCB; color: #3E6461; background: #EAF1F0; }
+.slb-stmt { border-color: #D8B4AD; color: #7E3E34; background: #F4EAE8; }
+.slb-spon { border-color: #D3BFAE; color: #6F5140; background: #F4ECE5; }
 .og-loading, .og-empty { font-size: 12px; color: var(--muted); padding: 10px 2px; line-height: 1.65; }
 .og-empty b { color: var(--ink); }
 .og-chips { margin: 6px 0; }
