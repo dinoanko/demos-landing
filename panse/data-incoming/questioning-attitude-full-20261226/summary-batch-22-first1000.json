@@ -1,0 +1,30 @@
+{
+ "meta": {
+  "as_of": "2026-12-26",
+  "batch": "22-first1000",
+  "denominator_total": 6038865,
+  "denominator_by_dae": {
+   "22": 1492743,
+   "21": 2074024,
+   "20": 2472098
+  },
+  "rows_in_batch": 1000,
+  "method": "deterministic lexicon rule pipeline v1, no per-row LLM"
+ },
+ "rows": [
+  {
+   "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=51885&type=view",
+   "as_of": "2026-12-26",
+   "batch": "22-first1000",
+   "n": 1000,
+   "label_totals": {
+    "advocacy": 53,
+    "regulator_pressure": 20,
+    "deregulation_push": 1,
+    "neutral_inquiry": 895,
+    "data_critique": 12,
+    "mixed_unclear": 19
+   }
+  }
+ ]
+}
