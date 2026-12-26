@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-26 15:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 15:54 델타 +88건 병합(2288→2376, 부동산종부세·기후탄소·교육교권·검찰사법개혁·이민외국인노동·AI저작권·노인돌봄·병역모병제 얇은 쟁점 8개 각 11건 보강), 언급 간선 후보 +88건(언급은 입장 아님). 막힘 8채널 유지.",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 16:54 델타 +88건 병합(2376→2464, 얇은 쟁점 8개 각 11건 보강, 전부 youtube 수집분 — 인스타·페북·스레드 색인 쿼리 무결과로 URL 지어내지 않음), 언급 간선 후보 +88건(언급은 입장 아님). 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 9,
+   "collected": 97,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -232,6 +232,573 @@
      "url": "https://www.instagram.com/reel/DTwVLYqk1bG/",
      "mentions": [],
      "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "행정통합·지방분권(신규 후보)",
+   "posts": 41,
+   "platforms": {
+    "instagram": 13,
+    "facebook": 16,
+    "threads": 1,
+    "youtube": 11
+   },
+   "stance": {
+    "neutral": 16,
+    "for": 6,
+    "concern": 7,
+    "support": 5,
+    "explain": 7
+   },
+   "likes_known": 49932,
+   "comments_known": 5530,
+   "top": [
+    {
+     "id": "soc-0560",
+     "issue": "행정통합·지방분권(신규 후보)",
+     "platform": "instagram",
+     "author": "꿀팁 저장소",
+     "date": "2025-12-24",
+     "title": "충청권 행정통합 지도 그래픽",
+     "stance": "neutral",
+     "likes": 22000,
+     "comments": 1500,
+     "url": "https://www.instagram.com/p/DSogVrqgSKv/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0563",
+     "issue": "행정통합·지방분권(신규 후보)",
+     "platform": "instagram",
+     "author": "대전맛집 | 대전카페 대전여행 대전가볼만한곳",
+     "date": "2025-12-22",
+     "title": "대충특별시라고 불러줘유 지도 밈",
+     "stance": "neutral",
+     "likes": 17000,
+     "comments": 2100,
+     "url": "https://www.instagram.com/p/DSjDtQ8EhDK/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0559",
+     "issue": "행정통합·지방분권(신규 후보)",
+     "platform": "instagram",
+     "author": "대전 가볼래? 대전맛집 대전카페 대전여행 대전가볼만한곳",
+     "date": "2025-12-18",
+     "title": "대전충남 행정통합 뉴스 그래픽",
+     "stance": "neutral",
+     "likes": 3800,
+     "comments": 720,
+     "url": "https://www.instagram.com/p/DSZ6Hi6ks1F/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "posts": 41,
+   "platforms": {
+    "facebook": 2,
+    "instagram": 27,
+    "threads": 1,
+    "youtube": 11
+   },
+   "stance": {
+    "neutral": 15,
+    "for": 2,
+    "concern": 10,
+    "support": 7,
+    "explain": 7
+   },
+   "likes_known": 20856,
+   "comments_known": 1136,
+   "top": [
+    {
+     "id": "soc-1770",
+     "issue": "동물복지·반려동물 정책(신규 후보)",
+     "platform": "instagram",
+     "author": "김하연",
+     "date": "2026-07-27",
+     "title": "동물보호법 제14조 예외 조항 삭제 청원",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 3900,
+     "comments": 270,
+     "url": "https://www.instagram.com/p/DbSSDETTiXt/",
+     "mentions": [
+      "청원24",
+      "국회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0591",
+     "issue": "동물복지·반려동물 정책(신규 후보)",
+     "platform": "instagram",
+     "author": "김빈 Polithings by BeenKim",
+     "date": "2026-10-02",
+     "title": "동물학대자 사육금지 입법 알림",
+     "stance": "neutral",
+     "likes": 3300,
+     "comments": 82,
+     "url": "https://www.instagram.com/p/Dd9N5rITXUw/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0590",
+     "issue": "동물복지·반려동물 정책(신규 후보)",
+     "platform": "instagram",
+     "author": "동물권행동 카라 공식계정",
+     "date": "2026-10-26",
+     "title": "개정 동물보호법 공포 해설",
+     "stance": "neutral",
+     "likes": 3200,
+     "comments": 210,
+     "url": "https://www.instagram.com/p/De86glcj62I/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "대형마트·유통규제(신규 후보)",
+   "posts": 41,
+   "platforms": {
+    "instagram": 17,
+    "facebook": 9,
+    "threads": 4,
+    "youtube": 11
+   },
+   "stance": {
+    "neutral": 13,
+    "against": 4,
+    "for": 4,
+    "oppose": 5,
+    "concern": 8,
+    "explain": 7
+   },
+   "likes_known": 4092,
+   "comments_known": 453,
+   "top": [
+    {
+     "id": "soc-1774",
+     "issue": "대형마트·유통규제(신규 후보)",
+     "platform": "instagram",
+     "author": "김작가 이슈 | 영상크리에이터",
+     "date": "2026-02-05",
+     "title": "쿠팡만 키운 대형마트 규제 13년 만에 해제 논의",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 490,
+     "comments": 34,
+     "url": "https://www.instagram.com/p/DUXqp4oEdKU/",
+     "mentions": [
+      "쿠팡"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0606",
+     "issue": "대형마트·유통규제(신규 후보)",
+     "platform": "facebook",
+     "author": "박은식",
+     "date": "2026-02-07",
+     "title": "쿠팡 키운 대형마트 새벽배송 금지 해제 논의 기사 공유",
+     "stance": "neutral",
+     "likes": 480,
+     "comments": 55,
+     "url": "https://www.facebook.com/bag.eunsig.193712/posts/pfbid0r7XjuPU3LAA6LeopUYCCJTDCTra72nd7yn9gPqAg1JS7aNpRVqHhhBWLaKQyX3Chl",
+     "mentions": [
+      "쿠팡",
+      "매일경제"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0600",
+     "issue": "대형마트·유통규제(신규 후보)",
+     "platform": "instagram",
+     "author": "JTBCNEWS",
+     "date": "2026-07-25",
+     "title": "대형마트 새벽배송 규제 완화 검토 보도",
+     "stance": "neutral",
+     "likes": 280,
+     "comments": 41,
+     "url": "https://www.instagram.com/reel/DbNSGF2D4ln/",
+     "mentions": [
+      "이마트",
+      "롯데마트",
+      "홈플러스"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "posts": 41,
+   "platforms": {
+    "instagram": 20,
+    "facebook": 7,
+    "threads": 3,
+    "youtube": 11
+   },
+   "stance": {
+    "neutral": 17,
+    "against": 1,
+    "for": 1,
+    "concern": 6,
+    "explain": 14,
+    "oppose": 2
+   },
+   "likes_known": 45735,
+   "comments_known": 2788,
+   "top": [
+    {
+     "id": "soc-1783",
+     "issue": "택시·모빌리티 요금(신규 후보)",
+     "platform": "instagram",
+     "author": "스파크매거진",
+     "date": "2026-07-14",
+     "title": "택시 미터기 요금 사진 게시",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 8800,
+     "comments": 400,
+     "url": "https://www.instagram.com/p/Daw6Bw7TNIx/",
+     "mentions": [
+      "스파크매거진"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1784",
+     "issue": "택시·모빌리티 요금(신규 후보)",
+     "platform": "instagram",
+     "author": "IAM MAGAZINE | 아이엠 매거진",
+     "date": "2026-06-10",
+     "title": "택시 내부·미터기 야간 사진 게시",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 6100,
+     "comments": 330,
+     "url": "https://www.instagram.com/p/DZaG8YCGiMa/",
+     "mentions": [
+      "아이엠 매거진"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1785",
+     "issue": "택시·모빌리티 요금(신규 후보)",
+     "platform": "instagram",
+     "author": "*Wave 웨이브 페이지",
+     "date": "2026-11-17",
+     "title": "택시 요금 인상 보도 캐러셀",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 5400,
+     "comments": 330,
+     "url": "https://www.instagram.com/p/Df1o1wfE7OV/",
+     "mentions": [
+      "웨이브 페이지"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "posts": 41,
+   "platforms": {
+    "instagram": 26,
+    "facebook": 4,
+    "youtube": 11
+   },
+   "stance": {
+    "neutral": 17,
+    "for": 2,
+    "explain": 16,
+    "concern": 6
+   },
+   "likes_known": 45842,
+   "comments_known": 14113,
+   "top": [
+    {
+     "id": "soc-0783",
+     "issue": "청년일자리·고용지원(신규 후보)",
+     "platform": "instagram",
+     "author": "이재명",
+     "date": "2025-09-20",
+     "title": "청년 정책 관련 대통령 발언 영상",
+     "stance": "for",
+     "likes": 22000,
+     "comments": 1200,
+     "url": "https://www.instagram.com/reel/DOzglq9gS4X/",
+     "mentions": [
+      "이재명"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 23:54 델타"
+    },
+    {
+     "id": "soc-0795",
+     "issue": "청년일자리·고용지원(신규 후보)",
+     "platform": "instagram",
+     "author": "이재명",
+     "date": "2026-10-20",
+     "title": "청년일자리 첫걸음 보장제 홍보 영상",
+     "stance": "for",
+     "likes": 10000,
+     "comments": 490,
+     "url": "https://www.instagram.com/reel/DetaF8wCRCg/",
+     "mentions": [
+      "이재명"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 23:54 델타"
+    },
+    {
+     "id": "soc-0790",
+     "issue": "청년일자리·고용지원(신규 후보)",
+     "platform": "instagram",
+     "author": "경기톡톡",
+     "date": "2026-06-11",
+     "title": "미취업 청년 지원금 안내 캐러셀",
+     "stance": "neutral",
+     "likes": 3500,
+     "comments": 1100,
+     "url": "https://www.instagram.com/p/DZbZACEk6Mn/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 23:54 델타"
+    }
+   ]
+  },
+  {
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "posts": 41,
+   "platforms": {
+    "instagram": 21,
+    "threads": 9,
+    "youtube": 11
+   },
+   "stance": {
+    "concern": 10,
+    "neutral": 14,
+    "oppose": 2,
+    "explain": 15
+   },
+   "likes_known": 37919,
+   "comments_known": 4812,
+   "top": [
+    {
+     "id": "soc-1811",
+     "issue": "최저임금·주휴수당(신규 후보)",
+     "platform": "instagram",
+     "author": "트립고잉 tripgoing",
+     "date": "2025-07-11",
+     "title": "최저임금위원회 합의 현장 사진",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 18000,
+     "comments": 580,
+     "url": "https://www.instagram.com/p/DL8pNwJTYGC/",
+     "mentions": [
+      "최저임금위원회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0880",
+     "issue": "최저임금·주휴수당(신규 후보)",
+     "platform": "instagram",
+     "author": "맛집 큐레이터 최대장",
+     "date": "2026-06-12",
+     "title": "노동계 2027 최저임금 13,070원 요구 보도",
+     "stance": "neutral",
+     "likes": 15000,
+     "comments": 3400,
+     "url": "https://www.instagram.com/reel/DZfTO4FzHG3/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0876",
+     "issue": "최저임금·주휴수당(신규 후보)",
+     "platform": "instagram",
+     "author": "eyesmag 아이즈매거진",
+     "date": "2025-07-03",
+     "title": "최저임금위원회 심의 현장",
+     "stance": "neutral",
+     "likes": 2400,
+     "comments": 100,
+     "url": "https://www.instagram.com/p/DLo7ckFJSLW/",
+     "mentions": [
+      "최저임금위원회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "화물 안전운임제(신규 후보)",
+   "posts": 41,
+   "platforms": {
+    "instagram": 18,
+    "threads": 2,
+    "facebook": 10,
+    "youtube": 11
+   },
+   "stance": {
+    "for": 8,
+    "concern": 7,
+    "neutral": 12,
+    "explain": 10,
+    "support": 2,
+    "oppose": 2
+   },
+   "likes_known": 410,
+   "comments_known": 94,
+   "top": [
+    {
+     "id": "soc-0922",
+     "issue": "화물 안전운임제(신규 후보)",
+     "platform": "instagram",
+     "author": "일급마이카",
+     "date": "2026-12-15",
+     "title": "컨테이너 안전운임 인상 확정 해설",
+     "stance": "neutral",
+     "likes": 180,
+     "comments": 75,
+     "url": "https://www.instagram.com/reel/Dg9qC5eOZSU/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0915",
+     "issue": "화물 안전운임제(신규 후보)",
+     "platform": "instagram",
+     "author": "윤종오",
+     "date": "2025-07-24",
+     "title": "안전운임제 3년 일몰제 개정안 반대토론",
+     "stance": "for",
+     "likes": 43,
+     "comments": null,
+     "url": "https://www.instagram.com/reel/DMeSlsYTOTw/",
+     "mentions": [
+      "윤종오"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0909",
+     "issue": "화물 안전운임제(신규 후보)",
+     "platform": "instagram",
+     "author": "윤종오",
+     "date": "2025-07-16",
+     "title": "교통법안심사소위 안전운임제 발언",
+     "stance": "for",
+     "likes": 38,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/DMKXARgSXUD/",
+     "mentions": [
+      "윤종오"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "posts": 41,
+   "platforms": {
+    "instagram": 28,
+    "facebook": 2,
+    "youtube": 11
+   },
+   "stance": {
+    "neutral": 8,
+    "concern": 22,
+    "support": 4,
+    "explain": 7
+   },
+   "likes_known": 8133,
+   "comments_known": 778,
+   "top": [
+    {
+     "id": "soc-1383",
+     "issue": "아파트 하자·건설안전(신규 후보)",
+     "platform": "instagram",
+     "author": "쪼아쀼",
+     "date": "2025-12-03",
+     "title": "신축 아파트 사전점검 하자 경험 웹툰 캐러셀",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 1800,
+     "comments": 180,
+     "url": "https://www.instagram.com/p/DRyy0p9EWl2/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1403",
+     "issue": "아파트 하자·건설안전(신규 후보)",
+     "platform": "instagram",
+     "author": "김영훈",
+     "date": "2026-11-28",
+     "title": "고용노동부 중소 건설현장 불시 안전점검 영상",
+     "stance": "support",
+     "stance_ko": "찬성",
+     "likes": 1600,
+     "comments": 230,
+     "url": "https://www.instagram.com/reel/DgRtplPzHoZ/",
+     "mentions": [
+      "고용노동부",
+      "김영훈"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1089",
+     "issue": "아파트 하자·건설안전(신규 후보)",
+     "platform": "instagram",
+     "author": "flow",
+     "date": "2025-10-20",
+     "title": "아파트 하자판정 TOP10 건설사 순위 인포그래픽",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 1200,
+     "comments": 120,
+     "url": "https://www.instagram.com/p/DQBgDXeExOo/",
+     "mentions": [],
+     "checked": "2026-12-26",
      "source": "social.search 공개검색"
     }
    ]
@@ -4175,562 +4742,6 @@
      "mentions": [
       "지원금24"
      ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "행정통합·지방분권(신규 후보)",
-   "posts": 30,
-   "platforms": {
-    "instagram": 13,
-    "facebook": 16,
-    "threads": 1
-   },
-   "stance": {
-    "neutral": 10,
-    "for": 6,
-    "concern": 6,
-    "support": 4,
-    "explain": 4
-   },
-   "likes_known": 49932,
-   "comments_known": 5530,
-   "top": [
-    {
-     "id": "soc-0560",
-     "issue": "행정통합·지방분권(신규 후보)",
-     "platform": "instagram",
-     "author": "꿀팁 저장소",
-     "date": "2025-12-24",
-     "title": "충청권 행정통합 지도 그래픽",
-     "stance": "neutral",
-     "likes": 22000,
-     "comments": 1500,
-     "url": "https://www.instagram.com/p/DSogVrqgSKv/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0563",
-     "issue": "행정통합·지방분권(신규 후보)",
-     "platform": "instagram",
-     "author": "대전맛집 | 대전카페 대전여행 대전가볼만한곳",
-     "date": "2025-12-22",
-     "title": "대충특별시라고 불러줘유 지도 밈",
-     "stance": "neutral",
-     "likes": 17000,
-     "comments": 2100,
-     "url": "https://www.instagram.com/p/DSjDtQ8EhDK/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0559",
-     "issue": "행정통합·지방분권(신규 후보)",
-     "platform": "instagram",
-     "author": "대전 가볼래? 대전맛집 대전카페 대전여행 대전가볼만한곳",
-     "date": "2025-12-18",
-     "title": "대전충남 행정통합 뉴스 그래픽",
-     "stance": "neutral",
-     "likes": 3800,
-     "comments": 720,
-     "url": "https://www.instagram.com/p/DSZ6Hi6ks1F/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "동물복지·반려동물 정책(신규 후보)",
-   "posts": 30,
-   "platforms": {
-    "facebook": 2,
-    "instagram": 27,
-    "threads": 1
-   },
-   "stance": {
-    "neutral": 12,
-    "for": 2,
-    "concern": 7,
-    "support": 5,
-    "explain": 4
-   },
-   "likes_known": 20856,
-   "comments_known": 1136,
-   "top": [
-    {
-     "id": "soc-1770",
-     "issue": "동물복지·반려동물 정책(신규 후보)",
-     "platform": "instagram",
-     "author": "김하연",
-     "date": "2026-07-27",
-     "title": "동물보호법 제14조 예외 조항 삭제 청원",
-     "stance": "concern",
-     "stance_ko": "우려",
-     "likes": 3900,
-     "comments": 270,
-     "url": "https://www.instagram.com/p/DbSSDETTiXt/",
-     "mentions": [
-      "청원24",
-      "국회"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0591",
-     "issue": "동물복지·반려동물 정책(신규 후보)",
-     "platform": "instagram",
-     "author": "김빈 Polithings by BeenKim",
-     "date": "2026-10-02",
-     "title": "동물학대자 사육금지 입법 알림",
-     "stance": "neutral",
-     "likes": 3300,
-     "comments": 82,
-     "url": "https://www.instagram.com/p/Dd9N5rITXUw/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0590",
-     "issue": "동물복지·반려동물 정책(신규 후보)",
-     "platform": "instagram",
-     "author": "동물권행동 카라 공식계정",
-     "date": "2026-10-26",
-     "title": "개정 동물보호법 공포 해설",
-     "stance": "neutral",
-     "likes": 3200,
-     "comments": 210,
-     "url": "https://www.instagram.com/p/De86glcj62I/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "대형마트·유통규제(신규 후보)",
-   "posts": 30,
-   "platforms": {
-    "instagram": 17,
-    "facebook": 9,
-    "threads": 4
-   },
-   "stance": {
-    "neutral": 11,
-    "against": 4,
-    "for": 4,
-    "oppose": 3,
-    "concern": 4,
-    "explain": 4
-   },
-   "likes_known": 4092,
-   "comments_known": 453,
-   "top": [
-    {
-     "id": "soc-1774",
-     "issue": "대형마트·유통규제(신규 후보)",
-     "platform": "instagram",
-     "author": "김작가 이슈 | 영상크리에이터",
-     "date": "2026-02-05",
-     "title": "쿠팡만 키운 대형마트 규제 13년 만에 해제 논의",
-     "stance": "explain",
-     "stance_ko": "해설",
-     "likes": 490,
-     "comments": 34,
-     "url": "https://www.instagram.com/p/DUXqp4oEdKU/",
-     "mentions": [
-      "쿠팡"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0606",
-     "issue": "대형마트·유통규제(신규 후보)",
-     "platform": "facebook",
-     "author": "박은식",
-     "date": "2026-02-07",
-     "title": "쿠팡 키운 대형마트 새벽배송 금지 해제 논의 기사 공유",
-     "stance": "neutral",
-     "likes": 480,
-     "comments": 55,
-     "url": "https://www.facebook.com/bag.eunsig.193712/posts/pfbid0r7XjuPU3LAA6LeopUYCCJTDCTra72nd7yn9gPqAg1JS7aNpRVqHhhBWLaKQyX3Chl",
-     "mentions": [
-      "쿠팡",
-      "매일경제"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0600",
-     "issue": "대형마트·유통규제(신규 후보)",
-     "platform": "instagram",
-     "author": "JTBCNEWS",
-     "date": "2026-07-25",
-     "title": "대형마트 새벽배송 규제 완화 검토 보도",
-     "stance": "neutral",
-     "likes": 280,
-     "comments": 41,
-     "url": "https://www.instagram.com/reel/DbNSGF2D4ln/",
-     "mentions": [
-      "이마트",
-      "롯데마트",
-      "홈플러스"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "택시·모빌리티 요금(신규 후보)",
-   "posts": 30,
-   "platforms": {
-    "instagram": 20,
-    "facebook": 7,
-    "threads": 3
-   },
-   "stance": {
-    "neutral": 16,
-    "against": 1,
-    "for": 1,
-    "concern": 1,
-    "explain": 11
-   },
-   "likes_known": 45735,
-   "comments_known": 2788,
-   "top": [
-    {
-     "id": "soc-1783",
-     "issue": "택시·모빌리티 요금(신규 후보)",
-     "platform": "instagram",
-     "author": "스파크매거진",
-     "date": "2026-07-14",
-     "title": "택시 미터기 요금 사진 게시",
-     "stance": "explain",
-     "stance_ko": "해설",
-     "likes": 8800,
-     "comments": 400,
-     "url": "https://www.instagram.com/p/Daw6Bw7TNIx/",
-     "mentions": [
-      "스파크매거진"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1784",
-     "issue": "택시·모빌리티 요금(신규 후보)",
-     "platform": "instagram",
-     "author": "IAM MAGAZINE | 아이엠 매거진",
-     "date": "2026-06-10",
-     "title": "택시 내부·미터기 야간 사진 게시",
-     "stance": "explain",
-     "stance_ko": "해설",
-     "likes": 6100,
-     "comments": 330,
-     "url": "https://www.instagram.com/p/DZaG8YCGiMa/",
-     "mentions": [
-      "아이엠 매거진"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1785",
-     "issue": "택시·모빌리티 요금(신규 후보)",
-     "platform": "instagram",
-     "author": "*Wave 웨이브 페이지",
-     "date": "2026-11-17",
-     "title": "택시 요금 인상 보도 캐러셀",
-     "stance": "explain",
-     "stance_ko": "해설",
-     "likes": 5400,
-     "comments": 330,
-     "url": "https://www.instagram.com/p/Df1o1wfE7OV/",
-     "mentions": [
-      "웨이브 페이지"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "청년일자리·고용지원(신규 후보)",
-   "posts": 30,
-   "platforms": {
-    "instagram": 26,
-    "facebook": 4
-   },
-   "stance": {
-    "neutral": 17,
-    "for": 2,
-    "explain": 11
-   },
-   "likes_known": 45842,
-   "comments_known": 14113,
-   "top": [
-    {
-     "id": "soc-0783",
-     "issue": "청년일자리·고용지원(신규 후보)",
-     "platform": "instagram",
-     "author": "이재명",
-     "date": "2025-09-20",
-     "title": "청년 정책 관련 대통령 발언 영상",
-     "stance": "for",
-     "likes": 22000,
-     "comments": 1200,
-     "url": "https://www.instagram.com/reel/DOzglq9gS4X/",
-     "mentions": [
-      "이재명"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    },
-    {
-     "id": "soc-0795",
-     "issue": "청년일자리·고용지원(신규 후보)",
-     "platform": "instagram",
-     "author": "이재명",
-     "date": "2026-10-20",
-     "title": "청년일자리 첫걸음 보장제 홍보 영상",
-     "stance": "for",
-     "likes": 10000,
-     "comments": 490,
-     "url": "https://www.instagram.com/reel/DetaF8wCRCg/",
-     "mentions": [
-      "이재명"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    },
-    {
-     "id": "soc-0790",
-     "issue": "청년일자리·고용지원(신규 후보)",
-     "platform": "instagram",
-     "author": "경기톡톡",
-     "date": "2026-06-11",
-     "title": "미취업 청년 지원금 안내 캐러셀",
-     "stance": "neutral",
-     "likes": 3500,
-     "comments": 1100,
-     "url": "https://www.instagram.com/p/DZbZACEk6Mn/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    }
-   ]
-  },
-  {
-   "issue": "최저임금·주휴수당(신규 후보)",
-   "posts": 30,
-   "platforms": {
-    "instagram": 21,
-    "threads": 9
-   },
-   "stance": {
-    "concern": 9,
-    "neutral": 14,
-    "oppose": 1,
-    "explain": 6
-   },
-   "likes_known": 37919,
-   "comments_known": 4812,
-   "top": [
-    {
-     "id": "soc-1811",
-     "issue": "최저임금·주휴수당(신규 후보)",
-     "platform": "instagram",
-     "author": "트립고잉 tripgoing",
-     "date": "2025-07-11",
-     "title": "최저임금위원회 합의 현장 사진",
-     "stance": "explain",
-     "stance_ko": "해설",
-     "likes": 18000,
-     "comments": 580,
-     "url": "https://www.instagram.com/p/DL8pNwJTYGC/",
-     "mentions": [
-      "최저임금위원회"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0880",
-     "issue": "최저임금·주휴수당(신규 후보)",
-     "platform": "instagram",
-     "author": "맛집 큐레이터 최대장",
-     "date": "2026-06-12",
-     "title": "노동계 2027 최저임금 13,070원 요구 보도",
-     "stance": "neutral",
-     "likes": 15000,
-     "comments": 3400,
-     "url": "https://www.instagram.com/reel/DZfTO4FzHG3/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0876",
-     "issue": "최저임금·주휴수당(신규 후보)",
-     "platform": "instagram",
-     "author": "eyesmag 아이즈매거진",
-     "date": "2025-07-03",
-     "title": "최저임금위원회 심의 현장",
-     "stance": "neutral",
-     "likes": 2400,
-     "comments": 100,
-     "url": "https://www.instagram.com/p/DLo7ckFJSLW/",
-     "mentions": [
-      "최저임금위원회"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "화물 안전운임제(신규 후보)",
-   "posts": 30,
-   "platforms": {
-    "instagram": 18,
-    "threads": 2,
-    "facebook": 10
-   },
-   "stance": {
-    "for": 8,
-    "concern": 4,
-    "neutral": 9,
-    "explain": 8,
-    "support": 1
-   },
-   "likes_known": 410,
-   "comments_known": 94,
-   "top": [
-    {
-     "id": "soc-0922",
-     "issue": "화물 안전운임제(신규 후보)",
-     "platform": "instagram",
-     "author": "일급마이카",
-     "date": "2026-12-15",
-     "title": "컨테이너 안전운임 인상 확정 해설",
-     "stance": "neutral",
-     "likes": 180,
-     "comments": 75,
-     "url": "https://www.instagram.com/reel/Dg9qC5eOZSU/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0915",
-     "issue": "화물 안전운임제(신규 후보)",
-     "platform": "instagram",
-     "author": "윤종오",
-     "date": "2025-07-24",
-     "title": "안전운임제 3년 일몰제 개정안 반대토론",
-     "stance": "for",
-     "likes": 43,
-     "comments": null,
-     "url": "https://www.instagram.com/reel/DMeSlsYTOTw/",
-     "mentions": [
-      "윤종오"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0909",
-     "issue": "화물 안전운임제(신규 후보)",
-     "platform": "instagram",
-     "author": "윤종오",
-     "date": "2025-07-16",
-     "title": "교통법안심사소위 안전운임제 발언",
-     "stance": "for",
-     "likes": 38,
-     "comments": 1,
-     "url": "https://www.instagram.com/p/DMKXARgSXUD/",
-     "mentions": [
-      "윤종오"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "아파트 하자·건설안전(신규 후보)",
-   "posts": 30,
-   "platforms": {
-    "instagram": 28,
-    "facebook": 2
-   },
-   "stance": {
-    "neutral": 8,
-    "concern": 17,
-    "support": 4,
-    "explain": 1
-   },
-   "likes_known": 8133,
-   "comments_known": 778,
-   "top": [
-    {
-     "id": "soc-1383",
-     "issue": "아파트 하자·건설안전(신규 후보)",
-     "platform": "instagram",
-     "author": "쪼아쀼",
-     "date": "2025-12-03",
-     "title": "신축 아파트 사전점검 하자 경험 웹툰 캐러셀",
-     "stance": "concern",
-     "stance_ko": "우려",
-     "likes": 1800,
-     "comments": 180,
-     "url": "https://www.instagram.com/p/DRyy0p9EWl2/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1403",
-     "issue": "아파트 하자·건설안전(신규 후보)",
-     "platform": "instagram",
-     "author": "김영훈",
-     "date": "2026-11-28",
-     "title": "고용노동부 중소 건설현장 불시 안전점검 영상",
-     "stance": "support",
-     "stance_ko": "찬성",
-     "likes": 1600,
-     "comments": 230,
-     "url": "https://www.instagram.com/reel/DgRtplPzHoZ/",
-     "mentions": [
-      "고용노동부",
-      "김영훈"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1089",
-     "issue": "아파트 하자·건설안전(신규 후보)",
-     "platform": "instagram",
-     "author": "flow",
-     "date": "2025-10-20",
-     "title": "아파트 하자판정 TOP10 건설사 순위 인포그래픽",
-     "stance": "concern",
-     "stance_ko": "우려",
-     "likes": 1200,
-     "comments": 120,
-     "url": "https://www.instagram.com/p/DQBgDXeExOo/",
-     "mentions": [],
      "checked": "2026-12-26",
      "source": "social.search 공개검색"
     }
@@ -44959,6 +44970,1326 @@
    "mentions": [],
    "checked": "2026-12-26",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1654-001",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "author": "YTN",
+   "date": "",
+   "title": "국무회의 참석 위상 강화...\"자치분권이 답이다\" / YTN",
+   "stance": "support",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=MCwTIr8AigQ",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-002",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "author": "목포MBC",
+   "date": "",
+   "title": "역대 최대 국비 확보..서남권 대전환 프로젝트 첫발[목포MBC 뉴스데스크]",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=lF18gwB9q2M",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-003",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "author": "KBS",
+   "date": "2026-12-09",
+   "title": "2차 공공기관 이전 불리?…“행정통합 전제 배치 건의” / KBS 2026.12.09.",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=yzpv6hRVDS4",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-004",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-23",
+   "title": "광주전남 41개 시민단체 \"행정통합 우대 약속 어겼다\" (261223수/뉴스데스크)",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=lZn4n5cKBIM",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-005",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "author": "연합뉴스TV",
+   "date": "",
+   "title": "문 대통령 \"연방제 수준 지방분권 개헌\" / 연합뉴스TV (YonhapnewsTV)",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=-EL01eVDBI4",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-006",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "2차 공공기관 이전, 전남광주에 어떤 기관 올까",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/Y3j9p0ZRnrM",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-007",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "author": "KBS",
+   "date": "2026-12-21",
+   "title": "[2026.12.21] KBS 뉴스7 대전 세종 충남",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=crZrYdQ3Ilk",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-008",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "author": "연합뉴스TV",
+   "date": "",
+   "title": "[초대석] '전남광주통합특별시 출범' 6개월…변화는? / 연합뉴스TV (YonhapnewsTV)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=5W7qtyaMfhA",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-009",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "Gwangju Metropolitan City Vanished from the Map? Gwangju Today, by the Numbers | Gwangju",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=XPyYwkzUnu4",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-010",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "전남광주통합특별시 시대, 옛 전남 22개 시군 #함평 #목포 #여수 #순천 #강진 #나주 #광양 #담양 #곡성 #구례 #고흥 #보성 #화순 #장흥 #영암 #해남 #무안#영광 #완도",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/SKjRiq1ocj8",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-011",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "author": "광주MBC뉴스",
+   "date": "2026-12-23",
+   "title": "🔴[LIVE] 전남광주통합특별시 확대시정회의  | 광주MBC뉴스(26.12.23)",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=QwlFOmQnw-U",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-012",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "[걸어서 정책 속으로 (Vlog)] 진료비는 게시하고, 부가세는 면제하고! 부담 덜어주는 반려동물 정책",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=DKVpC9EGLkA",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-013",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "미래 농업의 판도가 바뀐다! 농림축산식품부 12월 주요 정책 브리핑",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=AZ4WSbcMhLc",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-014",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "author": "위클리벳",
+   "date": "",
+   "title": "[위클리벳 535회] 2027년 동물복지 예산은?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=fmyqQvF6fdo",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-015",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "\"보호시설 사칭 신종 펫숍 단속해 달라\"…반려인 뿔나게 한 민원 1위는? / 국민권익위 분석",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=zKPCB6yZvVE",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-016",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "[LIVE] 보호에서 복지로, 동물복지진흥원이 나아갈 길 | 동물복지진흥원 정책토론회",
+   "stance": "support",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=Z8Lc9NMhKNI",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-017",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "갈비사자 ‘바람이’ 막는다! 1호 거점동물원 지정",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=UoRHB6Ir4wo",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-018",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "점검은 지자체가 하는데 \"가서 뭘 보셔야 될지 모른다는 거예요\" 순환보직에 데이터도 없는 동물복지 현장",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=qvry25uvcPg",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-019",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "author": "tbs",
+   "date": "",
+   "title": "[tbs현장렉] 서울동물복지지원센터 개장식",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=_5ZqFIqbojo",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-020",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "두 아이들은 왜 그 집 앞에 묶여 있었나? #신졸펫샵",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/U8ffhB43L0M",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-021",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "author": "연합뉴스TV",
+   "date": "",
+   "title": "동물병원 표준영수증 도입 추진…펫보험 청구 간소화 / 연합뉴스TV (YonhapnewsTV)",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=apWaUJFy8R4",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-022",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "대전 길고양이 토치학대 사건 수기 엄벌 탄원서 제출 안내",
+   "stance": "support",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=8PJdpJZpzGw",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-023",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "김민수가 팩트체크! 언론 선동 충격 실체!",
+   "stance": "oppose",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=FxJRg3AL_vg",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-024",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "골목형상점가 생존권 보장을 위한 입법예고 전면 재검토 촉구 건의안",
+   "stance": "oppose",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=E45Z-J26n34",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-025",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "author": "KBS",
+   "date": "2026-12-20",
+   "title": "[🔴이슈] 영원히 코스트코만 살아남는 세계관 속 조용히 나락 가버린 하나로마트 근황/2026년 12월 20일(일)/KBS",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=lSvO0HpzZEk",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-026",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "author": "KBS",
+   "date": "2026-02-09",
+   "title": "정부·청와대 “입법 속도 내야”…유통산업법 개정 추진 / KBS  2026.02.09.",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=C9cUCiRHx_Q",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-027",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "author": "채널A",
+   "date": "",
+   "title": "[속보] 홍지선 국토부 장관 \"새벽배송 제한 검토한 바 없어\" [뉴스플레이리스트] / 채널A",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=qPgoqzvlHdg",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-028",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "author": "핫한이유",
+   "date": "",
+   "title": "새벽배송 기사들의 밤 근무를 줄이자는데… 정작 기사들은 왜 반대할까?｜핫한이유",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=wIo2SKi13LQ",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-029",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "author": "KESI",
+   "date": "",
+   "title": "쿠팡 새벽배송, 정부·여당은 왜 자꾸 건드릴까? / KESI",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=FirSUj_nEjA",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-030",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "author": "YTN",
+   "date": "",
+   "title": "새벽 배송 사라지나?...'발칵' 뒤집힌 물류 업계 [자막뉴스] / YTN",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=W1ZH_nGtZfQ",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-031",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "'골목형 상점가' 기준↑…온누리상품권 발행도 줄어 [말하는 기자들_산업_1201]",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=ooHMh0gQr6s",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-032",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "지역별 여건 반영한 새로운 골목형상점가 지정 기준 마련",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=_MFsfjtHAlw",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-033",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "새벽배송 규제 진짜 승자는?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=LTO3fD3AoDA",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-034",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "author": "KBS",
+   "date": "2026-12-01",
+   "title": "“가뜩이나 힘든데”…고유가·고물가 속 공공요금 줄인상 / KBS 2026.12.01.",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=KlUMXwJqWnM",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-035",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "author": "CCS종합뉴스",
+   "date": "",
+   "title": "[CCS종합뉴스]증평군 택시 기본요금 19일부터 ‘4천700원’",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=4qrNv_Y1-1w",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-036",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "연말부터 공공요금 줄인상... 택시·수도·가스에 종량제봉투 가격까지",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/post/UgkxkoK5yuXdJXuy_uPgHE20nBZw4EMs7V5m",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-037",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "author": "연합뉴스TV",
+   "date": "",
+   "title": "택시·물·종량제봉투까지 다 오른다…'생활 물가' 들썩 / 연합뉴스TV (YonhapnewsTV)",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=hDzE-TSl3ec",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-038",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "개인택시 요금 왜 안 오르나? 기사들이 요구하는 현실적인 변화",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=qbnYxYAQZvI",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-039",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "택시 기본요금 6,500원 시대 올까? 요금 인상과 면허 제도 변화 전망",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=DcA8CxhDGgM",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-040",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "택시요금 인상 언제쯤?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=uplSmwOVJDk",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-041",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "호출료 수익 제로 vs 플랫폼 배분 불투명…카카오모빌리티·택시노조 공방 가열 [말하는 기자들_테크지식산업_1211]",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=p-wDXPcrgDI",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-042",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "금요일·주말 택시 할증제 속내는? 무인 자율 주행 택시 판 깔아주기와 시민 요금 부담!",
+   "stance": "oppose",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/V5UyIcs0DjU",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-043",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "평일엔 할인 / 금요일과 주말엔 할증? 택시 요일별 탄력요금제, 누구를 위한 꼼수인가?",
+   "stance": "oppose",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/uDp7XnLdrXs",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-044",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "매달 회사에 600, 아니면 번호판 1억 1,500, 택시 기사는 어디서 더 남을까",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=SGjfZ8wgr6I",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-045",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "author": "YTN",
+   "date": "",
+   "title": "정년 연장에 청년 고용 우려...당정 \"창업까지 지원 확대\" / YTN",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=7JuoTXu6Hxk",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-046",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "\"대기업 OJT로 청년에 경력사다리 제공\"…김영훈 \"일자리 대책에 3조 5천억\"｜지금 이 뉴스",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=20OUkYruqIM",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-047",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "경력 없어도 괜찮아! 청년 일경험 지원정책 4가지 총정리",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/ap7Kmg6UZyo",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-048",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "청년정책, 취업대책 넘어 기본권으로 가려면 무엇이 필요할까",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=zrxBG0csT3k",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-049",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "author": "SBS 8뉴스",
+   "date": "",
+   "title": "반도체 호황에도 고용 한파..\"다 떨어져요\" 정부 대책은? / SBS 8뉴스",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=m0QJcsCQ9_o",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-050",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "공공기관 청년 채용 의무, 12월 31일 사라지나? 멈춘 국회 1분 정리 #청년일자리 #shorts",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/-QLEMcwgso8",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-051",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "79만 명 다 뽑는다고? 청년 대책 뜯어보니 훈련·구직 매칭만 47만 7천 명",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/9aEsOZN3dpg",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-052",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "author": "YTN",
+   "date": "",
+   "title": "지난달 취업자 증가 10만 명 아래로...내수·청년 고용 한파 지속 / YTN",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=3a48HHetdQg",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-053",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "2027 청년일자리도약장려금 개편 총정리｜비수도권 최대 1,800만 원·수도권 480만 원 신청 조건",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=ArUgQlK1I9U",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-054",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "2027 청년일자리도약장려금 개편｜비수도권 최대 1,800만 원·수도권 최대 480만 원 신설 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/rHmJysTbZOo",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-055",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "국민취업지원제도 구직촉진수당 월 65만 원 인상, 내년 1월부터 | 일자리 지원금",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/BBWodiYof0U",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-056",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "2027년 최저임금 첫 월급 총정리 — 시급 10,700원, 월 2,236,300원 (주휴수당·수습·가산수당까지)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=d9Cmyq84-ag",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-057",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "2027년 알바 시급 10,700원, 주 20시간이면 주휴수당 얼마? | 무료 계산기 실전 데모 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/Z6XHf6454lI",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-058",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "[기록의 이면 EP64] ‘한국 최저임금 세계 최고 수준설’ — 최저임금법·주휴수당·OECD 통계 팩트체크",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=QAd6V-ntTxc",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-059",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "2027년 1월부터 달라지는 내 지갑 제도 3가지 #shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/50DChGTFU1E",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-060",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "직원 5명 이상 숙박업, 1월 1일에 나온 직원에게 줄 휴일수당",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=JiuVMtcy52o",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-061",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "2027년 1월부터 바뀌는 내 돈 3가지｜최저임금 10,700원·국민연금 10%·월세공제 1,400만 원 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/8pRoiGrOPYk",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-062",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "2027년 새해부터 바뀌는 돈! — 최저임금 10,700원·국민연금 10%·프리랜서 2.2%·월세 1,400만 원·신청주의 6법 총정리 (2026.12.22 기준)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=wAb2JU85DwY",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-063",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "최저임금 2027, 최저시급 10,700원·월급 환산 2,236,300원·1월 1일부터",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=7j20fEj-Esg",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-064",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "2027년 사장님에게 달라지는 것 10가지｜최저임금·4대보험·카드공제·지원금",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=GsBbo3o6nGY",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-065",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "성장률은 4.1%, 내 시급은 380원 올랐다… 최저임금 10,700원의 진짜 가치",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=aN0lXaJa-FQ",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-066",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "윤석열보다 못한 이재명식 최저임금?",
+   "stance": "oppose",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/ZXV52hcB5Q4",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-067",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "author": "(주)디젤트럭",
+   "date": "",
+   "title": "화물연대 공정위 조사 방해, 결국 유죄 판결 받았다!",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=CPtAmCM9xYM",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-068",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "author": "(주)디젤트럭",
+   "date": "",
+   "title": "컨테이너·시멘트 화물차, 내년 안전운임 오릅니다",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/hyufDcJcV18",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-069",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "화물차 사장님들 주목! 고속도로 통행료 할인 연말 종료 예정, 정부 추진 상황은?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/LzCuaojSRY8",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-070",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "기름값·타이어값 다 올랐다！ 그런데 왜 운임만 안 오를까？",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/Jr0IfYrxM64",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-071",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "단가박살났다는 화물업계근황",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/UQTXs8oYT1s",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-072",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "author": "우짜라고TV",
+   "date": "",
+   "title": "편의점3사 화물연대 운송거부ㅣ 재미있는 정치얘기 ㅣ 우짜라고TV 쇼츠",
+   "stance": "oppose",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/xYYA6BJJrRE",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-073",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "author": "주진우",
+   "date": "",
+   "title": "[주진우가 판다] 화물연대 폭력사태...비노조원, CU 점주 생계는?",
+   "stance": "oppose",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=K0E_-WfQioE",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-074",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "author": "EBS FM",
+   "date": "2022-12-09",
+   "title": "[영어로 듣는 모닝 뉴스] “정부, 철강·석유화학 업무개시명령 발동\" 외 ㅣEBS FM 최수진의 모닝스페셜 221209 (금) 헤드라인",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=iEYIoihZZ70",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-075",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "author": "TBS FM",
+   "date": "",
+   "title": "[비공개] FM 시방습격사건 라이브 [1월 4일(수)]",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=87HrZrXDr_8",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-076",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "author": "SBS 모닝와이드",
+   "date": "",
+   "title": "도로 위 화물차 '공포'..덮개 없이 수북이 싣고 '쌩쌩' / 뉴스딱 / SBS 모닝와이드",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=6HcTPkz5xVc",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-077",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "author": "창원특례시의회",
+   "date": "2026-12-18",
+   "title": "[건의안]화물자동차 공영차고지 확충을 위한 국가 재정지원 및 제도 개선 촉구 건의안",
+   "stance": "support",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=zVj8d2spQ5o",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-078",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "author": "법무법인 정필",
+   "date": "",
+   "title": "아파트 하자담보기간 2·3·5·10년 총정리 | 하자 유형 TOP5",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=0QtmtZGFZeI",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-079",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "신축 아파트 사전점검 2일에서 3일로, 하루는 주말입니다 | 1천 세대 이상 단지, 경첩 옆 틈까지 입주 전에 보세요 (손끼임방지)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=deC8vOQU9N8",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-080",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "왜 아파트 지하주차장에 방수 좋은 우레탄 대신 에폭시를 바를까?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/b-hCIJKhdoU",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-081",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "author": "법무법인 화담",
+   "date": "",
+   "title": "아파트 하자보수 청구, 어떻게 안내받을까요",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/M8qc04wkmYY",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-082",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "아무리 환기해도 곰팡이 피는 진짜 이유… 2005년 이후 한국 아파트가 겨울마다 물바다 되는 충격 비밀",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=ISnkvMyrxJ0",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-083",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "신축 사전점검, 창호·줄눈보다 문 먼저 보세요 | 문 하자 5가지 체크리스트",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=zukvnPHYhrM",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-084",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "author": "법무법인 화담",
+   "date": "",
+   "title": "욕실 타일, 두드려 보면 압니다 — 하자판정 기준 안내",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/POVJqpobw-4",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-085",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "author": "YTN",
+   "date": "",
+   "title": "[제보는Y] 입주 2주 앞두고 '날벼락'...신축 아파트에 무슨 일? / YTN",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=OxESeivbAyo",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-086",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "포토샵 한 거 아님 | 신축 아파트 외벽이 휘었다",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/11Lp_pT_9fw",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-087",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "",
+   "title": "아파트 건설현장 사다리 추락 사고. 중대재해사이렌",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/IgoBOJfgzTM",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
+  },
+  {
+   "id": "soc-1654-088",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "author": "MTN",
+   "date": "",
+   "title": "[Exclusive] DL E&C Facing Business Suspension Crisis... From Shoddy Construction to Concealing Cr...",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=feOuB6rwXkA",
+   "mentions": [],
+   "checked": "2026-12-26",
+   "source": "browser.search 공개검색"
   }
  ],
  "edges": [
@@ -60855,12 +62186,804 @@
    "platform": "youtube",
    "date": "2026-12-21",
    "url": "https://www.youtube.com/watch?v=BlfCWLZPN84"
+  },
+  {
+   "from_": "YTN",
+   "to": "행정통합·지방분권(신규 후보)",
+   "rel": "언급",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=MCwTIr8AigQ"
+  },
+  {
+   "from_": "목포MBC",
+   "to": "행정통합·지방분권(신규 후보)",
+   "rel": "언급",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=lF18gwB9q2M"
+  },
+  {
+   "from_": "KBS",
+   "to": "행정통합·지방분권(신규 후보)",
+   "rel": "언급",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=yzpv6hRVDS4"
+  },
+  {
+   "from_": "youtube",
+   "to": "행정통합·지방분권(신규 후보)",
+   "rel": "언급",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=lZn4n5cKBIM"
+  },
+  {
+   "from_": "연합뉴스TV",
+   "to": "행정통합·지방분권(신규 후보)",
+   "rel": "언급",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=-EL01eVDBI4"
+  },
+  {
+   "from_": "youtube",
+   "to": "행정통합·지방분권(신규 후보)",
+   "rel": "언급",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/Y3j9p0ZRnrM"
+  },
+  {
+   "from_": "KBS",
+   "to": "행정통합·지방분권(신규 후보)",
+   "rel": "언급",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=crZrYdQ3Ilk"
+  },
+  {
+   "from_": "연합뉴스TV",
+   "to": "행정통합·지방분권(신규 후보)",
+   "rel": "언급",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=5W7qtyaMfhA"
+  },
+  {
+   "from_": "youtube",
+   "to": "행정통합·지방분권(신규 후보)",
+   "rel": "언급",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=XPyYwkzUnu4"
+  },
+  {
+   "from_": "youtube",
+   "to": "행정통합·지방분권(신규 후보)",
+   "rel": "언급",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/SKjRiq1ocj8"
+  },
+  {
+   "from_": "광주MBC뉴스",
+   "to": "행정통합·지방분권(신규 후보)",
+   "rel": "언급",
+   "issue": "행정통합·지방분권(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=QwlFOmQnw-U"
+  },
+  {
+   "from_": "youtube",
+   "to": "동물복지·반려동물 정책(신규 후보)",
+   "rel": "언급",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=DKVpC9EGLkA"
+  },
+  {
+   "from_": "youtube",
+   "to": "동물복지·반려동물 정책(신규 후보)",
+   "rel": "언급",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=AZ4WSbcMhLc"
+  },
+  {
+   "from_": "위클리벳",
+   "to": "동물복지·반려동물 정책(신규 후보)",
+   "rel": "언급",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=fmyqQvF6fdo"
+  },
+  {
+   "from_": "youtube",
+   "to": "동물복지·반려동물 정책(신규 후보)",
+   "rel": "언급",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=zKPCB6yZvVE"
+  },
+  {
+   "from_": "youtube",
+   "to": "동물복지·반려동물 정책(신규 후보)",
+   "rel": "언급",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=Z8Lc9NMhKNI"
+  },
+  {
+   "from_": "youtube",
+   "to": "동물복지·반려동물 정책(신규 후보)",
+   "rel": "언급",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=UoRHB6Ir4wo"
+  },
+  {
+   "from_": "youtube",
+   "to": "동물복지·반려동물 정책(신규 후보)",
+   "rel": "언급",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=qvry25uvcPg"
+  },
+  {
+   "from_": "tbs",
+   "to": "동물복지·반려동물 정책(신규 후보)",
+   "rel": "언급",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=_5ZqFIqbojo"
+  },
+  {
+   "from_": "youtube",
+   "to": "동물복지·반려동물 정책(신규 후보)",
+   "rel": "언급",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/U8ffhB43L0M"
+  },
+  {
+   "from_": "연합뉴스TV",
+   "to": "동물복지·반려동물 정책(신규 후보)",
+   "rel": "언급",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=apWaUJFy8R4"
+  },
+  {
+   "from_": "youtube",
+   "to": "동물복지·반려동물 정책(신규 후보)",
+   "rel": "언급",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=8PJdpJZpzGw"
+  },
+  {
+   "from_": "youtube",
+   "to": "대형마트·유통규제(신규 후보)",
+   "rel": "언급",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=FxJRg3AL_vg"
+  },
+  {
+   "from_": "youtube",
+   "to": "대형마트·유통규제(신규 후보)",
+   "rel": "언급",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=E45Z-J26n34"
+  },
+  {
+   "from_": "KBS",
+   "to": "대형마트·유통규제(신규 후보)",
+   "rel": "언급",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=lSvO0HpzZEk"
+  },
+  {
+   "from_": "KBS",
+   "to": "대형마트·유통규제(신규 후보)",
+   "rel": "언급",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-02-09",
+   "url": "https://www.youtube.com/watch?v=C9cUCiRHx_Q"
+  },
+  {
+   "from_": "채널A",
+   "to": "대형마트·유통규제(신규 후보)",
+   "rel": "언급",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=qPgoqzvlHdg"
+  },
+  {
+   "from_": "핫한이유",
+   "to": "대형마트·유통규제(신규 후보)",
+   "rel": "언급",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=wIo2SKi13LQ"
+  },
+  {
+   "from_": "KESI",
+   "to": "대형마트·유통규제(신규 후보)",
+   "rel": "언급",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=FirSUj_nEjA"
+  },
+  {
+   "from_": "YTN",
+   "to": "대형마트·유통규제(신규 후보)",
+   "rel": "언급",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=W1ZH_nGtZfQ"
+  },
+  {
+   "from_": "youtube",
+   "to": "대형마트·유통규제(신규 후보)",
+   "rel": "언급",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=ooHMh0gQr6s"
+  },
+  {
+   "from_": "youtube",
+   "to": "대형마트·유통규제(신규 후보)",
+   "rel": "언급",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=_MFsfjtHAlw"
+  },
+  {
+   "from_": "youtube",
+   "to": "대형마트·유통규제(신규 후보)",
+   "rel": "언급",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=LTO3fD3AoDA"
+  },
+  {
+   "from_": "KBS",
+   "to": "택시·모빌리티 요금(신규 후보)",
+   "rel": "언급",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-01",
+   "url": "https://www.youtube.com/watch?v=KlUMXwJqWnM"
+  },
+  {
+   "from_": "CCS종합뉴스",
+   "to": "택시·모빌리티 요금(신규 후보)",
+   "rel": "언급",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=4qrNv_Y1-1w"
+  },
+  {
+   "from_": "youtube",
+   "to": "택시·모빌리티 요금(신규 후보)",
+   "rel": "언급",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/post/UgkxkoK5yuXdJXuy_uPgHE20nBZw4EMs7V5m"
+  },
+  {
+   "from_": "연합뉴스TV",
+   "to": "택시·모빌리티 요금(신규 후보)",
+   "rel": "언급",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=hDzE-TSl3ec"
+  },
+  {
+   "from_": "youtube",
+   "to": "택시·모빌리티 요금(신규 후보)",
+   "rel": "언급",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=qbnYxYAQZvI"
+  },
+  {
+   "from_": "youtube",
+   "to": "택시·모빌리티 요금(신규 후보)",
+   "rel": "언급",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=DcA8CxhDGgM"
+  },
+  {
+   "from_": "youtube",
+   "to": "택시·모빌리티 요금(신규 후보)",
+   "rel": "언급",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=uplSmwOVJDk"
+  },
+  {
+   "from_": "youtube",
+   "to": "택시·모빌리티 요금(신규 후보)",
+   "rel": "언급",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=p-wDXPcrgDI"
+  },
+  {
+   "from_": "youtube",
+   "to": "택시·모빌리티 요금(신규 후보)",
+   "rel": "언급",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/V5UyIcs0DjU"
+  },
+  {
+   "from_": "youtube",
+   "to": "택시·모빌리티 요금(신규 후보)",
+   "rel": "언급",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/uDp7XnLdrXs"
+  },
+  {
+   "from_": "youtube",
+   "to": "택시·모빌리티 요금(신규 후보)",
+   "rel": "언급",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=SGjfZ8wgr6I"
+  },
+  {
+   "from_": "YTN",
+   "to": "청년일자리·고용지원(신규 후보)",
+   "rel": "언급",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=7JuoTXu6Hxk"
+  },
+  {
+   "from_": "youtube",
+   "to": "청년일자리·고용지원(신규 후보)",
+   "rel": "언급",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=20OUkYruqIM"
+  },
+  {
+   "from_": "youtube",
+   "to": "청년일자리·고용지원(신규 후보)",
+   "rel": "언급",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/ap7Kmg6UZyo"
+  },
+  {
+   "from_": "youtube",
+   "to": "청년일자리·고용지원(신규 후보)",
+   "rel": "언급",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=zrxBG0csT3k"
+  },
+  {
+   "from_": "SBS 8뉴스",
+   "to": "청년일자리·고용지원(신규 후보)",
+   "rel": "언급",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=m0QJcsCQ9_o"
+  },
+  {
+   "from_": "youtube",
+   "to": "청년일자리·고용지원(신규 후보)",
+   "rel": "언급",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/-QLEMcwgso8"
+  },
+  {
+   "from_": "youtube",
+   "to": "청년일자리·고용지원(신규 후보)",
+   "rel": "언급",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/9aEsOZN3dpg"
+  },
+  {
+   "from_": "YTN",
+   "to": "청년일자리·고용지원(신규 후보)",
+   "rel": "언급",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=3a48HHetdQg"
+  },
+  {
+   "from_": "youtube",
+   "to": "청년일자리·고용지원(신규 후보)",
+   "rel": "언급",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=ArUgQlK1I9U"
+  },
+  {
+   "from_": "youtube",
+   "to": "청년일자리·고용지원(신규 후보)",
+   "rel": "언급",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/rHmJysTbZOo"
+  },
+  {
+   "from_": "youtube",
+   "to": "청년일자리·고용지원(신규 후보)",
+   "rel": "언급",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/BBWodiYof0U"
+  },
+  {
+   "from_": "youtube",
+   "to": "최저임금·주휴수당(신규 후보)",
+   "rel": "언급",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=d9Cmyq84-ag"
+  },
+  {
+   "from_": "youtube",
+   "to": "최저임금·주휴수당(신규 후보)",
+   "rel": "언급",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/Z6XHf6454lI"
+  },
+  {
+   "from_": "youtube",
+   "to": "최저임금·주휴수당(신규 후보)",
+   "rel": "언급",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=QAd6V-ntTxc"
+  },
+  {
+   "from_": "youtube",
+   "to": "최저임금·주휴수당(신규 후보)",
+   "rel": "언급",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/50DChGTFU1E"
+  },
+  {
+   "from_": "youtube",
+   "to": "최저임금·주휴수당(신규 후보)",
+   "rel": "언급",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=JiuVMtcy52o"
+  },
+  {
+   "from_": "youtube",
+   "to": "최저임금·주휴수당(신규 후보)",
+   "rel": "언급",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/8pRoiGrOPYk"
+  },
+  {
+   "from_": "youtube",
+   "to": "최저임금·주휴수당(신규 후보)",
+   "rel": "언급",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=wAb2JU85DwY"
+  },
+  {
+   "from_": "youtube",
+   "to": "최저임금·주휴수당(신규 후보)",
+   "rel": "언급",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=7j20fEj-Esg"
+  },
+  {
+   "from_": "youtube",
+   "to": "최저임금·주휴수당(신규 후보)",
+   "rel": "언급",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=GsBbo3o6nGY"
+  },
+  {
+   "from_": "youtube",
+   "to": "최저임금·주휴수당(신규 후보)",
+   "rel": "언급",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=aN0lXaJa-FQ"
+  },
+  {
+   "from_": "youtube",
+   "to": "최저임금·주휴수당(신규 후보)",
+   "rel": "언급",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/ZXV52hcB5Q4"
+  },
+  {
+   "from_": "(주)디젤트럭",
+   "to": "화물 안전운임제(신규 후보)",
+   "rel": "언급",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=CPtAmCM9xYM"
+  },
+  {
+   "from_": "(주)디젤트럭",
+   "to": "화물 안전운임제(신규 후보)",
+   "rel": "언급",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/hyufDcJcV18"
+  },
+  {
+   "from_": "youtube",
+   "to": "화물 안전운임제(신규 후보)",
+   "rel": "언급",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/LzCuaojSRY8"
+  },
+  {
+   "from_": "youtube",
+   "to": "화물 안전운임제(신규 후보)",
+   "rel": "언급",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/Jr0IfYrxM64"
+  },
+  {
+   "from_": "youtube",
+   "to": "화물 안전운임제(신규 후보)",
+   "rel": "언급",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/UQTXs8oYT1s"
+  },
+  {
+   "from_": "우짜라고TV",
+   "to": "화물 안전운임제(신규 후보)",
+   "rel": "언급",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/xYYA6BJJrRE"
+  },
+  {
+   "from_": "주진우",
+   "to": "화물 안전운임제(신규 후보)",
+   "rel": "언급",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=K0E_-WfQioE"
+  },
+  {
+   "from_": "EBS FM",
+   "to": "화물 안전운임제(신규 후보)",
+   "rel": "언급",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "date": "2022-12-09",
+   "url": "https://www.youtube.com/watch?v=iEYIoihZZ70"
+  },
+  {
+   "from_": "TBS FM",
+   "to": "화물 안전운임제(신규 후보)",
+   "rel": "언급",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=87HrZrXDr_8"
+  },
+  {
+   "from_": "SBS 모닝와이드",
+   "to": "화물 안전운임제(신규 후보)",
+   "rel": "언급",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=6HcTPkz5xVc"
+  },
+  {
+   "from_": "창원특례시의회",
+   "to": "화물 안전운임제(신규 후보)",
+   "rel": "언급",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=zVj8d2spQ5o"
+  },
+  {
+   "from_": "법무법인 정필",
+   "to": "아파트 하자·건설안전(신규 후보)",
+   "rel": "언급",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=0QtmtZGFZeI"
+  },
+  {
+   "from_": "youtube",
+   "to": "아파트 하자·건설안전(신규 후보)",
+   "rel": "언급",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=deC8vOQU9N8"
+  },
+  {
+   "from_": "youtube",
+   "to": "아파트 하자·건설안전(신규 후보)",
+   "rel": "언급",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/b-hCIJKhdoU"
+  },
+  {
+   "from_": "법무법인 화담",
+   "to": "아파트 하자·건설안전(신규 후보)",
+   "rel": "언급",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/M8qc04wkmYY"
+  },
+  {
+   "from_": "youtube",
+   "to": "아파트 하자·건설안전(신규 후보)",
+   "rel": "언급",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=ISnkvMyrxJ0"
+  },
+  {
+   "from_": "youtube",
+   "to": "아파트 하자·건설안전(신규 후보)",
+   "rel": "언급",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=zukvnPHYhrM"
+  },
+  {
+   "from_": "법무법인 화담",
+   "to": "아파트 하자·건설안전(신규 후보)",
+   "rel": "언급",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/POVJqpobw-4"
+  },
+  {
+   "from_": "YTN",
+   "to": "아파트 하자·건설안전(신규 후보)",
+   "rel": "언급",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=OxESeivbAyo"
+  },
+  {
+   "from_": "youtube",
+   "to": "아파트 하자·건설안전(신규 후보)",
+   "rel": "언급",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/11Lp_pT_9fw"
+  },
+  {
+   "from_": "youtube",
+   "to": "아파트 하자·건설안전(신규 후보)",
+   "rel": "언급",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/shorts/IgoBOJfgzTM"
+  },
+  {
+   "from_": "MTN",
+   "to": "아파트 하자·건설안전(신규 후보)",
+   "rel": "언급",
+   "issue": "아파트 하자·건설안전(신규 후보)",
+   "platform": "youtube",
+   "date": "",
+   "url": "https://www.youtube.com/watch?v=feOuB6rwXkA"
   }
  ],
  "totals": {
-  "posts": 2376,
+  "posts": 2464,
   "channels": 12,
   "collecting": 3,
-  "edges": 1766
+  "edges": 1854
  }
 }
