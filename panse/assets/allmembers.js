@@ -151,7 +151,7 @@
       '<span role="listitem"><b>' + fmt(ROWS.length) + '</b> 전체 의원</span>' +
       '<span role="listitem"><b>' + fmt(semN) + '</b> 세미나 접점 보유</span>' +
       '<span role="listitem"><b>' + fmt(grpN) + '</b> 연구단체/모임 소속</span>' +
-      '<span role="listitem"><b id="am-twohop-count">' + fmt(twoN) + '</b> 2홉 기업 연결</span>' +
+      '<span role="listitem" title="2홉 기업 연결 = 단체 접점 중 공개 기업 포트폴리오 보유 단체 경유 — ' + fmt(ROWS.length) + '명 중 ' + fmt(twoN) + '명">2홉 기업 연결 <b id="am-twohop-count">' + fmt(twoN) + '</b>명 <span class="am-den">/ ' + fmt(ROWS.length) + '명</span></span>' +
       '</div>' +
       '<div class="am-controls">' +
       '<input id="am-q" type="search" placeholder="이름 · 지역구 · 상임위 · 정당 검색" aria-label="의원 검색" autocomplete="off">' +

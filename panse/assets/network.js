@@ -25,6 +25,15 @@
   function trunc(s, n) { s = String(s == null ? '' : s); return s.length > n ? s.slice(0, n) + '…' : s; }
   function clip(s, n) { s = String(s == null ? '' : s); return s.length > n ? s.slice(0, n - 1) + '…' : s; }
 
+  /* 엣지 수 분리 표기(12-26 안뮤 합의): 총합이 확정 간선처럼 읽히지 않게
+     `확정 N + 2차 M(공유 모임 A · 계열 B)` — 2차가 0이면 `확정 N`만. data 의 nLmLateral·nCoCo 를 동적으로 합산. */
+  function edgeSummary(data, linkCount) {
+    var lm = Number(data.nLmLateral || 0), co = Number(data.nCoCo || 0), sec = lm + co;
+    var fixed = Math.max(0, Number(linkCount || 0) - sec);
+    if (!sec) return '확정 ' + num(fixed);
+    return '확정 ' + num(fixed) + ' + 2차 ' + num(sec) + '(공유 모임 ' + num(lm) + ' · 계열 ' + num(co) + ')';
+  }
+
   var DRW = null;
   function drawer() {
     if (!DRW && window.PANSE_DRAWER) DRW = window.PANSE_DRAWER('netw');
@@ -542,7 +551,7 @@
           return;
         }
         detail.innerHTML = '<div class="fg-dhint">노드를 클릭하거나 검색창에 기업·협회·그룹 이름을 입력하세요. ' +
-          '노드 <b>' + num(nodes.length) + '</b>개(2홉 기업 ' + num(data.nCo2hop) + ' · 계열 참고 ' + num(data.nExt) + ' · 협회·기관 ' + num(data.nOrg) + ' · 의원 1' + (data.nGrp ? ' · 연구단체·모임 ' + num(data.nGrp) : '') + ')와 엣지 <b>' + num(links.length) + '</b>개를 모두 그렸습니다 — <b>생략 0</b>. ' +
+          '노드 <b>' + num(nodes.length) + '</b>개(2홉 기업 ' + num(data.nCo2hop) + ' · 계열 참고 ' + num(data.nExt) + ' · 협회·기관 ' + num(data.nOrg) + ' · 의원 1' + (data.nGrp ? ' · 연구단체·모임 ' + num(data.nGrp) : '') + ')와 엣지 <b>' + edgeSummary(data, links.length) + '</b>를 모두 그렸습니다 — <b>생략 0</b>. ' +
           '오커(황토) 링 = 협회 2곳 이상에 걸친 교집합 허브 · 모카 점선/할로 = 같은 그룹 계열(명칭 기반 계열 추정) · 모카 점선 원 = 이 의원 2홉 밖 계열 참고.</div>';
         return;
       }
@@ -631,7 +640,7 @@
     /* ---------- 상태/툴팁/선택 ---------- */
     function updateStatus() {
       if (data.mode === 'org') {
-        var so = ['노드 ' + num(nodes.length) + ' (기업 ' + num(data.nCo || 0) + ' · 의원 ' + num(data.nLm || 0) + ' · 쟁점 ' + num(data.nIss || 0) + ' · 중심 1)', '엣지 ' + num(links.length), '생략 0', '2차 연결 엣지 ' + num((data.nLmLateral || 0) + (data.nCoCo || 0)) + ' (의원↔의원 ' + num(data.nLmLateral || 0) + ' · 기업↔기업 ' + num(data.nCoCo || 0) + ')' + (data.lateralOn === false ? ' [OFF]' : ''), '필터 ' + ({ all: '전체', co: '기업', lm: '의원', iss: '쟁점' }[data.filter] || '전체')];
+        var so = ['노드 ' + num(nodes.length) + ' (기업 ' + num(data.nCo || 0) + ' · 의원 ' + num(data.nLm || 0) + ' · 쟁점 ' + num(data.nIss || 0) + ' · 중심 1)', edgeSummary(data, links.length), '생략 0', '필터 ' + ({ all: '전체', co: '기업', lm: '의원', iss: '쟁점' }[data.filter] || '전체')];
         if (st.search) so.push('검색 "' + st.searchQ + '" → ' + st.search.length + '개 일치' + (st.sel ? ' · 선택 ' + st.sel.label : ''));
         if (st.sel) so.push('선택: ' + st.sel.label);
         statusEl.textContent = so.join(' · ');
@@ -643,9 +652,8 @@
         ? ['노드 ' + num(nodes.length) + ' (모임 ' + num(data.nGrp) + ' · 동료 의원 ' + num(data.nPeer) + ' · 의원 1)', '엣지 ' + num(links.length), '생략 0']
         : ['노드 ' + num(nodes.length) + ' (2홉 기업 ' + num(data.nCo2hop) + ' · 계열 참고 ' + num(data.nExt) + ' · 협회·기관 ' + num(data.nOrg) + ' · 의원 1' +
         (data.nGrp ? ' · 연구단체·모임 ' + num(data.nGrp) : '') + (data.nPeer ? ' · 동료 의원 ' + num(data.nPeer) : '') + (data.nSec ? ' · 보조 ' + num(data.nSec) : '') + ')',
-        '엣지 ' + num(links.length), '생략 0'];
+        edgeSummary(data, links.length), '생략 0'];
       var b = stg;
-      if (data.mode !== 'groups') b.push('2차 연결 엣지 ' + num((data.nLmLateral || 0) + (data.nCoCo || 0)) + ' (의원↔의원 ' + num(data.nLmLateral || 0) + ' · 기업↔기업 ' + num(data.nCoCo || 0) + ')' + (data.lateralOn === false ? ' [OFF]' : ''));
       if (st.search) b.push('검색 "' + st.searchQ + '" → ' + st.search.length + '개 일치' + (st.sel ? ' · 선택 ' + st.sel.label : ''));
       if (st.group && clusterById[st.group]) b.push('그룹 필터: ' + clusterById[st.group].group.label + ' (' + clusterById[st.group].members.length + '개 노드 · 명칭 기반 계열 추정)');
       if (st.sel) b.push('선택: ' + st.sel.label + (st.sel.type === 'co' && !st.sel.ext ? ' · 협회 ' + st.sel.deg + '곳' : ''));

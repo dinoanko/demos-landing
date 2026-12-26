@@ -1326,6 +1326,7 @@ details.sl-cobill li a { color: var(--ink-2); text-decoration: none; border-bott
 .am-loading { font-size: 12.5px; color: var(--muted); padding: 18px 4px; }
 .am-strip { display: flex; flex-wrap: wrap; gap: 6px 20px; padding: 8px 10px; border: 1px solid var(--line-strong); border-left: 4px solid var(--accent); background: var(--panel); margin: 8px 0 10px; font-size: 11.5px; color: var(--muted); }
 .am-strip b { font-family: var(--mono); font-size: 18px; color: var(--ink); margin-right: 3px; }
+.am-strip .am-den { font-family: var(--mono); font-size: 11px; color: var(--muted); white-space: nowrap; }
 .am-controls { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
 .am-controls input { flex: 1 1 220px; min-width: 0; height: 34px; border: 1px solid var(--line-strong); background: var(--panel); padding: 0 10px; font: inherit; font-size: 12.5px; }
 .am-controls select { height: 34px; max-width: 100%; border: 1px solid var(--line-strong); background: var(--panel); font: inherit; font-size: 12.5px; }
