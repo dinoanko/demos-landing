@@ -1,0 +1,177 @@
+{
+ "meta": {
+  "title": "규제샌드박스 연도별 승인 분포 + 포털 총건수 재검증 (백필7 트랙1)",
+  "earliest_available_date": "2019-02-11",
+  "latest_approval_date": "2026-10-21",
+  "portal_total_row_count_reverified": 2818,
+  "existing_tasks": 2818,
+  "live_list_rows": 2818,
+  "live_unique_task_seq": 2818,
+  "missing_in_existing": [],
+  "extra_in_existing": [],
+  "delta_added": 0,
+  "coverage_pct": 100.0,
+  "status_counts": {
+   "포털공개중": 2818
+  },
+  "rslt_counts": {
+   "등록완료": 2492,
+   "미등록": 326
+  },
+  "lifecycle_note": "포털 목록·상세에 만료일/종료일/취소 상태 필드 없음(전 건 status_nm=포털공개중). 종료를 승인일+기간으로 추정하지 않음. 아래 키워드는 부가조건·주요내용 본문 언급 건수이며 상태가 아님.",
+  "lifecycle_keyword_mentions_in_conditions_or_main": {
+   "만료": 23,
+   "종료": 299,
+   "취소": 141,
+   "법령개정": 3,
+   "법 개정": 25,
+   "개정": 335,
+   "연장": 28
+  },
+  "empty_years_2019_2026": [],
+  "source_url": "https://www.sandbox.go.kr/sandbox.SandboxTaskSlPL",
+  "as_of": "2026-12-26",
+  "extracted_at": "2026-12-26T22:43:16+09:00"
+ },
+ "rows": [
+  {
+   "year": 2019,
+   "approval_count": 195,
+   "request_count": 197,
+   "cumulative_approval_count": 195,
+   "by_field": {
+    "ICT융합": 40,
+    "규제자유특구": 39,
+    "산업융합": 39,
+    "혁신금융": 77
+   },
+   "source_url": "https://www.sandbox.go.kr/sandbox.SandboxTaskSlPL",
+   "as_of": "2026-12-26",
+   "extracted_at": "2026-12-26T22:43:16+09:00"
+  },
+  {
+   "year": 2020,
+   "approval_count": 209,
+   "request_count": 248,
+   "cumulative_approval_count": 404,
+   "by_field": {
+    "ICT융합": 46,
+    "규제자유특구": 26,
+    "산업융합": 63,
+    "스마트도시": 16,
+    "혁신금융": 58
+   },
+   "source_url": "https://www.sandbox.go.kr/sandbox.SandboxTaskSlPL",
+   "as_of": "2026-12-26",
+   "extracted_at": "2026-12-26T22:43:16+09:00"
+  },
+  {
+   "year": 2021,
+   "approval_count": 228,
+   "request_count": 217,
+   "cumulative_approval_count": 632,
+   "by_field": {
+    "ICT융합": 49,
+    "규제자유특구": 10,
+    "산업융합": 96,
+    "스마트도시": 18,
+    "연구개발특구": 5,
+    "혁신금융": 50
+   },
+   "source_url": "https://www.sandbox.go.kr/sandbox.SandboxTaskSlPL",
+   "as_of": "2026-12-26",
+   "extracted_at": "2026-12-26T22:43:16+09:00"
+  },
+  {
+   "year": 2022,
+   "approval_count": 228,
+   "request_count": 227,
+   "cumulative_approval_count": 860,
+   "by_field": {
+    "ICT융합": 27,
+    "규제자유특구": 5,
+    "산업융합": 129,
+    "스마트도시": 5,
+    "연구개발특구": 10,
+    "혁신금융": 52
+   },
+   "source_url": "https://www.sandbox.go.kr/sandbox.SandboxTaskSlPL",
+   "as_of": "2026-12-26",
+   "extracted_at": "2026-12-26T22:43:16+09:00"
+  },
+  {
+   "year": 2023,
+   "approval_count": 279,
+   "request_count": 289,
+   "cumulative_approval_count": 1139,
+   "by_field": {
+    "ICT융합": 38,
+    "규제자유특구": 4,
+    "산업융합": 160,
+    "스마트도시": 12,
+    "연구개발특구": 9,
+    "혁신금융": 56
+   },
+   "source_url": "https://www.sandbox.go.kr/sandbox.SandboxTaskSlPL",
+   "as_of": "2026-12-26",
+   "extracted_at": "2026-12-26T22:43:16+09:00"
+  },
+  {
+   "year": 2024,
+   "approval_count": 549,
+   "request_count": 648,
+   "cumulative_approval_count": 1688,
+   "by_field": {
+    "ICT융합": 51,
+    "규제자유특구": 12,
+    "모빌리티": 26,
+    "산업융합": 221,
+    "순환경제": 9,
+    "스마트도시": 4,
+    "연구개발특구": 19,
+    "혁신금융": 207
+   },
+   "source_url": "https://www.sandbox.go.kr/sandbox.SandboxTaskSlPL",
+   "as_of": "2026-12-26",
+   "extracted_at": "2026-12-26T22:43:16+09:00"
+  },
+  {
+   "year": 2025,
+   "approval_count": 833,
+   "request_count": 788,
+   "cumulative_approval_count": 2521,
+   "by_field": {
+    "ICT융합": 39,
+    "규제자유특구": 7,
+    "모빌리티": 54,
+    "산업융합": 193,
+    "순환경제": 26,
+    "스마트도시": 6,
+    "연구개발특구": 10,
+    "혁신금융": 498
+   },
+   "source_url": "https://www.sandbox.go.kr/sandbox.SandboxTaskSlPL",
+   "as_of": "2026-12-26",
+   "extracted_at": "2026-12-26T22:43:16+09:00"
+  },
+  {
+   "year": 2026,
+   "approval_count": 297,
+   "request_count": 204,
+   "cumulative_approval_count": 2818,
+   "by_field": {
+    "ICT융합": 3,
+    "규제자유특구": 12,
+    "모빌리티": 16,
+    "산업융합": 49,
+    "순환경제": 32,
+    "스마트도시": 12,
+    "연구개발특구": 3,
+    "혁신금융": 170
+   },
+   "source_url": "https://www.sandbox.go.kr/sandbox.SandboxTaskSlPL",
+   "as_of": "2026-12-26",
+   "extracted_at": "2026-12-26T22:43:16+09:00"
+  }
+ ]
+}
