@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-26 15:54 KST",
-  "total_rows": 1519,
+  "generatedAt": "2026-12-26 17:54 KST",
+  "total_rows": 1538,
   "by_layer": {
-   "현직": 271,
-   "현직-실무": 1067,
+   "현직": 287,
+   "현직-실무": 1070,
    "전관": 123,
    "공석": 23,
    "공석-미확인": 3,
@@ -371,8 +371,8 @@
     "note": "김규성 원장 2026-12-02 산업통상부 무역투자실장 전보(산업부 공식 인사발령), 박종섭 표준정책국장이 원장 직무대리(본체 기수록). 원장 본직 공석 행이 본체에 없어 신설"
    }
   ],
-  "current_with_source": 1335,
-  "current_total": 1338
+  "current_with_source": 1354,
+  "current_total": 1357
  },
  "people": [
   {
@@ -18602,6 +18602,234 @@
    "contact": "",
    "note": "전재 인사 보도(에너지신문 2026-12-17; 투데이에너지 2026-12-19 동일 명단 대조, 공사 공식 원문 미확인); 2027-01-01일자 인사로 발령 효력일 2027-01-01 예정(확인일 2026-12-26)",
    "from_file": "delta-1654-swarm/rows-new.csv"
+  },
+  {
+   "name": "김복규",
+   "org": "한국산업은행",
+   "title": "전무이사",
+   "layer": "현직",
+   "issue": "업무전반·수석부행장",
+   "source_url": "https://www.kdb.co.kr/fileView?fileId=045E9ED3-428C-348F-1B44-FB4781A33C75&groupId=962F5CD1-B412-6167-152B-7ED59CD646B1",
+   "date": "2026-02-28",
+   "contact": "",
+   "note": "한국산업은행 공식 2025년도 현황 임원현황(2026-02-28 현재) 기준; 연말 정기 임원인사 전이라 이후 변동 시 델타 재순회 필요",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "김재신",
+   "org": "한국산업은행",
+   "title": "감사",
+   "layer": "현직",
+   "issue": "업무감사",
+   "source_url": "https://www.kdb.co.kr/fileView?fileId=045E9ED3-428C-348F-1B44-FB4781A33C75&groupId=962F5CD1-B412-6167-152B-7ED59CD646B1",
+   "date": "2026-02-28",
+   "contact": "",
+   "note": "한국산업은행 공식 2025년도 현황 임원현황(2026-02-28 현재) 기준; 연말 정기 임원인사 전이라 이후 변동 시 델타 재순회 필요; 전 기획재정부 관세정책관",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "김희락",
+   "org": "한국산업은행",
+   "title": "사외이사",
+   "layer": "현직",
+   "issue": "이사회 심의·의결",
+   "source_url": "https://www.kdb.co.kr/fileView?fileId=045E9ED3-428C-348F-1B44-FB4781A33C75&groupId=962F5CD1-B412-6167-152B-7ED59CD646B1",
+   "date": "2026-02-28",
+   "contact": "",
+   "note": "한국산업은행 공식 2025년도 현황 임원현황(2026-02-28 현재) 기준; 연말 정기 임원인사 전이라 이후 변동 시 델타 재순회 필요; 한국철도산업협회 상임부회장",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "유선기",
+   "org": "한국산업은행",
+   "title": "사외이사",
+   "layer": "현직",
+   "issue": "이사회 심의·의결",
+   "source_url": "https://www.kdb.co.kr/fileView?fileId=045E9ED3-428C-348F-1B44-FB4781A33C75&groupId=962F5CD1-B412-6167-152B-7ED59CD646B1",
+   "date": "2026-02-28",
+   "contact": "",
+   "note": "한국산업은행 공식 2025년도 현황 임원현황(2026-02-28 현재) 기준; 연말 정기 임원인사 전이라 이후 변동 시 델타 재순회 필요; 서강대학교 경제대학원 교수",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "전승철",
+   "org": "한국산업은행",
+   "title": "사외이사",
+   "layer": "현직",
+   "issue": "이사회 심의·의결",
+   "source_url": "https://www.kdb.co.kr/fileView?fileId=045E9ED3-428C-348F-1B44-FB4781A33C75&groupId=962F5CD1-B412-6167-152B-7ED59CD646B1",
+   "date": "2026-02-28",
+   "contact": "",
+   "note": "한국산업은행 공식 2025년도 현황 임원현황(2026-02-28 현재) 기준; 연말 정기 임원인사 전이라 이후 변동 시 델타 재순회 필요; 전 서울외국환중개 대표이사·한국은행 부총재보",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "조성훈",
+   "org": "한국산업은행",
+   "title": "사외이사",
+   "layer": "현직",
+   "issue": "이사회 심의·의결",
+   "source_url": "https://www.kdb.co.kr/fileView?fileId=045E9ED3-428C-348F-1B44-FB4781A33C75&groupId=962F5CD1-B412-6167-152B-7ED59CD646B1",
+   "date": "2026-02-28",
+   "contact": "",
+   "note": "한국산업은행 공식 2025년도 현황 임원현황(2026-02-28 현재) 기준; 연말 정기 임원인사 전이라 이후 변동 시 델타 재순회 필요; 연세대학교 경제학부 교수",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "이봉희",
+   "org": "한국산업은행",
+   "title": "집행부행장(기업금융부문장)",
+   "layer": "현직",
+   "issue": "기업금융·산업금융",
+   "source_url": "https://www.kdb.co.kr/fileView?fileId=045E9ED3-428C-348F-1B44-FB4781A33C75&groupId=962F5CD1-B412-6167-152B-7ED59CD646B1",
+   "date": "2026-02-28",
+   "contact": "",
+   "note": "한국산업은행 공식 2025년도 현황 임원현황(2026-02-28 현재) 기준; 연말 정기 임원인사 전이라 이후 변동 시 델타 재순회 필요",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "박찬호",
+   "org": "한국산업은행",
+   "title": "집행부행장(리스크관리부문장)",
+   "layer": "현직",
+   "issue": "리스크관리",
+   "source_url": "https://dealsite.co.kr/articles/174661",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "공식 원문 미확인; 딜사이트 2026-12-16 금융권 취재 보도 기준 현직, 2026년 말 임기 만료 대상(연임 여부 미정)",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "신혜숙",
+   "org": "한국산업은행",
+   "title": "집행부행장(국민성장펀드부문장)",
+   "layer": "현직",
+   "issue": "국민성장펀드·첨단전략산업기금 운용",
+   "source_url": "https://dealsite.co.kr/articles/174661",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "공식 원문 미확인; 딜사이트 보도 기준 현직(공식 임원현황 2026-02-28에는 혁신성장금융부문장, 이후 국민성장펀드부문 이동), 2026년 말 임기 만료 대상",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "안성진",
+   "org": "한국산업은행",
+   "title": "집행부행장(심사평가부문장)",
+   "layer": "현직",
+   "issue": "심사·신용평가",
+   "source_url": "https://dealsite.co.kr/articles/174661",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "공식 원문 미확인; 딜사이트 보도 기준 현직, 2026년 말 임기 만료 대상",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "백준영",
+   "org": "한국산업은행",
+   "title": "집행부행장(지역성장부문장)",
+   "layer": "현직",
+   "issue": "지역성장·지역금융",
+   "source_url": "https://dealsite.co.kr/articles/174661",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "공식 원문 미확인; 딜사이트 보도 기준 현직, 2026년 말 임기 만료 대상",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "신승우",
+   "org": "한국산업은행",
+   "title": "집행부행장(자본시장부문장)",
+   "layer": "현직",
+   "issue": "자본시장·발행시장",
+   "source_url": "https://www.kdb.co.kr/fileView?fileId=045E9ED3-428C-348F-1B44-FB4781A33C75&groupId=962F5CD1-B412-6167-152B-7ED59CD646B1",
+   "date": "2026-02-28",
+   "contact": "",
+   "note": "한국산업은행 공식 2025년도 현황 임원현황(2026-02-28 현재) 기준; 연말 정기 임원인사 전이라 이후 변동 시 델타 재순회 필요",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "고병규",
+   "org": "한국산업은행",
+   "title": "집행부행장(기획관리부문장)",
+   "layer": "현직",
+   "issue": "기획·인사·조직",
+   "source_url": "https://www.kdb.co.kr/fileView?fileId=045E9ED3-428C-348F-1B44-FB4781A33C75&groupId=962F5CD1-B412-6167-152B-7ED59CD646B1",
+   "date": "2026-02-28",
+   "contact": "",
+   "note": "한국산업은행 공식 2025년도 현황 임원현황(2026-02-28 현재) 기준; 연말 정기 임원인사 전이라 이후 변동 시 델타 재순회 필요",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "최혁수",
+   "org": "한국산업은행",
+   "title": "집행부행장(재무·지원부문장)",
+   "layer": "현직",
+   "issue": "재무·자금·지원",
+   "source_url": "https://www.kdb.co.kr/fileView?fileId=045E9ED3-428C-348F-1B44-FB4781A33C75&groupId=962F5CD1-B412-6167-152B-7ED59CD646B1",
+   "date": "2026-02-28",
+   "contact": "",
+   "note": "한국산업은행 공식 2025년도 현황 임원현황(2026-02-28 현재) 기준; 연말 정기 임원인사 전이라 이후 변동 시 델타 재순회 필요",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "오재균",
+   "org": "한국산업은행",
+   "title": "집행부행장(글로벌사업부문장)",
+   "layer": "현직",
+   "issue": "글로벌사업·해외영업",
+   "source_url": "https://www.kdb.co.kr/fileView?fileId=045E9ED3-428C-348F-1B44-FB4781A33C75&groupId=962F5CD1-B412-6167-152B-7ED59CD646B1",
+   "date": "2026-02-28",
+   "contact": "",
+   "note": "한국산업은행 공식 2025년도 현황 임원현황(2026-02-28 현재) 기준; 연말 정기 임원인사 전이라 이후 변동 시 델타 재순회 필요",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "김상견",
+   "org": "한국산업은행",
+   "title": "준법감시인",
+   "layer": "현직",
+   "issue": "내부통제 총괄",
+   "source_url": "https://www.kdb.co.kr/fileView?fileId=045E9ED3-428C-348F-1B44-FB4781A33C75&groupId=962F5CD1-B412-6167-152B-7ED59CD646B1",
+   "date": "2026-02-28",
+   "contact": "",
+   "note": "한국산업은행 공식 2025년도 현황 임원현황(2026-02-28 현재) 기준; 연말 정기 임원인사 전이라 이후 변동 시 델타 재순회 필요",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "김사남",
+   "org": "한국산업은행",
+   "title": "벤처금융본부장",
+   "layer": "현직-실무",
+   "issue": "벤처·스타트업 금융·넥스트라운드",
+   "source_url": "https://m.newspic.kr:443/view.html?nid=2026112715091624311&pn=353",
+   "date": "2026-11-27",
+   "contact": "",
+   "note": "공식 원문 미확인; 2026-11-27 코리아 핀테크 위크 행사 보도에서 벤처금융본부장으로 발언 확인",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "안욱상",
+   "org": "한국산업은행",
+   "title": "PF본부장",
+   "layer": "현직-실무",
+   "issue": "프로젝트파이낸스·인프라 금융",
+   "source_url": "https://www.newsis.com/view/NISX20261214_0003907247",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "공식 원문 미확인; 2026-12-14 전남해상풍력 금융협력 MOU 보도에서 PF본부장으로 확인",
+   "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "황의자",
+   "org": "한국산업은행",
+   "title": "정보보호최고책임자(CISO)",
+   "layer": "현직-실무",
+   "issue": "정보보호·보안 정책 총괄(본부장급)",
+   "source_url": "https://dealsite.co.kr/articles/174876",
+   "date": "2026-12-18",
+   "contact": "",
+   "note": "공식 원문 미확인; 딜사이트 2026-12-18 보도 기준 현직 CISO(2024-12-30 선임, 재임 2년 시점)",
+   "from_file": "delta-1754-swarm/rows-new.csv"
   }
  ]
 }
