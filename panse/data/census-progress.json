@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 14:54 KST",
+ "generatedAt": "2026-12-26 15:54 KST",
  "orgsTotal": 9809,
  "websiteHeld": 2112,
  "status": {
@@ -7,8 +7,8 @@
   "대기": 7791,
   "채널부분-재순회대기": 164,
   "배정": 54,
-  "심층부분-재순회대기": 75,
-  "채널조사완료-심층대기": 133,
+  "심층부분-재순회대기": 78,
+  "채널조사완료-심층대기": 130,
   "주소확보-순회대기": 1501
  },
  "addressConfirmedNew": 197,
@@ -813,6 +813,41 @@
    "배정": 54,
    "심층부분-재순회대기": 75,
    "채널조사완료-심층대기": 133,
+   "주소확보-순회대기": 1501
+  },
+  "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
+ },
+ "swarm1554": {
+  "hosts": 3,
+  "ranks": [
+   208,
+   209,
+   211
+  ],
+  "edge_candidate_rows": 79,
+  "live_edges_delta": 0,
+  "social_posts": 2376,
+  "social_delta": 88,
+  "social_edges": 1766,
+  "govkol_rows": 1499,
+  "govkol_delta": 18,
+  "current_total": 1318,
+  "vacancy_fills_confirmed": 0,
+  "approval_pending": 0,
+  "registry_total": 18504,
+  "queue_total": 18413,
+  "note": "rank208 koreamaeul(행안부 컨퍼런스·게시판 분모 메인노출분만)·209 orangeplanet(패밀리 규모 충돌·JS 분모 미확정)·211 childhoodcancer(중앙+7지회·게시판 일부확인) 전부 부분확인. 간선후보 79행 후보층 합산 금지. 여섯 쌍 본간선 Δ 전부 0. 승인 카드 대기 0건. 정부KOL 한국전력공사 18행(공식 임원 6행+전재 인사 12행), 공석 23곳 충원 0곳."
+ },
+ "swarm1554sync": {
+  "queue_status_synced": 3,
+  "unmatched_orgs": 0,
+  "ledger_status": {
+   "완료": 91,
+   "대기": 7791,
+   "채널부분-재순회대기": 164,
+   "배정": 54,
+   "심층부분-재순회대기": 78,
+   "채널조사완료-심층대기": 130,
    "주소확보-순회대기": 1501
   },
   "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
