@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 19:54 KST",
+ "generatedAt": "2026-12-26 20:54 KST",
  "orgsTotal": 9809,
  "websiteHeld": 2112,
  "status": {
@@ -7,8 +7,8 @@
   "대기": 7791,
   "채널부분-재순회대기": 164,
   "배정": 54,
-  "심층부분-재순회대기": 90,
-  "채널조사완료-심층대기": 118,
+  "심층부분-재순회대기": 93,
+  "채널조사완료-심층대기": 115,
   "주소확보-순회대기": 1501
  },
  "addressConfirmedNew": 197,
@@ -988,6 +988,41 @@
    "배정": 54,
    "심층부분-재순회대기": 90,
    "채널조사완료-심층대기": 118,
+   "주소확보-순회대기": 1501
+  },
+  "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
+ },
+ "swarm2054": {
+  "hosts": 3,
+  "ranks": [
+   238,
+   239,
+   240
+  ],
+  "edge_candidate_rows": 57,
+  "live_edges_delta": 0,
+  "social_posts": 2816,
+  "social_delta": 88,
+  "social_edges": 2206,
+  "govkol_rows": 1589,
+  "govkol_delta": 27,
+  "current_total": 1406,
+  "vacancy_fills_confirmed": 0,
+  "approval_pending": 1,
+  "registry_total": 18504,
+  "queue_total": 18413,
+  "note": "rank238 dreamyouth(32, 최근소식 1p 분모미표시)·239 kocac(6, 공식홈 접속실패·업무종료 행정예고)·240 sva(19, 속페이지 미추출) 전부 부분확인. 간선후보 57행 후보층 합산 금지. 여섯 쌍 본간선 Δ 전부 0. 승인 카드 대기 1건(fss.or.kr, 다른 작업). 정부KOL 한국산업안전보건공단 27행(현직12·실무14·교육홍보이사 공석1 신규 식별, 공석 24→25), 기존 공석 4곳 체크 충원 0. 소셜 88건 social.search 인스타 55·페북 23·스레드 10."
+ },
+ "swarm2054sync": {
+  "queue_status_synced": 3,
+  "unmatched_orgs": 0,
+  "ledger_status": {
+   "완료": 91,
+   "대기": 7791,
+   "채널부분-재순회대기": 164,
+   "배정": 54,
+   "심층부분-재순회대기": 93,
+   "채널조사완료-심층대기": 115,
    "주소확보-순회대기": 1501
   },
   "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
