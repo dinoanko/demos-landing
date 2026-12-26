@@ -1,0 +1,67 @@
+{
+ "rows": [
+  {
+   "source": "social_channels",
+   "status": "blocked",
+   "count": 8,
+   "denominator": 12,
+   "note": "수집 4/12, 막힘 8. 0건은 반응 없음 아님",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/social.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "source": "jams_robots",
+   "status": "blocked",
+   "count": 1329,
+   "denominator": 18504,
+   "note": "ROBOTS차단-공식API대기 registry 상태값",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/census-progress.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "source": "org_boards_js_403_login",
+   "status": "partial",
+   "count": 93,
+   "denominator": 9809,
+   "note": "심층부분-재순회대기 93곳, 게시판 분모 미표시·JS·403 누적",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/census-progress.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "source": "gov_axis_branch",
+   "status": "missing",
+   "count": 0,
+   "denominator": 1,
+   "note": "anmyu/gov-axis-full-20261226 브랜치 GitHub API 404 실측(21:2x), 정부축 작업 미납품",
+   "source_url": "https://github.com/dinoanko/demos-landing/branches",
+   "as_of": "2026-12-26"
+  },
+  {
+   "source": "dart_api_call",
+   "status": "timeout_reported",
+   "count": 0,
+   "denominator": 1,
+   "note": "메인 채팅 21:09 실호출 타임아웃 기록, 독립이사 브랜치는 존재(파일 7013B)",
+   "source_url": "https://github.com/dinoanko/demos-landing/tree/anmyu/independent-directors-20261226/panse/data-incoming/independent-directors-20261226",
+   "as_of": "2026-12-26"
+  },
+  {
+   "source": "telegram_bot_vault",
+   "status": "http_404",
+   "count": 0,
+   "denominator": 1,
+   "note": "getMe/getUpdates 404, 그룹 chat_id 미확보. 판세 보고 텔레 전환 막힘",
+   "source_url": "https://api.telegram.org",
+   "as_of": "2026-12-26"
+  },
+  {
+   "source": "narajangteo_moleg_keys",
+   "status": "pending",
+   "count": 0,
+   "denominator": 2,
+   "note": "나라장터·법령정보 키 입력 대기 병목 반복 기록",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/quad.json",
+   "as_of": "2026-12-26"
+  }
+ ]
+}
