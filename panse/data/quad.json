@@ -194,16 +194,35 @@
   ]
  },
  "hostCensus1654": {
-  "note": "호스트 3곳(www.phaidd.or.kr·kjccej.or.kr·www.gjmunin.or.kr) 순회, 전수 미완. 간선 후보 10건은 후보층이며 기존 간선 수와 합산 금지.",
-  "hosts": 3,
-  "edge_candidates": 10,
-  "by_pair": {
-   "기업-단체": 1,
-   "단체-의회": 1,
-   "단체-정부": 4,
-   "단체-단체": 4
-  },
-  "source": "org-census-2026-12-25/host-1654/summary.json"
+  "note": "2026-12-26 16:54 호스트 3곳(rank212 한국사회적기업학회·217 한국무역전문위원협회·218 한국석유화학협회, 신규 호스트 상한 3 준수, 승인 카드 대기 0건). 간선 후보 84행은 후보층, 본간선 합산 금지. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": [
+   {
+    "rank": 212,
+    "org": "한국사회적기업학회",
+    "host": "sea.re.kr",
+    "verdict": "부분확인",
+    "edge_candidate_rows": 15,
+    "note": "공홈 페치 실패로 KCI·색인 우회. 이준우 회장(2024-03~2026-03, 대표자 임기 표기 충돌 병기)·부회장 3·고문 2·통합학술대회 공동주최 2단체. 게시판 분모 전체 미확인/확인 0, 회원명단·정관·재정 빈칸."
+   },
+   {
+    "rank": 217,
+    "org": "사단법인 한국무역전문위원협회",
+    "host": "ktcaglobal.net",
+    "verdict": "부분확인",
+    "edge_candidate_rows": 30,
+    "note": "robots Allow:/. 임원단 전수(이수상 회장 등 14명)·국내 협력기관 10/10 전수·MOU 5건(한국환경기술사회 2026-12-21 등). 공지 게시판 메인 3건만 확인, 전체 미확인."
+   },
+   {
+    "rank": 218,
+    "org": "한국석유화학협회",
+    "host": "kpia.or.kr",
+    "verdict": "부분확인",
+    "edge_candidate_rows": 39,
+    "note": "실체 충돌: kpia.or.kr 현재 실체는 한국대중음악산업협회(데이터 제외). 석유화학협회는 2024년 한국화학산업협회(KCIA) 사명 변경, 김원기 차기 회장 수락 2026-12-18·엄찬왕 직무대행·회원사 33곳(28곳 비공식 명단, 공식 대조 필요). ledger 이름/URL 갱신 필요 병기."
+   }
+  ],
+  "edge_candidate_rows_total": 84,
+  "live_edges_delta": 0
  },
  "hostCensus1754": {
   "note": "호스트 3곳(kofeed·kavia·kwaste) 순회, 전수 미완(kwaste 정책 차단, 나머지 게시판 링크 미추출). 간선 후보 77건(kofeed 61·kavia 16)은 후보층이며 본간선과 합산 금지.",
