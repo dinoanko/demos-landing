@@ -1,0 +1,67 @@
+{
+ "rows": [
+  {
+   "date": "2026-12-25",
+   "metric": "github_panse_commits",
+   "value": 99,
+   "delta": null,
+   "note": "00:05~23:16 KST 공개 API 전수, 다음 페이지 0건",
+   "source_url": "https://github.com/dinoanko/demos-landing/commits/master/panse",
+   "as_of": "2026-12-25"
+  },
+  {
+   "date": "2026-12-25",
+   "metric": "orgs_merged_live",
+   "value": 9809,
+   "delta": null,
+   "note": "단체 DB 1370→9809 병합(일별 아카이브)",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/",
+   "as_of": "2026-12-25"
+  },
+  {
+   "date": "2026-12-25",
+   "metric": "social_posts_eod",
+   "value": 748,
+   "delta": null,
+   "note": "시간별 델타 누적, 막힘 8채널",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/social.json",
+   "as_of": "2026-12-25"
+  },
+  {
+   "date": "2026-12-26",
+   "metric": "social_posts",
+   "value": 2816,
+   "delta": 2068,
+   "note": "748(12-25 말)→2816(12-26 20:54), 언급간선 2206, 막힘 8채널 유지",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/social.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "date": "2026-12-26",
+   "metric": "gov_kol_rows",
+   "value": 1589,
+   "delta": 238,
+   "note": "1351(07:54)→1589(20:54), 현직 1406, 공석 25",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/gov-kol.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "date": "2026-12-26",
+   "metric": "census_orgs_completed",
+   "value": 91,
+   "delta": 0,
+   "note": "완료 91/9809 유지, 심층대기 115, 심층부분 93(20:54)",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/census-progress.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "date": "2026-12-26",
+   "metric": "six_pair_main_edges_delta",
+   "value": 0,
+   "delta": 0,
+   "note": "7292/236/0/0/19/356 전부 Δ0, 후보층 합산 금지",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/quad.json",
+   "as_of": "2026-12-26"
+  }
+ ]
+}
