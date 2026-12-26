@@ -1,0 +1,190 @@
+{
+ "meta": {
+  "as_of": "2026-12-26",
+  "topic": "independent-directors",
+  "slice": "golden-only-partial",
+  "counts": {
+   "rows": 4
+  },
+  "denominator": {
+   "listed_companies_2026_12_24": 2709,
+   "markets": {
+    "KOSPI": 830,
+    "KOSDAQ": 1772,
+    "KONEX": 107
+   },
+   "report_slots_2016_2026": 59598,
+   "report_slots_2025_2026": 10836,
+   "note": "상장사 수는 2026-12-24 DART 법인등록부 기준 로컬 조사값. 연도별 상장/폐지 변동 미반영 분모."
+  },
+  "completed_report_slots": 1,
+  "blocked": "OpenDART API 키 미연결(로그인 자격증명만 확인). corpCode/list/exctvSttus 실호출 불가.",
+  "golden_verification": "NAVER 반기보고서 2026-08-14, 독립이사 4명 VIII 등기임원 표와 VI 이사회 표 대조. 전문은 동일 접수번호 공개 미러로 읽음, DART 원문 구두점 대조는 키 연결 후 필요."
+ },
+ "rows": [
+  {
+   "director_id": "dir_762478d3a6b085a4",
+   "corp_code": "",
+   "company_name": "네이버 주식회사",
+   "market": "KOSPI",
+   "report_year": 2026,
+   "report_type": "11012",
+   "rcp_no": "20260814002266",
+   "name": "김이배",
+   "role_raw": "독립이사",
+   "is_independent": true,
+   "tenure_start": "2025-03",
+   "tenure_end": "2029-03-22",
+   "main_career_raw": "서울대학교 경영대학 경영학과 경영학사 · 서울대학교 대학원 경영학과 경영학 석사 · 숭실대학교 대학원 회계학과 경영학 박사 · 금융위원회 회계제도심의위원회 위원 · 금융위원회 금융발전심의회 위원, 자본시장분과위원장 · 한국정부회계학회 회장 · 한국회계정책학회 회장 · (現) 덕성여자대학교 회계학전공 교수 · (現) 국민연금 ESG 경영위원회 위원 · (現) 한국지속가능성기준위원회 비상임위원 · 겸직현황: NH투자증권 독립이사",
+   "mapped_orgs": [
+    {
+     "org_raw": "금융위원회 회계제도심의위원회 위원",
+     "category": "금융당국"
+    },
+    {
+     "org_raw": "금융위원회 금융발전심의회 위원, 자본시장분과위원장",
+     "category": "금융당국"
+    },
+    {
+     "org_raw": "한국정부회계학회 회장",
+     "category": "협회"
+    },
+    {
+     "org_raw": "한국회계정책학회 회장",
+     "category": "협회"
+    },
+    {
+     "org_raw": "(現) 덕성여자대학교 회계학전공 교수",
+     "category": "대학"
+    },
+    {
+     "org_raw": "(現) 국민연금 ESG 경영위원회 위원",
+     "category": "정부부처"
+    },
+    {
+     "org_raw": "(現) 한국지속가능성기준위원회 비상임위원",
+     "category": "협회"
+    },
+    {
+     "org_raw": "겸직현황: NH투자증권 독립이사",
+     "category": "기업"
+    }
+   ],
+   "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002266",
+   "as_of": "2026-12-26",
+   "blank_reason": "corp_code: OpenDART 키 미연결로 corpCode.xml 대조 전 빈칸"
+  },
+  {
+   "director_id": "dir_3036ecbc41cfdfef",
+   "corp_code": "",
+   "company_name": "네이버 주식회사",
+   "market": "KOSPI",
+   "report_year": 2026,
+   "report_type": "11012",
+   "rcp_no": "20260814002266",
+   "name": "노혁준",
+   "role_raw": "독립이사",
+   "is_independent": true,
+   "tenure_start": "2022-03",
+   "tenure_end": "2028-03-25",
+   "main_career_raw": "서울대학교 대학원 법학과 법학박사 · Northwestern LL.M. · 서울지방법원 남부지방법원 판사 · 단국대학교 법과대학 조교수 · (現) 서울대학교 법학전문대학원 교수 · (現) 서울대학교 법학전문대학원 원장",
+   "mapped_orgs": [
+    {
+     "org_raw": "서울지방법원 남부지방법원 판사",
+     "category": "법원/검찰"
+    },
+    {
+     "org_raw": "단국대학교 법과대학 조교수",
+     "category": "대학"
+    },
+    {
+     "org_raw": "(現) 서울대학교 법학전문대학원 교수",
+     "category": "대학"
+    },
+    {
+     "org_raw": "(現) 서울대학교 법학전문대학원 원장",
+     "category": "대학"
+    }
+   ],
+   "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002266",
+   "as_of": "2026-12-26",
+   "blank_reason": "corp_code: OpenDART 키 미연결로 corpCode.xml 대조 전 빈칸"
+  },
+  {
+   "director_id": "dir_ceaebafd8f80082c",
+   "corp_code": "",
+   "company_name": "네이버 주식회사",
+   "market": "KOSPI",
+   "report_year": 2026,
+   "report_type": "11012",
+   "rcp_no": "20260814002266",
+   "name": "변재상",
+   "role_raw": "독립이사",
+   "is_independent": true,
+   "tenure_start": "2024-03",
+   "tenure_end": "2027-03-25",
+   "main_career_raw": "서울대학교 법과대학 공법학과 학사 · 미래에셋증권 대표이사 전무 · 미래에셋증권 대표이사 사장 · 미래에셋생명 사장 · 미래에셋대우 사장 · 미래에셋생명 대표이사 사장 · 미래에셋생명 고문",
+   "mapped_orgs": [
+    {
+     "org_raw": "미래에셋증권 대표이사 전무",
+     "category": "기업"
+    },
+    {
+     "org_raw": "미래에셋증권 대표이사 사장",
+     "category": "기업"
+    },
+    {
+     "org_raw": "미래에셋생명 사장",
+     "category": "기업"
+    },
+    {
+     "org_raw": "미래에셋대우 사장",
+     "category": "기업"
+    },
+    {
+     "org_raw": "미래에셋생명 대표이사 사장",
+     "category": "기업"
+    },
+    {
+     "org_raw": "미래에셋생명 고문",
+     "category": "기업"
+    }
+   ],
+   "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002266",
+   "as_of": "2026-12-26",
+   "blank_reason": "corp_code: OpenDART 키 미연결로 corpCode.xml 대조 전 빈칸"
+  },
+  {
+   "director_id": "dir_2786fc9a4a7015ac",
+   "corp_code": "",
+   "company_name": "네이버 주식회사",
+   "market": "KOSPI",
+   "report_year": 2026,
+   "report_type": "11012",
+   "rcp_no": "20260814002266",
+   "name": "이사무엘",
+   "role_raw": "독립이사",
+   "is_independent": true,
+   "tenure_start": "2024-03",
+   "tenure_end": "2027-03-25",
+   "main_career_raw": "Royal Holloway, University of London · Stanford Graduate School of Business & NUS Business School · Morgan Stanley Investment Management Co. Managing Director & Asia CIO · Morgan Stanley Investment Management Co. CEO & Chairman of the Board · Far East Orchard Ltd, Independent Director, Nominating Committee Chair, Remuneration Committee · (現) Endowus Co Founder, Chairman",
+   "mapped_orgs": [
+    {
+     "org_raw": "Morgan Stanley Investment Management Co. Managing Director & Asia CIO",
+     "category": "기업"
+    },
+    {
+     "org_raw": "Morgan Stanley Investment Management Co. CEO & Chairman of the Board",
+     "category": "기업"
+    },
+    {
+     "org_raw": "(現) Endowus Co Founder, Chairman",
+     "category": "기업"
+    }
+   ],
+   "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002266",
+   "as_of": "2026-12-26",
+   "blank_reason": "corp_code: OpenDART 키 미연결로 corpCode.xml 대조 전 빈칸"
+  }
+ ]
+}
