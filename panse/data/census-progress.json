@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 13:54 KST",
+ "generatedAt": "2026-12-26 12:54 KST",
  "orgsTotal": 9809,
  "websiteHeld": 2112,
  "status": {
@@ -7,8 +7,8 @@
   "대기": 7791,
   "채널부분-재순회대기": 164,
   "배정": 54,
-  "심층부분-재순회대기": 69,
-  "채널조사완료-심층대기": 139,
+  "심층부분-재순회대기": 72,
+  "채널조사완료-심층대기": 136,
   "주소확보-순회대기": 1501
  },
  "addressConfirmedNew": 197,
@@ -729,6 +729,41 @@
    "배정": 54,
    "심층부분-재순회대기": 69,
    "채널조사완료-심층대기": 139,
+   "주소확보-순회대기": 1501
+  },
+  "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
+ },
+ "swarm1354": {
+  "hosts": 3,
+  "ranks": [
+   190,
+   192,
+   193
+  ],
+  "edge_candidate_rows": 99,
+  "live_edges_delta": 0,
+  "social_posts": 2200,
+  "social_delta": 88,
+  "social_edges": 1590,
+  "govkol_rows": 1465,
+  "govkol_delta": 23,
+  "current_total": 1284,
+  "vacancy_fills_confirmed": 0,
+  "approval_pending": 0,
+  "registry_total": 18504,
+  "queue_total": 18413,
+  "note": "rank190 ikosta·192 kpha(공홈 페치실패)·193 kffa(공홈 페치실패·도메인 재검증) 전부 부분확인. 간선후보 99행 후보층 합산 금지. 여섯 쌍 본간선 Δ 전부 0. 승인 카드 대기 0건. 정부KOL 한국수력원자력 실무층 23행(연합뉴스 2026-12-22 인사 보도 단일 출처, 공식 원문 대조 필요), 공석 23곳 충원 0곳."
+ },
+ "sync": {
+  "queue_status_synced": 3,
+  "unmatched_orgs": 0,
+  "ledger_status": {
+   "완료": 91,
+   "대기": 7791,
+   "채널부분-재순회대기": 164,
+   "배정": 54,
+   "심층부분-재순회대기": 72,
+   "채널조사완료-심층대기": 136,
    "주소확보-순회대기": 1501
   },
   "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
