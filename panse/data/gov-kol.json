@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-26 17:54 KST",
-  "total_rows": 1538,
+  "generatedAt": "2026-12-26 18:54 KST",
+  "total_rows": 1549,
   "by_layer": {
-   "현직": 287,
-   "현직-실무": 1070,
+   "현직": 288,
+   "현직-실무": 1080,
    "전관": 123,
    "공석": 23,
    "공석-미확인": 3,
@@ -226,6 +226,10 @@
     10
    ],
    [
+    "한국수자원공사",
+    10
+   ],
+   [
     "방송미디어통신위원회",
     8
    ],
@@ -248,10 +252,6 @@
    [
     "인사혁신처",
     7
-   ],
-   [
-    "경찰청",
-    6
    ]
   ],
   "vacancies": [
@@ -371,8 +371,8 @@
     "note": "김규성 원장 2026-12-02 산업통상부 무역투자실장 전보(산업부 공식 인사발령), 박종섭 표준정책국장이 원장 직무대리(본체 기수록). 원장 본직 공석 행이 본체에 없어 신설"
    }
   ],
-  "current_with_source": 1354,
-  "current_total": 1357
+  "current_with_source": 1365,
+  "current_total": 1368
  },
  "people": [
   {
@@ -18830,6 +18830,138 @@
    "contact": "",
    "note": "공식 원문 미확인; 딜사이트 2026-12-18 보도 기준 현직 CISO(2024-12-30 선임, 재임 2년 시점)",
    "from_file": "delta-1754-swarm/rows-new.csv"
+  },
+  {
+   "name": "홍정민",
+   "org": "한국수자원공사",
+   "title": "상임감사위원",
+   "layer": "현직",
+   "issue": "감사·내부통제 총괄",
+   "source_url": "https://www.news1.kr/local/daejeon-chungnam/6388809",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "공식 조직도 담당자명 비공개로 공사 제공 보도 전재 기준; 2026-12-16 내부통제 공동선언식에서 상임감사위원으로 참석 확인",
+   "from_file": "delta-1854-swarm/rows-new.csv"
+  },
+  {
+   "name": "고영공",
+   "org": "한국수자원공사",
+   "title": "기획부문장 직무대행",
+   "layer": "현직-실무",
+   "issue": "기획조정·경영전략",
+   "source_url": "https://www.ionestop.kr/bbs/board.php?bo_table=B05&wr_id=1040",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "공식 조직도 담당자명 비공개; 환경경영신문 인사 보도 전재 기준, 상임이사 직무대행 체제 부문장 인사, 전 인재개발원장",
+   "from_file": "delta-1854-swarm/rows-new.csv"
+  },
+  {
+   "name": "이병근",
+   "org": "한국수자원공사",
+   "title": "경영부문장 직무대행",
+   "layer": "현직-실무",
+   "issue": "인재경영·인사·조직",
+   "source_url": "https://www.ionestop.kr/bbs/board.php?bo_table=B05&wr_id=1040",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "공식 조직도 담당자명 비공개; 환경경영신문 인사 보도 전재 기준, 상임이사 직무대행 체제 부문장 인사, 전 천안권지사",
+   "from_file": "delta-1854-swarm/rows-new.csv"
+  },
+  {
+   "name": "배영대",
+   "org": "한국수자원공사",
+   "title": "수자원환경부문장 직무대행",
+   "layer": "현직-실무",
+   "issue": "수자원·물환경 정책",
+   "source_url": "https://www.ionestop.kr/bbs/board.php?bo_table=B05&wr_id=1040",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "공식 조직도 담당자명 비공개; 환경경영신문 인사 보도 전재 기준, 상임이사 직무대행 체제 부문장 인사",
+   "from_file": "delta-1854-swarm/rows-new.csv"
+  },
+  {
+   "name": "김성한",
+   "org": "한국수자원공사",
+   "title": "수도부문장 직무대행",
+   "layer": "현직-실무",
+   "issue": "수도·광역상수도 공급",
+   "source_url": "https://www.ionestop.kr/bbs/board.php?bo_table=B05&wr_id=1040",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "공식 조직도 담당자명 비공개; 환경경영신문 인사 보도 전재 기준, 상임이사 직무대행 체제 부문장 인사, 전 안전본부장",
+   "from_file": "delta-1854-swarm/rows-new.csv"
+  },
+  {
+   "name": "박갑순",
+   "org": "한국수자원공사",
+   "title": "그린인프라부문장 직무대행",
+   "layer": "현직-실무",
+   "issue": "수변·그린인프라 개발",
+   "source_url": "https://www.ionestop.kr/bbs/board.php?bo_table=B05&wr_id=1040",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "공식 조직도 담당자명 비공개; 환경경영신문 인사 보도 전재 기준, 상임이사 직무대행 체제 부문장 인사, 전 금산권지사장",
+   "from_file": "delta-1854-swarm/rows-new.csv"
+  },
+  {
+   "name": "전형기",
+   "org": "한국수자원공사",
+   "title": "한강유역본부장",
+   "layer": "현직-실무",
+   "issue": "한강유역 물관리·수도권 용수",
+   "source_url": "https://m.kyeonggi.com/article/20261221580337",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "공식 조직도 담당자명 비공개; 공사 제공 보도 전재 기준 2026-12-21 한강유역본부장으로 확인. 2026-12-01~02 이선익 한강유역본부장 표기와 충돌해 최신 표기 채택·양쪽 병기",
+   "from_file": "delta-1854-swarm/rows-new.csv"
+  },
+  {
+   "name": "박석범",
+   "org": "한국수자원공사",
+   "title": "금강유역본부장",
+   "layer": "현직-실무",
+   "issue": "금강유역 물관리·건설안전",
+   "source_url": "http://www.domin.co.kr/news/articleView.html?idxno=1578168",
+   "date": "2026-12-07",
+   "contact": "",
+   "note": "공식 조직도 담당자명 비공개; 공사 제공 보도 전재 기준 금강유역본부장으로 확인",
+   "from_file": "delta-1854-swarm/rows-new.csv"
+  },
+  {
+   "name": "조영식",
+   "org": "한국수자원공사",
+   "title": "낙동강유역본부장",
+   "layer": "현직-실무",
+   "issue": "낙동강유역 물관리",
+   "source_url": "https://m.imaeil.com/page/view/2026120215503504208",
+   "date": "2026-12-02",
+   "contact": "",
+   "note": "공식 조직도 담당자명 비공개; 공사 제공 보도 전재 기준 낙동강유역본부장으로 확인",
+   "from_file": "delta-1854-swarm/rows-new.csv"
+  },
+  {
+   "name": "김선호",
+   "org": "한국수자원공사",
+   "title": "영·섬유역본부장",
+   "layer": "현직-실무",
+   "issue": "영산강·섬진강유역 물관리·염해 대책",
+   "source_url": "https://www.asiae.co.kr/article/2026121015335280906",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "공식 조직도 담당자명 비공개; 토론회 보도 전재 기준 영·섬유역본부장으로 확인, 광주광역시 공식 보도자료에서도 같은 직위 표기",
+   "from_file": "delta-1854-swarm/rows-new.csv"
+  },
+  {
+   "name": "김병기",
+   "org": "한국수자원공사",
+   "title": "K-water연구원장",
+   "layer": "현직-실무",
+   "issue": "물정책·물기술 연구 총괄",
+   "source_url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205711",
+   "date": "2026-12-01",
+   "contact": "",
+   "note": "공식 조직도 담당자명 비공개; 공사 제공 보도 전재 기준 2026-12-01 열린 통합포럼 개회사에서 연구원장으로 확인",
+   "from_file": "delta-1854-swarm/rows-new.csv"
   }
  ]
 }
