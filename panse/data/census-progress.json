@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 18:54 KST",
+ "generatedAt": "2026-12-26 19:54 KST",
  "orgsTotal": 9809,
  "websiteHeld": 2112,
  "status": {
@@ -7,8 +7,8 @@
   "대기": 7791,
   "채널부분-재순회대기": 164,
   "배정": 54,
-  "심층부분-재순회대기": 87,
-  "채널조사완료-심층대기": 121,
+  "심층부분-재순회대기": 90,
+  "채널조사완료-심층대기": 118,
   "주소확보-순회대기": 1501
  },
  "addressConfirmedNew": 197,
@@ -953,6 +953,41 @@
    "배정": 54,
    "심층부분-재순회대기": 87,
    "채널조사완료-심층대기": 121,
+   "주소확보-순회대기": 1501
+  },
+  "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
+ },
+ "swarm1954": {
+  "hosts": 3,
+  "ranks": [
+   234,
+   235,
+   236
+  ],
+  "edge_candidate_rows": 49,
+  "live_edges_delta": 0,
+  "social_posts": 2728,
+  "social_delta": 88,
+  "social_edges": 2118,
+  "govkol_rows": 1562,
+  "govkol_delta": 13,
+  "current_total": 1380,
+  "vacancy_fills_confirmed": 0,
+  "approval_pending": 0,
+  "registry_total": 18504,
+  "queue_total": 18413,
+  "note": "rank234 mediareform(37, 게시판 1253건/140p 중 1p)·235 action(8, 명단 이미지·분모 미노출)·236 jnsc(4, 공식홈 접속실패 2차출처) 전부 부분확인. 간선후보 49행 후보층 합산 금지. 여섯 쌍 본간선 Δ 전부 0. 승인 카드 대기 0건. 정부KOL 한국토지주택공사 13행(현직7·실무5·부사장 공석1, 공식 영업보고서·정책브리핑·전재 보도), 공석 충원 0곳. 소셜 88건 social.search 인스타 74·페북 11·스레드 3."
+ },
+ "swarm1954sync": {
+  "queue_status_synced": 3,
+  "unmatched_orgs": 0,
+  "ledger_status": {
+   "완료": 91,
+   "대기": 7791,
+   "채널부분-재순회대기": 164,
+   "배정": 54,
+   "심층부분-재순회대기": 90,
+   "채널조사완료-심층대기": 118,
    "주소확보-순회대기": 1501
   },
   "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
