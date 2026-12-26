@@ -9,7 +9,7 @@
 | `detc` 헌법재판소 결정례 | **38,795** | **전수 38,795** (날짜 확보 37,097 + 종국일자 '0' 1,698 별도) | `moleg_detc_all.json/.csv` (+ `moleg_detc_missing_date.jsonl`) |
 | `decc` 행정심판례 | **35,449** | **전수 35,449** (의결일자 확보 34,969 + 공란 480 별도) | `moleg_decc_all.json/.csv` (+ `moleg_decc_missing_date.jsonl`) |
 | `expc` 법령해석례 | **9,009** | **전수 9,009** (안뮤 2,100 잔여 포함 전량) | `moleg_expc_all.json/.csv` |
-| 합 | **259,840** | 100,988행 | |
+| 합 | **259,840** | 날짜 확보 99,989행 (+ 날짜 미상 2,178행 jsonl = 102,167) | |
 
 - ※ 안뮤 보고서의 `decc 628,549`는 이 API 실측값(`totalCnt=35,449`)과 다릅니다. `query=*`·`search=2`·`display=100` 등 조합 모두 35,449로 동일 — `decc`는 35,449가 맞습니다(628,549는 다른 출처/집계로 보입니다).
 - MOLEG 목록 API는 기간 필터가 없어 `query`(기본 제목검색)로만 수집.
@@ -33,4 +33,4 @@
 - PII 0 · 빈칸 0(검증기 대상 파일) · 모든 행 `source_url` http(s) · `as_of` YYYY-MM-DD
 
 ## 검증
-`python3 panse/data-incoming/validate_incoming.py panse/data-incoming/moleg-court-rulings-20261226` → **PASS** (4 JSON + 4 CSV, 100,988행)
+`python3 panse/data-incoming/validate_incoming.py panse/data-incoming/moleg-court-rulings-20261226` → **PASS** (4 JSON + 4 CSV, 99,989행)
