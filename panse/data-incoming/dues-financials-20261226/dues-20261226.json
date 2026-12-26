@@ -1,0 +1,1635 @@
+{
+ "meta": {
+  "topic": "dues-financials",
+  "as_of": "2026-12-26",
+  "roster_basis": "판세 상위100 검증 정정본(2026-12-23) rank 1-50",
+  "counts": {
+   "dues": 50,
+   "financials": 50
+  }
+ },
+ "rows": [
+  {
+   "rank": 1,
+   "org_id": "11",
+   "org_name": "한국인터넷기업협회",
+   "cluster": "플랫폼·AI·소프트웨어",
+   "member_count_est": 64,
+   "dues_status": "partial",
+   "annual_dues_text": "일반사 연 100만원, 이사사 연 2,000만원, 부회장사 연 7,000만원, 회장사·수석부회장사는 별도로 정함(제3자 정리 기준; 2018년 기사에서는 회장사 7,000만원·부회장사 2,000만원·일반사 100만원으로 등급 명칭이 달랐음)",
+   "joining_fee_text": "전 등급 100만원",
+   "dues_basis": "등급별",
+   "tiers": [
+    {
+     "tier": "일반사",
+     "annual_dues_krw": 1000000,
+     "joining_fee_krw": 1000000,
+     "condition": ""
+    },
+    {
+     "tier": "이사사",
+     "annual_dues_krw": 20000000,
+     "joining_fee_krw": 1000000,
+     "condition": ""
+    },
+    {
+     "tier": "부회장사",
+     "annual_dues_krw": 70000000,
+     "joining_fee_krw": 1000000,
+     "condition": ""
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": 64000000,
+   "is_estimate": true,
+   "estimate_formula": "최저 연회비(일반사 100만원)×회원수 64곳=6,400만원 (하한 추정)",
+   "source_url": "https://info.mindpang.com/?p=9570",
+   "as_of": "2026-12-26",
+   "missing_reason": "공식 홈페이지에서 금액을 직접 확인하지 못하고 제3자 정리와 과거 기사로만 확인됨"
+  },
+  {
+   "rank": 2,
+   "org_id": "49",
+   "org_name": "한국철강협회",
+   "cluster": "제조·반도체·자동차·조선",
+   "member_count_est": 47,
+   "dues_status": "partial",
+   "annual_dues_text": "금액표 미공개. 회비는 매출에 단순 비례하지 않고 업종별 부가가치 창출률(일관제철소 10%, 전기로 6%→7%, 기타 3.5%, 2014년 보도)을 적용해 산정. 정보자료 구독회원 연간회비(일반 100만원·프리미엄 200만원)는 회원사 회비가 아닌 구독료라 제외",
+   "joining_fee_text": "",
+   "dues_basis": "매출액",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.mt.co.kr/industry/2014/02/10/20140215",
+   "as_of": "2026-12-26",
+   "missing_reason": "현행 금액표·가입비·등급 분포가 공개 자료에서 확인되지 않음"
+  },
+  {
+   "rank": 3,
+   "org_id": "24",
+   "org_name": "한국금융투자협회",
+   "cluster": "금융·핀테크·디지털자산",
+   "member_count_est": 595,
+   "dues_status": "partial",
+   "annual_dues_text": "회비는 회원 종류·영업실적·회원 규모에 비례해 납부하고 기준·방법은 이사회가 정함(공식 협회개황). 2009년 개편 당시 산정기준은 거래규모 70%·영업실적 22.5%·회사규모 7.5%, 예산 범위 내 부담능력 분담 방식",
+   "joining_fee_text": "정회원 가입비 인가업종(투자매매·투자중개·집합투자·신탁) 단위별 1,000만원, 업종 수에 따라 1,000만~4,000만원(2009년 개편 기준)",
+   "dues_basis": "기타",
+   "tiers": [
+    {
+     "tier": "정회원",
+     "annual_dues_krw": null,
+     "joining_fee_krw": 10000000,
+     "condition": "인가업종 1개당 가입비, 최대 4,000만원"
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.kofia.or.kr/wpge/m_39/sub010401.do",
+   "as_of": "2026-12-26",
+   "missing_reason": "연회비 금액표와 회원별 분담액이 공개되지 않아 총액 추정 불가"
+  },
+  {
+   "rank": 4,
+   "org_id": "3",
+   "org_name": "한국경영자총협회",
+   "cluster": "노동",
+   "member_count_est": 5045,
+   "dues_status": "partial",
+   "annual_dues_text": "금액표 미공개. 최초 가입 시 유사업종 회원 회비를 기준으로 기업규모·매출액·근로자수·노사관계 등을 종합 고려해 회원심사위원회가 결정, 익년부터 정기총회 의결 사업계획·예산에 따라 조정(공식 안내). 2019년 보도 기준 회원사별 수백만원~수억원 규모",
+   "joining_fee_text": "",
+   "dues_basis": "기타",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.kefplaza.com/web/site/search.do?category=gc30448m&kwd=경총",
+   "as_of": "2026-12-26",
+   "missing_reason": "회원사별 금액과 등급 분포가 공개되지 않아 총액 추정 불가"
+  },
+  {
+   "rank": 5,
+   "org_id": "68",
+   "org_name": "한국제약바이오협회",
+   "cluster": "바이오·헬스·의료",
+   "member_count_est": 307,
+   "dues_status": "found",
+   "annual_dues_text": "월회비를 전전년도 의료제품 매출액 기준으로 책정(공식 소개자료 2025.10). 정회원 월 62만원(매출 100억원 미만)~1,800만원(3조원 이상) 27구간, 준회원 월 6만원(10억원 미만)~24만원(70억원 이상) 5구간. 연간 임원회비 별도(이사장단 400만원, 이사·감사 80만원)",
+   "joining_fee_text": "정회원 500만원, 준회원 100만원(가입 승인일로부터 1개월 이내 일시납)",
+   "dues_basis": "매출액",
+   "tiers": [
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 216000000,
+     "joining_fee_krw": 5000000,
+     "condition": "의료제품 매출 3조원 이상 (월정회비 18,000,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 192000000,
+     "joining_fee_krw": 5000000,
+     "condition": "2조5천억원 이상 (월정회비 16,000,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 180000000,
+     "joining_fee_krw": 5000000,
+     "condition": "2조2천억원 이상 (월정회비 15,000,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 168000000,
+     "joining_fee_krw": 5000000,
+     "condition": "1조9천억원 이상 (월정회비 14,000,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 156000000,
+     "joining_fee_krw": 5000000,
+     "condition": "1조6천억원 이상 (월정회비 13,000,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 146760000,
+     "joining_fee_krw": 5000000,
+     "condition": "1조3천억원 이상 (월정회비 12,230,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 143400000,
+     "joining_fee_krw": 5000000,
+     "condition": "1조원 이상 (월정회비 11,950,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 139200000,
+     "joining_fee_krw": 5000000,
+     "condition": "8천억원 이상 (월정회비 11,600,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 129600000,
+     "joining_fee_krw": 5000000,
+     "condition": "7천억원 이상 (월정회비 10,800,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 121200000,
+     "joining_fee_krw": 5000000,
+     "condition": "6천억원 이상 (월정회비 10,100,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 112440000,
+     "joining_fee_krw": 5000000,
+     "condition": "5천억원 이상 (월정회비 9,370,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 103560000,
+     "joining_fee_krw": 5000000,
+     "condition": "4천억원 이상 (월정회비 8,630,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 94800000,
+     "joining_fee_krw": 5000000,
+     "condition": "3천억원 이상 (월정회비 7,900,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 84240000,
+     "joining_fee_krw": 5000000,
+     "condition": "2천억원 이상 (월정회비 7,020,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 75600000,
+     "joining_fee_krw": 5000000,
+     "condition": "1천5백억원 이상 (월정회비 6,300,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 67680000,
+     "joining_fee_krw": 5000000,
+     "condition": "1천2백억원 이상 (월정회비 5,640,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 59040000,
+     "joining_fee_krw": 5000000,
+     "condition": "1천억원 이상 (월정회비 4,920,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 50400000,
+     "joining_fee_krw": 5000000,
+     "condition": "9백억원 이상 (월정회비 4,200,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 44640000,
+     "joining_fee_krw": 5000000,
+     "condition": "8백억원 이상 (월정회비 3,720,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 38880000,
+     "joining_fee_krw": 5000000,
+     "condition": "7백억원 이상 (월정회비 3,240,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 33120000,
+     "joining_fee_krw": 5000000,
+     "condition": "6백억원 이상 (월정회비 2,760,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 28080000,
+     "joining_fee_krw": 5000000,
+     "condition": "5백억원 이상 (월정회비 2,340,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 22440000,
+     "joining_fee_krw": 5000000,
+     "condition": "4백억원 이상 (월정회비 1,870,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 17760000,
+     "joining_fee_krw": 5000000,
+     "condition": "3백억원 이상 (월정회비 1,480,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 14040000,
+     "joining_fee_krw": 5000000,
+     "condition": "2백억원 이상 (월정회비 1,170,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 9360000,
+     "joining_fee_krw": 5000000,
+     "condition": "1백억원 이상 (월정회비 780,000원)"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 7440000,
+     "joining_fee_krw": 5000000,
+     "condition": "1백억원 미만 (월정회비 620,000원)"
+    },
+    {
+     "tier": "준회원",
+     "annual_dues_krw": 2880000,
+     "joining_fee_krw": 1000000,
+     "condition": "매출 70억원 이상 (월정회비 240,000원)"
+    },
+    {
+     "tier": "준회원",
+     "annual_dues_krw": 2160000,
+     "joining_fee_krw": 1000000,
+     "condition": "50억원 이상 (월정회비 180,000원)"
+    },
+    {
+     "tier": "준회원",
+     "annual_dues_krw": 1440000,
+     "joining_fee_krw": 1000000,
+     "condition": "30억원 이상 (월정회비 120,000원)"
+    },
+    {
+     "tier": "준회원",
+     "annual_dues_krw": 1080000,
+     "joining_fee_krw": 1000000,
+     "condition": "10억원 이상 (월정회비 90,000원)"
+    },
+    {
+     "tier": "준회원",
+     "annual_dues_krw": 720000,
+     "joining_fee_krw": 1000000,
+     "condition": "10억원 미만 (월정회비 60,000원)"
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": 221040000,
+   "is_estimate": true,
+   "estimate_formula": "최저 연회비(준회원 월 6만원×12=72만원)×회원수 307곳=2억2,104만원 (하한 추정)",
+   "source_url": "https://www.kpbma.or.kr/attach/한국제약바이오협회 소개자료(2510).pdf",
+   "as_of": "2026-12-26",
+   "missing_reason": ""
+  },
+  {
+   "rank": 6,
+   "org_id": "20",
+   "org_name": "한국게임산업협회",
+   "cluster": "플랫폼·AI·소프트웨어",
+   "member_count_est": 68,
+   "dues_status": "partial",
+   "annual_dues_text": "부회장사 연 1억2,000만원, 이사사 연 4,000만~5,000만원(운영 참여도 등에 따라), 일반사 연 200만원(2026.2 보도). 준회원사·특별회원사 회비는 미확인",
+   "joining_fee_text": "",
+   "dues_basis": "등급별",
+   "tiers": [
+    {
+     "tier": "부회장사",
+     "annual_dues_krw": 120000000,
+     "joining_fee_krw": null,
+     "condition": ""
+    },
+    {
+     "tier": "이사사",
+     "annual_dues_krw": 40000000,
+     "joining_fee_krw": null,
+     "condition": "운영 참여도 등에 따라 4,000만~5,000만원"
+    },
+    {
+     "tier": "일반사",
+     "annual_dues_krw": 2000000,
+     "joining_fee_krw": null,
+     "condition": ""
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": 1516000000,
+   "is_estimate": true,
+   "estimate_formula": "확인된 등급 분포 하한: 부회장사 11곳×1억2,000만원+이사사 3곳×4,000만원(하한)+일반사 38곳×200만원=15억1,600만원 (준회원 14곳·특별회원 2곳 회비 제외한 하한)",
+   "source_url": "https://news.mtn.co.kr/news-detail/2026020212053292440",
+   "as_of": "2026-12-26",
+   "missing_reason": "가입비와 준회원·특별회원 회비가 공개 자료에서 확인되지 않음"
+  },
+  {
+   "rank": 7,
+   "org_id": "23",
+   "org_name": "전국은행연합회",
+   "cluster": "금융·핀테크·디지털자산",
+   "member_count_est": 56,
+   "dues_status": "not_found",
+   "annual_dues_text": "",
+   "joining_fee_text": "",
+   "dues_basis": "미확인",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.kfb.or.kr/member/list_regular.php",
+   "as_of": "2026-12-26",
+   "missing_reason": "공식 홈페이지와 공개 자료에서 회비 금액·산정기준·가입비를 확인하지 못함"
+  },
+  {
+   "rank": 8,
+   "org_id": "26",
+   "org_name": "손해보험협회",
+   "cluster": "금융·핀테크·디지털자산",
+   "member_count_est": 16,
+   "dues_status": "partial",
+   "annual_dues_text": "정관 제12조: 협회 회비총액은 전체 회원회사 순보험료 총액의 0.5% 이내, 회원별 분담방법은 총회에서 정함. 실제 적용률과 회원별 금액은 미공개",
+   "joining_fee_text": "정회원 입회비는 총회에서 정함(정관 제7조), 금액 미공개",
+   "dues_basis": "기타",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.Knia.or.kr/about/knia/knia05",
+   "as_of": "2026-12-26",
+   "missing_reason": "순보험료 총액 대비 실제 회비총액과 분담액이 공개되지 않아 총액 추정 불가"
+  },
+  {
+   "rank": 9,
+   "org_id": "27",
+   "org_name": "여신금융협회",
+   "cluster": "금융·핀테크·디지털자산",
+   "member_count_est": 182,
+   "dues_status": "partial",
+   "annual_dues_text": "카드·캐피탈사는 총자산·자기자본 등을 고려해 분담금(회비) 산정. 신기술금융사는 자산 구간 정액: 200억원 미만 연 1,000만원, 1,000억원 미만 2,000만원, 1,500억원 미만 3,000만원, 2,000억원 미만 4,000만원(2026년 회비 징수 규정 개정). 업권별 회비 분담 비중 카드 45.1%·캐피탈 37.2%·신기술금융 17.7%",
+   "joining_fee_text": "",
+   "dues_basis": "기타",
+   "tiers": [
+    {
+     "tier": "신기술금융사",
+     "annual_dues_krw": 10000000,
+     "joining_fee_krw": null,
+     "condition": "자산 200억원 미만"
+    },
+    {
+     "tier": "신기술금융사",
+     "annual_dues_krw": 20000000,
+     "joining_fee_krw": null,
+     "condition": "자산 1,000억원 미만"
+    },
+    {
+     "tier": "신기술금융사",
+     "annual_dues_krw": 30000000,
+     "joining_fee_krw": null,
+     "condition": "자산 1,500억원 미만"
+    },
+    {
+     "tier": "신기술금융사",
+     "annual_dues_krw": 40000000,
+     "joining_fee_krw": null,
+     "condition": "자산 2,000억원 미만"
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4416590",
+   "as_of": "2026-12-26",
+   "missing_reason": "카드·캐피탈사 산정액과 가입비가 공개되지 않아 전체 총액 추정 불가"
+  },
+  {
+   "rank": 10,
+   "org_id": "33",
+   "org_name": "한국통신사업자연합회",
+   "cluster": "통신·미디어·콘텐츠",
+   "member_count_est": 10,
+   "dues_status": "not_found",
+   "annual_dues_text": "회원사가 회비를 내는 구조임은 확인되나 금액·산정기준 미공개",
+   "joining_fee_text": "",
+   "dues_basis": "미확인",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.ktoa.or.kr/ko/membercompany-informations/introduce/list",
+   "as_of": "2026-12-26",
+   "missing_reason": "공식 홈페이지와 공개 자료에서 회비 금액·산정기준·가입비를 확인하지 못함"
+  },
+  {
+   "rank": 11,
+   "org_id": "44",
+   "org_name": "한국반도체산업협회",
+   "cluster": "제조·반도체·자동차·조선",
+   "member_count_est": 270,
+   "dues_status": "not_found",
+   "annual_dues_text": "",
+   "joining_fee_text": "",
+   "dues_basis": "미확인",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.ksia.or.kr",
+   "as_of": "2026-12-26",
+   "missing_reason": "공식 홈페이지·검색에서 회비 등급표 공개 확인 불가(비공개 또는 회원 전용 추정)"
+  },
+  {
+   "rank": 12,
+   "org_id": "25",
+   "org_name": "생명보험협회",
+   "cluster": "금융·핀테크·디지털자산",
+   "member_count_est": 20,
+   "dues_status": "partial",
+   "annual_dues_text": "정회원 일반회비는 수입보험료 규모에 따른 분담 구조로 알려짐(금액표 비공개); 준회원(자회사형 GA) 연회비 1,000만원 사례(2023)",
+   "joining_fee_text": "신설 생보사 가입비는 이사회 결정(2004 정관개정); 준회원 사례는 가입비 면제",
+   "dues_basis": "기타",
+   "tiers": [
+    {
+     "tier": "준회원(자회사형 GA)",
+     "annual_dues_krw": 10000000,
+     "joining_fee_krw": null,
+     "condition": "2023년 가입 사례, 가입연도 일할 506만원 납입"
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.fnnews.com/ampNews/202307190645486528",
+   "as_of": "2026-12-26",
+   "missing_reason": "정회원 등급별 금액·분포 비공개라 추정총액 산정 불가"
+  },
+  {
+   "rank": 13,
+   "org_id": "45",
+   "org_name": "한국전자정보통신산업진흥회",
+   "cluster": "제조·반도체·자동차·조선",
+   "member_count_est": 1300,
+   "dues_status": "not_found",
+   "annual_dues_text": "",
+   "joining_fee_text": "",
+   "dues_basis": "미확인",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.gokea.org/core/?cid=62&role=joinmem",
+   "as_of": "2026-12-26",
+   "missing_reason": "공식 홈페이지·검색에서 회비 등급표 공개 확인 불가(비공개 또는 회원 전용 추정)"
+  },
+  {
+   "rank": 14,
+   "org_id": "47",
+   "org_name": "한국자동차모빌리티산업협회",
+   "cluster": "제조·반도체·자동차·조선",
+   "member_count_est": 5,
+   "dues_status": "not_found",
+   "annual_dues_text": "",
+   "joining_fee_text": "",
+   "dues_basis": "미확인",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.kama.or.kr",
+   "as_of": "2026-12-26",
+   "missing_reason": "회원사 회비표 비공개; 자료회원 연 72만원은 통계자료 구독료라 회원사 회비에서 제외"
+  },
+  {
+   "rank": 15,
+   "org_id": "48",
+   "org_name": "한국조선해양플랜트협회",
+   "cluster": "제조·반도체·자동차·조선",
+   "member_count_est": 8,
+   "dues_status": "not_found",
+   "annual_dues_text": "",
+   "joining_fee_text": "",
+   "dues_basis": "미확인",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "http://www.koshipa.or.kr",
+   "as_of": "2026-12-26",
+   "missing_reason": "공식 홈페이지·검색에서 회비 등급표 공개 확인 불가(비공개 또는 회원 전용 추정); 회원사 회비로 운영된다는 기사만 확인"
+  },
+  {
+   "rank": 16,
+   "org_id": "51",
+   "org_name": "한국배터리산업협회",
+   "cluster": "제조·반도체·자동차·조선",
+   "member_count_est": 250,
+   "dues_status": "partial",
+   "annual_dues_text": "정회원 연회비는 배터리 관련 매출액 구간별 50만원(매출 10억원 미만)~9억원(100조원 이상), 임원사 추가부담 회장사 최대 7,500만원(2차 출처 요약)",
+   "joining_fee_text": "가입비 300만원(2차 출처)",
+   "dues_basis": "매출액",
+   "tiers": [
+    {
+     "tier": "정회원 최저구간",
+     "annual_dues_krw": 500000,
+     "joining_fee_krw": 3000000,
+     "condition": "배터리 관련 매출 10억원 미만"
+    },
+    {
+     "tier": "정회원 최고구간",
+     "annual_dues_krw": 900000000,
+     "joining_fee_krw": 3000000,
+     "condition": "배터리 관련 매출 100조원 이상"
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://akta.pro/company-profiles/00q4i8w/korea-battery-industry-association",
+   "as_of": "2026-12-26",
+   "missing_reason": "공식 등급표 원문 미확인(2차 출처)이고 등급분포·특별회원 회비 몰라 추정총액 산정 불가"
+  },
+  {
+   "rank": 17,
+   "org_id": "4",
+   "org_name": "한국무역협회",
+   "cluster": "총괄·경제단체",
+   "member_count_est": 77000,
+   "dues_status": "found",
+   "annual_dues_text": "연회비 15만원 고정",
+   "joining_fee_text": "가입비 20만원(최초 1회)",
+   "dues_basis": "고정액",
+   "tiers": [
+    {
+     "tier": "회원사",
+     "annual_dues_krw": 150000,
+     "joining_fee_krw": 200000,
+     "condition": "등급(실버/골드/로얄)은 가입연차 구분, 회비 동일"
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://domestic.kita.net/dg/info/bizGuide/bizGuidePage.do",
+   "as_of": "2026-12-26",
+   "missing_reason": "회비완납 회원사 비율 미확인이라 회원수×연회비 추정총액은 제외"
+  },
+  {
+   "rank": 18,
+   "org_id": "2",
+   "org_name": "한국경제인협회",
+   "cluster": "총괄·경제단체",
+   "member_count_est": 485,
+   "dues_status": "partial",
+   "annual_dues_text": "최근 3개년 매출액 기준 10개 구간 동일구간 동일회비(2024 개편): 1그룹 35억원, 2그룹 22억원, 3그룹 17억원, 4그룹 8억원, 10그룹 수천만원선; 회장단 기업 추가 3억원",
+   "joining_fee_text": "",
+   "dues_basis": "매출액",
+   "tiers": [
+    {
+     "tier": "제1그룹",
+     "annual_dues_krw": 3500000000,
+     "joining_fee_krw": null,
+     "condition": "최근 3개년 매출액 최상위 구간(4대그룹)"
+    },
+    {
+     "tier": "제2그룹",
+     "annual_dues_krw": 2200000000,
+     "joining_fee_krw": null,
+     "condition": "매출액 구간"
+    },
+    {
+     "tier": "제3그룹",
+     "annual_dues_krw": 1700000000,
+     "joining_fee_krw": null,
+     "condition": "매출액 구간"
+    },
+    {
+     "tier": "제4그룹",
+     "annual_dues_krw": 800000000,
+     "joining_fee_krw": null,
+     "condition": "매출액 구간"
+    },
+    {
+     "tier": "회장단 추가",
+     "annual_dues_krw": 300000000,
+     "joining_fee_krw": null,
+     "condition": "회장단 소속 기업 추가회비"
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.joongang.co.kr/article/25241209",
+   "as_of": "2026-12-26",
+   "missing_reason": "5~10그룹 금액과 구간별 회원수 분포 비공개라 추정총액 산정 불가"
+  },
+  {
+   "rank": 19,
+   "org_id": "52",
+   "org_name": "한국섬유산업연합회",
+   "cluster": "제조·반도체·자동차·조선",
+   "member_count_est": 32,
+   "dues_status": "not_found",
+   "annual_dues_text": "",
+   "joining_fee_text": "",
+   "dues_basis": "미확인",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.kofoti.or.kr",
+   "as_of": "2026-12-26",
+   "missing_reason": "단체 회원 회비표 비공개; 홈페이지 회원가입 무료는 웹사이트 계정 안내라 제외"
+  },
+  {
+   "rank": 20,
+   "org_id": "56",
+   "org_name": "한국기계산업진흥회",
+   "cluster": "제조·반도체·자동차·조선",
+   "member_count_est": null,
+   "dues_status": "not_found",
+   "annual_dues_text": "",
+   "joining_fee_text": "",
+   "dues_basis": "미확인",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.koami.or.kr/english/member/joinDataMemb.do",
+   "as_of": "2026-12-26",
+   "missing_reason": "회원사 회비표 비공개; 자료회원 연회비(정회원 29.7만원 등)는 정보자료 구독료라 제외, 회원수도 명단 빈칸"
+  },
+  {
+   "rank": 21,
+   "org_id": "69",
+   "org_name": "한국바이오협회",
+   "cluster": "바이오·헬스·의료",
+   "member_count_est": 600,
+   "dues_status": "partial",
+   "annual_dues_text": "매출 구간별 연240만~2,880만원(2차 출처); 2018년 50만/100만/200만원, 2022년 약2배 인상 보도와 충돌",
+   "joining_fee_text": "신규등록비 50만~200만원(2차 출처)",
+   "dues_basis": "회원사 매출액 구간",
+   "tiers": [
+    {
+     "tier": "매출10억원 미만",
+     "annual_dues_krw": 2400000,
+     "joining_fee_krw": 500000,
+     "condition": "2차 출처"
+    },
+    {
+     "tier": "매출5,000억원 이상",
+     "annual_dues_krw": 28800000,
+     "joining_fee_krw": null,
+     "condition": "2차 출처, 입회비는 매출500억원 이상 200만원으로 별도 표기"
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": null,
+   "source_url": "https://akta.pro/company-profiles/002t2vm/korea-bio-association ; https://www.mk.co.kr/news/it/8610219 ; https://www.mt.co.kr/amp/thebio/2022/01/02/2021123109463637669",
+   "as_of": "2026-12-26",
+   "missing_reason": "공식 회비표 직접 확인 실패, 출처 간 금액 충돌로 추정 불가"
+  },
+  {
+   "rank": 22,
+   "org_id": "12",
+   "org_name": "디지털경제연합 (DEC)",
+   "cluster": "플랫폼·AI·소프트웨어",
+   "member_count_est": 7,
+   "dues_status": "not_found",
+   "annual_dues_text": null,
+   "joining_fee_text": null,
+   "dues_basis": "7개 협단체 협의체, 한국인터넷기업협회가 사무국",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": null,
+   "source_url": "https://www.kinternet.org/07_dgt/dgt01.asp",
+   "as_of": "2026-12-26",
+   "missing_reason": "별도 법인·회비 체계 공개 확인 안 됨; 사무국 협회 회비와 혼동 금지"
+  },
+  {
+   "rank": 23,
+   "org_id": "14",
+   "org_name": "한국인공지능산업협회 (AIIA)",
+   "cluster": "플랫폼·AI·소프트웨어",
+   "member_count_est": 270,
+   "dues_status": "not_found",
+   "annual_dues_text": null,
+   "joining_fee_text": null,
+   "dues_basis": null,
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": null,
+   "source_url": "https://www.k-ai.or.kr",
+   "as_of": "2026-12-26",
+   "missing_reason": "공식 가입안내 금액 공개 검색 확인 안 됨; 한국인공지능협회(koraia.org) 회비와 별개 단체라 적용 금지"
+  },
+  {
+   "rank": 24,
+   "org_id": "19",
+   "org_name": "한국플랫폼입점사업자협회 (KOSOA)",
+   "cluster": "플랫폼·AI·소프트웨어",
+   "member_count_est": 1500,
+   "dues_status": "not_found",
+   "annual_dues_text": null,
+   "joining_fee_text": null,
+   "dues_basis": null,
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": null,
+   "source_url": "http://www.kosoa.or.kr",
+   "as_of": "2026-12-26",
+   "missing_reason": "공식 회비표 공개 확인 안 됨, 홈페이지 접속 실패"
+  },
+  {
+   "rank": 25,
+   "org_id": "22",
+   "org_name": "한국블록체인산업진흥협회 (KBIPA)",
+   "cluster": "플랫폼·AI·소프트웨어",
+   "member_count_est": 150,
+   "dues_status": "found",
+   "annual_dues_text": "일반 100/200/300만원, 특별 500만원, 임원사 1,000만원, 부회장사 3,000만원, 회장사 5,000만원 (2023년 총회 자료집)",
+   "joining_fee_text": "일반회원사 100만원",
+   "dues_basis": "회원 등급",
+   "tiers": [
+    {
+     "tier": "일반회원사",
+     "annual_dues_krw": 1000000,
+     "joining_fee_krw": 1000000,
+     "condition": "연회비 100/200/300만원 중 최저"
+    },
+    {
+     "tier": "특별회원사",
+     "annual_dues_krw": 5000000,
+     "joining_fee_krw": null,
+     "condition": null
+    },
+    {
+     "tier": "임원사",
+     "annual_dues_krw": 10000000,
+     "joining_fee_krw": null,
+     "condition": null
+    },
+    {
+     "tier": "부회장사",
+     "annual_dues_krw": 30000000,
+     "joining_fee_krw": null,
+     "condition": null
+    },
+    {
+     "tier": "회장사",
+     "annual_dues_krw": 50000000,
+     "joining_fee_krw": null,
+     "condition": null
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": 150000000,
+   "is_estimate": true,
+   "estimate_formula": "150곳 x 일반 최저 연100만원",
+   "source_url": "https://kbipa.org/download.php?id=979",
+   "as_of": "2026-12-26",
+   "missing_reason": null
+  },
+  {
+   "annual_dues_text": null,
+   "as_of": "2026-12-26",
+   "cluster": "금융·핀테크·디지털자산",
+   "dues_basis": "정회원 회비 납부·납부액 비례 의결권 존재하나 금액 비공개",
+   "dues_status": "not_found",
+   "estimate_formula": null,
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "joining_fee_text": null,
+   "member_count_est": 550,
+   "missing_reason": "공식 가입안내·검색에서 회비 금액표 미확인",
+   "org_id": 31,
+   "org_name": "한국핀테크산업협회",
+   "rank": 26,
+   "source_url": "https://www.yna.co.kr/view/AKR202217",
+   "tiers": []
+  },
+  {
+   "annual_dues_text": null,
+   "as_of": "2026-12-26",
+   "cluster": "통신·미디어·콘텐츠",
+   "dues_basis": null,
+   "dues_status": "not_found",
+   "estimate_formula": null,
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "joining_fee_text": null,
+   "member_count_est": 55,
+   "missing_reason": "공식 홈페이지·검색에서 회원 회비 금액 미확인(ABC협회 회비와 혼동 금지)",
+   "org_id": 37,
+   "org_name": "한국신문협회",
+   "rank": 27,
+   "source_url": "http://www.presskorea.or.kr/index.php",
+   "tiers": []
+  },
+  {
+   "annual_dues_text": "연회비 별도 확인 없음; 사용료에서 관리수수료 공제 구조",
+   "as_of": "2026-12-26",
+   "cluster": "통신·미디어·콘텐츠",
+   "dues_basis": "신탁계약 체결금·입회비(일회성)",
+   "dues_status": "partial",
+   "estimate_formula": null,
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "joining_fee_text": "저작자 신탁체결금 200,000원, 학생 120,000원, MOU 교육기관 학생 50,000원, 일반회원 입회비 면제, 음악출판자 등 입회비 1,000,000원",
+   "member_count_est": 60384,
+   "missing_reason": "연회비 규정·금액 미확인, 일회성 체결금만 확인",
+   "org_id": 42,
+   "org_name": "한국음악저작권협회",
+   "rank": 28,
+   "source_url": "https://m.komca.or.kr/form_trust/%EC%8B%A0%ED%83%81%EA%B3%84%EC%95%BD_%ED%9A%8C%EC%9B%90.%EC%8B%A0%ED%83%81%EC%9E%90%EC%95%88%EB%82%B4%EB%AC%B8.pdf",
+   "tiers": [
+    {
+     "annual_dues_krw": null,
+     "condition": "신탁체결금, 일반회원 입회비 면제",
+     "joining_fee_krw": 200000,
+     "tier": "저작자"
+    },
+    {
+     "annual_dues_krw": null,
+     "condition": "대학원생 제외",
+     "joining_fee_krw": 120000,
+     "tier": "초·중·고·대학생"
+    },
+    {
+     "annual_dues_krw": null,
+     "condition": "협회 MOU 교육기관",
+     "joining_fee_krw": 50000,
+     "tier": "MOU 교육기관 학생"
+    },
+    {
+     "annual_dues_krw": null,
+     "condition": "별도 입회비",
+     "joining_fee_krw": 1000000,
+     "tier": "음악출판자·양수자(법인 등)·업무상저작물 저작자"
+    }
+   ]
+  },
+  {
+   "annual_dues_text": null,
+   "as_of": "2026-12-26",
+   "cluster": "에너지·환경",
+   "dues_basis": "회원사 약 350개, 회비 미납 문제 보도 있으나 금액 비공개",
+   "dues_status": "not_found",
+   "estimate_formula": null,
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "joining_fee_text": null,
+   "member_count_est": 350,
+   "missing_reason": "공식 가입안내·검색에서 회비 금액표 미확인",
+   "org_id": 66,
+   "org_name": "한국환경산업협회",
+   "rank": 29,
+   "source_url": "https://m.ecomedia.co.kr/news/amp.html?ncode=1065585226918661",
+   "tiers": []
+  },
+  {
+   "annual_dues_text": "2026년 중앙회비 개원 340,000원/봉직 261,000원/전공의·휴직·소령급이상 군의관 155,000원/공중보건의·대위급이하 군의관 126,000원(시도의사회비 별도)",
+   "as_of": "2026-12-26",
+   "cluster": "바이오·헬스·의료",
+   "dues_basis": "회원 구분(가/나/다/라)별 정액, 지부 경유 납부",
+   "dues_status": "found",
+   "estimate_formula": null,
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "joining_fee_text": "입회비 100,000원(1회)",
+   "member_count_est": 140000,
+   "missing_reason": "등급별 회원수·납부율·면제자수 미상이라 총액 추정 불가",
+   "org_id": 71,
+   "org_name": "대한의사협회",
+   "rank": 30,
+   "source_url": "https://www.ggkma.org/about/dues",
+   "tiers": [
+    {
+     "annual_dues_krw": 340000,
+     "condition": "2026 중앙회비",
+     "joining_fee_krw": 100000,
+     "tier": "가 개원회원"
+    },
+    {
+     "annual_dues_krw": 261000,
+     "condition": "대학병원 봉직의 포함, 2026 중앙회비",
+     "joining_fee_krw": 100000,
+     "tier": "나 봉직회원"
+    },
+    {
+     "annual_dues_krw": 155000,
+     "condition": "2026 중앙회비",
+     "joining_fee_krw": 100000,
+     "tier": "다 전공의·인턴·휴직·소령급이상 군의관"
+    },
+    {
+     "annual_dues_krw": 126000,
+     "condition": "2026 중앙회비, 의협 직납",
+     "joining_fee_krw": 100000,
+     "tier": "라 공중보건의·대위급이하 군의관"
+    }
+   ]
+  },
+  {
+   "annual_dues_text": "일반회원 연회비 68,000원, 평생회원 1,700,000원(일반회비 25배, 1회), 직전연도 미등록 시 136,000원(2026년 회원등록 안내)",
+   "as_of": "2026-12-26",
+   "cluster": "바이오·헬스·의료",
+   "dues_basis": "고정액",
+   "dues_status": "found",
+   "estimate_formula": "",
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "joining_fee_text": "신입회비 26,000원(면허취득 후 최초 1회)",
+   "member_count_est": 580000,
+   "missing_reason": "추정총액 미산정: 명단 회원수 580,000은 전체 간호사 규모로 등록·납부 회원수와 달라 곱셈 불가(실제 2024 회비수입은 재무 행 참조)",
+   "org_id": "76",
+   "org_name": "대한간호협회",
+   "rank": 31,
+   "source_url": "http://www.lovekgrn.org/web_html/news/download_notice.php?f_num=1000&file=%EB%B6%99%EC%9E%841.+2026%EB%85%84+%EB%8C%80%ED%95%9C%EA%B0%84%ED%98%B8%ED%98%91%ED%9A%8C+%ED%9A%8C%EC%9B%90%EB%93%B1%EB%A1%9D+%EC%95%88%EB%82%B4.pdf&inx=2",
+   "tiers": [
+    {
+     "annual_dues_krw": 68000,
+     "condition": "매년 납부, 신입회비는 최초 1회",
+     "joining_fee_krw": 26000,
+     "tier": "일반회원"
+    },
+    {
+     "annual_dues_krw": null,
+     "condition": "평생 1회 납부(연회비 아님)",
+     "joining_fee_krw": 1700000,
+     "tier": "평생회원"
+    }
+   ]
+  },
+  {
+   "annual_dues_text": "지부 규정 제63조: 기본 조합비 2만원 이상(월), 시도별 상황에 따라 최저 조합비 인상 가능",
+   "as_of": "2026-12-26",
+   "cluster": "노동",
+   "dues_basis": "고정액",
+   "dues_status": "found",
+   "estimate_formula": "",
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "joining_fee_text": "",
+   "member_count_est": 6000,
+   "missing_reason": "추정총액 미산정: 무료 일반조합원과 유료 권리조합원 구분이 있어 명단 6,000명 중 납부자 수 불명",
+   "org_id": "86",
+   "org_name": "공공운수노조 라이더유니온지부",
+   "rank": 32,
+   "source_url": "https://www.riderunion.org/39",
+   "tiers": [
+    {
+     "annual_dues_krw": 240000,
+     "condition": "월 20,000원 이상 기준 연환산 최저액",
+     "joining_fee_krw": null,
+     "tier": "기본조합원"
+    }
+   ]
+  },
+  {
+   "annual_dues_text": "지역연합회 운영규정: 지역회원·일반회원 월 3,000원 이상 자유 선택, 지회(특별회원) 월 50,000원, 지부 월 20,000원. 정회원(업종별 단체) 회비액은 미확인",
+   "as_of": "2026-12-26",
+   "cluster": "중소·소상공인·유통·물류",
+   "dues_basis": "등급별",
+   "dues_status": "partial",
+   "estimate_formula": "",
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "joining_fee_text": "지역회원 입회비는 지부 이사회 의결로 징구 가능(금액 미정)",
+   "member_count_est": 1360000,
+   "missing_reason": "정회원 단체 회비액 공개자료 미확인, 명단 1,360,000은 소상공인 전체 규모로 납부회원수 아님",
+   "org_id": "87",
+   "org_name": "소상공인연합회",
+   "rank": 33,
+   "source_url": "https://www.mk.co.kr/news/economy/10986503",
+   "tiers": [
+    {
+     "annual_dues_krw": 36000,
+     "condition": "월 3,000원 이상, 연환산 최저액",
+     "joining_fee_krw": null,
+     "tier": "지역회원·일반회원"
+    },
+    {
+     "annual_dues_krw": 600000,
+     "condition": "월 50,000원",
+     "joining_fee_krw": null,
+     "tier": "지회(특별회원)"
+    },
+    {
+     "annual_dues_krw": 240000,
+     "condition": "월 20,000원",
+     "joining_fee_krw": null,
+     "tier": "지부(특별회원)"
+    }
+   ]
+  },
+  {
+   "annual_dues_text": "",
+   "as_of": "2026-12-26",
+   "cluster": "중소·소상공인·유통·물류",
+   "dues_basis": "미확인",
+   "dues_status": "not_found",
+   "estimate_formula": "",
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "joining_fee_text": "",
+   "member_count_est": 700000,
+   "missing_reason": "회비·온누리상품권 판매촉진금으로 운영한다는 인터뷰만 확인, 회원·지회 회비 금액 공개자료 없음",
+   "org_id": "89",
+   "org_name": "전국상인연합회",
+   "rank": 34,
+   "source_url": "https://www.meconomynews.com/news/articleView.html?idxno=64349",
+   "tiers": []
+  },
+  {
+   "annual_dues_text": "",
+   "as_of": "2026-12-26",
+   "cluster": "중소·소상공인·유통·물류",
+   "dues_basis": "미확인",
+   "dues_status": "not_found",
+   "estimate_formula": "",
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "joining_fee_text": "",
+   "member_count_est": 41,
+   "missing_reason": "정회원 16개사·특별회원 25개사 구성만 확인, 공식 홈페이지·검색에서 회비 등급표 공개 없음(사업자단체)",
+   "org_id": "90",
+   "org_name": "한국체인스토어협회",
+   "rank": 35,
+   "source_url": "http://www.koca.or.kr",
+   "tiers": []
+  },
+  {
+   "annual_dues_text": "",
+   "as_of": "2026-12-26",
+   "cluster": "건설·부동산·교통·농식품",
+   "dues_basis": "미확인",
+   "dues_status": "not_found",
+   "estimate_formula": "",
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "joining_fee_text": "",
+   "member_count_est": 16,
+   "missing_reason": "시도조합 회비·분담금 금액 공개자료 없음(공제조합 분담금은 보험료 성격이라 회비와 구분)",
+   "org_id": "123",
+   "org_name": "전국택시운송사업조합연합회",
+   "rank": 36,
+   "source_url": "http://www.taxi.or.kr",
+   "tiers": []
+  },
+  {
+   "annual_dues_text": "지방변호사회가 회원 월회비 중 1인당 분담금을 변협에 납부: 2018년 월 45,000원에서 40,000원으로 인하, 2021년 6월 월 10,000원 추가 인하 보도. 현행 분담금 직접 확인 불가",
+   "as_of": "2026-12-26",
+   "cluster": "전문직·교육",
+   "dues_basis": "고정액",
+   "dues_status": "partial",
+   "estimate_formula": "",
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "joining_fee_text": "변호사 등록료: 신입 1,000,000원(2026년 변호사시험 합격자부터, 기존 500,000원), 전관 경력별 최대 20,000,000원 차등 개정",
+   "member_count_est": 39589,
+   "missing_reason": "현행 월 분담금 공식 확인 불가(2018·2021 인하 보도만 존재)해 추정총액 미산정",
+   "org_id": "128",
+   "org_name": "대한변호사협회",
+   "rank": 37,
+   "source_url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=209262",
+   "tiers": [
+    {
+     "annual_dues_krw": 480000,
+     "condition": "월 40,000원×12, 등록료는 2026 신입 기준",
+     "joining_fee_krw": 1000000,
+     "tier": "개인회원 분담금(2018년 기준)"
+    }
+   ]
+  },
+  {
+   "annual_dues_text": "협동조합 월회비 S등급 500,000원 이상 자율, A 400,000원, B 300,000원, C 200,000원, D 100,000원(자본규모·예산액·조합원수 기준, 연합회·전국조합 가입 회원은 50% 감액), 중소기업관련단체 월 200,000원 이상 차등",
+   "as_of": "2026-12-26",
+   "cluster": "중소·소상공인·유통·물류",
+   "dues_basis": "등급별",
+   "dues_status": "found",
+   "estimate_formula": "630곳×최저 월 50,000원(D등급 100,000원 50% 감액 적용 하한)×12개월",
+   "estimated_min_annual_dues_total_krw": 378000000,
+   "is_estimate": true,
+   "joining_fee_text": "가입금 2,000,000원(연합회·전국조합 가입 회원은 1,000,000원)",
+   "member_count_est": 630,
+   "missing_reason": "",
+   "org_id": "5",
+   "org_name": "중소기업중앙회",
+   "rank": 38,
+   "source_url": "https://johap.kbiz.or.kr/total_search/cms.do?pg=4&pgSz=10&collection=cop_out_document&schTxt=%EC%A7%80%EC%9B%90%EC%82%EC%97%85&reYn=&tabYn=Y",
+   "tiers": [
+    {
+     "annual_dues_krw": 6000000,
+     "condition": "월 500,000원 이상 연환산 최저액",
+     "joining_fee_krw": 2000000,
+     "tier": "협동조합 S등급"
+    },
+    {
+     "annual_dues_krw": 4800000,
+     "condition": "월 400,000원",
+     "joining_fee_krw": 2000000,
+     "tier": "협동조합 A등급"
+    },
+    {
+     "annual_dues_krw": 3600000,
+     "condition": "월 300,000원",
+     "joining_fee_krw": 2000000,
+     "tier": "협동조합 B등급"
+    },
+    {
+     "annual_dues_krw": 2400000,
+     "condition": "월 200,000원",
+     "joining_fee_krw": 2000000,
+     "tier": "협동조합 C등급"
+    },
+    {
+     "annual_dues_krw": 1200000,
+     "condition": "월 100,000원, 감액 시 50%",
+     "joining_fee_krw": 2000000,
+     "tier": "협동조합 D등급"
+    },
+    {
+     "annual_dues_krw": 2400000,
+     "condition": "월 200,000원 이상 연환산 최저액",
+     "joining_fee_krw": 2000000,
+     "tier": "중소기업관련단체"
+    }
+   ]
+  },
+  {
+   "annual_dues_text": "특별회원 연회비(당해 예산규모 기준): 특급 100억원 이상 3,000,000원, 1급 50억~100억원 2,000,000원, 2급 30억~50억원 1,000,000원, 3급 30억원 미만 500,000원. 정회원(지역상공회의소 75곳) 회비는 소속회원 회비총액의 10% 범위 내 정관 비율로 금액 미확인",
+   "as_of": "2026-12-26",
+   "cluster": "총괄·경제단체",
+   "dues_basis": "등급별",
+   "dues_status": "partial",
+   "estimate_formula": "",
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "joining_fee_text": "",
+   "member_count_est": 200000,
+   "missing_reason": "명단 200,000은 지역상의 기업회원 규모로 대한상의 직접 회원(정회원 75·특별회원 103)과 구조가 달라 추정총액 미산정",
+   "org_id": "1",
+   "org_name": "대한상공회의소",
+   "rank": 39,
+   "source_url": "http://www.korcham.net/FileWebKorcham/Etc/2026%EB%85%84_%EB%8C%80%ED%95%9C%EC%83%81%EC%9D%98_%ED%8A%B9%EB%B3%84%ED%9A%8C%EC%9B%90_%EC%95%88%EB%82%B4%EC%84%9C_v260908.pdf",
+   "tiers": [
+    {
+     "annual_dues_krw": 3000000,
+     "condition": "당해 예산규모 100억원 이상",
+     "joining_fee_krw": null,
+     "tier": "특별회원 특급"
+    },
+    {
+     "annual_dues_krw": 2000000,
+     "condition": "예산규모 50억원 이상 100억원 미만",
+     "joining_fee_krw": null,
+     "tier": "특별회원 1급"
+    },
+    {
+     "annual_dues_krw": 1000000,
+     "condition": "예산규모 30억원 이상 50억원 미만",
+     "joining_fee_krw": null,
+     "tier": "특별회원 2급"
+    },
+    {
+     "annual_dues_krw": 500000,
+     "condition": "예산규모 30억원 미만",
+     "joining_fee_krw": null,
+     "tier": "특별회원 3급"
+    }
+   ]
+  },
+  {
+   "annual_dues_text": "정회원(중견기업·후보기업) 연회비 5,000,000원, 준회원(중소기업) 1,500,000원, 특별회원 별도 협의",
+   "as_of": "2026-12-26",
+   "cluster": "총괄·경제단체",
+   "dues_basis": "등급별",
+   "dues_status": "found",
+   "estimate_formula": "",
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "joining_fee_text": "입회비 500,000원 별도",
+   "member_count_est": null,
+   "missing_reason": "추정총액 미산정: 명단 회원수 없음(회원사 수·등급분포 미확인)",
+   "org_id": "6",
+   "org_name": "한국중견기업연합회",
+   "rank": 40,
+   "source_url": "https://www.fomek.or.kr/images/new/procedure/guide_2026.pdf",
+   "tiers": [
+    {
+     "annual_dues_krw": 5000000,
+     "condition": "중견기업 및 중견기업 후보기업",
+     "joining_fee_krw": 500000,
+     "tier": "정회원"
+    },
+    {
+     "annual_dues_krw": 1500000,
+     "condition": "중소기업",
+     "joining_fee_krw": 500000,
+     "tier": "준회원"
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "org_id": "7",
+   "org_name": "벤처기업협회",
+   "cluster": "총괄·경제단체",
+   "member_count_est": 20000,
+   "dues_status": "found",
+   "annual_dues_text": "전년도 매출액 기준: 창업 1년 미만 면제, 50억원 미만 40만원, 50억~100억원 미만 80만원, 100억~300억원 미만 140만원, 300억~500억원 미만 160만원, 500억원 이상 200만원",
+   "joining_fee_text": "가입비 초년도 1회 30만원",
+   "dues_basis": "매출액",
+   "tiers": [
+    {
+     "tier": "창업 1년 미만",
+     "annual_dues_krw": 0,
+     "joining_fee_krw": 300000,
+     "condition": "연회비 면제"
+    },
+    {
+     "tier": "매출 50억원 미만",
+     "annual_dues_krw": 400000,
+     "joining_fee_krw": 300000,
+     "condition": ""
+    },
+    {
+     "tier": "매출 50억~100억원 미만",
+     "annual_dues_krw": 800000,
+     "joining_fee_krw": 300000,
+     "condition": ""
+    },
+    {
+     "tier": "매출 100억~300억원 미만",
+     "annual_dues_krw": 1400000,
+     "joining_fee_krw": 300000,
+     "condition": ""
+    },
+    {
+     "tier": "매출 300억~500억원 미만",
+     "annual_dues_krw": 1600000,
+     "joining_fee_krw": 300000,
+     "condition": ""
+    },
+    {
+     "tier": "매출 500억원 이상",
+     "annual_dues_krw": 2000000,
+     "joining_fee_krw": 300000,
+     "condition": ""
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://eef.kr/gov/bencheogieophyeophoe/",
+   "as_of": "2026-12-26",
+   "missing_reason": "회원 매출등급 분포와 창업 1년 미만 비중을 몰라 추정총액 산출 불가"
+  },
+  {
+   "rank": 42,
+   "org_id": "8",
+   "org_name": "코리아스타트업포럼",
+   "cluster": "총괄·경제단체",
+   "member_count_est": 2980,
+   "dues_status": "found",
+   "annual_dues_text": "정회원 연 60만/120만/180만원 이상 중 선택, 준회원 입회비 제도, 특별회원 후원 200만원 이상·전문 500만원 이상·대기업/글로벌 1,000만원 이상",
+   "joining_fee_text": "준회원 입회비 20만원",
+   "dues_basis": "등급별",
+   "tiers": [
+    {
+     "tier": "정회원(선택1)",
+     "annual_dues_krw": 600000,
+     "joining_fee_krw": null,
+     "condition": ""
+    },
+    {
+     "tier": "정회원(선택2)",
+     "annual_dues_krw": 1200000,
+     "joining_fee_krw": null,
+     "condition": ""
+    },
+    {
+     "tier": "정회원(선택3)",
+     "annual_dues_krw": 1800000,
+     "joining_fee_krw": null,
+     "condition": "180만원 이상"
+    },
+    {
+     "tier": "준회원",
+     "annual_dues_krw": 0,
+     "joining_fee_krw": 200000,
+     "condition": "입회비 제도"
+    },
+    {
+     "tier": "특별회원 생태계 후원 파트너",
+     "annual_dues_krw": 2000000,
+     "joining_fee_krw": null,
+     "condition": "200만원 이상"
+    },
+    {
+     "tier": "특별회원 생태계 전문 파트너",
+     "annual_dues_krw": 5000000,
+     "joining_fee_krw": null,
+     "condition": "500만원 이상"
+    },
+    {
+     "tier": "특별회원 대기업 및 글로벌 파트너",
+     "annual_dues_krw": 10000000,
+     "joining_fee_krw": null,
+     "condition": "1,000만원 이상"
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://kstartupforum.org/account/signup-info",
+   "as_of": "2026-12-26",
+   "missing_reason": "정회원/준회원/특별회원 구성과 선택등급 분포를 몰라 추정총액 산출 불가"
+  },
+  {
+   "rank": 43,
+   "org_id": "9",
+   "org_name": "스타트업얼라이언스",
+   "cluster": "총괄·경제단체",
+   "member_count_est": 23,
+   "dues_status": "partial",
+   "annual_dues_text": "유료 회원사 회비 확대 추진 및 회원사 회비 납부 사실만 확인, 금액표 미공개",
+   "joining_fee_text": "",
+   "dues_basis": "미확인",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.mt.co.kr/future/2025/03/19/2025031917200131265",
+   "as_of": "2026-12-26",
+   "missing_reason": "공식 회비 금액표가 공개 검색에서 확인되지 않음"
+  },
+  {
+   "rank": 44,
+   "org_id": "10",
+   "org_name": "한국산업연합포럼",
+   "cluster": "총괄·경제단체",
+   "member_count_est": 19,
+   "dues_status": "partial",
+   "annual_dues_text": "예산은 회원 회비로 마련된다는 출범 보도만 확인, 금액표 미공개",
+   "joining_fee_text": "",
+   "dues_basis": "미확인",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.hani.co.kr/arti/economy/marketing/965614.html",
+   "as_of": "2026-12-26",
+   "missing_reason": "회원단체별 회비 금액이 공개 검색에서 확인되지 않음"
+  },
+  {
+   "rank": 45,
+   "org_id": "13",
+   "org_name": "한국인공지능·소프트웨어산업협회",
+   "cluster": "플랫폼·AI·소프트웨어",
+   "member_count_est": 15398,
+   "dues_status": "found",
+   "annual_dues_text": "기본 월회비 자본금 기준: 1억원 미만 5만원, 1억~3억원 미만 8만원, 3억~30억원 미만 10만원, 30억원 이상 12만원(연환산 60만/96만/120만/144만원). 여성단독CEO·지방기업·전년도 매출 20억 미만 감면표, 설립 1년 미만 월회비 면제 별도",
+   "joining_fee_text": "자본금 3억원 미만 30만원, 3억~30억원 미만 50만원, 30억원 이상 100만원(감면표 별도)",
+   "dues_basis": "등급별",
+   "tiers": [
+    {
+     "tier": "자본금 1억원 미만",
+     "annual_dues_krw": 600000,
+     "joining_fee_krw": 300000,
+     "condition": "월 5만원"
+    },
+    {
+     "tier": "자본금 1억~3억원 미만",
+     "annual_dues_krw": 960000,
+     "joining_fee_krw": 300000,
+     "condition": "월 8만원"
+    },
+    {
+     "tier": "자본금 3억~30억원 미만",
+     "annual_dues_krw": 1200000,
+     "joining_fee_krw": 500000,
+     "condition": "월 10만원"
+    },
+    {
+     "tier": "자본금 30억원 이상",
+     "annual_dues_krw": 1440000,
+     "joining_fee_krw": 1000000,
+     "condition": "월 12만원"
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.sw.or.kr/site/sw/05/10507000000002017070310.jsp",
+   "as_of": "2026-12-26",
+   "missing_reason": "회원 자본금등급·감면·면제 분포를 몰라 추정총액 산출 불가"
+  },
+  {
+   "rank": 46,
+   "org_id": "15",
+   "org_name": "한국AI데이터산업협회 (KODIA)",
+   "cluster": "플랫폼·AI·소프트웨어",
+   "member_count_est": 102,
+   "dues_status": "found",
+   "annual_dues_text": "옛 명칭 한국데이터산업협회 가입신청서 기준: 회장사 2,000만원, 수석부회장사 1,000만원, 명예회장·고문사 250만원, 부회장사 500만원, 일반회원사 150만원, 특별회원 개인 20만원",
+   "joining_fee_text": "부회장사·일반회원사 100만원",
+   "dues_basis": "등급별",
+   "tiers": [
+    {
+     "tier": "회장사",
+     "annual_dues_krw": 20000000,
+     "joining_fee_krw": null,
+     "condition": ""
+    },
+    {
+     "tier": "수석부회장사",
+     "annual_dues_krw": 10000000,
+     "joining_fee_krw": null,
+     "condition": ""
+    },
+    {
+     "tier": "명예회장·고문사",
+     "annual_dues_krw": 2500000,
+     "joining_fee_krw": null,
+     "condition": ""
+    },
+    {
+     "tier": "부회장사",
+     "annual_dues_krw": 5000000,
+     "joining_fee_krw": 1000000,
+     "condition": ""
+    },
+    {
+     "tier": "일반회원사",
+     "annual_dues_krw": 1500000,
+     "joining_fee_krw": 1000000,
+     "condition": ""
+    },
+    {
+     "tier": "특별회원 개인",
+     "annual_dues_krw": 200000,
+     "joining_fee_krw": null,
+     "condition": "학계 등"
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.sweetk.co.kr/download/%E2%98%85KODIA_%EB%8D%B0%EC%9D%B0%ED%84%B0%C2%B7AI%20%EC%84%A0%EB%8F%84%EA%B8%B0%EC%97%85%20%EC%B4%9D%EB%9E%8C_eBook.pdf",
+   "as_of": "2026-12-26",
+   "missing_reason": "회원 등급 분포를 몰라 추정총액 산출 불가"
+  },
+  {
+   "rank": 47,
+   "org_id": "16",
+   "org_name": "한국인공지능클라우드산업협회 (KACI)",
+   "cluster": "플랫폼·AI·소프트웨어",
+   "member_count_est": 200,
+   "dues_status": "partial",
+   "annual_dues_text": "입회신청·운영위원회 심의 후 연회비 납부 절차만 확인, 금액표 미공개",
+   "joining_fee_text": "",
+   "dues_basis": "미확인",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://kcloud.or.kr/memb/memb.agree.php",
+   "as_of": "2026-12-26",
+   "missing_reason": "공식 연회비 금액이 공개 검색에서 확인되지 않음"
+  },
+  {
+   "rank": 48,
+   "org_id": "17",
+   "org_name": "한국정보보호산업협회 (KISIA)",
+   "cluster": "플랫폼·AI·소프트웨어",
+   "member_count_est": 340,
+   "dues_status": "partial",
+   "annual_dues_text": "정관상 가입비·연회비(임원회비/일반회비)·특별회비, 자산규모 등 고려 차등 가능. 금액표 미공개",
+   "joining_fee_text": "",
+   "dues_basis": "등급별",
+   "tiers": [],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://www.kisia.or.kr/ks/intro5.php",
+   "as_of": "2026-12-26",
+   "missing_reason": "정관에 금액이 없고 공식 회비표가 공개 검색에서 확인되지 않음"
+  },
+  {
+   "rank": 49,
+   "org_id": "18",
+   "org_name": "한국온라인쇼핑협회 (KOLSA)",
+   "cluster": "플랫폼·AI·소프트웨어",
+   "member_count_est": 1100,
+   "dues_status": "partial",
+   "annual_dues_text": "일반회원 무료, 준회원 연회비 400만원(중소기업 50% 감면), 정회원 연회비 600만원+전년도 수수료매출 기준 추가회비 200만~2,400만원",
+   "joining_fee_text": "준회원·정회원 입회비 100만원",
+   "dues_basis": "등급별",
+   "tiers": [
+    {
+     "tier": "일반회원",
+     "annual_dues_krw": 0,
+     "joining_fee_krw": 0,
+     "condition": ""
+    },
+    {
+     "tier": "준회원",
+     "annual_dues_krw": 4000000,
+     "joining_fee_krw": 1000000,
+     "condition": "수수료매출 200억원 미만 등"
+    },
+    {
+     "tier": "준회원 중소기업",
+     "annual_dues_krw": 2000000,
+     "joining_fee_krw": 1000000,
+     "condition": "연회비 50% 감면"
+    },
+    {
+     "tier": "정회원",
+     "annual_dues_krw": 6000000,
+     "joining_fee_krw": 1000000,
+     "condition": "추가회비 별도"
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://info.mindpang.com/?p=15337",
+   "as_of": "2026-12-26",
+   "missing_reason": "공식 페이지에서 금액표를 직접 확인하지 못했고 회원등급 분포를 몰라 추정총액 산출 불가"
+  },
+  {
+   "rank": 50,
+   "org_id": "21",
+   "org_name": "한국모바일게임협회 (KMGA)",
+   "cluster": "플랫폼·AI·소프트웨어",
+   "member_count_est": 1170,
+   "dues_status": "partial",
+   "annual_dues_text": "일반회원 무료, 임원사 연 500만원, 부회장사 연 1,000만원으로 소개됨",
+   "joining_fee_text": "",
+   "dues_basis": "등급별",
+   "tiers": [
+    {
+     "tier": "일반회원",
+     "annual_dues_krw": 0,
+     "joining_fee_krw": 0,
+     "condition": ""
+    },
+    {
+     "tier": "임원사",
+     "annual_dues_krw": 5000000,
+     "joining_fee_krw": null,
+     "condition": ""
+    },
+    {
+     "tier": "부회장사",
+     "annual_dues_krw": 10000000,
+     "joining_fee_krw": null,
+     "condition": ""
+    }
+   ],
+   "estimated_min_annual_dues_total_krw": null,
+   "is_estimate": false,
+   "estimate_formula": "",
+   "source_url": "https://akta.pro/company-profiles/025q523/korea-mobile-game-association",
+   "as_of": "2026-12-26",
+   "missing_reason": "공식 페이지에서 금액표를 직접 확인하지 못했고 유료 등급 회원수를 몰라 추정총액 산출 불가"
+  }
+ ]
+}
