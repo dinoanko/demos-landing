@@ -7,8 +7,8 @@
   "대기": 7791,
   "채널부분-재순회대기": 164,
   "배정": 54,
-  "심층부분-재순회대기": 72,
-  "채널조사완료-심층대기": 136,
+  "심층부분-재순회대기": 75,
+  "채널조사완료-심층대기": 133,
   "주소확보-순회대기": 1501
  },
  "addressConfirmedNew": 197,
@@ -778,6 +778,41 @@
    "배정": 54,
    "심층부분-재순회대기": 72,
    "채널조사완료-심층대기": 136,
+   "주소확보-순회대기": 1501
+  },
+  "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
+ },
+ "swarm1454": {
+  "hosts": 3,
+  "ranks": [
+   194,
+   199,
+   201
+  ],
+  "edge_candidate_rows": 63,
+  "live_edges_delta": 0,
+  "social_posts": 2288,
+  "social_delta": 88,
+  "social_edges": 1678,
+  "govkol_rows": 1481,
+  "govkol_delta": 16,
+  "current_total": 1300,
+  "vacancy_fills_confirmed": 0,
+  "approval_pending": 0,
+  "registry_total": 18504,
+  "queue_total": 18413,
+  "note": "rank194 ihanwoo(게시판 분모확인·본문전수 미순회)·199 kiha21(봇차단·색인 우회)·201 k-fabless(KAISA 명칭변경 병기) 전부 부분확인. 간선후보 63행 후보층 합산 금지. 여섯 쌍 본간선 Δ 전부 0. 승인 카드 대기 0건. 정부KOL 국민건강보험공단 16행(공식 조직도·보도참고 8행+전재 보도 8행), 공석 23곳 충원 0곳."
+ },
+ "swarm1454sync": {
+  "queue_status_synced": 3,
+  "unmatched_orgs": 0,
+  "ledger_status": {
+   "완료": 91,
+   "대기": 7791,
+   "채널부분-재순회대기": 164,
+   "배정": 54,
+   "심층부분-재순회대기": 75,
+   "채널조사완료-심층대기": 133,
    "주소확보-순회대기": 1501
   },
   "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
