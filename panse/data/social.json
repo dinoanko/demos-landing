@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-25",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 08:54 델타 +88건 병합(1672→1760, 반도체/상속세/원전/부동산/교육교권/검찰개혁/자율주행/행정통합 얇은 쟁점 8개 각 11건 보강), 언급 간선 후보 +88건(언급은 입장 아님). 막힘 8채널 유지.",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 09:54 델타 +88건 병합(1760→1848, 동물복지/대형마트유통/택시모빌리티/청년일자리/최저임금/화물안전운임/의료개혁/소상공인 얇은 쟁점 8개 각 11건 보강), 언급 간선 후보 +88건(언급은 입장 아님). 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 185,
+   "collected": 192,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 1139,
+   "collected": 1207,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 428,
+   "collected": 441,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -517,6 +517,81 @@
    ]
   },
   {
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "posts": 31,
+   "platforms": {
+    "instagram": 15,
+    "threads": 9,
+    "facebook": 7
+   },
+   "stance": {
+    "neutral": 9,
+    "against": 5,
+    "for": 2,
+    "concern": 7,
+    "explain": 4,
+    "oppose": 2,
+    "support": 2
+   },
+   "likes_known": 2303,
+   "comments_known": 216,
+   "top": [
+    {
+     "id": "soc-1827",
+     "issue": "의료개혁·의대증원(신규 후보)",
+     "platform": "instagram",
+     "author": "JTBCNEWS",
+     "date": "2025-11-28",
+     "title": "윤석열 정부 의대정원 2000명 정책 배경 해설",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 1100,
+     "comments": 110,
+     "url": "https://www.instagram.com/reel/DRlZU-HjSyh/",
+     "mentions": [
+      "대한민국정부",
+      "JTBC"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1828",
+     "issue": "의료개혁·의대증원(신규 후보)",
+     "platform": "facebook",
+     "author": "Jaehun Jung",
+     "date": "2026-02-18",
+     "title": "의대정원 논쟁과 인력추계 어려움 성찰",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 290,
+     "comments": 40,
+     "url": "https://www.facebook.com/jaehun.jung.md/posts/pfbid0uu8aQ737wR3e9GPhyLghp6piScfJT2yA1zqN86U191taRi3Sj3rGLRbpoxwTG6SFl",
+     "mentions": [
+      "대한민국정부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0271",
+     "issue": "의료개혁·의대증원(신규 후보)",
+     "subissue": "",
+     "platform": "threads",
+     "author": "박춘묵",
+     "date": "2026-12-06",
+     "title": "개원의 1만명 봉직의 전환 프로젝트 비판",
+     "stance": "against",
+     "likes": 150,
+     "comments": 22,
+     "url": "https://www.threads.com/@chun.fm/post/DgmFNBQmJz6",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
    "issue": "통신요금·단통법(신규 후보)",
    "posts": 31,
    "platforms": {
@@ -587,6 +662,77 @@
    ]
   },
   {
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "posts": 31,
+   "platforms": {
+    "instagram": 19,
+    "facebook": 10,
+    "threads": 2
+   },
+   "stance": {
+    "neutral": 19,
+    "for": 1,
+    "support": 3,
+    "explain": 3,
+    "concern": 5
+   },
+   "likes_known": 38950,
+   "comments_known": 12469,
+   "top": [
+    {
+     "id": "soc-1840",
+     "issue": "소상공인·자영업 지원(신규 후보)",
+     "platform": "instagram",
+     "author": "최산도",
+     "date": "2025-06-05",
+     "title": "자영업자는 꼭 봐야되는 영상",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 19000,
+     "comments": 590,
+     "url": "https://www.instagram.com/reel/DKhQR8nJfMz/",
+     "mentions": [
+      "자영업자"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0858",
+     "issue": "소상공인·자영업 지원(신규 후보)",
+     "platform": "instagram",
+     "author": "일러스트레이터미네이터 keykney(키크니)",
+     "date": "2026-07-07",
+     "title": "새출발기금 이용 후기 웹툰",
+     "stance": "for",
+     "likes": 9900,
+     "comments": 58,
+     "url": "https://www.instagram.com/p/Daexj6-nYyR/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 23:54 델타"
+    },
+    {
+     "id": "soc-1839",
+     "issue": "소상공인·자영업 지원(신규 후보)",
+     "platform": "instagram",
+     "author": "지금24 | 지원금24 정부 복지 알림",
+     "date": "2025-05-27",
+     "title": "자영업자가 알아야 할 지원제도 안내 영상",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 3700,
+     "comments": 11000,
+     "url": "https://www.instagram.com/reel/DKJVYU5vQWT/",
+     "mentions": [
+      "지원금24"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
    "issue": "행정통합·지방분권(신규 후보)",
    "posts": 30,
    "platforms": {
@@ -647,6 +793,428 @@
      "url": "https://www.instagram.com/p/DSZ6Hi6ks1F/",
      "mentions": [],
      "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "posts": 30,
+   "platforms": {
+    "facebook": 2,
+    "instagram": 27,
+    "threads": 1
+   },
+   "stance": {
+    "neutral": 12,
+    "for": 2,
+    "concern": 7,
+    "support": 5,
+    "explain": 4
+   },
+   "likes_known": 20856,
+   "comments_known": 1136,
+   "top": [
+    {
+     "id": "soc-1770",
+     "issue": "동물복지·반려동물 정책(신규 후보)",
+     "platform": "instagram",
+     "author": "김하연",
+     "date": "2026-07-27",
+     "title": "동물보호법 제14조 예외 조항 삭제 청원",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 3900,
+     "comments": 270,
+     "url": "https://www.instagram.com/p/DbSSDETTiXt/",
+     "mentions": [
+      "청원24",
+      "국회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0591",
+     "issue": "동물복지·반려동물 정책(신규 후보)",
+     "platform": "instagram",
+     "author": "김빈 Polithings by BeenKim",
+     "date": "2026-10-02",
+     "title": "동물학대자 사육금지 입법 알림",
+     "stance": "neutral",
+     "likes": 3300,
+     "comments": 82,
+     "url": "https://www.instagram.com/p/Dd9N5rITXUw/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0590",
+     "issue": "동물복지·반려동물 정책(신규 후보)",
+     "platform": "instagram",
+     "author": "동물권행동 카라 공식계정",
+     "date": "2026-10-26",
+     "title": "개정 동물보호법 공포 해설",
+     "stance": "neutral",
+     "likes": 3200,
+     "comments": 210,
+     "url": "https://www.instagram.com/p/De86glcj62I/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "대형마트·유통규제(신규 후보)",
+   "posts": 30,
+   "platforms": {
+    "instagram": 17,
+    "facebook": 9,
+    "threads": 4
+   },
+   "stance": {
+    "neutral": 11,
+    "against": 4,
+    "for": 4,
+    "oppose": 3,
+    "concern": 4,
+    "explain": 4
+   },
+   "likes_known": 4092,
+   "comments_known": 453,
+   "top": [
+    {
+     "id": "soc-1774",
+     "issue": "대형마트·유통규제(신규 후보)",
+     "platform": "instagram",
+     "author": "김작가 이슈 | 영상크리에이터",
+     "date": "2026-02-05",
+     "title": "쿠팡만 키운 대형마트 규제 13년 만에 해제 논의",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 490,
+     "comments": 34,
+     "url": "https://www.instagram.com/p/DUXqp4oEdKU/",
+     "mentions": [
+      "쿠팡"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0606",
+     "issue": "대형마트·유통규제(신규 후보)",
+     "platform": "facebook",
+     "author": "박은식",
+     "date": "2026-02-07",
+     "title": "쿠팡 키운 대형마트 새벽배송 금지 해제 논의 기사 공유",
+     "stance": "neutral",
+     "likes": 480,
+     "comments": 55,
+     "url": "https://www.facebook.com/bag.eunsig.193712/posts/pfbid0r7XjuPU3LAA6LeopUYCCJTDCTra72nd7yn9gPqAg1JS7aNpRVqHhhBWLaKQyX3Chl",
+     "mentions": [
+      "쿠팡",
+      "매일경제"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0600",
+     "issue": "대형마트·유통규제(신규 후보)",
+     "platform": "instagram",
+     "author": "JTBCNEWS",
+     "date": "2026-07-25",
+     "title": "대형마트 새벽배송 규제 완화 검토 보도",
+     "stance": "neutral",
+     "likes": 280,
+     "comments": 41,
+     "url": "https://www.instagram.com/reel/DbNSGF2D4ln/",
+     "mentions": [
+      "이마트",
+      "롯데마트",
+      "홈플러스"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "posts": 30,
+   "platforms": {
+    "instagram": 20,
+    "facebook": 7,
+    "threads": 3
+   },
+   "stance": {
+    "neutral": 16,
+    "against": 1,
+    "for": 1,
+    "concern": 1,
+    "explain": 11
+   },
+   "likes_known": 45735,
+   "comments_known": 2788,
+   "top": [
+    {
+     "id": "soc-1783",
+     "issue": "택시·모빌리티 요금(신규 후보)",
+     "platform": "instagram",
+     "author": "스파크매거진",
+     "date": "2026-07-14",
+     "title": "택시 미터기 요금 사진 게시",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 8800,
+     "comments": 400,
+     "url": "https://www.instagram.com/p/Daw6Bw7TNIx/",
+     "mentions": [
+      "스파크매거진"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1784",
+     "issue": "택시·모빌리티 요금(신규 후보)",
+     "platform": "instagram",
+     "author": "IAM MAGAZINE | 아이엠 매거진",
+     "date": "2026-06-10",
+     "title": "택시 내부·미터기 야간 사진 게시",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 6100,
+     "comments": 330,
+     "url": "https://www.instagram.com/p/DZaG8YCGiMa/",
+     "mentions": [
+      "아이엠 매거진"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1785",
+     "issue": "택시·모빌리티 요금(신규 후보)",
+     "platform": "instagram",
+     "author": "*Wave 웨이브 페이지",
+     "date": "2026-11-17",
+     "title": "택시 요금 인상 보도 캐러셀",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 5400,
+     "comments": 330,
+     "url": "https://www.instagram.com/p/Df1o1wfE7OV/",
+     "mentions": [
+      "웨이브 페이지"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "posts": 30,
+   "platforms": {
+    "instagram": 26,
+    "facebook": 4
+   },
+   "stance": {
+    "neutral": 17,
+    "for": 2,
+    "explain": 11
+   },
+   "likes_known": 45842,
+   "comments_known": 14113,
+   "top": [
+    {
+     "id": "soc-0783",
+     "issue": "청년일자리·고용지원(신규 후보)",
+     "platform": "instagram",
+     "author": "이재명",
+     "date": "2025-09-20",
+     "title": "청년 정책 관련 대통령 발언 영상",
+     "stance": "for",
+     "likes": 22000,
+     "comments": 1200,
+     "url": "https://www.instagram.com/reel/DOzglq9gS4X/",
+     "mentions": [
+      "이재명"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 23:54 델타"
+    },
+    {
+     "id": "soc-0795",
+     "issue": "청년일자리·고용지원(신규 후보)",
+     "platform": "instagram",
+     "author": "이재명",
+     "date": "2026-10-20",
+     "title": "청년일자리 첫걸음 보장제 홍보 영상",
+     "stance": "for",
+     "likes": 10000,
+     "comments": 490,
+     "url": "https://www.instagram.com/reel/DetaF8wCRCg/",
+     "mentions": [
+      "이재명"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 23:54 델타"
+    },
+    {
+     "id": "soc-0790",
+     "issue": "청년일자리·고용지원(신규 후보)",
+     "platform": "instagram",
+     "author": "경기톡톡",
+     "date": "2026-06-11",
+     "title": "미취업 청년 지원금 안내 캐러셀",
+     "stance": "neutral",
+     "likes": 3500,
+     "comments": 1100,
+     "url": "https://www.instagram.com/p/DZbZACEk6Mn/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 23:54 델타"
+    }
+   ]
+  },
+  {
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "posts": 30,
+   "platforms": {
+    "instagram": 21,
+    "threads": 9
+   },
+   "stance": {
+    "concern": 9,
+    "neutral": 14,
+    "oppose": 1,
+    "explain": 6
+   },
+   "likes_known": 37919,
+   "comments_known": 4812,
+   "top": [
+    {
+     "id": "soc-1811",
+     "issue": "최저임금·주휴수당(신규 후보)",
+     "platform": "instagram",
+     "author": "트립고잉 tripgoing",
+     "date": "2025-07-11",
+     "title": "최저임금위원회 합의 현장 사진",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 18000,
+     "comments": 580,
+     "url": "https://www.instagram.com/p/DL8pNwJTYGC/",
+     "mentions": [
+      "최저임금위원회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0880",
+     "issue": "최저임금·주휴수당(신규 후보)",
+     "platform": "instagram",
+     "author": "맛집 큐레이터 최대장",
+     "date": "2026-06-12",
+     "title": "노동계 2027 최저임금 13,070원 요구 보도",
+     "stance": "neutral",
+     "likes": 15000,
+     "comments": 3400,
+     "url": "https://www.instagram.com/reel/DZfTO4FzHG3/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0876",
+     "issue": "최저임금·주휴수당(신규 후보)",
+     "platform": "instagram",
+     "author": "eyesmag 아이즈매거진",
+     "date": "2025-07-03",
+     "title": "최저임금위원회 심의 현장",
+     "stance": "neutral",
+     "likes": 2400,
+     "comments": 100,
+     "url": "https://www.instagram.com/p/DLo7ckFJSLW/",
+     "mentions": [
+      "최저임금위원회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "화물 안전운임제(신규 후보)",
+   "posts": 30,
+   "platforms": {
+    "instagram": 18,
+    "threads": 2,
+    "facebook": 10
+   },
+   "stance": {
+    "for": 8,
+    "concern": 4,
+    "neutral": 9,
+    "explain": 8,
+    "support": 1
+   },
+   "likes_known": 410,
+   "comments_known": 94,
+   "top": [
+    {
+     "id": "soc-0922",
+     "issue": "화물 안전운임제(신규 후보)",
+     "platform": "instagram",
+     "author": "일급마이카",
+     "date": "2026-12-15",
+     "title": "컨테이너 안전운임 인상 확정 해설",
+     "stance": "neutral",
+     "likes": 180,
+     "comments": 75,
+     "url": "https://www.instagram.com/reel/Dg9qC5eOZSU/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0915",
+     "issue": "화물 안전운임제(신규 후보)",
+     "platform": "instagram",
+     "author": "윤종오",
+     "date": "2025-07-24",
+     "title": "안전운임제 3년 일몰제 개정안 반대토론",
+     "stance": "for",
+     "likes": 43,
+     "comments": null,
+     "url": "https://www.instagram.com/reel/DMeSlsYTOTw/",
+     "mentions": [
+      "윤종오"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0909",
+     "issue": "화물 안전운임제(신규 후보)",
+     "platform": "instagram",
+     "author": "윤종오",
+     "date": "2025-07-16",
+     "title": "교통법안심사소위 안전운임제 발언",
+     "stance": "for",
+     "likes": 38,
+     "comments": 1,
+     "url": "https://www.instagram.com/p/DMKXARgSXUD/",
+     "mentions": [
+      "윤종오"
+     ],
+     "checked": "2026-12-26",
      "source": "social.search 공개검색"
     }
    ]
@@ -4114,536 +4682,6 @@
      "comments": 320,
      "url": "https://www.instagram.com/reel/DgWRt3ehWY2/",
      "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "의료개혁·의대증원(신규 후보)",
-   "posts": 20,
-   "platforms": {
-    "instagram": 6,
-    "threads": 9,
-    "facebook": 5
-   },
-   "stance": {
-    "neutral": 9,
-    "against": 5,
-    "for": 2,
-    "concern": 4
-   },
-   "likes_known": 585,
-   "comments_known": 59,
-   "top": [
-    {
-     "id": "soc-0271",
-     "issue": "의료개혁·의대증원(신규 후보)",
-     "subissue": "",
-     "platform": "threads",
-     "author": "박춘묵",
-     "date": "2026-12-06",
-     "title": "개원의 1만명 봉직의 전환 프로젝트 비판",
-     "stance": "against",
-     "likes": 150,
-     "comments": 22,
-     "url": "https://www.threads.com/@chun.fm/post/DgmFNBQmJz6",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0280",
-     "issue": "의료개혁·의대증원(신규 후보)",
-     "subissue": "",
-     "platform": "threads",
-     "author": "팔호광장",
-     "date": "2026-12-25",
-     "title": "국민의힘 한국은행 이전을 윤석열 의대 2000명 증원에 비유 비판",
-     "stance": "neutral",
-     "likes": 69,
-     "comments": 5,
-     "url": "https://www.threads.com/@palhosquare/post/DhXMeahE-1v",
-     "mentions": [
-      "국민의힘",
-      "한국은행",
-      "윤석열",
-      "중앙일보"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0270",
-     "issue": "의료개혁·의대증원(신규 후보)",
-     "subissue": "",
-     "platform": "threads",
-     "author": "^3^",
-     "date": "2026-12-06",
-     "title": "의료대란과 2025 의대정원 발표 비판",
-     "stance": "against",
-     "likes": 62,
-     "comments": 3,
-     "url": "https://www.threads.com/@cubic_ks/post/DgmpBI8lsWV",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "소상공인·자영업 지원(신규 후보)",
-   "posts": 20,
-   "platforms": {
-    "instagram": 12,
-    "facebook": 8
-   },
-   "stance": {
-    "neutral": 19,
-    "for": 1
-   },
-   "likes_known": 12808,
-   "comments_known": 205,
-   "top": [
-    {
-     "id": "soc-0858",
-     "issue": "소상공인·자영업 지원(신규 후보)",
-     "platform": "instagram",
-     "author": "일러스트레이터미네이터 keykney(키크니)",
-     "date": "2026-07-07",
-     "title": "새출발기금 이용 후기 웹툰",
-     "stance": "for",
-     "likes": 9900,
-     "comments": 58,
-     "url": "https://www.instagram.com/p/Daexj6-nYyR/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    },
-    {
-     "id": "soc-0857",
-     "issue": "소상공인·자영업 지원(신규 후보)",
-     "platform": "facebook",
-     "author": "대한민국 정부",
-     "date": "2026-12-02",
-     "title": "소상공인 AI도우미 시범 출시 안내",
-     "stance": "neutral",
-     "likes": 1200,
-     "comments": 31,
-     "url": "https://www.facebook.com/hipolicy/posts/pfbid02ekzoufYz4m3VLWuEq5igrtJDa1pwbFze6fuQNHsfsZEWYcHSFWNGH8b9X9Pn6k9Ql",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    },
-    {
-     "id": "soc-0853",
-     "issue": "소상공인·자영업 지원(신규 후보)",
-     "platform": "instagram",
-     "author": "이숨 / 인스타툰",
-     "date": "2026-12-16",
-     "title": "소상공인 정책자금 상환연장 제도 홍보 웹툰",
-     "stance": "neutral",
-     "likes": 530,
-     "comments": 62,
-     "url": "https://www.instagram.com/p/DhAOMN9knZR/",
-     "mentions": [
-      "소상공인시장진흥공단"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    }
-   ]
-  },
-  {
-   "issue": "동물복지·반려동물 정책(신규 후보)",
-   "posts": 19,
-   "platforms": {
-    "facebook": 2,
-    "instagram": 16,
-    "threads": 1
-   },
-   "stance": {
-    "neutral": 12,
-    "for": 2,
-    "concern": 5
-   },
-   "likes_known": 10974,
-   "comments_known": 463,
-   "top": [
-    {
-     "id": "soc-0591",
-     "issue": "동물복지·반려동물 정책(신규 후보)",
-     "platform": "instagram",
-     "author": "김빈 Polithings by BeenKim",
-     "date": "2026-10-02",
-     "title": "동물학대자 사육금지 입법 알림",
-     "stance": "neutral",
-     "likes": 3300,
-     "comments": 82,
-     "url": "https://www.instagram.com/p/Dd9N5rITXUw/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0590",
-     "issue": "동물복지·반려동물 정책(신규 후보)",
-     "platform": "instagram",
-     "author": "동물권행동 카라 공식계정",
-     "date": "2026-10-26",
-     "title": "개정 동물보호법 공포 해설",
-     "stance": "neutral",
-     "likes": 3200,
-     "comments": 210,
-     "url": "https://www.instagram.com/p/De86glcj62I/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0583",
-     "issue": "동물복지·반려동물 정책(신규 후보)",
-     "platform": "instagram",
-     "author": "김하연",
-     "date": "2026-12-20",
-     "title": "길고양이 시민 캠페인 캐러셀",
-     "stance": "concern",
-     "likes": 1400,
-     "comments": 24,
-     "url": "https://www.instagram.com/p/DhKEWPwl-He/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "대형마트·유통규제(신규 후보)",
-   "posts": 19,
-   "platforms": {
-    "instagram": 10,
-    "facebook": 6,
-    "threads": 3
-   },
-   "stance": {
-    "neutral": 11,
-    "against": 4,
-    "for": 4
-   },
-   "likes_known": 2194,
-   "comments_known": 200,
-   "top": [
-    {
-     "id": "soc-0606",
-     "issue": "대형마트·유통규제(신규 후보)",
-     "platform": "facebook",
-     "author": "박은식",
-     "date": "2026-02-07",
-     "title": "쿠팡 키운 대형마트 새벽배송 금지 해제 논의 기사 공유",
-     "stance": "neutral",
-     "likes": 480,
-     "comments": 55,
-     "url": "https://www.facebook.com/bag.eunsig.193712/posts/pfbid0r7XjuPU3LAA6LeopUYCCJTDCTra72nd7yn9gPqAg1JS7aNpRVqHhhBWLaKQyX3Chl",
-     "mentions": [
-      "쿠팡",
-      "매일경제"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0600",
-     "issue": "대형마트·유통규제(신규 후보)",
-     "platform": "instagram",
-     "author": "JTBCNEWS",
-     "date": "2026-07-25",
-     "title": "대형마트 새벽배송 규제 완화 검토 보도",
-     "stance": "neutral",
-     "likes": 280,
-     "comments": 41,
-     "url": "https://www.instagram.com/reel/DbNSGF2D4ln/",
-     "mentions": [
-      "이마트",
-      "롯데마트",
-      "홈플러스"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0603",
-     "issue": "대형마트·유통규제(신규 후보)",
-     "platform": "instagram",
-     "author": "never_again613",
-     "date": "2026-02-05",
-     "title": "쿠팡 키운 대형마트 규제 13년 만에 해제 기사 공유",
-     "stance": "neutral",
-     "likes": 260,
-     "comments": 13,
-     "url": "https://www.instagram.com/p/DUXKho-krol/",
-     "mentions": [
-      "쿠팡",
-      "중앙일보"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "택시·모빌리티 요금(신규 후보)",
-   "posts": 19,
-   "platforms": {
-    "instagram": 10,
-    "facebook": 6,
-    "threads": 3
-   },
-   "stance": {
-    "neutral": 16,
-    "against": 1,
-    "for": 1,
-    "concern": 1
-   },
-   "likes_known": 14685,
-   "comments_known": 820,
-   "top": [
-    {
-     "id": "soc-0712",
-     "issue": "택시·모빌리티 요금(신규 후보)",
-     "platform": "instagram",
-     "author": "BRAINFILLER | 브레인필러",
-     "date": "2026-11-16",
-     "title": "택시 기본요금 4800→5600 인상 보도",
-     "stance": "neutral",
-     "likes": 5300,
-     "comments": 160,
-     "url": "https://www.instagram.com/p/DfyRNsimslF/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    },
-    {
-     "id": "soc-0699",
-     "issue": "택시·모빌리티 요금(신규 후보)",
-     "platform": "instagram",
-     "author": "Feedo I 피도",
-     "date": "2026-11-15",
-     "title": "택시 미터기·교통 체증 사진 게시",
-     "stance": "neutral",
-     "likes": 4400,
-     "comments": 430,
-     "url": "https://www.instagram.com/p/DfwQzcwRBXv/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    },
-    {
-     "id": "soc-0700",
-     "issue": "택시·모빌리티 요금(신규 후보)",
-     "platform": "instagram",
-     "author": "경상도 매거진 | 대구 부산 울산 창원 경북 경남",
-     "date": "2025-02-20",
-     "title": "대구 택시 요금 뉴스 그래픽",
-     "stance": "neutral",
-     "likes": 3600,
-     "comments": 120,
-     "url": "https://www.instagram.com/p/DGSK_SpTGDP/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    }
-   ]
-  },
-  {
-   "issue": "청년일자리·고용지원(신규 후보)",
-   "posts": 19,
-   "platforms": {
-    "instagram": 17,
-    "facebook": 2
-   },
-   "stance": {
-    "neutral": 17,
-    "for": 2
-   },
-   "likes_known": 40452,
-   "comments_known": 4268,
-   "top": [
-    {
-     "id": "soc-0783",
-     "issue": "청년일자리·고용지원(신규 후보)",
-     "platform": "instagram",
-     "author": "이재명",
-     "date": "2025-09-20",
-     "title": "청년 정책 관련 대통령 발언 영상",
-     "stance": "for",
-     "likes": 22000,
-     "comments": 1200,
-     "url": "https://www.instagram.com/reel/DOzglq9gS4X/",
-     "mentions": [
-      "이재명"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    },
-    {
-     "id": "soc-0795",
-     "issue": "청년일자리·고용지원(신규 후보)",
-     "platform": "instagram",
-     "author": "이재명",
-     "date": "2026-10-20",
-     "title": "청년일자리 첫걸음 보장제 홍보 영상",
-     "stance": "for",
-     "likes": 10000,
-     "comments": 490,
-     "url": "https://www.instagram.com/reel/DetaF8wCRCg/",
-     "mentions": [
-      "이재명"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    },
-    {
-     "id": "soc-0790",
-     "issue": "청년일자리·고용지원(신규 후보)",
-     "platform": "instagram",
-     "author": "경기톡톡",
-     "date": "2026-06-11",
-     "title": "미취업 청년 지원금 안내 캐러셀",
-     "stance": "neutral",
-     "likes": 3500,
-     "comments": 1100,
-     "url": "https://www.instagram.com/p/DZbZACEk6Mn/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 23:54 델타"
-    }
-   ]
-  },
-  {
-   "issue": "최저임금·주휴수당(신규 후보)",
-   "posts": 19,
-   "platforms": {
-    "instagram": 13,
-    "threads": 6
-   },
-   "stance": {
-    "concern": 5,
-    "neutral": 14
-   },
-   "likes_known": 19140,
-   "comments_known": 3997,
-   "top": [
-    {
-     "id": "soc-0880",
-     "issue": "최저임금·주휴수당(신규 후보)",
-     "platform": "instagram",
-     "author": "맛집 큐레이터 최대장",
-     "date": "2026-06-12",
-     "title": "노동계 2027 최저임금 13,070원 요구 보도",
-     "stance": "neutral",
-     "likes": 15000,
-     "comments": 3400,
-     "url": "https://www.instagram.com/reel/DZfTO4FzHG3/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0876",
-     "issue": "최저임금·주휴수당(신규 후보)",
-     "platform": "instagram",
-     "author": "eyesmag 아이즈매거진",
-     "date": "2025-07-03",
-     "title": "최저임금위원회 심의 현장",
-     "stance": "neutral",
-     "likes": 2400,
-     "comments": 100,
-     "url": "https://www.instagram.com/p/DLo7ckFJSLW/",
-     "mentions": [
-      "최저임금위원회"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0870",
-     "issue": "최저임금·주휴수당(신규 후보)",
-     "platform": "instagram",
-     "author": "실시간대구",
-     "date": "2025-06-11",
-     "title": "노동계 내년 최저임금 11,500원 요구 보도",
-     "stance": "neutral",
-     "likes": 800,
-     "comments": 190,
-     "url": "https://www.instagram.com/p/DKweNorz1w9/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "화물 안전운임제(신규 후보)",
-   "posts": 19,
-   "platforms": {
-    "instagram": 11,
-    "threads": 1,
-    "facebook": 7
-   },
-   "stance": {
-    "for": 8,
-    "concern": 2,
-    "neutral": 9
-   },
-   "likes_known": 385,
-   "comments_known": 94,
-   "top": [
-    {
-     "id": "soc-0922",
-     "issue": "화물 안전운임제(신규 후보)",
-     "platform": "instagram",
-     "author": "일급마이카",
-     "date": "2026-12-15",
-     "title": "컨테이너 안전운임 인상 확정 해설",
-     "stance": "neutral",
-     "likes": 180,
-     "comments": 75,
-     "url": "https://www.instagram.com/reel/Dg9qC5eOZSU/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0915",
-     "issue": "화물 안전운임제(신규 후보)",
-     "platform": "instagram",
-     "author": "윤종오",
-     "date": "2025-07-24",
-     "title": "안전운임제 3년 일몰제 개정안 반대토론",
-     "stance": "for",
-     "likes": 43,
-     "comments": null,
-     "url": "https://www.instagram.com/reel/DMeSlsYTOTw/",
-     "mentions": [
-      "윤종오"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0909",
-     "issue": "화물 안전운임제(신규 후보)",
-     "platform": "instagram",
-     "author": "윤종오",
-     "date": "2025-07-16",
-     "title": "교통법안심사소위 안전운임제 발언",
-     "stance": "for",
-     "likes": 38,
-     "comments": 1,
-     "url": "https://www.instagram.com/p/DMKXARgSXUD/",
-     "mentions": [
-      "윤종오"
-     ],
      "checked": "2026-12-26",
      "source": "social.search 공개검색"
     }
@@ -34199,6 +34237,1613 @@
    ],
    "checked": "2026-12-26",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1761",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "김민석",
+   "date": "2026-05-29",
+   "title": "사람과 동물이 행복한 사회, 반려동물 정책 발표",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 300,
+   "comments": 74,
+   "url": "https://www.instagram.com/reel/DY50m0_PBhp/",
+   "mentions": [
+    "대한민국 정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1762",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "울산광역시 남구",
+   "date": "2026-03-19",
+   "title": "2026 반려동물 등록비 지원 사업 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 32,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/DWDXk1UkQ-K/",
+   "mentions": [
+    "울산광역시 남구"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1763",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "정원오",
+   "date": "2026-05-10",
+   "title": "반려가족 행복수도 서울 공약",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 190,
+   "comments": 40,
+   "url": "https://www.instagram.com/p/DYJ58HxFPHf/",
+   "mentions": [
+    "서울특별시"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1764",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 법무부",
+   "date": "2026-07-14",
+   "title": "동물은 물건이 아니다 공익 캠페인",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 2400,
+   "comments": 120,
+   "url": "https://www.instagram.com/reel/DaxExNPzfhE/",
+   "mentions": [
+    "법무부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1765",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "박홍근",
+   "date": "2026-10-01",
+   "title": "동물보호법 일부개정법률안 국회 표결",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 840,
+   "comments": 46,
+   "url": "https://www.instagram.com/p/Dd8TnLSzHVq/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1766",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "오세훈 서울특별시장",
+   "date": "2025-10-18",
+   "title": "제2회 서울 동물행복페스타 현장",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 820,
+   "comments": 52,
+   "url": "https://www.instagram.com/p/DP7yu7Yk_2g/",
+   "mentions": [
+    "서울특별시"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1767",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "인사이트 펫",
+   "date": "2025-04-19",
+   "title": "보호소로 위장한 신종 펫샵 규제 입법 추진",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 560,
+   "comments": 5,
+   "url": "https://www.instagram.com/p/DInnYf8BHtc/",
+   "mentions": [
+    "국회",
+    "인사이트 펫"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1768",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "사단법인 코리안독스 (레인보우쉼터)",
+   "date": "2025-02-28",
+   "title": "개식용 종식법 유예 연장안 철회 환영",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 660,
+   "comments": 11,
+   "url": "https://www.instagram.com/p/DGmgFAySn9C/",
+   "mentions": [
+    "사단법인 코리안독스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1769",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "이슈픽",
+   "date": "2026-12-11",
+   "title": "개식용 종식법 시행 앞둔 쟁점 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dgz2t7PCrjf/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1770",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "김하연",
+   "date": "2026-07-27",
+   "title": "동물보호법 제14조 예외 조항 삭제 청원",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3900,
+   "comments": 270,
+   "url": "https://www.instagram.com/p/DbSSDETTiXt/",
+   "mentions": [
+    "청원24",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1771",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "더불어민주당",
+   "date": "2026-05-18",
+   "title": "보호견 보호시설 현장 방문",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 180,
+   "comments": 47,
+   "url": "https://www.instagram.com/p/DYeHm4CkdyC/",
+   "mentions": [
+    "더불어민주당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1772",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "instagram",
+   "author": "전용기",
+   "date": "2025-06-10",
+   "title": "대형마트 의무휴업 공휴일 강제 법안 반대",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 270,
+   "comments": 25,
+   "url": "https://www.instagram.com/p/DKtOpoTTlPF/",
+   "mentions": [
+    "매일경제",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1773",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "facebook",
+   "author": "우원식",
+   "date": "2026-09-11",
+   "title": "대형마트 새벽배송, 누구를 위한 규제완화인가 포럼",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 220,
+   "comments": 29,
+   "url": "https://www.facebook.com/wonshikw/posts/pfbid0xLeSm1C18SqB9tBWxk9CwdUVRJ9H7HdvSvqn2FuCt8T18VaLtvBMu87EtujTVm7Zl",
+   "mentions": [
+    "국회",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1774",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "instagram",
+   "author": "김작가 이슈 | 영상크리에이터",
+   "date": "2026-02-05",
+   "title": "쿠팡만 키운 대형마트 규제 13년 만에 해제 논의",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 490,
+   "comments": 34,
+   "url": "https://www.instagram.com/p/DUXqp4oEdKU/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1775",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "instagram",
+   "author": "뉴닉 | 당신이 궁금한 요즘 뉴스",
+   "date": "2026-02-12",
+   "title": "유통산업발전법 개정 내용 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 82,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DUpTZ9Zj3Vp/",
+   "mentions": [
+    "뉴닉",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1776",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "instagram",
+   "author": "정의당",
+   "date": "2026-02-06",
+   "title": "대형마트 규제완화에 대한 정의당 포스터",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 47,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DUZzLrHEoo6/",
+   "mentions": [
+    "정의당"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1777",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "facebook",
+   "author": "김동현",
+   "date": "2026-05-05",
+   "title": "대형마트 새벽배송 허용 반대 현수막",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 33,
+   "comments": 6,
+   "url": "https://www.facebook.com/soyaturn1/posts/pfbid02QciSSc4Z1PNdYknNbsjog3JzrLmiZHgXeU67YHRbYxNxXMRf5nQvZ1wSRaGfEK2Al",
+   "mentions": [
+    "소상공인",
+    "전통시장"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1778",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "facebook",
+   "author": "박용진",
+   "date": "2026-06-10",
+   "title": "대형마트 주말 의무휴업 규제 역효과 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 260,
+   "comments": 30,
+   "url": "https://www.facebook.com/yongjin.bag/posts/pfbid02siUuzJjkHNLukvba8UgwuSSvPLRiB58nCQwTFzyXtfDokjeKCSmWP9V555bvUaJGl",
+   "mentions": [
+    "대형마트",
+    "전통시장"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1779",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "instagram",
+   "author": "경기도 소상공인연합회",
+   "date": "2026-02-10",
+   "title": "대형마트 새벽배송 관련 국회 기자회견",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 16,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DUjylsND5Tu/",
+   "mentions": [
+    "경기도 소상공인연합회",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1780",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "threads",
+   "author": "손대니",
+   "date": "2026-02-05",
+   "title": "대형마트 야간배송 규제 해제 보도 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 30,
+   "comments": 2,
+   "url": "https://www.threads.com/@dannis_son/post/DUWzMEnE206",
+   "mentions": [
+    "중앙일보"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1781",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "instagram",
+   "author": "별이슈",
+   "date": "2026-02-06",
+   "title": "소상공인 단체, 대형마트 새벽배송에 전통시장 위기 호소",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 260,
+   "comments": 87,
+   "url": "https://www.instagram.com/p/DUarSh-gdAw/",
+   "mentions": [
+    "이데일리",
+    "소상공인 단체"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1782",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "instagram",
+   "author": "자취생으로 살아남기 Magazine",
+   "date": "2025-06-12",
+   "title": "대형마트 의무휴업 법안 쟁점 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 190,
+   "comments": 37,
+   "url": "https://www.instagram.com/p/DKyYDDtpFRd/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1783",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "author": "스파크매거진",
+   "date": "2026-07-14",
+   "title": "택시 미터기 요금 사진 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8800,
+   "comments": 400,
+   "url": "https://www.instagram.com/p/Daw6Bw7TNIx/",
+   "mentions": [
+    "스파크매거진"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1784",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "author": "IAM MAGAZINE | 아이엠 매거진",
+   "date": "2026-06-10",
+   "title": "택시 내부·미터기 야간 사진 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 6100,
+   "comments": 330,
+   "url": "https://www.instagram.com/p/DZaG8YCGiMa/",
+   "mentions": [
+    "아이엠 매거진"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1785",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "author": "*Wave 웨이브 페이지",
+   "date": "2026-11-17",
+   "title": "택시 요금 인상 보도 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 5400,
+   "comments": 330,
+   "url": "https://www.instagram.com/p/Df1o1wfE7OV/",
+   "mentions": [
+    "웨이브 페이지"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1786",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "author": "꿀팁 저장소",
+   "date": "2026-11-17",
+   "title": "택시 미터기·야간 운행 사진 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 110,
+   "comments": 25,
+   "url": "https://www.instagram.com/p/Df0uXEHvGLY/",
+   "mentions": [
+    "꿀팁 저장소"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1787",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "author": "유머꿀꿀🐷 | 꿀정보•이슈•유머",
+   "date": "2026-06-15",
+   "title": "택시 기본요금 변경 이슈 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1300,
+   "comments": 110,
+   "url": "https://www.instagram.com/p/DZmCPhLHQxP/",
+   "mentions": [
+    "유머꿀꿀"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1788",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "facebook",
+   "author": "KNN 뉴스",
+   "date": "2026-06-29",
+   "title": "경남 택시 기본요금 관련 뉴스 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2000,
+   "comments": 26,
+   "url": "https://www.facebook.com/reel/1370157394994289/",
+   "mentions": [
+    "KNN"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1789",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "author": "꿀팁갤러리",
+   "date": "2026-11-16",
+   "title": "서울 카카오T 택시 사진 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 710,
+   "comments": 96,
+   "url": "https://www.instagram.com/p/DfyefWBNvIA/",
+   "mentions": [
+    "카카오T"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1790",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "author": "유머 밈 이슈 매일 업로드😃",
+   "date": "2026-11-28",
+   "title": "택시 기본요금 인상 정보 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1400,
+   "comments": 150,
+   "url": "https://www.instagram.com/p/DgRaPd6DzcF/",
+   "mentions": [
+    "유머 밈 이슈 매일 업로드"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1791",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "author": "언니 리스트",
+   "date": "2026-11-16",
+   "title": "서울 택시 운행 사진 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 750,
+   "comments": 50,
+   "url": "https://www.instagram.com/p/DfyeQt2Trub/",
+   "mentions": [
+    "언니 리스트"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1792",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "author": "하이트립 매거진",
+   "date": "2026-12-09",
+   "title": "택시 요금 인상 정보 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4100,
+   "comments": 420,
+   "url": "https://www.instagram.com/p/Dgt37H0o4mP/",
+   "mentions": [
+    "하이트립 매거진"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1793",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "author": "데이트코스",
+   "date": "2026-11-16",
+   "title": "서울 택시 야간 운행 사진 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 380,
+   "comments": 31,
+   "url": "https://www.instagram.com/p/DfyeTyWy0Hk/",
+   "mentions": [
+    "데이트코스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1794",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 정부",
+   "date": "2026-08-28",
+   "title": "청년 고용지원 정책 홍보 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1300,
+   "comments": 220,
+   "url": "https://www.facebook.com/hipolicy/posts/pfbid0367bNuR1uZBaH9ppFnETaCa2rkCofJ9iYhraonBSnkjyMqhMFmqRh3CXJ9qqokw8Tl",
+   "mentions": [
+    "대한민국 정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1795",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 고용노동부",
+   "date": "2026-07-03",
+   "title": "청년 안정적 일자리 진입 지원 퀴즈 이벤트",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1100,
+   "comments": 1300,
+   "url": "https://www.instagram.com/p/DaUin9zyDwJ/",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1796",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "author": "기획예산처",
+   "date": "2026-12-22",
+   "title": "민생 프로젝트 청년 지원 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 16,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DhPl-jand88/",
+   "mentions": [
+    "기획예산처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1797",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "author": "이준기(세움) | 부동산•경제 전문",
+   "date": "2026-07-29",
+   "title": "2026 청년 근속지원금 최대 720만원 조건 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 330,
+   "comments": 6,
+   "url": "https://www.instagram.com/reel/DbXJz8wPOFN/",
+   "mentions": [
+    "세움"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1798",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 행정안전부",
+   "date": "2026-06-10",
+   "title": "사회연대경제 청년 일경험 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 85,
+   "comments": 8,
+   "url": "https://www.facebook.com/withyou3542/posts/pfbid02gV8mEUzYPMUNTy2TwGNckvGrqwzzM3TLsJ4GXw8y6RftCoMwLDyvsWc5gtTVonddl",
+   "mentions": [
+    "행정안전부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1799",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "author": "재정경제부",
+   "date": "2026-01-16",
+   "title": "2026 경제성장전략 청년편 애니메이션",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 44,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DTkRdPLkpQ8/",
+   "mentions": [
+    "재정경제부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1800",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "author": "육아베스트",
+   "date": "2026-05-11",
+   "title": "미취업 청년 최대 360만원 지원 정책 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 45,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DYMnjimD7fl/",
+   "mentions": [
+    "육아베스트"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1801",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 고용노동부",
+   "date": "2025-08-01",
+   "title": "2025 청년일자리도약장려금 테스트 이벤트",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 870,
+   "comments": 1300,
+   "url": "https://www.instagram.com/p/DMy6kDPJAkr/",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1802",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "author": "메이노트",
+   "date": "2026-11-19",
+   "title": "2027 청년일자리도약장려금 예산안 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 74,
+   "comments": 7,
+   "url": "https://www.instagram.com/reel/Df7GNYixJ5N/",
+   "mentions": [
+    "메이노트",
+    "고용노동부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1803",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "author": "세이리 | 자기계발·청년혜택·절약",
+   "date": "2026-07-15",
+   "title": "2026 청년 취준지원금 총정리 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1500,
+   "comments": 7000,
+   "url": "https://www.instagram.com/reel/Daz1P9RJgcq/",
+   "mentions": [
+    "세이리"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1804",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "author": "상주시(Sangju city)",
+   "date": "2025-04-18",
+   "title": "2025 청년일자리도약장려금 사업 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 26,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DIk2I78zVeP/",
+   "mentions": [
+    "상주시"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1805",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "author": "유머퍼니❤️",
+   "date": "2025-09-21",
+   "title": "주휴수당 폐지 시 2026 급여 영향 밈·인포그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 220,
+   "comments": 13,
+   "url": "https://www.instagram.com/p/DO2jDUXj7Mi/",
+   "mentions": [
+    "근로자"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1806",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "threads",
+   "author": "손승현",
+   "date": "2026-11-28",
+   "title": "주휴수당·포괄임금제 등 폐지 주장",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 16,
+   "comments": 4,
+   "url": "https://www.threads.com/@afg3933/post/DgRV-6RmTia",
+   "mentions": [
+    "근로자",
+    "사업주"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1807",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "author": "자영업 연구소",
+   "date": "2026-07-14",
+   "title": "내년 최저임금 10,700원 확정 소식",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 420,
+   "comments": 150,
+   "url": "https://www.instagram.com/p/Daxs0tQGDwX/",
+   "mentions": [
+    "자영업자"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1808",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "author": "법률사무소 지담",
+   "date": "2025-09-01",
+   "title": "2026년 최저임금 2.9% 인상 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 6,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DOCqsv_k-Ik/",
+   "mentions": [
+    "법률사무소 지담"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1809",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "author": "taylorsewonift",
+   "date": "2026-10-22",
+   "title": "최저임금 인상과 무인화 가속 오마이뉴스 기사 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dewsoa-iccN/",
+   "mentions": [
+    "오마이뉴스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1810",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "author": "짜줌 · 근무표 자동 작성",
+   "date": "2026-10-28",
+   "title": "최저임금 10,700원, 실제 고용비용 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DfCbm5whvSG/",
+   "mentions": [
+    "짜줌"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1811",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "author": "트립고잉 tripgoing",
+   "date": "2025-07-11",
+   "title": "최저임금위원회 합의 현장 사진",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 18000,
+   "comments": 580,
+   "url": "https://www.instagram.com/p/DL8pNwJTYGC/",
+   "mentions": [
+    "최저임금위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1812",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "author": "청년드림 | 취업 · 청년정책 · 꿀팁 · 트렌드",
+   "date": "2025-08-05",
+   "title": "내년 최저임금 등 청년 경제뉴스 요약",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 17,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DM90KQnud3j/",
+   "mentions": [
+    "동아일보"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1813",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "author": "코리안 알파메일",
+   "date": "2026-06-24",
+   "title": "2027 최저임금 노동계 12,000원 vs 경영계 동결 협상 개시 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 96,
+   "comments": 65,
+   "url": "https://www.instagram.com/p/DZ9vFJeD5HV/",
+   "mentions": [
+    "노동계",
+    "경영계"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1814",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "threads",
+   "author": "WIKITREE 위키트리",
+   "date": "2026-07-15",
+   "title": "최저임금위원회 회의 현장 사진",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.threads.com/@wikitree/post/DaywVodlIRE",
+   "mentions": [
+    "최저임금위원회",
+    "위키트리"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1815",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "threads",
+   "author": "HYPEBEAST Korea",
+   "date": "2025-07-03",
+   "title": "내년 최저임금 결정 데이터 브리핑",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.threads.com/@hypebeastkr/post/DLoK0p4BYn6",
+   "mentions": [
+    "HYPEBEAST Korea"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1816",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "author": "지알브로스",
+   "date": "2026-12-11",
+   "title": "안전운임제 적용은 단 2개 품목 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgyxKiwBExe/",
+   "mentions": [
+    "화주",
+    "화물차주"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1817",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "author": "SsangyongF&C",
+   "date": "2026-01-22",
+   "title": "화물차 안전운임제 부활 컨테이너 13.8%·시멘트 16.8% 뉴시스 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 6,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DT0DVruD5RH/",
+   "mentions": [
+    "뉴시스",
+    "SsangyongF&C"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1818",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "facebook",
+   "author": "지알맨",
+   "date": "2026-12-25",
+   "title": "안전운임제 왜 효과가 없나 토론",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/1092066817226874/",
+   "mentions": [
+    "화물차주"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1819",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "facebook",
+   "author": "원시",
+   "date": "2025-03-09",
+   "title": "안전운임제 일몰 이후 현장실태조사 인포그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.facebook.com/nj.wonshe/posts/pfbid0zbHZq2xJ9uujoq95AgDDjUJkPK3ouiQusTMcAiA58Wja9VLkQtrwSpi6grS4AdkWl",
+   "mentions": [
+    "화물차주"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1820",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "author": "TERRAPOST",
+   "date": "2026-01-09",
+   "title": "2026년 화물차 안전운임 제도 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DTRYQnOk9SU/",
+   "mentions": [
+    "TERRAPOST"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1821",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "author": "⚊⚊⚊⚊⚊⚊⚊⚊⚊",
+   "date": "2025-07-17",
+   "title": "일몰제 안전운임제 재도입에 화물연대 분노 보도",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DMM4_LPRu1v/",
+   "mentions": [
+    "화물연대"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1822",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "author": "로지브리지",
+   "date": "2025-10-22",
+   "title": "안전운임제 재도입 결정 이재명 대통령 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DQGEa4QgVZE/",
+   "mentions": [
+    "이재명",
+    "로지브리지"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1823",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "author": "특송 포워딩 전자상거래 풀필먼트 자이언트네트워크그룹",
+   "date": "2026-01-22",
+   "title": "2026~2028 컨테이너·시멘트 안전운임제 재시행 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DTy8YYhEt8v/",
+   "mentions": [
+    "자이언트네트워크그룹"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1824",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "facebook",
+   "author": "삼원종합물류",
+   "date": "2026-10-28",
+   "title": "안전운임제 기준 미만 운임 시 과태료 기업 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid031J9o1yw7cusXdejZmtZ7JJTXmNncsi6Z43AyphWHNHDS5ywbUobaM76neVnduLGl&id=61595432352947",
+   "mentions": [
+    "삼원종합물류"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1825",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "author": "화물차 주차장 트럭베이스",
+   "date": "2026-12-09",
+   "title": "2027 안전운임 결의 적용 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgtPrPBk4cV/",
+   "mentions": [
+    "트럭베이스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1826",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "threads",
+   "author": "화물차 정산노트",
+   "date": "2026-12-26",
+   "title": "2027년 1월 1일 화물 규제 변경·과태료 브리핑",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@leerown1004/post/DhY3g0kHZZo",
+   "mentions": [
+    "화물차주"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1827",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2025-11-28",
+   "title": "윤석열 정부 의대정원 2000명 정책 배경 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1100,
+   "comments": 110,
+   "url": "https://www.instagram.com/reel/DRlZU-HjSyh/",
+   "mentions": [
+    "대한민국정부",
+    "JTBC"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1828",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "facebook",
+   "author": "Jaehun Jung",
+   "date": "2026-02-18",
+   "title": "의대정원 논쟁과 인력추계 어려움 성찰",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 290,
+   "comments": 40,
+   "url": "https://www.facebook.com/jaehun.jung.md/posts/pfbid0uu8aQ737wR3e9GPhyLghp6piScfJT2yA1zqN86U191taRi3Sj3rGLRbpoxwTG6SFl",
+   "mentions": [
+    "대한민국정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1829",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "성대신문",
+   "date": "2025-04-18",
+   "title": "의과대학 입구 사진과 의대 관련 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 15,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DIlU5aev1jS/",
+   "mentions": [
+    "성균관대학교 의과대학",
+    "성대신문"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1830",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "의협신문 뉴스",
+   "date": "2025-02-14",
+   "title": "한국의사 근무일수 기준 미래 의사공급 인포그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 71,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DGCSUCRSVcR/",
+   "mentions": [
+    "대한의사협회",
+    "의협신문"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1831",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "facebook",
+   "author": "대한의사협회",
+   "date": "2026-02-02",
+   "title": "의협 KMA TV 의대생 대표 김동균 출연 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 25,
+   "comments": 2,
+   "url": "https://www.facebook.com/reel/932038469160249/",
+   "mentions": [
+    "대한의사협회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1832",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "전자신문 교육법인 에듀플러스",
+   "date": "2025-02-17",
+   "title": "이국종 교수 의대증원은 근본해결 아니라는 논평",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DGJqKG8zV1T/",
+   "mentions": [
+    "전자신문"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1833",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "대한한의사협회",
+   "date": "2025-03-21",
+   "title": "의대생 교육공간 부족 해결 제안 한의신문 보도",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 79,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DHdH0XuSKBb/",
+   "mentions": [
+    "대한한의사협회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1834",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 보건복지부(복지부)",
+   "date": "2026-09-23",
+   "title": "의사인력 양성 기반 강화 홍보 포스터",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 73,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DdnqgJQEzwn/",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1835",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "중앙일보 joongangilbo",
+   "date": "2025-11-27",
+   "title": "의대증원 국정감사 장면 발췌 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 28,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DRjOhiWibcB/",
+   "mentions": [
+    "중앙일보",
+    "대한민국정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1836",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "대한의사협회",
+   "date": "2026-02-03",
+   "title": "합리적 의대정원 정책 촉구 전국의사대표자대회",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 16,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DUSb1aQGJMo/",
+   "mentions": [
+    "대한의사협회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1837",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "광주MBC",
+   "date": "2026-11-04",
+   "title": "국립순천대학교 의대 신설 정원 60명 확정 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DfUEMMYEirG/",
+   "mentions": [
+    "국립순천대학교",
+    "교육부",
+    "광주MBC"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1838",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 행정안전부",
+   "date": "2026-10-29",
+   "title": "혜택알리미 소상공인 운영지원 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 19,
+   "comments": 1,
+   "url": "https://www.facebook.com/withyou3542/posts/pfbid0FwF1WjkJE96P8Q4SFdsAPbfUje7MbywgSJXcM2ACjdgAr7G2qdGud8oUHydT2jpYl",
+   "mentions": [
+    "행정안전부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1839",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "instagram",
+   "author": "지금24 | 지원금24 정부 복지 알림",
+   "date": "2025-05-27",
+   "title": "자영업자가 알아야 할 지원제도 안내 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3700,
+   "comments": 11000,
+   "url": "https://www.instagram.com/reel/DKJVYU5vQWT/",
+   "mentions": [
+    "지원금24"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1840",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "instagram",
+   "author": "최산도",
+   "date": "2025-06-05",
+   "title": "자영업자는 꼭 봐야되는 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 19000,
+   "comments": 590,
+   "url": "https://www.instagram.com/reel/DKhQR8nJfMz/",
+   "mentions": [
+    "자영업자"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1841",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 금융위원회",
+   "date": "2026-09-03",
+   "title": "소상공인 특화 신용평가 SCB 제도 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 30,
+   "comments": 3,
+   "url": "https://www.facebook.com/fsckorea/posts/pfbid05424DS1a5gVqHCmehDPzD47crAikQ2KbpUeFMMyYL3e7rzCdF2wD6gGupfme4bmal",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1842",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "instagram",
+   "author": "오찬용 정책자금 경영컨설팅 찬스솔루션",
+   "date": "2026-10-17",
+   "title": "폐업 소상공인 재도전특별자금 정책대출 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 140,
+   "comments": 420,
+   "url": "https://www.instagram.com/p/DemH_F4khBV/",
+   "mentions": [
+    "찬스솔루션"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1843",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "instagram",
+   "author": "부산광역시",
+   "date": "2026-10-07",
+   "title": "부산 민생 100일 비상대책 소상공인 인터뷰",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 150,
+   "comments": 5,
+   "url": "https://www.instagram.com/reel/DeMAhx8xhM0/",
+   "mentions": [
+    "부산광역시"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1844",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "instagram",
+   "author": "박수영",
+   "date": "2026-09-30",
+   "title": "폐업 현수막 상가 앞 자영업 위기 분석",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1300,
+   "comments": 51,
+   "url": "https://www.instagram.com/reel/Dd5_BBwz43B/",
+   "mentions": [
+    "자영업자"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1845",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "instagram",
+   "author": "티비조선",
+   "date": "2026-12-11",
+   "title": "장사도 빚 폐업도 빚 자영업 붕괴 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 950,
+   "comments": 130,
+   "url": "https://www.instagram.com/reel/DgzBM0rDiK5/",
+   "mentions": [
+    "티비조선"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1846",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2026-12-15",
+   "title": "선거 때만 챙기는 골목상권 소상공인 어려움 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 570,
+   "comments": 59,
+   "url": "https://www.instagram.com/reel/Dg-Fl7yFGT_/",
+   "mentions": [
+    "JTBC",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1847",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "threads",
+   "author": "유정화",
+   "date": "2026-12-18",
+   "title": "2026 상반기 자영업 경제위기 노컷뉴스 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 270,
+   "comments": 5,
+   "url": "https://www.threads.com/@love_yjh80/post/DhDvzA5EgwS",
+   "mentions": [
+    "노컷뉴스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1848",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "threads",
+   "author": "세무사 지창용 | 창조하는 세무",
+   "date": "2026-03-11",
+   "title": "연간 폐업 100만명 자영업 환경 악화 경고",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 13,
+   "comments": null,
+   "url": "https://www.threads.com/@creatax_/post/DVu3rFkkYbe",
+   "mentions": [
+    "자영업자"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -44551,12 +46196,804 @@
    "platform": "instagram",
    "date": "2026-01-14",
    "url": "https://www.instagram.com/p/DTemISeEYnj/"
+  },
+  {
+   "from_": "김민석",
+   "to": "대한민국 정부",
+   "rel": "mentions",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-05-29",
+   "url": "https://www.instagram.com/reel/DY50m0_PBhp/"
+  },
+  {
+   "from_": "울산광역시 남구",
+   "to": "울산광역시 남구",
+   "rel": "mentions",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-19",
+   "url": "https://www.instagram.com/p/DWDXk1UkQ-K/"
+  },
+  {
+   "from_": "정원오",
+   "to": "서울특별시",
+   "rel": "mentions",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-05-10",
+   "url": "https://www.instagram.com/p/DYJ58HxFPHf/"
+  },
+  {
+   "from_": "대한민국 법무부",
+   "to": "법무부",
+   "rel": "mentions",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-14",
+   "url": "https://www.instagram.com/reel/DaxExNPzfhE/"
+  },
+  {
+   "from_": "박홍근",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-01",
+   "url": "https://www.instagram.com/p/Dd8TnLSzHVq/"
+  },
+  {
+   "from_": "오세훈 서울특별시장",
+   "to": "서울특별시",
+   "rel": "mentions",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-10-18",
+   "url": "https://www.instagram.com/p/DP7yu7Yk_2g/"
+  },
+  {
+   "from_": "인사이트 펫",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-04-19",
+   "url": "https://www.instagram.com/p/DInnYf8BHtc/"
+  },
+  {
+   "from_": "사단법인 코리안독스 (레인보우쉼터)",
+   "to": "사단법인 코리안독스",
+   "rel": "mentions",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-02-28",
+   "url": "https://www.instagram.com/p/DGmgFAySn9C/"
+  },
+  {
+   "from_": "이슈픽",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-11",
+   "url": "https://www.instagram.com/p/Dgz2t7PCrjf/"
+  },
+  {
+   "from_": "김하연",
+   "to": "청원24",
+   "rel": "mentions",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-27",
+   "url": "https://www.instagram.com/p/DbSSDETTiXt/"
+  },
+  {
+   "from_": "더불어민주당",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-05-18",
+   "url": "https://www.instagram.com/p/DYeHm4CkdyC/"
+  },
+  {
+   "from_": "전용기",
+   "to": "매일경제",
+   "rel": "mentions",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-10",
+   "url": "https://www.instagram.com/p/DKtOpoTTlPF/"
+  },
+  {
+   "from_": "우원식",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-09-11",
+   "url": "https://www.facebook.com/wonshikw/posts/pfbid0xLeSm1C18SqB9tBWxk9CwdUVRJ9H7HdvSvqn2FuCt8T18VaLtvBMu87EtujTVm7Zl"
+  },
+  {
+   "from_": "김작가 이슈 | 영상크리에이터",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-05",
+   "url": "https://www.instagram.com/p/DUXqp4oEdKU/"
+  },
+  {
+   "from_": "뉴닉 | 당신이 궁금한 요즘 뉴스",
+   "to": "뉴닉",
+   "rel": "mentions",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-12",
+   "url": "https://www.instagram.com/p/DUpTZ9Zj3Vp/"
+  },
+  {
+   "from_": "정의당",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-06",
+   "url": "https://www.instagram.com/p/DUZzLrHEoo6/"
+  },
+  {
+   "from_": "김동현",
+   "to": "소상공인",
+   "rel": "mentions",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-05-05",
+   "url": "https://www.facebook.com/soyaturn1/posts/pfbid02QciSSc4Z1PNdYknNbsjog3JzrLmiZHgXeU67YHRbYxNxXMRf5nQvZ1wSRaGfEK2Al"
+  },
+  {
+   "from_": "박용진",
+   "to": "대형마트",
+   "rel": "mentions",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-06-10",
+   "url": "https://www.facebook.com/yongjin.bag/posts/pfbid02siUuzJjkHNLukvba8UgwuSSvPLRiB58nCQwTFzyXtfDokjeKCSmWP9V555bvUaJGl"
+  },
+  {
+   "from_": "경기도 소상공인연합회",
+   "to": "경기도 소상공인연합회",
+   "rel": "mentions",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-10",
+   "url": "https://www.instagram.com/p/DUjylsND5Tu/"
+  },
+  {
+   "from_": "손대니",
+   "to": "중앙일보",
+   "rel": "mentions",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-02-05",
+   "url": "https://www.threads.com/@dannis_son/post/DUWzMEnE206"
+  },
+  {
+   "from_": "별이슈",
+   "to": "이데일리",
+   "rel": "mentions",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-06",
+   "url": "https://www.instagram.com/p/DUarSh-gdAw/"
+  },
+  {
+   "from_": "자취생으로 살아남기 Magazine",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-12",
+   "url": "https://www.instagram.com/p/DKyYDDtpFRd/"
+  },
+  {
+   "from_": "스파크매거진",
+   "to": "스파크매거진",
+   "rel": "mentions",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-14",
+   "url": "https://www.instagram.com/p/Daw6Bw7TNIx/"
+  },
+  {
+   "from_": "IAM MAGAZINE | 아이엠 매거진",
+   "to": "아이엠 매거진",
+   "rel": "mentions",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-06-10",
+   "url": "https://www.instagram.com/p/DZaG8YCGiMa/"
+  },
+  {
+   "from_": "*Wave 웨이브 페이지",
+   "to": "웨이브 페이지",
+   "rel": "mentions",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-17",
+   "url": "https://www.instagram.com/p/Df1o1wfE7OV/"
+  },
+  {
+   "from_": "꿀팁 저장소",
+   "to": "꿀팁 저장소",
+   "rel": "mentions",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-17",
+   "url": "https://www.instagram.com/p/Df0uXEHvGLY/"
+  },
+  {
+   "from_": "유머꿀꿀🐷 | 꿀정보•이슈•유머",
+   "to": "유머꿀꿀",
+   "rel": "mentions",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-06-15",
+   "url": "https://www.instagram.com/p/DZmCPhLHQxP/"
+  },
+  {
+   "from_": "KNN 뉴스",
+   "to": "KNN",
+   "rel": "mentions",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-06-29",
+   "url": "https://www.facebook.com/reel/1370157394994289/"
+  },
+  {
+   "from_": "꿀팁갤러리",
+   "to": "카카오T",
+   "rel": "mentions",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-16",
+   "url": "https://www.instagram.com/p/DfyefWBNvIA/"
+  },
+  {
+   "from_": "유머 밈 이슈 매일 업로드😃",
+   "to": "유머 밈 이슈 매일 업로드",
+   "rel": "mentions",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-28",
+   "url": "https://www.instagram.com/p/DgRaPd6DzcF/"
+  },
+  {
+   "from_": "언니 리스트",
+   "to": "언니 리스트",
+   "rel": "mentions",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-16",
+   "url": "https://www.instagram.com/p/DfyeQt2Trub/"
+  },
+  {
+   "from_": "하이트립 매거진",
+   "to": "하이트립 매거진",
+   "rel": "mentions",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-09",
+   "url": "https://www.instagram.com/p/Dgt37H0o4mP/"
+  },
+  {
+   "from_": "데이트코스",
+   "to": "데이트코스",
+   "rel": "mentions",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-16",
+   "url": "https://www.instagram.com/p/DfyeTyWy0Hk/"
+  },
+  {
+   "from_": "대한민국 정부",
+   "to": "대한민국 정부",
+   "rel": "mentions",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-08-28",
+   "url": "https://www.facebook.com/hipolicy/posts/pfbid0367bNuR1uZBaH9ppFnETaCa2rkCofJ9iYhraonBSnkjyMqhMFmqRh3CXJ9qqokw8Tl"
+  },
+  {
+   "from_": "대한민국 고용노동부",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-03",
+   "url": "https://www.instagram.com/p/DaUin9zyDwJ/"
+  },
+  {
+   "from_": "기획예산처",
+   "to": "기획예산처",
+   "rel": "mentions",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhPl-jand88/"
+  },
+  {
+   "from_": "이준기(세움) | 부동산•경제 전문",
+   "to": "세움",
+   "rel": "mentions",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-29",
+   "url": "https://www.instagram.com/reel/DbXJz8wPOFN/"
+  },
+  {
+   "from_": "대한민국 행정안전부",
+   "to": "행정안전부",
+   "rel": "mentions",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-06-10",
+   "url": "https://www.facebook.com/withyou3542/posts/pfbid02gV8mEUzYPMUNTy2TwGNckvGrqwzzM3TLsJ4GXw8y6RftCoMwLDyvsWc5gtTVonddl"
+  },
+  {
+   "from_": "재정경제부",
+   "to": "재정경제부",
+   "rel": "mentions",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-16",
+   "url": "https://www.instagram.com/reel/DTkRdPLkpQ8/"
+  },
+  {
+   "from_": "육아베스트",
+   "to": "육아베스트",
+   "rel": "mentions",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-05-11",
+   "url": "https://www.instagram.com/p/DYMnjimD7fl/"
+  },
+  {
+   "from_": "대한민국 고용노동부",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-01",
+   "url": "https://www.instagram.com/p/DMy6kDPJAkr/"
+  },
+  {
+   "from_": "메이노트",
+   "to": "메이노트",
+   "rel": "mentions",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-19",
+   "url": "https://www.instagram.com/reel/Df7GNYixJ5N/"
+  },
+  {
+   "from_": "세이리 | 자기계발·청년혜택·절약",
+   "to": "세이리",
+   "rel": "mentions",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-15",
+   "url": "https://www.instagram.com/reel/Daz1P9RJgcq/"
+  },
+  {
+   "from_": "상주시(Sangju city)",
+   "to": "상주시",
+   "rel": "mentions",
+   "issue": "청년일자리·고용지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-04-18",
+   "url": "https://www.instagram.com/p/DIk2I78zVeP/"
+  },
+  {
+   "from_": "유머퍼니❤️",
+   "to": "근로자",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-21",
+   "url": "https://www.instagram.com/p/DO2jDUXj7Mi/"
+  },
+  {
+   "from_": "손승현",
+   "to": "근로자",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "threads",
+   "date": "2026-11-28",
+   "url": "https://www.threads.com/@afg3933/post/DgRV-6RmTia"
+  },
+  {
+   "from_": "자영업 연구소",
+   "to": "자영업자",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-14",
+   "url": "https://www.instagram.com/p/Daxs0tQGDwX/"
+  },
+  {
+   "from_": "법률사무소 지담",
+   "to": "법률사무소 지담",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-01",
+   "url": "https://www.instagram.com/reel/DOCqsv_k-Ik/"
+  },
+  {
+   "from_": "taylorsewonift",
+   "to": "오마이뉴스",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-22",
+   "url": "https://www.instagram.com/p/Dewsoa-iccN/"
+  },
+  {
+   "from_": "짜줌 · 근무표 자동 작성",
+   "to": "짜줌",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-28",
+   "url": "https://www.instagram.com/reel/DfCbm5whvSG/"
+  },
+  {
+   "from_": "트립고잉 tripgoing",
+   "to": "최저임금위원회",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-11",
+   "url": "https://www.instagram.com/p/DL8pNwJTYGC/"
+  },
+  {
+   "from_": "청년드림 | 취업 · 청년정책 · 꿀팁 · 트렌드",
+   "to": "동아일보",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-05",
+   "url": "https://www.instagram.com/p/DM90KQnud3j/"
+  },
+  {
+   "from_": "코리안 알파메일",
+   "to": "노동계",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-06-24",
+   "url": "https://www.instagram.com/p/DZ9vFJeD5HV/"
+  },
+  {
+   "from_": "WIKITREE 위키트리",
+   "to": "최저임금위원회",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "threads",
+   "date": "2026-07-15",
+   "url": "https://www.threads.com/@wikitree/post/DaywVodlIRE"
+  },
+  {
+   "from_": "HYPEBEAST Korea",
+   "to": "HYPEBEAST Korea",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "threads",
+   "date": "2025-07-03",
+   "url": "https://www.threads.com/@hypebeastkr/post/DLoK0p4BYn6"
+  },
+  {
+   "from_": "지알브로스",
+   "to": "화주",
+   "rel": "mentions",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-11",
+   "url": "https://www.instagram.com/reel/DgyxKiwBExe/"
+  },
+  {
+   "from_": "SsangyongF&C",
+   "to": "뉴시스",
+   "rel": "mentions",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-22",
+   "url": "https://www.instagram.com/p/DT0DVruD5RH/"
+  },
+  {
+   "from_": "지알맨",
+   "to": "화물차주",
+   "rel": "mentions",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-25",
+   "url": "https://www.facebook.com/reel/1092066817226874/"
+  },
+  {
+   "from_": "원시",
+   "to": "화물차주",
+   "rel": "mentions",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-03-09",
+   "url": "https://www.facebook.com/nj.wonshe/posts/pfbid0zbHZq2xJ9uujoq95AgDDjUJkPK3ouiQusTMcAiA58Wja9VLkQtrwSpi6grS4AdkWl"
+  },
+  {
+   "from_": "TERRAPOST",
+   "to": "TERRAPOST",
+   "rel": "mentions",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-09",
+   "url": "https://www.instagram.com/p/DTRYQnOk9SU/"
+  },
+  {
+   "from_": "⚊⚊⚊⚊⚊⚊⚊⚊⚊",
+   "to": "화물연대",
+   "rel": "mentions",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-17",
+   "url": "https://www.instagram.com/reel/DMM4_LPRu1v/"
+  },
+  {
+   "from_": "로지브리지",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-10-22",
+   "url": "https://www.instagram.com/reel/DQGEa4QgVZE/"
+  },
+  {
+   "from_": "특송 포워딩 전자상거래 풀필먼트 자이언트네트워크그룹",
+   "to": "자이언트네트워크그룹",
+   "rel": "mentions",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-22",
+   "url": "https://www.instagram.com/reel/DTy8YYhEt8v/"
+  },
+  {
+   "from_": "삼원종합물류",
+   "to": "삼원종합물류",
+   "rel": "mentions",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-28",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid031J9o1yw7cusXdejZmtZ7JJTXmNncsi6Z43AyphWHNHDS5ywbUobaM76neVnduLGl&id=61595432352947"
+  },
+  {
+   "from_": "화물차 주차장 트럭베이스",
+   "to": "트럭베이스",
+   "rel": "mentions",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-09",
+   "url": "https://www.instagram.com/p/DgtPrPBk4cV/"
+  },
+  {
+   "from_": "화물차 정산노트",
+   "to": "화물차주",
+   "rel": "mentions",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-26",
+   "url": "https://www.threads.com/@leerown1004/post/DhY3g0kHZZo"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "대한민국정부",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-11-28",
+   "url": "https://www.instagram.com/reel/DRlZU-HjSyh/"
+  },
+  {
+   "from_": "Jaehun Jung",
+   "to": "대한민국정부",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-02-18",
+   "url": "https://www.facebook.com/jaehun.jung.md/posts/pfbid0uu8aQ737wR3e9GPhyLghp6piScfJT2yA1zqN86U191taRi3Sj3rGLRbpoxwTG6SFl"
+  },
+  {
+   "from_": "성대신문",
+   "to": "성균관대학교 의과대학",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-04-18",
+   "url": "https://www.instagram.com/p/DIlU5aev1jS/"
+  },
+  {
+   "from_": "의협신문 뉴스",
+   "to": "대한의사협회",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-02-14",
+   "url": "https://www.instagram.com/p/DGCSUCRSVcR/"
+  },
+  {
+   "from_": "대한의사협회",
+   "to": "대한의사협회",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-02-02",
+   "url": "https://www.facebook.com/reel/932038469160249/"
+  },
+  {
+   "from_": "전자신문 교육법인 에듀플러스",
+   "to": "전자신문",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-02-17",
+   "url": "https://www.instagram.com/reel/DGJqKG8zV1T/"
+  },
+  {
+   "from_": "대한한의사협회",
+   "to": "대한한의사협회",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-21",
+   "url": "https://www.instagram.com/reel/DHdH0XuSKBb/"
+  },
+  {
+   "from_": "대한민국 보건복지부(복지부)",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-23",
+   "url": "https://www.instagram.com/p/DdnqgJQEzwn/"
+  },
+  {
+   "from_": "중앙일보 joongangilbo",
+   "to": "중앙일보",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-11-27",
+   "url": "https://www.instagram.com/reel/DRjOhiWibcB/"
+  },
+  {
+   "from_": "대한의사협회",
+   "to": "대한의사협회",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-03",
+   "url": "https://www.instagram.com/reel/DUSb1aQGJMo/"
+  },
+  {
+   "from_": "광주MBC",
+   "to": "국립순천대학교",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-04",
+   "url": "https://www.instagram.com/reel/DfUEMMYEirG/"
+  },
+  {
+   "from_": "대한민국 행정안전부",
+   "to": "행정안전부",
+   "rel": "mentions",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-29",
+   "url": "https://www.facebook.com/withyou3542/posts/pfbid0FwF1WjkJE96P8Q4SFdsAPbfUje7MbywgSJXcM2ACjdgAr7G2qdGud8oUHydT2jpYl"
+  },
+  {
+   "from_": "지금24 | 지원금24 정부 복지 알림",
+   "to": "지원금24",
+   "rel": "mentions",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-05-27",
+   "url": "https://www.instagram.com/reel/DKJVYU5vQWT/"
+  },
+  {
+   "from_": "최산도",
+   "to": "자영업자",
+   "rel": "mentions",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-05",
+   "url": "https://www.instagram.com/reel/DKhQR8nJfMz/"
+  },
+  {
+   "from_": "대한민국 금융위원회",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-09-03",
+   "url": "https://www.facebook.com/fsckorea/posts/pfbid05424DS1a5gVqHCmehDPzD47crAikQ2KbpUeFMMyYL3e7rzCdF2wD6gGupfme4bmal"
+  },
+  {
+   "from_": "오찬용 정책자금 경영컨설팅 찬스솔루션",
+   "to": "찬스솔루션",
+   "rel": "mentions",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-17",
+   "url": "https://www.instagram.com/p/DemH_F4khBV/"
+  },
+  {
+   "from_": "부산광역시",
+   "to": "부산광역시",
+   "rel": "mentions",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-07",
+   "url": "https://www.instagram.com/reel/DeMAhx8xhM0/"
+  },
+  {
+   "from_": "박수영",
+   "to": "자영업자",
+   "rel": "mentions",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-30",
+   "url": "https://www.instagram.com/reel/Dd5_BBwz43B/"
+  },
+  {
+   "from_": "티비조선",
+   "to": "티비조선",
+   "rel": "mentions",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-11",
+   "url": "https://www.instagram.com/reel/DgzBM0rDiK5/"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "JTBC",
+   "rel": "mentions",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-15",
+   "url": "https://www.instagram.com/reel/Dg-Fl7yFGT_/"
+  },
+  {
+   "from_": "유정화",
+   "to": "노컷뉴스",
+   "rel": "mentions",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-18",
+   "url": "https://www.threads.com/@love_yjh80/post/DhDvzA5EgwS"
+  },
+  {
+   "from_": "세무사 지창용 | 창조하는 세무",
+   "to": "자영업자",
+   "rel": "mentions",
+   "issue": "소상공인·자영업 지원(신규 후보)",
+   "platform": "threads",
+   "date": "2026-03-11",
+   "url": "https://www.threads.com/@creatax_/post/DVu3rFkkYbe"
   }
  ],
  "totals": {
-  "posts": 1760,
+  "posts": 1848,
   "channels": 12,
   "collecting": 3,
-  "edges": 1150
+  "edges": 1238
  }
 }
