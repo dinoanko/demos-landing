@@ -1,0 +1,3393 @@
+{
+  "meta": {
+    "title": "판세 마스터 융화 엔진 v1 — 12개 통제 관계 Statements + resolver(Linker)",
+    "generated_at": "2026-12-27T01:11:52+09:00",
+    "as_of": "2026-12-27",
+    "engine": "panse/fusion/{resolver.py,build_master_fusion.py}",
+    "inputs": "DART 2,775사 타법인출자·최대주주·임원 / 공정위 3종 / PRISM 7,965 / 빅카인즈 소송·로펌 27,757행 / 판세 라이브 정본",
+    "original_files_untouched": true
+  },
+  "resolver": {
+    "candidate_records": 124005,
+    "canonical_entities": 107502,
+    "merged_records": 16503,
+    "judgments": {
+      "POSITIVE": 16503,
+      "NEGATIVE": 61,
+      "UNSURE": 15015
+    },
+    "linker_aliases": 149718,
+    "unsure_total": 10600,
+    "unsure_by_type": {
+      "name_conflict": 27,
+      "homonym_person": 9593,
+      "cross_kind_name": 191,
+      "family_candidate": 400,
+      "weak_alias_blocked": 1,
+      "dart_target_ambiguous": 388
+    },
+    "entities_by_kind": {
+      "org": 10649,
+      "person": 47923,
+      "gov": 329,
+      "research": 2538,
+      "project": 7965,
+      "court": 48,
+      "lawfirm": 75,
+      "company": 37252,
+      "group": 290,
+      "party": 42,
+      "issue": 391
+    },
+    "notes": {
+      "prism_inst_unique": 259,
+      "prism_rsch_unique": 2759,
+      "prism_projects": 7965,
+      "entities_master_records": 9000,
+      "dart_universe_source": "/workspace/.tmp/dart-cross-20261226/universe.json",
+      "dart_universe_records": 2775,
+      "dart_otr_unique_target_names": 27299,
+      "dart_otr_weak_skipped_rows": 3393,
+      "dart_hyslr_unique_holders": 14152,
+      "dart_hyslr_weak_skipped_rows": 5618,
+      "dart_exctv_unique_directors": 31397,
+      "extra_org_records": 473,
+      "lawmakers_persons": 1500,
+      "parties": 42,
+      "people_unique_names": 1571,
+      "homonym_person_names": 9593,
+      "cross_kind_name_collisions": 191,
+      "family_candidates_total": 5523
+    }
+  },
+  "sources": [
+    {
+      "source": "dart:otr",
+      "path": "dart-cross-network-20261226/dart-otr-cpr-invstmnt-{,-part2-}20261226.json",
+      "status": "loaded",
+      "rows_read": 33368,
+      "edges_created": 29735,
+      "merged_or_skipped": 3633,
+      "skipped_breakdown": {
+        "dst_unresolved": 3399
+      },
+      "note": "타법인 출자현황 (2025 사업보고서). (src=출자법인, dst=피출자법인) 쌍으로 집계 — 지분율 합산·장부가 합산."
+    },
+    {
+      "source": "dart:hyslr",
+      "path": "dart-cross-network-20261226/dart-hyslr-{,-part2-}20261226.json",
+      "status": "loaded",
+      "rows_read": 24823,
+      "edges_created": 18856,
+      "merged_or_skipped": 5967,
+      "skipped_breakdown": {
+        "placeholder_total_row": 5612,
+        "holder_unresolved": 14
+      },
+      "note": "최대주주 현황 → (주주, 회사) 쌍 집계. 합계(계) 행 및 자리표시자 제외. weight=종류주식별 최대 지분율."
+    },
+    {
+      "source": "dart:exctv",
+      "path": "dart-cross-network-20261226/dart-exctv-{,-part2-}20261226.json",
+      "status": "loaded",
+      "rows_read": 33426,
+      "edges_created": 33318,
+      "merged_or_skipped": 108,
+      "skipped_breakdown": {},
+      "note": "임원 현황 → (임원, 회사) 직위(사외이사·사내이사·감사 등). director_id 해시 기준 개인 식별."
+    },
+    {
+      "source": "ftc:designated_groups",
+      "path": "ftc-group-api-20261226/ftc-designated-groups-20261226.jsonl",
+      "status": "loaded",
+      "rows_read": 102,
+      "edges_created": 102,
+      "merged_or_skipped": 0,
+      "skipped_breakdown": {},
+      "note": "지정된 대규모기업집단 102. 동일인(총수) → 기업집단 ownership 엣지 + 기업집단 엔티티."
+    },
+    {
+      "source": "ftc:shareholders",
+      "path": "ftc-group-api-20261226/ownership-edges.json",
+      "status": "loaded",
+      "rows_read": 8692,
+      "edges_created": 5530,
+      "merged_or_skipped": 3162,
+      "skipped_breakdown": {
+        "placeholder_shareholder": 3155
+      },
+      "note": "대규모기업집단 소속회사 주주현황 → ownership. 자리표시자(기타·친족·임원 등) 제외. (src=주주, dst=회사)"
+    },
+    {
+      "source": "ftc:group_members",
+      "path": "ftc-group-api-20261226/ownership-edges.json#group",
+      "status": "loaded",
+      "rows_read": 8692,
+      "edges_created": 3538,
+      "merged_or_skipped": 5154,
+      "skipped_breakdown": {},
+      "note": "기업집단 → 계열회사(소속회사) hierarchy 엣지."
+    },
+    {
+      "source": "ftc:holding",
+      "path": "ftc-group-api-20261226/holding-edges.json",
+      "status": "loaded",
+      "rows_read": 2395,
+      "edges_created": 2240,
+      "merged_or_skipped": 155,
+      "skipped_breakdown": {},
+      "note": "지주회사 → 자회사·손자회사·증손회사 hierarchy."
+    },
+    {
+      "source": "prism:projects",
+      "path": "prism-projects-20261226/prism_projects_list_full.csv",
+      "status": "loaded",
+      "rows_read": 7965,
+      "edges_created": 7832,
+      "merged_or_skipped": 133,
+      "skipped_breakdown": {
+        "performer_unresolved": 133
+      },
+      "note": "PRISM 정책연구과제 7,965 → research_grant (src=발주 부처·기관, dst=수행 연구기관). 프로젝트 엔티티는 attrs.project_cid."
+    },
+    {
+      "source": "bigkinds:lawsuits",
+      "path": "bigkinds-lawsuits-20261226/bigkinds-lawsuits-articles.json",
+      "status": "loaded",
+      "rows_read": 27757,
+      "edges_created": 18921,
+      "merged_or_skipped": 8836,
+      "skipped_breakdown": {
+        "unique_news": 20291,
+        "orgs_ner_mentions": 396767,
+        "orgs_ner_nonactor_kind": 12991,
+        "pairs_counsel_all": 2324,
+        "pairs_litigation_all": 7261,
+        "pairs_regulation_all": 9933,
+        "pairs_cooccurrence_all": 51997
+      },
+      "note": "소송·판결 기사 27,757행 → news_id 중복 제거 후 4종 동시출현 엣지(evidence_tier=co_occurrence). 임계값: counsel≥2, litigation≥3, regulation≥3, co_occurrence≥3. 종류별 {'counsel': 898, 'litigation': 2366, 'regulation': 3417, 'co_occurrence': 12240}"
+    },
+    {
+      "source": "canon:orgs",
+      "path": "work/demos-landing/panse/data/orgs.json",
+      "status": "loaded",
+      "rows_read": 9809,
+      "edges_created": 1261,
+      "merged_or_skipped": 8548,
+      "skipped_breakdown": {},
+      "note": "단체 9,809곳 → 엔티티(org) + 대표(position) + 엔티티 attrs(cluster·region·website·members 등)"
+    },
+    {
+      "source": "canon:org-hierarchy",
+      "path": "work/demos-landing/panse/data/org-hierarchy.json",
+      "status": "loaded",
+      "rows_read": 647,
+      "edges_created": 494,
+      "merged_or_skipped": 153,
+      "skipped_breakdown": {
+        "unresolved": 153
+      },
+      "note": "단체 위계 간선 647 → hierarchy (src=모단체, dst=산하·연계 단체)"
+    },
+    {
+      "source": "canon:portfolio",
+      "path": "work/demos-landing/panse/data/portfolio.json",
+      "status": "loaded",
+      "rows_read": 5958,
+      "edges_created": 4873,
+      "merged_or_skipped": 1085,
+      "skipped_breakdown": {
+        "company_unresolved": 1
+      },
+      "note": "단체-기업 관계 증거 5,958행 → (기업, 단체) membership 쌍 집계(4,902쌍). src=기업, dst=단체."
+    },
+    {
+      "source": "canon:people",
+      "path": "work/demos-landing/panse/data/people.json",
+      "status": "loaded",
+      "rows_read": 1666,
+      "edges_created": 2192,
+      "merged_or_skipped": -526,
+      "skipped_breakdown": {
+        "aff_unresolved": 190
+      },
+      "note": "공개 직책 1,666명 → position 1666, company_affiliation 423(쌍 집계), revolving_door(전관) 103"
+    },
+    {
+      "source": "canon:lawmakers",
+      "path": "work/demos-landing/panse/data/lawmakers.json",
+      "status": "loaded",
+      "rows_read": 2599,
+      "edges_created": 2183,
+      "merged_or_skipped": 416,
+      "skipped_breakdown": {},
+      "note": "역대 의원 1,500명·임기 2,599행 → (의원, 정당) membership (term 수 weight, 22대 재직=is_current true)"
+    },
+    {
+      "source": "canon:lawmaker-groups",
+      "path": "work/demos-landing/panse/data/lawmaker-groups.json",
+      "status": "loaded",
+      "rows_read": 1041,
+      "edges_created": 1040,
+      "merged_or_skipped": 1,
+      "skipped_breakdown": {
+        "person_unresolved_or_homonym": 1
+      },
+      "note": "22대 의원연구단체·정당위원회·TF 188개 → membership (src=의원, dst=모임)"
+    },
+    {
+      "source": "canon:seminar-lobby",
+      "path": "work/demos-landing/panse/data/seminar-lobby.json",
+      "status": "loaded",
+      "rows_read": 436,
+      "edges_created": 260,
+      "merged_or_skipped": 176,
+      "skipped_breakdown": {},
+      "note": "의원-단체 접점 158 + 세미나 공동주최 co_occurrence 102"
+    },
+    {
+      "source": "canon:org-issues",
+      "path": "work/demos-landing/panse/data/org-issues.json",
+      "status": "loaded",
+      "rows_read": 4100,
+      "edges_created": 1086,
+      "merged_or_skipped": 3014,
+      "skipped_breakdown": {},
+      "note": "단체 쟁점 원장 4,100행 → (단체, 쟁점, stance) 집계 statement (1,086조합). src=단체, dst=쟁점 이슈 P-xxxx."
+    },
+    {
+      "source": "canon:statement-edges",
+      "path": "work/demos-landing/panse/data/statement-edges.json",
+      "status": "loaded",
+      "rows_read": 46,
+      "edges_created": 45,
+      "merged_or_skipped": 1,
+      "skipped_breakdown": {
+        "unresolved": 1
+      },
+      "note": "공동건의·공동성명·공동주최·연대참여 46건 → statement"
+    },
+    {
+      "source": "canon:sponsor-edges",
+      "path": "work/demos-landing/panse/data/sponsor-edges.json",
+      "status": "loaded",
+      "rows_read": 9,
+      "edges_created": 9,
+      "merged_or_skipped": 0,
+      "skipped_breakdown": {},
+      "note": "기업 후원·MOU 9건(대한간호협회 표본) → co_occurrence subtype=sponsor_* (전용 타입 없음)"
+    },
+    {
+      "source": "canon:stances",
+      "path": "work/demos-landing/panse/data/stances.json",
+      "status": "loaded",
+      "rows_read": 268,
+      "edges_created": 266,
+      "merged_or_skipped": 2,
+      "skipped_breakdown": {
+        "unresolved": 2
+      },
+      "note": "입장 후보 268건(자동 추출, conf 0.55) → statement (dst=issue:topic:<tag>)"
+    },
+    {
+      "source": "canon:internal-personMoves",
+      "path": "work/demos-landing/panse/data/internal.json",
+      "status": "loaded",
+      "rows_read": 6,
+      "edges_created": 3,
+      "merged_or_skipped": 3,
+      "skipped_breakdown": {
+        "dst_unresolved": 3
+      },
+      "note": "인물 이동 39건(보좌관·관료↔기업·단체) → revolving_door (이동 대상 기관명을 엔티티로 해석된 경우만)"
+    }
+  ],
+  "totals": {
+    "entities": 107502,
+    "entities_with_edges": 85602,
+    "edges": 133784,
+    "edges_by_type": {
+      "position": 36668,
+      "membership": 8096,
+      "ownership": 54223,
+      "hierarchy": 6272,
+      "litigation": 2366,
+      "counsel": 898,
+      "sanction": 0,
+      "research_grant": 7832,
+      "regulation": 3417,
+      "revolving_door": 106,
+      "statement": 1397,
+      "co_occurrence": 12509
+    },
+    "evidence_tier_distribution": {
+      "official": 108730,
+      "press_verified": 1879,
+      "press_single": 4254,
+      "co_occurrence": 18921
+    },
+    "is_current_distribution": {
+      "true": 72118,
+      "false": 23555,
+      "unknown": 38111
+    },
+    "entities_by_kind": {
+      "gov": 329,
+      "party": 42,
+      "company": 37252,
+      "org": 10649,
+      "court": 48,
+      "group": 290,
+      "lawfirm": 75,
+      "research": 2538,
+      "issue": 391,
+      "person": 47923,
+      "project": 7965
+    },
+    "source_dataset_distribution": {
+      "dart-otr-cpr-invstmnt-20261226": 29735,
+      "dart-hyslr-20261226": 18856,
+      "dart-exctv-20261226": 33318,
+      "ftc-designated-groups-20261226": 102,
+      "ftc-shareholders-20261226": 9068,
+      "ftc-holding-hierarchy-20261226": 2240,
+      "prism-projects-20261226": 7832,
+      "bigkinds-lawsuits-20261226": 18921,
+      "canon:orgs.json": 1261,
+      "canon:org-hierarchy.json": 494,
+      "canon:portfolio.json": 4873,
+      "canon:people.json": 2192,
+      "canon:lawmakers.json": 2183,
+      "canon:lawmaker-groups.json": 1040,
+      "canon:seminar-lobby.json": 260,
+      "canon:org-issues.json": 1086,
+      "canon:statement-edges.json": 45,
+      "canon:sponsor-edges.json": 9,
+      "canon:stances.json": 266,
+      "canon:internal.json": 3
+    },
+    "edge_type_x_evidence_tier": {
+      "position": {
+        "official": 34397,
+        "press_verified": 1002,
+        "press_single": 1269
+      },
+      "membership": {
+        "official": 5851,
+        "press_single": 1862,
+        "press_verified": 383
+      },
+      "ownership": {
+        "official": 54223
+      },
+      "hierarchy": {
+        "official": 5778,
+        "press_verified": 494
+      },
+      "litigation": {
+        "co_occurrence": 2366
+      },
+      "counsel": {
+        "co_occurrence": 898
+      },
+      "sanction": {},
+      "research_grant": {
+        "official": 7832
+      },
+      "regulation": {
+        "co_occurrence": 3417
+      },
+      "revolving_door": {
+        "official": 24,
+        "press_single": 82
+      },
+      "statement": {
+        "press_single": 825,
+        "official": 572
+      },
+      "co_occurrence": {
+        "co_occurrence": 12240,
+        "press_single": 216,
+        "official": 53
+      }
+    },
+    "edge_type_x_is_current": {
+      "position": {
+        "true": 13684,
+        "unknown": 17070,
+        "false": 5914
+      },
+      "membership": {
+        "true": 4932,
+        "unknown": 1266,
+        "false": 1898
+      },
+      "ownership": {
+        "true": 46312,
+        "false": 7911
+      },
+      "hierarchy": {
+        "true": 6272
+      },
+      "litigation": {
+        "unknown": 2366
+      },
+      "counsel": {
+        "unknown": 898
+      },
+      "sanction": {},
+      "research_grant": {
+        "false": 7832
+      },
+      "regulation": {
+        "unknown": 3417
+      },
+      "revolving_door": {
+        "true": 89,
+        "unknown": 17
+      },
+      "statement": {
+        "unknown": 568,
+        "true": 829
+      },
+      "co_occurrence": {
+        "unknown": 12509
+      }
+    }
+  },
+  "dedupe": {
+    "raw_rows_read": 173805,
+    "edges_written": 133784,
+    "note": "소스별 rows_read 대비 edges_created 차이(같은 (주체,대상) 쌍 집계·자리표시자 제외)는 sources[].merged_or_skipped·skipped_breakdown 참조.",
+    "per_source": [
+      {
+        "source": "dart:otr",
+        "rows_read": 33368,
+        "edges": 29735,
+        "merged_or_skipped": 3633,
+        "skipped": {
+          "dst_unresolved": 3399
+        }
+      },
+      {
+        "source": "dart:hyslr",
+        "rows_read": 24823,
+        "edges": 18856,
+        "merged_or_skipped": 5967,
+        "skipped": {
+          "placeholder_total_row": 5612,
+          "holder_unresolved": 14
+        }
+      },
+      {
+        "source": "dart:exctv",
+        "rows_read": 33426,
+        "edges": 33318,
+        "merged_or_skipped": 108,
+        "skipped": {}
+      },
+      {
+        "source": "ftc:designated_groups",
+        "rows_read": 102,
+        "edges": 102,
+        "merged_or_skipped": 0,
+        "skipped": {}
+      },
+      {
+        "source": "ftc:shareholders",
+        "rows_read": 8692,
+        "edges": 5530,
+        "merged_or_skipped": 3162,
+        "skipped": {
+          "placeholder_shareholder": 3155
+        }
+      },
+      {
+        "source": "ftc:group_members",
+        "rows_read": 8692,
+        "edges": 3538,
+        "merged_or_skipped": 5154,
+        "skipped": {}
+      },
+      {
+        "source": "ftc:holding",
+        "rows_read": 2395,
+        "edges": 2240,
+        "merged_or_skipped": 155,
+        "skipped": {}
+      },
+      {
+        "source": "prism:projects",
+        "rows_read": 7965,
+        "edges": 7832,
+        "merged_or_skipped": 133,
+        "skipped": {
+          "performer_unresolved": 133
+        }
+      },
+      {
+        "source": "bigkinds:lawsuits",
+        "rows_read": 27757,
+        "edges": 18921,
+        "merged_or_skipped": 8836,
+        "skipped": {
+          "unique_news": 20291,
+          "orgs_ner_mentions": 396767,
+          "orgs_ner_nonactor_kind": 12991,
+          "pairs_counsel_all": 2324,
+          "pairs_litigation_all": 7261,
+          "pairs_regulation_all": 9933,
+          "pairs_cooccurrence_all": 51997
+        }
+      },
+      {
+        "source": "canon:orgs",
+        "rows_read": 9809,
+        "edges": 1261,
+        "merged_or_skipped": 8548,
+        "skipped": {}
+      },
+      {
+        "source": "canon:org-hierarchy",
+        "rows_read": 647,
+        "edges": 494,
+        "merged_or_skipped": 153,
+        "skipped": {
+          "unresolved": 153
+        }
+      },
+      {
+        "source": "canon:portfolio",
+        "rows_read": 5958,
+        "edges": 4873,
+        "merged_or_skipped": 1085,
+        "skipped": {
+          "company_unresolved": 1
+        }
+      },
+      {
+        "source": "canon:people",
+        "rows_read": 1666,
+        "edges": 2192,
+        "merged_or_skipped": -526,
+        "skipped": {
+          "aff_unresolved": 190
+        }
+      },
+      {
+        "source": "canon:lawmakers",
+        "rows_read": 2599,
+        "edges": 2183,
+        "merged_or_skipped": 416,
+        "skipped": {}
+      },
+      {
+        "source": "canon:lawmaker-groups",
+        "rows_read": 1041,
+        "edges": 1040,
+        "merged_or_skipped": 1,
+        "skipped": {
+          "person_unresolved_or_homonym": 1
+        }
+      },
+      {
+        "source": "canon:seminar-lobby",
+        "rows_read": 436,
+        "edges": 260,
+        "merged_or_skipped": 176,
+        "skipped": {}
+      },
+      {
+        "source": "canon:org-issues",
+        "rows_read": 4100,
+        "edges": 1086,
+        "merged_or_skipped": 3014,
+        "skipped": {}
+      },
+      {
+        "source": "canon:statement-edges",
+        "rows_read": 46,
+        "edges": 45,
+        "merged_or_skipped": 1,
+        "skipped": {
+          "unresolved": 1
+        }
+      },
+      {
+        "source": "canon:sponsor-edges",
+        "rows_read": 9,
+        "edges": 9,
+        "merged_or_skipped": 0,
+        "skipped": {}
+      },
+      {
+        "source": "canon:stances",
+        "rows_read": 268,
+        "edges": 266,
+        "merged_or_skipped": 2,
+        "skipped": {
+          "unresolved": 2
+        }
+      },
+      {
+        "source": "canon:internal-personMoves",
+        "rows_read": 6,
+        "edges": 3,
+        "merged_or_skipped": 3,
+        "skipped": {
+          "dst_unresolved": 3
+        }
+      }
+    ]
+  },
+  "cross_dataset_bridges_top30": [
+    {
+      "score": 2.338,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:01535150",
+        "name": "SK리츠",
+        "kind": "company"
+      },
+      "b": {
+        "id": "company:ftc:1101117815446",
+        "name": "에스케이위탁관리부동산투자회사",
+        "kind": "company"
+      },
+      "via": {
+        "id": "company:dart:01542062",
+        "name": "클린에너지위탁관리 부동산투자회사㈜",
+        "kind": "company"
+      },
+      "datasets": [
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-f71291576add",
+          "edge_type": "ownership",
+          "subtype": "equity_investment",
+          "src_id": "company:dart:01535150",
+          "src_name": "SK리츠",
+          "dst_id": "company:dart:01542062",
+          "dst_name": "클린에너지위탁관리 부동산투자회사㈜",
+          "weight": 400.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-otr-cpr-invstmnt-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250611000555",
+          "as_of": "2025-03-31",
+          "label": "타법인 출자 · 투자 · 지분 400.0% · 4행"
+        },
+        {
+          "edge_id": "E-hierarchy-3a1c969bd992",
+          "edge_type": "hierarchy",
+          "subtype": "grandchild_subsidiary",
+          "src_id": "company:ftc:1101117815446",
+          "src_name": "에스케이위탁관리부동산투자회사",
+          "dst_id": "company:dart:01542062",
+          "dst_name": "클린에너지위탁관리 부동산투자회사㈜",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · grandchild_subsidiary · 지분 100.0% · 일반"
+        }
+      ],
+      "path": "SK리츠 —[ownership:equity_investment]→ 클린에너지위탁관리 부동산투자회사㈜  ·  에스케이위탁관리부동산투자회사 —[hierarchy:grandchild_subsidiary]→ 클린에너지위탁관리 부동산투자회사㈜"
+    },
+    {
+      "score": 2.239,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:00208596",
+        "name": "대상정보기술(주)",
+        "kind": "company"
+      },
+      "b": {
+        "id": "company:kr:ptdaesangagungindonesia",
+        "name": "PT DAESANG AGUNG INDONESIA",
+        "kind": "company"
+      },
+      "via": {
+        "id": "company:dart:00539274",
+        "name": "대상홀딩스",
+        "kind": "company"
+      },
+      "datasets": [
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-51a4905f46c6",
+          "edge_type": "ownership",
+          "subtype": "equity_investment",
+          "src_id": "company:dart:00539274",
+          "src_name": "대상홀딩스",
+          "dst_id": "company:kr:ptdaesangagungindonesia",
+          "dst_name": "PT DAESANG AGUNG INDONESIA",
+          "weight": 204.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-otr-cpr-invstmnt-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327001423",
+          "as_of": "2025-12-31",
+          "label": "타법인 출자 · 경영권 참여 · 지분 204.0% · 1행"
+        },
+        {
+          "edge_id": "E-hierarchy-077ade67acb4",
+          "edge_type": "hierarchy",
+          "subtype": "subsidiary",
+          "src_id": "company:dart:00539274",
+          "src_name": "대상홀딩스",
+          "dst_id": "company:dart:00208596",
+          "dst_name": "대상정보기술(주)",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · subsidiary · 지분 100.0% · 일반"
+        }
+      ],
+      "path": "대상홀딩스 —[ownership:equity_investment]→ PT DAESANG AGUNG INDONESIA  ·  대상홀딩스 —[hierarchy:subsidiary]→ 대상정보기술(주)"
+    },
+    {
+      "score": 2.237,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:00936440",
+        "name": "하나저축은행",
+        "kind": "company"
+      },
+      "b": {
+        "id": "company:ftc:1101110519970",
+        "name": "하나캐피탈",
+        "kind": "company"
+      },
+      "via": {
+        "id": "company:dart:00547583",
+        "name": "하나금융지주",
+        "kind": "company"
+      },
+      "datasets": [
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-9c57193edc1c",
+          "edge_type": "ownership",
+          "subtype": "equity_investment",
+          "src_id": "company:dart:00547583",
+          "src_name": "하나금융지주",
+          "dst_id": "company:ftc:1101110519970",
+          "dst_name": "하나캐피탈",
+          "weight": 200.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-otr-cpr-invstmnt-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814004019",
+          "as_of": "2025-12-31",
+          "label": "타법인 출자 · 경영참여 · 지분 200.0% · 2행"
+        },
+        {
+          "edge_id": "E-hierarchy-29d9c048d612",
+          "edge_type": "hierarchy",
+          "subtype": "subsidiary",
+          "src_id": "company:dart:00547583",
+          "src_name": "하나금융지주",
+          "dst_id": "company:dart:00936440",
+          "dst_name": "하나저축은행",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · subsidiary · 지분 100.0% · 금융보험"
+        }
+      ],
+      "path": "하나금융지주 —[ownership:equity_investment]→ 하나캐피탈  ·  하나금융지주 —[hierarchy:subsidiary]→ 하나저축은행"
+    },
+    {
+      "score": 2.237,
+      "hops": 2,
+      "a": {
+        "id": "company:ftc:2301110363760",
+        "name": "SK멀티유틸리티(주)",
+        "kind": "company"
+      },
+      "b": {
+        "id": "company:kr:sk환보재료유한공사",
+        "name": "SK환보재료(상해)유한공사",
+        "kind": "company"
+      },
+      "via": {
+        "id": "company:dart:01267170",
+        "name": "SK케미칼",
+        "kind": "company"
+      },
+      "datasets": [
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-53bc5c90ff9a",
+          "edge_type": "ownership",
+          "subtype": "equity_investment",
+          "src_id": "company:dart:01267170",
+          "src_name": "SK케미칼",
+          "dst_id": "company:kr:sk환보재료유한공사",
+          "dst_name": "SK환보재료(상해)유한공사",
+          "weight": 200.0,
+          "is_current": "false",
+          "evidence_tier": "official",
+          "source_dataset": "dart-otr-cpr-invstmnt-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000495",
+          "as_of": "2025-12-31",
+          "label": "타법인 출자 · 경영참여 · 지분 200.0% · 2행"
+        },
+        {
+          "edge_id": "E-hierarchy-9886217cabb0",
+          "edge_type": "hierarchy",
+          "subtype": "grandchild_subsidiary",
+          "src_id": "company:dart:01267170",
+          "src_name": "SK케미칼",
+          "dst_id": "company:ftc:2301110363760",
+          "dst_name": "SK멀티유틸리티(주)",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · grandchild_subsidiary · 지분 100.0% · 일반"
+        }
+      ],
+      "path": "SK케미칼 —[ownership:equity_investment]→ SK환보재료(상해)유한공사  ·  SK케미칼 —[hierarchy:grandchild_subsidiary]→ SK멀티유틸리티(주)"
+    },
+    {
+      "score": 2.138,
+      "hops": 2,
+      "a": {
+        "id": "company:ftc:1101114809377",
+        "name": "농협생명보험(주)",
+        "kind": "company"
+      },
+      "b": {
+        "id": "company:ftc:1101116799360",
+        "name": "엔에이치농협리츠운용(주)",
+        "kind": "company"
+      },
+      "via": {
+        "id": "company:dart:00908021",
+        "name": "농협금융지주(주)",
+        "kind": "company"
+      },
+      "datasets": [
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-b50c88cdf6c7",
+          "edge_type": "ownership",
+          "subtype": "affiliate_shareholder",
+          "src_id": "company:dart:00908021",
+          "src_name": "농협금융지주(주)",
+          "dst_id": "company:ftc:1101114809377",
+          "dst_name": "농협생명보험(주)",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-shareholders-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/stockholderCompSttusList/stockholderCompSttusListApi?presentnYear=202605",
+          "as_of": "2026-05-01",
+          "label": "소속회사 · 지분 100.0% · 농협"
+        },
+        {
+          "edge_id": "E-hierarchy-89cc73c162df",
+          "edge_type": "hierarchy",
+          "subtype": "subsidiary",
+          "src_id": "company:dart:00908021",
+          "src_name": "농협금융지주(주)",
+          "dst_id": "company:ftc:1101116799360",
+          "dst_name": "엔에이치농협리츠운용(주)",
+          "weight": 101.26,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · subsidiary · 지분 101.26% · 금융보험"
+        }
+      ],
+      "path": "농협금융지주(주) —[ownership:affiliate_shareholder]→ 농협생명보험(주)  ·  농협금융지주(주) —[hierarchy:subsidiary]→ 엔에이치농협리츠운용(주)"
+    },
+    {
+      "score": 2.136,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:01265516",
+        "name": "에스케이하이닉스시스템아이씨㈜",
+        "kind": "company"
+      },
+      "b": {
+        "id": "company:dart:01555631",
+        "name": "SK키파운드리",
+        "kind": "company"
+      },
+      "via": {
+        "id": "company:dart:00164779",
+        "name": "SK하이닉스",
+        "kind": "company"
+      },
+      "datasets": [
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-d8de20d7ddb0",
+          "edge_type": "ownership",
+          "subtype": "affiliate_shareholder",
+          "src_id": "company:dart:00164779",
+          "src_name": "SK하이닉스",
+          "dst_id": "company:dart:01555631",
+          "dst_name": "SK키파운드리",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-shareholders-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/stockholderCompSttusList/stockholderCompSttusListApi?presentnYear=202605",
+          "as_of": "2026-05-01",
+          "label": "소속회사 · 지분 100.0% · 에스케이"
+        },
+        {
+          "edge_id": "E-hierarchy-0b8a0d91ea07",
+          "edge_type": "hierarchy",
+          "subtype": "subsidiary",
+          "src_id": "company:dart:00164779",
+          "src_name": "SK하이닉스",
+          "dst_id": "company:dart:01265516",
+          "dst_name": "에스케이하이닉스시스템아이씨㈜",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · subsidiary · 지분 100.0% · 일반"
+        }
+      ],
+      "path": "SK하이닉스 —[ownership:affiliate_shareholder]→ SK키파운드리  ·  SK하이닉스 —[hierarchy:subsidiary]→ 에스케이하이닉스시스템아이씨㈜"
+    },
+    {
+      "score": 2.136,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:01593154",
+        "name": "에스케이어스온",
+        "kind": "company"
+      },
+      "b": {
+        "id": "company:dart:01788877",
+        "name": "보령블루하이㈜",
+        "kind": "company"
+      },
+      "via": {
+        "id": "company:dart:00631518",
+        "name": "SK이노베이션",
+        "kind": "company"
+      },
+      "datasets": [
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-22cd38ca1ef9",
+          "edge_type": "ownership",
+          "subtype": "affiliate_shareholder",
+          "src_id": "company:dart:00631518",
+          "src_name": "SK이노베이션",
+          "dst_id": "company:dart:01788877",
+          "dst_name": "보령블루하이㈜",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-shareholders-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/stockholderCompSttusList/stockholderCompSttusListApi?presentnYear=202605",
+          "as_of": "2026-05-01",
+          "label": "소속회사 · 지분 100.0% · 에스케이"
+        },
+        {
+          "edge_id": "E-hierarchy-fdc36034a115",
+          "edge_type": "hierarchy",
+          "subtype": "grandchild_subsidiary",
+          "src_id": "company:dart:00631518",
+          "src_name": "SK이노베이션",
+          "dst_id": "company:dart:01593154",
+          "dst_name": "에스케이어스온",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · grandchild_subsidiary · 지분 100.0% · 일반"
+        }
+      ],
+      "path": "SK이노베이션 —[ownership:affiliate_shareholder]→ 보령블루하이㈜  ·  SK이노베이션 —[hierarchy:grandchild_subsidiary]→ 에스케이어스온"
+    },
+    {
+      "score": 2.136,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:01542062",
+        "name": "클린에너지위탁관리 부동산투자회사㈜",
+        "kind": "company"
+      },
+      "b": {
+        "id": "company:dart:01684702",
+        "name": "토털밸류제1호 위탁관리부동산 투자회사㈜",
+        "kind": "company"
+      },
+      "via": {
+        "id": "company:ftc:1101117815446",
+        "name": "에스케이위탁관리부동산투자회사",
+        "kind": "company"
+      },
+      "datasets": [
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-ce0d7b6760d3",
+          "edge_type": "ownership",
+          "subtype": "affiliate_shareholder",
+          "src_id": "company:ftc:1101117815446",
+          "src_name": "에스케이위탁관리부동산투자회사",
+          "dst_id": "company:dart:01542062",
+          "dst_name": "클린에너지위탁관리 부동산투자회사㈜",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-shareholders-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/stockholderCompSttusList/stockholderCompSttusListApi?presentnYear=202605",
+          "as_of": "2026-05-01",
+          "label": "소속회사 · 지분 100.0% · 에스케이"
+        },
+        {
+          "edge_id": "E-hierarchy-3e9763d811ab",
+          "edge_type": "hierarchy",
+          "subtype": "grandchild_subsidiary",
+          "src_id": "company:ftc:1101117815446",
+          "src_name": "에스케이위탁관리부동산투자회사",
+          "dst_id": "company:dart:01684702",
+          "dst_name": "토털밸류제1호 위탁관리부동산 투자회사㈜",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · grandchild_subsidiary · 지분 100.0% · 일반"
+        }
+      ],
+      "path": "에스케이위탁관리부동산투자회사 —[ownership:affiliate_shareholder]→ 클린에너지위탁관리 부동산투자회사㈜  ·  에스케이위탁관리부동산투자회사 —[hierarchy:grandchild_subsidiary]→ 토털밸류제1호 위탁관리부동산 투자회사㈜"
+    },
+    {
+      "score": 2.136,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:00161116",
+        "name": "HL D&I",
+        "kind": "company"
+      },
+      "b": {
+        "id": "company:dart:00929398",
+        "name": "에이치엘위코(주)",
+        "kind": "company"
+      },
+      "via": {
+        "id": "company:ftc:1313110030042",
+        "name": "에이치엘홀딩스㈜",
+        "kind": "company"
+      },
+      "datasets": [
+        "dart-hyslr-20261226",
+        "ftc-holding-hierarchy-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-77f802bb1416",
+          "edge_type": "ownership",
+          "subtype": "largest_shareholder",
+          "src_id": "company:ftc:1313110030042",
+          "src_name": "에이치엘홀딩스㈜",
+          "dst_id": "company:dart:00161116",
+          "dst_name": "HL D&I",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-hyslr-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000824",
+          "as_of": "2025-12-31",
+          "label": "최대주주 · 최대주주 · 지분 100.0% · 2행"
+        },
+        {
+          "edge_id": "E-hierarchy-85e0de47b174",
+          "edge_type": "hierarchy",
+          "subtype": "subsidiary",
+          "src_id": "company:ftc:1313110030042",
+          "src_name": "에이치엘홀딩스㈜",
+          "dst_id": "company:dart:00929398",
+          "dst_name": "에이치엘위코(주)",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · subsidiary · 지분 100.0% · 일반"
+        }
+      ],
+      "path": "에이치엘홀딩스㈜ —[ownership:largest_shareholder]→ HL D&I  ·  에이치엘홀딩스㈜ —[hierarchy:subsidiary]→ 에이치엘위코(주)"
+    },
+    {
+      "score": 2.107,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:00324104",
+        "name": "디케이씨",
+        "kind": "company"
+      },
+      "b": {
+        "id": "company:dart:00683283",
+        "name": "LS전선",
+        "kind": "company"
+      },
+      "via": {
+        "id": "company:dart:00104768",
+        "name": "가온전선",
+        "kind": "company"
+      },
+      "datasets": [
+        "dart-hyslr-20261226",
+        "ftc-holding-hierarchy-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-167f15ed8b01",
+          "edge_type": "ownership",
+          "subtype": "largest_shareholder",
+          "src_id": "company:dart:00683283",
+          "src_name": "LS전선",
+          "dst_id": "company:dart:00104768",
+          "dst_name": "가온전선",
+          "weight": 81.62,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-hyslr-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316000969",
+          "as_of": "2025-12-31",
+          "label": "최대주주 · 최대주주 · 지분 81.62% · 1행"
+        },
+        {
+          "edge_id": "E-hierarchy-8dcd886abf79",
+          "edge_type": "hierarchy",
+          "subtype": "subsidiary",
+          "src_id": "company:dart:00104768",
+          "src_name": "가온전선",
+          "dst_id": "company:dart:00324104",
+          "dst_name": "디케이씨",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · subsidiary · 지분 100.0% · 일반"
+        }
+      ],
+      "path": "LS전선 —[ownership:largest_shareholder]→ 가온전선  ·  가온전선 —[hierarchy:subsidiary]→ 디케이씨"
+    },
+    {
+      "score": 2.103,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:00356361",
+        "name": "LG화학",
+        "kind": "company"
+      },
+      "b": {
+        "id": "company:dart:01536353",
+        "name": "㈜ 아름누리",
+        "kind": "company"
+      },
+      "via": {
+        "id": "company:dart:01515323",
+        "name": "LG에너지솔루션",
+        "kind": "company"
+      },
+      "datasets": [
+        "dart-hyslr-20261226",
+        "ftc-holding-hierarchy-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-2671b942a0da",
+          "edge_type": "ownership",
+          "subtype": "largest_shareholder",
+          "src_id": "company:dart:00356361",
+          "src_name": "LG화학",
+          "dst_id": "company:dart:01515323",
+          "dst_name": "LG에너지솔루션",
+          "weight": 79.38,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-hyslr-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000217",
+          "as_of": "2025-12-31",
+          "label": "최대주주 · 최대주주 본인 · 지분 79.38% · 1행"
+        },
+        {
+          "edge_id": "E-hierarchy-49ae3866b9ab",
+          "edge_type": "hierarchy",
+          "subtype": "subsidiary",
+          "src_id": "company:dart:01515323",
+          "src_name": "LG에너지솔루션",
+          "dst_id": "company:dart:01536353",
+          "dst_name": "㈜ 아름누리",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · subsidiary · 지분 100.0% · 일반"
+        }
+      ],
+      "path": "LG화학 —[ownership:largest_shareholder]→ LG에너지솔루션  ·  LG에너지솔루션 —[hierarchy:subsidiary]→ ㈜ 아름누리"
+    },
+    {
+      "score": 2.103,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:00826435",
+        "name": "(주)팜한농",
+        "kind": "company"
+      },
+      "b": {
+        "id": "company:dart:01515323",
+        "name": "LG에너지솔루션",
+        "kind": "company"
+      },
+      "via": {
+        "id": "company:dart:00356361",
+        "name": "LG화학",
+        "kind": "company"
+      },
+      "datasets": [
+        "dart-hyslr-20261226",
+        "ftc-holding-hierarchy-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-2671b942a0da",
+          "edge_type": "ownership",
+          "subtype": "largest_shareholder",
+          "src_id": "company:dart:00356361",
+          "src_name": "LG화학",
+          "dst_id": "company:dart:01515323",
+          "dst_name": "LG에너지솔루션",
+          "weight": 79.38,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-hyslr-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312000217",
+          "as_of": "2025-12-31",
+          "label": "최대주주 · 최대주주 본인 · 지분 79.38% · 1행"
+        },
+        {
+          "edge_id": "E-hierarchy-cba894a29219",
+          "edge_type": "hierarchy",
+          "subtype": "grandchild_subsidiary",
+          "src_id": "company:dart:00356361",
+          "src_name": "LG화학",
+          "dst_id": "company:dart:00826435",
+          "dst_name": "(주)팜한농",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · grandchild_subsidiary · 지분 100.0% · 일반"
+        }
+      ],
+      "path": "LG화학 —[ownership:largest_shareholder]→ LG에너지솔루션  ·  LG화학 —[hierarchy:grandchild_subsidiary]→ (주)팜한농"
+    },
+    {
+      "score": 1.896,
+      "hops": 2,
+      "a": {
+        "id": "company:kr:에어플러그",
+        "name": "에어플러그",
+        "kind": "company"
+      },
+      "b": {
+        "id": "org:한국자동차모빌리티산업협회",
+        "name": "한국자동차모빌리티산업협회",
+        "kind": "org"
+      },
+      "via": {
+        "id": "company:dart:00164742",
+        "name": "현대자동차",
+        "kind": "company"
+      },
+      "datasets": [
+        "canon:portfolio.json",
+        "dart-otr-cpr-invstmnt-20261226"
+      ],
+      "edge_types": [
+        "membership",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-6dc050fe15a2",
+          "edge_type": "ownership",
+          "subtype": "equity_investment",
+          "src_id": "company:dart:00164742",
+          "src_name": "현대자동차",
+          "dst_id": "company:kr:에어플러그",
+          "dst_name": "에어플러그",
+          "weight": 198.46,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-otr-cpr-invstmnt-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001394",
+          "as_of": "2025-12-31",
+          "label": "타법인 출자 · 경영참여 · 지분 198.46% · 2행"
+        },
+        {
+          "edge_id": "E-membership-d6c0100d6fc1",
+          "edge_type": "membership",
+          "subtype": "member",
+          "src_id": "company:dart:00164742",
+          "src_name": "현대자동차",
+          "dst_id": "org:한국자동차모빌리티산업협회",
+          "dst_name": "한국자동차모빌리티산업협회",
+          "weight": 10,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:portfolio.json",
+          "source_url": "https://www.hankookilbo.com/news/article/A2025120314220001004",
+          "as_of": "2026-12-14",
+          "label": "한국자동차모빌리티산업협회 · 정회원 · 10건"
+        }
+      ],
+      "path": "현대자동차 —[ownership:equity_investment]→ 에어플러그  ·  현대자동차 —[membership:member]→ 한국자동차모빌리티산업협회"
+    },
+    {
+      "score": 1.812,
+      "hops": 2,
+      "a": {
+        "id": "company:kr:sema",
+        "name": "SEMA",
+        "kind": "company"
+      },
+      "b": {
+        "id": "org:한국전자정보통신산업진흥회",
+        "name": "한국전자정보통신산업진흥회",
+        "kind": "org"
+      },
+      "via": {
+        "id": "company:dart:00126380",
+        "name": "삼성전자",
+        "kind": "company"
+      },
+      "datasets": [
+        "canon:portfolio.json",
+        "dart-otr-cpr-invstmnt-20261226"
+      ],
+      "edge_types": [
+        "membership",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-935d7b39da24",
+          "edge_type": "ownership",
+          "subtype": "equity_investment",
+          "src_id": "company:dart:00126380",
+          "src_name": "삼성전자",
+          "dst_id": "company:kr:sema",
+          "dst_name": "SEMA",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-otr-cpr-invstmnt-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260310002820",
+          "as_of": "2025-12-31",
+          "label": "타법인 출자 · 경영참여 · 지분 100.0% · 1행"
+        },
+        {
+          "edge_id": "E-membership-aef8952dc6c0",
+          "edge_type": "membership",
+          "subtype": "council_participation",
+          "src_id": "company:dart:00126380",
+          "src_name": "삼성전자",
+          "dst_id": "org:한국전자정보통신산업진흥회",
+          "dst_name": "한국전자정보통신산업진흥회",
+          "weight": 10,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:portfolio.json",
+          "source_url": "https://www.etnews.com/20250519000073",
+          "as_of": "2026-12-17",
+          "label": "한국전자정보통신산업진흥회 · 협의회 참여 · 10건"
+        }
+      ],
+      "path": "삼성전자 —[ownership:equity_investment]→ SEMA  ·  삼성전자 —[membership:council_participation]→ 한국전자정보통신산업진흥회"
+    },
+    {
+      "score": 1.812,
+      "hops": 2,
+      "a": {
+        "id": "company:kr:kus",
+        "name": "KUS",
+        "kind": "company"
+      },
+      "b": {
+        "id": "org:한국자동차모빌리티산업협회",
+        "name": "한국자동차모빌리티산업협회",
+        "kind": "org"
+      },
+      "via": {
+        "id": "company:dart:00106641",
+        "name": "기아",
+        "kind": "company"
+      },
+      "datasets": [
+        "canon:portfolio.json",
+        "dart-otr-cpr-invstmnt-20261226"
+      ],
+      "edge_types": [
+        "membership",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-11faa90c72b1",
+          "edge_type": "ownership",
+          "subtype": "equity_investment",
+          "src_id": "company:dart:00106641",
+          "src_name": "기아",
+          "dst_id": "company:kr:kus",
+          "dst_name": "KUS",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-otr-cpr-invstmnt-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001224",
+          "as_of": "2025-12-31",
+          "label": "타법인 출자 · 경영참여 · 지분 100.0% · 1행"
+        },
+        {
+          "edge_id": "E-membership-b1a8e9d31dc3",
+          "edge_type": "membership",
+          "subtype": "member",
+          "src_id": "company:dart:00106641",
+          "src_name": "기아",
+          "dst_id": "org:한국자동차모빌리티산업협회",
+          "dst_name": "한국자동차모빌리티산업협회",
+          "weight": 10,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:portfolio.json",
+          "source_url": "https://www.hankookilbo.com/news/article/A2025120314220001004",
+          "as_of": "2026-12-14",
+          "label": "한국자동차모빌리티산업협회 · 정회원 · 10건"
+        }
+      ],
+      "path": "기아 —[ownership:equity_investment]→ KUS  ·  기아 —[membership:member]→ 한국자동차모빌리티산업협회"
+    },
+    {
+      "score": 1.808,
+      "hops": 2,
+      "a": {
+        "id": "company:kr:제이드공모주일반사모투자신탁제3호",
+        "name": "제이드 공모주 일반사모투자신탁 제3호",
+        "kind": "company"
+      },
+      "b": {
+        "id": "person:dir:dir_49d30d46e1a0",
+        "name": "이진형",
+        "kind": "person"
+      },
+      "via": {
+        "id": "company:dart:00309831",
+        "name": "알에프텍",
+        "kind": "company"
+      },
+      "datasets": [
+        "dart-exctv-20261226",
+        "dart-otr-cpr-invstmnt-20261226"
+      ],
+      "edge_types": [
+        "ownership",
+        "position"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-b5b4c502e13b",
+          "edge_type": "ownership",
+          "subtype": "equity_investment",
+          "src_id": "company:dart:00309831",
+          "src_name": "알에프텍",
+          "dst_id": "company:kr:제이드공모주일반사모투자신탁제3호",
+          "dst_name": "제이드 공모주 일반사모투자신탁 제3호",
+          "weight": 997.0,
+          "is_current": "false",
+          "evidence_tier": "official",
+          "source_dataset": "dart-otr-cpr-invstmnt-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001003",
+          "as_of": "2025-12-31",
+          "label": "타법인 출자 · 단순투자 · 지분 997.0% · 1행"
+        },
+        {
+          "edge_id": "E-position-eb6a99af9cf6",
+          "edge_type": "position",
+          "subtype": "registered_director",
+          "src_id": "person:dir:dir_49d30d46e1a0",
+          "src_name": "이진형",
+          "dst_id": "company:dart:00309831",
+          "dst_name": "알에프텍",
+          "weight": 1,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-exctv-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001003",
+          "as_of": "2025-12-31",
+          "label": "대표이사 · registered_director · 경영총괄이사회 외"
+        }
+      ],
+      "path": "알에프텍 —[ownership:equity_investment]→ 제이드 공모주 일반사모투자신탁 제3호  ·  이진형 —[position:registered_director]→ 알에프텍"
+    },
+    {
+      "score": 1.783,
+      "hops": 2,
+      "a": {
+        "id": "company:kr:kgmobilityeuropepartscenterbv",
+        "name": "KG Mobility Europe PartsCenter B.V.",
+        "kind": "company"
+      },
+      "b": {
+        "id": "org:한국자동차모빌리티산업협회",
+        "name": "한국자동차모빌리티산업협회",
+        "kind": "org"
+      },
+      "via": {
+        "id": "company:dart:00138242",
+        "name": "KG모빌리티",
+        "kind": "company"
+      },
+      "datasets": [
+        "canon:portfolio.json",
+        "dart-otr-cpr-invstmnt-20261226"
+      ],
+      "edge_types": [
+        "membership",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-0a50658beb0f",
+          "edge_type": "ownership",
+          "subtype": "equity_investment",
+          "src_id": "company:dart:00138242",
+          "src_name": "KG모빌리티",
+          "dst_id": "company:kr:kgmobilityeuropepartscenterbv",
+          "dst_name": "KG Mobility Europe PartsCenter B.V.",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-otr-cpr-invstmnt-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000964",
+          "as_of": "2025-12-31",
+          "label": "타법인 출자 · 유럽지역 A/S 부품공급 · 지분 100.0% · 1행"
+        },
+        {
+          "edge_id": "E-membership-fed15c4caab5",
+          "edge_type": "membership",
+          "subtype": "member",
+          "src_id": "company:dart:00138242",
+          "src_name": "KG모빌리티",
+          "dst_id": "org:한국자동차모빌리티산업협회",
+          "dst_name": "한국자동차모빌리티산업협회",
+          "weight": 8,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:portfolio.json",
+          "source_url": "https://www.hankookilbo.com/news/article/A2025120314220001004",
+          "as_of": "2025-12-04",
+          "label": "한국자동차모빌리티산업협회 · 정회원 · 8건"
+        }
+      ],
+      "path": "KG모빌리티 —[ownership:equity_investment]→ KG Mobility Europe PartsCenter B.V.  ·  KG모빌리티 —[membership:member]→ 한국자동차모빌리티산업협회"
+    },
+    {
+      "score": 1.765,
+      "hops": 2,
+      "a": {
+        "id": "company:ftc:1615110076070",
+        "name": "에스케이온테크플러스(주)",
+        "kind": "company"
+      },
+      "b": {
+        "id": "org:한국배터리산업협회",
+        "name": "한국배터리산업협회",
+        "kind": "org"
+      },
+      "via": {
+        "id": "company:ftc:1101118042379",
+        "name": "SK온",
+        "kind": "company"
+      },
+      "datasets": [
+        "canon:portfolio.json",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_types": [
+        "membership",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-bf234baa8792",
+          "edge_type": "ownership",
+          "subtype": "affiliate_shareholder",
+          "src_id": "company:ftc:1101118042379",
+          "src_name": "SK온",
+          "dst_id": "company:ftc:1615110076070",
+          "dst_name": "에스케이온테크플러스(주)",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-shareholders-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/stockholderCompSttusList/stockholderCompSttusListApi?presentnYear=202605",
+          "as_of": "2026-05-01",
+          "label": "소속회사 · 지분 100.0% · 에스케이"
+        },
+        {
+          "edge_id": "E-membership-24c7538cd251",
+          "edge_type": "membership",
+          "subtype": "member",
+          "src_id": "company:ftc:1101118042379",
+          "src_name": "SK온",
+          "dst_id": "org:한국배터리산업협회",
+          "dst_name": "한국배터리산업협회",
+          "weight": 7,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:portfolio.json",
+          "source_url": "https://www.fnnews.com/ampNews/202503131433255006",
+          "as_of": "2026-10-29",
+          "label": "한국배터리산업협회 · 정회원 · 7건"
+        }
+      ],
+      "path": "SK온 —[ownership:affiliate_shareholder]→ 에스케이온테크플러스(주)  ·  SK온 —[membership:member]→ 한국배터리산업협회"
+    },
+    {
+      "score": 1.754,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:01537158",
+        "name": "㈜케이티스튜디오지니",
+        "kind": "company"
+      },
+      "b": {
+        "id": "org:한국통신사업자연합회",
+        "name": "한국통신사업자연합회",
+        "kind": "org"
+      },
+      "via": {
+        "id": "company:dart:00190321",
+        "name": "케이티",
+        "kind": "company"
+      },
+      "datasets": [
+        "canon:portfolio.json",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_types": [
+        "membership",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-8199bc0469c0",
+          "edge_type": "ownership",
+          "subtype": "affiliate_shareholder",
+          "src_id": "company:dart:00190321",
+          "src_name": "케이티",
+          "dst_id": "company:dart:01537158",
+          "dst_name": "㈜케이티스튜디오지니",
+          "weight": 90.91,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-shareholders-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/stockholderCompSttusList/stockholderCompSttusListApi?presentnYear=202605",
+          "as_of": "2026-05-01",
+          "label": "소속회사 · 지분 90.91% · 케이티"
+        },
+        {
+          "edge_id": "E-membership-0a6bbe4ff164",
+          "edge_type": "membership",
+          "subtype": "member",
+          "src_id": "company:dart:00190321",
+          "src_name": "케이티",
+          "dst_id": "org:한국통신사업자연합회",
+          "dst_name": "한국통신사업자연합회",
+          "weight": 7,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:portfolio.json",
+          "source_url": "http://ktoa.easymedia.kr/ko/membercompany-informations/introduce/view?detailsKey=50067",
+          "as_of": "2025-04-21",
+          "label": "한국통신사업자연합회 · 회원사 · 7건"
+        }
+      ],
+      "path": "케이티 —[ownership:affiliate_shareholder]→ ㈜케이티스튜디오지니  ·  케이티 —[membership:member]→ 한국통신사업자연합회"
+    },
+    {
+      "score": 1.746,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:00606424",
+        "name": "에이스냉동공조㈜",
+        "kind": "company"
+      },
+      "b": {
+        "id": "org:한국전자정보통신산업진흥회",
+        "name": "한국전자정보통신산업진흥회",
+        "kind": "org"
+      },
+      "via": {
+        "id": "company:dart:00401731",
+        "name": "LG전자",
+        "kind": "company"
+      },
+      "datasets": [
+        "canon:portfolio.json",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_types": [
+        "membership",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-73f1c35f1a12",
+          "edge_type": "ownership",
+          "subtype": "affiliate_shareholder",
+          "src_id": "company:dart:00401731",
+          "src_name": "LG전자",
+          "dst_id": "company:dart:00606424",
+          "dst_name": "에이스냉동공조㈜",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-shareholders-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/stockholderCompSttusList/stockholderCompSttusListApi?presentnYear=202605",
+          "as_of": "2026-05-01",
+          "label": "소속회사 · 지분 100.0% · 엘지"
+        },
+        {
+          "edge_id": "E-membership-4b03111de537",
+          "edge_type": "membership",
+          "subtype": "council_participation",
+          "src_id": "company:dart:00401731",
+          "src_name": "LG전자",
+          "dst_id": "org:한국전자정보통신산업진흥회",
+          "dst_name": "한국전자정보통신산업진흥회",
+          "weight": 6,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:portfolio.json",
+          "source_url": "https://www.gokea.org/core/?cid=50&uid=23961&role=view",
+          "as_of": "2026-12-17",
+          "label": "한국전자정보통신산업진흥회 · 협의회 참여 · 6건"
+        }
+      ],
+      "path": "LG전자 —[ownership:affiliate_shareholder]→ 에이스냉동공조㈜  ·  LG전자 —[membership:council_participation]→ 한국전자정보통신산업진흥회"
+    },
+    {
+      "score": 1.734,
+      "hops": 2,
+      "a": {
+        "id": "company:kr:에듀파트너",
+        "name": "(주)에듀파트너(경기)",
+        "kind": "company"
+      },
+      "b": {
+        "id": "person:dir:dir_309ac87d0c0b",
+        "name": "최용섭",
+        "kind": "person"
+      },
+      "via": {
+        "id": "company:dart:00876209",
+        "name": "미래엔에듀파트너",
+        "kind": "company"
+      },
+      "datasets": [
+        "dart-exctv-20261226",
+        "dart-otr-cpr-invstmnt-20261226"
+      ],
+      "edge_types": [
+        "ownership",
+        "position"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-391501f74b9a",
+          "edge_type": "ownership",
+          "subtype": "equity_investment",
+          "src_id": "company:dart:00876209",
+          "src_name": "미래엔에듀파트너",
+          "dst_id": "company:kr:에듀파트너",
+          "dst_name": "(주)에듀파트너(경기)",
+          "weight": 500.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-otr-cpr-invstmnt-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001226",
+          "as_of": "2025-12-31",
+          "label": "타법인 출자 · 지역영업강화 · 지분 500.0% · 5행"
+        },
+        {
+          "edge_id": "E-position-07c7d4d1edd1",
+          "edge_type": "position",
+          "subtype": "registered_director",
+          "src_id": "person:dir:dir_309ac87d0c0b",
+          "src_name": "최용섭",
+          "dst_id": "company:dart:00876209",
+          "dst_name": "미래엔에듀파트너",
+          "weight": 1,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-exctv-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001226",
+          "as_of": "2025-12-31",
+          "label": "대표이사 · registered_director · 경영총괄"
+        }
+      ],
+      "path": "미래엔에듀파트너 —[ownership:equity_investment]→ (주)에듀파트너(경기)  ·  최용섭 —[position:registered_director]→ 미래엔에듀파트너"
+    },
+    {
+      "score": 1.723,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:00807625",
+        "name": "(주)신암정유",
+        "kind": "company"
+      },
+      "b": {
+        "id": "org:한국반도체산업협회",
+        "name": "한국반도체산업협회",
+        "kind": "org"
+      },
+      "via": {
+        "id": "company:dart:00118804",
+        "name": "동진쎄미켐",
+        "kind": "company"
+      },
+      "datasets": [
+        "canon:portfolio.json",
+        "ftc-holding-hierarchy-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "membership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-hierarchy-d0ed3db7d3d4",
+          "edge_type": "hierarchy",
+          "subtype": "grandchild_subsidiary",
+          "src_id": "company:dart:00118804",
+          "src_name": "동진쎄미켐",
+          "dst_id": "company:dart:00807625",
+          "dst_name": "(주)신암정유",
+          "weight": 99.52,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · grandchild_subsidiary · 지분 99.52% · 일반"
+        },
+        {
+          "edge_id": "E-membership-d82b78d5837b",
+          "edge_type": "membership",
+          "subtype": "member",
+          "src_id": "company:dart:00118804",
+          "src_name": "동진쎄미켐",
+          "dst_id": "org:한국반도체산업협회",
+          "dst_name": "한국반도체산업협회",
+          "weight": 5,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:portfolio.json",
+          "source_url": "https://www.thebell.co.kr/front/newsview.asp?code=0402&key=202503051203478640108756",
+          "as_of": "2025-03-11",
+          "label": "한국반도체산업협회 · 정회원 · 5건"
+        }
+      ],
+      "path": "동진쎄미켐 —[hierarchy:grandchild_subsidiary]→ (주)신암정유  ·  동진쎄미켐 —[membership:member]→ 한국반도체산업협회"
+    },
+    {
+      "score": 1.722,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:00243988",
+        "name": "에스케이브로드밴드",
+        "kind": "company"
+      },
+      "b": {
+        "id": "org:한국통신사업자연합회",
+        "name": "한국통신사업자연합회",
+        "kind": "org"
+      },
+      "via": {
+        "id": "company:dart:00159023",
+        "name": "SK텔레콤",
+        "kind": "company"
+      },
+      "datasets": [
+        "canon:portfolio.json",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_types": [
+        "membership",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-154cf0eb70fa",
+          "edge_type": "ownership",
+          "subtype": "affiliate_shareholder",
+          "src_id": "company:dart:00159023",
+          "src_name": "SK텔레콤",
+          "dst_id": "company:dart:00243988",
+          "dst_name": "에스케이브로드밴드",
+          "weight": 99.24,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-shareholders-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/stockholderCompSttusList/stockholderCompSttusListApi?presentnYear=202605",
+          "as_of": "2026-05-01",
+          "label": "소속회사 · 지분 99.24% · 에스케이"
+        },
+        {
+          "edge_id": "E-membership-9d5d30fbf17b",
+          "edge_type": "membership",
+          "subtype": "member",
+          "src_id": "company:dart:00159023",
+          "src_name": "SK텔레콤",
+          "dst_id": "org:한국통신사업자연합회",
+          "dst_name": "한국통신사업자연합회",
+          "weight": 5,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:portfolio.json",
+          "source_url": "http://ktoa.easymedia.kr/ko/membercompany-informations/introduce/view?detailsKey=50067",
+          "as_of": "2025-04-21",
+          "label": "한국통신사업자연합회 · 회원사 · 5건"
+        }
+      ],
+      "path": "SK텔레콤 —[ownership:affiliate_shareholder]→ 에스케이브로드밴드  ·  SK텔레콤 —[membership:member]→ 한국통신사업자연합회"
+    },
+    {
+      "score": 1.71,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:01542062",
+        "name": "클린에너지위탁관리 부동산투자회사㈜",
+        "kind": "company"
+      },
+      "b": {
+        "id": "person:dir:dir_4c13db2591ee",
+        "name": "SK리츠운용(주)",
+        "kind": "person"
+      },
+      "via": {
+        "id": "company:dart:01535150",
+        "name": "SK리츠",
+        "kind": "company"
+      },
+      "datasets": [
+        "dart-exctv-20261226",
+        "dart-otr-cpr-invstmnt-20261226"
+      ],
+      "edge_types": [
+        "ownership",
+        "position"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-f71291576add",
+          "edge_type": "ownership",
+          "subtype": "equity_investment",
+          "src_id": "company:dart:01535150",
+          "src_name": "SK리츠",
+          "dst_id": "company:dart:01542062",
+          "dst_name": "클린에너지위탁관리 부동산투자회사㈜",
+          "weight": 400.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-otr-cpr-invstmnt-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250611000555",
+          "as_of": "2025-03-31",
+          "label": "타법인 출자 · 투자 · 지분 400.0% · 4행"
+        },
+        {
+          "edge_id": "E-position-b76f3066adaf",
+          "edge_type": "position",
+          "subtype": "registered_director",
+          "src_id": "person:dir:dir_4c13db2591ee",
+          "src_name": "SK리츠운용(주)",
+          "dst_id": "company:dart:01535150",
+          "dst_name": "SK리츠",
+          "weight": 1,
+          "is_current": "unknown",
+          "evidence_tier": "official",
+          "source_dataset": "dart-exctv-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250611000555",
+          "as_of": "2025-03-31",
+          "label": "법인이사 · registered_director · 대표자 법인이사"
+        }
+      ],
+      "path": "SK리츠 —[ownership:equity_investment]→ 클린에너지위탁관리 부동산투자회사㈜  ·  SK리츠운용(주) —[position:registered_director]→ SK리츠"
+    },
+    {
+      "score": 1.697,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:00113058",
+        "name": "한화생명",
+        "kind": "company"
+      },
+      "b": {
+        "id": "org:손해보험협회",
+        "name": "손해보험협회",
+        "kind": "org"
+      },
+      "via": {
+        "id": "company:dart:00135917",
+        "name": "한화손해보험",
+        "kind": "company"
+      },
+      "datasets": [
+        "canon:portfolio.json",
+        "dart-hyslr-20261226"
+      ],
+      "edge_types": [
+        "membership",
+        "ownership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-51087ff46a7d",
+          "edge_type": "ownership",
+          "subtype": "largest_shareholder",
+          "src_id": "company:dart:00113058",
+          "src_name": "한화생명",
+          "dst_id": "company:dart:00135917",
+          "dst_name": "한화손해보험",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-hyslr-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331000594",
+          "as_of": "2025-12-31",
+          "label": "최대주주 · 본인 · 지분 100.0% · 2행"
+        },
+        {
+          "edge_id": "E-membership-b838f3f52d96",
+          "edge_type": "membership",
+          "subtype": "member",
+          "src_id": "company:dart:00135917",
+          "src_name": "한화손해보험",
+          "dst_id": "org:손해보험협회",
+          "dst_name": "손해보험협회",
+          "weight": 4,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:portfolio.json",
+          "source_url": "https://kpub.knia.or.kr/managementDisc/temp/tempDisclosure.do",
+          "as_of": "2026-11-25",
+          "label": "손해보험협회 · 정회원 · 4건"
+        }
+      ],
+      "path": "한화생명 —[ownership:largest_shareholder]→ 한화손해보험  ·  한화손해보험 —[membership:member]→ 손해보험협회"
+    },
+    {
+      "score": 1.68,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:01900114",
+        "name": "(주)대신밸류리츠사모제1호위탁관리부동산투자회사",
+        "kind": "company"
+      },
+      "b": {
+        "id": "person:dir:dir_4ebb6a348a03",
+        "name": "김광진",
+        "kind": "person"
+      },
+      "via": {
+        "id": "company:dart:01885222",
+        "name": "대신밸류리츠",
+        "kind": "company"
+      },
+      "datasets": [
+        "dart-exctv-20261226",
+        "dart-otr-cpr-invstmnt-20261226"
+      ],
+      "edge_types": [
+        "ownership",
+        "position"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-ownership-a0fb51fea006",
+          "edge_type": "ownership",
+          "subtype": "equity_investment",
+          "src_id": "company:dart:01885222",
+          "src_name": "대신밸류리츠",
+          "dst_id": "company:dart:01900114",
+          "dst_name": "(주)대신밸류리츠사모제1호위탁관리부동산투자회사",
+          "weight": 300.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-otr-cpr-invstmnt-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250811000434",
+          "as_of": "2025-05-31",
+          "label": "타법인 출자 · 신규자산투자 · 지분 300.0% · 3행"
+        },
+        {
+          "edge_id": "E-position-9b106e22b44b",
+          "edge_type": "position",
+          "subtype": "registered_director",
+          "src_id": "person:dir:dir_4ebb6a348a03",
+          "src_name": "김광진",
+          "dst_id": "company:dart:01885222",
+          "dst_name": "대신밸류리츠",
+          "weight": 1,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "dart-exctv-20261226",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250811000434",
+          "as_of": "2025-05-31",
+          "label": "대표이사 · registered_director · 대표이사"
+        }
+      ],
+      "path": "대신밸류리츠 —[ownership:equity_investment]→ (주)대신밸류리츠사모제1호위탁관리부동산투자회사  ·  김광진 —[position:registered_director]→ 대신밸류리츠"
+    },
+    {
+      "score": 1.673,
+      "hops": 2,
+      "a": {
+        "id": "company:dart:00126380",
+        "name": "삼성전자",
+        "kind": "company"
+      },
+      "b": {
+        "id": "issue:P-0343",
+        "name": "한국전자정보통신산업진흥회 고유 과제",
+        "kind": "issue"
+      },
+      "via": {
+        "id": "org:한국전자정보통신산업진흥회",
+        "name": "한국전자정보통신산업진흥회",
+        "kind": "org"
+      },
+      "datasets": [
+        "canon:org-issues.json",
+        "canon:portfolio.json"
+      ],
+      "edge_types": [
+        "membership",
+        "statement"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-membership-aef8952dc6c0",
+          "edge_type": "membership",
+          "subtype": "council_participation",
+          "src_id": "company:dart:00126380",
+          "src_name": "삼성전자",
+          "dst_id": "org:한국전자정보통신산업진흥회",
+          "dst_name": "한국전자정보통신산업진흥회",
+          "weight": 10,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:portfolio.json",
+          "source_url": "https://www.etnews.com/20250519000073",
+          "as_of": "2026-12-17",
+          "label": "한국전자정보통신산업진흥회 · 협의회 참여 · 10건"
+        },
+        {
+          "edge_id": "E-statement-cbd519df8c79-4",
+          "edge_type": "statement",
+          "subtype": "proposal",
+          "src_id": "org:한국전자정보통신산업진흥회",
+          "src_name": "한국전자정보통신산업진흥회",
+          "dst_id": "issue:P-0343",
+          "dst_name": "한국전자정보통신산업진흥회 고유 과제",
+          "weight": 32,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:org-issues.json",
+          "source_url": "https://m.etnews.com/20261106000208",
+          "as_of": "2026-11-06",
+          "label": "건의 · 전자기업 경영환경 개선지원·동반성장 유도 등 32건"
+        }
+      ],
+      "path": "삼성전자 —[membership:council_participation]→ 한국전자정보통신산업진흥회  ·  한국전자정보통신산업진흥회 —[statement:proposal]→ 한국전자정보통신산업진흥회 고유 과제"
+    },
+    {
+      "score": 1.664,
+      "hops": 2,
+      "a": {
+        "id": "company:ftc:1101110017990",
+        "name": "동아쏘시오홀딩스",
+        "kind": "company"
+      },
+      "b": {
+        "id": "org:한국광고주협회",
+        "name": "한국광고주협회",
+        "kind": "org"
+      },
+      "via": {
+        "id": "company:dart:00116824",
+        "name": "동아제약",
+        "kind": "company"
+      },
+      "datasets": [
+        "canon:portfolio.json",
+        "ftc-holding-hierarchy-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "membership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-hierarchy-ca971d70dc9d",
+          "edge_type": "hierarchy",
+          "subtype": "subsidiary",
+          "src_id": "company:ftc:1101110017990",
+          "src_name": "동아쏘시오홀딩스",
+          "dst_id": "company:dart:00116824",
+          "dst_name": "동아제약",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · subsidiary · 지분 100.0% · 일반"
+        },
+        {
+          "edge_id": "E-membership-e71b73a57363",
+          "edge_type": "membership",
+          "subtype": "member",
+          "src_id": "company:dart:00116824",
+          "src_name": "동아제약",
+          "dst_id": "org:한국광고주협회",
+          "dst_name": "한국광고주협회",
+          "weight": 3,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:portfolio.json",
+          "source_url": "https://www.banronbodo.com/news/articleViewAmp.html?idxno=33215",
+          "as_of": "2026-10-23",
+          "label": "한국광고주협회 · 정회원 · 3건"
+        }
+      ],
+      "path": "동아쏘시오홀딩스 —[hierarchy:subsidiary]→ 동아제약  ·  동아제약 —[membership:member]→ 한국광고주협회"
+    },
+    {
+      "score": 1.664,
+      "hops": 2,
+      "a": {
+        "id": "company:ftc:1101111681348",
+        "name": "대상참푸드(주)",
+        "kind": "company"
+      },
+      "b": {
+        "id": "org:한국식품산업협회",
+        "name": "한국식품산업협회",
+        "kind": "org"
+      },
+      "via": {
+        "id": "company:dart:00121941",
+        "name": "대상",
+        "kind": "company"
+      },
+      "datasets": [
+        "canon:portfolio.json",
+        "ftc-holding-hierarchy-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "membership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-hierarchy-f15bb8f0edb0",
+          "edge_type": "hierarchy",
+          "subtype": "grandchild_subsidiary",
+          "src_id": "company:dart:00121941",
+          "src_name": "대상",
+          "dst_id": "company:ftc:1101111681348",
+          "dst_name": "대상참푸드(주)",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · grandchild_subsidiary · 지분 100.0% · 일반"
+        },
+        {
+          "edge_id": "E-membership-082fe6dd8039",
+          "edge_type": "membership",
+          "subtype": "officer_member",
+          "src_id": "company:dart:00121941",
+          "src_name": "대상",
+          "dst_id": "org:한국식품산업협회",
+          "dst_name": "한국식품산업협회",
+          "weight": 3,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:portfolio.json",
+          "source_url": "https://www.kfia.or.kr/kfia/sub.php?menukey=1134&mod=view&no=32426&page=8&scode=99999999",
+          "as_of": "2026-03-03",
+          "label": "한국식품산업협회 · 부회장사 · 3건"
+        }
+      ],
+      "path": "대상 —[hierarchy:grandchild_subsidiary]→ 대상참푸드(주)  ·  대상 —[membership:officer_member]→ 한국식품산업협회"
+    },
+    {
+      "score": 1.664,
+      "hops": 2,
+      "a": {
+        "id": "company:ftc:1101117807013",
+        "name": "하나금융파인드(주)",
+        "kind": "company"
+      },
+      "b": {
+        "id": "org:손해보험협회",
+        "name": "손해보험협회",
+        "kind": "org"
+      },
+      "via": {
+        "id": "company:ftc:1101112629355",
+        "name": "하나손해보험",
+        "kind": "company"
+      },
+      "datasets": [
+        "canon:portfolio.json",
+        "ftc-holding-hierarchy-20261226"
+      ],
+      "edge_types": [
+        "hierarchy",
+        "membership"
+      ],
+      "edges": [
+        {
+          "edge_id": "E-hierarchy-f61fc0b0101d",
+          "edge_type": "hierarchy",
+          "subtype": "grandchild_subsidiary",
+          "src_id": "company:ftc:1101112629355",
+          "src_name": "하나손해보험",
+          "dst_id": "company:ftc:1101117807013",
+          "dst_name": "하나금융파인드(주)",
+          "weight": 100.0,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "ftc-holding-hierarchy-20261226",
+          "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+          "as_of": "2026-04",
+          "label": "지주회사 체계 · grandchild_subsidiary · 지분 100.0% · 금융보험"
+        },
+        {
+          "edge_id": "E-membership-3126c060d36a",
+          "edge_type": "membership",
+          "subtype": "member",
+          "src_id": "company:ftc:1101112629355",
+          "src_name": "하나손해보험",
+          "dst_id": "org:손해보험협회",
+          "dst_name": "손해보험협회",
+          "weight": 3,
+          "is_current": "true",
+          "evidence_tier": "official",
+          "source_dataset": "canon:portfolio.json",
+          "source_url": "https://kpub.knia.or.kr/managementDisc/temp/tempDisclosure.do",
+          "as_of": "2026-11-25",
+          "label": "손해보험협회 · 정회원 · 3건"
+        }
+      ],
+      "path": "하나손해보험 —[hierarchy:grandchild_subsidiary]→ 하나금융파인드(주)  ·  하나손해보험 —[membership:member]→ 손해보험협회"
+    }
+  ],
+  "cross_dataset_hubs_top30": [
+    {
+      "id": "org:대한상공회의소",
+      "name": "대한상공회의소",
+      "kind": "org",
+      "datasets": 10,
+      "edge_types": 10,
+      "degree": 756,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:org-hierarchy.json",
+        "canon:org-issues.json",
+        "canon:orgs.json",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "canon:seminar-lobby.json",
+        "canon:stances.json",
+        "canon:statement-edges.json",
+        "prism-projects-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "position",
+        "regulation",
+        "research_grant",
+        "revolving_door",
+        "statement"
+      ]
+    },
+    {
+      "id": "org:중소기업중앙회",
+      "name": "중소기업중앙회",
+      "kind": "org",
+      "datasets": 9,
+      "edge_types": 9,
+      "degree": 633,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:org-hierarchy.json",
+        "canon:org-issues.json",
+        "canon:orgs.json",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "canon:seminar-lobby.json",
+        "canon:stances.json",
+        "canon:statement-edges.json"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "position",
+        "regulation",
+        "revolving_door",
+        "statement"
+      ]
+    },
+    {
+      "id": "org:한국경제인협회",
+      "name": "한국경제인협회",
+      "kind": "org",
+      "datasets": 9,
+      "edge_types": 9,
+      "degree": 616,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:org-hierarchy.json",
+        "canon:org-issues.json",
+        "canon:orgs.json",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "canon:seminar-lobby.json",
+        "canon:stances.json",
+        "canon:statement-edges.json"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "position",
+        "regulation",
+        "revolving_door",
+        "statement"
+      ]
+    },
+    {
+      "id": "org:한국경영자총협회",
+      "name": "한국경영자총협회",
+      "kind": "org",
+      "datasets": 9,
+      "edge_types": 9,
+      "degree": 614,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:org-hierarchy.json",
+        "canon:org-issues.json",
+        "canon:orgs.json",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "canon:seminar-lobby.json",
+        "canon:stances.json",
+        "canon:statement-edges.json"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "position",
+        "regulation",
+        "revolving_door",
+        "statement"
+      ]
+    },
+    {
+      "id": "org:한국무역협회",
+      "name": "한국무역협회",
+      "kind": "org",
+      "datasets": 9,
+      "edge_types": 9,
+      "degree": 508,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:org-hierarchy.json",
+        "canon:org-issues.json",
+        "canon:orgs.json",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "canon:seminar-lobby.json",
+        "canon:stances.json",
+        "canon:statement-edges.json"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "position",
+        "regulation",
+        "revolving_door",
+        "statement"
+      ]
+    },
+    {
+      "id": "org:한국중견기업연합회",
+      "name": "한국중견기업연합회",
+      "kind": "org",
+      "datasets": 9,
+      "edge_types": 9,
+      "degree": 315,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:org-hierarchy.json",
+        "canon:org-issues.json",
+        "canon:orgs.json",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "canon:seminar-lobby.json",
+        "canon:stances.json",
+        "canon:statement-edges.json"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "position",
+        "regulation",
+        "revolving_door",
+        "statement"
+      ]
+    },
+    {
+      "id": "org:한국금융투자협회",
+      "name": "한국금융투자협회",
+      "kind": "org",
+      "datasets": 8,
+      "edge_types": 9,
+      "degree": 343,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:org-hierarchy.json",
+        "canon:org-issues.json",
+        "canon:orgs.json",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "canon:seminar-lobby.json",
+        "canon:stances.json"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "position",
+        "regulation",
+        "revolving_door",
+        "statement"
+      ]
+    },
+    {
+      "id": "org:한국인터넷기업협회",
+      "name": "한국인터넷기업협회",
+      "kind": "org",
+      "datasets": 8,
+      "edge_types": 9,
+      "degree": 232,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:org-hierarchy.json",
+        "canon:org-issues.json",
+        "canon:orgs.json",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "canon:seminar-lobby.json",
+        "canon:stances.json"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "position",
+        "regulation",
+        "revolving_door",
+        "statement"
+      ]
+    },
+    {
+      "id": "org:한국반도체산업협회",
+      "name": "한국반도체산업협회",
+      "kind": "org",
+      "datasets": 8,
+      "edge_types": 9,
+      "degree": 129,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:org-hierarchy.json",
+        "canon:org-issues.json",
+        "canon:orgs.json",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "canon:stances.json",
+        "prism-projects-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "position",
+        "regulation",
+        "research_grant",
+        "revolving_door",
+        "statement"
+      ]
+    },
+    {
+      "id": "org:한국핀테크산업협회",
+      "name": "한국핀테크산업협회",
+      "kind": "org",
+      "datasets": 8,
+      "edge_types": 9,
+      "degree": 96,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:org-hierarchy.json",
+        "canon:org-issues.json",
+        "canon:orgs.json",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "canon:seminar-lobby.json",
+        "canon:stances.json"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "position",
+        "regulation",
+        "revolving_door",
+        "statement"
+      ]
+    },
+    {
+      "id": "company:dart:00401731",
+      "name": "LG전자",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 595,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "company:dart:00181712",
+      "name": "SK",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 487,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "company:dart:00356361",
+      "name": "LG화학",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 314,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "company:dart:00124540",
+      "name": "대우건설",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 307,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "company:dart:00113526",
+      "name": "대한항공",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 272,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "company:dart:00164779",
+      "name": "SK하이닉스",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 268,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "company:dart:00120021",
+      "name": "LG",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 266,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "company:dart:00190321",
+      "name": "케이티",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 254,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-designated-groups-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "company:dart:00231363",
+      "name": "LG유플러스",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 246,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "company:dart:00159023",
+      "name": "SK텔레콤",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 240,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "org:벤처기업협회",
+      "name": "벤처기업협회",
+      "kind": "org",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 181,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:org-hierarchy.json",
+        "canon:org-issues.json",
+        "canon:orgs.json",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "canon:stances.json",
+        "canon:statement-edges.json"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "position",
+        "regulation",
+        "statement"
+      ]
+    },
+    {
+      "id": "org:코리아스타트업포럼",
+      "name": "코리아스타트업포럼",
+      "kind": "org",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 163,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:org-hierarchy.json",
+        "canon:org-issues.json",
+        "canon:orgs.json",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "canon:stances.json",
+        "canon:statement-edges.json"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "position",
+        "regulation",
+        "statement"
+      ]
+    },
+    {
+      "id": "company:dart:00152862",
+      "name": "코오롱",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 136,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "org:대한간호협회",
+      "name": "대한간호협회",
+      "kind": "org",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 136,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:org-hierarchy.json",
+        "canon:org-issues.json",
+        "canon:orgs.json",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "canon:sponsor-edges.json",
+        "canon:stances.json"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "position",
+        "regulation",
+        "revolving_door",
+        "statement"
+      ]
+    },
+    {
+      "id": "org:한국온라인쇼핑협회",
+      "name": "한국온라인쇼핑협회 (KOLSA)",
+      "kind": "org",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 124,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:org-hierarchy.json",
+        "canon:org-issues.json",
+        "canon:orgs.json",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "canon:stances.json",
+        "prism-projects-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "membership",
+        "position",
+        "regulation",
+        "research_grant",
+        "statement"
+      ]
+    },
+    {
+      "id": "company:dart:00155276",
+      "name": "포스코퓨처엠",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 101,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "company:dart:00428251",
+      "name": "현대백화점",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 8,
+      "degree": 67,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "counsel",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "company:dart:00117188",
+      "name": "효성",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 7,
+      "degree": 184,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "company:dart:00155319",
+      "name": "POSCO홀딩스",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 7,
+      "degree": 158,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-designated-groups-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    },
+    {
+      "id": "company:dart:00163512",
+      "name": "한진",
+      "kind": "company",
+      "datasets": 8,
+      "edge_types": 7,
+      "degree": 145,
+      "dataset_list": [
+        "bigkinds-lawsuits-20261226",
+        "canon:people.json",
+        "canon:portfolio.json",
+        "dart-exctv-20261226",
+        "dart-hyslr-20261226",
+        "dart-otr-cpr-invstmnt-20261226",
+        "ftc-holding-hierarchy-20261226",
+        "ftc-shareholders-20261226"
+      ],
+      "edge_type_list": [
+        "co_occurrence",
+        "hierarchy",
+        "litigation",
+        "membership",
+        "ownership",
+        "position",
+        "regulation"
+      ]
+    }
+  ],
+  "golden": {
+    "samsung-electronics": {
+      "canonical_id": "company:dart:00126380",
+      "headline": "삼성전자는 DART 2025 사업보고서 기준 133개 법인에 출자(장부가 63,747,222,000,000원), 최대주주는 삼성생명 8.51%, 공정위 기업집단 '삼성'(67개사, 동일인 이재용) 소속, 사외이사 6명·등기임원 3명, 10개 협회·단체에 가입, 소송·판결 기사에서 법원 14곳·로펌 7곳과 동시출현.",
+      "file": "golden/samsung-electronics.json"
+    },
+    "kcci": {
+      "canonical_id": "org:대한상공회의소",
+      "headline": "대한상공회의소는 단체 임원·직책 25명(25개 기관), 회원·소속 조직 54곳, 산하·연계 조직 1건, 전관·인물이동 2건, 소송·판결 기사에서 법원 30곳·로펌 18곳과 동시출현.",
+      "file": "golden/kcci.json"
+    },
+    "coupang": {
+      "canonical_id": "company:dart:01019166",
+      "headline": "쿠팡은 공정위 기업집단 '쿠팡'(16개사, 동일인 김범석) 소속, 5개 협회·단체에 가입, 전관·인물이동 1건, 소송·판결 기사에서 법원 5곳·로펌 7곳과 동시출현.",
+      "file": "golden/coupang.json"
+    }
+  },
+  "files_bytes": {
+    "entities.parquet": 3113262,
+    "entities.jsonl": 37919262,
+    "edges.parquet": 8014345,
+    "edges_sample.jsonl": 1823043,
+    "fusion-summary.json": 109139,
+    "linker_map.json": 8939176,
+    "unsure_candidates.json": 4727579,
+    "resolver-summary.json": 1428,
+    "golden/samsung-electronics.json": 129060,
+    "golden/kcci.json": 120771,
+    "golden/coupang.json": 70329
+  }
+}

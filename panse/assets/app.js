@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  var VIEWS = ['brief', 'radar', 'quad', 'orgs', 'bills', 'shifts', 'companies', 'graph', 'insights', 'assembly', 'people', 'research', 'workspace', 'bgov', 'cross', 'profile'];
+  var VIEWS = ['brief', 'entity', 'radar', 'quad', 'orgs', 'bills', 'shifts', 'companies', 'graph', 'insights', 'assembly', 'people', 'research', 'workspace', 'bgov', 'cross', 'profile'];
   var AXIS_OF = { brief: 'brief', radar: 'brief', quad: 'quad', graph: 'quad', research: 'quad', bills: 'bills', assembly: 'bills', shifts: 'stance', orgs: 'player', companies: 'player', people: 'player', cross: 'player', workspace: 'work', insights: 'work', bgov: 'work' };
   var LABEL_KO = { for: '찬성', conditional_for: '조건부 찬성', concern: '우려', against: '반대', neutral: '중립' };
   var LABEL_ORDER = ['for', 'conditional_for', 'concern', 'against', 'neutral'];
@@ -197,7 +197,13 @@
   function viewFromHash() {
     if (window.PANSE_PROFILE && window.PANSE_PROFILE.parseHash()) return 'profile';
     var h = (location.hash || '').replace(/^#/, '');
+    if (h.indexOf('entity/') === 0) return 'entity';
     return VIEWS.indexOf(h) >= 0 && h !== 'profile' ? h : 'brief';
+  }
+
+  function entitySlugFromHash() {
+    var raw = (location.hash || '').replace(/^#entity\//, '');
+    try { return decodeURIComponent(raw); } catch (e) { return raw; }
   }
 
   function initTabs() {
@@ -245,6 +251,7 @@
       if (sec) sec.classList.toggle('active', name === v);
     });
     if (v === 'profile' && window.PANSE_PROFILE) window.PANSE_PROFILE.render();
+    if (v === 'entity' && window.PANSE_FUSION) window.PANSE_FUSION.renderEntity(entitySlugFromHash());
     if (v === 'orgs') loadChannels();
     var need = TAB_DATA[v] || [];
     ensure(need).then(function () {
