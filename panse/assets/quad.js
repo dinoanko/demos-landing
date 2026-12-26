@@ -76,9 +76,9 @@
           '<td>' + esc(p.note) + '</td></tr>';
       }).join('');
       var dl = q.displayLayers || {};
-      var colors = { contact: '#4F6D85', 'contact-sub': '#A47864', fiscal: '#9E7D3F' };
+      var colors = { contact: '#4F3DC8', 'contact-sub': '#8C7BF7', fiscal: '#575752' };
       var layerCards = (dl.layers || []).map(function (L) {
-        return '<div class="ql-card" style="--k:' + (colors[L.kind] || '#687078') + '">' +
+        return '<div class="ql-card" style="--k:' + (colors[L.kind] || '#787872') + '">' +
           '<div class="ql-h">' + esc(L.label) + '</div>' +
           '<div class="ql-nums"><span>단체 ↔ 정부 <button type="button" class="qnum" data-qpair="org-gov" data-qlayer="' + esc(L.kind) + '">' + num(L['org-gov']) + '</button></span>' +
           '<span>기업 ↔ 정부 <button type="button" class="qnum" data-qpair="company-gov" data-qlayer="' + esc(L.kind) + '">' + num(L['company-gov']) + '</button></span></div>' +

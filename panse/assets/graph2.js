@@ -4,9 +4,9 @@
 (function () {
   'use strict';
   var TYPE_KO = { org: '단체', company: '기업', lawmaker: '의원', person: '사람', issue: '쟁점', clause: '조항', bill: '의안', event: '사건·행사', statement: '성명', committee: '위원회', sponsor: '후원자' };
-  var TYPE_COLOR = { org: '#9C5447', company: '#4F6D85', lawmaker: '#26405A', person: '#A47864', issue: '#1E242B', clause: '#8A6350', bill: '#4F6F62', event: '#6E8B7E', statement: '#B07A6A', committee: '#7C7A74', sponsor: '#9E7D3F' };
+  var TYPE_COLOR = { org: '#8C7BF7', company: '#06A04B', lawmaker: '#111111', person: '#A9A9A2', issue: '#4F3DC8', clause: '#787872', bill: '#057A39', event: '#A9A9A2', statement: '#4F3DC8', committee: '#575752', sponsor: '#787872' };
   var EDGE_KO = { membership: '멤버십', portfolio: '포트폴리오', 'co-statement': '공동 성명', hierarchy: '위계', committee: '위원회 설치·소관', 'committee-member': '위원회 위원', propose: '발의·공동발의', witness: '증인 질의', seminar: '세미나 주최·발제', 'sponsor-mou': '후원·MOU', stance: '입장' };
-  var EDGE_RGB = { membership: '156,84,71', portfolio: '79,109,133', 'co-statement': '156,84,71', hierarchy: '124,122,116', committee: '38,64,90', 'committee-member': '38,64,90', propose: '79,111,98', witness: '79,109,133', seminar: '79,111,98', 'sponsor-mou': '158,125,63', stance: '164,120,100' };
+  var EDGE_RGB = { membership: '140,123,247', portfolio: '6,160,75', 'co-statement': '140,123,247', hierarchy: '169,169,162', committee: '17,17,17', 'committee-member': '17,17,17', propose: '6,160,75', witness: '79,61,200', seminar: '6,160,75', 'sponsor-mou': '87,87,82', stance: '79,61,200' };
   var PROFILE = { org: '#org/', company: '#company/', lawmaker: '#lawmaker/', person: '#person/', issue: '#issue/', clause: '#clause/', bill: '#bill/', event: '#event/', statement: '#statement/', committee: '#committee/', sponsor: '#company/' };
 
   var D = null, byId = new Map(), adj = new Map();
@@ -241,7 +241,7 @@
     G.links.forEach(function (e) {
       var on = focus && (e.s === focus || e.t === focus);
       ctx.beginPath(); ctx.moveTo(e._a.x, e._a.y); ctx.lineTo(e._b.x, e._b.y);
-      ctx.strokeStyle = 'rgba(' + (EDGE_RGB[e.k] || '120,114,102') + ',' + (focus ? (on ? 0.85 : 0.05) : 0.3) + ')';
+      ctx.strokeStyle = 'rgba(' + (EDGE_RGB[e.k] || '120,120,112') + ',' + (focus ? (on ? 0.85 : 0.05) : 0.3) + ')';
       ctx.lineWidth = (on ? 1.6 : 0.7 + Math.min(1.1, Math.log2(1 + e.w) * 0.22)) / Math.min(1.6, Math.max(0.8, k));
       ctx.stroke();
     });
@@ -252,7 +252,7 @@
       ctx.fillStyle = TYPE_COLOR[n.t]; ctx.fill();
       if (n.id === G.selected || n.id === G.center) {
         ctx.beginPath(); ctx.arc(n.x, n.y, n.r + 3 / k, 0, Math.PI * 2);
-        ctx.strokeStyle = '#1E242B'; ctx.lineWidth = 1.6 / k; ctx.stroke();
+        ctx.strokeStyle = '#111111'; ctx.lineWidth = 1.6 / k; ctx.stroke();
       }
     });
     ctx.globalAlpha = 1;
@@ -264,9 +264,9 @@
       if (!show || (focus && !isF && !isN)) return;
       var label = n.l.length > 26 ? n.l.slice(0, 25) + '…' : n.l;
       ctx.font = '600 ' + fs + 'px "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif';
-      ctx.lineWidth = 3 / k; ctx.strokeStyle = 'rgba(251,249,243,0.92)';
+      ctx.lineWidth = 3 / k; ctx.strokeStyle = 'rgba(255,255,255,0.92)';
       ctx.strokeText(label, n.x + n.r + 4 / k, n.y);
-      ctx.fillStyle = '#1E242B';
+      ctx.fillStyle = '#111111';
       ctx.fillText(label, n.x + n.r + 4 / k, n.y);
     });
     ctx.restore();

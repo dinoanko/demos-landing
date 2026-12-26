@@ -41,22 +41,24 @@
   }
 
   /* 보조 연결(2순위 토글) — 공동발의는 #42 반영으로 기본 지도에서 제외 */
+  /* 2026-12-26 #129 Notion × Swiss 팔레트 — 딥블랙 · 라벤더 · 라임(짙은 올리브 테두리) · 에메랄드 · 스톤 그레이 */
+  var SWINK = '#111111', SWLAV = '#8C7BF7', SWLAVD = '#4F3DC8', SWLIME = '#D9F870', SWOLIVE = '#5F6E12', SWEM = '#06A04B', SWEMD = '#057A39', SWSTONE = '#A9A9A2';
   var KIND = {
-    bill: { color: '#4F6F62', label: '의안 (대표발의)' },
-    issue: { color: '#1E242B', label: '쟁점' },
-    witness: { color: '#4F6D85', label: '증인·참고인' },
-    committee: { color: '#7C7A74', label: '위원회' }
+    bill: { color: '#06A04B', label: '의안 (대표발의)' },
+    issue: { color: '#111111', label: '쟁점' },
+    witness: { color: '#8C7BF7', label: '증인·참고인' },
+    committee: { color: '#A9A9A2', label: '위원회' }
   };
-  var ORG_COLOR = { '단체': '#9C5447', '정부기관': '#9E7D3F', '위원회': '#7C7A74', '정당': '#7F5A49', '국회·포럼': '#4F6D85', '기업': '#4F6D85', '미대조': '#8E8B84' };
-  var LEAF_COLOR = { mem: '#A47864', act: '#4F6D85', branch: '#A6A29A' };
+  var ORG_COLOR = { '단체': '#8C7BF7', '정부기관': '#06A04B', '위원회': '#A9A9A2', '정당': '#111111', '국회·포럼': '#4F3DC8', '기업': '#4F3DC8', '미대조': '#A9A9A2' };
+  var LEAF_COLOR = { mem: '#D9F870', act: '#8C7BF7', branch: '#A9A9A2' };
   var LEAF_LABEL = { mem: '회원·임원 소속', act: '협의회·행사·후원 등', branch: '지부·산하단체' };
-  var HUB_COLOR = '#9E7D3F';
-  var GROUP_COLOR = '#A47864';
-  /* 12-26 로컬 6종 통합 — 별도 팬톤 저채도 색: 인물(Warm Plum Slate) · 산하·연계(Slate Teal) · 연대(Brick) · 후원·MOU(Deep Mocha) */
-  var PSN_COLOR = '#735C7C';
-  var HIER_COLOR = '#4F7A78';
-  var STMT_COLOR = '#9C5447';
-  var SPON_COLOR = '#8F6B53';
+  var HUB_COLOR = '#8C7BF7';
+  var GROUP_COLOR = '#A9A9A2';
+  /* 12-26 로컬 6종 통합 — 인물(스톤 그레이) · 산하·연계(바이올렛 딥) · 연대(세컨더리 잉크) · 후원·MOU(스톤) */
+  var PSN_COLOR = '#A9A9A2';
+  var HIER_COLOR = '#4F3DC8';
+  var STMT_COLOR = '#575752';
+  var SPON_COLOR = '#787872';
 
   var BADGE = {
     '의원': ['동료 의원', 'slb-law'],
@@ -69,17 +71,17 @@
     '미대조': ['미대조', 'slb-un']
   };
   function kindBadge(k) { var b = BADGE[k] || [k, 'slb-org']; return '<span class="slb ' + b[1] + '">' + esc(b[0]) + '</span>'; }
-  function orgColor(k) { return ORG_COLOR[k] || '#9C5447'; }
+  function orgColor(k) { return ORG_COLOR[k] || '#8C7BF7'; }
   function kindLabel(k) { return k === '미대조' ? '주최명 · 마스터 미대조' : (k === '단체' ? '협회·단체' : k); }
 
   /* 연구단체 · 당 위원회·TF · 원내외 모임 (안뮤 batch1·2·3 2026-12-26 · 안코 검수)
-     팬톤 저채도 팔레트: 연구단체 Classic Blue · 당 위원회 Antique Ochre · 당 TF Mocha · 원내외 모임 Sage · 기타 Warm Slate */
+     #129 Notion × Swiss 팔레트: 연구단체 잉크 · 당 위원회 라벤더 · 당 TF 딥 바이올렛 · 원내외 모임 에메랄드 · 기타 스톤 그레이 */
   var LGCAT = {
-    research_group: { label: '연구단체', color: '#26405A', soft: '#E9EEF2', bucket: 'rg' },
-    party_committee: { label: '당 위원회', color: '#9E7D3F', soft: '#F5F0E5', bucket: 'pc' },
-    party_tf: { label: '당 TF', color: '#A47864', soft: '#F3ECE8', bucket: 'pc' },
-    external_forum: { label: '원내외 모임', color: '#4F6F62', soft: '#EBF1EE', bucket: 'ex' },
-    other: { label: '기타 모임', color: '#7C7A74', soft: '#EFEEEA', bucket: 'ex' }
+    research_group: { label: '연구단체', color: '#111111', soft: '#F4FBD8', bucket: 'rg' },
+    party_committee: { label: '당 위원회', color: '#8C7BF7', soft: '#EFECFF', bucket: 'pc' },
+    party_tf: { label: '당 TF', color: '#4F3DC8', soft: '#F7F7F5', bucket: 'pc' },
+    external_forum: { label: '원내외 모임', color: '#06A04B', soft: '#E6F6EC', bucket: 'ex' },
+    other: { label: '기타 모임', color: '#787872', soft: '#F3F3EF', bucket: 'ex' }
   };
   function lgCat(c) { return LGCAT[c] || LGCAT.other; }
   function lgBadge(c) { var m = lgCat(c); return '<span class="lg-badge lg-b-' + esc(c || 'other') + '">' + esc(m.label) + '</span>'; }
@@ -402,7 +404,7 @@
 
     function draw() {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      ctx.fillStyle = '#FAF8F5';
+      ctx.fillStyle = '#FFFFFF';
       ctx.fillRect(0, 0, W, H);
       var k = tf.k, hi = computeHi();
 
@@ -428,9 +430,9 @@
         ctx.beginPath();
         poly.forEach(function (p, i) { if (i === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y); });
         ctx.closePath();
-        ctx.fillStyle = dim ? 'rgba(164,120,100,.02)' : 'rgba(164,120,100,.05)';
+        ctx.fillStyle = dim ? 'rgba(140,123,247,.015)' : 'rgba(140,123,247,.05)';
         ctx.fill();
-        ctx.strokeStyle = dim ? 'rgba(164,120,100,.12)' : 'rgba(164,120,100,.42)';
+        ctx.strokeStyle = dim ? 'rgba(140,123,247,.14)' : 'rgba(140,123,247,.45)';
         ctx.lineWidth = 1;
         ctx.setLineDash([4, 3]);
         ctx.stroke();
@@ -450,7 +452,7 @@
             : (l.kind === 'group' ? 1.0 : (l.kind === 'law-grp' ? 1.5 : (l.kind === 'grp-peer' ? 0.7 : (l.kind === 'hub-co' ? (0.75 + Math.min((l.w || 1) - 1, 2) * 0.25) : (l.kind === 'hub-lm' ? (0.95 + Math.min((l.w || 1) - 1, 3) * 0.32) : (l.kind === 'hub-iss' ? (1.0 + Math.min((l.w || 1) - 1, 3) * 0.26) : 0.8))))))));
         var la = l.kind === 'lm-lm' ? 0.42 : (l.kind === 'org-co' ? 0.40 : (l.kind === 'law-org' ? 0.85 : (l.kind === 'group' ? 0.55 : (l.kind === 'law-grp' ? 0.8 : (l.kind === 'grp-peer' ? 0.42 : (l.kind === 'hub-co' ? 0.50 : (l.kind === 'hub-lm' ? 0.72 : (l.kind === 'hub-iss' ? 0.68 : 0.60))))))));
         ctx.globalAlpha = lit ? la : 0.07;
-        ctx.strokeStyle = l.color || '#8E8B84';
+        ctx.strokeStyle = l.color || '#A9A9A2';
         ctx.lineWidth = Math.max(0.45, lw * k);
         ctx.setLineDash(l.kind === 'group' ? [2.5, 2.5] : (l.dash ? [5, 3] : []));
         ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
@@ -468,7 +470,7 @@
         ctx.beginPath();
         ctx.arc(x, y, rr, 0, Math.PI * 2);
         if (n.type === 'co' && n.ext) {
-          ctx.fillStyle = 'rgba(164,120,100,.12)';
+          ctx.fillStyle = 'rgba(217,248,112,.35)';
           ctx.fill();
           ctx.setLineDash([2, 1.6]);
           ctx.strokeStyle = GROUP_COLOR;
@@ -476,10 +478,10 @@
           ctx.stroke();
           ctx.setLineDash([]);
         } else {
-          ctx.fillStyle = n.color || '#8E8B84';
+          ctx.fillStyle = n.color || '#A9A9A2';
           ctx.fill();
           if (n.type === 'org' || n.type === 'law' || n.type === 'peer' || n.type === 'grp' || n.type === 'lpeer' || n.type === 'hub' || n.type === 'lm' || n.type === 'iss' || n.type === 'hier' || n.type === 'stmt') {
-            ctx.strokeStyle = '#FAF8F5';
+            ctx.strokeStyle = n.color === SWLIME ? SWOLIVE : '#FFFFFF';
             ctx.lineWidth = Math.max(1, 1.3 * k);
             if (n.dash) ctx.setLineDash([2.5, 2]);
             ctx.stroke();
@@ -496,7 +498,7 @@
         if (st.sel && st.sel.id === n.id) {
           ctx.beginPath();
           ctx.arc(x, y, rr + Math.max(3.2, 5.0 * k), 0, Math.PI * 2);
-          ctx.strokeStyle = '#1E242B';
+          ctx.strokeStyle = '#111111';
           ctx.lineWidth = 2;
           ctx.stroke();
         }
@@ -520,7 +522,7 @@
         if (!force && overlap(x - 1, y - h + 3, tw + 2, h)) { if (window.__PANSE_FG_DEBUG) (window.__PANSE_FG_DEBUG.skipped = window.__PANSE_FG_DEBUG.skipped || []).push(text); return false; }
         placed.push({ x: x - 1, y: y - h + 3, w: tw + 2, h: h });
         ctx.lineWidth = 3;
-        ctx.strokeStyle = 'rgba(250,248,245,.92)';
+        ctx.strokeStyle = 'rgba(255,255,255,.92)';
         ctx.lineJoin = 'round';
         ctx.strokeText(text, x, y);
         ctx.fillStyle = color;
@@ -546,44 +548,44 @@
         var force = !!(st.sel && st.sel.id === n.id);
         if (n.type === 'hub') {
           ctx.textAlign = 'center';
-          put(clip(n.label, 18), x, y - rr - 9, '800 13.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#26405A', true);
+          put(clip(n.label, 18), x, y - rr - 9, '800 13.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#111111', true);
           ctx.textAlign = 'left';
         } else if (n.type === 'lm') {
-          put(clip(n.label, 8), tx, ty, '700 10.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#3E5A73', force);
+          put(clip(n.label, 8), tx, ty, '700 10.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#4F3DC8', force);
         } else if (n.type === 'iss') {
-          put(clip(n.label, 14), tx, ty, '600 9.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#7A6229', force);
+          put(clip(n.label, 14), tx, ty, '600 9.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#057A39', force);
         } else if (n.type === 'law') {
           ctx.textAlign = 'center';
-          put(clip(n.label, 12), x, y - rr - 7, '800 12px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#1E242B', true);
+          put(clip(n.label, 12), x, y - rr - 7, '800 12px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#111111', true);
           ctx.textAlign = 'left';
         } else if (n.type === 'org') {
-          put(clip(n.label, 16), tx, ty, '800 10.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#1E242B', force);
+          put(clip(n.label, 16), tx, ty, '800 10.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#111111', force);
         } else if (n.type === 'grp') {
-          put(clip(n.label, 18), tx, ty, '800 10.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#1E242B', force);
+          put(clip(n.label, 18), tx, ty, '800 10.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#111111', force);
         } else if (n.type === 'lpeer') {
-          put(clip(n.label, 8), tx, ty, '700 10px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#4F6F62', false);
+          put(clip(n.label, 8), tx, ty, '700 10px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#057A39', false);
         } else if (n.type === 'peer') {
-          put(clip(n.label, 8), tx, ty, '700 10px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#4F6F62', false);
+          put(clip(n.label, 8), tx, ty, '700 10px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#057A39', false);
         } else if (n.type === 'sec') {
-          put(clip(n.label, 14), tx, ty, '500 9px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#57606A', false);
+          put(clip(n.label, 14), tx, ty, '500 9px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#575752', false);
         } else if (n.type === 'psn') {
-          put(clip(n.label, 8), tx, ty, '600 9.2px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#5B4763', force);
+          put(clip(n.label, 8), tx, ty, '600 9.2px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#575752', force);
         } else if (n.type === 'hier') {
-          put(clip(n.label, 14), tx, ty, '700 9.2px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#3B615E', force);
+          put(clip(n.label, 14), tx, ty, '700 9.2px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#4F3DC8', force);
         } else if (n.type === 'stmt') {
-          put(clip(n.label, 14), tx, ty, '700 9.2px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#7E3E34', force);
+          put(clip(n.label, 14), tx, ty, '700 9.2px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#33332F', force);
         } else if (n.type === 'spon') {
-          put(clip(n.label, 14), tx, ty, '700 9.2px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#6A4E3E', force);
+          put(clip(n.label, 14), tx, ty, '700 9.2px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#575752', force);
         } else if (data.mode === 'org') {
-          put(clip(n.label, 12), tx, ty, '600 9.2px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#5E4636', force);
+          put(clip(n.label, 12), tx, ty, '600 9.2px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#575752', force);
         } else if (n.ext) {
-          put(clip(n.label, 12), tx, ty, 'italic 600 9.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#7F5A49', force);
+          put(clip(n.label, 12), tx, ty, 'italic 600 9.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#575752', force);
         } else if (n.deg >= 3) {
-          put(clip(n.label, 14), tx, ty, '800 11.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#1E242B', force);
+          put(clip(n.label, 14), tx, ty, '800 11.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#111111', force);
         } else if (n.deg >= 2) {
-          put(clip(n.label, 14), tx, ty, '700 10.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#1E242B', force);
+          put(clip(n.label, 14), tx, ty, '700 10.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#111111', force);
         } else {
-          put(clip(n.label, 12), tx, ty, '500 9.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#3D4750', force);
+          put(clip(n.label, 12), tx, ty, '500 9.5px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#33332F', force);
         }
       });
       /* 클러스터 라벨 */
@@ -592,7 +594,7 @@
         var top = cl._poly[0];
         for (var i = 1; i < cl._poly.length; i++) if (cl._poly[i].y < top.y) top = cl._poly[i];
         ctx.textAlign = 'center';
-        put(cl.group.label + ' (' + cl.members.length + ')', top.x, top.y - 4, '700 9px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#7F5A49', false);
+        put(cl.group.label + ' (' + cl.members.length + ')', top.x, top.y - 4, '700 9px system-ui,"Apple SD Gothic Neo","Noto Sans KR",sans-serif', '#4F3DC8', false);
         ctx.textAlign = 'left';
       });
       if (window.__PANSE_FG_DEBUG !== undefined && window.__PANSE_FG_DEBUG) { window.__PANSE_FG_DEBUG.placed = placed.length; window.__PANSE_FG_DEBUG.rects = placed.map(function (p) { return [Math.round(p.x), Math.round(p.y), Math.round(p.w), Math.round(p.h)]; }); }
@@ -613,12 +615,12 @@
         if (data.mode === 'groups') {
           detail.innerHTML = '<div class="fg-dhint">노드를 클릭하면 소속 의원 명단·직책·근거 URL이 열립니다. ' +
             '이 의원의 모임 <b>' + num(data.nGrp) + '</b>곳 → 같은 모임에 함께한 동료 의원 <b>' + num(data.nPeer) + '</b>명(여러 모임에 겹치면 공유노드 1개로 모입니다). 생략 0. ' +
-            '가운데 진한 원 = 이 의원 · 모임 원 = 분류별 색(연구단체 Classic Blue · 당 위원회 Antique Ochre · 당 TF Mocha · 원내외 모임 Sage) · 작은 초록 원 = 동료 의원.</div>';
+            '가운데 진한 원 = 이 의원 · 모임 원 = 분류별 색(연구단체 블랙 · 당 위원회 라벤더 · 당 TF 딥 바이올렛 · 원내외 모임 에메랄드) · 작은 초록 원 = 동료 의원.</div>';
           return;
         }
         detail.innerHTML = '<div class="fg-dhint">노드를 클릭하거나 검색창에 기업·협회·그룹 이름을 입력하세요. ' +
           '노드 <b>' + num(nodes.length) + '</b>개(2홉 기업 ' + num(data.nCo2hop) + ' · 계열 참고 ' + num(data.nExt) + ' · 협회·기관 ' + num(data.nOrg) + ' · 의원 1' + (data.nGrp ? ' · 연구단체·모임 ' + num(data.nGrp) : '') + ')와 엣지 <b>' + edgeSummary(data, links.length) + '</b>를 모두 그렸습니다 — <b>생략 0</b>. ' +
-          '오커(황토) 링 = 협회 2곳 이상에 걸친 교집합 허브 · 모카 점선/할로 = 같은 그룹 계열(명칭 기반 계열 추정) · 모카 점선 원 = 이 의원 2홉 밖 계열 참고.</div>';
+          '라벤더 링 = 협회 2곳 이상에 걸친 교집합 허브 · 점선/할로 = 같은 그룹 계열(명칭 기반 계열 추정) · 점선 원 = 이 의원 2홉 밖 계열 참고.</div>';
         return;
       }
       if (n.type === 'co') {
@@ -1313,7 +1315,7 @@
         if (showLateral === undefined) showLateral = true;
         var ns = [], ls = [];
         var lawId = 'law:' + name;
-        ns.push({ id: lawId, type: 'law', label: name, r: 15, color: '#1E242B' });
+        ns.push({ id: lawId, type: 'law', label: name, r: 15, color: '#111111' });
         orgNodes.forEach(function (o) {
           var r = 8 + Math.min(Number(o.count || 1), 3) * 1.2 + (o.branch ? 3 : 0);
           ns.push({ id: 'org:' + o.key, type: 'org', label: o.full, kind: o.kind, count: o.count, via: o.via, role: o.role, m: o.m, names: o.names, branch: o.branch ? o.branch.b : null, dash: o.kind === '미대조', color: orgColor(o.kind), r: r });
@@ -1347,9 +1349,9 @@
         var nPeer = 0, nSec = 0;
         if (showPeers) peersShown.forEach(function (p) {
           nPeer++;
-          var pnode = { id: 'peer:' + p.n, type: 'peer', label: p.n, r: 5.5, color: '#4F6F62', count: p.c };
+          var pnode = { id: 'peer:' + p.n, type: 'peer', label: p.n, r: 5.5, color: '#06A04B', count: p.c };
           ns.push(pnode); nmap[pnode.id] = pnode;
-          ls.push({ s: lawId, t: 'peer:' + p.n, kind: 'law-peer', w: p.c, color: '#4F6F62' });
+          ls.push({ s: lawId, t: 'peer:' + p.n, kind: 'law-peer', w: p.c, color: '#06A04B' });
         });
         /* #84·#85 2차 연결(2홉) — 보이는 의원(중심 + 동료 의원) 사이 같은 모임 공유 횡단 엣지, 이미 보이는 계열 기업 간 횡단 엣지는 위 groupClusters 에서. */
         var nLmLateral = 0, nCoCo = ls.filter(function (l) { return l.kind === 'group'; }).length;
@@ -1361,7 +1363,7 @@
             var sh = ga.filter(function (x) { return gb.indexOf(x) >= 0; });
             if (!sh.length) continue;
             var gnames = sh.map(function (gid) { return lgById[gid] ? lgById[gid].name : gid; });
-            ls.push({ s: visLaw[vi].id, t: visLaw[vj].id, kind: 'lm-lm', w: gnames.length, groups: gnames, color: '#4F6F62' });
+            ls.push({ s: visLaw[vi].id, t: visLaw[vj].id, kind: 'lm-lm', w: gnames.length, groups: gnames, color: '#06A04B' });
             nLmLateral++;
             var ni = nmap[visLaw[vi].id], nj = nmap[visLaw[vj].id];
             if (ni) (ni.shared = ni.shared || {})[visLaw[vj].name] = gnames;
@@ -1371,8 +1373,8 @@
         if (showSecond) secondNodes.forEach(function (sd, i) {
           nSec++;
           var id = 'sec:' + i;
-          ns.push({ id: id, type: 'sec', label: sd.label, full: sd.full, kindL: sd.kindLabel, r: 3.4, color: KIND[sd.kind] ? KIND[sd.kind].color : '#8E8B84', count: sd.count });
-          ls.push({ s: lawId, t: id, kind: 'law-sec', w: 1, color: KIND[sd.kind] ? KIND[sd.kind].color : '#8E8B84', dash: true });
+          ns.push({ id: id, type: 'sec', label: sd.label, full: sd.full, kindL: sd.kindLabel, r: 3.4, color: KIND[sd.kind] ? KIND[sd.kind].color : '#A9A9A2', count: sd.count });
+          ls.push({ s: lawId, t: id, kind: 'law-sec', w: 1, color: KIND[sd.kind] ? KIND[sd.kind].color : '#A9A9A2', dash: true });
         });
         var nGrp = 0;
         if (showGroups) myGids.forEach(function (gid) {
@@ -1397,7 +1399,7 @@
         var gids = myGids.filter(function (gid) { var gg = lgById[gid]; return gg && (!bucket || lgCat(gg.category).bucket === bucket); });
         var ns = [], ls = [];
         var lawId = 'law:' + name;
-        ns.push({ id: lawId, type: 'law', label: name, r: 15, color: '#1E242B' });
+        ns.push({ id: lawId, type: 'law', label: name, r: 15, color: '#111111' });
         var peers = {}, porder = [];
         gids.forEach(function (gid) {
           var gg = lgById[gid], cc = lgCat(gg.category);
@@ -1407,7 +1409,7 @@
           all.forEach(function (m) {
             if (m.name === name) return;
             var pid = 'lpeer:' + m.name;
-            if (!peers[pid]) { peers[pid] = { id: pid, type: 'lpeer', label: m.name, r: 4.4, color: '#4F6F62', deg: 0, links: [] }; porder.push(pid); }
+            if (!peers[pid]) { peers[pid] = { id: pid, type: 'lpeer', label: m.name, r: 4.4, color: '#06A04B', deg: 0, links: [] }; porder.push(pid); }
             peers[pid].deg++;
             peers[pid].links.push({ gid: gid, gname: gg.name, cat: gg.category, role: m.role_original || m.role, party: m.party || gg.party || '', grade: m.evidence_grade, url: m.source_url, as_of: m.as_of });
             ls.push({ s: 'grp:' + gid, t: pid, kind: 'grp-peer', w: 1, color: cc.color });
@@ -1486,17 +1488,17 @@
         '<div class="fg-status" id="sl-fg-status">그래프를 준비하는 중…</div>' +
         '<div class="fg-stage"><canvas class="fg-canvas" role="img" aria-label="' + esc(name) + ' 의원 → 협회·단체 → 기업 힘기반 공유노드 그래프"></canvas><div class="fg-tip" hidden></div></div>' +
         '<div class="fg-legend">' +
-        '<span><i style="background:#1E242B"></i>의원</span>' +
-        '<span><i style="background:#9C5447"></i>협회·단체</span>' +
-        '<span><i style="background:#9E7D3F"></i>정부기관</span>' +
-        '<span><i style="background:#8E8B84"></i>미대조(점선)</span>' +
-        '<span><i style="background:#A47864"></i>기업 · 회원·임원 소속</span>' +
-        '<span><i style="background:#4F6D85"></i>기업 · 협의회·행사·후원 등</span>' +
-        '<span><i style="background:#A6A29A"></i>기업 · 지부·산하단체</span>' +
-        '<span><i class="ring"></i>오커 링 = 협회 2곳↑ 교집합 허브</span>' +
-        '<span><i class="dash"></i>모카 점선·할로 = 같은 그룹 계열(명칭 기반 계열 추정)</span>' +
-        '<span><i style="background:#4F6F62"></i>의원↔의원 · 공유 모임(2차 연결)</span>' +
-        '<span><i class="hollow"></i>모카 점선 원 = 2홉 밖 계열 참고</span>' +
+        '<span><i style="background:#111111"></i>의원</span>' +
+        '<span><i style="background:#8C7BF7"></i>협회·단체</span>' +
+        '<span><i style="background:#06A04B"></i>정부기관</span>' +
+        '<span><i style="background:#A9A9A2"></i>미대조(점선)</span>' +
+        '<span><i style="background:#D9F870;box-shadow:inset 0 0 0 1px #5F6E12"></i>기업 · 회원·임원 소속</span>' +
+        '<span><i style="background:#8C7BF7"></i>기업 · 협의회·행사·후원 등</span>' +
+        '<span><i style="background:#A9A9A2"></i>기업 · 지부·산하단체</span>' +
+        '<span><i class="ring"></i>라벤더 링 = 협회 2곳↑ 교집합 허브</span>' +
+        '<span><i class="dash"></i>점선·할로 = 같은 그룹 계열(명칭 기반 계열 추정)</span>' +
+        '<span><i style="background:#06A04B"></i>의원↔의원 · 공유 모임(2차 연결)</span>' +
+        '<span><i class="hollow"></i>점선 원 = 2홉 밖 계열 참고</span>' +
         '</div>' +
         '<div class="fg-detail" id="sl-fg-detail" aria-live="polite"></div>' +
         groupChipsRow + hubChipsRow;
@@ -1517,13 +1519,13 @@
         '<div class="fg-status" id="sl-lg-status">모임 그래프를 준비하는 중…</div>' +
         '<div class="fg-stage"><canvas class="fg-canvas" role="img" aria-label="' + esc(name) + ' 의원 연구단체·당 위원회·원내외 모임 네트워크"></canvas><div class="fg-tip" hidden></div></div>' +
         '<div class="fg-legend">' +
-        '<span><i style="background:#1E242B"></i>의원(중심)</span>' +
-        '<span><i style="background:#26405A"></i>연구단체</span>' +
-        '<span><i style="background:#9E7D3F"></i>당 위원회</span>' +
-        '<span><i style="background:#A47864"></i>당 TF</span>' +
-        '<span><i style="background:#4F6F62"></i>원내외 모임</span>' +
-        '<span><i style="background:#7C7A74"></i>기타 모임</span>' +
-        '<span><i style="background:#4F6F62"></i>동료 의원(같은 모임 — 공유노드)</span>' +
+        '<span><i style="background:#111111"></i>의원(중심)</span>' +
+        '<span><i style="background:#111111"></i>연구단체</span>' +
+        '<span><i style="background:#8C7BF7"></i>당 위원회</span>' +
+        '<span><i style="background:#4F3DC8"></i>당 TF</span>' +
+        '<span><i style="background:#06A04B"></i>원내외 모임</span>' +
+        '<span><i style="background:#787872"></i>기타 모임</span>' +
+        '<span><i style="background:#06A04B"></i>동료 의원(같은 모임 — 공유노드)</span>' +
         '</div>' +
         '<div class="fg-detail" id="sl-lg-detail" aria-live="polite"></div>';
 
@@ -2126,7 +2128,7 @@
     var showRel = opts.showRel !== false;           /* 12-26 연계·후원(org-hierarchy·statement-edges·sponsor-edges) 토글 — 기본 ON */
     var ns = [], ls = [];
     var hubId = 'hub:' + model.name;
-    ns.push({ id: hubId, type: 'hub', label: model.name, r: 18, color: '#26405A', deg: 0, wt: 1e9 });
+    ns.push({ id: hubId, type: 'hub', label: model.name, r: 18, color: '#111111', deg: 0, wt: 1e9 });
     var showCo = filter === 'all' || filter === 'co';
     var showLm = filter === 'all' || filter === 'lm';
     var showIss = filter === 'all' || filter === 'iss';
@@ -2138,22 +2140,22 @@
     if (showCo) {
       model.cos.forEach(function (c) {
         var id = 'co:' + c.key;
-        var node = { id: id, type: 'co', label: c.label, deg: 1, wt: c.r, links: c.links, group: c.group, ext: false, aliases: c.aliases || [], pK: 'mem', r: 3.9 + Math.min(c.r - 1, 3) * 0.5, color: '#A47864',
+        var node = { id: id, type: 'co', label: c.label, deg: 1, wt: c.r, links: c.links, group: c.group, ext: false, aliases: c.aliases || [], pK: 'mem', r: 3.9 + Math.min(c.r - 1, 3) * 0.5, color: '#D9F870',
           hier: c.hier || null, stmt: c.stmt || null, spon: c.spon || null };
         ns.push(node);
-        ls.push({ s: hubId, t: id, kind: 'hub-co', w: c.r, color: '#A47864' });
+        ls.push({ s: hubId, t: id, kind: 'hub-co', w: c.r, color: '#5F6E12' });
         if (c.group) (clm[c.group.id] = clm[c.group.id] || { group: c.group, members: [] }).members.push(node);
       });
     }
     if (showLm) model.lms.forEach(function (q) {
       var id = 'lm:' + q.name;
-      ns.push({ id: id, type: 'lm', label: q.name, r: 5.4 + Math.min(q.count - 1, 4) * 0.55, color: '#4F6D85', deg: q.count, wt: q.count, party: q.party, q: q });
-      ls.push({ s: hubId, t: id, kind: 'hub-lm', w: q.count, color: '#4F6D85' });
+      ns.push({ id: id, type: 'lm', label: q.name, r: 5.4 + Math.min(q.count - 1, 4) * 0.55, color: '#8C7BF7', deg: q.count, wt: q.count, party: q.party, q: q });
+      ls.push({ s: hubId, t: id, kind: 'hub-lm', w: q.count, color: '#8C7BF7' });
     });
     if (showIss) model.iss.forEach(function (p) {
       var id = 'iss:' + p.id;
-      ns.push({ id: id, type: 'iss', label: p.name, r: 8.4 + Math.min(p.count - 1, 6) * 0.45, color: '#9E7D3F', deg: p.count, wt: p.count, law: p.law, p: p });
-      ls.push({ s: hubId, t: id, kind: 'hub-iss', w: p.count, color: '#9E7D3F' });
+      ns.push({ id: id, type: 'iss', label: p.name, r: 8.4 + Math.min(p.count - 1, 6) * 0.45, color: '#06A04B', deg: p.count, wt: p.count, law: p.law, p: p });
+      ls.push({ s: hubId, t: id, kind: 'hub-iss', w: p.count, color: '#06A04B' });
     });
     /* 12-26 로컬 6종 통합 — 인물(people.json) · 산하·연계(org-hierarchy.json) · 연대(statement-edges.json) · 후원·MOU(sponsor-edges.json) 모두 확정 엣지(2차 카운터 제외) */
     if (showPsn) model.psn.forEach(function (q) {
@@ -2185,7 +2187,7 @@
       if (mem.length <= 4) { for (i = 0; i < mem.length; i++) for (j = i + 1; j < mem.length; j++) { ls.push({ s: mem[i].id, t: mem[j].id, kind: 'group', w: 1, color: GROUP_COLOR }); nCoCo++; } }
       else { for (i = 1; i < mem.length; i++) { ls.push({ s: mem[i - 1].id, t: mem[i].id, kind: 'group', w: 1, color: GROUP_COLOR }); nCoCo++; } }
     });
-    /* #84·#85 의원↔의원 횡단 엣지 — 같은 협회 접점 의원이 공유하는 연구단체·당 위원회/TF·원내외 모임 (얇은 Sage 반투명 선) */
+    /* #84·#85 의원↔의원 횡단 엣지 — 같은 협회 접점 의원이 공유하는 연구단체·당 위원회/TF·원내외 모임 (얇은 에메랄드 반투명 선) */
     var nLmLateral = 0;
     if (showLateral && showLm) {
       var lmPair = {};
@@ -2194,7 +2196,7 @@
           var a = q.name, b = sp.name;
           var kk = (a < b) ? (a + '\u0001' + b) : (b + '\u0001' + a);
           var e = lmPair[kk];
-          if (!e) { lmPair[kk] = e = { s: 'lm:' + (a < b ? a : b), t: 'lm:' + (a < b ? b : a), kind: 'lm-lm', w: 0, groups: [], color: '#4F6F62' }; ls.push(e); }
+          if (!e) { lmPair[kk] = e = { s: 'lm:' + (a < b ? a : b), t: 'lm:' + (a < b ? b : a), kind: 'lm-lm', w: 0, groups: [], color: '#06A04B' }; ls.push(e); }
           (sp.groups || []).forEach(function (g) { if (e.groups.indexOf(g) < 0) e.groups.push(g); });
         });
       });
@@ -2337,16 +2339,16 @@
       '<div class="fg-status">그래프를 준비하는 중…</div>' +
       '<div class="fg-stage"><canvas class="fg-canvas" role="img" aria-label="' + esc(model.name) + ' 협회 네트워크 — 기업·의원·쟁점·인물·연계 단체 힘기반 공유노드 그래프"></canvas><div class="fg-tip" hidden></div></div>' +
       '<div class="fg-legend">' +
-      '<span><i style="background:#26405A"></i>협회·단체(중심)</span>' +
-      '<span><i style="background:#A47864"></i>기업 · 회원사·소속·협의회</span>' +
-      '<span><i style="background:#4F6D85"></i>의원 · 세미나·접점</span>' +
-      '<span><i style="background:#9E7D3F"></i>쟁점 · 입장·건의</span>' +
-      '<span><i style="background:#735C7C"></i>인물 · 임원·사무국·전관</span>' +
-      '<span><i style="background:#4F7A78"></i>산하·연계 단체</span>' +
-      '<span><i style="background:#9C5447"></i>연대 단체 · 공동건의·성명·주최</span>' +
-      '<span><i style="background:#8F6B53"></i>기업 · 후원·MOU(점선)</span>' +
-      '<span><i class="dash"></i>모카 점선·할로 = 같은 그룹 계열(명칭 기반 계열 추정)</span>' +
-      '<span><i style="background:#4F6F62"></i>의원↔의원 · 공유 모임(2차 연결)</span>' +
+      '<span><i style="background:#111111"></i>협회·단체(중심)</span>' +
+      '<span><i style="background:#D9F870;box-shadow:inset 0 0 0 1px #5F6E12"></i>기업 · 회원사·소속·협의회</span>' +
+      '<span><i style="background:#8C7BF7"></i>의원 · 세미나·접점</span>' +
+      '<span><i style="background:#06A04B"></i>쟁점 · 입장·건의</span>' +
+      '<span><i style="background:#A9A9A2"></i>인물 · 임원·사무국·전관</span>' +
+      '<span><i style="background:#4F3DC8"></i>산하·연계 단체</span>' +
+      '<span><i style="background:#575752"></i>연대 단체 · 공동건의·성명·주최</span>' +
+      '<span><i style="background:#787872"></i>기업 · 후원·MOU(점선)</span>' +
+      '<span><i class="dash"></i>점선·할로 = 같은 그룹 계열(명칭 기반 계열 추정)</span>' +
+      '<span><i style="background:#06A04B"></i>의원↔의원 · 공유 모임(2차 연결)</span>' +
       '</div>' +
       '<div class="fg-detail" aria-live="polite"></div>';
   }
