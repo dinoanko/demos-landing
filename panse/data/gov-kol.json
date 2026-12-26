@@ -1,10 +1,10 @@
 {
  "stats": {
   "generatedAt": "2026-12-25",
-  "total_rows": 1465,
+  "total_rows": 1481,
   "by_layer": {
-   "현직": 258,
-   "현직-실무": 1026,
+   "현직": 264,
+   "현직-실무": 1036,
    "전관": 123,
    "공석": 23,
    "공석-미확인": 3,
@@ -214,6 +214,10 @@
     10
    ],
    [
+    "국민건강보험공단",
+    10
+   ],
+   [
     "방송미디어통신위원회",
     8
    ],
@@ -247,10 +251,6 @@
    ],
    [
     "기상청",
-    6
-   ],
-   [
-    "우주항공청",
     6
    ]
   ],
@@ -371,8 +371,8 @@
     "note": "김규성 원장 2026-12-02 산업통상부 무역투자실장 전보(산업부 공식 인사발령), 박종섭 표준정책국장이 원장 직무대리(본체 기수록). 원장 본직 공석 행이 본체에 없어 신설"
    }
   ],
-  "current_with_source": 1281,
-  "current_total": 1284
+  "current_with_source": 1297,
+  "current_total": 1300
  },
  "people": [
   {
@@ -17954,6 +17954,198 @@
    "contact": "",
    "note": "2026-12-22 보직이동 인사 보도(연합뉴스). 한수원 공식 인사발령 원문·조직도 이름 대조는 미확인이라 전재성 인사 보도로 표기",
    "from_file": "delta-1354-swarm/rows-new.csv"
+  },
+  {
+   "name": "윤원일",
+   "org": "국민건강보험공단",
+   "title": "상임감사",
+   "layer": "현직",
+   "issue": "감사부문 소관부서 업무 집행",
+   "source_url": "https://www.nhis.or.kr/nhis/about/executiveChart.do",
+   "date": "2026-12-26",
+   "contact": "",
+   "note": "공식 원문(공단 조직도, 2026-12-26 확인); 발령 효력일 표기 없음",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "엄호윤",
+   "org": "국민건강보험공단",
+   "title": "기획상임이사",
+   "layer": "현직",
+   "issue": "기획부문 소관부서 업무 집행",
+   "source_url": "https://www.nhis.or.kr/nhis/about/executiveChart.do",
+   "date": "2026-12-26",
+   "contact": "",
+   "note": "공식 원문(공단 조직도, 2026-12-26 확인); 발령 효력일 표기 없음",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "정재욱",
+   "org": "국민건강보험공단",
+   "title": "총무상임이사",
+   "layer": "현직",
+   "issue": "총무부문 소관부서 업무 집행",
+   "source_url": "https://www.nhis.or.kr/nhis/about/executiveChart.do",
+   "date": "2026-12-26",
+   "contact": "",
+   "note": "공식 원문(공단 조직도, 2026-12-26 확인); 발령 효력일 표기 없음",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "서경숙",
+   "org": "국민건강보험공단",
+   "title": "징수상임이사",
+   "layer": "현직",
+   "issue": "징수부문(자격부과·통합징수·고객지원·정보) 총괄",
+   "source_url": "https://www.nhis.or.kr/nhis/about/executiveChart.do",
+   "date": "2026-12-26",
+   "contact": "",
+   "note": "공식 원문(공단 조직도, 2026-12-26 확인); 발령 효력일 표기 없음",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "이준희",
+   "org": "국민건강보험공단",
+   "title": "급여상임이사",
+   "layer": "현직",
+   "issue": "급여부문(보험급여·급여관리·약제·의료비지원 등) 총괄",
+   "source_url": "https://www.nhis.or.kr/nhis/about/executiveChart.do",
+   "date": "2026-12-26",
+   "contact": "",
+   "note": "공식 원문(공단 조직도, 2026-12-26 확인); 발령 효력일 표기 없음. 2026-12-21 의약단체 간담회 보도에서도 급여상임이사 확인",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "김기형",
+   "org": "국민건강보험공단",
+   "title": "장기요양돌봄상임이사",
+   "layer": "현직",
+   "issue": "장기요양·돌봄 부문 총괄",
+   "source_url": "https://www.nhis.or.kr/nhis/about/executiveChart.do",
+   "date": "2026-12-26",
+   "contact": "",
+   "note": "공식 원문(공단 조직도, 2026-12-26 확인); 발령 효력일 표기 없음",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "이용구",
+   "org": "국민건강보험공단",
+   "title": "서울강원지역본부장",
+   "layer": "현직-실무",
+   "issue": "서울·강원 지역 건강보험·장기요양 운영",
+   "source_url": "https://www.kado.net/news/articleView.html?idxno=2087572",
+   "date": "2026-11-26",
+   "contact": "",
+   "note": "전재 보도(강원도민일보, 2026-11-26 하반기 상생협의체); 발령 효력일 표기 없음",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "홍윤희",
+   "org": "국민건강보험공단",
+   "title": "부산울산경남지역본부장",
+   "layer": "현직-실무",
+   "issue": "부산·울산·경남 지역 운영",
+   "source_url": "https://kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261211.99099003929",
+   "date": "2026-12-11",
+   "contact": "",
+   "note": "전재 보도(국제신문 2026-12-11); 발령 효력일 표기 없음",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "박성희",
+   "org": "국민건강보험공단",
+   "title": "대구경북지역본부장",
+   "layer": "현직-실무",
+   "issue": "대구·경북 지역 운영",
+   "source_url": "https://kbmaeil.com/article/20261211500053",
+   "date": "2026-12-11",
+   "contact": "",
+   "note": "전재 보도(경북매일 2026-12-11); 발령 효력일 표기 없음",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "이영희",
+   "org": "국민건강보험공단",
+   "title": "광주전라제주지역본부장",
+   "layer": "현직-실무",
+   "issue": "광주·전라·제주 지역 운영",
+   "source_url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018840",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "전재 보도(의학신문 2026-12-14); 발령 효력일 표기 없음",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "이경란",
+   "org": "국민건강보험공단",
+   "title": "대전세종충청지역본부장",
+   "layer": "현직-실무",
+   "issue": "대전·세종·충청 지역 운영",
+   "source_url": "https://m.joongdo.co.kr/view.php?key=20261203010001378",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "전재 보도(중도일보 2026-12-03); 발령 효력일 표기 없음",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "주영구",
+   "org": "국민건강보험공단",
+   "title": "인천경기지역본부장",
+   "layer": "현직-실무",
+   "issue": "인천·경기 지역 운영",
+   "source_url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339197",
+   "date": "2026-12-13",
+   "contact": "",
+   "note": "전재 보도(인천일보 2026-12-13); 발령 효력일 표기 없음",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "김지영",
+   "org": "국민건강보험공단",
+   "title": "건강보험연구원장",
+   "layer": "현직-실무",
+   "issue": "건강보험·장기요양 연구 총괄",
+   "source_url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=download&articleNo=11014806&attachNo=370150",
+   "date": "2026-11-04",
+   "contact": "",
+   "note": "공식 원문(공단 보도참고자료 2026-11-04, 원장 김지영 표기); 임명 효력일 2026-09-22는 메디칼타임즈 보도 기준",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "임승지",
+   "org": "국민건강보험공단",
+   "title": "건강보험연구원 보건의료정책연구실장",
+   "layer": "현직-실무",
+   "issue": "보건의료정책 연구",
+   "source_url": "https://www.nhis.or.kr/nhis/together/wbhaea01600m01.do?mode=download&articleNo=11014806&attachNo=370150",
+   "date": "2026-11-04",
+   "contact": "",
+   "note": "공식 원문(공단 보도참고자료 2026-11-04 담당 실장 표기); 발령 효력일 표기 없음",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "이정선",
+   "org": "국민건강보험공단",
+   "title": "안전경영실장",
+   "layer": "현직-실무",
+   "issue": "안전·ESG·자원순환 경영",
+   "source_url": "https://www.hangiltimes.com/news/view.php?idx=151810&mcode=m37525y",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "전재 보도(2026-12-10 ESG 자원순환 어워즈); 발령 효력일 표기 없음",
+   "from_file": "delta-1454-swarm"
+  },
+  {
+   "name": "박현아",
+   "org": "국민건강보험공단",
+   "title": "의료비지원실장",
+   "layer": "현직-실무",
+   "issue": "산정특례·의료비 지원",
+   "source_url": "https://www.koreahealthlog.com/news/articleViewAmp.html?idxno=60526",
+   "date": "2026-12-22",
+   "contact": "",
+   "note": "전재 보도(2026-12-21 토론회, 2026-12-22 게재); 발령 효력일 표기 없음",
+   "from_file": "delta-1454-swarm"
   }
  ]
 }
