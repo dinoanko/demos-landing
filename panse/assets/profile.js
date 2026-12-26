@@ -304,10 +304,14 @@
       ['근거 등급', esc(tax.evidence_grade || '') + (tax.note ? ' <span class="pf-meta">' + esc(tax.note) + '</span>' : '')]
     ]) + '<p class="pf-note">상위 100곳 중간 분류 — 전 단체 전수조사 대상입니다' + src(tax.evidence_url, tax.checked_at) + '</p>' : '';
 
+    var netSec = '<section class="pf-sec ogpf" aria-label="네트워크 분석"><h3>네트워크 분석 <span class="pf-count">힘기반 공유노드 그래프</span></h3>' +
+      '<p class="pf-note">이 단체를 중심으로 <b>회원사·소속 기업 → 접점 의원 → 쟁점</b> 연결을 힘기반 그래프로 그립니다. 공개 확인 데이터만 쓰고, 채워진 것이 없으면 0곳(공개 명단 미확인)으로 적습니다. 접촉·소속은 입장·동의 아님.</p>' +
+      '<div data-orgnet-mount data-orgnet-name="' + esc(name) + '"><div class="og-loading">네트워크 분석을 불러오는 중…</div></div></section>';
+
     return head('org', name, [o && o.cluster, o && o.region, o && o.verif].filter(Boolean).map(esc).join(' · '),
       [[fmt(chans.length) + '/' + chanTypes.length, '확인 채널'], [fmt(stmt.length + briefing.length), '성명·브리핑 안건'], [fmt(dirCom.length + committees.length), '위원회'],
        [fmt(hierReal.length + hierIn.length), '위계 간선'], [fmt(sponsor.length), '후원·MOU'], [fmt(port.length), '포트폴리오 기업 연결']]) +
-      '<div class="pf-grid">' + dirStrip +
+      '<div class="pf-grid">' + netSec + dirStrip +
       section('채널 지도 — 공홈 게시판 9종', chans.length, chanBody,
         '보도자료·성명·주간브리핑·위원회·산하단체·회원·임원진·행사·채용. 빈칸은 없다는 뜻이 아니라 확인 못 했다는 뜻이며 사유를 같이 적습니다.') +
       section('성명·공동건의·주간브리핑 안건', stmt.length + briefing.length,
@@ -784,6 +788,7 @@
       if (token !== TOKEN) return;
       try {
         el.innerHTML = RENDER[route.type](ctx, route.key);
+        if (route.type === 'org' && window.PANSE_ORGNET) { try { window.PANSE_ORGNET.mountProfile(el); } catch (e) { console.error('[panse orgnet]', e); } }
       } catch (err) {
         console.error('[panse profile]', err);
         el.innerHTML = '<div class="pf-loading">프로파일을 그리지 못했습니다. 새로고침해 주세요.</div>';

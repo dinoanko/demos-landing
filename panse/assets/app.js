@@ -672,6 +672,7 @@
       metaBits.join('') +
       (o.top100 && o.http ? '<span class="meta">HTTP ' + o.http + (o.bytes ? ' · ' + fmtInt(o.bytes) + 'B' : '') + '</span>' : '') +
       (o.top100 && o.wayback ? '<a href="' + esc(safeUrl(o.wayback)) + '" target="_blank" rel="noopener noreferrer">Wayback ↗</a>' : '') +
+      '<button type="button" class="og-openbtn" data-orgnet="' + esc(o.name) + '" title="' + esc(o.name) + ' 협회 네트워크(기업·의원·쟁점) 힘기반 그래프 열기">네트워크 분석 →</button>' +
       '</div>' +
       (chips.length ? '<div class="chips org-chips">' + chips.join('') + '</div>' : '') +
       '<details class="org-details" data-orgname="' + esc(o.name) + '"><summary>프로필 · 쟁점 · 포트폴리오 · 사람 · 기사 보기</summary>' +

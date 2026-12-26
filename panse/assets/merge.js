@@ -32,14 +32,12 @@ window.PANSE_MERGE={
   +card('주간 판세 리포트','<p>'+esc(d.weekly.label)+'</p><ul>'+d.weekly.battles.map(function(r){return '<li>'+esc(r[0])+' <span class="mg-chip">'+esc(r[1])+'</span></li>';}).join('')+'</ul><h4>말과 행동 간격</h4><ul>'+d.weekly.sayDoGap.map(function(r){return '<li>'+esc(r[0])+' — '+esc(r[1])+' / '+esc(r[2])+'</li>';}).join('')+'</ul>')
   +'</div>';});},
  people:function(el){load('internal').then(function(d){
-  el.innerHTML='<div class="mg-controls"><input id="mg-lm-q" type="search" placeholder="의원 · 정당 · 상임위 · 지역구 검색" aria-label="의원 검색"></div><div id="mg-lm"></div><div class="mg-grid">'
+  el.innerHTML='<div class="mg-grid">'
   +card('인물 이동 이력 '+d.counts.personMoves+'건','<ul>'+d.personMoves.map(function(r){return '<li><b><a class="pf-link" href="#person/'+encodeURIComponent(r[0])+'">'+esc(r[0])+'</a></b> '+esc(r[1])+' → '+esc(r[2])+' <span class="mg-chip">'+esc(r[3])+'</span></li>';}).join('')+'</ul>')
   +card('실명 차등 공개',bars(d.influenceGrades.map(function(r){return [r[0]+' — '+r[2],r[1]];}),9185)+'<p class="mg-note">개인 연락처 P2 이상은 공개하지 않는다.</p>')
   +card('채용 진행 중 '+d.counts.jobsOpen+'건','<ul>'+d.jobsOpen.map(function(r){return '<li><a href="'+esc(r[3])+'" target="_blank" rel="noopener">'+esc(r[0])+' — '+esc(r[1])+'</a> <span class="mg-chip">마감 '+esc(r[2])+'</span></li>';}).join('')+'</ul>')
   +'</div>';
-  function render(q){var rows=d.lawmakers.filter(function(m){return !q||(m.name+m.party+m.committee+m.district).indexOf(q)>=0;}).slice(0,60);
-   document.getElementById('mg-lm').innerHTML='<p class="mg-note">현직 의원 '+d.lawmakers.length+'명 중 '+rows.length+'명 표시. 공동발의는 동의가 아니다.</p><table class="mg-table"><tr><th>의원</th><th>정당</th><th>상임위</th><th>지역구</th><th>대표발의</th><th>공동발의</th></tr>'+rows.map(function(m){return '<tr><td><b><a class="pf-link" href="#lawmaker/'+m.id+'">'+esc(m.name)+'</a></b> '+esc(m.terms)+'</td><td>'+esc(m.party)+'</td><td>'+esc(m.committee)+'</td><td>'+esc(m.district)+'</td><td>'+netNum(m.name,m.repBillCount)+'</td><td>'+netNum(m.name,m.coBillCount)+'</td></tr>';}).join('')+'</table>';}
-  render('');document.getElementById('mg-lm-q').addEventListener('input',function(e){render(e.target.value.trim());});});},
+  });},
  research:function(el){Promise.all([load('internal'),load('org-hierarchy'),load('statement-edges'),load('declaration-signatories'),load('decrees'),load('org-directions'),load('channels'),load('org-taxonomy'),load('sponsor-edges')]).then(function(a){var d=a[0];
   el.innerHTML='<div class="mg-grid">'
   +card('네트워크 전수 집계','<p class="mg-big">노드 '+fmt(d.network.nodes)+' · 간선 '+fmt(d.network.edges)+'</p>'+bars(d.network.pairKinds,9765)+'<p class="mg-note">'+esc(d.network.note)+'</p>')

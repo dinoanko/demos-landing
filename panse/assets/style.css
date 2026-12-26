@@ -1304,3 +1304,49 @@ details.sl-cobill li a { color: var(--ink-2); text-decoration: none; border-bott
   #sl-lg .fg-stage { height: 400px; }
   .lg-tab { min-width: 560px; }
 }
+
+/* ===== #74 협회 네트워크 (org mode · force graph) · #75 22대 전체 의원 디렉터리 (2026-12-26) ===== */
+.slb-iss { border-color: #D9CBA6; color: #7A5F2C; background: #F5F0E5; }
+.og-loading, .og-empty { font-size: 12px; color: var(--muted); padding: 10px 2px; line-height: 1.65; }
+.og-empty b { color: var(--ink); }
+.og-chips { margin: 6px 0; }
+.og-host .fg-stage { height: 600px; }
+.og-tables h4 { margin: 18px 0 6px; font-size: 13px; font-weight: 800; }
+.og-tables .sl-cnt { font-weight: 500; font-size: 10.5px; color: var(--muted); }
+.og-openbtn { appearance: none; border: 1px solid var(--line-strong); background: var(--panel); color: var(--ink); font: inherit; font-size: 11.5px; font-weight: 700; padding: 3px 8px; cursor: pointer; white-space: nowrap; }
+.og-openbtn:hover { border-color: var(--accent); color: var(--accent); }
+.ogpf { grid-column: 1 / -1; }
+.ogpf .fg-stage { height: 580px; }
+.og-sum { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; font-size: 12px; color: var(--muted); margin: 0 0 6px; }
+.og-sum b { font-family: var(--mono); font-size: 16px; color: var(--ink); }
+.og-sum .og-openbtn { margin-left: auto; }
+.og-mount .fg-wrap { margin-top: 6px; }
+
+.am-panel { margin: 0 0 16px; }
+.am-loading { font-size: 12.5px; color: var(--muted); padding: 18px 4px; }
+.am-strip { display: flex; flex-wrap: wrap; gap: 6px 20px; padding: 8px 10px; border: 1px solid var(--line-strong); border-left: 4px solid var(--accent); background: var(--panel); margin: 8px 0 10px; font-size: 11.5px; color: var(--muted); }
+.am-strip b { font-family: var(--mono); font-size: 18px; color: var(--ink); margin-right: 3px; }
+.am-controls { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.am-controls input { flex: 1 1 220px; min-width: 0; height: 34px; border: 1px solid var(--line-strong); background: var(--panel); padding: 0 10px; font: inherit; font-size: 12.5px; }
+.am-controls select { height: 34px; max-width: 100%; border: 1px solid var(--line-strong); background: var(--panel); font: inherit; font-size: 12.5px; }
+.am-table-wrap { overflow-x: auto; border: 1px solid var(--line); background: var(--panel); }
+.am-table { width: 100%; min-width: 860px; border-collapse: collapse; font-size: 12px; }
+.am-table th { position: sticky; top: 0; background: var(--paper); text-align: left; font-size: 10.5px; color: var(--muted); font-weight: 700; padding: 7px 8px; border-bottom: 1px solid var(--line-strong); white-space: nowrap; z-index: 1; }
+.am-table th.am-n, .am-table td.am-n { text-align: right; white-space: nowrap; }
+.am-table td { padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.am-table tbody tr:hover { background: var(--paper); }
+.am-name { appearance: none; border: 0; background: none; padding: 0; font: inherit; font-weight: 800; font-size: 12.5px; color: var(--ink); cursor: pointer; border-bottom: 1px dashed transparent; }
+.am-name:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.am-terms { font-size: 10px; color: var(--muted); }
+.am-pf { font-size: 10px; color: var(--muted); }
+.am-party { font-size: 11px; font-weight: 600; color: var(--ink-2); }
+.am-split { font-family: var(--mono); font-size: 10px; color: var(--muted); }
+.am-2hop { display: inline-block; font-size: 9px; font-weight: 700; padding: 0 4px; border: 1px solid #B6C6D2; color: #4F6D85; background: #EBF0F4; line-height: 1.5; }
+.am-semcol .netnum { font-size: 13px; color: var(--accent); border-bottom-color: var(--accent); }
+.am-note { font-size: 10.5px; color: var(--muted); line-height: 1.6; margin: 8px 0 0; }
+@media (max-width: 640px) {
+  .ogpf .fg-stage { height: 440px; }
+  .og-host .fg-stage { height: 440px; }
+  .am-strip { gap: 4px 14px; }
+  .am-strip b { font-size: 15px; }
+}

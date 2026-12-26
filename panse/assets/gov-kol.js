@@ -20,7 +20,7 @@
     html+='</tbody></table>';
     if(vac.length){html+='<p>공석: '+vac.map(function(p){return esc(p.org)+" "+esc(p.title);}).join(" · ")+'</p>';}
     html+='</div>';
-    var head=host.querySelector(".view-head");
-    if(head&&head.nextSibling) head.insertAdjacentHTML("afterend",html); else host.insertAdjacentHTML("afterbegin",html);
+    /* 2026-12-26: 22대 전체 의원 디렉터리(#allmembers-root)가 맨 위에 오도록 맨 끝에 붙인다 */
+    host.insertAdjacentHTML("beforeend",html);
   }).catch(function(){});
 })();

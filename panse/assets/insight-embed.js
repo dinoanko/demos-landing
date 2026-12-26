@@ -63,8 +63,11 @@
     sec.className = 'ie';
     sec.innerHTML = html;
     var head = view.querySelector('.view-head');
-    if (head && head.parentNode === view) view.insertBefore(sec, head.nextSibling);
-    else view.insertBefore(sec, view.firstChild);
+    var am = view.querySelector('#allmembers-root');
+    if (head && head.parentNode === view) {
+      if (am && am.parentNode === view) view.insertBefore(sec, am.nextSibling);
+      else view.insertBefore(sec, head.nextSibling);
+    } else view.insertBefore(sec, view.firstChild);
   }
 
   Promise.all([get('data/density.json'), get('data/pay-insights.json')]).then(function (res) {
