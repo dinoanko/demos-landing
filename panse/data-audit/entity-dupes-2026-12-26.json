@@ -1,0 +1,2146 @@
+{
+  "report": "panse-entity-dupes",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T13:23:47+09:00",
+  "issue": "#86 넷플릭스 중복 원인 규명 + 전수 중복/누락 자동 점검 (텔레그램 Pansé 2026-12-26)",
+  "rules_file": "panse/data/entity-aliases.json",
+  "rules_version": "2026-12-26",
+  "inputs": {
+    "portfolio.companies": 4377,
+    "portfolio.orgNames": 100,
+    "org-company-branches.orgs": 11,
+    "orgs.json": 9809,
+    "companies.json": 120,
+    "lawmaker-groups.groups": 188,
+    "lawmaker-groups.memberships": 1041,
+    "seminar-lobby.orgs": 114,
+    "internal.lawmakers": 301,
+    "lawmakers.json.persons": 1500,
+    "company_pool_union": 4430
+  },
+  "root_cause": {
+    "issue": "한국인터넷기업협회 회원사 그래프에 넷플릭스가 2개 노드로 표시됨 (#86)",
+    "detail": "portfolio.json 과 org-company-branches.json(한국인터넷기업협회)에 넷플릭스 계열 회사가 \"넷플릭스\"와 \"넷플릭스코리아\" 두 회사명으로 들어 있다. 기존 normCorp()는 (주)·주식회사·공백·괄호만 지우고 \"코리아/서비시스\" 같은 접미와 한영 표기를 합치지 않아 정규화 키가 \"넷플릭스\" / \"넷플릭스코리아\"로 갈렸고, org mode·2홉 그래프가 각각 별도 노드로 만들었다.",
+    "same_pattern": [
+      "구글 ↔ 구글코리아",
+      "바이트댄스 ↔ 바이트댄스코리아",
+      "생명보험협회 16개 보험사: 삼성생명 ↔ 삼성생명보험 등 \"생명보험≡생명\" 표기 차이"
+    ],
+    "fix": "panse/data/entity-aliases.json (규칙 정본) + assets/network.js normCompany()/canonicalKey() + 이 스크립트가 같은 규칙 공유 → 기업·협회·의원 노드 중복 0. 원문 표기는 aliases 로 보존.",
+    "netflix_merge": {
+      "canonical_key": "netflix",
+      "canonical_display": "넷플릭스",
+      "variants": [
+        "넷플릭스",
+        "넷플릭스코리아"
+      ],
+      "variants_n": 2,
+      "rows_merged": 5,
+      "orgs_count": 3,
+      "same_org_cooccurrence": [
+        {
+          "org": "한국인터넷기업협회",
+          "variants": [
+            "넷플릭스",
+            "넷플릭스코리아"
+          ]
+        }
+      ],
+      "source": "alias_groups: 넷플릭스 한국 법인(넷플릭스서비시스코리아 유)과 서비스명 — 한국인터넷기업협회 회원 명단에 '넷플릭스'+'넷플릭스코리아' 두 표기로 들어와 2노드가 되던 #86 원인."
+    }
+  },
+  "summary": {
+    "detected_duplicate_groups": 92,
+    "confirmed_merge_groups": 32,
+    "confirmed_raw_variants_merged": 34,
+    "same_org_dupes_old_norm_caught": 2,
+    "same_org_dupes_fixed": 22,
+    "same_org_dupes_after": 0,
+    "pending_candidates_n": 1,
+    "family_candidates_n": 45,
+    "levenshtein_candidates_n": 521,
+    "orgs_normalized_dupe_groups_n": 60,
+    "lawmaker_missing_from_roster_n": 6,
+    "gate_pass": true
+  },
+  "confirmed_merges": [
+    {
+      "canonical_key": "lg유플러스",
+      "canonical_display": "LG유플러스",
+      "variants": [
+        "LG유플러스",
+        "엘지유플러스"
+      ],
+      "variants_n": 2,
+      "rows_merged": 11,
+      "orgs_count": 7,
+      "same_org_cooccurrence": [],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "naver",
+      "canonical_display": "네이버",
+      "variants": [
+        "NAVER",
+        "네이버"
+      ],
+      "variants_n": 2,
+      "rows_merged": 10,
+      "orgs_count": 5,
+      "same_org_cooccurrence": [],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "nexon",
+      "canonical_display": "넥슨",
+      "variants": [
+        "넥슨",
+        "넥슨코리아"
+      ],
+      "variants_n": 2,
+      "rows_merged": 8,
+      "orgs_count": 3,
+      "same_org_cooccurrence": [],
+      "source": "alias_groups: 한국인터넷기업협회(넥슨)·한국게임산업협회(넥슨코리아) 교차 표기."
+    },
+    {
+      "canonical_key": "google",
+      "canonical_display": "구글",
+      "variants": [
+        "구글",
+        "구글코리아"
+      ],
+      "variants_n": 2,
+      "rows_merged": 7,
+      "orgs_count": 4,
+      "same_org_cooccurrence": [
+        {
+          "org": "한국인터넷기업협회",
+          "variants": [
+            "구글",
+            "구글코리아"
+          ]
+        }
+      ],
+      "source": "alias_groups: 한국인터넷기업협회 회원 명단의 '구글'+'구글코리아' 중복 표기."
+    },
+    {
+      "canonical_key": "sk브로드밴드",
+      "canonical_display": "SK브로드밴드",
+      "variants": [
+        "SK브로드밴드",
+        "에스케이브로드밴드"
+      ],
+      "variants_n": 2,
+      "rows_merged": 6,
+      "orgs_count": 4,
+      "same_org_cooccurrence": [],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "netflix",
+      "canonical_display": "넷플릭스",
+      "variants": [
+        "넷플릭스",
+        "넷플릭스코리아"
+      ],
+      "variants_n": 2,
+      "rows_merged": 5,
+      "orgs_count": 3,
+      "same_org_cooccurrence": [
+        {
+          "org": "한국인터넷기업협회",
+          "variants": [
+            "넷플릭스",
+            "넷플릭스코리아"
+          ]
+        }
+      ],
+      "source": "alias_groups: 넷플릭스 한국 법인(넷플릭스서비시스코리아 유)과 서비스명 — 한국인터넷기업협회 회원 명단에 '넷플릭스'+'넷플릭스코리아' 두 표기로 들어와 2노드가 되던 #86 원인."
+    },
+    {
+      "canonical_key": "라이나생명",
+      "canonical_display": "라이나생명",
+      "variants": [
+        "라이나생명",
+        "라이나생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 5,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "라이나생명",
+            "라이나생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "abl생명",
+      "canonical_display": "ABL생명",
+      "variants": [
+        "ABL생명",
+        "ABL생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "ABL생명",
+            "ABL생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "kdb생명",
+      "canonical_display": "KDB생명",
+      "variants": [
+        "KDB생명",
+        "KDB생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "KDB생명",
+            "KDB생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "soil",
+      "canonical_display": "S-OIL",
+      "variants": [
+        "S-OIL",
+        "S-Oil"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [],
+      "source": "alias_groups: 대소문자 표기 통합."
+    },
+    {
+      "canonical_key": "동양생명",
+      "canonical_display": "동양생명",
+      "variants": [
+        "동양생명",
+        "동양생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "동양생명",
+            "동양생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "메트라이프생명",
+      "canonical_display": "메트라이프생명",
+      "variants": [
+        "메트라이프생명",
+        "메트라이프생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "메트라이프생명",
+            "메트라이프생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "미래에셋생명",
+      "canonical_display": "미래에셋생명",
+      "variants": [
+        "미래에셋생명",
+        "미래에셋생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "미래에셋생명",
+            "미래에셋생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "법무법인세종",
+      "canonical_display": "법무법인 세종",
+      "variants": [
+        "법무법인 세종",
+        "법무법인세종"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 4,
+      "same_org_cooccurrence": [],
+      "source": "alias_groups: 공백 유무 표기 통합."
+    },
+    {
+      "canonical_key": "samsung생명",
+      "canonical_display": "삼성생명",
+      "variants": [
+        "삼성생명",
+        "삼성생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "삼성생명",
+            "삼성생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "신한라이프",
+      "canonical_display": "신한라이프",
+      "variants": [
+        "신한라이프",
+        "신한라이프생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "신한라이프",
+            "신한라이프생명보험"
+          ]
+        }
+      ],
+      "source": "alias_groups: 생명보험협회 정회원 명단(신한라이프생명보험)과 CEO 공동결의 기사(신한라이프) 표기 통합."
+    },
+    {
+      "canonical_key": "하나생명",
+      "canonical_display": "하나생명",
+      "variants": [
+        "하나생명",
+        "하나생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "하나생명",
+            "하나생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "한화생명",
+      "canonical_display": "한화생명",
+      "variants": [
+        "한화생명",
+        "한화생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "한화생명",
+            "한화생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "흥국생명",
+      "canonical_display": "흥국생명",
+      "variants": [
+        "흥국생명",
+        "흥국생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "흥국생명",
+            "흥국생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "aws",
+      "canonical_display": "AWS",
+      "variants": [
+        "AWS Korea",
+        "AWS코리아",
+        "아마존웹서비스"
+      ],
+      "variants_n": 3,
+      "rows_merged": 3,
+      "orgs_count": 3,
+      "same_org_cooccurrence": [],
+      "source": "alias_groups: 'AWS Korea'·'AWS코리아' 표기 통합."
+    },
+    {
+      "canonical_key": "경기평택시지부",
+      "canonical_display": "경기 평택시지부",
+      "variants": [
+        "경기 평택시(송탄출장소)지부",
+        "경기 평택시(안중출장소)지부",
+        "경기 평택시지부"
+      ],
+      "variants_n": 3,
+      "rows_merged": 3,
+      "orgs_count": 1,
+      "same_org_cooccurrence": [
+        {
+          "org": "한국외식업중앙회",
+          "variants": [
+            "경기 평택시(송탄출장소)지부",
+            "경기 평택시(안중출장소)지부",
+            "경기 평택시지부"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "bnp파리바카디프생명",
+      "canonical_display": "BNP파리바카디프생명",
+      "variants": [
+        "BNP파리바카디프생명",
+        "BNP파리바카디프생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 3,
+      "orgs_count": 1,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "BNP파리바카디프생명",
+            "BNP파리바카디프생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "cjenm",
+      "canonical_display": "CJ ENM",
+      "variants": [
+        "CJ ENM",
+        "CJENM"
+      ],
+      "variants_n": 2,
+      "rows_merged": 3,
+      "orgs_count": 3,
+      "same_org_cooccurrence": [],
+      "source": "alias_groups: 공백 유무 표기 통합."
+    },
+    {
+      "canonical_key": "db생명",
+      "canonical_display": "DB생명",
+      "variants": [
+        "DB생명",
+        "DB생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 3,
+      "orgs_count": 1,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "DB생명",
+            "DB생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "microsoft",
+      "canonical_display": "Microsoft",
+      "variants": [
+        "Microsoft",
+        "마이크로소프트코리아"
+      ],
+      "variants_n": 2,
+      "rows_merged": 3,
+      "orgs_count": 3,
+      "same_org_cooccurrence": [],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "교보라이프플래닛생명",
+      "canonical_display": "교보라이프플래닛생명",
+      "variants": [
+        "교보라이프플래닛생명",
+        "교보라이프플래닛생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 3,
+      "orgs_count": 1,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "교보라이프플래닛생명",
+            "교보라이프플래닛생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "교보생명",
+      "canonical_display": "교보생명",
+      "variants": [
+        "교보생명",
+        "교보생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 3,
+      "orgs_count": 1,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "교보생명",
+            "교보생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "도쿄일렉트론",
+      "canonical_display": "도쿄일렉트론",
+      "variants": [
+        "도쿄일렉트론",
+        "도쿄일렉트론코리아"
+      ],
+      "variants_n": 2,
+      "rows_merged": 3,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [],
+      "source": "alias_groups: 한국반도체산업협회(도쿄일렉트론)·한국디스플레이산업협회(도쿄일렉트론코리아) 교차 표기."
+    },
+    {
+      "canonical_key": "bytedance",
+      "canonical_display": "바이트댄스",
+      "variants": [
+        "바이트댄스",
+        "바이트댄스코리아"
+      ],
+      "variants_n": 2,
+      "rows_merged": 3,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "한국인터넷기업협회",
+          "variants": [
+            "바이트댄스",
+            "바이트댄스코리아"
+          ]
+        }
+      ],
+      "source": "alias_groups: 한국인터넷기업협회 회원 명단의 '바이트댄스'+'바이트댄스코리아' 중복 표기."
+    },
+    {
+      "canonical_key": "처브라이프",
+      "canonical_display": "처브라이프",
+      "variants": [
+        "처브라이프",
+        "처브라이프생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 3,
+      "orgs_count": 1,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "처브라이프",
+            "처브라이프생명보험"
+          ]
+        }
+      ],
+      "source": "alias_groups: 생명보험협회 정회원 명단(처브라이프생명보험)과 CEO 공동결의 기사(처브라이프) 표기 통합."
+    },
+    {
+      "canonical_key": "dgb생명",
+      "canonical_display": "DGB생명",
+      "variants": [
+        "DGB생명",
+        "DGB생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 2,
+      "orgs_count": 1,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "DGB생명",
+            "DGB생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "대한산부인과의사회",
+      "canonical_display": "대한산부인과의사회",
+      "variants": [
+        "(직선제)대한산부인과의사회",
+        "대한산부인과의사회"
+      ],
+      "variants_n": 2,
+      "rows_merged": 2,
+      "orgs_count": 1,
+      "same_org_cooccurrence": [
+        {
+          "org": "대한의사협회",
+          "variants": [
+            "(직선제)대한산부인과의사회",
+            "대한산부인과의사회"
+          ]
+        }
+      ],
+      "source": "alias_groups: 대한의사협회 회원 명단의 괄호 부가표기 통합."
+    }
+  ],
+  "top_merges": [
+    {
+      "canonical_key": "lg유플러스",
+      "canonical_display": "LG유플러스",
+      "variants": [
+        "LG유플러스",
+        "엘지유플러스"
+      ],
+      "variants_n": 2,
+      "rows_merged": 11,
+      "orgs_count": 7,
+      "same_org_cooccurrence": [],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "naver",
+      "canonical_display": "네이버",
+      "variants": [
+        "NAVER",
+        "네이버"
+      ],
+      "variants_n": 2,
+      "rows_merged": 10,
+      "orgs_count": 5,
+      "same_org_cooccurrence": [],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "nexon",
+      "canonical_display": "넥슨",
+      "variants": [
+        "넥슨",
+        "넥슨코리아"
+      ],
+      "variants_n": 2,
+      "rows_merged": 8,
+      "orgs_count": 3,
+      "same_org_cooccurrence": [],
+      "source": "alias_groups: 한국인터넷기업협회(넥슨)·한국게임산업협회(넥슨코리아) 교차 표기."
+    },
+    {
+      "canonical_key": "google",
+      "canonical_display": "구글",
+      "variants": [
+        "구글",
+        "구글코리아"
+      ],
+      "variants_n": 2,
+      "rows_merged": 7,
+      "orgs_count": 4,
+      "same_org_cooccurrence": [
+        {
+          "org": "한국인터넷기업협회",
+          "variants": [
+            "구글",
+            "구글코리아"
+          ]
+        }
+      ],
+      "source": "alias_groups: 한국인터넷기업협회 회원 명단의 '구글'+'구글코리아' 중복 표기."
+    },
+    {
+      "canonical_key": "sk브로드밴드",
+      "canonical_display": "SK브로드밴드",
+      "variants": [
+        "SK브로드밴드",
+        "에스케이브로드밴드"
+      ],
+      "variants_n": 2,
+      "rows_merged": 6,
+      "orgs_count": 4,
+      "same_org_cooccurrence": [],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "netflix",
+      "canonical_display": "넷플릭스",
+      "variants": [
+        "넷플릭스",
+        "넷플릭스코리아"
+      ],
+      "variants_n": 2,
+      "rows_merged": 5,
+      "orgs_count": 3,
+      "same_org_cooccurrence": [
+        {
+          "org": "한국인터넷기업협회",
+          "variants": [
+            "넷플릭스",
+            "넷플릭스코리아"
+          ]
+        }
+      ],
+      "source": "alias_groups: 넷플릭스 한국 법인(넷플릭스서비시스코리아 유)과 서비스명 — 한국인터넷기업협회 회원 명단에 '넷플릭스'+'넷플릭스코리아' 두 표기로 들어와 2노드가 되던 #86 원인."
+    },
+    {
+      "canonical_key": "라이나생명",
+      "canonical_display": "라이나생명",
+      "variants": [
+        "라이나생명",
+        "라이나생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 5,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "라이나생명",
+            "라이나생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "abl생명",
+      "canonical_display": "ABL생명",
+      "variants": [
+        "ABL생명",
+        "ABL생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "ABL생명",
+            "ABL생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "kdb생명",
+      "canonical_display": "KDB생명",
+      "variants": [
+        "KDB생명",
+        "KDB생명보험"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [
+        {
+          "org": "생명보험협회",
+          "variants": [
+            "KDB생명",
+            "KDB생명보험"
+          ]
+        }
+      ],
+      "source": "rule: 접미(코리아·서비시스·korea)·생명보험≡생명·문장부호"
+    },
+    {
+      "canonical_key": "soil",
+      "canonical_display": "S-OIL",
+      "variants": [
+        "S-OIL",
+        "S-Oil"
+      ],
+      "variants_n": 2,
+      "rows_merged": 4,
+      "orgs_count": 2,
+      "same_org_cooccurrence": [],
+      "source": "alias_groups: 대소문자 표기 통합."
+    }
+  ],
+  "pending_candidates": [
+    {
+      "org": "공공운수노조 라이더유니온지부",
+      "names": [
+        "쿠팡이츠",
+        "쿠팡이츠서비스"
+      ],
+      "reason": "표기만 비슷(서비스/코리아 등 어미 차이) — 같은 법인인지 데이터만으로 확정 불가, 병합 보류"
+    }
+  ],
+  "family_candidates": [
+    {
+      "org": "공공운수노조 라이더유니온지부",
+      "a": "만나플러스",
+      "b": "만나플러스 탄탄지사",
+      "extra": "탄탄지사"
+    },
+    {
+      "org": "공공운수노조 라이더유니온지부",
+      "a": "쿠팡이츠",
+      "b": "쿠팡이츠서비스",
+      "extra": "서비스"
+    },
+    {
+      "org": "대부업 및 대부중개업 협회",
+      "a": "조이크레디트대부",
+      "b": "조이크레디트대부금융",
+      "extra": "금융"
+    },
+    {
+      "org": "디지털경제연합 (DEC)",
+      "a": "네이버",
+      "b": "네이버파이낸셜",
+      "extra": "파이낸셜"
+    },
+    {
+      "org": "디지털경제연합 (DEC)",
+      "a": "엔에이치엔",
+      "b": "엔에이치엔페이코",
+      "extra": "페이코"
+    },
+    {
+      "org": "디지털경제연합 (DEC)",
+      "a": "카카오",
+      "b": "카카오게임즈",
+      "extra": "게임즈"
+    },
+    {
+      "org": "디지털경제연합 (DEC)",
+      "a": "카카오",
+      "b": "카카오페이",
+      "extra": "페이"
+    },
+    {
+      "org": "민간발전협회",
+      "a": "포스코",
+      "b": "포스코에너지",
+      "extra": "에너지"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 가평지회",
+      "extra": "가평지회"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 광명지회",
+      "extra": "광명지회"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 김포지회",
+      "extra": "김포지회"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 성남지회",
+      "extra": "성남지회"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 시흥지회",
+      "extra": "시흥지회"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 안산지회",
+      "extra": "안산지회"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 안성지회",
+      "extra": "안성지회"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 양평지회",
+      "extra": "양평지회"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 여주지회",
+      "extra": "여주지회"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 연천지회",
+      "extra": "연천지회"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 용인지회",
+      "extra": "용인지회"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 의정부지회",
+      "extra": "의정부지회"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 이천지회",
+      "extra": "이천지회"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 파주지회",
+      "extra": "파주지회"
+    },
+    {
+      "org": "전국교직원노동조합",
+      "a": "전국교직원노동조합 경기지부",
+      "b": "전국교직원노동조합 경기지부 포천지회",
+      "extra": "포천지회"
+    },
+    {
+      "org": "한국게임산업협회",
+      "a": "넷마블",
+      "b": "넷마블넥서스",
+      "extra": "넥서스"
+    },
+    {
+      "org": "한국게임산업협회",
+      "a": "카카오",
+      "b": "카카오게임즈",
+      "extra": "게임즈"
+    },
+    {
+      "org": "한국경영자총협회",
+      "a": "코오롱",
+      "b": "코오롱인더스트리",
+      "extra": "인더스트리"
+    },
+    {
+      "org": "한국경제인협회",
+      "a": "에코프로",
+      "b": "에코프로비엠",
+      "extra": "비엠"
+    },
+    {
+      "org": "한국광고주협회",
+      "a": "포스코",
+      "b": "포스코홀딩스",
+      "extra": "홀딩스"
+    },
+    {
+      "org": "한국디지털헬스산업협회",
+      "a": "연세대학교",
+      "b": "연세대학교 미래캠퍼스",
+      "extra": "미래캠퍼스"
+    },
+    {
+      "org": "한국반도체산업협회",
+      "a": "케이씨",
+      "b": "케이씨텍",
+      "extra": "텍"
+    },
+    {
+      "org": "한국반도체산업협회",
+      "a": "피에스케이",
+      "b": "피에스케이홀딩스",
+      "extra": "홀딩스"
+    },
+    {
+      "org": "한국방송협회",
+      "a": "KBS",
+      "b": "KBS부산",
+      "extra": "부산"
+    },
+    {
+      "org": "한국방송협회",
+      "a": "MBC",
+      "b": "MBC강원영동",
+      "extra": "강원영동"
+    },
+    {
+      "org": "한국방송협회",
+      "a": "MBC",
+      "b": "MBC경남",
+      "extra": "경남"
+    },
+    {
+      "org": "한국방송협회",
+      "a": "MBC",
+      "b": "MBC충북",
+      "extra": "충북"
+    },
+    {
+      "org": "한국배터리산업협회",
+      "a": "에코프로",
+      "b": "에코프로비엠",
+      "extra": "비엠"
+    },
+    {
+      "org": "한국영화제작가협회",
+      "a": "명필름",
+      "b": "명필름랩",
+      "extra": "랩"
+    },
+    {
+      "org": "한국인공지능·소프트웨어산업협회",
+      "a": "케이티",
+      "b": "케이티클라우드",
+      "extra": "클라우드"
+    },
+    {
+      "org": "한국인터넷기업협회",
+      "a": "넷마블",
+      "b": "넷마블게임즈",
+      "extra": "게임즈"
+    },
+    {
+      "org": "한국정보통신진흥협회",
+      "a": "KBS",
+      "b": "KBS미디어텍",
+      "extra": "미디어텍"
+    },
+    {
+      "org": "한국철강협회",
+      "a": "포스코",
+      "b": "포스코강판",
+      "extra": "강판"
+    },
+    {
+      "org": "한국체인스토어협회",
+      "a": "이마트",
+      "b": "이마트에브리데이",
+      "extra": "에브리데이"
+    },
+    {
+      "org": "한국체인스토어협회",
+      "a": "홈플러스",
+      "b": "홈플러스익스프레스",
+      "extra": "익스프레스"
+    },
+    {
+      "org": "한국태양광산업협회",
+      "a": "OCI",
+      "b": "OCI파워",
+      "extra": "파워"
+    },
+    {
+      "org": "한국태양광산업협회",
+      "a": "한화솔루션",
+      "b": "한화솔루션 큐셀부문",
+      "extra": "큐셀부문"
+    }
+  ],
+  "same_org_duplicates": {
+    "note": "같은 협회·단체 기업 목록 안에서 두 이름으로 들어온 경우. before = #86 이전 normCorp 기준(그래프에서 두 노드로 보이던 것), fixed = canonicalKey 로 1노드 통합, after = 통합 뒤에도 남는 확정 중복(0이어야 함).",
+    "before_n": 2,
+    "fixed_n": 22,
+    "after_n": 0,
+    "before": [
+      {
+        "org": "대한의사협회",
+        "key": "대한산부인과의사회",
+        "names": [
+          "(직선제)대한산부인과의사회",
+          "대한산부인과의사회"
+        ]
+      },
+      {
+        "org": "한국외식업중앙회",
+        "key": "경기평택시지부",
+        "names": [
+          "경기 평택시(송탄출장소)지부",
+          "경기 평택시(안중출장소)지부",
+          "경기 평택시지부"
+        ]
+      }
+    ],
+    "fixed": [
+      {
+        "org": "대한의사협회",
+        "canonical_key": "대한산부인과의사회",
+        "variants": [
+          "(직선제)대한산부인과의사회",
+          "대한산부인과의사회"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "abl생명",
+        "variants": [
+          "ABL생명",
+          "ABL생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "bnp파리바카디프생명",
+        "variants": [
+          "BNP파리바카디프생명",
+          "BNP파리바카디프생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "db생명",
+        "variants": [
+          "DB생명",
+          "DB생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "dgb생명",
+        "variants": [
+          "DGB생명",
+          "DGB생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "kdb생명",
+        "variants": [
+          "KDB생명",
+          "KDB생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "교보라이프플래닛생명",
+        "variants": [
+          "교보라이프플래닛생명",
+          "교보라이프플래닛생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "교보생명",
+        "variants": [
+          "교보생명",
+          "교보생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "동양생명",
+        "variants": [
+          "동양생명",
+          "동양생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "라이나생명",
+        "variants": [
+          "라이나생명",
+          "라이나생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "메트라이프생명",
+        "variants": [
+          "메트라이프생명",
+          "메트라이프생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "미래에셋생명",
+        "variants": [
+          "미래에셋생명",
+          "미래에셋생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "samsung생명",
+        "variants": [
+          "삼성생명",
+          "삼성생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "신한라이프",
+        "variants": [
+          "신한라이프",
+          "신한라이프생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "처브라이프",
+        "variants": [
+          "처브라이프",
+          "처브라이프생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "하나생명",
+        "variants": [
+          "하나생명",
+          "하나생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "한화생명",
+        "variants": [
+          "한화생명",
+          "한화생명보험"
+        ]
+      },
+      {
+        "org": "생명보험협회",
+        "canonical_key": "흥국생명",
+        "variants": [
+          "흥국생명",
+          "흥국생명보험"
+        ]
+      },
+      {
+        "org": "한국외식업중앙회",
+        "canonical_key": "경기평택시지부",
+        "variants": [
+          "경기 평택시(송탄출장소)지부",
+          "경기 평택시(안중출장소)지부",
+          "경기 평택시지부"
+        ]
+      },
+      {
+        "org": "한국인터넷기업협회",
+        "canonical_key": "google",
+        "variants": [
+          "구글",
+          "구글코리아"
+        ]
+      },
+      {
+        "org": "한국인터넷기업협회",
+        "canonical_key": "netflix",
+        "variants": [
+          "넷플릭스",
+          "넷플릭스코리아"
+        ]
+      },
+      {
+        "org": "한국인터넷기업협회",
+        "canonical_key": "bytedance",
+        "variants": [
+          "바이트댄스",
+          "바이트댄스코리아"
+        ]
+      }
+    ],
+    "after": []
+  },
+  "duplicates_by_pool": {
+    "companies": {
+      "pool_union": 4430,
+      "confirmed_group_count": 32,
+      "raw_variants_merged": 34,
+      "levenshtein_same_org_candidates": [
+        {
+          "org": "대한간호협회",
+          "a": "경상남도간호사회",
+          "b": "경상북도간호사회",
+          "distance": 1
+        },
+        {
+          "org": "대한간호협회",
+          "a": "대구광역시간호사회",
+          "b": "대전광역시간호사회",
+          "distance": 1
+        },
+        {
+          "org": "대한간호협회",
+          "a": "부산광역시간호사회",
+          "b": "울산광역시간호사회",
+          "distance": 1
+        },
+        {
+          "org": "대한간호협회",
+          "a": "충청남도간호사회",
+          "b": "충청북도간호사회",
+          "distance": 1
+        },
+        {
+          "org": "대한변호사협회",
+          "a": "광주지방변호사회",
+          "b": "제주지방변호사회",
+          "distance": 1
+        },
+        {
+          "org": "대한변호사협회",
+          "a": "국제위원회",
+          "b": "법제위원회",
+          "distance": 1
+        },
+        {
+          "org": "대한변호사협회",
+          "a": "노무변호사회",
+          "b": "세무변호사회",
+          "distance": 1
+        },
+        {
+          "org": "대한변호사협회",
+          "a": "대구지방변호사회",
+          "b": "대전지방변호사회",
+          "distance": 1
+        },
+        {
+          "org": "대한변호사협회",
+          "a": "부산지방변호사회",
+          "b": "울산지방변호사회",
+          "distance": 1
+        },
+        {
+          "org": "대한변호사협회",
+          "a": "재무위원회",
+          "b": "총무위원회",
+          "distance": 1
+        },
+        {
+          "org": "대한변호사협회",
+          "a": "전북지방변호사회",
+          "b": "충북지방변호사회",
+          "distance": 1
+        },
+        {
+          "org": "대한병원협회",
+          "a": "경북대학교병원",
+          "b": "충북대학교병원",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경산상공회의소",
+          "b": "경주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경산상공회의소",
+          "b": "군산상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경산상공회의소",
+          "b": "부산상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경산상공회의소",
+          "b": "서산상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경산상공회의소",
+          "b": "안산상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경산상공회의소",
+          "b": "양산상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경산상공회의소",
+          "b": "울산상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경주상공회의소",
+          "b": "광주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경주상공회의소",
+          "b": "영주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경주상공회의소",
+          "b": "원주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경주상공회의소",
+          "b": "전주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경주상공회의소",
+          "b": "제주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경주상공회의소",
+          "b": "진주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경주상공회의소",
+          "b": "청주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "경주상공회의소",
+          "b": "충주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "광주상공회의소",
+          "b": "영주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "광주상공회의소",
+          "b": "원주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "광주상공회의소",
+          "b": "전주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "광주상공회의소",
+          "b": "제주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "광주상공회의소",
+          "b": "진주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "광주상공회의소",
+          "b": "청주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "광주상공회의소",
+          "b": "충주상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "군산상공회의소",
+          "b": "군포상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "군산상공회의소",
+          "b": "부산상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "군산상공회의소",
+          "b": "서산상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "군산상공회의소",
+          "b": "안산상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "군산상공회의소",
+          "b": "양산상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "군산상공회의소",
+          "b": "울산상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "군포상공회의소",
+          "b": "김포상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "군포상공회의소",
+          "b": "목포상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "김천상공회의소",
+          "b": "김포상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "김천상공회의소",
+          "b": "김해상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "김천상공회의소",
+          "b": "부천상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "김천상공회의소",
+          "b": "순천상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "김천상공회의소",
+          "b": "영천상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "김천상공회의소",
+          "b": "이천상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "김천상공회의소",
+          "b": "인천상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "김천상공회의소",
+          "b": "춘천상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "김포상공회의소",
+          "b": "김해상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "김포상공회의소",
+          "b": "목포상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "김해상공회의소",
+          "b": "동해상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "대구상공회의소",
+          "b": "대전상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "밀양상공회의소",
+          "b": "안양상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "부산상공회의소",
+          "b": "부천상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "부산상공회의소",
+          "b": "서산상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "부산상공회의소",
+          "b": "안산상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "부산상공회의소",
+          "b": "양산상공회의소",
+          "distance": 1
+        },
+        {
+          "org": "대한상공회의소",
+          "a": "부산상공회의소",
+          "b": "울산상공회의소",
+          "distance": 1
+        }
+      ],
+      "levenshtein_same_org_candidates_n": 521,
+      "levenshtein_note": "같은 단체 안에서 정규화 키가 1글자 차이(Levenshtein ≤ 1)인 쌍 — 대부분 지역 지부·지회·위원회 등 별개 조직(예: 경상남도간호사회 ↔ 경상북도간호사회)이라 병합하지 않고 검토용으로만 남긴다.",
+      "note": "전역 풀(4,400여 곳)에서 규칙·별칭표로 확정된 동일 표기만 confirmed_merges. 같은 단체 안에서만 Levenshtein 1 이내 후보를 추가 점검(대부분 지부·지회 등 별개 조직)."
+    },
+    "orgs": {
+      "orgs_json_total": 9809,
+      "orgs_json_unique_names": 9809,
+      "normalized_dupe_groups_n": 60,
+      "normalized_dupe_groups": [
+        {
+          "names": [
+            "(사)한국금융공학회",
+            "한국금융공학회"
+          ]
+        },
+        {
+          "names": [
+            "(사)한국농식품벤처투자협회",
+            "한국농식품벤처투자협회"
+          ]
+        },
+        {
+          "names": [
+            "(사)한국마을기업중앙협회",
+            "한국마을기업중앙협회"
+          ]
+        },
+        {
+          "names": [
+            "(사)한국수입설탕협회",
+            "한국수입설탕협회"
+          ]
+        },
+        {
+          "names": [
+            "(사)한국스마트팜산업협회",
+            "한국스마트팜산업협회"
+          ]
+        },
+        {
+          "names": [
+            "(사)한국웹에이전시협회",
+            "한국웹에이전시협회"
+          ]
+        },
+        {
+          "names": [
+            "(사)한국차중앙협의회",
+            "한국차중앙협의회"
+          ]
+        },
+        {
+          "names": [
+            "(사)한국후계농업경영인제주시연합회",
+            "한국후계농업경영인제주시연합회"
+          ]
+        },
+        {
+          "names": [
+            "경북혁신교육연구소 공감",
+            "경북혁신교육연구소공감"
+          ]
+        },
+        {
+          "names": [
+            "경상북도장애인권익협회",
+            "사단법인 경상북도장애인권익협회"
+          ]
+        },
+        {
+          "names": [
+            "국어교육학회",
+            "국어교육학회(since1969)"
+          ]
+        },
+        {
+          "names": [
+            "꿈드래장애인협회",
+            "꿈드래장애인협회(전라북도신체장애인협회)"
+          ]
+        },
+        {
+          "names": [
+            "대한산업안전협회",
+            "사단법인 대한산업안전협회"
+          ]
+        },
+        {
+          "names": [
+            "도시농업포럼",
+            "사단법인 도시농업포럼"
+          ]
+        },
+        {
+          "names": [
+            "동반성장산업협회",
+            "사단법인 동반성장산업협회"
+          ]
+        },
+        {
+          "names": [
+            "문화예술교육협회",
+            "사단법인 문화예술교육협회"
+          ]
+        },
+        {
+          "names": [
+            "미르숲생태연구소",
+            "주식회사 미르숲생태연구소"
+          ]
+        },
+        {
+          "names": [
+            "부산광역시개인(개별)화물자동차운송사업협회",
+            "부산광역시개인(용달)화물자동차운송사업협회"
+          ]
+        },
+        {
+          "names": [
+            "불교의례문화 연구소",
+            "불교의례문화연구소"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 사회안전 문화재단",
+            "사단법인 사회안전문화재단"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 사회적기업학회",
+            "사회적기업학회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 안전모니터봉사단중앙회",
+            "안전모니터봉사단중앙회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 전국고용서비스협회",
+            "전국고용서비스협회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 지식콘텐츠기업협회",
+            "지식콘텐츠기업협회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 청소년건강활동진흥재단",
+            "청소년건강·활동진흥재단"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 통일안보전략연구소",
+            "통일안보전략연구소"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국NGO학회",
+            "한국NGO학회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국기능장애인협회",
+            "한국기능장애인협회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국문학과예술연구소",
+            "한국문학과예술연구소"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국미용건강총연합회중앙회",
+            "한국미용건강총연합회중앙회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국벤처혁신학회",
+            "한국벤처혁신학회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국사회적일자리협회",
+            "한국사회적일자리협회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국신장장애인협회 구미시지부",
+            "한국신장장애인협회 구미시지부"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국안전관리사협회",
+            "한국안전관리사협회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국안전예방협회",
+            "한국안전예방협회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국연금학회",
+            "한국연금학회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국예술진흥회",
+            "한국예술진흥회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국외식업중앙회",
+            "한국외식업중앙회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국운동재활협회",
+            "한국운동재활협회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국이에이피협회",
+            "한국이에이피협회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국장애인고용창출협회",
+            "한국장애인고용창출협회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국장애인근로복지협회",
+            "한국장애인근로복지협회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국장애인농축산기술협회",
+            "한국장애인농축산기술협회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국화원협회",
+            "한국화원협회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인 한국환경사랑청소년육성연맹",
+            "한국환경사랑청소년육성연맹"
+          ]
+        },
+        {
+          "names": [
+            "사단법인한국숲해설가협회",
+            "한국숲해설가협회"
+          ]
+        },
+        {
+          "names": [
+            "사단법인한국장애인근로협회",
+            "한국장애인근로협회"
+          ]
+        },
+        {
+          "names": [
+            "사회적협동조합 틔움연구소",
+            "사회적협동조합틔움연구소"
+          ]
+        },
+        {
+          "names": [
+            "예송장애인(통합)가족협회",
+            "예송장애인가족협회"
+          ]
+        },
+        {
+          "names": [
+            "우주참사람가족연합",
+            "우주참사람가족연합(前참가정운동본부영동군지회)"
+          ]
+        },
+        {
+          "names": [
+            "인문학교육 연구소",
+            "인문학교육연구소"
+          ]
+        },
+        {
+          "names": [
+            "주식회사 코융합심리치유연구소",
+            "주식회사코융합심리치유연구소"
+          ]
+        },
+        {
+          "names": [
+            "직장 공장새마을운동서귀포시협의회",
+            "직장‧공장새마을운동서귀포시협의회"
+          ]
+        },
+        {
+          "names": [
+            "직장 공장새마을운동제주시협의회",
+            "직장‧공장새마을운동제주시협의회"
+          ]
+        },
+        {
+          "names": [
+            "충.효.예실천운동광주광역시연합회",
+            "충효예실천운동 광주광역시연합회"
+          ]
+        },
+        {
+          "names": [
+            "충북 시민재단",
+            "충북시민재단"
+          ]
+        },
+        {
+          "names": [
+            "충호안보연합 광주전남지부",
+            "충호안보연합광주전남지부"
+          ]
+        },
+        {
+          "names": [
+            "한국윤리학회",
+            "한국윤리학회(8A3209)"
+          ]
+        },
+        {
+          "names": [
+            "한국장애인 e-work 협회",
+            "한국장애인e-Work협회"
+          ]
+        },
+        {
+          "names": [
+            "한국플랫폼입점사업자협회 (KOSOA)",
+            "한국플랫폼입점사업자협회(舊 한국SNS커머스협회)"
+          ]
+        }
+      ],
+      "note": "orgs.json 9,809곳 중 괄호·사단법인 접두만 다른 이름(예: 한국외식업중앙회 / 사단법인 한국외식업중앙회) — 각기 수집 메타(웹사이트·상태)가 붙어 있어 디렉터리 원본은 건드리지 않고 보류 기록만 남긴다. 2홉 그래프의 협회 노드는 lawmaker별로 normOrgKey 로 합쳐지며 같은 의원 안 중복 0."
+    },
+    "seminar_lobby_orgs_per_lawmaker": {
+      "dupe_pairs_n": 0,
+      "pairs": [],
+      "orgs_not_in_orgs_json_n": 98,
+      "note": "의원 1명의 협회·단체 접점 목록(2홉 그래프 노드) 안에서 이름이 겹치는 경우. orgs.json 미대조 단체는 known 미대조(마스터 대조 대기)."
+    },
+    "lawmakers": {
+      "internal_lawmakers": 301,
+      "internal_unique": 301,
+      "internal_dupe_names": [],
+      "lawmakers_json_persons": 1500,
+      "lawmakers_json_unique_names": 1460,
+      "lawmakers_json_22nd_n": 321,
+      "lawmakers_json_22nd_dupe_names": [
+        "박지원"
+      ],
+      "lawmaker_groups_membership_names": 302,
+      "lawmaker_groups_membership_missing_from_internal": [
+        "민형배",
+        "박수현",
+        "박찬대",
+        "양향자",
+        "임광현",
+        "추미애"
+      ],
+      "lawmaker_groups_same_name_different_gid": [
+        {
+          "name": "국제위원회",
+          "gids": [
+            "pc-008",
+            "pc-051"
+          ]
+        },
+        {
+          "name": "대외협력위원회",
+          "gids": [
+            "pc-011",
+            "pc-037"
+          ]
+        },
+        {
+          "name": "인권위원회",
+          "gids": [
+            "pc-019",
+            "pc-034"
+          ]
+        },
+        {
+          "name": "정책위원회",
+          "gids": [
+            "pc-061",
+            "pc-063"
+          ]
+        }
+      ],
+      "note": "의원은 이름 기준 대조. 같은 이름의 다른 모임(국제위원회 더불어민주당 pc-008 / 국민의힘 pc-051 등)은 gid 가 달라 별개 — 이름으로 병합 금지."
+    }
+  },
+  "missing_checks": {
+    "counts": {
+      "portfolio_orgNames_not_in_orgs_json": 0,
+      "branch_orgs_not_in_orgs_json": 0,
+      "branch_companies_not_in_portfolio": 0,
+      "lawmaker_groups_group_n_mismatch": 0,
+      "seminar_lobby_lawmakers_not_in_internal": 0,
+      "lawmaker_groups_membership_names_not_in_internal": 6
+    },
+    "detail": {
+      "portfolio_orgNames_not_in_orgs_json": [],
+      "branch_orgs_not_in_orgs_json": [],
+      "branch_companies_not_in_portfolio": [],
+      "lawmaker_groups_group_n_mismatch": [],
+      "seminar_lobby_lawmakers_not_in_internal": [],
+      "lawmaker_groups_membership_names_not_in_internal": [
+        "민형배",
+        "박수현",
+        "박찬대",
+        "양향자",
+        "임광현",
+        "추미애"
+      ]
+    },
+    "note": "누락 = 이름은 있는데 짝이 되는 명부에 없음. 0건이면 정상. lawmaker membership 6명은 22대 명부(internal 301) 밖 이름(기준일·명부 시점 차이)이라 정보성 기록."
+  },
+  "family_candidates_n": 45
+}

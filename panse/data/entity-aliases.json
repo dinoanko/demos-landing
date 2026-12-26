@@ -1,0 +1,113 @@
+{
+  "version": "2026-12-26",
+  "desc": "판세 엔티티 정규화·별칭 정본. panse/scripts/check_entity_dupes.py(파이썬)와 panse/assets/network.js(자바스크립트)가 이 파일 하나를 같이 읽어 normCompany/canonicalKey 규칙을 공유한다. 규칙으로 확정되는 동일 법인·서비스 표기만 합치고, 애매한 쌍은 스크립트가 보류 후보로만 리포트한다.",
+  "source": "텔레그램 Pansé #86 — \"넷플릭스는 중복 된 2개가 들어간듯?? 저런 식으로 중복 누락 항상 체크해줘\" (2026-12-26)",
+  "strip_tokens": ["㈜", "㈲", "주식회사", "유한회사", "유한책임회사", "합자회사", "합명회사", "사단법인", "재단법인"],
+  "latin_corp_re": "\\b(inc\\.?|corp\\.?|co\\.?,?\\s*ltd\\.?|ltd\\.?|llc|limited)\\b",
+  "drop_suffixes": ["코리아", "서비시스", "korea"],
+  "equivalences": [["생명보험", "생명"]],
+  "ko_en": {
+    "아마존웹서비스": "aws",
+    "마이크로소프트": "microsoft",
+    "에픽게임즈": "epicgames",
+    "세일즈포스": "salesforce",
+    "바이트댄스": "bytedance",
+    "스포티파이": "spotify",
+    "링크드인": "linkedin",
+    "에어비앤비": "airbnb",
+    "챗지피티": "chatgpt",
+    "넷플릭스": "netflix",
+    "유튜브": "youtube",
+    "엔비디아": "nvidia",
+    "오픈ai": "openai",
+    "아마존": "amazon",
+    "트위터": "twitter",
+    "테슬라": "tesla",
+    "퀄컴": "qualcomm",
+    "브로드컴": "broadcom",
+    "어도비": "adobe",
+    "넷마블": "netmarble",
+    "스타벅스": "starbucks",
+    "맥도날드": "mcdonalds",
+    "디즈니": "disney",
+    "넥슨": "nexon",
+    "쿠팡": "coupang",
+    "카카오": "kakao",
+    "네이버": "naver",
+    "삼성": "samsung",
+    "구글": "google",
+    "애플": "apple",
+    "메타": "meta",
+    "인텔": "intel",
+    "오라클": "oracle",
+    "틱톡": "tiktok",
+    "우버": "uber",
+    "이케아": "ikea",
+    "나이키": "nike",
+    "시스코": "cisco",
+    "엘지": "lg",
+    "에스케이": "sk"
+  },
+  "alias_groups": [
+    {
+      "canonical": "넷플릭스",
+      "members": ["넷플릭스", "넷플릭스코리아", "넷플릭스서비시스코리아", "넷플릭스서비시스코리아(유)", "Netflix", "Netflix, Inc.", "Netflix Services Korea"],
+      "note": "넷플릭스 한국 법인(넷플릭스서비시스코리아 유)과 서비스명 — 한국인터넷기업협회 회원 명단에 '넷플릭스'+'넷플릭스코리아' 두 표기로 들어와 2노드가 되던 #86 원인."
+    },
+    {
+      "canonical": "구글",
+      "members": ["구글", "구글코리아", "Google", "Google Korea", "Google LLC"],
+      "note": "한국인터넷기업협회 회원 명단의 '구글'+'구글코리아' 중복 표기."
+    },
+    {
+      "canonical": "바이트댄스",
+      "members": ["바이트댄스", "바이트댄스코리아", "ByteDance", "ByteDance Korea"],
+      "note": "한국인터넷기업협회 회원 명단의 '바이트댄스'+'바이트댄스코리아' 중복 표기."
+    },
+    {
+      "canonical": "넥슨",
+      "members": ["넥슨", "넥슨코리아", "Nexon", "Nexon Korea"],
+      "note": "한국인터넷기업협회(넥슨)·한국게임산업협회(넥슨코리아) 교차 표기."
+    },
+    {
+      "canonical": "도쿄일렉트론",
+      "members": ["도쿄일렉트론", "도쿄일렉트론코리아", "Tokyo Electron"],
+      "note": "한국반도체산업협회(도쿄일렉트론)·한국디스플레이산업협회(도쿄일렉트론코리아) 교차 표기."
+    },
+    {
+      "canonical": "AWS",
+      "members": ["AWS", "AWS Korea", "AWS코리아", "아마존웹서비스", "Amazon Web Services", "Amazon Web Services Korea"],
+      "note": "'AWS Korea'·'AWS코리아' 표기 통합."
+    },
+    {
+      "canonical": "CJ ENM",
+      "members": ["CJ ENM", "CJENM"],
+      "note": "공백 유무 표기 통합."
+    },
+    {
+      "canonical": "S-OIL",
+      "members": ["S-OIL", "S-Oil"],
+      "note": "대소문자 표기 통합."
+    },
+    {
+      "canonical": "법무법인 세종",
+      "members": ["법무법인 세종", "법무법인세종"],
+      "note": "공백 유무 표기 통합."
+    },
+    {
+      "canonical": "대한산부인과의사회",
+      "members": ["대한산부인과의사회", "(직선제)대한산부인과의사회"],
+      "note": "대한의사협회 회원 명단의 괄호 부가표기 통합."
+    },
+    {
+      "canonical": "신한라이프",
+      "members": ["신한라이프", "신한라이프생명보험"],
+      "note": "생명보험협회 정회원 명단(신한라이프생명보험)과 CEO 공동결의 기사(신한라이프) 표기 통합."
+    },
+    {
+      "canonical": "처브라이프",
+      "members": ["처브라이프", "처브라이프생명보험"],
+      "note": "생명보험협회 정회원 명단(처브라이프생명보험)과 CEO 공동결의 기사(처브라이프) 표기 통합."
+    }
+  ]
+}
