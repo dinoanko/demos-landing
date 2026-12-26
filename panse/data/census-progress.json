@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 10:54 KST",
+ "generatedAt": "2026-12-26 11:54 KST",
  "orgsTotal": 9809,
  "websiteHeld": 2112,
  "status": {
@@ -648,5 +648,19 @@
   "vacancy_fills_confirmed": 0,
   "approval_pending": 0,
   "note": "rank176 sefund·177 kobia(회원기관297 전수)·178 kabga(인간확인 차단) 전부 부분확인. 간선후보 435행 후보층 합산 금지. 여섯 쌍 본간선 Δ 전부 0. 승인 카드 대기 0건. 정부KOL 건강보험심사평가원 실무층 23행(2026-12-24 발표일 기준, 효력일 미표기, 공식 원문 미확인·전재 출처), 공석 23곳 충원 0곳."
+ },
+ "bottleneck1154": {
+  "live_edges_delta": 0,
+  "approval_pending": 0,
+  "new_hosts": 0,
+  "queue_status_synced": 3,
+  "unmatched_orgs": 0,
+  "due_today_unchecked": 16911,
+  "due_2027_01_01": 323,
+  "due_2027_03_25": 1179,
+  "social_posts": 1936,
+  "social_blocked_channels": 8,
+  "govkol_rows": 1413,
+  "note": "병목=장부 불일치+델타 기한 무의미. delta-queue 상태를 ledger SSOT로 동기화하고 기한 재계산(미확인 16,911 오늘 도래, 확인분 주기 반영). 여섯 쌍 본간선 Δ 전부 0(7,292/236/0/0/19/356), 소셜 1,936·막힘 8채널, 정부KOL 1,413행 그대로. 신규 호스트 접속 0곳, 승인 카드 대기 0건."
  }
 }
