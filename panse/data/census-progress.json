@@ -7,8 +7,8 @@
   "대기": 7791,
   "채널부분-재순회대기": 164,
   "배정": 54,
-  "심층부분-재순회대기": 63,
-  "채널조사완료-심층대기": 145,
+  "심층부분-재순회대기": 66,
+  "채널조사완료-심층대기": 142,
   "주소확보-순회대기": 1501
  },
  "addressConfirmedNew": 197,
@@ -662,5 +662,26 @@
   "social_blocked_channels": 8,
   "govkol_rows": 1413,
   "note": "병목=장부 불일치+델타 기한 무의미. delta-queue 상태를 ledger SSOT로 동기화하고 기한 재계산(미확인 16,911 오늘 도래, 확인분 주기 반영). 여섯 쌍 본간선 Δ 전부 0(7,292/236/0/0/19/356), 소셜 1,936·막힘 8채널, 정부KOL 1,413행 그대로. 신규 호스트 접속 0곳, 승인 카드 대기 0건."
+ },
+ "swarm1154": {
+  "hosts": 3,
+  "ranks": [
+   180,
+   181,
+   182
+  ],
+  "edge_candidate_rows": 365,
+  "live_edges_delta": 0,
+  "social_posts": 2024,
+  "social_delta": 88,
+  "social_edges": 1414,
+  "govkol_rows": 1429,
+  "govkol_delta": 16,
+  "current_total": 1248,
+  "vacancy_fills_confirmed": 0,
+  "approval_pending": 0,
+  "registry_total": 18504,
+  "queue_total": 18413,
+  "note": "rank180 coable·181 fima(메인 추출실패)·182 kvca(회원명단264행 고유약259) 전부 부분확인. 간선후보 365행 후보층 합산 금지. 여섯 쌍 본간선 Δ 전부 0. 승인 카드 대기 0건. 정부KOL 한국인터넷진흥원 실무층 16행(2026-02-09 시행, 발표 2026-02-03, 전재 출처·공식 원문 미확인), 공석 23곳 충원 0곳."
  }
 }
