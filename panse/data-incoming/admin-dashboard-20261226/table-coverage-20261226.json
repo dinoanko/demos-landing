@@ -1,0 +1,84 @@
+{
+ "rows": [
+  {
+   "table": "orgs_census_completed",
+   "numerator": 91,
+   "denominator": 9809,
+   "note": "완료 판정, 부분확인 별도",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/census-progress.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "table": "orgs_website_held",
+   "numerator": 2112,
+   "denominator": 9809,
+   "note": "주소 보유, 순회가능 자체홈은 더 적음",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/census-progress.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "table": "entity_registry",
+   "numerator": 18504,
+   "denominator": 18504,
+   "note": "registry 총계, 큐 18413",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/census-progress.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "table": "social_channels_collecting",
+   "numerator": 4,
+   "denominator": 12,
+   "note": "게시물 2816, 언급간선 2206",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/social.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "table": "gov_kol_current",
+   "numerator": 1406,
+   "denominator": 1589,
+   "note": "행 기준 현직, 공석 25 별도",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/gov-kol.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "table": "six_pair_company_org",
+   "numerator": 7292,
+   "denominator": "미확정",
+   "note": "본간선, 후보층 합산 금지",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/quad.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "table": "six_pair_org_gov",
+   "numerator": 0,
+   "denominator": "미확정",
+   "note": "본간선 0, 접촉 본층 2543 분리",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/quad.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "table": "six_pair_company_gov",
+   "numerator": 0,
+   "denominator": "미확정",
+   "note": "본간선 0, 접촉 본층 1079 분리",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/quad.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "table": "board_rows_press",
+   "numerator": 32214,
+   "denominator": "미확정",
+   "note": "census boardRows press",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/census-progress.json",
+   "as_of": "2026-12-26"
+  },
+  {
+   "table": "board_rows_events",
+   "numerator": 38087,
+   "denominator": "미확정",
+   "note": "census boardRows events",
+   "source_url": "https://dinoanko.github.io/demos-landing/panse/data/census-progress.json",
+   "as_of": "2026-12-26"
+  }
+ ]
+}
