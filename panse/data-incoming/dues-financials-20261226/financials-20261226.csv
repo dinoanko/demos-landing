@@ -49,3 +49,223 @@ rank,org_id,org_name,cluster,financial_status,fiscal_year,revenue_total_krw,expe
 48,17,한국정보보호산업협회 (KISIA),플랫폼·AI·소프트웨어,not_found,,,,,,,,,False,미확인,https://www.kisia.or.kr/ks/intro5.php,2026-12-26,정관상 결산 승인·주무부처 제출 규정은 있으나 결산 숫자 공개를 확인하지 못함
 49,18,한국온라인쇼핑협회 (KOLSA),플랫폼·AI·소프트웨어,partial,2025,,,,,49152000,39413000,9739000,False,기타 공개,https://m.jobkorea.co.kr/company/42119875,2026-12-26,"NICE 요약 재무상태표(천원 단위)만 확인; 총수입·지출·회비수입 미확인, 매출액은 총수입으로 넣지 않음"
 50,21,한국모바일게임협회 (KMGA),플랫폼·AI·소프트웨어,partial,2019,,,,,54566000,123153000,-68587000,False,기타 공개,https://m.jobkorea.co.kr/Recruit/Co_Read/C/kmga07,2026-12-26,"NICE 요약 재무상태표(천원 단위, 2019년)만 확인되고 최신 결산 미확인; 총수입·지출·회비수입 미확인"
+51,28,상호저축은행중앙회,금융·핀테크·디지털자산,not_found,,,,,,,,,False,공식 홈페이지,https://www.fsb.or.kr/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+52,29,신용협동조합중앙회,금융·핀테크·디지털자산,not_found,,,,,,,,,False,공식 홈페이지,http://www.cu.co.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+53,30,새마을금고중앙회,금융·핀테크·디지털자산,not_found,,,,,,,,,False,미확인,https://www.kfcc.co.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(http_400)로 결산 공시 여부 확인 전
+54,32,대부업 및 대부중개업 협회,금융·핀테크·디지털자산,partial,,,,,,,,,False,공식 홈페이지,https://www.clfa.or.kr/,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+55,34,한국정보통신진흥협회,통신·미디어·콘텐츠,not_found,,,,,,,,,False,공식 홈페이지,https://www.kait.or.kr/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+56,35,한국전파진흥협회,통신·미디어·콘텐츠,not_found,,,,,,,,,False,공식 홈페이지,https://www.rapa.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+57,36,한국방송협회,통신·미디어·콘텐츠,not_found,,,,,,,,,False,공식 홈페이지,http://www.kba.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+58,38,한국케이블TV방송협회,통신·미디어·콘텐츠,not_found,,,,,,,,,False,공식 홈페이지,https://kcta.or.kr//,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+59,39,한국IPTV방송협회,통신·미디어·콘텐츠,not_found,,,,,,,,,False,공식 홈페이지,https://www.kiptv.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+60,40,한국광고주협회,통신·미디어·콘텐츠,not_found,,,,,,,,,False,공식 홈페이지,https://www.kaa.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+61,41,한국영화제작가협회,통신·미디어·콘텐츠,not_found,,,,,,,,,False,공식 홈페이지,http://www.kfpa.net/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+62,43,한국방송작가협회,통신·미디어·콘텐츠,not_found,,,,,,,,,False,공식 홈페이지,http://www.ktrwa.or.kr/web/user/main.do;jsessionid=12CB4C960DAA6BFDF82FCB821B15DDB7,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+63,46,한국디스플레이산업협회,제조·반도체·자동차·조선,not_found,,,,,,,,,False,공식 홈페이지,https://www.kdia.org/index_kr.jsp,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+64,50,한국화학산업협회,제조·반도체·자동차·조선,not_found,,,,,,,,,False,공식 홈페이지,https://www.kcia.kr/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+65,53,한국식품산업협회,제조·반도체·자동차·조선,not_found,,,,,,,,,False,미확인,http://www.kfia.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(robots_disallowed)로 결산 공시 여부 확인 전
+66,54,한국시멘트협회,제조·반도체·자동차·조선,not_found,,,,,,,,,False,공식 홈페이지,http://www.cement.or.kr/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+67,55,대한타이어산업협회,제조·반도체·자동차·조선,not_found,,,,,,,,,False,공식 홈페이지,http://www.kotma.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+68,57,한국AI·로봇산업협회,제조·반도체·자동차·조선,not_found,,,,,,,,,False,공식 홈페이지,http://www.korearobot.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+69,58,한국우주항공산업협회,제조·반도체·자동차·조선,not_found,,,,,,,,,False,공식 홈페이지,http://aerospace.or.kr/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+70,59,대한석유협회,에너지·환경,not_found,,,,,,,,,False,공식 홈페이지,https://www.petroleum.or.kr/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+71,60,한국도시가스협회,에너지·환경,not_found,,,,,,,,,False,공식 홈페이지,http://www.citygas.or.kr/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+72,61,민간발전협회,에너지·환경,not_found,,,,,,,,,False,공식 홈페이지,http://www.ippa.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+73,62,한국신재생에너지협회,에너지·환경,not_found,,,,,,,,,False,미확인,http://www.knrea.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(TimeoutError)로 결산 공시 여부 확인 전
+74,63,한국태양광산업협회,에너지·환경,not_found,,,,,,,,,False,공식 홈페이지,http://www.kopia.asia,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+75,64,한국수소연합,에너지·환경,not_found,,,,,,,,,False,공식 홈페이지,https://h2korea.or.kr/ko/index,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+76,65,한국원자력산업협회,에너지·환경,not_found,,,,,,,,,False,공식 홈페이지,https://kaif.or.kr/ko/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+77,67,한국자원순환에너지공제조합,에너지·환경,not_found,,,,,,,,,False,공식 홈페이지,http://www.krema.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+78,70,한국의료기기산업협회,바이오·헬스·의료,not_found,,,,,,,,,False,공식 홈페이지,https://www.kmdia.or.kr/EN/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+79,72,대한병원협회,바이오·헬스·의료,not_found,,,,,,,,,False,공식 홈페이지,https://www.kha.or.kr:443/kha_home/index.do,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+80,73,대한약사회,바이오·헬스·의료,not_found,,,,,,,,,False,공식 홈페이지,https://www.kpanet.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+81,74,대한치과의사협회,바이오·헬스·의료,not_found,,,,,,,,,False,미확인,https://www.kda.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(TimeoutError)로 결산 공시 여부 확인 전
+82,75,대한한의사협회,바이오·헬스·의료,not_found,,,,,,,,,False,공식 홈페이지,https://www.akom.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+83,77,한국디지털헬스산업협회,바이오·헬스·의료,not_found,,,,,,,,,False,공식 홈페이지,https://www.kodhia.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+84,78,한국노동조합총연맹,노동,not_found,,,,,,,,,False,공식 홈페이지,http://inochong.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+85,79,전국민주노동조합총연맹,노동,not_found,,,,,,,,,False,공식 홈페이지,https://nodong.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+86,80,전국금속노동조합,노동,not_found,,,,,,,,,False,공식 홈페이지,https://kmwu.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+87,81,전국공공운수사회서비스노동조합,노동,not_found,,,,,,,,,False,미확인,https://www.kptu.net,2026-12-26,미확인: 공식 홈페이지 접근 실패(robots_disallowed)로 결산 공시 여부 확인 전
+88,82,전국보건의료산업노동조합,노동,not_found,,,,,,,,,False,미확인,https://bogun.nodong.org,2026-12-26,미확인: 공식 홈페이지 접근 실패(TimeoutError)로 결산 공시 여부 확인 전
+89,83,전국사무금융서비스노동조합,노동,not_found,,,,,,,,,False,공식 홈페이지,https://samu.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+90,84,전국교직원노동조합,노동,not_found,,,,,,,,,False,공식 홈페이지,https://www.eduhope.net/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+91,85,전국공무원노동조합,노동,not_found,,,,,,,,,False,미확인,https://www.kgeu.org,2026-12-26,미확인: 공식 홈페이지 접근 실패(TimeoutError)로 결산 공시 여부 확인 전
+92,88,한국외식업중앙회,중소·소상공인·유통·물류,not_found,,,,,,,,,False,미확인,https://www.foodservice.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(TimeoutError)로 결산 공시 여부 확인 전
+93,91,한국백화점협회,중소·소상공인·유통·물류,not_found,,,,,,,,,False,미확인,https://www.businesspost.co.kr/BP?command=article_view&num=387490,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+94,92,한국편의점산업협회,중소·소상공인·유통·물류,not_found,,,,,,,,,False,미확인,http://www.cvs.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(http_403)로 결산 공시 여부 확인 전
+95,93,한국프랜차이즈산업협회,중소·소상공인·유통·물류,not_found,,,,,,,,,False,공식 홈페이지,https://www.ikfa.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+96,94,한국수퍼마켓협동조합연합회,중소·소상공인·유통·물류,not_found,,,,,,,,,False,공식 홈페이지,https://www.kosamart.net,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+97,95,한국통합물류협회,중소·소상공인·유통·물류,partial,,,,,,,,,False,공식 홈페이지,https://www.koila.or.kr,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+98,96,대한숙박업중앙회,중소·소상공인·유통·물류,not_found,,,,,,,,,False,공식 홈페이지,http://www.motel.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+99,97,한국호텔업협회,중소·소상공인·유통·물류,not_found,,,,,,,,,False,공식 홈페이지,http://www.hotelskorea.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+100,98,한국소비자단체협의회,소비자,not_found,,,,,,,,,False,공식 홈페이지,https://www.consumer.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+101,4216,한국사료협회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.kofeed.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+102,3036,한국경제인연합회,,not_found,,,,,,,,,False,미확인,https://www.edaily.co.kr/News/Read?newsId=01679366635709288&mediaCodeNo=257,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+103,9809,(사)한국농식품벤처투자협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.kavia.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+104,6592,한국폐기물협회,,not_found,,,,,,,,,False,공식 홈페이지,https://kwaste.or.kr/main/main.php,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+105,663,한국육계협회,,not_found,,,,,,,,,False,미확인,https://www.chicken.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(RemoteDisconnected)로 결산 공시 여부 확인 전
+106,1101,한국동물약품협회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.kahpa.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+107,6475,한국전기전자학회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.ikeee.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+108,2173,한국과수종묘협회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.kkja.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+109,665,한국축산물처리협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.cleanmeat.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+110,9820,(사)한국스마트팜산업협회,,partial,,,,,,,,,False,공식 홈페이지,https://www.kasfi.or.kr/,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+111,6168,한국블로그산업협회,,not_found,,,,,,,,,False,미확인,http://bbakorea.org,2026-12-26,미확인: 공식 홈페이지 접근 실패(http_403)로 결산 공시 여부 확인 전
+112,4227,한국신지식인협회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.sinzi.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+113,3344,한국기술사업화진흥협회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.ktca.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+114,1533,한국사과연합회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.k-apple.kr/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+115,1119,한국반려동물기업협회,,not_found,,,,,,,,,False,미확인,https://www.wku.ac.kr/%eb%b0%98%eb%a0%a4%eb%8f%99%eb%ac%bc%ec%82%b0%ec%97%85%ed%95%99%ea%b3%bc-%ed%95%9c%ea%b5%ad%eb%b0%98%eb%a0%a4%eb%8f%99%eb%ac%bc%ea%b8%b0%ec%97%85%ed%98%91%ed%9a%8c-%ed%9a%8c%ec%9b%90%ec%82%ac.html,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+116,375,한국여성경영자총협회,,not_found,,,,,,,,,False,미확인,http://www.gbis.co.kr/news/588329,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+117,4799,한국농식품벤처투자협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.kavia.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+118,1190,한국자원재활용협회,,partial,,,,,,,,,False,공식 홈페이지,http://my0878.dothome.co.kr/g5/,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+119,2144,전국자동차노동조합연맹 경북지역 자동차,,not_found,,,,,,,,,False,미확인,https://news.kbs.co.kr/news/pc/view/view.do?ncd=5546272,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+120,1210,한국종자협회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.kosaseed.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+121,336,한국사회적기업중앙협의회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.ikose.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+122,6633,한국화원협회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.koreaftd.com,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+123,1013,전국자동차노동조합연맹 경기도지역버스노동조합,,not_found,,,,,,,,,False,미확인,https://namu.wiki/w/2022%EB%85%84%20%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%B2%84%EC%8A%A4%20%ED%8C%8C%EC%97%85,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+124,5875,한국-라오스친선협회,,not_found,,,,,,,,,False,미확인,https://g-enews.com/ko-kr/breaking/sokview.php?ud=202510301335366043c35228d2f5_1,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+125,5075,대한민국을 생각하는 호남미래포럼,,not_found,,,,,,,,,False,미확인,https://www.joongang.co.kr/article/22300034,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+126,4106,대한한돈협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.koreapork.or.kr/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+127,1102,한국동물장례협회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.kafanc.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+128,1232,한국펫산업수출협회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.akppe.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+129,470,한국신ㆍ재생에너지학회,,partial,,,,,,,,,False,공식 홈페이지,https://www.ksnre.or.kr,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+130,4631,한국고시원협회,,not_found,,,,,,,,,False,공식 홈페이지,http://krgosiwon.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+131,9812,(사)한국웹에이전시협회,,partial,,,,,,,,,False,공식 홈페이지,http://www.kwaa.or.kr,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+132,9826,(사)한국금융공학회,,not_found,,,,,,,,,False,공식 홈페이지,https://kafe.jams.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+133,1195,한국자율제조플랫폼협회,,not_found,,,,,,,,,False,미확인,https://kampa.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(RemoteDisconnected)로 결산 공시 여부 확인 전
+134,4264,한국친환경농자재협회,,not_found,,,,,,,,,False,미확인,https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%B9%9C%ED%99%98%EA%B2%BD%EB%86%8D%EC%9E%90%EC%9E%AC%ED%98%91%ED%9A%8C,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+135,700,한국조리학회,,partial,,,,,,,,,False,공식 홈페이지,https://www.culinary.re.kr,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+136,6513,한국중소기업발전협회,,not_found,,,,,,,,,False,공식 홈페이지,https://ceo-korea.org/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+137,6258,한국시니어비전연합회,,not_found,,,,,,,,,False,미확인,https://www.fnnews.com/news/202604211522483290,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+138,2663,한국콘텐츠산업학회,,partial,,,,,,,,,False,공식 홈페이지,https://kocona.or.kr,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+139,6533,한국지역자활센터협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.jahwal.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+140,1068,한국경마미디어연합회,,not_found,,,,,,,,,False,미확인,https://www.krj.co.kr/news/news_synthesis/news_synthesis_view.phtml?category_id=601002&web_mode=web&page=406&view_id=20160002468,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+141,451,한국플랫폼입점사업자협회(舊 한국SNS커머스협회),,not_found,,,,,,,,,False,공식 홈페이지,http://www.kosoa.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+142,4073,한국장애인기업협회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.kaed.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+143,6770,한국마을기업중앙협회,,not_found,,,,,,,,,False,미확인,https://www.nongmin.com/article/20250725500737,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+144,1001,전국금속노동조합연맹 명일노동조합,,not_found,,,,,,,,,False,미확인,https://www.bizno.net/article/2058267510,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+145,1181,한국유통경영학회,,not_found,,,,,,,,,False,공식 홈페이지,https://koreadima.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+146,4105,대한양계협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.poultry.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+147,4640,한국금융학회,,partial,,,,,,,,,False,공식 홈페이지,https://www.kmfa.or.kr,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+148,4649,한국디자인경영협회,,not_found,,,,,,,,,False,미확인,http://www.kodas.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(TimeoutError)로 결산 공시 여부 확인 전
+149,6136,한국반도체디스플레이기술학회,,not_found,,,,,,,,,False,미확인,https://www.ksdt.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(RemoteDisconnected)로 결산 공시 여부 확인 전
+150,7757,대한청년기업인협회,,not_found,,,,,,,,,False,미확인,https://cm.asiae.co.kr/ampview.htm?no=2025111711101343274,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+151,105,참여연대,,not_found,,,,,,,,,False,공식 홈페이지,https://peoplepower21.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+152,107,환경운동연합,,not_found,,,,,,,,,False,공식 홈페이지,https://kfem.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+153,6259,한국시니어클럽협회,,not_found,,,,,,,,,False,미확인,http://www.silverpower.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(robots_disallowed)로 결산 공시 여부 확인 전
+154,4625,한국강소기업협회,,not_found,,,,,,,,,False,미확인,https://kau.ac.kr/kaulife/notice.php?code=s1101&mode=read&seq=11388,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+155,9483,전국금속연맹 티와이엠옥천공장노동조합,,not_found,,,,,,,,,False,미확인,https://flu.purpleo.co.kr/view/216,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+156,3030,대구경북첨단벤처기업연합회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.tvba.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+157,693,한국스마트팜산업협회,,partial,,,,,,,,,False,공식 홈페이지,https://kasfi.or.kr,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+158,8204,사단법인 한국들녘경영체중앙연합회,,not_found,,,,,,,,,False,미확인,http://www.palnews.co.kr/news/articleView.html?idxno=236880,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+159,1081,한국국제경영학회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.kaib.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+160,4664,한국산업용재협회,,not_found,,,,,,,,,False,공식 홈페이지,https://kimta.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+161,1534,한국포도협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.ko-grape.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+162,1681,전국자동차노동조합연맹 창원지역시내버스,,not_found,,,,,,,,,False,미확인,https://flu.purpleo.co.kr/view/1748,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+163,6450,한국장수기업협회,,not_found,,,,,,,,,False,미확인,https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02460006609566376,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+164,750,경기벤처기업협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.giva.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+165,4577,사단법인 월드푸드테크협의회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.worldfoodtech.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+166,5808,직능경제인단체총연합회,,not_found,,,,,,,,,False,미확인,https://m.etnews.com/20230420000276,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+167,5886,한국YMCA전국연맹,,not_found,,,,,,,,,False,공식 홈페이지,https://www.ymcakorea.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+168,4716,한국청소년단체협의회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.ncyok.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+169,1091,한국농기계유통협회,,not_found,,,,,,,,,False,미확인,https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%86%8D%EA%B8%B0%EA%B3%84%EC%9C%A0%ED%86%B5%ED%98%91%ED%9A%8C,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+170,320,한국메이크업전문가직업교류협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.kpmacea.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+171,4529,한국웹에이전시협회,,partial,,,,,,,,,False,공식 홈페이지,https://kwaa.or.kr,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+172,4217,한국사슴협회,,not_found,,,,,,,,,False,미확인,https://woman.donga.com/3/10/12/2215572/1,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+173,537,한국외식산업경영학회,,not_found,,,,,,,,,False,미확인,https://foodbank.co.kr/news/articleView.html?idxno=28749,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+174,657,한국글로벌갭협회,,not_found,,,,,,,,,False,미확인,https://dinoanko.github.io/demos-landing/panse/data/orgs.json,2026-12-26,"미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (공개 출처도 미확인, 판세 명단 기준)"
+175,99,한국소비자연맹,,not_found,,,,,,,,,False,미확인,https://cuk.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(RemoteDisconnected)로 결산 공시 여부 확인 전
+176,4169,재단법인 밴드,,not_found,,,,,,,,,False,공식 홈페이지,https://sefund.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+177,3399,한국창업보육협회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.kobia.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+178,5380,사단법인 한국식물원수목원협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.kabga.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+179,9482,전국공공연맹 인사혁신처 공무직노동조합,,not_found,,,,,,,,,False,미확인,https://bizno.net/article/3178280266,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+180,3398,한국창업기업가협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.coable.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+181,3935,한국수산경영학회,,not_found,,,,,,,,,False,미확인,https://www.fima.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(http_403)로 결산 공시 여부 확인 전
+182,6153,한국벤처캐피탈협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.kvca.or.kr/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+183,1238,한국할랄수출협회,,not_found,,,,,,,,,False,미확인,http://kohea.web2002.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(TimeoutError)로 결산 공시 여부 확인 전
+184,7633,인천지식재산경영인협의회,,not_found,,,,,,,,,False,공식 홈페이지,https://incheonip.com,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+185,1002,전국금속노동조합연맹하나로넷노동조합,,not_found,,,,,,,,,False,미확인,https://www.data.go.kr/data/15107744/standard.do,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+186,4662,한국블록체인스타트업협회,,not_found,,,,,,,,,False,미확인,https://kblockchain.ai/,2026-12-26,미확인: 공식 홈페이지 접근 실패(RemoteDisconnected)로 결산 공시 여부 확인 전
+187,1018,전국화학노동조합연맹 솔믹스노동조합,,not_found,,,,,,,,,False,미확인,https://dinoanko.github.io/demos-landing/panse/data/orgs.json,2026-12-26,"미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (공개 출처도 미확인, 판세 명단 기준)"
+188,7655,전국택시노동조합연맹 신원운수노동조합,,not_found,,,,,,,,,False,미확인,https://dinoanko.github.io/demos-landing/panse/data/orgs.json,2026-12-26,"미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (공개 출처도 미확인, 판세 명단 기준)"
+189,222,사단법인 한국건설기계협회,,not_found,,,,,,,,,False,미확인,https://dinoanko.github.io/demos-landing/panse/data/orgs.json,2026-12-26,"미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (공개 출처도 미확인, 판세 명단 기준)"
+190,4710,한국중소벤처무역협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.ikosta.net/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+191,9813,(사)한국마을기업중앙협회,,not_found,,,,,,,,,False,미확인,https://www.hani.co.kr/arti/economy/economy_general/1215004.html|https://www.saramin.co.kr/zf_user/company-info/view/csn/bEJsQkp0eHo0eHI2ZE9EcG5TOWVyQT09/company_nm/%28%EC%82%AC%29%ED%95%9C%EA%B5%AD%EB%A7%88%EC%9D%84%EA%B8%B0%EC%97%85%EC%A4%91%EC%95%99%ED%98%91%ED%9A%8C|https://gsef-net.org/sites/default/files/publication/%ED%95%9C%EA%B5%AD%EC%9D%98%20%EC%82%AC%ED%9A%8C%EC%A0%81%EA%B2%BD%EC%A0%9C.pdf,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+192,5081,대한보건협회,,not_found,,,,,,,,,False,미확인,https://www.kpha.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(TimeoutError)로 결산 공시 여부 확인 전
+193,1150,한국식품냉동기술협의회,,partial,,,,,,,,,False,공식 홈페이지,https://kffa.kr/front/ko,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+194,4179,전국한우협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.ihanwoo.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+195,3871,전국연합노동조합연맹 세명기업 노동조합,,not_found,,,,,,,,,False,미확인,https://dinoanko.github.io/demos-landing/panse/data/orgs.json,2026-12-26,"미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (공개 출처도 미확인, 판세 명단 기준)"
+196,3033,스타트업 기업인협회,,not_found,,,,,,,,,False,미확인,https://www.pressian.com/pages/articles/2022101513181609109|https://www.bizno.net/article/3718200290|https://www.fnnews.com/news/202210141650272551,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+197,3872,전국연합노동조합연맹부산컨트리클럽노동조합,,not_found,,,,,,,,,False,미확인,https://dinoanko.github.io/demos-landing/panse/data/orgs.json,2026-12-26,"미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (공개 출처도 미확인, 판세 명단 기준)"
+198,3009,한국중소기업협업진흥협회,,not_found,,,,,,,,,False,미확인,https://m.knnews.co.kr/mView.php?idxno=1539558|https://news.knn.co.kr/news/article/185154|https://www.donga.com/news/amp/all/20160130/76216428/1,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+199,188,대한산업보건협회,,not_found,,,,,,,,,False,공식 홈페이지,https://kiha21.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+200,5949,한국교원단체총연합회사무국노동조합,,not_found,,,,,,,,,False,미확인,https://dinoanko.github.io/demos-landing/panse/data/orgs.json,2026-12-26,"미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (공개 출처도 미확인, 판세 명단 기준)"
+201,911,사단법인 한국팹리스산업협회,,not_found,,,,,,,,,False,공식 홈페이지,https://k-fabless.com/kr/home,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+202,7817,대한석탄공사한국노총연합노동조합,,not_found,,,,,,,,,False,미확인,https://m.dailian.co.kr/news/view/1504523|https://www.yna.co.kr/view/AKR20240108060400062|https://member.seoul.co.kr/news/society/2022/03/01/20220301500062,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+203,8595,전국연합노동조합연맹 전주시청 노동조합,,not_found,,,,,,,,,False,미확인,https://www.jbpresscenter.com/news/articleList.html?sc_serial_code=SRN26&view_type=sm|https://m.jjan.kr/article/20250515580305?site_preference=mobile|https://m.newsis.com/view/NISX20261104_0003854769,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+204,4327,전국학교사회적협동조합연합회,,not_found,,,,,,,,,False,미확인,https://www.lifein.news/news/articleView.html?idxno=15395|https://www.kunsan.ac.kr/start/board/download.kunsan?boardId=BBS_0000747&menuCd=DOM_000000904001000000&paging=ok&startPage=47&dataSid=1267900&command=update&fileSid=90163|https://www.hani.co.kr/arti/economy/economy_general/1147703.html,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+205,3311,전국자동차노동조합연맹 대전광역시지역버,,not_found,,,,,,,,,False,미확인,https://flu.purpleo.co.kr/view/3043|http://bus.inochong.org/company/organization.php|https://www.newspim.com/news/view/20250319000994,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+206,4724,한국특설판매상공인협회,,not_found,,,,,,,,,False,미확인,https://mbolt.tistory.com/1064|https://www.newsprime.co.kr/ezview/article_main.html?no=287674|https://m.ohmynews.com/NWS_Web/Mobile/amp.aspx?CNTN_CD=A0002154877,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+207,4464,한국상공연합 사회적협동조합,,not_found,,,,,,,,,False,미확인,https://www.ydp.go.kr/synap/preview/befeatPublict/300db4d3990dc86126fef9b80b4f697b2751ded3aab47cafcb1f3bf4415f9c00/300db4d3990dc86126fef9b80b4f697b2751ded3aab47cafcb1f3bf4415f9c00.files/1.xhtml|https://www.saidanews.co.kr/news_gisa/gisa_list.htm?page=2&gisa_category=03090000,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+208,4362,한국마을연합 사회적협동조합,,not_found,,,,,,,,,False,미확인,https://koreamaeul.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(RemoteDisconnected)로 결산 공시 여부 확인 전
+209,4170,재단법인 오렌지플래닛 창업재단,,not_found,,,,,,,,,False,공식 홈페이지,https://www.orangeplanet.or.kr/main,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+210,1012,전국자동차노동조합연맹 경기도지역 버스노동조합 명진 진명여객지부,,not_found,,,,,,,,,False,미확인,https://ko.wikipedia.org/wiki/%EB%AA%85%EC%A7%84%EC%97%AC%EA%B0%9D,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+211,6143,한국백혈병소아암협회,,not_found,,,,,,,,,False,공식 홈페이지,https://childhoodcancer.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+212,337,한국사회적기업학회,,partial,,,,,,,,,False,공식 홈페이지,https://www.sea.re.kr:443/,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+213,1201,한국장제사협회,,not_found,,,,,,,,,False,미확인,https://isplus.com/article/view/isp202501090107|https://www.krj.co.kr/news/news_synthesis/news_synthesis_view.phtml?category_id=601004&web_mode=web&page=465&view_id=20160000985|http://www.krj.co.kr/hbns/home/main.phtml?mode=view&vcode=601002&page=53&searchtype&searchkey&view_id=20200000366,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+214,9009,한국지역특화산업협회,,not_found,,,,,,,,,False,미확인,https://m.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=G74505|https://www.bizno.net/article/1048211673|https://www.joongang.co.kr/article/13990360,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+215,1017,전국화학노동조합연맹 세원이노셀(주)노,,not_found,,,,,,,,,False,미확인,https://www.data.go.kr/data/15107744/standard.do|https://www.jobkorea.co.kr/company/42694151,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+216,666,한국특수가축협회,,not_found,,,,,,,,,False,미확인,https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%ED%8A%B9%EC%88%98%EA%B0%80%EC%B6%95%ED%98%91%ED%9A%8C|https://www.nongmin.com/article/20230313500531|https://www.nongmin.com/article/20250728500288,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+217,5360,사단법인 한국무역전문위원협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.ktcaglobal.net,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+218,9815,한국석유화학협회,,partial,,,,,,,,,False,공식 홈페이지,https://kpia.or.kr,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+219,7955,전국택시노동조합연맹남도교통,,not_found,,,,,,,,,False,미확인,http://www.newsggam.com/news/articleList.html?page=17&total=28453&sc_section_code=&sc_sub_section_code=&sc_serial_code=&sc_area=&sc_level=&sc_article_type=&sc_view_level=&sc_sdate=&sc_edate=&sc_serial_number=&sc_word=&box_idxno=12&sc_multi_code=&sc_is_image=&sc_is_movie=&sc_order_by=E&view_type=sm|https://www.jobkorea.co.kr/recruit/co_read/c/34153331,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+220,7287,전국자동차노동조합연맹 울산지역버스노동조합 울산여객지부,,not_found,,,,,,,,,False,미확인,https://m.gov.kr/portal/locgovNews/4877524?&pageIndex=755&hideurl=N|https://en.sedaily.com/society/2026/08/28/ulsan-bus-union-operators-reach-wage-deal-averting-strike,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+221,4581,사단법인 한국스케일업팁스협회,,not_found,,,,,,,,,False,공식 홈페이지,https://scaleuptips.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+222,9006,한국와인생산협회,,not_found,,,,,,,,,False,미확인,https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%99%80%EC%9D%B8%EC%83%9D%EC%82%B0%ED%98%91%ED%9A%8C|https://www.ceomagazine.co.kr/ko-kr/articles/30461|https://www.joongang.co.kr/article/23939078,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+223,7286,전국자동차노동조합연맹 울산지역버스노동조합 남성여객지부,,not_found,,,,,,,,,False,미확인,https://en.sedaily.com/society/2026/08/28/ulsan-bus-union-operators-reach-wage-deal-averting-strike,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+224,4371,한국의료복지 사회적협동조합연합회,,not_found,,,,,,,,,False,미확인,https://www.kmcdaily.com/news/articleView.html?idxno=12851|https://www.kukinews.com/article/view/kuk202006040181|https://fund.joongbu.ac.kr/boardDownload.es?bid=0023&list_no=280322&seq=1,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+225,1109,한국렌탈협회,,not_found,,,,,,,,,False,미확인,http://img.kukinews.com/article/view/kuk202503070198|https://www.sci.co.kr/filedown/20240502.docx|https://mbolt.tistory.com/1064,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+226,1467,대한민속소힘겨루기협회,,not_found,,,,,,,,,False,미확인,https://m.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=H01498|https://www.changwon.go.kr/cwportal/gu/11099/11810/11907.web?amode=view&idx=764759&gcode=1417&cpage=6|https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%AF%BC%EC%86%8D%EC%86%8C%EC%8B%B8%EC%9B%80%ED%98%91%ED%9A%8C,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+227,4722,한국콜드체인협회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.kfcca.kr/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+228,1020,전국화학노동조합연맹동구바이오제약노동조,,not_found,,,,,,,,,False,미확인,https://www.labortoday.co.kr/news/articleView.html?idxno=154092|https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=835097&isall=1&page=2599|https://www.data.go.kr/data/15107744/standard.do,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+229,1090,한국노총 전국연합노동조합연맹 의왕아이,,not_found,,,,,,,,,False,미확인,https://dinoanko.github.io/demos-landing/panse/data/orgs.json,2026-12-26,"미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (공개 출처도 미확인, 판세 명단 기준)"
+230,100,소비자시민모임,,not_found,,,,,,,,,False,공식 홈페이지,http://www.consumerskorea.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+231,102,금융소비자연맹,,partial,,,,,,,,,False,공식 홈페이지,http://www.kfco.org,2026-12-26,비공시 확인: 공식 홈페이지에 결산·공시 관련 언급/링크는 있으나 결산 금액표가 공개되지 않음
+232,104,소비자공익네트워크,,not_found,,,,,,,,,False,공식 홈페이지,http://www.sobo112.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+233,106,경제정의실천시민연합,,not_found,,,,,,,,,False,공식 홈페이지,https://ccej.or.kr/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+234,111,언론개혁시민연대,,not_found,,,,,,,,,False,미확인,http://mediareform.co.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(http_404)로 결산 공시 여부 확인 전
+235,112,함께하는시민행동,,not_found,,,,,,,,,False,공식 홈페이지,https://action.or.kr/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+236,8059,전남사회적기업협회 사회적협동조합,,not_found,,,,,,,,,False,미확인,http://www.jnsc.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(RemoteDisconnected)로 결산 공시 여부 확인 전
+237,1005,전국식품산업노동조합연맹사조오양평택노동,,not_found,,,,,,,,,False,미확인,https://oy.sajo.co.kr/operation/social.asp,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+238,6556,한국청소년재단,,not_found,,,,,,,,,False,공식 홈페이지,http://www.dreamyouth.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+239,4266,한국콘협회,,not_found,,,,,,,,,False,미확인,http://www.kocac.org,2026-12-26,미확인: 공식 홈페이지 접근 실패(RemoteDisconnected)로 결산 공시 여부 확인 전
+240,5581,시니어벤처협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.sva.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+241,114,한국규제학회,,not_found,,,,,,,,,False,공식 홈페이지,https://kosres.or.kr/,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+242,135,한국대학교육협의회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.kcue.or.kr/kcue_intro/intro.php,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+243,9204,전국자치단체공무직노동조합총연맹 보령시,,not_found,,,,,,,,,False,미확인,https://www.daejonilbo.com/news/articleView.html?idxno=2321901,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+244,9273,한국뿌리산업인력지원협회,,not_found,,,,,,,,,False,미확인,https://m.jobkorea.co.kr/Recruit/Co_Read/C/18078335|https://www.mt.co.kr/future/2015/01/11/2015010913573324202,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+245,1000,전국공공노동조합연맹 용인문화재단 참여노동조합,,not_found,,,,,,,,,False,미확인,https://ww2.asiatoday.co.kr/kn/view.php?key=20260810010002832|https://m.kyeonggi.com/article/201811281027644,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+246,3394,한국중소기업프랜차이즈협회,,not_found,,,,,,,,,False,미확인,https://www.cctoday.co.kr/news/articleView.html?idxno=1062576|https://www.kmib.co.kr/article/20160105500414|https://www.fnnews.com/news/202511111409532556,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+247,8594,전국연합노동조합연맹 임실군자치단체 노동조합,,not_found,,,,,,,,,False,미확인,https://www.gov.kr/portal/locgovNews/4892205?Mcode=11101&pageIndex=1577&hideurl=N,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+248,4715,한국청년기업가정신재단,,not_found,,,,,,,,,False,공식 홈페이지,http://www.koef.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+249,354,한국산재장애인근로자협의회,,not_found,,,,,,,,,False,공식 홈페이지,http://www.kiao.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+250,958,안산상공회의소 노동조합,,not_found,,,,,,,,,False,미확인,https://www.data.go.kr/data/15107744/standard.do,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+251,7824,광주경제진흥상생일자리재단 노동조합,,not_found,,,,,,,,,False,미확인,https://dinoanko.github.io/demos-landing/panse/data/orgs.json,2026-12-26,"미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (공개 출처도 미확인, 판세 명단 기준)"
+252,781,군포문화재단 노동조합,,not_found,,,,,,,,,False,미확인,https://www.data.go.kr/data/15107744/standard.do,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+253,8592,전국연합노동조합연맹 부안군자치단체 노동조합,,not_found,,,,,,,,,False,미확인,https://www.jjan.kr/list/71?page=268,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+254,8628,한국노총 전국화학노동조합연맹 전북건설기계 노동조합,,not_found,,,,,,,,,False,미확인,https://dinoanko.github.io/demos-landing/panse/data/orgs.json,2026-12-26,"미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (공개 출처도 미확인, 판세 명단 기준)"
+255,4347,한국축구클럽연맹 사회적협동조합,,not_found,,,,,,,,,False,공식 홈페이지,https://dambisport.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+256,1386,사회적협동조합 여주시 사회적공동체 협의회,,not_found,,,,,,,,,False,미확인,https://qar.purpleo.kr/article/23193|http://www.sejongnewspaper.com/27079|http://www.kyungdosinmoon.com/news/articleView.html?idxno=185389,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+257,8826,제주스타트업협회,,not_found,,,,,,,,,False,공식 홈페이지,https://startupjeju.org,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+258,5883,한국PD연합회 노동조합,,not_found,,,,,,,,,False,미확인,https://www.data.go.kr/data/15107744/standard.do,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+259,9650,인라이프케어 이종협동조합연합회(iN Lifecare Cooperative Federation),,not_found,,,,,,,,,False,미확인,https://www.hani.co.kr/arti/economy/economy_general/1060535.html|https://www.bizno.net/article/8168200468|https://www.hani.co.kr/arti/hanihealth/healthlife/1199187.html,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+260,115,대한건설협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.cak.or.kr/index.do;jsessionid=19BE9536EB48CFF41DD8FCB80969D222,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+261,116,대한전문건설협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.kosca.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+262,117,한국주택협회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.housing.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+263,118,대한주택건설협회,,not_found,,,,,,,,,False,미확인,https://www.khba.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(RemoteDisconnected)로 결산 공시 여부 확인 전
+264,119,한국공인중개사협회,,not_found,,,,,,,,,False,미확인,https://www.kar.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(TimeoutError)로 결산 공시 여부 확인 전
+265,120,한국해운협회,,not_found,,,,,,,,,False,미확인,http://www.oneksa.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(TimeoutError)로 결산 공시 여부 확인 전
+266,121,한국항공협회,,not_found,,,,,,,,,False,미확인,http://www.airtransport.or.kr,2026-12-26,미확인: 공식 홈페이지 접근 실패(TimeoutError)로 결산 공시 여부 확인 전
+267,122,전국버스운송사업조합연합회,,not_found,,,,,,,,,False,미확인,https://mobile.busan.com/view/busan/view.php?code=2026111616053935247|https://ko.wikipedia.org/wiki/전국버스운송사업조합연합회,2026-12-26,미확인: 공식 홈페이지가 확인되지 않아 결산 공시 여부 확인 전 (기존 공개 출처만 보유)
+268,124,전국화물자동차운송사업연합회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.kta.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+269,129,한국세무사회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.kacta.or.kr/new_new/kacpta22.asp,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
+270,130,한국공인회계사회,,not_found,,,,,,,,,False,공식 홈페이지,https://www.kicpa.or.kr,2026-12-26,비공시 확인: 공식 홈페이지와 결산·재무·공시 관련 링크를 확인했으나 결산·재무상태가 공개되지 않음
