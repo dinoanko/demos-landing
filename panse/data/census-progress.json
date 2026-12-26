@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 17:54 KST",
+ "generatedAt": "2026-12-26 18:54 KST",
  "orgsTotal": 9809,
  "websiteHeld": 2112,
  "status": {
@@ -7,8 +7,8 @@
   "대기": 7791,
   "채널부분-재순회대기": 164,
   "배정": 54,
-  "심층부분-재순회대기": 84,
-  "채널조사완료-심층대기": 124,
+  "심층부분-재순회대기": 87,
+  "채널조사완료-심층대기": 121,
   "주소확보-순회대기": 1501
  },
  "addressConfirmedNew": 197,
@@ -918,6 +918,41 @@
    "배정": 54,
    "심층부분-재순회대기": 84,
    "채널조사완료-심층대기": 124,
+   "주소확보-순회대기": 1501
+  },
+  "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
+ },
+ "swarm1854": {
+  "hosts": 3,
+  "ranks": [
+   231,
+   232,
+   233
+  ],
+  "edge_candidate_rows": 218,
+  "live_edges_delta": 0,
+  "social_posts": 2640,
+  "social_delta": 88,
+  "social_edges": 2030,
+  "govkol_rows": 1549,
+  "govkol_delta": 11,
+  "current_total": 1368,
+  "vacancy_fills_confirmed": 0,
+  "approval_pending": 0,
+  "registry_total": 18504,
+  "queue_total": 18413,
+  "note": "rank231 kfco(임원·위원회 172, 게시판 403)·232 sobo112(속페이지 미추출 6)·233 ccej(공동주최 40, 게시판 JS) 전부 부분확인. 간선후보 218행 후보층 합산 금지. 여섯 쌍 본간선 Δ 전부 0. 승인 카드 대기 0건. 정부KOL 한국수자원공사 11행(전재 보도, 공식 조직도 실명 비공개, 부문장 직무대행 체제), 공석 23곳 충원 0곳. 소셜 88건 social.search 인스타 65·페북 19·스레드 4."
+ },
+ "swarm1854sync": {
+  "queue_status_synced": 3,
+  "unmatched_orgs": 0,
+  "ledger_status": {
+   "완료": 91,
+   "대기": 7791,
+   "채널부분-재순회대기": 164,
+   "배정": 54,
+   "심층부분-재순회대기": 87,
+   "채널조사완료-심층대기": 121,
    "주소확보-순회대기": 1501
   },
   "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
