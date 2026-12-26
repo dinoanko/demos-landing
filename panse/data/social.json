@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26 18:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 18:54 델타 +88건 병합(2552→2640, 얇은 쟁점 8개 각 11건 보강, social.search 경로로 인스타그램 65·페이스북 19·스레드 4 수집), 언급 간선 후보 +88건(언급은 입장 아님). 막힘 8채널 유지. stance는 이번 델타부터 for/against/concern/explain 4값, 기존 support/oppose/neutral 혼재는 정규화 필요.",
+ "generatedAt": "2026-12-26 19:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-26 18:54 델타 +88건 병합(2640→2728, 얇은 쟁점 8개 각 11건 보강, social.search 경로로 인스타그램 74·페이스북 11·스레드 3 수집), 언급 간선 후보 +88건(언급은 입장 아님). 막힘 8채널 유지. stance는 이번 델타부터 for/against/concern/explain 4값, 기존 support/oppose/neutral 혼재는 정규화 필요.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 263,
+   "collected": 266,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 1688,
+   "collected": 1762,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 592,
+   "collected": 603,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -233,6 +233,503 @@
      "mentions": [],
      "checked": "2026-12-25",
      "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "posts": 47,
+   "platforms": {
+    "instagram": 43,
+    "threads": 3,
+    "facebook": 1
+   },
+   "stance": {
+    "neutral": 20,
+    "concern": 13,
+    "explain": 14
+   },
+   "likes_known": 16727,
+   "comments_known": 7275,
+   "top": [
+    {
+     "id": "soc-2044",
+     "issue": "가계대출·DSR 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "김주영 | 서울재개발연구소",
+     "date": "2026-07-09",
+     "title": "새 가계대출 규제를 놓고 정부 정책 방향에 의문을 제기하는 해설",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 6500,
+     "comments": 680,
+     "url": "https://www.instagram.com/p/DajfIOlmAVZ/",
+     "mentions": [
+      "가계대출 규제"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0654",
+     "issue": "가계대출·DSR 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "경제 시사 이슈 인사이트",
+     "date": "2026-06-22",
+     "title": "금감원장 가계대출 발언 영상",
+     "stance": "neutral",
+     "likes": 1300,
+     "comments": 220,
+     "url": "https://www.instagram.com/reel/DZ5zkjMSm-O/",
+     "mentions": [
+      "금융감독원"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 22:54 델타"
+    },
+    {
+     "id": "soc-0659",
+     "issue": "가계대출·DSR 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "첵킷",
+     "date": "2025-05-26",
+     "title": "스트레스 DSR 3단계 시행 전 대출 해설",
+     "stance": "concern",
+     "likes": 1300,
+     "comments": 170,
+     "url": "https://www.instagram.com/reel/DKHWW8nR81c/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 22:54 델타"
+    }
+   ]
+  },
+  {
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "posts": 47,
+   "platforms": {
+    "instagram": 36,
+    "facebook": 8,
+    "threads": 3
+   },
+   "stance": {
+    "neutral": 19,
+    "concern": 4,
+    "for": 9,
+    "support": 5,
+    "explain": 10
+   },
+   "likes_known": 202123,
+   "comments_known": 27619,
+   "top": [
+    {
+     "id": "soc-0946",
+     "issue": "장애인 이동권·복지(신규 후보)",
+     "platform": "instagram",
+     "author": "Buzz Up",
+     "date": "2026-08-20",
+     "title": "장애인 시위로 막힌 시민 대치 영상",
+     "stance": "concern",
+     "likes": 61000,
+     "comments": 8300,
+     "url": "https://www.instagram.com/reel/DcPgYqKyv0k/",
+     "mentions": [],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0950",
+     "issue": "장애인 이동권·복지(신규 후보)",
+     "platform": "instagram",
+     "author": "와이스토리",
+     "date": "2026-08-09",
+     "title": "전장연 출근길 지하철 시위 영상",
+     "stance": "neutral",
+     "likes": 34000,
+     "comments": 1500,
+     "url": "https://www.instagram.com/reel/DbzUcy3h_On/",
+     "mentions": [
+      "전국장애인차별철폐연대"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0951",
+     "issue": "장애인 이동권·복지(신규 후보)",
+     "platform": "instagram",
+     "author": "Upinmagazine 유핀매거진",
+     "date": "2026-09-05",
+     "title": "장애인 지하철 시위 기록",
+     "stance": "neutral",
+     "likes": 21000,
+     "comments": 300,
+     "url": "https://www.instagram.com/p/Dc5zrN5E-8w/",
+     "mentions": [
+      "전국장애인차별철폐연대"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "posts": 46,
+   "platforms": {
+    "instagram": 38,
+    "facebook": 7,
+    "threads": 1
+   },
+   "stance": {
+    "neutral": 20,
+    "for": 5,
+    "concern": 2,
+    "explain": 15,
+    "support": 2,
+    "oppose": 2
+   },
+   "likes_known": 187185,
+   "comments_known": 8312,
+   "top": [
+    {
+     "id": "soc-2015",
+     "issue": "KTX·SRT 철도통합(신규 후보)",
+     "platform": "instagram",
+     "author": "교덕이",
+     "date": "2026-08-22",
+     "title": "통합으로 SRT 열차가 사라진다는 작별 영상",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 51000,
+     "comments": 820,
+     "url": "https://www.instagram.com/reel/DcVZfumT3qq/",
+     "mentions": [
+      "SRT 사라짐"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0969",
+     "issue": "KTX·SRT 철도통합(신규 후보)",
+     "platform": "instagram",
+     "author": "이재명",
+     "date": "2026-09-01",
+     "title": "국무회의 KTX·SRT 통합 발표",
+     "stance": "for",
+     "likes": 29000,
+     "comments": 2600,
+     "url": "https://www.instagram.com/reel/Dcvc1xRyJiD/",
+     "mentions": [
+      "이재명"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-2020",
+     "issue": "KTX·SRT 철도통합(신규 후보)",
+     "platform": "instagram",
+     "author": "내시십분",
+     "date": "2025-12-09",
+     "title": "민주당 뽑아서 SRT 없어진다는 비판 영상",
+     "stance": "oppose",
+     "stance_ko": "반대",
+     "likes": 18000,
+     "comments": 410,
+     "url": "https://www.instagram.com/reel/DSCPmvGjxqc/",
+     "mentions": [
+      "SRT 없어진다"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "posts": 46,
+   "platforms": {
+    "facebook": 7,
+    "instagram": 35,
+    "threads": 4
+   },
+   "stance": {
+    "concern": 10,
+    "neutral": 14,
+    "support": 2,
+    "oppose": 4,
+    "explain": 15,
+    "for": 1
+   },
+   "likes_known": 16669,
+   "comments_known": 1674,
+   "top": [
+    {
+     "id": "soc-1238",
+     "issue": "OTT·온라인동영상 규제(신규 후보)",
+     "platform": "threads",
+     "author": "자유의 목소리",
+     "date": "2025-11-08",
+     "title": "유튜브·넷플릭스 대본 검열 논란 법안 비판",
+     "stance": "oppose",
+     "stance_ko": "반대",
+     "likes": 3600,
+     "comments": 200,
+     "url": "https://www.threads.com/@voice.of.freeeedom/post/DQxmfBPkl6E",
+     "mentions": [
+      "민형배",
+      "유튜브",
+      "넷플릭스"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-2034",
+     "issue": "OTT·온라인동영상 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "Kitto Taiwan｜最新韓國情報",
+     "date": "2025-06-18",
+     "title": "티빙·웨이브 합병에 대한 공정위 조건부 승인 소식",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 2300,
+     "comments": null,
+     "url": "https://www.instagram.com/p/DLBhR2My--r/",
+     "mentions": [
+      "티빙·웨이브 합병"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1954-057",
+     "issue": "OTT·온라인동영상 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "영화 볼 결심",
+     "date": "2026-01-07",
+     "title": "OTT·영화 정책 관련 국회 회의 발언 공유",
+     "stance": "explain",
+     "likes": 1600,
+     "comments": 56,
+     "url": "https://www.instagram.com/p/DTNm0niD9ng/",
+     "mentions": [
+      "영화 볼 결심",
+      "국회"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "딥페이크 규제(신규 후보)",
+   "posts": 45,
+   "platforms": {
+    "instagram": 36,
+    "threads": 5,
+    "facebook": 4
+   },
+   "stance": {
+    "concern": 10,
+    "neutral": 17,
+    "for": 8,
+    "explain": 9,
+    "support": 1
+   },
+   "likes_known": 7063,
+   "comments_known": 806,
+   "top": [
+    {
+     "id": "soc-1179",
+     "issue": "딥페이크 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "JTBCNEWS",
+     "date": "2026-07-30",
+     "title": "중학생 딥페이크 성범죄 실태 보도",
+     "stance": "concern",
+     "stance_ko": "우려",
+     "likes": 4600,
+     "comments": 660,
+     "url": "https://www.instagram.com/reel/DbZ8WjLDLq7/",
+     "mentions": [
+      "JTBC"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0375",
+     "issue": "딥페이크 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "박은정",
+     "date": "2026-11-26",
+     "title": "텔레그램 딥페이크 성범죄 경찰 대응 보도 공유",
+     "stance": "concern",
+     "likes": 830,
+     "comments": 17,
+     "url": "https://www.instagram.com/p/DgL_8FhkmBM/",
+     "mentions": [
+      "텔레그램"
+     ],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1178",
+     "issue": "딥페이크 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "대한민국 정부",
+     "date": "2026-08-21",
+     "title": "디지털성범죄·불법사이트 단속 정부 그래픽",
+     "stance": "neutral",
+     "stance_ko": "해설",
+     "likes": 390,
+     "comments": 36,
+     "url": "https://www.instagram.com/p/DcS4OBqnZ8u/",
+     "mentions": [
+      "대한민국 정부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "드론·UAM 규제(신규 후보)",
+   "posts": 45,
+   "platforms": {
+    "instagram": 34,
+    "facebook": 8,
+    "threads": 3
+   },
+   "stance": {
+    "neutral": 19,
+    "concern": 8,
+    "explain": 17,
+    "for": 1
+   },
+   "likes_known": 1842,
+   "comments_known": 65,
+   "top": [
+    {
+     "id": "soc-1954-033",
+     "issue": "드론·UAM 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "국토교통부(국토부)",
+     "date": "2026-11-03",
+     "title": "국토교통부 드론·교통기술 전시 인터뷰 영상",
+     "stance": "explain",
+     "likes": 430,
+     "comments": 10,
+     "url": "https://www.instagram.com/reel/DfQi7VWiE5V/",
+     "mentions": [
+      "국토교통부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1954-025",
+     "issue": "드론·UAM 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "이정헌",
+     "date": "2025-06-26",
+     "title": "드론인증센터 방문과 드론 산업 현장 소개",
+     "stance": "for",
+     "likes": 300,
+     "comments": 3,
+     "url": "https://www.instagram.com/p/DLW3g4Ahvn2/",
+     "mentions": [
+      "이정헌",
+      "드론인증센터"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1954-023",
+     "issue": "드론·UAM 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "JH Film(제이에이치 필름) | JIN",
+     "date": "2025-09-29",
+     "title": "무허가 드론 비행 시 과태료 경고 영상",
+     "stance": "concern",
+     "likes": 260,
+     "comments": 18,
+     "url": "https://www.instagram.com/reel/DPMIRhECYPM/",
+     "mentions": [
+      "JH Film"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "posts": 45,
+   "platforms": {
+    "instagram": 42,
+    "threads": 2,
+    "facebook": 1
+   },
+   "stance": {
+    "neutral": 22,
+    "concern": 3,
+    "explain": 20
+   },
+   "likes_known": 36580,
+   "comments_known": 2084,
+   "top": [
+    {
+     "id": "soc-0726",
+     "issue": "담배·전자담배 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "실시간 대한민국 | 정치 경제 사회 정책 정당 정부",
+     "date": "2026-06-24",
+     "title": "전자담배 금연구역 규제 뉴스 사진",
+     "stance": "neutral",
+     "likes": 3700,
+     "comments": 95,
+     "url": "https://www.instagram.com/p/DZ9FbkdRlVg/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 22:54 델타"
+    },
+    {
+     "id": "soc-1954-042",
+     "issue": "담배·전자담배 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "별유머",
+     "date": "2025-12-28",
+     "title": "액상형 전자담배 법률 변경 안내문 공유",
+     "stance": "concern",
+     "likes": 3200,
+     "comments": 190,
+     "url": "https://www.instagram.com/p/DSyiPt1kvsY/",
+     "mentions": [
+      "별유머"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-0732",
+     "issue": "담배·전자담배 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "해피픽 ㅣ 이슈&꿀팁",
+     "date": "2026-06-25",
+     "title": "금연구역 점검 현장 사진 게시",
+     "stance": "neutral",
+     "likes": 3000,
+     "comments": 270,
+     "url": "https://www.instagram.com/p/DZ_g4yeguB_/",
+     "mentions": [],
+     "checked": "2026-12-25",
+     "source": "social.search 공개검색 22:54 델타"
     }
    ]
   },
@@ -884,6 +1381,78 @@
      "url": "https://www.facebook.com/ahnho065/posts/pfbid0ubgLum7yaaamnSwbFTL9cT7aFLVQJjHoT8eGMLVxxqwC79JKq1H3zoKP36cAH29Dl",
      "mentions": [
       "안호영"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    }
+   ]
+  },
+  {
+   "issue": "바이오·신약 규제(신규 후보)",
+   "posts": 44,
+   "platforms": {
+    "instagram": 27,
+    "facebook": 14,
+    "threads": 3
+   },
+   "stance": {
+    "explain": 30,
+    "for": 10,
+    "support": 1,
+    "concern": 3
+   },
+   "likes_known": 2905,
+   "comments_known": 119,
+   "top": [
+    {
+     "id": "soc-1579",
+     "issue": "바이오·신약 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "KTV 국민방송",
+     "date": "2025-10-16",
+     "title": "규제에서 성장으로, K-바이오 전략회의",
+     "stance": "for",
+     "stance_ko": "찬성",
+     "likes": 600,
+     "comments": 13,
+     "url": "https://www.instagram.com/reel/DP3RRRjkbvp/",
+     "mentions": [
+      "K-바이오"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1954-002",
+     "issue": "바이오·신약 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "대한민국 정부",
+     "date": "2025-12-16",
+     "title": "정부 국민보고에서 바이오 등 미래산업 정책 방향 소개",
+     "stance": "explain",
+     "likes": 380,
+     "comments": 19,
+     "url": "https://www.instagram.com/p/DSUm0VYkuwT/",
+     "mentions": [
+      "대한민국 정부"
+     ],
+     "checked": "2026-12-26",
+     "source": "social.search 공개검색"
+    },
+    {
+     "id": "soc-1575",
+     "issue": "바이오·신약 규제(신규 후보)",
+     "platform": "instagram",
+     "author": "식품의약품안전처 (식약처)",
+     "date": "2026-01-08",
+     "title": "허가심사 공무원 역대 최대 규모 채용",
+     "stance": "explain",
+     "stance_ko": "해설",
+     "likes": 340,
+     "comments": 2,
+     "url": "https://www.instagram.com/p/DTOwHN1E7Ub/",
+     "mentions": [
+      "허가심사 공무원 채용"
      ],
      "checked": "2026-12-26",
      "source": "social.search 공개검색"
@@ -4103,142 +4672,6 @@
    ]
   },
   {
-   "issue": "가계대출·DSR 규제(신규 후보)",
-   "posts": 36,
-   "platforms": {
-    "instagram": 33,
-    "threads": 3
-   },
-   "stance": {
-    "neutral": 20,
-    "concern": 10,
-    "explain": 6
-   },
-   "likes_known": 14998,
-   "comments_known": 5543,
-   "top": [
-    {
-     "id": "soc-2044",
-     "issue": "가계대출·DSR 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "김주영 | 서울재개발연구소",
-     "date": "2026-07-09",
-     "title": "새 가계대출 규제를 놓고 정부 정책 방향에 의문을 제기하는 해설",
-     "stance": "concern",
-     "stance_ko": "우려",
-     "likes": 6500,
-     "comments": 680,
-     "url": "https://www.instagram.com/p/DajfIOlmAVZ/",
-     "mentions": [
-      "가계대출 규제"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0654",
-     "issue": "가계대출·DSR 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "경제 시사 이슈 인사이트",
-     "date": "2026-06-22",
-     "title": "금감원장 가계대출 발언 영상",
-     "stance": "neutral",
-     "likes": 1300,
-     "comments": 220,
-     "url": "https://www.instagram.com/reel/DZ5zkjMSm-O/",
-     "mentions": [
-      "금융감독원"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    },
-    {
-     "id": "soc-0659",
-     "issue": "가계대출·DSR 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "첵킷",
-     "date": "2025-05-26",
-     "title": "스트레스 DSR 3단계 시행 전 대출 해설",
-     "stance": "concern",
-     "likes": 1300,
-     "comments": 170,
-     "url": "https://www.instagram.com/reel/DKHWW8nR81c/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    }
-   ]
-  },
-  {
-   "issue": "장애인 이동권·복지(신규 후보)",
-   "posts": 36,
-   "platforms": {
-    "instagram": 27,
-    "facebook": 7,
-    "threads": 2
-   },
-   "stance": {
-    "neutral": 19,
-    "concern": 3,
-    "for": 4,
-    "support": 5,
-    "explain": 5
-   },
-   "likes_known": 191728,
-   "comments_known": 25510,
-   "top": [
-    {
-     "id": "soc-0946",
-     "issue": "장애인 이동권·복지(신규 후보)",
-     "platform": "instagram",
-     "author": "Buzz Up",
-     "date": "2026-08-20",
-     "title": "장애인 시위로 막힌 시민 대치 영상",
-     "stance": "concern",
-     "likes": 61000,
-     "comments": 8300,
-     "url": "https://www.instagram.com/reel/DcPgYqKyv0k/",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0950",
-     "issue": "장애인 이동권·복지(신규 후보)",
-     "platform": "instagram",
-     "author": "와이스토리",
-     "date": "2026-08-09",
-     "title": "전장연 출근길 지하철 시위 영상",
-     "stance": "neutral",
-     "likes": 34000,
-     "comments": 1500,
-     "url": "https://www.instagram.com/reel/DbzUcy3h_On/",
-     "mentions": [
-      "전국장애인차별철폐연대"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0951",
-     "issue": "장애인 이동권·복지(신규 후보)",
-     "platform": "instagram",
-     "author": "Upinmagazine 유핀매거진",
-     "date": "2026-09-05",
-     "title": "장애인 지하철 시위 기록",
-     "stance": "neutral",
-     "likes": 21000,
-     "comments": 300,
-     "url": "https://www.instagram.com/p/Dc5zrN5E-8w/",
-     "mentions": [
-      "전국장애인차별철폐연대"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
    "issue": "건강보험·약가 규제(신규 후보)",
    "posts": 36,
    "platforms": {
@@ -4303,438 +4736,6 @@
      "comments": 48,
      "url": "https://www.instagram.com/reel/DghmcBjT072/",
      "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "KTX·SRT 철도통합(신규 후보)",
-   "posts": 35,
-   "platforms": {
-    "instagram": 28,
-    "facebook": 6,
-    "threads": 1
-   },
-   "stance": {
-    "neutral": 20,
-    "for": 3,
-    "concern": 2,
-    "explain": 6,
-    "support": 2,
-    "oppose": 2
-   },
-   "likes_known": 168467,
-   "comments_known": 7496,
-   "top": [
-    {
-     "id": "soc-2015",
-     "issue": "KTX·SRT 철도통합(신규 후보)",
-     "platform": "instagram",
-     "author": "교덕이",
-     "date": "2026-08-22",
-     "title": "통합으로 SRT 열차가 사라진다는 작별 영상",
-     "stance": "concern",
-     "stance_ko": "우려",
-     "likes": 51000,
-     "comments": 820,
-     "url": "https://www.instagram.com/reel/DcVZfumT3qq/",
-     "mentions": [
-      "SRT 사라짐"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0969",
-     "issue": "KTX·SRT 철도통합(신규 후보)",
-     "platform": "instagram",
-     "author": "이재명",
-     "date": "2026-09-01",
-     "title": "국무회의 KTX·SRT 통합 발표",
-     "stance": "for",
-     "likes": 29000,
-     "comments": 2600,
-     "url": "https://www.instagram.com/reel/Dcvc1xRyJiD/",
-     "mentions": [
-      "이재명"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-2020",
-     "issue": "KTX·SRT 철도통합(신규 후보)",
-     "platform": "instagram",
-     "author": "내시십분",
-     "date": "2025-12-09",
-     "title": "민주당 뽑아서 SRT 없어진다는 비판 영상",
-     "stance": "oppose",
-     "stance_ko": "반대",
-     "likes": 18000,
-     "comments": 410,
-     "url": "https://www.instagram.com/reel/DSCPmvGjxqc/",
-     "mentions": [
-      "SRT 없어진다"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "OTT·온라인동영상 규제(신규 후보)",
-   "posts": 35,
-   "platforms": {
-    "facebook": 4,
-    "instagram": 27,
-    "threads": 4
-   },
-   "stance": {
-    "concern": 7,
-    "neutral": 14,
-    "support": 2,
-    "oppose": 4,
-    "explain": 8
-   },
-   "likes_known": 12947,
-   "comments_known": 781,
-   "top": [
-    {
-     "id": "soc-1238",
-     "issue": "OTT·온라인동영상 규제(신규 후보)",
-     "platform": "threads",
-     "author": "자유의 목소리",
-     "date": "2025-11-08",
-     "title": "유튜브·넷플릭스 대본 검열 논란 법안 비판",
-     "stance": "oppose",
-     "stance_ko": "반대",
-     "likes": 3600,
-     "comments": 200,
-     "url": "https://www.threads.com/@voice.of.freeeedom/post/DQxmfBPkl6E",
-     "mentions": [
-      "민형배",
-      "유튜브",
-      "넷플릭스"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-2034",
-     "issue": "OTT·온라인동영상 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "Kitto Taiwan｜最新韓國情報",
-     "date": "2025-06-18",
-     "title": "티빙·웨이브 합병에 대한 공정위 조건부 승인 소식",
-     "stance": "explain",
-     "stance_ko": "해설",
-     "likes": 2300,
-     "comments": null,
-     "url": "https://www.instagram.com/p/DLBhR2My--r/",
-     "mentions": [
-      "티빙·웨이브 합병"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-2035",
-     "issue": "OTT·온라인동영상 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "the edit 디에디트 매거진",
-     "date": "2025-06-11",
-     "title": "국내 대형 OTT 탄생을 알리는 티빙·웨이브 합병 소식",
-     "stance": "explain",
-     "stance_ko": "해설",
-     "likes": 1200,
-     "comments": 8,
-     "url": "https://www.instagram.com/p/DKwn1V4CWQW/",
-     "mentions": [
-      "티빙·웨이브 합병"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "딥페이크 규제(신규 후보)",
-   "posts": 34,
-   "platforms": {
-    "instagram": 29,
-    "threads": 3,
-    "facebook": 2
-   },
-   "stance": {
-    "concern": 8,
-    "neutral": 17,
-    "for": 1,
-    "explain": 7,
-    "support": 1
-   },
-   "likes_known": 6738,
-   "comments_known": 792,
-   "top": [
-    {
-     "id": "soc-1179",
-     "issue": "딥페이크 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "JTBCNEWS",
-     "date": "2026-07-30",
-     "title": "중학생 딥페이크 성범죄 실태 보도",
-     "stance": "concern",
-     "stance_ko": "우려",
-     "likes": 4600,
-     "comments": 660,
-     "url": "https://www.instagram.com/reel/DbZ8WjLDLq7/",
-     "mentions": [
-      "JTBC"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-0375",
-     "issue": "딥페이크 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "박은정",
-     "date": "2026-11-26",
-     "title": "텔레그램 딥페이크 성범죄 경찰 대응 보도 공유",
-     "stance": "concern",
-     "likes": 830,
-     "comments": 17,
-     "url": "https://www.instagram.com/p/DgL_8FhkmBM/",
-     "mentions": [
-      "텔레그램"
-     ],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1178",
-     "issue": "딥페이크 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "대한민국 정부",
-     "date": "2026-08-21",
-     "title": "디지털성범죄·불법사이트 단속 정부 그래픽",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 390,
-     "comments": 36,
-     "url": "https://www.instagram.com/p/DcS4OBqnZ8u/",
-     "mentions": [
-      "대한민국 정부"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "드론·UAM 규제(신규 후보)",
-   "posts": 34,
-   "platforms": {
-    "instagram": 23,
-    "facebook": 8,
-    "threads": 3
-   },
-   "stance": {
-    "neutral": 19,
-    "concern": 6,
-    "explain": 9
-   },
-   "likes_known": 661,
-   "comments_known": 27,
-   "top": [
-    {
-     "id": "soc-1197",
-     "issue": "드론·UAM 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "TS 교통안전서포터즈",
-     "date": "2025-08-25",
-     "title": "UAM 도심항공교통 해설 캐러셀",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 170,
-     "comments": 1,
-     "url": "https://www.instagram.com/p/DNwj2tq5Owk/",
-     "mentions": [
-      "한국교통안전공단"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1196",
-     "issue": "드론·UAM 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "대한민국 기상청",
-     "date": "2026-09-01",
-     "title": "K-UAM 정밀 기상기술 홍보 인포그래픽",
-     "stance": "neutral",
-     "stance_ko": "해설",
-     "likes": 77,
-     "comments": 1,
-     "url": "https://www.instagram.com/p/DcvSj57x2bT/",
-     "mentions": [
-      "기상청"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1191",
-     "issue": "드론·UAM 규제(신규 후보)",
-     "platform": "facebook",
-     "author": "김태훈",
-     "date": "2026-08-01",
-     "title": "공역 통합관리 체계 정비 필요성 인포그래픽",
-     "stance": "concern",
-     "stance_ko": "우려",
-     "likes": 64,
-     "comments": 6,
-     "url": "https://www.facebook.com/maverick.thkim/posts/pfbid02tFNeXzSJfk32eWzvpPUzconbXZ1pbdXzq2psvy4VNtReAUXwtct92pGn9wH5kEgXl",
-     "mentions": [],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "담배·전자담배 규제(신규 후보)",
-   "posts": 34,
-   "platforms": {
-    "instagram": 31,
-    "threads": 2,
-    "facebook": 1
-   },
-   "stance": {
-    "neutral": 22,
-    "concern": 2,
-    "explain": 10
-   },
-   "likes_known": 26304,
-   "comments_known": 1442,
-   "top": [
-    {
-     "id": "soc-0726",
-     "issue": "담배·전자담배 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "실시간 대한민국 | 정치 경제 사회 정책 정당 정부",
-     "date": "2026-06-24",
-     "title": "전자담배 금연구역 규제 뉴스 사진",
-     "stance": "neutral",
-     "likes": 3700,
-     "comments": 95,
-     "url": "https://www.instagram.com/p/DZ9FbkdRlVg/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    },
-    {
-     "id": "soc-0732",
-     "issue": "담배·전자담배 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "해피픽 ㅣ 이슈&꿀팁",
-     "date": "2026-06-25",
-     "title": "금연구역 점검 현장 사진 게시",
-     "stance": "neutral",
-     "likes": 3000,
-     "comments": 270,
-     "url": "https://www.instagram.com/p/DZ_g4yeguB_/",
-     "mentions": [],
-     "checked": "2026-12-25",
-     "source": "social.search 공개검색 22:54 델타"
-    },
-    {
-     "id": "soc-2012",
-     "issue": "담배·전자담배 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "수원시청 공식 뉴스 채널",
-     "date": "2026-06-25",
-     "title": "합성니코틴 전자담배 집중 단속 시작 안내",
-     "stance": "explain",
-     "stance_ko": "해설",
-     "likes": 2900,
-     "comments": 130,
-     "url": "https://www.instagram.com/reel/DZ_5C8zCnQP/",
-     "mentions": [
-      "합성니코틴 단속"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    }
-   ]
-  },
-  {
-   "issue": "바이오·신약 규제(신규 후보)",
-   "posts": 33,
-   "platforms": {
-    "instagram": 19,
-    "facebook": 11,
-    "threads": 3
-   },
-   "stance": {
-    "explain": 26,
-    "for": 4,
-    "support": 1,
-    "concern": 2
-   },
-   "likes_known": 2118,
-   "comments_known": 68,
-   "top": [
-    {
-     "id": "soc-1579",
-     "issue": "바이오·신약 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "KTV 국민방송",
-     "date": "2025-10-16",
-     "title": "규제에서 성장으로, K-바이오 전략회의",
-     "stance": "for",
-     "stance_ko": "찬성",
-     "likes": 600,
-     "comments": 13,
-     "url": "https://www.instagram.com/reel/DP3RRRjkbvp/",
-     "mentions": [
-      "K-바이오"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1575",
-     "issue": "바이오·신약 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "식품의약품안전처 (식약처)",
-     "date": "2026-01-08",
-     "title": "허가심사 공무원 역대 최대 규모 채용",
-     "stance": "explain",
-     "stance_ko": "해설",
-     "likes": 340,
-     "comments": 2,
-     "url": "https://www.instagram.com/p/DTOwHN1E7Ub/",
-     "mentions": [
-      "허가심사 공무원 채용"
-     ],
-     "checked": "2026-12-26",
-     "source": "social.search 공개검색"
-    },
-    {
-     "id": "soc-1979",
-     "issue": "바이오·신약 규제(신규 후보)",
-     "platform": "instagram",
-     "author": "한입 바이오 연구원",
-     "date": "2026-01-03",
-     "title": "바이오시밀러·바이오의약품 규제개혁 뉴스 정리",
-     "stance": "explain",
-     "stance_ko": "해설",
-     "likes": 230,
-     "comments": null,
-     "url": "https://www.instagram.com/p/DTCFUEhEviM/",
-     "mentions": [
-      "바이오시밀러"
-     ],
      "checked": "2026-12-26",
      "source": "social.search 공개검색"
     }
@@ -49082,6 +49083,1563 @@
    ],
    "checked": "2026-12-26",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-001",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "오유경",
+   "date": "2026-10-23",
+   "title": "규제합리화위원회 회의에서 제약·바이오 규제 완화 논의",
+   "stance": "for",
+   "likes": 65,
+   "comments": 13,
+   "url": "https://www.facebook.com/mfdskr/posts/pfbid04EAsBuKxkGuGnKssczpbMich7F5aJD8drj3DWWy8GdG1JosgvX2pu7nQPyeeWicCl",
+   "mentions": [
+    "오유경",
+    "식품의약품안전처",
+    "규제합리화위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-002",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 정부",
+   "date": "2025-12-16",
+   "title": "정부 국민보고에서 바이오 등 미래산업 정책 방향 소개",
+   "stance": "explain",
+   "likes": 380,
+   "comments": 19,
+   "url": "https://www.instagram.com/p/DSUm0VYkuwT/",
+   "mentions": [
+    "대한민국 정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-003",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "연합지역뉴스 공식 인스타그램",
+   "date": "2025-10-14",
+   "title": "식약처 의료제품 개발 상담사례집 개정본 공개 소식",
+   "stance": "explain",
+   "likes": 160,
+   "comments": 11,
+   "url": "https://www.instagram.com/p/DPxbx8FD3Kb/",
+   "mentions": [
+    "식품의약품안전처",
+    "연합지역뉴스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-004",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "오유경 식약처장",
+   "date": "2026-06-01",
+   "title": "식약처 바이오·신약 허가심사 혁신 관련 정부 행사",
+   "stance": "for",
+   "likes": 28,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DZCy61ovzmG/",
+   "mentions": [
+    "오유경",
+    "식품의약품안전처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-005",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "중앙일보 joongangilbo",
+   "date": "2026-05-27",
+   "title": "식약처, 신약·바이오시밀러 허가기간 240일 단축 발표 보도",
+   "stance": "for",
+   "likes": 17,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DY0qfG1kZGT/",
+   "mentions": [
+    "중앙일보",
+    "식품의약품안전처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-006",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "오유경 식약처장",
+   "date": "2026-06-05",
+   "title": "허가심사 혁신으로 환자 기다림 줄이자는 오유경 기고 소개",
+   "stance": "for",
+   "likes": 18,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DZMtiQ5viR6/",
+   "mentions": [
+    "오유경",
+    "식품의약품안전처",
+    "경향신문"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-007",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "식품의약품안전처 (식약처)",
+   "date": "2025-12-04",
+   "title": "식약처 2026년 예산과 제약·바이오 안전·혁신 분야 안내",
+   "stance": "explain",
+   "likes": 52,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DR0vE3ojdi5/",
+   "mentions": [
+    "식품의약품안전처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-008",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "메디컬뉴스룸 medical_newsroom",
+   "date": "2026-11-25",
+   "title": "신약 특허보호기간 연장 등 의약품 특허정책 설명",
+   "stance": "explain",
+   "likes": 28,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DgJaFGZj8WF/",
+   "mentions": [
+    "메디컬뉴스룸"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-009",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "광주전남지방중소벤처기업청",
+   "date": "2026-12-16",
+   "title": "바이오 규제 합리화와 K-바이오 성장 지원 홍보",
+   "stance": "for",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/gjsmba/posts/pfbid02JYrPECDXJi6LhZb4a3Gcm7DaSXtm3QQ7iDT6Dp8BWLAjoDmbqD3X1QVFqZMfwx5Yl",
+   "mentions": [
+    "광주전남지방중소벤처기업청",
+    "식품의약품안전처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-010",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "김석관",
+   "date": "2026-10-30",
+   "title": "코스닥 관리종목 규제 대상 기업과 FDA 허가 의약품 표 공유",
+   "stance": "concern",
+   "likes": 16,
+   "comments": 4,
+   "url": "https://www.facebook.com/seokkwan.kim/posts/pfbid0YLuA9FnbiiLjE6pu8gpkXVddEtkiC4D87BJDzB6g2xZFMqro9n8qnLM3DdnXm5vXl",
+   "mentions": [
+    "김석관",
+    "코스닥",
+    "FDA"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-011",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "오유경 식약처장",
+   "date": "2026-09-09",
+   "title": "식약처, 국내 세포·유전자치료 기업과 UAE 규제당국 간담회",
+   "stance": "for",
+   "likes": 23,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DdDwr-1j4D3/",
+   "mentions": [
+    "오유경",
+    "식품의약품안전처",
+    "바이오솔루션"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-012",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "생활정보 정리 · 미리방",
+   "date": "2026-11-04",
+   "title": "딥페이크 성범죄물 삭제 책임과 심의 건수 증가 설명",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfUi0JkCbR1/",
+   "mentions": [
+    "생활정보 정리 · 미리방"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-013",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "threads",
+   "author": "방민현",
+   "date": "2026-04-09",
+   "title": "AI 딥페이크 영상 확산에 대한 변호사 경고",
+   "stance": "concern",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.threads.com/@withmoose/post/DW6YT3Mk8KZ",
+   "mentions": [
+    "방민현"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-014",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "JY법률사무소 이재용 변호사의 변호사툰",
+   "date": "2026-12-16",
+   "title": "성적 영상물 소지 처벌 관련 법률 정보 안내",
+   "stance": "explain",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dg_yw8ImAoX/",
+   "mentions": [
+    "JY법률사무소"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-015",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대통령직속 디지털플랫폼정부위원회",
+   "date": "2025-03-26",
+   "title": "AI로 성범죄 등 사회문제 해결하는 디지털 기반 사업 소개",
+   "stance": "for",
+   "likes": 18,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DHpS7cuzDjZ/",
+   "mentions": [
+    "대통령직속 디지털플랫폼정부위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-016",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 방송미디어통신위원회(방미통위)",
+   "date": "2026-01-23",
+   "title": "방미통위·성평등가족부 안전한 디지털사회 업무협약",
+   "stance": "for",
+   "likes": 11,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DT1xWTggVrI/",
+   "mentions": [
+    "방송미디어통신위원회",
+    "성평등가족부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-017",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "강혜정",
+   "date": "2026-07-28",
+   "title": "성폭력처벌법 개정안의 딥페이크 처벌 신설 내용 공유",
+   "stance": "for",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02cuRLdDTmYYJZuX5A64B1utGnid3xZsyHgnPYuqxRy4RR6AfXrhQuAXbTd8nTCTmTl&id=100094146987221",
+   "mentions": [
+    "강혜정",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-018",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "Wipnews-윕뉴스",
+   "date": "2026-10-19",
+   "title": "온라인 유해물 대응은 익명성보다 플랫폼 수익구조 개혁이 핵심이라는 주장",
+   "stance": "for",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02adh85BgyRyfpvJoxXceeny8hdzovWLcRWFkn2oMiN1gLxJn8J1mkZkoWBnxZiYkxl&id=100063581232121",
+   "mentions": [
+    "Wipnews-윕뉴스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-019",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 성평등가족부",
+   "date": "2026-01-29",
+   "title": "성평등가족부·방미통위 디지털성범죄 대응 업무협약 체결",
+   "stance": "for",
+   "likes": 35,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DUFCZz8AYxH/",
+   "mentions": [
+    "성평등가족부",
+    "방송미디어통신위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-020",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 방송미디어통신위원회(방미통위)",
+   "date": "2026-06-25",
+   "title": "방미통위 AI 딥페이크 탐지·분석 모델로 즉시 차단 홍보",
+   "stance": "for",
+   "likes": 9,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DaAK0HdoO5h/",
+   "mentions": [
+    "방송미디어통신위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-021",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "threads",
+   "author": "뉴로이어 법률사무소",
+   "date": "2026-07-20",
+   "title": "AI 딥페이크 영상도 불법촬영 수준으로 처벌된다는 법률 안내",
+   "stance": "explain",
+   "likes": 29,
+   "comments": 1,
+   "url": "https://www.threads.com/@new__lawyer__/post/DbAMr6KkpQY",
+   "mentions": [
+    "뉴로이어 법률사무소"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-022",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "Rep. María Elvira Salazar",
+   "date": "2025-05-20",
+   "title": "미국 비동의 친밀영상·딥페이크 삭제법 제정 홍보",
+   "stance": "for",
+   "likes": 220,
+   "comments": 13,
+   "url": "https://www.instagram.com/reel/DJ2yFJXoIuo/",
+   "mentions": [
+    "Rep. María Elvira Salazar",
+    "미국 의회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-023",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "JH Film(제이에이치 필름) | JIN",
+   "date": "2025-09-29",
+   "title": "무허가 드론 비행 시 과태료 경고 영상",
+   "stance": "concern",
+   "likes": 260,
+   "comments": 18,
+   "url": "https://www.instagram.com/reel/DPMIRhECYPM/",
+   "mentions": [
+    "JH Film"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-024",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "영상 장비 결국은, 유쾌한생각",
+   "date": "2026-11-24",
+   "title": "사전 비행승인 받으면 드론 비행 가능하다는 규제 안내",
+   "stance": "explain",
+   "likes": 23,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgG507SkhRJ/",
+   "mentions": [
+    "유쾌한생각",
+    "항공안전법"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-025",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "이정헌",
+   "date": "2025-06-26",
+   "title": "드론인증센터 방문과 드론 산업 현장 소개",
+   "stance": "for",
+   "likes": 300,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DLW3g4Ahvn2/",
+   "mentions": [
+    "이정헌",
+    "드론인증센터"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-026",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "하남드론아카데미",
+   "date": "2026-12-14",
+   "title": "드론 고도 규정 설명 영상",
+   "stance": "explain",
+   "likes": 4,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/Dg7JLolPvxO/",
+   "mentions": [
+    "하남드론아카데미"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-027",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "권정우",
+   "date": "2026-07-14",
+   "title": "제주 KAL 버티포트 UAM 허브 비행경로 시각화",
+   "stance": "explain",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DaxMsUflN9w/",
+   "mentions": [
+    "권정우",
+    "UAM"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-028",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "사천시",
+   "date": "2025-03-05",
+   "title": "드론 조종자 준수사항 안내",
+   "stance": "explain",
+   "likes": 34,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DGzxae1t9kI/",
+   "mentions": [
+    "사천시"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-029",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "드로니그린",
+   "date": "2026-11-05",
+   "title": "항공안전법상 야간·비가시권 드론 비행 요건 가이드",
+   "stance": "explain",
+   "likes": 70,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DfXLnayD6Hp/",
+   "mentions": [
+    "드로니그린",
+    "항공안전법"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-030",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "AerialKorea 에어리얼코리아",
+   "date": "2026-08-04",
+   "title": "국토교통부 드론 관련 공식 문서 공유",
+   "stance": "explain",
+   "likes": 13,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DbmU3GHzk2Y/",
+   "mentions": [
+    "AerialKorea",
+    "국토교통부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-031",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "메타드론항공 공식",
+   "date": "2026-01-15",
+   "title": "공역 제한 확인 없이 비행하는 것이 드론 단속 주요 사유라는 경고",
+   "stance": "concern",
+   "likes": 13,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DTg2_ZyD_yM/",
+   "mentions": [
+    "메타드론항공"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-032",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "하루 1분 | 드론·과학상식",
+   "date": "2026-12-10",
+   "title": "드론 비행승인 받는 4단계 방법 설명",
+   "stance": "explain",
+   "likes": 33,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dgw5eoVgSVv/",
+   "mentions": [
+    "하루 1분"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-033",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "국토교통부(국토부)",
+   "date": "2026-11-03",
+   "title": "국토교통부 드론·교통기술 전시 인터뷰 영상",
+   "stance": "explain",
+   "likes": 430,
+   "comments": 10,
+   "url": "https://www.instagram.com/reel/DfQi7VWiE5V/",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-034",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "지금24 | 지원금24 정부 복지 알림",
+   "date": "2026-02-04",
+   "title": "액상형 전자담배 규제 강화 소식 안내",
+   "stance": "explain",
+   "likes": 2500,
+   "comments": 220,
+   "url": "https://www.instagram.com/p/DUUUwuWj67I/",
+   "mentions": [
+    "지금24"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-035",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "trend 트렌드",
+   "date": "2026-04-24",
+   "title": "전자담배 규제 시행 뒤 편의점 판매 현장 보도",
+   "stance": "explain",
+   "likes": 320,
+   "comments": 35,
+   "url": "https://www.instagram.com/p/DXgdon-EvwX/",
+   "mentions": [
+    "trend 트렌드"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-036",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "울산매일신문UTV",
+   "date": "2026-06-24",
+   "title": "전자담배 자판기 설치 현장 소개",
+   "stance": "explain",
+   "likes": 19,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DZ9MO5sFj1s/",
+   "mentions": [
+    "울산매일신문UTV"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-037",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "띵띵",
+   "date": "2025-11-26",
+   "title": "합성니코틴도 담배로 규제하는 액상형 전자담배 법 변경 소식",
+   "stance": "explain",
+   "likes": 220,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DRgp88-EszQ/",
+   "mentions": [
+    "띵띵"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-038",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "trendmagazine 트렌드매거진",
+   "date": "2026-04-20",
+   "title": "액상형 전자담배 등 니코틴 제품 비교와 규제 안내",
+   "stance": "explain",
+   "likes": 17,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/DXV3bbKGIU7/",
+   "mentions": [
+    "trendmagazine 트렌드매거진"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-039",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "밀로그 (Mealog) | 영양•식단•건강",
+   "date": "2026-10-08",
+   "title": "영국 세대별 담배·전자담배 판매금지법 소개",
+   "stance": "explain",
+   "likes": 2700,
+   "comments": 150,
+   "url": "https://www.instagram.com/p/DeOAIfIE9YU/",
+   "mentions": [
+    "밀로그"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-040",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "newsource 뉴소스 매거진",
+   "date": "2026-02-03",
+   "title": "액상형 전자담배 규제 강화 뉴스 그래픽",
+   "stance": "explain",
+   "likes": 770,
+   "comments": 15,
+   "url": "https://www.instagram.com/p/DUSdBv7j5v1/",
+   "mentions": [
+    "newsource 뉴소스 매거진"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-041",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "lensmag 렌즈매거진",
+   "date": "2026-04-24",
+   "title": "전자담배도 금연구역 과태료 대상이라는 안내",
+   "stance": "explain",
+   "likes": 450,
+   "comments": 14,
+   "url": "https://www.instagram.com/p/DXf7mlbj69y/",
+   "mentions": [
+    "lensmag 렌즈매거진"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-042",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "별유머",
+   "date": "2025-12-28",
+   "title": "액상형 전자담배 법률 변경 안내문 공유",
+   "stance": "concern",
+   "likes": 3200,
+   "comments": 190,
+   "url": "https://www.instagram.com/p/DSyiPt1kvsY/",
+   "mentions": [
+    "별유머"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-043",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "흥덕구청 공식 인스타",
+   "date": "2026-03-26",
+   "title": "합성니코틴 전자담배 규제 신청 관련 공지",
+   "stance": "explain",
+   "likes": 9,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DWVFTl9DaEC/",
+   "mentions": [
+    "흥덕구청"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-044",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "뉴닉 | 당신이 궁금한 요즘 뉴스",
+   "date": "2026-02-05",
+   "title": "담배사업법상 액상형 전자담배 규제 강화 설명",
+   "stance": "explain",
+   "likes": 71,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/DUXDt48j48q/",
+   "mentions": [
+    "뉴닉",
+    "담배사업법"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-045",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "author": "김영훈",
+   "date": "2026-09-01",
+   "title": "KTX·SRT 통합운행 첫날 국무회의 영상 공유",
+   "stance": "for",
+   "likes": 160,
+   "comments": 11,
+   "url": "https://www.instagram.com/reel/Dcvq8ILR25C/",
+   "mentions": [
+    "김영훈",
+    "국무회의"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-046",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "author": "정민철의 이거 진짜예요?",
+   "date": "2026-09-01",
+   "title": "KTX·SRT 통합 관련 정부 발표 장면 공유",
+   "stance": "explain",
+   "likes": 6100,
+   "comments": 220,
+   "url": "https://www.instagram.com/p/Dcu-6uPJ28c/",
+   "mentions": [
+    "정민철의 이거 진짜예요?"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-047",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "facebook",
+   "author": "사람과 정치",
+   "date": "2026-09-02",
+   "title": "이재명 대통령 KTX·SRT 통합운행 언급 국무회의 영상",
+   "stance": "for",
+   "likes": 1100,
+   "comments": 84,
+   "url": "https://www.facebook.com/reel/1230259162593481/",
+   "mentions": [
+    "사람과 정치",
+    "이재명"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-048",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "author": "eyesmag 아이즈매거진",
+   "date": "2025-12-08",
+   "title": "KTX와 SRT 통합 소식 그래픽",
+   "stance": "explain",
+   "likes": 2000,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/DR_8Iy3iTBW/",
+   "mentions": [
+    "eyesmag 아이즈매거진",
+    "KTX",
+    "SRT"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-049",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "author": "레일리즘",
+   "date": "2025-08-13",
+   "title": "KTX 청룡과 SRT 나란히 선 통합 이미지 공유",
+   "stance": "explain",
+   "likes": 1700,
+   "comments": 210,
+   "url": "https://www.instagram.com/p/DNSn1r1TEJn/",
+   "mentions": [
+    "레일리즘",
+    "KTX",
+    "SRT"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-050",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "author": "✍🏻🤓패션 뉴스 요약 ⭐️ 데패뉴😎💅🏻",
+   "date": "2025-12-08",
+   "title": "KTX·SRT 통합 소식 패션뉴스 요약",
+   "stance": "explain",
+   "likes": 1600,
+   "comments": 19,
+   "url": "https://www.instagram.com/p/DR_nnVmE8Y4/",
+   "mentions": [
+    "데패뉴",
+    "KTX",
+    "SRT"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-051",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 공정거래위원회(공정위)",
+   "date": "2026-08-04",
+   "title": "공정위 코레일·SR 기업결합 승인 설명",
+   "stance": "explain",
+   "likes": 48,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/Dbm4xqHIKGu/",
+   "mentions": [
+    "공정거래위원회",
+    "코레일",
+    "SR"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-052",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "author": "띵띵",
+   "date": "2025-12-08",
+   "title": "KTX·SRT 통합 소식 그래픽",
+   "stance": "explain",
+   "likes": 420,
+   "comments": 7,
+   "url": "https://www.instagram.com/p/DR_n8rYEmUz/",
+   "mentions": [
+    "띵띵",
+    "KTX",
+    "SRT"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-053",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "author": "뷰매거진ㅣviewmag",
+   "date": "2025-12-08",
+   "title": "KTX·SRT 통합 소식 그래픽",
+   "stance": "explain",
+   "likes": 190,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DR_htF7EtBz/",
+   "mentions": [
+    "뷰매거진",
+    "KTX",
+    "SRT"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-054",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "author": "lensmag 렌즈매거진",
+   "date": "2025-12-08",
+   "title": "KTX·SRT 통합 이슈 그래픽",
+   "stance": "explain",
+   "likes": 3300,
+   "comments": 160,
+   "url": "https://www.instagram.com/p/DR_zYuqD3jF/",
+   "mentions": [
+    "lensmag 렌즈매거진",
+    "KTX",
+    "SRT"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-055",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "author": "AC MEDIA",
+   "date": "2025-12-08",
+   "title": "KTX·SRT 통합 소식 그래픽",
+   "stance": "explain",
+   "likes": 2100,
+   "comments": 93,
+   "url": "https://www.instagram.com/p/DR_Z6gEkkir/",
+   "mentions": [
+    "AC MEDIA",
+    "KTX",
+    "SRT"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-056",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "SELECTION 셀렉션매거진",
+   "date": "2026-06-30",
+   "title": "OTT 과도한 흡연 장면 규제 법안 소식",
+   "stance": "concern",
+   "likes": 760,
+   "comments": 820,
+   "url": "https://www.instagram.com/p/DaLQJCUkyPG/",
+   "mentions": [
+    "SELECTION 셀렉션매거진",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-057",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "영화 볼 결심",
+   "date": "2026-01-07",
+   "title": "OTT·영화 정책 관련 국회 회의 발언 공유",
+   "stance": "explain",
+   "likes": 1600,
+   "comments": 56,
+   "url": "https://www.instagram.com/p/DTNm0niD9ng/",
+   "mentions": [
+    "영화 볼 결심",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-058",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 방송미디어통신위원회(방미통위)",
+   "date": "2026-06-12",
+   "title": "방미통위 낡은 규제 제거와 콘텐츠 경쟁력 강화 정책브리프",
+   "stance": "for",
+   "likes": 7,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DZezqfik4g_/",
+   "mentions": [
+    "방송미디어통신위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-059",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "Jeong Heon Lee",
+   "date": "2026-11-25",
+   "title": "미디어 경계 소멸 뒤 새 법제 패러다임 정책세미나",
+   "stance": "explain",
+   "likes": 82,
+   "comments": 4,
+   "url": "https://www.facebook.com/jhleehope/posts/pfbid032rFDBn4oTkzt7jFfF9UN4WiaiWfgQRLASY3Kj2UmoFnZt652QUpW5cSMzgBgvhLYl",
+   "mentions": [
+    "Jeong Heon Lee",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-060",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "필름메이크어스",
+   "date": "2025-05-03",
+   "title": "영화진흥법상 영화 정의와 OTT 시대 규제 논의 발언",
+   "stance": "concern",
+   "likes": 62,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DJL-EJ_Bl58/",
+   "mentions": [
+    "필름메이크어스",
+    "한국영화제작가협회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-061",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "ARTART | 아트아트",
+   "date": "2025-06-13",
+   "title": "티빙·웨이브 합병 소식 소개",
+   "stance": "explain",
+   "likes": 1000,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DK0sygkyu3v/",
+   "mentions": [
+    "ARTART",
+    "티빙",
+    "웨이브"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-062",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 방송미디어통신위원회",
+   "date": "2026-09-17",
+   "title": "방미통위 AI·OTT·영상 정책 회의 안내",
+   "stance": "explain",
+   "likes": 8,
+   "comments": null,
+   "url": "https://www.facebook.com/withkmcc/posts/pfbid0JDieeAH2aKpKqaw4NdrR6XQJzcupL9YjCW3NP7NZuYt6TRrwydzm46bKgrFywQuml",
+   "mentions": [
+    "방송미디어통신위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-063",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "이정헌",
+   "date": "2026-11-19",
+   "title": "AI 시대 데이터 기반 방송산업 혁신 정책세미나",
+   "stance": "explain",
+   "likes": 38,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/Df6Zz5dHxvM/",
+   "mentions": [
+    "이정헌",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-064",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "최민희",
+   "date": "2026-01-23",
+   "title": "통합미디어법 TF안·시청각미디어서비스법 입법방향 토론회 안내",
+   "stance": "explain",
+   "likes": 78,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DT17ybEkun8/",
+   "mentions": [
+    "최민희",
+    "국회 과학기술정보방송통신위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-065",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "이현성 변호사",
+   "date": "2026-12-09",
+   "title": "OTT 비공식 이용권 환불 책임 문제 지적 기사 공유",
+   "stance": "concern",
+   "likes": 40,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DguABe-M8RN/",
+   "mentions": [
+    "이현성 변호사"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-066",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "조인철",
+   "date": "2025-12-04",
+   "title": "국내 OTT 생태계 진단과 지속가능 발전 과제 세미나 안내",
+   "stance": "explain",
+   "likes": 47,
+   "comments": 5,
+   "url": "https://www.facebook.com/incheul.cho.5/posts/pfbid0HL5Dtjn1V9VosZ3hpnUJ3LfpTUcgFEsewLvc1eLvXm6PtmjwYUYHMM3xrianHu1Bl",
+   "mentions": [
+    "조인철",
+    "국회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-067",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "소나무우유 ▏재테크 · 부동산 · 주식 · 부업",
+   "date": "2025-10-21",
+   "title": "스트레스 DSR 금리 3.0%와 대출규제 변화 설명",
+   "stance": "concern",
+   "likes": 330,
+   "comments": 930,
+   "url": "https://www.instagram.com/reel/DQEHD6zEYvs/",
+   "mentions": [
+    "소나무우유"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-068",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "묘새댁 | 결혼준비, 재테크, 체험단",
+   "date": "2026-11-17",
+   "title": "내년 4억원 넘는 주담대 규제 변화 경고 영상",
+   "stance": "concern",
+   "likes": 190,
+   "comments": 130,
+   "url": "https://www.instagram.com/reel/Df1vO9DzSPS/",
+   "mentions": [
+    "묘새댁"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-069",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "아파트 LAP",
+   "date": "2026-04-01",
+   "title": "부동산 시장과 금융 절연 선언 관계부처 보도자료 그래픽",
+   "stance": "explain",
+   "likes": 480,
+   "comments": 85,
+   "url": "https://www.instagram.com/p/DWkmSoWkhvy/",
+   "mentions": [
+    "아파트 LAP",
+    "관계부처"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-070",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "신한은행 (Shinhan Bank)",
+   "date": "2025-08-20",
+   "title": "스트레스 DSR 3단계 시행 한 달 뒤 가계대출·집값 변화 분석",
+   "stance": "explain",
+   "likes": 150,
+   "comments": 170,
+   "url": "https://www.facebook.com/ShinhanBank/posts/pfbid0uqkLhzqcMo3scjsmondL4LVnumSsdUT4iJQQjns3AJ5ykRU1CMMBVr6Fjk1CBtCRl",
+   "mentions": [
+    "신한은행"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-071",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "홍이 | 부동산 경매•신혼부부•재테크",
+   "date": "2026-11-16",
+   "title": "DSR 초과 고위험 주택대출 제한 강화안 설명",
+   "stance": "explain",
+   "likes": 54,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfynDwqE8Ix/",
+   "mentions": [
+    "홍이"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-072",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "행크 | 평범한 사람이 부자가 되는 곳",
+   "date": "2026-04-01",
+   "title": "금융위 등 정부 대출규제 발표 브리핑 요약",
+   "stance": "explain",
+   "likes": 48,
+   "comments": 34,
+   "url": "https://www.instagram.com/reel/DWlV9wRjGpu/",
+   "mentions": [
+    "행크",
+    "금융위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-073",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "잡스페이스",
+   "date": "2026-10-23",
+   "title": "법인 내부대출도 DSR 규제 검토 대상이라는 소식",
+   "stance": "explain",
+   "likes": 280,
+   "comments": 91,
+   "url": "https://www.instagram.com/p/De0FMbJAaIk/",
+   "mentions": [
+    "잡스페이스"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-074",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "하우스 스터디",
+   "date": "2026-11-12",
+   "title": "내년 하반기 주택대출 규제 변화 설명",
+   "stance": "concern",
+   "likes": 120,
+   "comments": 290,
+   "url": "https://www.instagram.com/reel/DfnbNiGy0o6/",
+   "mentions": [
+    "하우스 스터디"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-075",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "☆온성파트너스 = 정부지원금/정책자금 | 기업인증ㅣ재무ㆍ부동산컨설팅 | 회생ㆍ파산ㆍ신용회복",
+   "date": "2025-05-20",
+   "title": "금융위·금감원 3단계 스트레스 DSR 시행방안 문서 공유",
+   "stance": "explain",
+   "likes": 23,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DJ3e7JDRLbG/",
+   "mentions": [
+    "온성파트너스",
+    "금융위원회",
+    "금융감독원"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-076",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "나눔마린 | 내집마련•갈아타기 상담",
+   "date": "2025-06-27",
+   "title": "6·28 가계부채 관리 강화방안 요약",
+   "stance": "explain",
+   "likes": 27,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DLZ-nqCNOXC/",
+   "mentions": [
+    "나눔마린",
+    "정부"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-077",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "금융위원회(금융위)",
+   "date": "2025-06-18",
+   "title": "금융위 DTI·DSR 개념 설명 영상",
+   "stance": "explain",
+   "likes": 27,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DLCYPwBydJy/",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-078",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "author": "오세훈 서울특별시장",
+   "date": "2025-12-30",
+   "title": "서울 지하철 전 역사 엘리베이터 설치 완료 발표",
+   "stance": "for",
+   "likes": 3200,
+   "comments": 260,
+   "url": "https://www.instagram.com/p/DS4JZwhk6OR/",
+   "mentions": [
+    "오세훈",
+    "서울시"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-079",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "author": "서울시 Seoul City",
+   "date": "2025-12-30",
+   "title": "서울 지하철 1역사 동선 완료와 엘리베이터 안내",
+   "stance": "for",
+   "likes": 460,
+   "comments": 11,
+   "url": "https://www.instagram.com/p/DS4U75NjVrJ/",
+   "mentions": [
+    "서울시"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-080",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "facebook",
+   "author": "정원오",
+   "date": "2026-04-20",
+   "title": "장애인 이동권 관련 정책 공약 그래픽",
+   "stance": "for",
+   "likes": 660,
+   "comments": 52,
+   "url": "https://www.facebook.com/kindchongwono/posts/pfbid02CzEXgATZEeMb2FDK8NfHA4n3fyU5oetBBQayZaLMCTjA1eiCV7s4ndDtRYC6W8ULl",
+   "mentions": [
+    "정원오"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-081",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "author": "매거진 무제",
+   "date": "2026-08-24",
+   "title": "전장연 장애인 이동권 시위 현장 소개",
+   "stance": "for",
+   "likes": 3000,
+   "comments": 290,
+   "url": "https://www.instagram.com/p/DcajP0dSGRb/",
+   "mentions": [
+    "매거진 무제",
+    "전국장애인차별철폐연대"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-082",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "author": "와이낫매거진",
+   "date": "2026-08-18",
+   "title": "장애인 이동권 시위 현장 사진 공유",
+   "stance": "explain",
+   "likes": 480,
+   "comments": 660,
+   "url": "https://www.instagram.com/p/DcLivMqzcNA/",
+   "mentions": [
+    "와이낫매거진",
+    "전국장애인차별철폐연대"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-083",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "author": "PAGE_MEMO_ZIP | 시사·이슈·밈",
+   "date": "2026-09-18",
+   "title": "장애인 버스 이동권 시위 영상 공유",
+   "stance": "explain",
+   "likes": 710,
+   "comments": 340,
+   "url": "https://www.instagram.com/reel/DdZ_a7thzE5/",
+   "mentions": [
+    "PAGE_MEMO_ZIP"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-084",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "author": "인천교통공사",
+   "date": "2026-05-18",
+   "title": "인천 반디콜 장애인 이동지원 차량 소개",
+   "stance": "explain",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DYdS2c2GYK9/",
+   "mentions": [
+    "인천교통공사",
+    "인천 반디콜"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-085",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "author": "양이애오",
+   "date": "2026-08-18",
+   "title": "전장연 활동가 발언 현장 사진 공유",
+   "stance": "explain",
+   "likes": 110,
+   "comments": 250,
+   "url": "https://www.instagram.com/p/DcKhxgSE-UK/",
+   "mentions": [
+    "양이애오",
+    "전국장애인차별철폐연대"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-086",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "threads",
+   "author": "WIKITREE 위키트리",
+   "date": "2026-08-24",
+   "title": "전장연 지하철역 기자회견·시위 사진 공유",
+   "stance": "explain",
+   "likes": 14,
+   "comments": 5,
+   "url": "https://www.threads.com/@wikitree/post/DcadB-6lNF2",
+   "mentions": [
+    "WIKITREE 위키트리",
+    "전국장애인차별철폐연대"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-087",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "author": "비마이너 - Be Minor",
+   "date": "2025-09-29",
+   "title": "용산역 장애인 이동권 시위 현장 사진",
+   "stance": "for",
+   "likes": 1200,
+   "comments": 210,
+   "url": "https://www.instagram.com/p/DPKkaFPkkdd/",
+   "mentions": [
+    "비마이너",
+    "전국장애인차별철폐연대"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "soc-1954-088",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2025-06-17",
+   "title": "전동스쿠터 이용 장애인의 대중교통 이동 어려움 보도",
+   "stance": "concern",
+   "likes": 560,
+   "comments": 31,
+   "url": "https://www.instagram.com/reel/DK_RMTCvrAL/",
+   "mentions": [
+    "JTBCNEWS"
+   ],
+   "checked": "2026-12-26",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -67354,12 +68912,804 @@
    "platform": "instagram",
    "date": "2025-01-17",
    "url": "https://www.instagram.com/p/DE6EHw1SvUF/"
+  },
+  {
+   "from_": "오유경",
+   "to": "바이오·신약 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-23",
+   "url": "https://www.facebook.com/mfdskr/posts/pfbid04EAsBuKxkGuGnKssczpbMich7F5aJD8drj3DWWy8GdG1JosgvX2pu7nQPyeeWicCl"
+  },
+  {
+   "from_": "대한민국 정부",
+   "to": "바이오·신약 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-16",
+   "url": "https://www.instagram.com/p/DSUm0VYkuwT/"
+  },
+  {
+   "from_": "연합지역뉴스 공식 인스타그램",
+   "to": "바이오·신약 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-10-14",
+   "url": "https://www.instagram.com/p/DPxbx8FD3Kb/"
+  },
+  {
+   "from_": "오유경 식약처장",
+   "to": "바이오·신약 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-06-01",
+   "url": "https://www.instagram.com/p/DZCy61ovzmG/"
+  },
+  {
+   "from_": "중앙일보 joongangilbo",
+   "to": "바이오·신약 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-05-27",
+   "url": "https://www.instagram.com/reel/DY0qfG1kZGT/"
+  },
+  {
+   "from_": "오유경 식약처장",
+   "to": "바이오·신약 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-06-05",
+   "url": "https://www.instagram.com/p/DZMtiQ5viR6/"
+  },
+  {
+   "from_": "식품의약품안전처 (식약처)",
+   "to": "바이오·신약 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-04",
+   "url": "https://www.instagram.com/p/DR0vE3ojdi5/"
+  },
+  {
+   "from_": "메디컬뉴스룸 medical_newsroom",
+   "to": "바이오·신약 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-25",
+   "url": "https://www.instagram.com/p/DgJaFGZj8WF/"
+  },
+  {
+   "from_": "광주전남지방중소벤처기업청",
+   "to": "바이오·신약 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-16",
+   "url": "https://www.facebook.com/gjsmba/posts/pfbid02JYrPECDXJi6LhZb4a3Gcm7DaSXtm3QQ7iDT6Dp8BWLAjoDmbqD3X1QVFqZMfwx5Yl"
+  },
+  {
+   "from_": "김석관",
+   "to": "바이오·신약 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-30",
+   "url": "https://www.facebook.com/seokkwan.kim/posts/pfbid0YLuA9FnbiiLjE6pu8gpkXVddEtkiC4D87BJDzB6g2xZFMqro9n8qnLM3DdnXm5vXl"
+  },
+  {
+   "from_": "오유경 식약처장",
+   "to": "바이오·신약 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "바이오·신약 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-09",
+   "url": "https://www.instagram.com/p/DdDwr-1j4D3/"
+  },
+  {
+   "from_": "생활정보 정리 · 미리방",
+   "to": "딥페이크 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-04",
+   "url": "https://www.instagram.com/p/DfUi0JkCbR1/"
+  },
+  {
+   "from_": "방민현",
+   "to": "딥페이크 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-04-09",
+   "url": "https://www.threads.com/@withmoose/post/DW6YT3Mk8KZ"
+  },
+  {
+   "from_": "JY법률사무소 이재용 변호사의 변호사툰",
+   "to": "딥페이크 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-16",
+   "url": "https://www.instagram.com/p/Dg_yw8ImAoX/"
+  },
+  {
+   "from_": "대통령직속 디지털플랫폼정부위원회",
+   "to": "딥페이크 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-26",
+   "url": "https://www.instagram.com/p/DHpS7cuzDjZ/"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회(방미통위)",
+   "to": "딥페이크 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-23",
+   "url": "https://www.instagram.com/p/DT1xWTggVrI/"
+  },
+  {
+   "from_": "강혜정",
+   "to": "딥페이크 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-07-28",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02cuRLdDTmYYJZuX5A64B1utGnid3xZsyHgnPYuqxRy4RR6AfXrhQuAXbTd8nTCTmTl&id=100094146987221"
+  },
+  {
+   "from_": "Wipnews-윕뉴스",
+   "to": "딥페이크 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-19",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02adh85BgyRyfpvJoxXceeny8hdzovWLcRWFkn2oMiN1gLxJn8J1mkZkoWBnxZiYkxl&id=100063581232121"
+  },
+  {
+   "from_": "대한민국 성평등가족부",
+   "to": "딥페이크 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-29",
+   "url": "https://www.instagram.com/reel/DUFCZz8AYxH/"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회(방미통위)",
+   "to": "딥페이크 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-06-25",
+   "url": "https://www.instagram.com/p/DaAK0HdoO5h/"
+  },
+  {
+   "from_": "뉴로이어 법률사무소",
+   "to": "딥페이크 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-07-20",
+   "url": "https://www.threads.com/@new__lawyer__/post/DbAMr6KkpQY"
+  },
+  {
+   "from_": "Rep. María Elvira Salazar",
+   "to": "딥페이크 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-05-20",
+   "url": "https://www.instagram.com/reel/DJ2yFJXoIuo/"
+  },
+  {
+   "from_": "JH Film(제이에이치 필름) | JIN",
+   "to": "드론·UAM 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-29",
+   "url": "https://www.instagram.com/reel/DPMIRhECYPM/"
+  },
+  {
+   "from_": "영상 장비 결국은, 유쾌한생각",
+   "to": "드론·UAM 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-24",
+   "url": "https://www.instagram.com/p/DgG507SkhRJ/"
+  },
+  {
+   "from_": "이정헌",
+   "to": "드론·UAM 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-26",
+   "url": "https://www.instagram.com/p/DLW3g4Ahvn2/"
+  },
+  {
+   "from_": "하남드론아카데미",
+   "to": "드론·UAM 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-14",
+   "url": "https://www.instagram.com/reel/Dg7JLolPvxO/"
+  },
+  {
+   "from_": "권정우",
+   "to": "드론·UAM 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-14",
+   "url": "https://www.instagram.com/p/DaxMsUflN9w/"
+  },
+  {
+   "from_": "사천시",
+   "to": "드론·UAM 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-05",
+   "url": "https://www.instagram.com/p/DGzxae1t9kI/"
+  },
+  {
+   "from_": "드로니그린",
+   "to": "드론·UAM 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-05",
+   "url": "https://www.instagram.com/p/DfXLnayD6Hp/"
+  },
+  {
+   "from_": "AerialKorea 에어리얼코리아",
+   "to": "드론·UAM 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-04",
+   "url": "https://www.instagram.com/p/DbmU3GHzk2Y/"
+  },
+  {
+   "from_": "메타드론항공 공식",
+   "to": "드론·UAM 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-15",
+   "url": "https://www.instagram.com/reel/DTg2_ZyD_yM/"
+  },
+  {
+   "from_": "하루 1분 | 드론·과학상식",
+   "to": "드론·UAM 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-10",
+   "url": "https://www.instagram.com/reel/Dgw5eoVgSVv/"
+  },
+  {
+   "from_": "국토교통부(국토부)",
+   "to": "드론·UAM 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-03",
+   "url": "https://www.instagram.com/reel/DfQi7VWiE5V/"
+  },
+  {
+   "from_": "지금24 | 지원금24 정부 복지 알림",
+   "to": "담배·전자담배 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-04",
+   "url": "https://www.instagram.com/p/DUUUwuWj67I/"
+  },
+  {
+   "from_": "trend 트렌드",
+   "to": "담배·전자담배 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-24",
+   "url": "https://www.instagram.com/p/DXgdon-EvwX/"
+  },
+  {
+   "from_": "울산매일신문UTV",
+   "to": "담배·전자담배 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-06-24",
+   "url": "https://www.instagram.com/p/DZ9MO5sFj1s/"
+  },
+  {
+   "from_": "띵띵",
+   "to": "담배·전자담배 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-11-26",
+   "url": "https://www.instagram.com/p/DRgp88-EszQ/"
+  },
+  {
+   "from_": "trendmagazine 트렌드매거진",
+   "to": "담배·전자담배 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-20",
+   "url": "https://www.instagram.com/p/DXV3bbKGIU7/"
+  },
+  {
+   "from_": "밀로그 (Mealog) | 영양•식단•건강",
+   "to": "담배·전자담배 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-08",
+   "url": "https://www.instagram.com/p/DeOAIfIE9YU/"
+  },
+  {
+   "from_": "newsource 뉴소스 매거진",
+   "to": "담배·전자담배 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-03",
+   "url": "https://www.instagram.com/p/DUSdBv7j5v1/"
+  },
+  {
+   "from_": "lensmag 렌즈매거진",
+   "to": "담배·전자담배 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-24",
+   "url": "https://www.instagram.com/p/DXf7mlbj69y/"
+  },
+  {
+   "from_": "별유머",
+   "to": "담배·전자담배 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-28",
+   "url": "https://www.instagram.com/p/DSyiPt1kvsY/"
+  },
+  {
+   "from_": "흥덕구청 공식 인스타",
+   "to": "담배·전자담배 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-26",
+   "url": "https://www.instagram.com/p/DWVFTl9DaEC/"
+  },
+  {
+   "from_": "뉴닉 | 당신이 궁금한 요즘 뉴스",
+   "to": "담배·전자담배 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-05",
+   "url": "https://www.instagram.com/p/DUXDt48j48q/"
+  },
+  {
+   "from_": "김영훈",
+   "to": "KTX·SRT 철도통합(신규 후보)",
+   "rel": "언급",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-01",
+   "url": "https://www.instagram.com/reel/Dcvq8ILR25C/"
+  },
+  {
+   "from_": "정민철의 이거 진짜예요?",
+   "to": "KTX·SRT 철도통합(신규 후보)",
+   "rel": "언급",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-01",
+   "url": "https://www.instagram.com/p/Dcu-6uPJ28c/"
+  },
+  {
+   "from_": "사람과 정치",
+   "to": "KTX·SRT 철도통합(신규 후보)",
+   "rel": "언급",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-09-02",
+   "url": "https://www.facebook.com/reel/1230259162593481/"
+  },
+  {
+   "from_": "eyesmag 아이즈매거진",
+   "to": "KTX·SRT 철도통합(신규 후보)",
+   "rel": "언급",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-08",
+   "url": "https://www.instagram.com/p/DR_8Iy3iTBW/"
+  },
+  {
+   "from_": "레일리즘",
+   "to": "KTX·SRT 철도통합(신규 후보)",
+   "rel": "언급",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-13",
+   "url": "https://www.instagram.com/p/DNSn1r1TEJn/"
+  },
+  {
+   "from_": "✍🏻🤓패션 뉴스 요약 ⭐️ 데패뉴😎💅🏻",
+   "to": "KTX·SRT 철도통합(신규 후보)",
+   "rel": "언급",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-08",
+   "url": "https://www.instagram.com/p/DR_nnVmE8Y4/"
+  },
+  {
+   "from_": "대한민국 공정거래위원회(공정위)",
+   "to": "KTX·SRT 철도통합(신규 후보)",
+   "rel": "언급",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-04",
+   "url": "https://www.instagram.com/p/Dbm4xqHIKGu/"
+  },
+  {
+   "from_": "띵띵",
+   "to": "KTX·SRT 철도통합(신규 후보)",
+   "rel": "언급",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-08",
+   "url": "https://www.instagram.com/p/DR_n8rYEmUz/"
+  },
+  {
+   "from_": "뷰매거진ㅣviewmag",
+   "to": "KTX·SRT 철도통합(신규 후보)",
+   "rel": "언급",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-08",
+   "url": "https://www.instagram.com/p/DR_htF7EtBz/"
+  },
+  {
+   "from_": "lensmag 렌즈매거진",
+   "to": "KTX·SRT 철도통합(신규 후보)",
+   "rel": "언급",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-08",
+   "url": "https://www.instagram.com/p/DR_zYuqD3jF/"
+  },
+  {
+   "from_": "AC MEDIA",
+   "to": "KTX·SRT 철도통합(신규 후보)",
+   "rel": "언급",
+   "issue": "KTX·SRT 철도통합(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-08",
+   "url": "https://www.instagram.com/p/DR_Z6gEkkir/"
+  },
+  {
+   "from_": "SELECTION 셀렉션매거진",
+   "to": "OTT·온라인동영상 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-06-30",
+   "url": "https://www.instagram.com/p/DaLQJCUkyPG/"
+  },
+  {
+   "from_": "영화 볼 결심",
+   "to": "OTT·온라인동영상 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-07",
+   "url": "https://www.instagram.com/p/DTNm0niD9ng/"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회(방미통위)",
+   "to": "OTT·온라인동영상 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-06-12",
+   "url": "https://www.instagram.com/p/DZezqfik4g_/"
+  },
+  {
+   "from_": "Jeong Heon Lee",
+   "to": "OTT·온라인동영상 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-25",
+   "url": "https://www.facebook.com/jhleehope/posts/pfbid032rFDBn4oTkzt7jFfF9UN4WiaiWfgQRLASY3Kj2UmoFnZt652QUpW5cSMzgBgvhLYl"
+  },
+  {
+   "from_": "필름메이크어스",
+   "to": "OTT·온라인동영상 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-05-03",
+   "url": "https://www.instagram.com/reel/DJL-EJ_Bl58/"
+  },
+  {
+   "from_": "ARTART | 아트아트",
+   "to": "OTT·온라인동영상 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-13",
+   "url": "https://www.instagram.com/p/DK0sygkyu3v/"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회",
+   "to": "OTT·온라인동영상 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-09-17",
+   "url": "https://www.facebook.com/withkmcc/posts/pfbid0JDieeAH2aKpKqaw4NdrR6XQJzcupL9YjCW3NP7NZuYt6TRrwydzm46bKgrFywQuml"
+  },
+  {
+   "from_": "이정헌",
+   "to": "OTT·온라인동영상 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-19",
+   "url": "https://www.instagram.com/p/Df6Zz5dHxvM/"
+  },
+  {
+   "from_": "최민희",
+   "to": "OTT·온라인동영상 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-23",
+   "url": "https://www.instagram.com/p/DT17ybEkun8/"
+  },
+  {
+   "from_": "이현성 변호사",
+   "to": "OTT·온라인동영상 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-09",
+   "url": "https://www.instagram.com/p/DguABe-M8RN/"
+  },
+  {
+   "from_": "조인철",
+   "to": "OTT·온라인동영상 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-12-04",
+   "url": "https://www.facebook.com/incheul.cho.5/posts/pfbid0HL5Dtjn1V9VosZ3hpnUJ3LfpTUcgFEsewLvc1eLvXm6PtmjwYUYHMM3xrianHu1Bl"
+  },
+  {
+   "from_": "소나무우유 ▏재테크 · 부동산 · 주식 · 부업",
+   "to": "가계대출·DSR 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-10-21",
+   "url": "https://www.instagram.com/reel/DQEHD6zEYvs/"
+  },
+  {
+   "from_": "묘새댁 | 결혼준비, 재테크, 체험단",
+   "to": "가계대출·DSR 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-17",
+   "url": "https://www.instagram.com/reel/Df1vO9DzSPS/"
+  },
+  {
+   "from_": "아파트 LAP",
+   "to": "가계대출·DSR 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-01",
+   "url": "https://www.instagram.com/p/DWkmSoWkhvy/"
+  },
+  {
+   "from_": "신한은행 (Shinhan Bank)",
+   "to": "가계대출·DSR 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-08-20",
+   "url": "https://www.facebook.com/ShinhanBank/posts/pfbid0uqkLhzqcMo3scjsmondL4LVnumSsdUT4iJQQjns3AJ5ykRU1CMMBVr6Fjk1CBtCRl"
+  },
+  {
+   "from_": "홍이 | 부동산 경매•신혼부부•재테크",
+   "to": "가계대출·DSR 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-16",
+   "url": "https://www.instagram.com/p/DfynDwqE8Ix/"
+  },
+  {
+   "from_": "행크 | 평범한 사람이 부자가 되는 곳",
+   "to": "가계대출·DSR 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-04-01",
+   "url": "https://www.instagram.com/reel/DWlV9wRjGpu/"
+  },
+  {
+   "from_": "잡스페이스",
+   "to": "가계대출·DSR 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-23",
+   "url": "https://www.instagram.com/p/De0FMbJAaIk/"
+  },
+  {
+   "from_": "하우스 스터디",
+   "to": "가계대출·DSR 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-12",
+   "url": "https://www.instagram.com/reel/DfnbNiGy0o6/"
+  },
+  {
+   "from_": "☆온성파트너스 = 정부지원금/정책자금 | 기업인증ㅣ재무ㆍ부동산컨설팅 | 회생ㆍ파산ㆍ신용회복",
+   "to": "가계대출·DSR 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-05-20",
+   "url": "https://www.instagram.com/p/DJ3e7JDRLbG/"
+  },
+  {
+   "from_": "나눔마린 | 내집마련•갈아타기 상담",
+   "to": "가계대출·DSR 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-27",
+   "url": "https://www.instagram.com/reel/DLZ-nqCNOXC/"
+  },
+  {
+   "from_": "금융위원회(금융위)",
+   "to": "가계대출·DSR 규제(신규 후보)",
+   "rel": "언급",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-18",
+   "url": "https://www.instagram.com/reel/DLCYPwBydJy/"
+  },
+  {
+   "from_": "오세훈 서울특별시장",
+   "to": "장애인 이동권·복지(신규 후보)",
+   "rel": "언급",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-30",
+   "url": "https://www.instagram.com/p/DS4JZwhk6OR/"
+  },
+  {
+   "from_": "서울시 Seoul City",
+   "to": "장애인 이동권·복지(신규 후보)",
+   "rel": "언급",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-30",
+   "url": "https://www.instagram.com/p/DS4U75NjVrJ/"
+  },
+  {
+   "from_": "정원오",
+   "to": "장애인 이동권·복지(신규 후보)",
+   "rel": "언급",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-04-20",
+   "url": "https://www.facebook.com/kindchongwono/posts/pfbid02CzEXgATZEeMb2FDK8NfHA4n3fyU5oetBBQayZaLMCTjA1eiCV7s4ndDtRYC6W8ULl"
+  },
+  {
+   "from_": "매거진 무제",
+   "to": "장애인 이동권·복지(신규 후보)",
+   "rel": "언급",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-24",
+   "url": "https://www.instagram.com/p/DcajP0dSGRb/"
+  },
+  {
+   "from_": "와이낫매거진",
+   "to": "장애인 이동권·복지(신규 후보)",
+   "rel": "언급",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-18",
+   "url": "https://www.instagram.com/p/DcLivMqzcNA/"
+  },
+  {
+   "from_": "PAGE_MEMO_ZIP | 시사·이슈·밈",
+   "to": "장애인 이동권·복지(신규 후보)",
+   "rel": "언급",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-18",
+   "url": "https://www.instagram.com/reel/DdZ_a7thzE5/"
+  },
+  {
+   "from_": "인천교통공사",
+   "to": "장애인 이동권·복지(신규 후보)",
+   "rel": "언급",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-05-18",
+   "url": "https://www.instagram.com/p/DYdS2c2GYK9/"
+  },
+  {
+   "from_": "양이애오",
+   "to": "장애인 이동권·복지(신규 후보)",
+   "rel": "언급",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-08-18",
+   "url": "https://www.instagram.com/p/DcKhxgSE-UK/"
+  },
+  {
+   "from_": "WIKITREE 위키트리",
+   "to": "장애인 이동권·복지(신규 후보)",
+   "rel": "언급",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "threads",
+   "date": "2026-08-24",
+   "url": "https://www.threads.com/@wikitree/post/DcadB-6lNF2"
+  },
+  {
+   "from_": "비마이너 - Be Minor",
+   "to": "장애인 이동권·복지(신규 후보)",
+   "rel": "언급",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-29",
+   "url": "https://www.instagram.com/p/DPKkaFPkkdd/"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "장애인 이동권·복지(신규 후보)",
+   "rel": "언급",
+   "issue": "장애인 이동권·복지(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-06-17",
+   "url": "https://www.instagram.com/reel/DK_RMTCvrAL/"
   }
  ],
  "totals": {
-  "posts": 2640,
+  "posts": 2728,
   "channels": 12,
   "collecting": 3,
-  "edges": 2030
+  "edges": 2118
  }
 }
