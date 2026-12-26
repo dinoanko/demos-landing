@@ -1,12 +1,12 @@
 {
  "stats": {
-  "generatedAt": "2026-12-26 18:54 KST",
-  "total_rows": 1549,
+  "generatedAt": "2026-12-26 19:54 KST",
+  "total_rows": 1562,
   "by_layer": {
-   "현직": 288,
-   "현직-실무": 1080,
+   "현직": 295,
+   "현직-실무": 1085,
    "전관": 123,
-   "공석": 23,
+   "공석": 24,
    "공석-미확인": 3,
    "미확인-출석당시": 32
   },
@@ -369,10 +369,15 @@
     "org": "국가기술표준원",
     "title": "원장",
     "note": "김규성 원장 2026-12-02 산업통상부 무역투자실장 전보(산업부 공식 인사발령), 박종섭 표준정책국장이 원장 직무대리(본체 기수록). 원장 본직 공석 행이 본체에 없어 신설"
+   },
+   {
+    "org": "한국토지주택공사(LH)",
+    "title": "부사장",
+    "note": "정책브리핑 상임이사(부사장) 초빙공고 등록일 기준 공석; 2026-12-26 검색에서 임명 보도 미확인"
    }
   ],
-  "current_with_source": 1365,
-  "current_total": 1368
+  "current_with_source": 1377,
+  "current_total": 1380
  },
  "people": [
   {
@@ -18962,6 +18967,162 @@
    "contact": "",
    "note": "공식 조직도 담당자명 비공개; 공사 제공 보도 전재 기준 2026-12-01 열린 통합포럼 개회사에서 연구원장으로 확인",
    "from_file": "delta-1854-swarm/rows-new.csv"
+  },
+  {
+   "name": "윤우준",
+   "org": "한국토지주택공사(LH)",
+   "title": "경영관리본부장",
+   "layer": "현직",
+   "issue": "인사·조직 운영·노사화합·주택공급 조직지원",
+   "source_url": "https://www.ajupress.com/view/20261117172070127",
+   "date": "2026-11-17",
+   "contact": "",
+   "note": "상임이사 임명 보도(LH 발표 전재); 전 전북지역본부장; 임기 2년 보도",
+   "from_file": "delta-1954-swarm/rows-new.csv"
+  },
+  {
+   "name": "유병용",
+   "org": "한국토지주택공사(LH)",
+   "title": "주거복지본부장",
+   "layer": "현직",
+   "issue": "공공임대·주거복지·위기가구 지원",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261208131500003",
+   "date": "2026-12-08",
+   "contact": "",
+   "note": "상임이사; 2026-10-08 상임이사 임명 인사 보도, 12-08 LH 발표 전재에서 직위 확인",
+   "from_file": "delta-1954-swarm/rows-new.csv"
+  },
+  {
+   "name": "박현근",
+   "org": "한국토지주택공사(LH)",
+   "title": "공공주택본부장",
+   "layer": "현직",
+   "issue": "공공주택 착공·모듈러주택 발주",
+   "source_url": "https://v.daum.net/v/20261021161544718",
+   "date": "2026-10-21",
+   "contact": "",
+   "note": "상임이사; 2026-10-08 상임이사 임명 인사 보도, LH 모듈러주택 발표 전재에서 직위 확인",
+   "from_file": "delta-1954-swarm/rows-new.csv"
+  },
+  {
+   "name": "임동혁",
+   "org": "한국토지주택공사(LH)",
+   "title": "상임감사위원",
+   "layer": "현직",
+   "issue": "감사·내부통제·재무건전성",
+   "source_url": "https://www.chosun.com/economy/real_estate/2026/11/13/HE4DGOJWMIYWIMLFHEZTEYZZGQ/",
+   "date": "2026-11-13",
+   "contact": "",
+   "note": "LH 임명 발표 전재; 전 감사원 국민감사본부장; 임기 2년",
+   "from_file": "delta-1954-swarm/rows-new.csv"
+  },
+  {
+   "name": "강오순",
+   "org": "한국토지주택공사(LH)",
+   "title": "지역균형본부장",
+   "layer": "현직",
+   "issue": "지역균형·국유재산 위탁개발",
+   "source_url": "https://www.yna.co.kr/view/AKR20261216096400053",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "대구교도소 후적지 개발 협약 참석 보도에서 직위 확인",
+   "from_file": "delta-1954-swarm/rows-new.csv"
+  },
+  {
+   "name": "임현석",
+   "org": "한국토지주택공사(LH)",
+   "title": "국토도시본부장 직무대행",
+   "layer": "현직-실무",
+   "issue": "국토도시·3기 신도시·도심 주택공급",
+   "source_url": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=73472",
+   "date": "2026-09-18",
+   "contact": "",
+   "note": "정책브리핑(국무조정실 사진설명) 직무대행 표기; 정식 본부장 임명 여부 미확인",
+   "from_file": "delta-1954-swarm/rows-new.csv"
+  },
+  {
+   "name": "",
+   "org": "한국토지주택공사(LH)",
+   "title": "부사장",
+   "layer": "공석",
+   "issue": "경영 총괄·사장 직무대행 순서",
+   "source_url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=396365",
+   "date": "2026-10-12",
+   "contact": "",
+   "note": "정책브리핑 상임이사(부사장) 초빙공고 등록일 기준 공석; 2026-12-26 검색에서 임명 보도 미확인",
+   "from_file": "delta-1954-swarm/rows-new.csv"
+  },
+  {
+   "name": "권운혁",
+   "org": "한국토지주택공사(LH)",
+   "title": "경기남부지역본부장",
+   "layer": "현직-실무",
+   "issue": "경기남부 신축 매입임대·착공 관리",
+   "source_url": "https://www.joongboo.com/news/articleView.html?idxno=363746138",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "LH 경기남부지역본부 간담회 보도에서 직위 확인",
+   "from_file": "delta-1954-swarm/rows-new.csv"
+  },
+  {
+   "name": "서환식",
+   "org": "한국토지주택공사(LH)",
+   "title": "인천지역본부장",
+   "layer": "현직-실무",
+   "issue": "인천계양·부천대장 3기 신도시·광역교통",
+   "source_url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261201_0003891255",
+   "date": "2026-12-01",
+   "contact": "",
+   "note": "LH 인천지역본부 간담회 보도에서 직위 확인",
+   "from_file": "delta-1954-swarm/rows-new.csv"
+  },
+  {
+   "name": "문정만",
+   "org": "한국토지주택공사(LH)",
+   "title": "제주지역본부장",
+   "layer": "현직-실무",
+   "issue": "제주 주거안정·취약계층 지원",
+   "source_url": "https://www.jemin.com/news/articleViewAmp.html?idxno=851652",
+   "date": "2026-12-13",
+   "contact": "",
+   "note": "LH 제주지역본부 후원 보도에서 직위 확인",
+   "from_file": "delta-1954-swarm/rows-new.csv"
+  },
+  {
+   "name": "최희숙",
+   "org": "한국토지주택공사(LH)",
+   "title": "부산울산지역본부장",
+   "layer": "현직-실무",
+   "issue": "부산울산 건설안전·주택공급",
+   "source_url": "https://m.busan.com/view/newsunicollvill/view.php?code=2026112615424564826",
+   "date": "2026-11-26",
+   "contact": "",
+   "note": "LH 부산울산지역본부 MOU 보도에서 직위 확인",
+   "from_file": "delta-1954-swarm/rows-new.csv"
+  },
+  {
+   "name": "최원근",
+   "org": "한국토지주택공사(LH)",
+   "title": "비상임이사(노동이사)",
+   "layer": "현직",
+   "issue": "이사회·노동이사",
+   "source_url": "https://www.lh.or.kr/boardDownload.es?bid=0028&list_no=733749&seq=1",
+   "date": "2026-06-30",
+   "contact": "",
+   "note": "LH 공식 영업보고서(2026-01-01~06-30) 임원 현황; 임기 2026-02-04~2028-02-03",
+   "from_file": "delta-1954-swarm/rows-new.csv"
+  },
+  {
+   "name": "우윤석",
+   "org": "한국토지주택공사(LH)",
+   "title": "비상임이사",
+   "layer": "현직",
+   "issue": "이사회 심의·의결",
+   "source_url": "https://www.lh.or.kr/boardDownload.es?bid=0028&list_no=733749&seq=1",
+   "date": "2026-06-30",
+   "contact": "",
+   "note": "LH 공식 영업보고서 임원 현황; 숭실대 행정학부 교수; 임기 2025-04-01~2027-03-31",
+   "from_file": "delta-1954-swarm/rows-new.csv"
   }
  ]
 }
