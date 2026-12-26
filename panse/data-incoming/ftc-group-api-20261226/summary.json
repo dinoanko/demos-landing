@@ -1,0 +1,369 @@
+{
+ "meta": {
+  "title": "공정거래위원회 기업집단포털 OpenAPI 3종 전수 수집 (ftc-group-api-20261226)",
+  "generated_at": "2026-12-26T22:24:48+09:00",
+  "as_of_rule": "designated_groups·shareholders as_of=2026-05-01 (2026년 공시대상기업집단 지정 기준일, 2026.5.1자); holding_hierarchy as_of=2026-04 (presentnYm=202604 공개년월 기준월)",
+  "source": "공정거래위원회 기업집단포털 (egroup.go.kr) — 공공데이터포털(data.go.kr) 오픈API",
+  "license": "공공데이터포털 이용허락범위 제한 없음 (무료, 출처 표시)",
+  "api_key_note": "vault DATA_GO_KR_KEY 를 셸 환경변수로만 주입 — 키 원문은 파일·로그·슬랙에 미기재. source_url 에는 인증키 파라미터를 넣지 않음(엔드포인트+기준연월만).",
+  "collector": "scratch/ftc-api-20261226/collect.py · build.py (원본 XML 페이지 캐시: scratch/ftc-api-20261226/raw/ 13페이지)",
+  "pii": "이메일·전화·주민번호 패턴 0건(validate_incoming.py 검사). 동일인·친족·임원·대표자 실명은 공개 기업집단 공시 범위 그대로 유지. 개인 연락처 없음.",
+  "api_calls": {
+   "total": 13,
+   "groups": 1,
+   "shareholders": 9,
+   "holding": 3,
+   "page_size": 1000
+  }
+ },
+ "rows": [
+  {
+   "dataset": "designated_groups",
+   "dataset_id": "15091886",
+   "title": "지정된 대규모기업집단",
+   "fetched": 102,
+   "total_count": 102,
+   "pct_of_total": 100.0,
+   "pages": 1,
+   "page_size": 1000,
+   "as_of": "2026-05-01",
+   "extracted_at": "2026-12-26T22:19:40+09:00",
+   "source_url": "https://apis.data.go.kr/1130000/appnGroupSttusList/appnGroupSttusListApi?presentnYear=202605",
+   "dataset_page_url": "https://www.data.go.kr/data/15091886/openapi.do",
+   "jsonl": "ftc-designated-groups-20261226.jsonl",
+   "csv": "ftc-designated-groups-20261226.csv",
+   "key_fields": [
+    "unityGrupNm",
+    "unityGrupCode",
+    "smerNm",
+    "repreCmpny",
+    "sumCmpnyCo",
+    "invstmntLmtt",
+    "entrprsCl"
+   ]
+  },
+  {
+   "dataset": "shareholders",
+   "dataset_id": "15091900",
+   "title": "대규모기업집단 소속회사 주주현황",
+   "fetched": 8692,
+   "total_count": 8692,
+   "pct_of_total": 100.0,
+   "pages": 9,
+   "page_size": 1000,
+   "as_of": "2026-05-01",
+   "extracted_at": "2026-12-26T22:19:40+09:00",
+   "source_url": "https://apis.data.go.kr/1130000/stockholderCompSttusList/stockholderCompSttusListApi?presentnYear=202605",
+   "dataset_page_url": "https://www.data.go.kr/data/15091900/openapi.do",
+   "jsonl": "ftc-shareholders-20261226.jsonl",
+   "csv": "ftc-shareholders-20261226.csv",
+   "key_fields": [
+    "unityGrupNm",
+    "entrprsNm",
+    "jurirno",
+    "bizrno",
+    "rprsntvNm",
+    "shrholdrNm",
+    "shrholdrSe",
+    "posesnStockCo",
+    "allQotaRate",
+    "onskCo",
+    "nrmltyQotaRate",
+    "prstkCo",
+    "priorQotaRate"
+   ]
+  },
+  {
+   "dataset": "holding_hierarchy",
+   "dataset_id": "15091909",
+   "title": "지주회사 자회사 및 손자회사 현황",
+   "fetched": 2395,
+   "total_count": 2395,
+   "pct_of_total": 100.0,
+   "pages": 3,
+   "page_size": 1000,
+   "as_of": "2026-04",
+   "extracted_at": "2026-12-26T22:19:59+09:00",
+   "source_url": "https://apis.data.go.kr/1130000/holdingProgCompSttusList/holdingProgCompStusListApi?presentnYm=202604",
+   "dataset_page_url": "https://www.data.go.kr/data/15091909/openapi.do",
+   "jsonl": "ftc-holding-hierarchy-20261226.jsonl",
+   "csv": "ftc-holding-hierarchy-20261226.csv",
+   "key_fields": [
+    "unityGrupNm",
+    "jurirno",
+    "bizrno",
+    "fnncSeNm",
+    "cdpnyNm",
+    "cdpnyJurirno",
+    "cdpnyQotaRate",
+    "hldcpSeNm",
+    "parentJurirno"
+   ]
+  }
+ ],
+ "counts": {
+  "designated_groups": 102,
+  "shareholders": 8692,
+  "holding_hierarchy": 2395,
+  "ownership_edges": 8692,
+  "holding_edges": 2395,
+  "total_rows": 11189,
+  "total_edges": 11087,
+  "shareholder_distinct_groups": 102,
+  "shareholder_distinct_companies_jurirno": 3520,
+  "shareholder_distinct_companies_name": 3518,
+  "shareholder_blank_type_rows": 2,
+  "shareholder_holder_company_edges_matched": 3658,
+  "shareholder_holder_company_edges_unmatched": 11,
+  "holding_companies": 170,
+  "holding_entities_distinct_jurirno": 2231,
+  "holding_entities_matched_to_designated_groups": 1196,
+  "groups_sum_sumCmpnyCo": 3539
+ },
+ "distributions": {
+  "shareholder_type(shrholdrSe)": {
+   "소속회사": 3669,
+   "기타": 1515,
+   "임원(국외계열회사)": 715,
+   "친족": 584,
+   "임원(소속회사)": 582,
+   "동일인": 463,
+   "자기주식": 449,
+   "임원(비영리법인)": 325,
+   "비영리법인": 224,
+   "국외계열회사": 135,
+   "기타 동일인 관련자": 29,
+   "(공란)": 2
+  },
+  "ownership_stake_investment_limit(invstmntLmtt)": {
+   "공시대상기업집단": 55,
+   "상호출자제한집단": 47
+  },
+  "entrprs_class(entrprsCl)": {
+   "일반": 102
+  },
+  "holding_level(hldcpSeNm)": {
+   "손자회사": 1218,
+   "자회사": 1003,
+   "증손자회사": 174
+  },
+  "holding_finance_type(fnncSeNm)": {
+   "일반": 2153,
+   "금융보험": 242
+  }
+ },
+ "coverage": {
+  "designated_groups": {
+   "fetched": 102,
+   "total_count": 102,
+   "pct": 100.0
+  },
+  "shareholders": {
+   "fetched": 8692,
+   "total_count": 8692,
+   "pct": 100.0
+  },
+  "holding_hierarchy": {
+   "fetched": 2395,
+   "total_count": 2395,
+   "pct": 100.0
+  },
+  "duplicate_pagination_rows": 0,
+  "notes": [
+   "3종 모두 totalCount == 수집행수 (100% 전수, 페이지 중복 0)",
+   "지정 대규모기업집단 sumCmpnyCo 합 3,539 vs 공정위 보도자료(2026-04-29) 소속회사 3,538 — 1건 차는 API 원천값 그대로",
+   "주주현황 8,692행 중 shrholdrSe 공란 2행 존재(롯데 (주)씨그린에너지·(주)씨아이코리아, 지분 0) — 원천값 그대로 보존",
+   "같은 법인(jurirno)이 2개 집단에 중복 편입된 사례 18곳(예: 애경산업 — 애경·태광) — 시계열 아님, 원천 그대로",
+   "holding unityGrupNm은 지주회사명(170개)이며 공시대상기업집단명(102개)과 완전일치 0건 — 집단 연결은 designated_groups(주주현황 jurirno 조인)로"
+  ]
+ },
+ "edge_files": {
+  "ownership-edges.json": {
+   "rows": 8692,
+   "shareholder_type_summary": [
+    {
+     "shareholder_type": "소속회사",
+     "edges": 3669,
+     "companies": 2973,
+     "groups": 95,
+     "distinct_holder_names": 923,
+     "sum_shares_total": 1914376824791,
+     "avg_stake_total_pct": 63.88
+    },
+    {
+     "shareholder_type": "기타",
+     "edges": 1515,
+     "companies": 1502,
+     "groups": 102,
+     "distinct_holder_names": 1,
+     "sum_shares_total": 3223205108016,
+     "avg_stake_total_pct": 38.24
+    },
+    {
+     "shareholder_type": "임원(국외계열회사)",
+     "edges": 715,
+     "companies": 101,
+     "groups": 31,
+     "distinct_holder_names": 509,
+     "sum_shares_total": 1618704,
+     "avg_stake_total_pct": 0.01
+    },
+    {
+     "shareholder_type": "친족",
+     "edges": 584,
+     "companies": 584,
+     "groups": 88,
+     "distinct_holder_names": 1,
+     "sum_shares_total": 3241208834,
+     "avg_stake_total_pct": 41.52
+    },
+    {
+     "shareholder_type": "임원(소속회사)",
+     "edges": 582,
+     "companies": 581,
+     "groups": 93,
+     "distinct_holder_names": 1,
+     "sum_shares_total": 19629796227,
+     "avg_stake_total_pct": 14.53
+    },
+    {
+     "shareholder_type": "동일인",
+     "edges": 463,
+     "companies": 463,
+     "groups": 99,
+     "distinct_holder_names": 1,
+     "sum_shares_total": 148350955770,
+     "avg_stake_total_pct": 39.84
+    },
+    {
+     "shareholder_type": "자기주식",
+     "edges": 449,
+     "companies": 447,
+     "groups": 93,
+     "distinct_holder_names": 439,
+     "sum_shares_total": 1022290971,
+     "avg_stake_total_pct": 5.43
+    },
+    {
+     "shareholder_type": "임원(비영리법인)",
+     "edges": 325,
+     "companies": 77,
+     "groups": 27,
+     "distinct_holder_names": 225,
+     "sum_shares_total": 5231705,
+     "avg_stake_total_pct": 0.01
+    },
+    {
+     "shareholder_type": "비영리법인",
+     "edges": 224,
+     "companies": 159,
+     "groups": 56,
+     "distinct_holder_names": 108,
+     "sum_shares_total": 146095634,
+     "avg_stake_total_pct": 5.26
+    },
+    {
+     "shareholder_type": "국외계열회사",
+     "edges": 135,
+     "companies": 95,
+     "groups": 38,
+     "distinct_holder_names": 99,
+     "sum_shares_total": 21727096751,
+     "avg_stake_total_pct": 42.07
+    },
+    {
+     "shareholder_type": "기타 동일인 관련자",
+     "edges": 29,
+     "companies": 17,
+     "groups": 10,
+     "distinct_holder_names": 20,
+     "sum_shares_total": 102239999040,
+     "avg_stake_total_pct": 17.65
+    },
+    {
+     "shareholder_type": "(공란)",
+     "edges": 2,
+     "companies": 2,
+     "groups": 1,
+     "distinct_holder_names": 0,
+     "sum_shares_total": 0,
+     "avg_stake_total_pct": 0.0
+    }
+   ]
+  },
+  "holding-edges.json": {
+   "rows": 2395,
+   "level_summary": [
+    {
+     "level": "자회사",
+     "level_rank": 1,
+     "edges": 1003,
+     "entities": 1003,
+     "holdings": 170,
+     "avg_stake_pct": 75.85,
+     "stake_zero_edges": 3
+    },
+    {
+     "level": "손자회사",
+     "level_rank": 2,
+     "edges": 1218,
+     "entities": 1210,
+     "holdings": 138,
+     "avg_stake_pct": 76.51,
+     "stake_zero_edges": 36
+    },
+    {
+     "level": "증손자회사",
+     "level_rank": 3,
+     "edges": 174,
+     "entities": 173,
+     "holdings": 45,
+     "avg_stake_pct": 95.07,
+     "stake_zero_edges": 3
+    }
+   ]
+  }
+ },
+ "files": [
+  {
+   "name": "ftc-designated-groups-20261226.csv",
+   "bytes": 22342,
+   "sha256": "0d78f951b1bef49bcbf8eea14bb8706b268afca21baaf15891c5af9afb51fce5"
+  },
+  {
+   "name": "ftc-designated-groups-20261226.jsonl",
+   "bytes": 39366,
+   "sha256": "10c383922bacf0ab240052abfd21eb60cd17e55b9edd82c3364c592abecaf0ef"
+  },
+  {
+   "name": "ftc-holding-hierarchy-20261226.csv",
+   "bytes": 606883,
+   "sha256": "4cc993b6c1000b25011672a9664a1bbb734f70580d6d425816d32e3a04037293"
+  },
+  {
+   "name": "ftc-holding-hierarchy-20261226.jsonl",
+   "bytes": 1078525,
+   "sha256": "a842b2136c0f40a3c7bb99ee85f4fc800472c948a3faa9c0de8e37019c11c6d8"
+  },
+  {
+   "name": "ftc-shareholders-20261226.csv",
+   "bytes": 2375868,
+   "sha256": "c9cc53cd202116be8f4b109acb0e4e35cc1c5b08128e445db58339cc7e39662f"
+  },
+  {
+   "name": "ftc-shareholders-20261226.jsonl",
+   "bytes": 4676329,
+   "sha256": "4bb5ac0a5b00de40d908f635b1ad0746a7c42db5a1368b95fe42409b907e3181"
+  },
+  {
+   "name": "holding-edges.json",
+   "bytes": 1419938,
+   "sha256": "6ceb531e416cf51c5b54a5b03b4127ac853365f6ae742975123968377441c3ff"
+  },
+  {
+   "name": "ownership-edges.json",
+   "bytes": 6106467,
+   "sha256": "ca6db3bcf108aad5c47f04c0d7ab19d066144412fa3adc99155130febb40e9c9"
+  }
+ ]
+}
