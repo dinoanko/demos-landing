@@ -1,12 +1,12 @@
 {
  "stats": {
-  "generatedAt": "2026-12-26 19:54 KST",
-  "total_rows": 1562,
+  "generatedAt": "2026-12-26 20:54 KST",
+  "total_rows": 1589,
   "by_layer": {
-   "현직": 295,
-   "현직-실무": 1085,
+   "현직": 307,
+   "현직-실무": 1099,
    "전관": 123,
-   "공석": 24,
+   "공석": 25,
    "공석-미확인": 3,
    "미확인-출석당시": 32
   },
@@ -84,12 +84,12 @@
     26
    ],
    [
-    "과학기술정보통신부",
-    25
+    "한국산업안전보건공단",
+    26
    ],
    [
-    "건강보험심사평가원",
-    24
+    "과학기술정보통신부",
+    25
    ]
   ],
   "working_by_org_top": [
@@ -194,6 +194,10 @@
     16
    ],
    [
+    "한국산업안전보건공단",
+    14
+   ],
+   [
     "한국철도공사",
     13
    ],
@@ -247,10 +251,6 @@
    ],
    [
     "산림청",
-    7
-   ],
-   [
-    "인사혁신처",
     7
    ]
   ],
@@ -374,10 +374,15 @@
     "org": "한국토지주택공사(LH)",
     "title": "부사장",
     "note": "정책브리핑 상임이사(부사장) 초빙공고 등록일 기준 공석; 2026-12-26 검색에서 임명 보도 미확인"
+   },
+   {
+    "org": "한국산업안전보건공단",
+    "title": "교육홍보이사",
+    "note": "상임이사(교육홍보이사) 공개모집 공고, 접수 2026-12-07~12-15; 현직자명·임명 결과 미확인이라 공석으로 기록, date는 접수 시작일"
    }
   ],
-  "current_with_source": 1377,
-  "current_total": 1380
+  "current_with_source": 1403,
+  "current_total": 1406
  },
  "people": [
   {
@@ -19123,6 +19128,330 @@
    "contact": "",
    "note": "LH 공식 영업보고서 임원 현황; 숭실대 행정학부 교수; 임기 2025-04-01~2027-03-31",
    "from_file": "delta-1954-swarm/rows-new.csv"
+  },
+  {
+   "name": "김현중",
+   "org": "한국산업안전보건공단",
+   "title": "이사장",
+   "layer": "현직",
+   "issue": "산업재해예방·안전보건 총괄",
+   "source_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20336",
+   "date": "2026-12-01",
+   "contact": "",
+   "note": "고용노동부 보도자료(2026-12-01) 이사장 김현중 표기; 2025-02 취임, 전임 안종주(2022-01~2025-01)와 혼동 금지",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "하형소",
+   "org": "한국산업안전보건공단",
+   "title": "안전보건사업이사",
+   "layer": "현직",
+   "issue": "안전보건 사업·컨설팅·재정지원",
+   "source_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20336",
+   "date": "2026-12-01",
+   "contact": "",
+   "note": "고용노동부 보도자료(2026-12-01) '사업이사' 표기; 안전보건사업이사 후임 공모(2026-11-13~11-23 접수) 진행 중이라 임기 만료·교체 가능성 병기",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "정혜선",
+   "org": "한국산업안전보건공단",
+   "title": "상임감사",
+   "layer": "현직",
+   "issue": "감사·내부통제",
+   "source_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20345",
+   "date": "2026-12-02",
+   "contact": "",
+   "note": "고용노동부 보도자료(2026-12-02) 상임감사 정혜선 표기",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "",
+   "org": "한국산업안전보건공단",
+   "title": "교육홍보이사",
+   "layer": "공석",
+   "issue": "안전보건 교육·홍보",
+   "source_url": "https://moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200434",
+   "date": "2026-12-07",
+   "contact": "",
+   "note": "상임이사(교육홍보이사) 공개모집 공고, 접수 2026-12-07~12-15; 현직자명·임명 결과 미확인이라 공석으로 기록, date는 접수 시작일",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "김형석",
+   "org": "한국산업안전보건공단",
+   "title": "중앙사고조사단장",
+   "layer": "현직-실무",
+   "issue": "중대재해 사고조사",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "양승혁",
+   "org": "한국산업안전보건공단",
+   "title": "기획조정실장",
+   "layer": "현직-실무",
+   "issue": "기획·조정",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "신동영",
+   "org": "한국산업안전보건공단",
+   "title": "ESG경영성과실장",
+   "layer": "현직-실무",
+   "issue": "ESG·경영성과",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "이동욱",
+   "org": "한국산업안전보건공단",
+   "title": "산업안전실장",
+   "layer": "현직-실무",
+   "issue": "산업안전 정책·사업",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "문병두",
+   "org": "한국산업안전보건공단",
+   "title": "중소기업지원실장",
+   "layer": "현직-실무",
+   "issue": "중소기업 안전지원",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "장경부",
+   "org": "한국산업안전보건공단",
+   "title": "건설안전실장",
+   "layer": "현직-실무",
+   "issue": "건설안전",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "김학진",
+   "org": "한국산업안전보건공단",
+   "title": "교육총괄실장",
+   "layer": "현직-실무",
+   "issue": "안전보건교육 총괄",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "원진성",
+   "org": "한국산업안전보건공단",
+   "title": "안전문화홍보실장",
+   "layer": "현직-실무",
+   "issue": "안전문화·홍보",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인; 월간 안전보건 2026-12호 편집위원장(안전문화홍보실장)으로 현직 재확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "박정재",
+   "org": "한국산업안전보건공단",
+   "title": "산업안전보건연구원 연구기획실장",
+   "layer": "현직-실무",
+   "issue": "안전보건 연구기획",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "유재흥",
+   "org": "한국산업안전보건공단",
+   "title": "산업안전보건연구원 산업보건연구실장",
+   "layer": "현직-실무",
+   "issue": "산업보건 연구",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "김현옥",
+   "org": "한국산업안전보건공단",
+   "title": "산업안전보건연구원 직업환경역학조사실장",
+   "layer": "현직-실무",
+   "issue": "직업환경 역학조사",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인; 기존 명단 과학기술정보통신부 김현옥과 동명이인, 병합 금지",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "이나루",
+   "org": "한국산업안전보건공단",
+   "title": "산업안전보건연구원 산업화학연구실장",
+   "layer": "현직-실무",
+   "issue": "산업화학 연구",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "김태완",
+   "org": "한국산업안전보건공단",
+   "title": "산업안전보건교육원 교육운영실장",
+   "layer": "현직-실무",
+   "issue": "교육 운영",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "박진호",
+   "org": "한국산업안전보건공단",
+   "title": "AI디지털전략실장",
+   "layer": "현직-실무",
+   "issue": "AI·디지털 안전보건 전략",
+   "source_url": "https://www.safety1stnews.com/news/articleView.html?idxno=8827",
+   "date": "2026-11-25",
+   "contact": "",
+   "note": "2025-12-30 인사에서 AI디지털전략실장 전보, 2026-11-25 산업보건학술제 토론자로 현직 재확인; 기존 명단 국무조정실·금융감독원 박진호와 동명이인, 병합 금지",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "안원환",
+   "org": "한국산업안전보건공단",
+   "title": "대구광역본부장",
+   "layer": "현직",
+   "issue": "지역 산재예방·안전보건 사업",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "송석진",
+   "org": "한국산업안전보건공단",
+   "title": "인천광역본부장",
+   "layer": "현직",
+   "issue": "지역 산재예방·안전보건 사업",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "심우섭",
+   "org": "한국산업안전보건공단",
+   "title": "대전세종광역본부장",
+   "layer": "현직",
+   "issue": "지역 산재예방·안전보건 사업",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "김인우",
+   "org": "한국산업안전보건공단",
+   "title": "경기광역본부장",
+   "layer": "현직",
+   "issue": "지역 산재예방·안전보건 사업",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "김종일",
+   "org": "한국산업안전보건공단",
+   "title": "울산지역본부장",
+   "layer": "현직",
+   "issue": "지역 산재예방·안전보건 사업",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "오규헌",
+   "org": "한국산업안전보건공단",
+   "title": "충남지역본부장",
+   "layer": "현직",
+   "issue": "지역 산재예방·안전보건 사업",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "김성철",
+   "org": "한국산업안전보건공단",
+   "title": "전남지역본부장",
+   "layer": "현직",
+   "issue": "지역 산재예방·안전보건 사업",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "우용하",
+   "org": "한국산업안전보건공단",
+   "title": "경북지역본부장",
+   "layer": "현직",
+   "issue": "지역 산재예방·안전보건 사업",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
+  },
+  {
+   "name": "한정민",
+   "org": "한국산업안전보건공단",
+   "title": "제주지역본부장",
+   "layer": "현직",
+   "issue": "지역 산재예방·안전보건 사업",
+   "source_url": "https://news.nate.com/view/20251230n27026",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "안전보건공단 실장·본부장급 인사(2025-12-30 보도) 전보·임용 명단; 2026년 중 후속 인사 미확인",
+   "from_file": "delta-2054-swarm/rows-new.csv"
   }
  ]
 }
