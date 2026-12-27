@@ -1,11 +1,11 @@
 {
  "stats": {
-  "generatedAt": "2026-12-27 19:54 KST",
-  "total_rows": 1796,
+  "generatedAt": "2026-12-27 20:54 KST",
+  "total_rows": 1806,
   "by_layer": {
-   "현직": 417,
-   "현직-실무": 1151,
-   "전관": 155,
+   "현직": 419,
+   "현직-실무": 1157,
+   "전관": 157,
    "공석": 37,
    "공석-미확인": 4,
    "미확인-출석당시": 32
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 37,
-  "current_with_source": 1565,
-  "current_total": 1568
+  "current_with_source": 1573,
+  "current_total": 1576
  },
  "people": [
   {
@@ -21730,6 +21730,126 @@
    "contact": "",
    "note": "2018-01 취임 11대 원장(3년 임기), 2018-10-19 보도자료 원장 표기 | 공공기관",
    "from_file": "delta-1954swarm"
+  },
+  {
+   "name": "이환석",
+   "org": "한국주택금융공사",
+   "title": "부사장",
+   "layer": "현직",
+   "issue": "주택금융 경영·자금조달",
+   "source_url": "https://corp.hf.go.kr/ko/sub01/KO1_0301_01T.do",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "공식 임원 페이지 부사장 표기(2026-12-27 확인), 2023-09-18 임명(전 한국은행 부총재보). 충돌: KCI 임기 2023-09~2026-08, 서울신문은 임기 종료 후 후임 지연으로 부사장 공석 보도 — 연임·유임 여부 재확인 필요 | 공공기관",
+   "from_file": "delta-2054swarm"
+  },
+  {
+   "name": "임수강",
+   "org": "한국주택금융공사",
+   "title": "상임감사",
+   "layer": "현직",
+   "issue": "내부감사·청렴·내부통제",
+   "source_url": "http://hf.go.kr/_custom/hf/_common/board/index/21.do?mode=view&articleNo=599974&article.offset=60&articleLimit=10",
+   "date": "2026-04-15",
+   "contact": "",
+   "note": "2026-04-15 신임 감사 취임 보도자료, 전 생산과포용금융연구회 부회장. 공식 임원 페이지 '감사' 표기와 상임감사 표기 병존 | 공공기관",
+   "from_file": "delta-2054swarm"
+  },
+  {
+   "name": "채석",
+   "org": "한국주택금융공사",
+   "title": "상임이사",
+   "layer": "현직-실무",
+   "issue": "주택연금·주택금융 연구",
+   "source_url": "https://www.hf.go.kr/ko/sub05/sub05_04_05.do?mode=view&articleNo=598002",
+   "date": "2025-01-20",
+   "contact": "",
+   "note": "2025-01-20 상임이사 신임 인사발령, 공식 임원 페이지 현직 재확인(2026-12-27). 전 주택금융연구원장·서남권 지역본부장·주택연금부장. 담당본부 미확인 | 공공기관",
+   "from_file": "delta-2054swarm"
+  },
+  {
+   "name": "이철우",
+   "org": "한국주택금융공사",
+   "title": "상임이사",
+   "layer": "현직-실무",
+   "issue": "정책모기지·ICT",
+   "source_url": "https://www.hf.go.kr/ko/sub05/sub05_04_05.do?mode=view&articleNo=598002",
+   "date": "2025-01-20",
+   "contact": "",
+   "note": "2025-01-20 상임이사 신임 인사발령, 공식 임원 페이지 현직 재확인(2026-12-27). 전 기획조정실장·정책모기지부장·ICT전략부장. 담당본부 미확인 | 공공기관",
+   "from_file": "delta-2054swarm"
+  },
+  {
+   "name": "유호재",
+   "org": "한국주택금융공사",
+   "title": "상임이사",
+   "layer": "현직-실무",
+   "issue": "주택금융공사 경영",
+   "source_url": "https://www.hf.go.kr/ko/sub05/sub05_04_05.do?mode=view&articleNo=598002",
+   "date": "2025-01-20",
+   "contact": "",
+   "note": "2025-01-20 상임이사 신임 인사발령, 공식 임원 페이지 현직 재확인(2026-12-27). 전 대통령실 정무수석실 행정관·국회의원 보좌관. 담당본부 미확인 | 공공기관",
+   "from_file": "delta-2054swarm"
+  },
+  {
+   "name": "여상준",
+   "org": "한국주택금융공사",
+   "title": "상임이사",
+   "layer": "현직-실무",
+   "issue": "부동산금융·고령층 신탁",
+   "source_url": "https://www.hf.go.kr/ko/sub05/sub05_04_05.do?mode=view&articleNo=599968&article.offset=110&articleLimit=10",
+   "date": "2026-04-13",
+   "contact": "",
+   "note": "2026-04-13 상임이사 신임 인사발령, 2026-12-02 KB국민은행 고령자 신탁 협약식 상임이사 표기. 전 BNK투자증권 부동산금융부 상무 | 공공기관",
+   "from_file": "delta-2054swarm"
+  },
+  {
+   "name": "김석준",
+   "org": "한국주택금융공사",
+   "title": "구조화금융처장",
+   "layer": "현직-실무",
+   "issue": "구조화금융·유동화",
+   "source_url": "https://www.hf.go.kr/ko/sub05/sub05_04_05.do?mode=view&articleNo=600175&article.offset=980&articleLimit=10",
+   "date": "2026-06-22",
+   "contact": "",
+   "note": "2026-06-22 인사이동 처장 전보, 이후 교체 여부 미확인 | 공공기관",
+   "from_file": "delta-2054swarm"
+  },
+  {
+   "name": "하철훈",
+   "org": "한국주택금융공사",
+   "title": "AI전략실장",
+   "layer": "현직-실무",
+   "issue": "AI 전략",
+   "source_url": "https://www.hf.go.kr/ko/sub05/sub05_04_05.do?mode=view&articleNo=600175&article.offset=980&articleLimit=10",
+   "date": "2026-06-22",
+   "contact": "",
+   "note": "2026-06-22 인사이동 실장 전보, 이후 교체 여부 미확인 | 공공기관",
+   "from_file": "delta-2054swarm"
+  },
+  {
+   "name": "최준우",
+   "org": "한국주택금융공사",
+   "title": "전 사장",
+   "layer": "전관",
+   "issue": "주택금융·자본시장·금융소비자보호",
+   "source_url": "https://www.fntimes.com/html/view.php?ud=202612141855235037b4a7c6999c_18",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "제8대 사장 2021-02 취임~2024-09 퇴임, 2026-12-14 기사 전 사장 표기·농협금융 회장 후보 거론. 동명이인 부산항만공사 최준우 행과 병합 금지 | 공공기관",
+   "from_file": "delta-2054swarm"
+  },
+  {
+   "name": "이정환",
+   "org": "한국주택금융공사",
+   "title": "전 사장",
+   "layer": "전관",
+   "issue": "주택금융·정책모기지",
+   "source_url": "https://www.fsc.go.kr/po010106/72963?srchCtgry=&curPage=505&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "date": "2017-12-28",
+   "contact": "",
+   "note": "2017-12-28 금융위원장 임명 제청, 제7대 사장 2018-01 취임, 후임 최준우 2021-02 취임으로 전관 확정. 전 한국거래소 이사장·재정경제부 국고국장. 동명이인 기상청 차장 이정환 행과 병합 금지 | 공공기관",
+   "from_file": "delta-2054swarm"
   }
  ]
 }
