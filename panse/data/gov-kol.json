@@ -1,12 +1,12 @@
 {
  "stats": {
-  "generatedAt": "2026-12-27 10:54 KST",
-  "total_rows": 1714,
+  "generatedAt": "2026-12-27 11:54 KST",
+  "total_rows": 1725,
   "by_layer": {
-   "현직": 378,
+   "현직": 385,
    "현직-실무": 1137,
-   "전관": 132,
-   "공석": 31,
+   "전관": 135,
+   "공석": 32,
    "공석-미확인": 4,
    "미확인-출석당시": 32
   },
@@ -174,9 +174,9 @@
     22
    ]
   ],
-  "vacancies": 31,
-  "current_with_source": 1512,
-  "current_total": 1515
+  "vacancies": 32,
+  "current_with_source": 1519,
+  "current_total": 1522
  },
  "people": [
   {
@@ -20746,6 +20746,138 @@
    "contact": "",
    "note": "2018~2021 재임(역대 사장 명단), 후임 박형덕 2021-04 취임으로 전관. 공홈 2020 지속가능경영보고서에도 김병숙 사장 표기",
    "from_file": "delta-1054swarm-govkol/2026-12-27-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "권명호",
+   "org": "한국동서발전(주)",
+   "title": "사장(제9대·대표이사)",
+   "layer": "현직",
+   "issue": "발전5사 통합·분산에너지·재생에너지",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376478",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "2024-11-04 취임 보도·임기 2027-11-03까지(헤럴드 2026-12 중부발전 해임 기사에서 동서발전 사장 임기 병기 확인; 해임 대상은 한국중부발전 이영조로 동서발전 아님); 2026-12-23 보도자료에서 사장 현직 확인",
+   "from_file": "delta-1154swarm-govkol/2026-12-27-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "남석열",
+   "org": "한국동서발전(주)",
+   "title": "기획관리부사장(상임이사)",
+   "layer": "현직",
+   "issue": "기획·경영관리·인사",
+   "source_url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205743",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "2025-03-20 주주총회 선임 보도(2025-03-24); 2026-12-02 입사식 환영사 현직 확인",
+   "from_file": "delta-1154swarm-govkol/2026-12-27-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김봉빈",
+   "org": "한국동서발전(주)",
+   "title": "안전기술부사장(상임이사)",
+   "layer": "현직",
+   "issue": "발전소 안전·스마트 안전기술",
+   "source_url": "https://www.joongang.co.kr/article/25488013",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "2025-03-20 주주총회 선임 보도(2025-03-24); 2026-12-14 행사 현직 확인",
+   "from_file": "delta-1154swarm-govkol/2026-12-27-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김용현",
+   "org": "한국동서발전(주)",
+   "title": "사업본부장(전무)",
+   "layer": "현직",
+   "issue": "신재생·풍력·에너지효율화 사업개발",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376094",
+   "date": "2026-12-15",
+   "contact": "",
+   "note": "2026-12-15 고성군 공공주도 육상풍력 협약 현직 확인; 선임일·임기 미확인",
+   "from_file": "delta-1154swarm-govkol/2026-12-27-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이철원",
+   "org": "한국동서발전(주)",
+   "title": "상임감사위원",
+   "layer": "현직",
+   "issue": "감사·청렴·채용 부정행위 통제",
+   "source_url": "https://www.energytimes.kr/news/articleViewAmp.html?idxno=71951",
+   "date": "2026-12-25",
+   "contact": "",
+   "note": "2026-12-22 발표 현직 확인; 2026-09-08 상임감사위원 후임 공모 공고가 있었으나 연임·후임 선임 결과 미확인이라 공석으로 쓰지 않음",
+   "from_file": "delta-1154swarm-govkol/2026-12-27-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이정윤",
+   "org": "한국동서발전(주)",
+   "title": "비상임이사",
+   "layer": "현직",
+   "issue": "이사회 심의·원자력 안전",
+   "source_url": "https://video.news1.kr/articles/?6373922",
+   "date": "2026-12-02",
+   "contact": "",
+   "note": "2026-12-01 임명·임기 2028-11까지 2년 보도(재정경제부 인사발령 통지 인용); 원자력안전과미래 대표",
+   "from_file": "delta-1154swarm-govkol/2026-12-27-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "황보상준",
+   "org": "한국동서발전(주)",
+   "title": "비상임이사",
+   "layer": "현직",
+   "issue": "이사회 심의",
+   "source_url": "https://www.joongang.co.kr/article/25487561",
+   "date": "2026-12-15",
+   "contact": "",
+   "note": "2026년 7월 임명 보도(ALIO 전수분석 기사); 정확한 임명일·임기 미확인",
+   "from_file": "delta-1154swarm-govkol/2026-12-27-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "",
+   "org": "한국동서발전(주)",
+   "title": "비상임이사(1명)",
+   "layer": "공석",
+   "issue": "이사회 심의",
+   "source_url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=397594",
+   "date": "2026-10-26",
+   "contact": "",
+   "note": "2026-10-26~11-03 비상임이사 1명 공모(정책브리핑 공식 공고); 2026-12-27 기준 선임 결과 보도 미확인이라 공석·공모 진행으로 기록",
+   "from_file": "delta-1154swarm-govkol/2026-12-27-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김영문",
+   "org": "한국동서발전(주)",
+   "title": "사장(제8대)",
+   "layer": "전관",
+   "issue": "발전·에너지",
+   "source_url": "https://alio.go.kr/item/itemReport.do?disclosureNo=2022121402541516&seq=2022121402541516",
+   "date": "2022-12-13",
+   "contact": "",
+   "note": "ALIO 임원현황 임기 2021-04-26~2024-04-25; 전 관세청장",
+   "from_file": "delta-1154swarm-govkol/2026-12-27-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이창열",
+   "org": "한국동서발전(주)",
+   "title": "상임이사(안전기술본부장)",
+   "layer": "전관",
+   "issue": "발전소 안전·기술",
+   "source_url": "https://alio.go.kr/item/itemReport.do?disclosureNo=2022121402541516&seq=2022121402541516",
+   "date": "2022-12-13",
+   "contact": "",
+   "note": "ALIO 임원현황 임기 2022-12-12~2024-12-11",
+   "from_file": "delta-1154swarm-govkol/2026-12-27-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이영찬",
+   "org": "한국동서발전(주)",
+   "title": "상임이사(사업본부장)",
+   "layer": "전관",
+   "issue": "사업개발",
+   "source_url": "https://alio.go.kr/item/itemReport.do?disclosureNo=2022121402541516&seq=2022121402541516",
+   "date": "2022-12-13",
+   "contact": "",
+   "note": "ALIO 임원현황 임기 2022-12-12~2024-12-11",
+   "from_file": "delta-1154swarm-govkol/2026-12-27-1154swarm-govkol-rows.csv"
   }
  ]
 }
