@@ -1,13 +1,13 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 01:54 KST",
-  "total_rows": 1860,
+  "generatedAt": "2026-12-28 02:54 KST",
+  "total_rows": 1871,
   "by_layer": {
    "현직": 429,
-   "현직-실무": 1181,
-   "전관": 173,
+   "현직-실무": 1188,
+   "전관": 176,
    "공석": 40,
-   "공석-미확인": 5,
+   "공석-미확인": 6,
    "미확인-출석당시": 32
   },
   "current_by_org_top": [
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 40,
-  "current_with_source": 1607,
-  "current_total": 1610
+  "current_with_source": 1614,
+  "current_total": 1617
  },
  "people": [
   {
@@ -22498,6 +22498,138 @@
    "contact": "",
    "note": "2022년 공동 발표회에서 센터장 확인; 이후 복홍석 등 후임으로 전관",
    "from_file": "delta-0154swarm"
+  },
+  {
+   "name": "최열수",
+   "org": "창업진흥원",
+   "title": "미래비전본부장",
+   "layer": "현직-실무",
+   "issue": "기관 비전·미래전략",
+   "source_url": "https://www.kised.or.kr/boardDownload.es?bid=0006&list_no=4150&seq=1",
+   "date": "2025-05-21",
+   "contact": "",
+   "note": "2025-05-21 제6대 원장 기자간담회 참석자 명단 기준; 2024-2025 원장 직무대행 역임",
+   "from_file": "delta-0254swarm"
+  },
+  {
+   "name": "이장훈",
+   "org": "창업진흥원",
+   "title": "스케일업본부장",
+   "layer": "현직-실무",
+   "issue": "스케일업·성장지원",
+   "source_url": "https://www.kised.or.kr/boardDownload.es?bid=0006&list_no=4150&seq=1",
+   "date": "2025-05-21",
+   "contact": "",
+   "note": "2025-05-21 기준; 2026-12 스케일업본부장은 김윤정으로 보도돼 전보 여부 미확인(충돌 병기)",
+   "from_file": "delta-0254swarm"
+  },
+  {
+   "name": "김윤정",
+   "org": "창업진흥원",
+   "title": "스케일업본부장",
+   "layer": "현직-실무",
+   "issue": "창업·성장단계별 지원체계",
+   "source_url": "https://www.etnews.com/20261211000161",
+   "date": "2026-12-11",
+   "contact": "",
+   "note": "2026-12-08 성남기업성장포럼 발표; 2025-05-21에는 혁신사업화본부장으로 표기(전보 추정·병기)",
+   "from_file": "delta-0254swarm"
+  },
+  {
+   "name": "윤영섭",
+   "org": "창업진흥원",
+   "title": "인프라확산본부장",
+   "layer": "현직-실무",
+   "issue": "창업인프라 확산",
+   "source_url": "https://www.kised.or.kr/boardDownload.es?bid=0006&list_no=4150&seq=1",
+   "date": "2025-05-21",
+   "contact": "",
+   "note": "2025-05-21 기자간담회 참석자 명단 기준; 이후 변동 미확인",
+   "from_file": "delta-0254swarm"
+  },
+  {
+   "name": "이창형",
+   "org": "창업진흥원",
+   "title": "스타트업코리아추진단장",
+   "layer": "현직-실무",
+   "issue": "글로벌 진출·CES K-스타트업 통합관",
+   "source_url": "https://www.kised.or.kr/boardDownload.es?bid=0006&list_no=4150&seq=1",
+   "date": "2025-05-21",
+   "contact": "",
+   "note": "2025-05-21 기준; 초대 단장",
+   "from_file": "delta-0254swarm"
+  },
+  {
+   "name": "구본민",
+   "org": "창업진흥원",
+   "title": "미래인재실장",
+   "layer": "현직-실무",
+   "issue": "인사·임원추천",
+   "source_url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401375",
+   "date": "2026-12-04",
+   "contact": "",
+   "note": "비상임이사 초빙공고 문의처로 실장 표기",
+   "from_file": "delta-0254swarm"
+  },
+  {
+   "name": "서현우",
+   "org": "창업진흥원",
+   "title": "실리콘밸리 사무소장",
+   "layer": "현직-실무",
+   "issue": "미국 진출 PMF·GTM 지원",
+   "source_url": "https://www.newsis.com/view/NISX20261212_0003906190",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "창업진흥원 첫 해외지점 소장 인터뷰",
+   "from_file": "delta-0254swarm"
+  },
+  {
+   "name": "김용문",
+   "org": "창업진흥원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "창업지원 정책 집행",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156514788",
+   "date": "2022-07-05",
+   "contact": "",
+   "note": "유종필 제6대 원장 전임 세대; 2023년까지 원장 표기 확인",
+   "from_file": "delta-0254swarm"
+  },
+  {
+   "name": "김광현",
+   "org": "창업진흥원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "수요자 중심 창업지원·법정기관 전환",
+   "source_url": "https://www.korea.kr/news/pressReleaseView.do?newsId=156395627&call_from=rsslink",
+   "date": "2020-06-15",
+   "contact": "",
+   "note": "2018-04 민간 출신 최초 원장 취임 보도",
+   "from_file": "delta-0254swarm"
+  },
+  {
+   "name": "강시우",
+   "org": "창업진흥원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "청년 기업가정신·창업교육",
+   "source_url": "https://global.ebs.co.kr/board/bbs?boardTypeId=1&boardId=31&option=&cmd=view&pageNo=871&no=12&postId=10001607145&searchCondition=title&searchKeyword=",
+   "date": "2015-03-13",
+   "contact": "",
+   "note": "2015-2016 원장 표기 확인",
+   "from_file": "delta-0254swarm"
+  },
+  {
+   "name": "",
+   "org": "창업진흥원",
+   "title": "비상임이사(2명 초빙 중)",
+   "layer": "공석-미확인",
+   "issue": "이사회",
+   "source_url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401375",
+   "date": "2026-12-04",
+   "contact": "",
+   "note": "2026-12-04~12-18 초빙공고; 임명자 미확인이라 공석 단정 금지·이름 빈칸",
+   "from_file": "delta-0254swarm"
   }
  ]
 }
