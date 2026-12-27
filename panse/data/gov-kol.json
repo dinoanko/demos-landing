@@ -1,12 +1,12 @@
 {
  "stats": {
-  "generatedAt": "2026-12-27 09:54 KST",
-  "total_rows": 1708,
+  "generatedAt": "2026-12-27 10:54 KST",
+  "total_rows": 1714,
   "by_layer": {
-   "현직": 376,
+   "현직": 378,
    "현직-실무": 1137,
-   "전관": 130,
-   "공석": 29,
+   "전관": 132,
+   "공석": 31,
    "공석-미확인": 4,
    "미확인-출석당시": 32
   },
@@ -174,9 +174,9 @@
     22
    ]
   ],
-  "vacancies": 29,
-  "current_with_source": 1510,
-  "current_total": 1513
+  "vacancies": 31,
+  "current_with_source": 1512,
+  "current_total": 1515
  },
  "people": [
   {
@@ -20674,6 +20674,78 @@
    "contact": "",
    "note": "2018~2021 재임(역대 사장 명단). 공홈 연혁 영문판에도 2018-02 제8대 사장 임명 기록(https://www.komipo.co.kr/fr/content/188/main.do?mnCd=EN010201)",
    "from_file": "delta-0954swarm-govkol/2026-12-27-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이정복",
+   "org": "한국서부발전(주)",
+   "title": "사장(기관장)",
+   "layer": "현직",
+   "issue": "발전공기업 경영·전력공급·발전5사 통합",
+   "source_url": "https://biz.heraldcorp.com/article/10972125",
+   "date": "2026-12-17",
+   "contact": "",
+   "note": "2024-09-30 취임, 임기 2027-09-29까지. 2026-12-16 기후에너지환경부 해임 처분요구 통보는 중부발전 이영조 사장 대상이며 이정복은 대상 아님(확정 구분). 2026-12-23 혁신경영대상 수상·12-24 서인천발전본부 현장점검 등 현직 활동 보도 확인",
+   "from_file": "delta-1054swarm-govkol/2026-12-27-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김종균",
+   "org": "한국서부발전(주)",
+   "title": "기획본부장",
+   "layer": "현직",
+   "issue": "경영기획·재무·인재경영",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261211036900063",
+   "date": "2026-12-11",
+   "contact": "",
+   "note": "2026-12-11 본부장급 인사에서 기획본부장 보직. 상임이사 등기 여부는 공식 임원현황에서 미확인이라 본부장 직위만 기재. 그 외 본사 본부장급(사업·기술안전 등) 현직자 명단은 공홈 임원소개·ALIO에서 미확인",
+   "from_file": "delta-1054swarm-govkol/2026-12-27-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "",
+   "org": "한국서부발전(주)",
+   "title": "상임감사위원",
+   "layer": "공석",
+   "issue": "자체감사·경영 투명성",
+   "source_url": "https://m.korea.kr/archive/recruitInfoView.do?dataId=395950",
+   "date": "2026-10-06",
+   "contact": "",
+   "note": "2026-10-06~10-15 상임감사위원 1명 모집공고(정책브리핑·재정경제부). 이후 선임 결과 공식 확인 없음이라 공석으로 분류, 후임 임명 여부 재확인 필요",
+   "from_file": "delta-1054swarm-govkol/2026-12-27-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "",
+   "org": "한국서부발전(주)",
+   "title": "비상임이사(1석)",
+   "layer": "공석",
+   "issue": "이사회 심의·의결",
+   "source_url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=391734",
+   "date": "2026-08-12",
+   "contact": "",
+   "note": "비상임이사 1명 공모(제출기간 2026-08-12~08-20, 정책브리핑·나라일터). 앞서 2026-04-07 회계·재무전문가 비상임이사 및 일반 비상임이사 후보자 모집공고도 있었음. 선임 결과 미확인이라 공석으로 분류",
+   "from_file": "delta-1054swarm-govkol/2026-12-27-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박형덕",
+   "org": "한국서부발전(주)",
+   "title": "전 사장(제9대)",
+   "layer": "전관",
+   "issue": "발전공기업 경영",
+   "source_url": "https://kwnews.co.kr/article/202501080073367",
+   "date": "2025-01-08",
+   "contact": "",
+   "note": "2021-04 취임, 임기만료 2024-04-25 후 후임 지연으로 2024-09-27 퇴임. 퇴임 후 서울과학기술대 초빙교수 임용(2025-01 보도), 이후 법무법인 바른 상임고문 보도 있음",
+   "from_file": "delta-1054swarm-govkol/2026-12-27-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김병숙",
+   "org": "한국서부발전(주)",
+   "title": "전 사장",
+   "layer": "전관",
+   "issue": "발전공기업 경영",
+   "source_url": "https://ko.wikipedia.org/wiki/한국서부발전",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "2018~2021 재임(역대 사장 명단), 후임 박형덕 2021-04 취임으로 전관. 공홈 2020 지속가능경영보고서에도 김병숙 사장 표기",
+   "from_file": "delta-1054swarm-govkol/2026-12-27-1054swarm-govkol-rows.csv"
   }
  ]
 }
