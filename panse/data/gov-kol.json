@@ -1,11 +1,11 @@
 {
  "stats": {
-  "generatedAt": "2026-12-27 18:54 KST",
-  "total_rows": 1786,
+  "generatedAt": "2026-12-27 19:54 KST",
+  "total_rows": 1796,
   "by_layer": {
-   "현직": 416,
-   "현직-실무": 1144,
-   "전관": 153,
+   "현직": 417,
+   "현직-실무": 1151,
+   "전관": 155,
    "공석": 37,
    "공석-미확인": 4,
    "미확인-출석당시": 32
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 37,
-  "current_with_source": 1557,
-  "current_total": 1560
+  "current_with_source": 1565,
+  "current_total": 1568
  },
  "people": [
   {
@@ -21610,6 +21610,126 @@
    "contact": "",
    "note": "2024-04 부사장·사장 직무대행 이후 건강 사유 퇴임; 충돌 병기: 퇴임 시점 2025-11(뉴스핌·매일경제 영문판)과 2025-12(매일경제 다른 기사) 상이 | 공공기관",
    "from_file": "delta-1854swarm"
+  },
+  {
+   "name": "황창전",
+   "org": "한국항공우주연구원",
+   "title": "부원장",
+   "layer": "현직",
+   "issue": "항공우주 연구개발 총괄",
+   "source_url": "https://www.mt.co.kr/culture/2026/11/27/2026112715112940645",
+   "date": "2026-11-27",
+   "contact": "",
+   "note": "2025-02-14 인사로 부원장 보임(동아사이언스), 2026-11-27 행사 기사 부원장 표기로 현직 확인 | 공공기관",
+   "from_file": "delta-1954swarm"
+  },
+  {
+   "name": "이융교",
+   "org": "한국항공우주연구원",
+   "title": "항공혁신연구소장",
+   "layer": "현직-실무",
+   "issue": "항공·무인기·성층권 태양광 무인기",
+   "source_url": "https://www.hankookilbo.com/news/article/A2026112911000000132",
+   "date": "2026-11-29",
+   "contact": "",
+   "note": "2025-02-14 인사 항공연구소장 보임, 2026-11-29 기사 항공혁신연구소장 표기(명칭 변경 추정) | 공공기관",
+   "from_file": "delta-1954swarm"
+  },
+  {
+   "name": "전형렬",
+   "org": "한국항공우주연구원",
+   "title": "위성연구소장",
+   "layer": "현직-실무",
+   "issue": "위성 연구개발",
+   "source_url": "https://www.dongascience.com/en/news/70054",
+   "date": "2025-02-14",
+   "contact": "",
+   "note": "2025-02-14 인사 위성연구소장 보임, 이후 교체 여부 미확인 | 공공기관",
+   "from_file": "delta-1954swarm"
+  },
+  {
+   "name": "한영민",
+   "org": "한국항공우주연구원",
+   "title": "우주발사체연구소장",
+   "layer": "현직-실무",
+   "issue": "누리호·차세대·재사용 발사체",
+   "source_url": "https://www.asiae.co.kr/article/2026121711360437545",
+   "date": "2026-12-17",
+   "contact": "",
+   "note": "2025-02-14 인사 발사체연구소장 보임, 2026-12-17 우주수송 컨퍼런스 우주발사체연구소장 표기 | 공공기관",
+   "from_file": "delta-1954swarm"
+  },
+  {
+   "name": "김대래",
+   "org": "한국항공우주연구원",
+   "title": "나로우주센터장",
+   "layer": "현직-실무",
+   "issue": "나로우주센터·민간 발사장 개방",
+   "source_url": "https://dongascience.com/en/news/81453",
+   "date": "2026-12-17",
+   "contact": "",
+   "note": "2026-12-17 우주수송 컨퍼런스 나로우주센터장 표기 | 공공기관",
+   "from_file": "delta-1954swarm"
+  },
+  {
+   "name": "임종빈",
+   "org": "한국항공우주연구원",
+   "title": "전략기획본부장",
+   "layer": "현직-실무",
+   "issue": "전략기획·정책",
+   "source_url": "https://www.dongascience.com/en/news/70054",
+   "date": "2025-02-14",
+   "contact": "",
+   "note": "2025-02-14 인사 전략기획본부장 보임, 이후 교체 여부 미확인 | 공공기관",
+   "from_file": "delta-1954swarm"
+  },
+  {
+   "name": "노형일",
+   "org": "한국항공우주연구원",
+   "title": "경영지원본부장",
+   "layer": "현직-실무",
+   "issue": "경영지원",
+   "source_url": "https://www.dongascience.com/en/news/70054",
+   "date": "2025-02-14",
+   "contact": "",
+   "note": "2025-02-14 인사 경영지원본부장 보임, 이후 교체 여부 미확인 | 공공기관",
+   "from_file": "delta-1954swarm"
+  },
+  {
+   "name": "이춘우",
+   "org": "한국항공우주연구원",
+   "title": "우주탐사연구센터장",
+   "layer": "현직-실무",
+   "issue": "우주탐사·달착륙",
+   "source_url": "https://m.dongascience.com/en/news/70451",
+   "date": "2025-03-10",
+   "contact": "",
+   "note": "2025-03-10 인사 우주탐사연구센터장 보임, 이후 교체 여부 미확인 | 공공기관",
+   "from_file": "delta-1954swarm"
+  },
+  {
+   "name": "이상률",
+   "org": "한국항공우주연구원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "위성·누리호·다누리",
+   "source_url": "https://www.edaily.co.kr/News/Read?newsId=03575206628985944&mediaCodeNo=257",
+   "date": "2021-03-22",
+   "contact": "",
+   "note": "2021-03-23부터 3년 임기 원장 선임, 임기 2024-03-22 만료 후 후임 선임 지연, 2026-12-08 농림위성 포럼 전 원장 표기 확인 | 공공기관",
+   "from_file": "delta-1954swarm"
+  },
+  {
+   "name": "임철호",
+   "org": "한국항공우주연구원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "항공우주 연구개발",
+   "source_url": "https://www.korea.kr/goNews/resources/attaches/2018.10/19/0e5030aae2c5246e462b557905801bdd.pdf",
+   "date": "2018-10-19",
+   "contact": "",
+   "note": "2018-01 취임 11대 원장(3년 임기), 2018-10-19 보도자료 원장 표기 | 공공기관",
+   "from_file": "delta-1954swarm"
   }
  ]
 }
