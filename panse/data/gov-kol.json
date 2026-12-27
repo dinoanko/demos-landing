@@ -1,13 +1,13 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 02:54 KST",
-  "total_rows": 1871,
+  "generatedAt": "2026-12-28 03:54 KST",
+  "total_rows": 1892,
   "by_layer": {
-   "현직": 429,
-   "현직-실무": 1188,
-   "전관": 176,
-   "공석": 40,
-   "공석-미확인": 6,
+   "현직": 443,
+   "현직-실무": 1189,
+   "전관": 179,
+   "공석": 41,
+   "공석-미확인": 8,
    "미확인-출석당시": 32
   },
   "current_by_org_top": [
@@ -174,9 +174,9 @@
     22
    ]
   ],
-  "vacancies": 40,
-  "current_with_source": 1614,
-  "current_total": 1617
+  "vacancies": 41,
+  "current_with_source": 1629,
+  "current_total": 1632
  },
  "people": [
   {
@@ -22630,6 +22630,258 @@
    "contact": "",
    "note": "2026-12-04~12-18 초빙공고; 임명자 미확인이라 공석 단정 금지·이름 빈칸",
    "from_file": "delta-0254swarm"
+  },
+  {
+   "name": "이재명",
+   "org": "국가인공지능전략위원회",
+   "title": "위원장(대통령·당연직)",
+   "layer": "현직",
+   "issue": "AI 국가전략 총괄",
+   "source_url": "https://aikorea.go.kr/news/press_view.html?num=2",
+   "date": "2025-09-08",
+   "contact": "",
+   "note": "공식 출범 발표 위원장 이재명 대통령",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "이형일",
+   "org": "국가인공지능전략위원회",
+   "title": "부위원장(경제부총리 겸 재정경제부장관·당연직)",
+   "layer": "현직",
+   "issue": "AI 정책 재정·경제 조정",
+   "source_url": "https://www.chosun.com/economy/tech_it/2026/11/06/G4ZWEMTGMNQTIOJSMNSDCZTBMQ/",
+   "date": "2026-11-06",
+   "contact": "",
+   "note": "제3차 전체회의 참석 확인 부위원장 지위는 공식 위원 소개(재정경제부장관)와 대조",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "배경훈",
+   "org": "국가인공지능전략위원회",
+   "title": "부위원장(과학기술부총리 겸 과학기술정보통신부장관·당연직)",
+   "layer": "현직",
+   "issue": "AI 정책 집행·R&D",
+   "source_url": "https://www.chosun.com/economy/tech_it/2026/11/06/G4ZWEMTGMNQTIOJSMNSDCZTBMQ/",
+   "date": "2026-11-06",
+   "contact": "",
+   "note": "제3차 전체회의 참석 확인 부위원장 지위는 공식 위원 소개(과학기술정보통신부장관)와 대조 임문영 퇴임 후 상근부위원장 직무 대행 이력 별도",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "이해민",
+   "org": "국가인공지능전략위원회",
+   "title": "간사위원(대통령비서실 AI미래기획수석비서관·당연직)",
+   "layer": "현직",
+   "issue": "범부처 AI 정책 조정·CAIO협의회 의장",
+   "source_url": "https://www.dongascience.com/en/news/79664",
+   "date": "2026-08-30",
+   "contact": "",
+   "note": "AI미래기획수석 임명 발표 간사위원은 인공지능기본법상 AI수석이 맡음",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "신진우",
+   "org": "국가인공지능전략위원회",
+   "title": "위촉위원·기술혁신 및 인프라 분과장",
+   "layer": "현직",
+   "issue": "AI R&D·인프라·데이터센터·AI반도체",
+   "source_url": "https://aikorea.go.kr/news/press_view.html?num=2",
+   "date": "2025-09-08",
+   "contact": "",
+   "note": "KAIST 김재철AI대학원 석좌교수 2025 위촉 민간위원 임기 2년 2026-12 재확인 미완",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "조준희",
+   "org": "국가인공지능전략위원회",
+   "title": "위촉위원·산업AX 및 생태계 분과장",
+   "layer": "현직",
+   "issue": "산업 AX·창업·스타트업 육성",
+   "source_url": "https://aikorea.go.kr/news/press_view.html?num=2",
+   "date": "2025-09-08",
+   "contact": "",
+   "note": "한국AI·SW협회장 2025 위촉 임기 2년 2026-12 재확인 미완",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "박태웅",
+   "org": "국가인공지능전략위원회",
+   "title": "위촉위원·공공AX 분과장",
+   "layer": "현직",
+   "issue": "공공 AX·행정서비스 혁신",
+   "source_url": "https://aikorea.go.kr/news/press_view.html?num=2",
+   "date": "2025-09-08",
+   "contact": "",
+   "note": "녹서포럼 의장 2026-12-04 공식 발표에서 공공AX 분과장 재확인",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "백은옥",
+   "org": "국가인공지능전략위원회",
+   "title": "위촉위원·데이터 분과장",
+   "layer": "현직",
+   "issue": "데이터 거래·유통·공유",
+   "source_url": "https://aikorea.go.kr/news/press_view.html?num=2",
+   "date": "2025-09-08",
+   "contact": "",
+   "note": "한양대 컴퓨터소프트웨어학부 교수 2025 위촉 임기 2년 2026-12 재확인 미완",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "유재연",
+   "org": "국가인공지능전략위원회",
+   "title": "위촉위원·사회 분과장",
+   "layer": "현직",
+   "issue": "AI 사회변화·윤리·격차 해소",
+   "source_url": "https://aikorea.go.kr/news/press_view.html?num=2",
+   "date": "2025-09-08",
+   "contact": "",
+   "note": "한양대 글로벌사회혁신단 교수 2025 위촉 임기 2년 2026-12 재확인 미완",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "오혜연",
+   "org": "국가인공지능전략위원회",
+   "title": "위촉위원·국제협력 분과장",
+   "layer": "현직",
+   "issue": "AI 국제규범·안전·표준",
+   "source_url": "https://aikorea.go.kr/news/press_view.html?num=2",
+   "date": "2025-09-08",
+   "contact": "",
+   "note": "KAIST 전산학부 교수 2025 위촉 임기 2년 2026-12 재확인 미완",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "석차옥",
+   "org": "국가인공지능전략위원회",
+   "title": "위촉위원·과학 및 인재 분과장",
+   "layer": "현직",
+   "issue": "AI 인재양성·과학 데이터",
+   "source_url": "https://aikorea.go.kr/news/press_view.html?num=2",
+   "date": "2025-09-08",
+   "contact": "",
+   "note": "서울대 화학부 교수 2025 위촉 임기 2년 2026-12 재확인 미완",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "심승배",
+   "org": "국가인공지능전략위원회",
+   "title": "위촉위원·국방 및 안보 분과장",
+   "layer": "현직",
+   "issue": "국방 AI·안보 역량",
+   "source_url": "https://aikorea.go.kr/news/press_view.html?num=2",
+   "date": "2025-09-08",
+   "contact": "",
+   "note": "한국국방연구원 AI정보화연구실장 2026-12-04 국방안보분과 회의록에서 분과장 재확인",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "송혜자",
+   "org": "국가인공지능전략위원회",
+   "title": "지역특별위원장",
+   "layer": "현직",
+   "issue": "지역 AI 정책·3대 메가프로젝트 지역 확산",
+   "source_url": "https://news.mt.co.kr/mtview.php?no=2026120814473546219",
+   "date": "2026-12-08",
+   "contact": "",
+   "note": "블루웍스 대표 기조연설 발언 확인",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "이원태",
+   "org": "국가인공지능전략위원회",
+   "title": "보안특별위원장",
+   "layer": "현직",
+   "issue": "AI 암호 위협·양자보안·PQC 전환",
+   "source_url": "https://mobile.newsis.com/view/NISX20261211_0003905669",
+   "date": "2026-12-11",
+   "contact": "",
+   "note": "양자보안 전략 세미나 좌장 발언 확인",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "김경만",
+   "org": "국가인공지능전략위원회",
+   "title": "지원단장",
+   "layer": "현직-실무",
+   "issue": "지원단 사무 총괄·3대 메가프로젝트",
+   "source_url": "https://news.mt.co.kr/mtview.php?no=2026120819385992034",
+   "date": "2026-12-08",
+   "contact": "",
+   "note": "국민소통포럼 토론 발언으로 현직 확인 전임 송상훈과 교체 시점 미확인",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "임문영",
+   "org": "국가인공지능전략위원회",
+   "title": "초대 상근부위원장(전)",
+   "layer": "전관",
+   "issue": "AI 국가전략 설계",
+   "source_url": "https://naon.go.kr/naon/articleList/contents.do?menuNo=2400026&storyId=217f5fdb-9fc8-4b44-ac65-0cb7e13fbc40",
+   "date": "2026-12-01",
+   "contact": "",
+   "note": "2025-09-08 취임 2026-05 보궐선거 출마로 퇴임 현재 국회의원·국회 AI미래전환 대표의원",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "염재호",
+   "org": "국가인공지능전략위원회",
+   "title": "국가인공지능위원회 부위원장(전신·전)",
+   "layer": "전관",
+   "issue": "AI 비전·미션",
+   "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148934433",
+   "date": "2024-09-26",
+   "contact": "",
+   "note": "전신 국가인공지능위원회 부위원장 태재대학교 총장",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "송상훈",
+   "org": "국가인공지능전략위원회",
+   "title": "지원단장(전)",
+   "layer": "전관",
+   "issue": "지원단 사무 총괄·AX 로드맵",
+   "source_url": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=87&nttSeqNo=3177676",
+   "date": "2026-05-15",
+   "contact": "",
+   "note": "2026-05 지원단장 확인 2026-12 김경만 지원단장 확인으로 전관 처리 교체일 미확인",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "",
+   "org": "국가인공지능전략위원회",
+   "title": "정부위원(교육부장관·당연직)",
+   "layer": "공석",
+   "issue": "교육 AI 정책",
+   "source_url": "https://m.tf.co.kr/amp/life/2401806.htm",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "최교진 전 장관 2026-11-22 사퇴 후 공석 최은옥 차관 직무대행 후임 미임명",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "",
+   "org": "국가인공지능전략위원회",
+   "title": "지원단 정책기획국장",
+   "layer": "공석-미확인",
+   "issue": "총괄전략·AI데이터·규제혁신",
+   "source_url": "https://namu.wiki/w/%EA%B5%AD%EA%B0%80%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%A0%84%EB%9E%B5%EC%9C%84%EC%9B%90%ED%9A%8C",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "직제만 확인 임명자 이름 공식 출처 미확인 공석 단정 아님",
+   "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "",
+   "org": "국가인공지능전략위원회",
+   "title": "지원단 AI확산촉진국장",
+   "layer": "공석-미확인",
+   "issue": "AI 사회·산업 확산·공공AI혁신",
+   "source_url": "https://namu.wiki/w/%EA%B5%AD%EA%B0%80%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%A0%84%EB%9E%B5%EC%9C%84%EC%9B%90%ED%9A%8C",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "직제만 확인 임명자 이름 공식 출처 미확인 공석 단정 아님",
+   "from_file": "delta-0354swarm"
   }
  ]
 }
