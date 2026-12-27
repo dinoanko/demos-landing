@@ -1,13 +1,13 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 04:54 KST",
-  "total_rows": 1912,
+  "generatedAt": "2026-12-28 05:54 KST",
+  "total_rows": 1932,
   "by_layer": {
-   "현직": 448,
-   "현직-실무": 1193,
-   "전관": 186,
+   "현직": 452,
+   "현직-실무": 1198,
+   "전관": 195,
    "공석": 41,
-   "공석-미확인": 12,
+   "공석-미확인": 14,
    "미확인-출석당시": 32
   },
   "current_by_org_top": [
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 41,
-  "current_with_source": 1638,
-  "current_total": 1641
+  "current_with_source": 1647,
+  "current_total": 1650
  },
  "people": [
   {
@@ -23122,6 +23122,246 @@
    "contact": "",
    "note": "주요직위명부에서 기획조정관 실명 미확인;직제상 존재 여부 포함 미확인",
    "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "하주식",
+   "org": "금융정보분석원",
+   "title": "제도운영기획관",
+   "layer": "현직",
+   "issue": "자금세탁방지제도·가상자산사업자 업무 총괄",
+   "source_url": "https://www.fsc.go.kr/no010101/85956?srchCtgry=&curPage=3&srchKey=&srchText=%3D&srchBeginDt=&srchEndDt=",
+   "date": "2025-12-29",
+   "contact": "",
+   "note": "금융위 고위공무원 전보 2025-12-30자; 이후 교체 보도 미확인",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "박주영",
+   "org": "금융정보분석원",
+   "title": "기획행정실장",
+   "layer": "현직",
+   "issue": "자금세탁방지 정책·업무계획 종합조정·국제협력",
+   "source_url": "https://fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=88183&fileTy=ATTACH&fileNo=2",
+   "date": "2026-11-23",
+   "contact": "",
+   "note": "FIU 설립 25주년 보도자료 담당 책임자 표기; 2025-04-30 명부에도 동일 직위",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "강성기",
+   "org": "금융정보분석원",
+   "title": "심사분석실장",
+   "layer": "현직",
+   "issue": "특정금융거래정보 심사분석·제공 총괄(부장검사)",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156770526",
+   "date": "2026-07-13",
+   "contact": "",
+   "note": "2026 에그몽그룹 총회 대표단; 2026-11-26 관세청 MOU 보도에서도 심사분석실장 확인",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "서창석",
+   "org": "금융정보분석원",
+   "title": "정보분석심의위원",
+   "layer": "현직",
+   "issue": "FIU 정보제공의 공정성·적정성 심의(전문임기제 가급)",
+   "source_url": "https://kaienpolice.tistory.com/entry/%EA%B8%88%EC%9C%B5%EC%9C%84%EC%9B%90%ED%9A%8C-%EC%A3%BC%EC%9A%94%EC%A7%81%EC%9C%84-%EB%AA%85%EB%B6%80-1",
+   "date": "2025-04-30",
+   "contact": "",
+   "note": "인사혁신처 주요직위명부 2025-04-30 기준; 2026 현직 여부 미확인",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "김동현",
+   "org": "금융정보분석원",
+   "title": "제도운영과장",
+   "layer": "현직-실무",
+   "issue": "자금세탁방지 보고제도 운영·제도 개선",
+   "source_url": "https://fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=88183&fileTy=ATTACH&fileNo=2",
+   "date": "2026-11-23",
+   "contact": "",
+   "note": "2026-01-26 금융위 과장급 전보(전 감사담당관); 농식품부 식량정책과장 김동현과 동명이인·병합 금지",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "김현서",
+   "org": "금융정보분석원",
+   "title": "심사기획팀장",
+   "layer": "현직-실무",
+   "issue": "심사분석 기획(부부장검사)",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156770526",
+   "date": "2026-07-13",
+   "contact": "",
+   "note": "2026 에그몽그룹 총회 대표단 표기",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "정태호",
+   "org": "금융정보분석원",
+   "title": "기획행정실 서기관",
+   "layer": "현직-실무",
+   "issue": "기획행정·국제협력 실무",
+   "source_url": "https://fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=88183&fileTy=ATTACH&fileNo=2",
+   "date": "2026-11-23",
+   "contact": "",
+   "note": "FIU 설립 25주년 보도자료 담당자 표기",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "박세건",
+   "org": "금융정보분석원",
+   "title": "심사분석1과장",
+   "layer": "현직-실무",
+   "issue": "조세범죄 관련 특정금융거래정보 심사분석",
+   "source_url": "https://kaienpolice.tistory.com/entry/%EA%B8%88%EC%9C%B5%EC%9C%84%EC%9B%90%ED%9A%8C-%EC%A3%BC%EC%9A%94%EC%A7%81%EC%9C%84-%EB%AA%85%EB%B6%80-1",
+   "date": "2025-04-30",
+   "contact": "",
+   "note": "주요직위명부 2025-04-30 기준; 2026 현직 여부 미확인",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "김영수",
+   "org": "금융정보분석원",
+   "title": "심사분석3과장",
+   "layer": "현직-실무",
+   "issue": "형사범죄 관련 특정금융거래정보 심사분석(총경 파견)",
+   "source_url": "https://kaienpolice.tistory.com/entry/%EA%B8%88%EC%9C%B5%EC%9C%84%EC%9B%90%ED%9A%8C-%EC%A3%BC%EC%9A%94%EC%A7%81%EC%9C%84-%EB%AA%85%EB%B6%80-1",
+   "date": "2025-04-30",
+   "contact": "",
+   "note": "주요직위명부 2025-04-30 기준; 2026 현직 여부 미확인; 타 부처 김영수와 동명이인·병합 금지",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "박광",
+   "org": "금융정보분석원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "자금세탁방지·가상자산사업자 감독 총괄",
+   "source_url": "https://kaienpolice.tistory.com/entry/%EA%B8%88%EC%9C%B5%EC%9C%84%EC%9B%90%ED%9A%8C-%EC%A3%BC%EC%9A%94%EC%A7%81%EC%9C%84-%EB%AA%85%EB%B6%80-1",
+   "date": "2025-04-30",
+   "contact": "",
+   "note": "2024-03-29~2025-10 원장; 후임 이형주 2025-10-30자 전보로 전관 전환",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "이윤수",
+   "org": "금융정보분석원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "자금세탁방지·가상자산사업자 감독 총괄",
+   "source_url": "https://www.fsc.go.kr/po010107/80312?srchCtgry=&curPage=203&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "date": "2023-07-03",
+   "contact": "",
+   "note": "2023-07-03자 원장 임명; 2024-03 증권선물위원회 상임위원 전보 보도",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "박정훈",
+   "org": "금융정보분석원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "자금세탁방지·FATF 대응 총괄",
+   "source_url": "https://www.fsc.go.kr/po010105/78994?srchCtgry&curPage&srchKey&srchText&srchBeginDt&srchEndDt",
+   "date": "2022-11-28",
+   "contact": "",
+   "note": "2022-08-29자 원장 임명; 최저임금위원회 근로자위원 박정훈과 동명이인·병합 금지",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "김정각",
+   "org": "금융정보분석원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "자금세탁방지·디지털 전환 총괄",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156482274#pressRelease",
+   "date": "2021-11-23",
+   "contact": "",
+   "note": "FIU 설립 20주년 기념식 원장 표기; 2022-08-29 증권선물위원회 상임위원 전보",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "김근익",
+   "org": "금융정보분석원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "자금세탁방지 총괄",
+   "source_url": "https://www.fsc.go.kr/no010101/73432?srchCtgry=&curPage=457&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "date": "2018-11-28",
+   "contact": "",
+   "note": "제12회 자금세탁방지의 날 행사 원장 표기",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "윤영은",
+   "org": "금융정보분석원",
+   "title": "전 제도운영기획관",
+   "layer": "전관",
+   "issue": "자금세탁방지제도 개선·가상자산사업 업무 총괄",
+   "source_url": "https://kaienpolice.tistory.com/entry/%EA%B8%88%EC%9C%B5%EC%9C%84%EC%9B%90%ED%9A%8C-%EC%A3%BC%EC%9A%94%EC%A7%81%EC%9C%84-%EB%AA%85%EB%B6%80-1",
+   "date": "2025-04-30",
+   "contact": "",
+   "note": "주요직위명부 2025-04-30 기준 재직; 후임 하주식 2025-12-30자 전보로 전관 전환; 현재 직위 미확인",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "안창국",
+   "org": "금융정보분석원",
+   "title": "전 제도운영기획관",
+   "layer": "전관",
+   "issue": "자금세탁방지제도·가상자산사업 업무 총괄",
+   "source_url": "https://www.fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=85529&fileTy=ATTACH&fileNo=4",
+   "date": "2025-10-29",
+   "contact": "",
+   "note": "2025-10-30자 금융위 상임위원 전보 약력에 FIU 제도운영기획관 역임 표기",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "송명섭",
+   "org": "금융정보분석원",
+   "title": "전 심사분석실장",
+   "layer": "전관",
+   "issue": "심사분석제공업무 총괄·지침 수립(검사)",
+   "source_url": "https://kaienpolice.tistory.com/entry/%EA%B8%88%EC%9C%B5%EC%9C%84%EC%9B%90%ED%9A%8C-%EC%A3%BC%EC%9A%94%EC%A7%81%EC%9C%84-%EB%AA%85%EB%B6%80-1",
+   "date": "2025-04-30",
+   "contact": "",
+   "note": "주요직위명부 2025-04-30 기준 재직; 후임 강성기 2026-07 확인으로 전관 전환; 현재 직위 미확인",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "민인영",
+   "org": "금융정보분석원",
+   "title": "전 가상자산검사과장",
+   "layer": "전관",
+   "issue": "가상자산사업자 관리·감독·검사",
+   "source_url": "https://www.fsc.go.kr/no010101/86131",
+   "date": "2026-01-26",
+   "contact": "",
+   "note": "2026-01-26자 가상자산검사과장 전보(전 제도운영과장); 후임 안남기 2026-08-27자 전보로 전관 전환; 현재 직위 미확인",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "미확인",
+   "org": "금융정보분석원",
+   "title": "심사분석2과장",
+   "layer": "공석-미확인",
+   "issue": "관세·외환 혐의 특정금융거래정보 심사분석",
+   "source_url": "https://kaienpolice.tistory.com/entry/%EA%B8%88%EC%9C%B5%EC%9C%84%EC%9B%90%ED%9A%8C-%EC%A3%BC%EC%9A%94%EC%A7%81%EC%9C%84-%EB%AA%85%EB%B6%80-1",
+   "date": "2025-04-30",
+   "contact": "",
+   "note": "2025-04-30 명부에 김미정으로 표기되나 동시기 가상자산검사과장 김미정과 중복 표기 의심; 현 실명·공석 여부 미확인",
+   "from_file": "delta-0554swarm"
+  },
+  {
+   "name": "미확인",
+   "org": "금융정보분석원",
+   "title": "국제협력팀장",
+   "layer": "공석-미확인",
+   "issue": "FATF 상호평가 대응·국제협력",
+   "source_url": "http://www.fsc.go.kr/po040301/view?noticeId=4200",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "2026-12-16 직제 시행규칙 재입법예고에서 국제협력팀 신설 추진; 신설 여부·실명 미확인",
+   "from_file": "delta-0554swarm"
   }
  ]
 }
