@@ -1,12 +1,12 @@
 {
  "stats": {
-  "generatedAt": "2026-12-27 20:54 KST",
-  "total_rows": 1806,
+  "generatedAt": "2026-12-27 21:54 KST",
+  "total_rows": 1816,
   "by_layer": {
-   "현직": 419,
-   "현직-실무": 1157,
-   "전관": 157,
-   "공석": 37,
+   "현직": 420,
+   "현직-실무": 1162,
+   "전관": 158,
+   "공석": 40,
    "공석-미확인": 4,
    "미확인-출석당시": 32
   },
@@ -174,9 +174,9 @@
     22
    ]
   ],
-  "vacancies": 37,
-  "current_with_source": 1573,
-  "current_total": 1576
+  "vacancies": 40,
+  "current_with_source": 1579,
+  "current_total": 1582
  },
  "people": [
   {
@@ -21850,6 +21850,126 @@
    "contact": "",
    "note": "2017-12-28 금융위원장 임명 제청, 제7대 사장 2018-01 취임, 후임 최준우 2021-02 취임으로 전관 확정. 전 한국거래소 이사장·재정경제부 국고국장. 동명이인 기상청 차장 이정환 행과 병합 금지 | 공공기관",
    "from_file": "delta-2054swarm"
+  },
+  {
+   "name": "이병철",
+   "org": "중소벤처기업진흥공단",
+   "title": "부이사장",
+   "layer": "현직",
+   "issue": "기관경영 총괄·스타트업 해외진출·투자유치",
+   "source_url": "https://mbiz.heraldcorp.com/article/10958459?sec=029",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "경남도·BNK경남은행 다자간 업무협약 참석·발언으로 현직 확인",
+   "from_file": "delta-2154swarm"
+  },
+  {
+   "name": "이창섭",
+   "org": "중소벤처기업진흥공단",
+   "title": "기획관리이사(상임이사)",
+   "layer": "현직-실무",
+   "issue": "기획·경영관리·기업평가",
+   "source_url": "https://m.newspim.com/news/view/20261207000884",
+   "date": "2026-12-07",
+   "contact": "",
+   "note": "AI 중소기업 혁신 대상 심사위원 명단에 기획관리이사로 표기; 동명이인 가수와 무관",
+   "from_file": "delta-2154swarm"
+  },
+  {
+   "name": "김일호",
+   "org": "중소벤처기업진흥공단",
+   "title": "기업금융이사(상임이사)",
+   "layer": "현직-실무",
+   "issue": "정책자금 융자·방산기업 자금연계",
+   "source_url": "https://www.yna.co.kr/view/AKR20261202122600030",
+   "date": "2026-12-02",
+   "contact": "",
+   "note": "국방기술품질원 업무협약 발언으로 현직 확인",
+   "from_file": "delta-2154swarm"
+  },
+  {
+   "name": "박장혁",
+   "org": "중소벤처기업진흥공단",
+   "title": "글로벌성장이사(상임이사)",
+   "layer": "현직-실무",
+   "issue": "글로벌 진출·K-스타트업센터·해외거점",
+   "source_url": "https://www.mt.co.kr/future/2026/12/13/2026121311073841698",
+   "date": "2026-12-13",
+   "contact": "",
+   "note": "KSC 데이 행사 발언으로 현직 확인",
+   "from_file": "delta-2154swarm"
+  },
+  {
+   "name": "조한교",
+   "org": "중소벤처기업진흥공단",
+   "title": "인력성장이사(상임이사)",
+   "layer": "현직-실무",
+   "issue": "인력성장·성과보상공제·연수원",
+   "source_url": "https://m.etnews.com/20261215000246",
+   "date": "2026-12-15",
+   "contact": "",
+   "note": "성과보상공제 가입자 35만명 기관협의회 발언으로 현직 확인",
+   "from_file": "delta-2154swarm"
+  },
+  {
+   "name": "반정식",
+   "org": "중소벤처기업진흥공단",
+   "title": "지역혁신이사(상임이사)",
+   "layer": "현직-실무",
+   "issue": "지역혁신·혁신바우처·탄소중립·특구",
+   "source_url": "https://www.newsjinju.kr/news/ampArticleView.html?idxno=63772",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "지역기업 동반도약 성과공유회 발언으로 현직 확인",
+   "from_file": "delta-2154swarm"
+  },
+  {
+   "name": "(공석)",
+   "org": "중소벤처기업진흥공단",
+   "title": "상임감사",
+   "layer": "공석",
+   "issue": "자체감사 총괄",
+   "source_url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402498",
+   "date": "2026-12-22",
+   "contact": "",
+   "note": "상임감사 초빙 재공고 등록 2026-12-22 접수마감 2026-12-29; 2026-11-23 초빙에 이은 재공고라 공석 지속으로 판정",
+   "from_file": "delta-2154swarm"
+  },
+  {
+   "name": "(공석)",
+   "org": "중소벤처기업진흥공단",
+   "title": "상임이사 1명",
+   "layer": "공석",
+   "issue": "상임이사 소관 직무(미특정)",
+   "source_url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=400957",
+   "date": "2026-11-30",
+   "contact": "",
+   "note": "상임이사 1명 초빙 공고; 현직 상임이사 5명+부이사장 확인과 병기 — 어느 소관 자리인지는 공고에서 미특정이라 임기만료 예정 자리로 추정만 하고 확정 표기 안 함",
+   "from_file": "delta-2154swarm"
+  },
+  {
+   "name": "(공석)",
+   "org": "중소벤처기업진흥공단",
+   "title": "비상임이사 3명",
+   "layer": "공석",
+   "issue": "이사회 심의",
+   "source_url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=395358",
+   "date": "2026-09-28",
+   "contact": "",
+   "note": "비상임이사 3명 초빙 공고 등록 2026-09-28 마감 2026-10-08; 이후 선임 결과 미확인이라 공석 행으로 유지하고 델타 재확인 필요",
+   "from_file": "delta-2154swarm"
+  },
+  {
+   "name": "강석진",
+   "org": "중소벤처기업진흥공단",
+   "title": "전 이사장(제19대)",
+   "layer": "전관",
+   "issue": "중소기업 정책자금·수출·청년창업",
+   "source_url": "http://www.seobunews.com/news/articleView.html?idxno=12403",
+   "date": "2026-11-12",
+   "contact": "",
+   "note": "2026-11-12 퇴임식·이사장직 이임 보도; 재임 2023-09-01~ 후임 박재호(기존 행)와 충돌 없음. 임기 종료일 표기는 보도 간 차이 있어 병기 대상",
+   "from_file": "delta-2154swarm"
   }
  ]
 }
