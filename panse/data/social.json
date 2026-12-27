@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27 17:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-27 17:54 KST 델타 +25건 병합(3331→3356), 언급간선 +25, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-27 18:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-27 18:54 KST 델타 +23건 병합(3356→3379), 언급간선 +23, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 399,
+   "collected": 404,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2096,
+   "collected": 2109,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 728,
+   "collected": 733,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -176,9 +176,9 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 122,
+   "posts": 123,
    "platforms": {
-    "instagram": 53,
+    "instagram": 54,
     "threads": 36,
     "facebook": 29,
     "youtube": 4
@@ -188,7 +188,7 @@
     "concern": 10,
     "against": 1,
     "우려": 7,
-    "해설": 54,
+    "해설": 55,
     "반대": 1,
     "찬성": 4
    },
@@ -5089,16 +5089,21 @@
   },
   {
    "issue": "개인정보",
-   "posts": 6,
+   "posts": 12,
    "platforms": {
-    "youtube": 6
+    "youtube": 6,
+    "instagram": 3,
+    "threads": 1,
+    "facebook": 2
    },
    "stance": {
     "concern": 5,
-    "neutral": 1
+    "neutral": 1,
+    "우려": 5,
+    "반대": 1
    },
-   "likes_known": 0,
-   "comments_known": 0,
+   "likes_known": 3187,
+   "comments_known": 570,
    "top": [
     {
      "id": "soc-d0254-0007",
@@ -5325,15 +5330,17 @@
   },
   {
    "issue": "플랫폼 규제",
-   "posts": 1,
+   "posts": 2,
    "platforms": {
-    "threads": 1
+    "threads": 1,
+    "facebook": 1
    },
    "stance": {
-    "우려": 1
+    "우려": 1,
+    "반대": 1
    },
-   "likes_known": 4,
-   "comments_known": 1,
+   "likes_known": 9,
+   "comments_known": 2,
    "top": [
     {
      "id": "delta-0454-020",
@@ -61931,6 +61938,420 @@
    ],
    "checked": "2026-12-27",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-001",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "author": "킥클립",
+   "date": "2026-12-03",
+   "title": "쿠팡 ISMS-P 인증취소 절차 돌입 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1300,
+   "comments": 490,
+   "url": "https://www.instagram.com/p/Dgd_6EHBiVR/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-002",
+   "issue": "개인정보",
+   "platform": "threads",
+   "author": "haekyungcho",
+   "date": "2026-12-12",
+   "title": "쿠팡 유출 이후 개인정보 유출 일상화 우려",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 21,
+   "comments": 1,
+   "url": "https://www.threads.com/@haegyo3442/post/Dg1S_EvoFRk",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-003",
+   "issue": "개인정보",
+   "platform": "facebook",
+   "author": "정의당",
+   "date": "2026-11-06",
+   "title": "쿠팡 과징금 효력정지 비판 성명",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 46,
+   "comments": 10,
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid035c1WM5PoUaJgMCHBApcLFgjSrFmV4DTkhpP8hUrJQG7fooVkVin3Gp5JFoiBCvE5l",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-004",
+   "issue": "플랫폼 규제",
+   "platform": "facebook",
+   "author": "Cho Yongsool",
+   "date": "2026-12-09",
+   "title": "플랫폼 규제법 정무위 추진 비판 논평",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 5,
+   "comments": 1,
+   "url": "https://www.facebook.com/dreamofsuri/posts/pfbid02i5yVNReTNP8Qj74TPfiydeUneMXtguji2u8C96oJJ1h2fHCWeezxfWfSQSjJj9RBl",
+   "mentions": [
+    "더불어민주당"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-005",
+   "issue": "DSR",
+   "platform": "instagram",
+   "author": "경제한컷",
+   "date": "2026-12-27",
+   "title": "DSR 규제로 대출 한도 계산법 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhbpKRTv9y6/",
+   "mentions": [
+    "DSR"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-006",
+   "issue": "지역화폐",
+   "platform": "facebook",
+   "author": "Seungpir Seo",
+   "date": "2026-12-18",
+   "title": "지역화폐 재원 조달 방식 전환 주장",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 17,
+   "comments": null,
+   "url": "https://www.facebook.com/seungpir.seo/posts/pfbid02SFJb1ArQABX1pj8xriGwRmXgMJaW9pCd859euMCdRRxkGhbjT41buSg6oAyjL4rUl",
+   "mentions": [
+    "지역화폐"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-007",
+   "issue": "지역화폐",
+   "platform": "threads",
+   "author": "park.jinseok",
+   "date": "2026-12-22",
+   "title": "지역사랑상품권 32.6조 발행·최대 14% 할인 속보",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 23,
+   "comments": 4,
+   "url": "https://www.threads.com/@pajinnny/post/DhO6hJIDyGd",
+   "mentions": [
+    "지역사랑상품권"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-008",
+   "issue": "지역화폐",
+   "platform": "threads",
+   "author": "플스포 김동호",
+   "date": "2026-12-15",
+   "title": "설 연휴 지역화폐 조기 집행 계획 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 140,
+   "comments": 1,
+   "url": "https://www.threads.com/@ps4_justdoit/post/Dg9YBXTnzbg",
+   "mentions": [
+    "지역화폐"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-009",
+   "issue": "장애인 이동권",
+   "platform": "instagram",
+   "author": "전국장애인차별철폐연대",
+   "date": "2026-12-10",
+   "title": "이것도 노동이다 장애인 이동권 포스터",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 17,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgwLo6_j3QA/",
+   "mentions": [
+    "전국장애인차별철폐연대"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-010",
+   "issue": "장애인 이동권",
+   "platform": "facebook",
+   "author": "윤종군",
+   "date": "2026-12-09",
+   "title": "교통약자 이동편의법 전부개정안 발의",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 47,
+   "comments": 19,
+   "url": "https://www.facebook.com/yoonjongkun/posts/pfbid02szy1Ghxy5Fx1AEuCqHaZvk2J8ZxEQfMyzymerZErpvnY7XVe196hXoZD2mWeubDUl",
+   "mentions": [
+    "윤종군"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-011",
+   "issue": "장애인 이동권",
+   "platform": "threads",
+   "author": "Yisangil",
+   "date": "2026-12-22",
+   "title": "부산 지하철 장애인 이동권 시위 현장",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 10,
+   "comments": 1,
+   "url": "https://www.threads.com/@yisangworks/post/DhO-XImks_J",
+   "mentions": [
+    "전장연"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-012",
+   "issue": "장애인 이동권",
+   "platform": "instagram",
+   "author": "서미화",
+   "date": "2026-12-08",
+   "title": "장애인 권리 보장 기자회견 발언",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 260,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DgrVBpbNSPS/",
+   "mentions": [
+    "서미화"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-013",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "시사저널e",
+   "date": "2026-12-07",
+   "title": "혁신과 안전 AI 정책 토론회 현장",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dgo_c7lKyd-/",
+   "mentions": [
+    "국회도서관"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-014",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "author": "자영업 연구소",
+   "date": "2026-11-13",
+   "title": "배민 라이더·수수료 구조 소상공인 안내",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 340,
+   "comments": 83,
+   "url": "https://www.instagram.com/p/Dfqg2gsGHp5/",
+   "mentions": [
+    "배달의민족"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-015",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "author": "대한민국 국가데이터처",
+   "date": "2026-11-24",
+   "title": "외식업체 월평균 배달앱 비용 통계",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 33,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/DgHo0Blnock/",
+   "mentions": [
+    "국가데이터처"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-016",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "author": "서울시배달구 | 배달장사 1등 공식파트너",
+   "date": "2026-12-14",
+   "title": "배달앱 입점 사장님 정책 풍자 만화",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dg692gLn9Hd/",
+   "mentions": [
+    "배달앱"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-017",
+   "issue": "개인정보",
+   "platform": "facebook",
+   "author": "황교안 Hwang Kyo-ahn",
+   "date": "2026-11-26",
+   "title": "공공기관 개인정보 유출 신고 220건 인포그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 73,
+   "comments": 5,
+   "url": "https://www.facebook.com/promisehwang/posts/pfbid02ygzSqhcyf6nGYPRe9Z7fXSMbE2hGxB4vgozPd4iQK14dMF9uVFYfL7YsfSQYTJ6ol",
+   "mentions": [
+    "공공기관"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-018",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "author": "btp",
+   "date": "2026-12-08",
+   "title": "NHN 페이코 개인정보 유출 570만건 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1700,
+   "comments": 64,
+   "url": "https://www.instagram.com/p/DgrZk-fo6DE/",
+   "mentions": [
+    "페이코"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-019",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "author": "팁끌모아",
+   "date": "2026-12-20",
+   "title": "국내 주요 개인정보 유출 사고 총정리",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 47,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhKXylSkgj8/",
+   "mentions": [
+    "개인정보"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-020",
+   "issue": "DSR",
+   "platform": "threads",
+   "author": "Jinny",
+   "date": "2026-12-20",
+   "title": "2027 대출 소득 산정 규칙 변경 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@jinny100000/post/DhKh-3zHwX2",
+   "mentions": [
+    "DSR"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-021",
+   "issue": "지역화폐",
+   "platform": "instagram",
+   "author": "용혜인",
+   "date": "2026-11-30",
+   "title": "지역화폐 관련 국회 발언 현장",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 150,
+   "comments": 9,
+   "url": "https://www.instagram.com/p/DgWTpT0E3pa/",
+   "mentions": [
+    "용혜인"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-022",
+   "issue": "장애인 이동권",
+   "platform": "instagram",
+   "author": "예붕이시즌2",
+   "date": "2026-12-01",
+   "title": "64차 출근길 지하철 장애인 이동권 시위",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 3200,
+   "comments": 58,
+   "url": "https://www.instagram.com/p/DgZjVL1hLa0/",
+   "mentions": [
+    "전장연"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-023",
+   "issue": "장애인 이동권",
+   "platform": "instagram",
+   "author": "비마이너 - Be Minor",
+   "date": "2026-12-04",
+   "title": "지하철 다이인 장애인 이동권 시위 현장",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DghNE_1BSgH/",
+   "mentions": [
+    "전장연"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -84847,14 +85268,221 @@
    "platform": "facebook",
    "date": "2026-01-09",
    "url": "https://www.facebook.com/eunpyoung.joomin/posts/pfbid0nx6aoteQWGB3tzqJrN4iixiFCQM9F8Q6NbUVPjHutHjPqEVBQVoQSGndPDFrJyJal"
+  },
+  {
+   "from_": "킥클립",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "date": "2026-12-03",
+   "url": "https://www.instagram.com/p/Dgd_6EHBiVR/"
+  },
+  {
+   "from_": "haekyungcho",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "threads",
+   "date": "2026-12-12",
+   "url": "https://www.threads.com/@haegyo3442/post/Dg1S_EvoFRk"
+  },
+  {
+   "from_": "정의당",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "facebook",
+   "date": "2026-11-06",
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid035c1WM5PoUaJgMCHBApcLFgjSrFmV4DTkhpP8hUrJQG7fooVkVin3Gp5JFoiBCvE5l"
+  },
+  {
+   "from_": "Cho Yongsool",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-12-09",
+   "url": "https://www.facebook.com/dreamofsuri/posts/pfbid02i5yVNReTNP8Qj74TPfiydeUneMXtguji2u8C96oJJ1h2fHCWeezxfWfSQSjJj9RBl"
+  },
+  {
+   "from_": "경제한컷",
+   "to": "DSR",
+   "rel": "mentions",
+   "issue": "DSR",
+   "platform": "instagram",
+   "date": "2026-12-27",
+   "url": "https://www.instagram.com/reel/DhbpKRTv9y6/"
+  },
+  {
+   "from_": "Seungpir Seo",
+   "to": "지역화폐",
+   "rel": "mentions",
+   "issue": "지역화폐",
+   "platform": "facebook",
+   "date": "2026-12-18",
+   "url": "https://www.facebook.com/seungpir.seo/posts/pfbid02SFJb1ArQABX1pj8xriGwRmXgMJaW9pCd859euMCdRRxkGhbjT41buSg6oAyjL4rUl"
+  },
+  {
+   "from_": "park.jinseok",
+   "to": "지역사랑상품권",
+   "rel": "mentions",
+   "issue": "지역화폐",
+   "platform": "threads",
+   "date": "2026-12-22",
+   "url": "https://www.threads.com/@pajinnny/post/DhO6hJIDyGd"
+  },
+  {
+   "from_": "플스포 김동호",
+   "to": "지역화폐",
+   "rel": "mentions",
+   "issue": "지역화폐",
+   "platform": "threads",
+   "date": "2026-12-15",
+   "url": "https://www.threads.com/@ps4_justdoit/post/Dg9YBXTnzbg"
+  },
+  {
+   "from_": "전국장애인차별철폐연대",
+   "to": "전국장애인차별철폐연대",
+   "rel": "mentions",
+   "issue": "장애인 이동권",
+   "platform": "instagram",
+   "date": "2026-12-10",
+   "url": "https://www.instagram.com/p/DgwLo6_j3QA/"
+  },
+  {
+   "from_": "윤종군",
+   "to": "윤종군",
+   "rel": "mentions",
+   "issue": "장애인 이동권",
+   "platform": "facebook",
+   "date": "2026-12-09",
+   "url": "https://www.facebook.com/yoonjongkun/posts/pfbid02szy1Ghxy5Fx1AEuCqHaZvk2J8ZxEQfMyzymerZErpvnY7XVe196hXoZD2mWeubDUl"
+  },
+  {
+   "from_": "Yisangil",
+   "to": "전장연",
+   "rel": "mentions",
+   "issue": "장애인 이동권",
+   "platform": "threads",
+   "date": "2026-12-22",
+   "url": "https://www.threads.com/@yisangworks/post/DhO-XImks_J"
+  },
+  {
+   "from_": "서미화",
+   "to": "서미화",
+   "rel": "mentions",
+   "issue": "장애인 이동권",
+   "platform": "instagram",
+   "date": "2026-12-08",
+   "url": "https://www.instagram.com/reel/DgrVBpbNSPS/"
+  },
+  {
+   "from_": "시사저널e",
+   "to": "국회도서관",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2026-12-07",
+   "url": "https://www.instagram.com/p/Dgo_c7lKyd-/"
+  },
+  {
+   "from_": "자영업 연구소",
+   "to": "배달의민족",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "date": "2026-11-13",
+   "url": "https://www.instagram.com/p/Dfqg2gsGHp5/"
+  },
+  {
+   "from_": "대한민국 국가데이터처",
+   "to": "국가데이터처",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "date": "2026-11-24",
+   "url": "https://www.instagram.com/p/DgHo0Blnock/"
+  },
+  {
+   "from_": "서울시배달구 | 배달장사 1등 공식파트너",
+   "to": "배달앱",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "date": "2026-12-14",
+   "url": "https://www.instagram.com/p/Dg692gLn9Hd/"
+  },
+  {
+   "from_": "황교안 Hwang Kyo-ahn",
+   "to": "공공기관",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "facebook",
+   "date": "2026-11-26",
+   "url": "https://www.facebook.com/promisehwang/posts/pfbid02ygzSqhcyf6nGYPRe9Z7fXSMbE2hGxB4vgozPd4iQK14dMF9uVFYfL7YsfSQYTJ6ol"
+  },
+  {
+   "from_": "btp",
+   "to": "페이코",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "date": "2026-12-08",
+   "url": "https://www.instagram.com/p/DgrZk-fo6DE/"
+  },
+  {
+   "from_": "팁끌모아",
+   "to": "개인정보",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "date": "2026-12-20",
+   "url": "https://www.instagram.com/p/DhKXylSkgj8/"
+  },
+  {
+   "from_": "Jinny",
+   "to": "DSR",
+   "rel": "mentions",
+   "issue": "DSR",
+   "platform": "threads",
+   "date": "2026-12-20",
+   "url": "https://www.threads.com/@jinny100000/post/DhKh-3zHwX2"
+  },
+  {
+   "from_": "용혜인",
+   "to": "용혜인",
+   "rel": "mentions",
+   "issue": "지역화폐",
+   "platform": "instagram",
+   "date": "2026-11-30",
+   "url": "https://www.instagram.com/p/DgWTpT0E3pa/"
+  },
+  {
+   "from_": "예붕이시즌2",
+   "to": "전장연",
+   "rel": "mentions",
+   "issue": "장애인 이동권",
+   "platform": "instagram",
+   "date": "2026-12-01",
+   "url": "https://www.instagram.com/p/DgZjVL1hLa0/"
+  },
+  {
+   "from_": "비마이너 - Be Minor",
+   "to": "전장연",
+   "rel": "mentions",
+   "issue": "장애인 이동권",
+   "platform": "instagram",
+   "date": "2026-12-04",
+   "url": "https://www.instagram.com/p/DghNE_1BSgH/"
   }
  ],
  "totals": {
-  "posts": 3356,
+  "posts": 3379,
   "channels": 12,
   "collecting": 4,
-  "edges": 2546,
-  "generatedAt": "2026-12-27 17:54 KST",
-  "last_delta_note": "2026-12-27 17:54 KST instagram16·facebook8·threads1 신규 25건, 언급간선 +25, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 2569,
+  "generatedAt": "2026-12-27 18:54 KST",
+  "last_delta_note": "2026-12-27 18:54 KST instagram13·facebook5·threads5 신규 23건, 언급간선 +23, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
