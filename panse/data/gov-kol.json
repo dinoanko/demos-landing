@@ -1,12 +1,12 @@
 {
  "stats": {
-  "generatedAt": "2026-12-27 12:54 KST",
-  "total_rows": 1734,
+  "generatedAt": "2026-12-27 13:54 KST",
+  "total_rows": 1742,
   "by_layer": {
-   "현직": 389,
+   "현직": 392,
    "현직-실무": 1137,
-   "전관": 139,
-   "공석": 33,
+   "전관": 143,
+   "공석": 34,
    "공석-미확인": 4,
    "미확인-출석당시": 32
   },
@@ -174,9 +174,9 @@
     22
    ]
   ],
-  "vacancies": 33,
-  "current_with_source": 1523,
-  "current_total": 1526
+  "vacancies": 34,
+  "current_with_source": 1526,
+  "current_total": 1529
  },
  "people": [
   {
@@ -20986,6 +20986,102 @@
    "contact": "",
    "note": "산업통상부 임명장 전수식: 2013-09-23 임명; 재임 2013~2016은 역대 사장 명단 병기",
    "from_file": "delta-1254swarm-govkol/2026-12-27-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김준동",
+   "org": "한국남부발전",
+   "title": "사장",
+   "layer": "현직",
+   "issue": "발전사 통합·에너지전환·AX",
+   "source_url": "https://www.electimes.com/news/articleView.html?idxno=376608",
+   "date": "2026-12-24",
+   "contact": "",
+   "note": "제10대 사장; 2024-11-04 취임 임기 2027-11-03까지; 2026-12-24 태양광 준공 보도까지 현직",
+   "from_file": "2026-12-27-1354swarm"
+  },
+  {
+   "name": "서성재",
+   "org": "한국남부발전",
+   "title": "기술안전부사장(상임이사)",
+   "layer": "현직",
+   "issue": "기술·안전·갈등관리",
+   "source_url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206436",
+   "date": "2026-12-22",
+   "contact": "",
+   "note": "2026-12-22 갈등관리심의위원회에서 기술안전부사장으로 확인",
+   "from_file": "2026-12-27-1354swarm"
+  },
+  {
+   "name": "이상욱",
+   "org": "한국남부발전",
+   "title": "상임감사위원",
+   "layer": "현직",
+   "issue": "감사·청렴·내부통제",
+   "source_url": "https://www.kospo.co.kr/bbs/kospo/95/124279/113634/download.do",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "공홈 보도자료 2026-12-16 종합청렴도 2등급에서 상임감사위원으로 확인; 2025-12-31 모집공고 후 선임으로 추정",
+   "from_file": "2026-12-27-1354swarm"
+  },
+  {
+   "name": "",
+   "org": "한국남부발전",
+   "title": "비상임이사",
+   "layer": "공석",
+   "issue": "이사회 심의·의결",
+   "source_url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=400687",
+   "date": "2026-11-26",
+   "contact": "",
+   "note": "공석; 비상임이사 2명 모집공고 2026-11-26~12-04 정책브리핑; 선임 결과 미확인이라 공석으로 기록",
+   "from_file": "2026-12-27-1354swarm"
+  },
+  {
+   "name": "박영철",
+   "org": "한국남부발전",
+   "title": "경영기획부사장(상임이사)",
+   "layer": "전관",
+   "issue": "경영기획·해외사업·BESS",
+   "source_url": "https://www.kospo.co.kr/director/kospo/7/337/fileDownload.do",
+   "date": "2026-10-14",
+   "contact": "",
+   "note": "2026-06-23까지 경영기획부사장 확인; 2026-10-14 이사회가 상임이사 박OO 해임 의결하고 2026-11-24 이사회 상임이사는 서OO만 출석해 퇴임 추정; 해임 실행 공시 미확인",
+   "from_file": "2026-12-27-1354swarm"
+  },
+  {
+   "name": "신정식",
+   "org": "한국남부발전",
+   "title": "사장(제8대)",
+   "layer": "전관",
+   "issue": "친환경·공공성·에너지전환",
+   "source_url": "https://www.kmib.co.kr/article/20180308500381",
+   "date": "2018-03-08",
+   "contact": "",
+   "note": "2018-03-08 제8대 사장 취임; 재임 2018~2021은 역대 사장 명단 병기",
+   "from_file": "2026-12-27-1354swarm"
+  },
+  {
+   "name": "윤종근",
+   "org": "한국남부발전",
+   "title": "사장(제7대)",
+   "layer": "전관",
+   "issue": "발전·전력수급",
+   "source_url": "https://www.motir.go.kr/kor/article/ATCLb41cda0c5/20564/view?mno=&pageIndex=726",
+   "date": "2016-02-16",
+   "contact": "",
+   "note": "산업통상부 2016-02-16 간담회에서 사장으로 확인; 2016-01-26 취임 2017-09-20 사임은 공시 연혁 병기",
+   "from_file": "2026-12-27-1354swarm"
+  },
+  {
+   "name": "김태우",
+   "org": "한국남부발전",
+   "title": "사장(제6대)",
+   "layer": "전관",
+   "issue": "발전·해외사업",
+   "source_url": "https://www.motir.go.kr/kor/article/ATCLb41cda0c5/19231/view?mno=&pageIndex=800",
+   "date": "2015-01-08",
+   "contact": "",
+   "note": "산업통상부 임명장 전수식 2015-01-08; 임명일 2014-10-28; 재임 2014~2016은 역대 사장 명단 병기",
+   "from_file": "2026-12-27-1354swarm"
   }
  ]
 }
