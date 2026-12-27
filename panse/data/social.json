@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-28 07:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-28 07:54 KST 델타 +20건 병합(3635→3655), 언급간선 +18, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-28 08:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-28 08:54 KST 델타 +20건 병합(3655→3675), 언급간선 +19, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 459,
+   "collected": 461,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2258,
+   "collected": 2272,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 803,
+   "collected": 807,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -5022,16 +5022,19 @@
   },
   {
    "issue": "스테이블코인",
-   "posts": 6,
+   "posts": 9,
    "platforms": {
-    "youtube": 6
+    "youtube": 6,
+    "threads": 2,
+    "instagram": 1
    },
    "stance": {
     "neutral": 4,
-    "concern": 2
+    "concern": 2,
+    "해설": 3
    },
-   "likes_known": 0,
-   "comments_known": 0,
+   "likes_known": 26,
+   "comments_known": 2,
    "top": [
     {
      "id": "soc-d0254-0001",
@@ -67243,6 +67246,362 @@
    ],
    "checked": "2026-12-28",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-001",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2025-12-31",
+   "title": "쿠팡 개인정보 유출 협박 사건 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 430,
+   "comments": 22,
+   "url": "https://www.instagram.com/reel/DS7JKqHCZFD/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-002",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "author": "자유의날개2025",
+   "date": "2025-11-30",
+   "title": "쿠팡 개인정보 유출 비판 그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 18000,
+   "comments": 540,
+   "url": "https://www.instagram.com/p/DRpTP4Bkpit/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-003",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "author": "헤이뉴스 Hey.News.JTBC",
+   "date": "2025-12-03",
+   "title": "쿠팡 개인정보 유출 뉴스 카드",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 7100,
+   "comments": 470,
+   "url": "https://www.instagram.com/p/DRyK1o_jp2D/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-004",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "author": "스브스뉴스",
+   "date": "2025-12-04",
+   "title": "쿠팡 개인정보 유출 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 200,
+   "comments": 12,
+   "url": "https://www.instagram.com/p/DR0u9aik2XN/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-005",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "author": "딥 매거진",
+   "date": "2025-12-02",
+   "title": "쿠팡 공동현관 비밀번호까지 유출 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 230,
+   "comments": 9,
+   "url": "https://www.instagram.com/p/DRv_yXhE01k/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-006",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "author": "이짓매거진 izitmag",
+   "date": "2025-11-29",
+   "title": "쿠팡 개인정보 유출 규모 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 4200,
+   "comments": 230,
+   "url": "https://www.instagram.com/p/DRpDP-aidSV/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-007",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "author": "여담의 모든 것",
+   "date": "2025-11-30",
+   "title": "쿠팡 3370만 계정 개인정보 유출 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3200,
+   "comments": 340,
+   "url": "https://www.instagram.com/p/DRqly1wkpn5/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-008",
+   "issue": "스테이블코인",
+   "platform": "threads",
+   "author": "트렌더쿠",
+   "date": "2026-02-12",
+   "title": "미국 CLARITY Act 스테이블코인 규제 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 18,
+   "comments": 2,
+   "url": "https://www.threads.com/@cointheqoo/post/DUpAmpvE003",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-009",
+   "issue": "스테이블코인",
+   "platform": "instagram",
+   "author": "토큰포스트",
+   "date": "2026-10-30",
+   "title": "미국 OCC 스테이블코인 규제 발표 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DfHcpOfAaba/",
+   "mentions": [
+    "미국 통화감독청(OCC)"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-010",
+   "issue": "스테이블코인",
+   "platform": "threads",
+   "author": "HyperKR",
+   "date": "2026-04-14",
+   "title": "CLARITY Act 스테이블코인 수익 규제 브리핑",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 7,
+   "comments": null,
+   "url": "https://www.threads.com/@stakeailab/post/DXGmb3mEZP9",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-011",
+   "issue": "플랫폼/노동",
+   "platform": "facebook",
+   "author": "우원식",
+   "date": "2026-09-02",
+   "title": "배달 라이더 현장 대화 게시",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 1200,
+   "comments": 160,
+   "url": "https://www.facebook.com/wonshikw/posts/pfbid02ZCpYEoD86vcbeQNKyVLyMvdu2RYd8EKCAsbLHeC26fTDRmmKNUjuqo4LNEgmgtN8l",
+   "mentions": [
+    "우원식"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-012",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "author": "경주시",
+   "date": "2026-03-09",
+   "title": "2026 경주시 플랫폼 배달노동자 안전교육 모집",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 29,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DVpM8AdD4df/",
+   "mentions": [
+    "경주시"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-013",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "author": "서울대학교",
+   "date": "2026-11-19",
+   "title": "배달 라이더는 왜 위험하게 달릴까 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 240,
+   "comments": 4,
+   "url": "https://www.instagram.com/reel/Df6g21OpU-5/",
+   "mentions": [
+    "서울대학교"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-014",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "author": "일단라이더",
+   "date": "2026-10-30",
+   "title": "배달플랫폼노조 위원장과 라이더 단가·수수료 대화 요약",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 12,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DfGZxtNySlC/",
+   "mentions": [
+    "배달플랫폼노조"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-015",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "author": "건강천재",
+   "date": "2026-12-26",
+   "title": "배달 라이더 장시간 노동·수면 부족 경고",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 42,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhZnDBThnZ9/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-016",
+   "issue": "농산물",
+   "platform": "facebook",
+   "author": "대한민국 농림축산식품부",
+   "date": "2026-12-24",
+   "title": "농산물 가격 관련 팩트체크",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": 1,
+   "url": "https://www.facebook.com/mafrakorea/posts/pfbid025BFEuCV8RKfSrunC81rZiFsyeeSmgvc7eoUzraLobsWGnAhDh1CRSusUpWfJgW1cl",
+   "mentions": [
+    "농림축산식품부"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-017",
+   "issue": "농산물",
+   "platform": "facebook",
+   "author": "농림축산식품부장관 송미령",
+   "date": "2026-12-24",
+   "title": "농산물 가격 관련 팩트체크 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 93,
+   "comments": 19,
+   "url": "https://www.facebook.com/mafra.song/posts/pfbid032nspHfciRh5isJcffzyipwoTFGkpvoJ548jvfgNvz49xwwGj9gvdAK52Zx2G3YUfl",
+   "mentions": [
+    "농림축산식품부",
+    "송미령"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-018",
+   "issue": "농산물",
+   "platform": "facebook",
+   "author": "한국농어촌공사",
+   "date": "2026-11-13",
+   "title": "농산물 가격안정제 도입 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 120,
+   "comments": null,
+   "url": "https://www.facebook.com/krcno1/posts/pfbid0KwyeyKt3NjZkZppXBVoaeYQG7HY3qRNpoVdMrcY6GVws32TxzrnMhJXEWwr7RLQQl",
+   "mentions": [
+    "한국농어촌공사"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-019",
+   "issue": "농산물",
+   "platform": "instagram",
+   "author": "송미령",
+   "date": "2026-12-24",
+   "title": "농산물 가격 관련 팩트체크 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 34,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DhVYwCAxS_x/",
+   "mentions": [
+    "농림축산식품부",
+    "송미령"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-020",
+   "issue": "농산물",
+   "platform": "instagram",
+   "author": "국회입법조사처 NARS",
+   "date": "2026-12-22",
+   "title": "밥상 물가 체감과 실제, 그리고 대안 포럼 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhOu_S9hRsx/",
+   "mentions": [
+    "국회입법조사처"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -92715,14 +93074,185 @@
    "platform": "threads",
    "date": "2026-12-24",
    "url": "https://www.threads.com/@byeongsigjeon/post/DhUSuPwmkhk"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2025-12-31",
+   "url": "https://www.instagram.com/reel/DS7JKqHCZFD/"
+  },
+  {
+   "from_": "자유의날개2025",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2025-11-30",
+   "url": "https://www.instagram.com/p/DRpTP4Bkpit/"
+  },
+  {
+   "from_": "헤이뉴스 Hey.News.JTBC",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2025-12-03",
+   "url": "https://www.instagram.com/p/DRyK1o_jp2D/"
+  },
+  {
+   "from_": "스브스뉴스",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2025-12-04",
+   "url": "https://www.instagram.com/p/DR0u9aik2XN/"
+  },
+  {
+   "from_": "딥 매거진",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2025-12-02",
+   "url": "https://www.instagram.com/p/DRv_yXhE01k/"
+  },
+  {
+   "from_": "이짓매거진 izitmag",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2025-11-29",
+   "url": "https://www.instagram.com/p/DRpDP-aidSV/"
+  },
+  {
+   "from_": "여담의 모든 것",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2025-11-30",
+   "url": "https://www.instagram.com/p/DRqly1wkpn5/"
+  },
+  {
+   "from_": "토큰포스트",
+   "to": "미국 통화감독청(OCC)",
+   "rel": "mentions",
+   "issue": "스테이블코인",
+   "platform": "instagram",
+   "date": "2026-10-30",
+   "url": "https://www.instagram.com/reel/DfHcpOfAaba/"
+  },
+  {
+   "from_": "우원식",
+   "to": "우원식",
+   "rel": "mentions",
+   "issue": "플랫폼/노동",
+   "platform": "facebook",
+   "date": "2026-09-02",
+   "url": "https://www.facebook.com/wonshikw/posts/pfbid02ZCpYEoD86vcbeQNKyVLyMvdu2RYd8EKCAsbLHeC26fTDRmmKNUjuqo4LNEgmgtN8l"
+  },
+  {
+   "from_": "경주시",
+   "to": "경주시",
+   "rel": "mentions",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "date": "2026-03-09",
+   "url": "https://www.instagram.com/p/DVpM8AdD4df/"
+  },
+  {
+   "from_": "서울대학교",
+   "to": "서울대학교",
+   "rel": "mentions",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "date": "2026-11-19",
+   "url": "https://www.instagram.com/reel/Df6g21OpU-5/"
+  },
+  {
+   "from_": "일단라이더",
+   "to": "배달플랫폼노조",
+   "rel": "mentions",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "date": "2026-10-30",
+   "url": "https://www.instagram.com/reel/DfGZxtNySlC/"
+  },
+  {
+   "from_": "대한민국 농림축산식품부",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "농산물",
+   "platform": "facebook",
+   "date": "2026-12-24",
+   "url": "https://www.facebook.com/mafrakorea/posts/pfbid025BFEuCV8RKfSrunC81rZiFsyeeSmgvc7eoUzraLobsWGnAhDh1CRSusUpWfJgW1cl"
+  },
+  {
+   "from_": "농림축산식품부장관 송미령",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "농산물",
+   "platform": "facebook",
+   "date": "2026-12-24",
+   "url": "https://www.facebook.com/mafra.song/posts/pfbid032nspHfciRh5isJcffzyipwoTFGkpvoJ548jvfgNvz49xwwGj9gvdAK52Zx2G3YUfl"
+  },
+  {
+   "from_": "농림축산식품부장관 송미령",
+   "to": "송미령",
+   "rel": "mentions",
+   "issue": "농산물",
+   "platform": "facebook",
+   "date": "2026-12-24",
+   "url": "https://www.facebook.com/mafra.song/posts/pfbid032nspHfciRh5isJcffzyipwoTFGkpvoJ548jvfgNvz49xwwGj9gvdAK52Zx2G3YUfl"
+  },
+  {
+   "from_": "한국농어촌공사",
+   "to": "한국농어촌공사",
+   "rel": "mentions",
+   "issue": "농산물",
+   "platform": "facebook",
+   "date": "2026-11-13",
+   "url": "https://www.facebook.com/krcno1/posts/pfbid0KwyeyKt3NjZkZppXBVoaeYQG7HY3qRNpoVdMrcY6GVws32TxzrnMhJXEWwr7RLQQl"
+  },
+  {
+   "from_": "송미령",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "농산물",
+   "platform": "instagram",
+   "date": "2026-12-24",
+   "url": "https://www.instagram.com/p/DhVYwCAxS_x/"
+  },
+  {
+   "from_": "송미령",
+   "to": "송미령",
+   "rel": "mentions",
+   "issue": "농산물",
+   "platform": "instagram",
+   "date": "2026-12-24",
+   "url": "https://www.instagram.com/p/DhVYwCAxS_x/"
+  },
+  {
+   "from_": "국회입법조사처 NARS",
+   "to": "국회입법조사처",
+   "rel": "mentions",
+   "issue": "농산물",
+   "platform": "instagram",
+   "date": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhOu_S9hRsx/"
   }
  ],
  "totals": {
-  "posts": 3655,
+  "posts": 3675,
   "channels": 12,
   "collecting": 4,
-  "edges": 2830,
-  "generatedAt": "2026-12-28 07:54 KST",
-  "last_delta_note": "2026-12-28 07:54 KST instagram13·threads4·facebook3 신규 20건, 언급간선 +18, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 2849,
+  "generatedAt": "2026-12-28 08:54 KST",
+  "last_delta_note": "2026-12-28 08:54 KST instagram14·facebook4·threads2 신규 20건, 언급간선 +19, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
