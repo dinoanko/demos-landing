@@ -1,11 +1,11 @@
 {
  "stats": {
-  "generatedAt": "2026-12-27 23:54 KST",
-  "total_rows": 1837,
+  "generatedAt": "2026-12-28 00:54 KST",
+  "total_rows": 1849,
   "by_layer": {
-   "현직": 425,
-   "현직-실무": 1172,
-   "전관": 163,
+   "현직": 427,
+   "현직-실무": 1179,
+   "전관": 166,
    "공석": 40,
    "공석-미확인": 5,
    "미확인-출석당시": 32
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 40,
-  "current_with_source": 1594,
-  "current_total": 1597
+  "current_with_source": 1603,
+  "current_total": 1606
  },
  "people": [
   {
@@ -22222,6 +22222,150 @@
    "contact": "",
    "note": "2026-09-30 상임이사 3명 공모 중 2026-12-27 임명 보도에는 산재보상·의료복지 2명만 있어 디지털보험관리이사 임명 미확인; 공석 단정 아님 재확인 필요",
    "from_file": "delta-2354swarm"
+  },
+  {
+   "name": "김도일",
+   "org": "한국콘텐츠진흥원",
+   "title": "부원장",
+   "layer": "현직",
+   "issue": "K-콘텐츠 제작·수출·투자",
+   "source_url": "https://www.ajupress.com/view/20260921151270178",
+   "date": "2026-09-21",
+   "contact": "",
+   "note": "2026-09-21 부원장 임명 임기 2028-09-20까지; 전 예술경영지원센터 대표; 2026-12-10 인디게임 쇼케이스 부원장 확인",
+   "from_file": "delta-0054swarm"
+  },
+  {
+   "name": "한승훈",
+   "org": "한국콘텐츠진흥원",
+   "title": "상임감사",
+   "layer": "현직",
+   "issue": "감사·청렴·내부통제",
+   "source_url": "https://www.newspim.com/news/view/20261221000891",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "제4대 상임감사 2026-03 취임 보도; 2026-12-21 감사자문위원 위촉식 상임감사 확인",
+   "from_file": "delta-0054swarm"
+  },
+  {
+   "name": "박인남",
+   "org": "한국콘텐츠진흥원",
+   "title": "경영전략본부장",
+   "layer": "현직-실무",
+   "issue": "경영전략·조직문화",
+   "source_url": "https://member.newspim.com/news/view/20261202000553",
+   "date": "2026-12-02",
+   "contact": "",
+   "note": "2026-02-03 인사에서는 콘텐츠수출본부장이었으나 2026-11-09 인증식 사진 캡션 경영전략본부 본부장이라 하반기 전보로 병기",
+   "from_file": "delta-0054swarm"
+  },
+  {
+   "name": "권오태",
+   "org": "한국콘텐츠진흥원",
+   "title": "콘텐츠수출본부장",
+   "layer": "현직-실무",
+   "issue": "콘텐츠 수출·해외 비즈니스센터",
+   "source_url": "https://welcon.kocca.kr/en/info/business/1959703",
+   "date": "2026-12-17",
+   "contact": "",
+   "note": "공홈 보도자료 2026-12-15 필리핀 비즈니스센터 개소식 콘텐츠수출본부장 확인",
+   "from_file": "delta-0054swarm"
+  },
+  {
+   "name": "엄윤상",
+   "org": "한국콘텐츠진흥원",
+   "title": "콘텐츠IP진흥본부장",
+   "layer": "현직-실무",
+   "issue": "콘텐츠 IP·대중음악 글로벌 진출",
+   "source_url": "https://welcon.kocca.kr/ko/info/business/1959481",
+   "date": "2026-11-27",
+   "contact": "",
+   "note": "공홈 보도자료 2026-11-18~19 코리아 스포트라이트 콘텐츠IP진흥본부장 확인; 2026-02-03 인사에서는 경영전략본부장이라 하반기 전보로 병기",
+   "from_file": "delta-0054swarm"
+  },
+  {
+   "name": "구경본",
+   "org": "한국콘텐츠진흥원",
+   "title": "콘텐츠기반본부장",
+   "layer": "현직-실무",
+   "issue": "콘텐츠 기반·기업육성·투자유치",
+   "source_url": "https://www.kocca.kr/kocca/koccanews/reportview.do?nttNo=1254&menuNo=204767",
+   "date": "2026-11-06",
+   "contact": "",
+   "note": "공홈 보도자료 등록일 2026-11-06 콘텐츠기반본부장 확인",
+   "from_file": "delta-0054swarm"
+  },
+  {
+   "name": "전우영",
+   "org": "한국콘텐츠진흥원",
+   "title": "방송영상본부장",
+   "layer": "현직-실무",
+   "issue": "방송영상·OTT·공동제작",
+   "source_url": "https://www.newspim.com/news/view/20261117000859",
+   "date": "2026-11-17",
+   "contact": "",
+   "note": "2026-11-17 프리뷰 방송영상본부장 확인; 2026-12 초 스튜디오큐브 행사에서도 방송영상본부장 확인",
+   "from_file": "delta-0054swarm"
+  },
+  {
+   "name": "김성준",
+   "org": "한국콘텐츠진흥원",
+   "title": "게임신기술본부장",
+   "layer": "현직-실무",
+   "issue": "게임·신기술·인디게임",
+   "source_url": "https://game.mk.co.kr/news/it/12233538",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "2026-12-08~10 코리아 인디게임 쇼케이스 게임신기술본부장 확인",
+   "from_file": "delta-0054swarm"
+  },
+  {
+   "name": "송진",
+   "org": "한국콘텐츠진흥원",
+   "title": "정책연구본부장",
+   "layer": "현직-실무",
+   "issue": "콘텐츠산업 정책연구·전망",
+   "source_url": "https://game.donga.com/125540/",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "2026-12-10 콘텐츠산업 결산·전망 세미나 정책연구본부장 발제 확인; 2026-02에는 정책연구센터장 표기라 승격·개편 시점 미확인 병기",
+   "from_file": "delta-0054swarm"
+  },
+  {
+   "name": "조현래",
+   "org": "한국콘텐츠진흥원",
+   "title": "전 원장(제5대)",
+   "layer": "전관",
+   "issue": "K-콘텐츠 제작·수출·투자",
+   "source_url": "https://m.etnews.com/20261221000042",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "2021-09~2024-09 제5대 원장; 이후 원장 공석·직무대행 거쳐 김윤지 제6대 2026-06 취임; 2026-12-21 칼럼 전 원장 표기",
+   "from_file": "delta-0054swarm"
+  },
+  {
+   "name": "김영준",
+   "org": "한국콘텐츠진흥원",
+   "title": "전 원장(제4대)",
+   "layer": "전관",
+   "issue": "K-콘텐츠 제작·수출·투자",
+   "source_url": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=16481",
+   "date": "2017-12-29",
+   "contact": "",
+   "note": "문체부 보도자료 2017-12-29 원장 임명 임기 2017-12-29~2020-12-28; 후임 조현래 제5대",
+   "from_file": "delta-0054swarm"
+  },
+  {
+   "name": "유현석",
+   "org": "한국콘텐츠진흥원",
+   "title": "전 부원장(원장직무대행)",
+   "layer": "전관",
+   "issue": "K-콘텐츠 제작·수출·투자",
+   "source_url": "https://www.chosun.com/english/national-en/2026/06/12/FZ6MY76L6VAKHG5DLSEUBYSBKM",
+   "date": "2026-06-12",
+   "contact": "",
+   "note": "2024-09부터 1년9개월 원장직무대행(부원장); 김윤지 원장 취임 뒤 김도일 부원장 2026-09-21 임명으로 교체 확인",
+   "from_file": "delta-0054swarm"
   }
  ]
 }
