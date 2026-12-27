@@ -1,11 +1,11 @@
 {
  "stats": {
-  "generatedAt": "2026-12-27 21:54 KST",
-  "total_rows": 1816,
+  "generatedAt": "2026-12-27 22:54 KST",
+  "total_rows": 1826,
   "by_layer": {
-   "현직": 420,
-   "현직-실무": 1162,
-   "전관": 158,
+   "현직": 423,
+   "현직-실무": 1166,
+   "전관": 161,
    "공석": 40,
    "공석-미확인": 4,
    "미확인-출석당시": 32
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 40,
-  "current_with_source": 1579,
-  "current_total": 1582
+  "current_with_source": 1586,
+  "current_total": 1589
  },
  "people": [
   {
@@ -21970,6 +21970,126 @@
    "contact": "",
    "note": "2026-11-12 퇴임식·이사장직 이임 보도; 재임 2023-09-01~ 후임 박재호(기존 행)와 충돌 없음. 임기 종료일 표기는 보도 간 차이 있어 병기 대상",
    "from_file": "delta-2154swarm"
+  },
+  {
+   "name": "임종한",
+   "org": "한국보건의료인국가시험원",
+   "title": "원장(제10대)",
+   "layer": "현직",
+   "issue": "보건의료인 국가시험 총괄·미래형 시험 기반",
+   "source_url": "https://www.kuksiwon.or.kr/news/brd/m_54/view.do?seq=672&srchFr=&srchTo=&srchWord=&srchTp=0&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&etc1=",
+   "date": "2026-06-15",
+   "contact": "",
+   "note": "공식 보도자료 취임식; 임기 2026-06-15~2029-06-14; 전 인하대 의대 학장·보건대학원장; 조직도·원장소개 현직 병기",
+   "from_file": "delta-2254swarm"
+  },
+  {
+   "name": "곽숙영",
+   "org": "한국보건의료인국가시험원",
+   "title": "상임이사(사무총장)",
+   "layer": "현직-실무",
+   "issue": "기관경영·시험업무 총괄 조정",
+   "source_url": "https://www.kuksiwon.or.kr/cnt/c_3053/view.do?seq=78",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "공식 조직도 상임이사 표기(2026-12-27 확인); 사무총장소개 재임 2023-11-01~현재; 충돌 병기: 취임 보도 임기 2023-11-01~2026-10-31 만료 후에도 조직도 현직 표기 — 정관상 후임 임명까지 직무수행 또는 연임 중 어느 쪽인지 미확인; 2026-06-04 원장 직무대리 표기 확인",
+   "from_file": "delta-2254swarm"
+  },
+  {
+   "name": "나태근",
+   "org": "한국보건의료인국가시험원",
+   "title": "비상임감사",
+   "layer": "현직",
+   "issue": "업무·회계 감사",
+   "source_url": "https://www.kuksiwon.or.kr/news/brd/m_54/view.do?seq=575&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&etc1=",
+   "date": "2024-09-03",
+   "contact": "",
+   "note": "공식 보도자료 선임; 임기 2024-08-27~2027-08-26; 변호사·전 개인정보보호위원회 비상임위원",
+   "from_file": "delta-2254swarm"
+  },
+  {
+   "name": "곽순헌",
+   "org": "한국보건의료인국가시험원",
+   "title": "비상임이사(당연직·보건복지부 보건의료정책관)",
+   "layer": "현직",
+   "issue": "이사회 심의·보건의료정책 연계",
+   "source_url": "http://www.doctorstimes.com/news/articleView.html?idxno=241650",
+   "date": "2026-12-20",
+   "contact": "",
+   "note": "정관 제6조 당연직이사=보건복지부 보건의료정책관; 2026-12-20 보건의료정책관 현직 강연 보도로 실명 확인; 국시원 이사회 명단 직접 공표는 미확인이라 정관+현직 결합 판정",
+   "from_file": "delta-2254swarm"
+  },
+  {
+   "name": "배은빈",
+   "org": "한국보건의료인국가시험원",
+   "title": "경영기획본부장",
+   "layer": "현직-실무",
+   "issue": "경영기획·전략·정보공개 총괄",
+   "source_url": "https://KUKSIWON.OR.KR/cnt/c_3060/view.do?seq=83",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "공식 행정정보공개 페이지 정보공개책임관=경영기획본부장 배은빈(2026-12-27 확인); 공공데이터제공 책임관도 동일인 병기",
+   "from_file": "delta-2254swarm"
+  },
+  {
+   "name": "설미진",
+   "org": "한국보건의료인국가시험원",
+   "title": "전략기획부장(경영기획본부)",
+   "layer": "현직-실무",
+   "issue": "전략기획·국회/정부 대외협력·이사회 운영",
+   "source_url": "https://KUKSIWON.OR.KR/cnt/c_3060/view.do?seq=83",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "공식 행정정보공개 페이지 정보공개담당관=전략기획부장 설미진(2026-12-27 확인)",
+   "from_file": "delta-2254swarm"
+  },
+  {
+   "name": "박광신",
+   "org": "한국보건의료인국가시험원",
+   "title": "전산정보부장(경영기획본부)",
+   "layer": "현직-실무",
+   "issue": "전산정보·공공데이터·시험채점 데이터",
+   "source_url": "https://KUKSIWON.OR.KR/cnt/c_3057/view.do?seq=65",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "공식 공공데이터 개방 책임관 페이지 실무담당자=전산정보부장 박광신(2026-12-27 확인); 충돌 병기: 구 페이지(c_6003)에 손성호·박성호 표기 잔존 — 최신 색인 기준 박광신 채택",
+   "from_file": "delta-2254swarm"
+  },
+  {
+   "name": "배현주",
+   "org": "한국보건의료인국가시험원",
+   "title": "전 원장(제9대)",
+   "layer": "전관",
+   "issue": "보건의료인 국가시험·CBT 전환",
+   "source_url": "https://KUKSIWON.OR.KR/cnt/c_3033/view.do?seq=41",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "공식 역대 원장소개 재임 2023-02-01~2026-05-09; 충돌 병기: 취임 보도 임기 종료 2026-01-31 vs 역대소개 2026-05-09 — 연장/직무수행 사유 미확인",
+   "from_file": "delta-2254swarm"
+  },
+  {
+   "name": "이윤성",
+   "org": "한국보건의료인국가시험원",
+   "title": "전 원장(제8대)",
+   "layer": "전관",
+   "issue": "보건의료인 국가시험",
+   "source_url": "https://KUKSIWON.OR.KR/cnt/c_3033/view.do?seq=41",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "공식 역대 원장소개 재임 2019-04-22~2023-01-31",
+   "from_file": "delta-2254swarm"
+  },
+  {
+   "name": "김창휘",
+   "org": "한국보건의료인국가시험원",
+   "title": "전 원장(제7대)",
+   "layer": "전관",
+   "issue": "보건의료인 국가시험",
+   "source_url": "https://KUKSIWON.OR.KR/cnt/c_3033/view.do?seq=41",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "공식 역대 원장소개 재임 2015-12-23~2019-04-21",
+   "from_file": "delta-2254swarm"
   }
  ]
 }
