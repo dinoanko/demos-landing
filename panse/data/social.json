@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27 18:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-27 18:54 KST 델타 +23건 병합(3356→3379), 언급간선 +23, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-27 19:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-27 19:54 KST 델타 +7건 병합(3379→3386), 언급간선 +7, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 404,
+   "collected": 406,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2109,
+   "collected": 2114,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -102,10 +102,10 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 161,
+   "posts": 163,
    "platforms": {
     "facebook": 36,
-    "instagram": 92,
+    "instagram": 94,
     "threads": 24,
     "youtube": 9
    },
@@ -115,12 +115,12 @@
     "concern": 18,
     "neutral": 49,
     "해설": 54,
-    "우려": 21,
+    "우려": 23,
     "반대": 3,
     "찬성": 4
    },
-   "likes_known": 6641,
-   "comments_known": 730,
+   "likes_known": 7051,
+   "comments_known": 749,
    "top": [
     {
      "id": "soc-2914",
@@ -62352,6 +62352,132 @@
    ],
    "checked": "2026-12-27",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-001",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "통영올거제 | 통영·거제 뉴스",
+   "date": "2026-12-25",
+   "title": "한화오션 거제 조선소 산재 사망 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 260,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhXs6hFkvyl/",
+   "mentions": [
+    "한화오션"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-002",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "magazine_kr_ 매거진 코리아",
+   "date": "2026-12-09",
+   "title": "양주 산업폐기물 처리시설 야간 긴급 대응",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 150,
+   "comments": 19,
+   "url": "https://www.instagram.com/p/DgubWw_JgCH/",
+   "mentions": [
+    "양주시"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-003",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "author": "유머콕",
+   "date": "2026-12-10",
+   "title": "배달 수수료에 가게 포기하는 자영업자 호소",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 67,
+   "comments": 44,
+   "url": "https://www.instagram.com/p/DgwiKiJoKEJ/",
+   "mentions": [
+    "배달앱"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-004",
+   "issue": "DSR",
+   "platform": "threads",
+   "author": "애니원 | 월급·세금 숫자",
+   "date": "2026-12-26",
+   "title": "거주지 따라 대출 승인액 8천만원 차이 지적",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@anywon_kr/post/DhZWys5jiBO",
+   "mentions": [
+    "DSR"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-005",
+   "issue": "지역화폐",
+   "platform": "instagram",
+   "author": "이슈돋보기",
+   "date": "2026-12-03",
+   "title": "2027 지역사랑상품권 32.6조 정책 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DgeGeo7D5hl/",
+   "mentions": [
+    "지역사랑상품권"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-006",
+   "issue": "지역화폐",
+   "platform": "threads",
+   "author": "옆택스ㅣ세무 라디오 🎙️",
+   "date": "2026-12-18",
+   "title": "지역사랑상품권 국비 2.56조, 전년 2.2배",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": 1,
+   "url": "https://www.threads.com/@yup.tax/post/DhE9AqvCQlf",
+   "mentions": [
+    "지역사랑상품권"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-007",
+   "issue": "장애인 이동권",
+   "platform": "instagram",
+   "author": "소년점프",
+   "date": "2026-11-30",
+   "title": "장애인 이동권 직접 체험 영상",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 20000,
+   "comments": 150,
+   "url": "https://www.instagram.com/reel/DgXPFsbJpOv/",
+   "mentions": [
+    "장애인 이동권"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -85475,14 +85601,77 @@
    "platform": "instagram",
    "date": "2026-12-04",
    "url": "https://www.instagram.com/p/DghNE_1BSgH/"
+  },
+  {
+   "from_": "통영올거제 | 통영·거제 뉴스",
+   "to": "한화오션",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-12-25",
+   "url": "https://www.instagram.com/p/DhXs6hFkvyl/"
+  },
+  {
+   "from_": "magazine_kr_ 매거진 코리아",
+   "to": "양주시",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-12-09",
+   "url": "https://www.instagram.com/p/DgubWw_JgCH/"
+  },
+  {
+   "from_": "유머콕",
+   "to": "배달앱",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "date": "2026-12-10",
+   "url": "https://www.instagram.com/p/DgwiKiJoKEJ/"
+  },
+  {
+   "from_": "애니원 | 월급·세금 숫자",
+   "to": "DSR",
+   "rel": "mentions",
+   "issue": "DSR",
+   "platform": "threads",
+   "date": "2026-12-26",
+   "url": "https://www.threads.com/@anywon_kr/post/DhZWys5jiBO"
+  },
+  {
+   "from_": "이슈돋보기",
+   "to": "지역사랑상품권",
+   "rel": "mentions",
+   "issue": "지역화폐",
+   "platform": "instagram",
+   "date": "2026-12-03",
+   "url": "https://www.instagram.com/p/DgeGeo7D5hl/"
+  },
+  {
+   "from_": "옆택스ㅣ세무 라디오 🎙️",
+   "to": "지역사랑상품권",
+   "rel": "mentions",
+   "issue": "지역화폐",
+   "platform": "threads",
+   "date": "2026-12-18",
+   "url": "https://www.threads.com/@yup.tax/post/DhE9AqvCQlf"
+  },
+  {
+   "from_": "소년점프",
+   "to": "장애인 이동권",
+   "rel": "mentions",
+   "issue": "장애인 이동권",
+   "platform": "instagram",
+   "date": "2026-11-30",
+   "url": "https://www.instagram.com/reel/DgXPFsbJpOv/"
   }
  ],
  "totals": {
-  "posts": 3379,
+  "posts": 3386,
   "channels": 12,
   "collecting": 4,
-  "edges": 2569,
-  "generatedAt": "2026-12-27 18:54 KST",
-  "last_delta_note": "2026-12-27 18:54 KST instagram13·facebook5·threads5 신규 23건, 언급간선 +23, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 2576,
+  "generatedAt": "2026-12-27 19:54 KST",
+  "last_delta_note": "2026-12-27 19:54 KST instagram5·threads2 신규 7건, 언급간선 +7, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
