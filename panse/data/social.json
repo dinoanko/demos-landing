@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27 21:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-27 21:54 KST 델타 +21건 병합(3429→3450), 언급간선 +18, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-27 22:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-27 22:54 KST 델타 +21건 병합(3450→3471), 언급간선 +16, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 417,
+   "collected": 423,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2149,
+   "collected": 2157,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 751,
+   "collected": 758,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,10 +102,10 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 178,
+   "posts": 179,
    "platforms": {
     "facebook": 42,
-    "instagram": 102,
+    "instagram": 103,
     "threads": 25,
     "youtube": 9
    },
@@ -114,7 +114,7 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 56,
+    "해설": 57,
     "우려": 33,
     "반대": 4,
     "찬성": 6
@@ -176,11 +176,11 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 125,
+   "posts": 127,
    "platforms": {
-    "instagram": 54,
+    "instagram": 55,
     "threads": 37,
-    "facebook": 30,
+    "facebook": 31,
     "youtube": 4
    },
    "stance": {
@@ -188,7 +188,7 @@
     "concern": 10,
     "against": 1,
     "우려": 7,
-    "해설": 57,
+    "해설": 59,
     "반대": 1,
     "찬성": 4
    },
@@ -390,21 +390,21 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 78,
+   "posts": 83,
    "platforms": {
-    "instagram": 46,
-    "facebook": 22,
-    "threads": 10
+    "instagram": 48,
+    "facebook": 24,
+    "threads": 11
    },
    "stance": {
     "neutral": 18,
     "concern": 21,
-    "찬성": 2,
+    "찬성": 3,
     "해설": 19,
-    "우려": 18
+    "우려": 22
    },
-   "likes_known": 21121,
-   "comments_known": 2734,
+   "likes_known": 21661,
+   "comments_known": 2759,
    "top": [
     {
      "id": "soc-0026",
@@ -619,11 +619,11 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 67,
+   "posts": 71,
    "platforms": {
-    "instagram": 38,
-    "facebook": 17,
-    "threads": 11,
+    "instagram": 40,
+    "facebook": 18,
+    "threads": 12,
     "youtube": 1
    },
    "stance": {
@@ -632,13 +632,13 @@
     "concern": 9,
     "against": 6,
     "반대": 3,
-    "해설": 17,
-    "찬성": 6,
+    "해설": 19,
+    "찬성": 8,
     "explain": 5,
     "우려": 4
    },
-   "likes_known": 15614,
-   "comments_known": 1044,
+   "likes_known": 15649,
+   "comments_known": 1045,
    "top": [
     {
      "id": "soc-2054-022",
@@ -63616,6 +63616,370 @@
    "mentions": [],
    "checked": "2026-12-27",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-001",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-11-21",
+   "title": "AI 기본법 과태료 3천만원 일률 아님 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Df_90JKilVK/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-002",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "author": "참여연대",
+   "date": "2026-11-27",
+   "title": "쿠팡 개인정보 유출 1년 책임 요구",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 500,
+   "comments": 23,
+   "url": "https://www.facebook.com/peoplepower21/posts/pfbid0xtukYz4MYtbXJdJgcjz5ZZHeQ3PnYFWp7txYpeXQQve2C8TzUr8a4koDqZgpbYQSl",
+   "mentions": [
+    "참여연대",
+    "쿠팡"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-003",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "한창민",
+   "date": "2026-12-08",
+   "title": "의원·자영업자 공동 기자회견 플랫폼 규제",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 33,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgrZ5oRk35H/",
+   "mentions": [
+    "한창민"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-004",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "author": "법무법인 대륙아주: D&A LLC",
+   "date": "2026-12-18",
+   "title": "공정위 전자상거래법 국내대리인 지정 가이드라인",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/drajullc/posts/pfbid035dtYnnGGdoDWvJiMPhRfcMfiGVaYAfXSLHiRtvuDxNfHKbDFdcvZGxXEAJS1iAkAl",
+   "mentions": [
+    "공정거래위원회",
+    "법무법인 대륙아주"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-005",
+   "issue": "게임 확률형 규제",
+   "platform": "instagram",
+   "author": "모두의 IT",
+   "date": "2026-11-23",
+   "title": "게임위 확률형 아이템 소비자 피해 구제 역할",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgFK64hD41o/",
+   "mentions": [
+    "게임물관리위원회"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-006",
+   "issue": "지역화폐·민생지원금",
+   "platform": "threads",
+   "author": "20PERCENT",
+   "date": "2026-12-23",
+   "title": "설 지역 현금지원은 전국 단위 아님 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@20percent.co.kr/post/DhRxjy7Dqsz",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-007",
+   "issue": "지역화폐·민생지원금",
+   "platform": "facebook",
+   "author": "Wikitree - 위키트리",
+   "date": "2026-12-27",
+   "title": "설 앞 지역별 민생지원금 지급 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 72,
+   "comments": 34,
+   "url": "https://www.facebook.com/wikitree.page/posts/pfbid036mK2K12Uoedx1PcU9b24Ehq6TFhwvEze65dRWsf5NsnciFWKV8e1DEDH4rW25ZX7l",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-008",
+   "issue": "장애인 이동권·복지",
+   "platform": "facebook",
+   "author": "전장연",
+   "date": "2026-11-05",
+   "title": "지하철 장애인 이동권 시위 포스터",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 15,
+   "comments": null,
+   "url": "https://www.facebook.com/sadd420/posts/pfbid0poqUsGJk6o1atn6BXrkZyPQL2wMrVQBAmouSKRXJh8KBBgyKkL7Ri9sqF98zYc6ol",
+   "mentions": [
+    "전장연"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-009",
+   "issue": "장애인 이동권·복지",
+   "platform": "threads",
+   "author": "장애인에겐 일자리가 복지다",
+   "date": "2026-12-23",
+   "title": "교통약자 이동편의 정책 공청회 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@moongchi72/post/DhRPReviWBm",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-010",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "광주 변호사 임영빈(법무법인 씨엘 파트너)",
+   "date": "2026-12-07",
+   "title": "산재 형사 대응 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dgo9B2un9-S/",
+   "mentions": [
+    "법무법인 씨엘"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-011",
+   "issue": "AI 기본법",
+   "platform": "facebook",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-11-21",
+   "title": "AI 기본법 과태료 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/korea.ai.law/posts/pfbid02bMKWdqcCSh8Pn2X16oTg96Ho8y8SA1R2YsZjHndQkz7L6hmd5ZrgLktFkjXj62Dgl",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-012",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "참여연대",
+   "date": "2026-11-27",
+   "title": "쿠팡 개인정보 유출 1년 책임 요구",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 38,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DgPc0rJvkFn/",
+   "mentions": [
+    "참여연대",
+    "쿠팡"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-013",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "AKADIV",
+   "date": "2026-12-15",
+   "title": "개인정보 유출 보상 한미 비교",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dg9A37fhMbj/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-014",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "author": "장길우",
+   "date": "2026-11-30",
+   "title": "쿠팡 개인정보 유출 축소·징벌배상 비판 인용",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@girujang/post/DgXkCqGGLhU",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-015",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "author": "정보인권연구소 페이스북",
+   "date": "2026-11-03",
+   "title": "집단소송법 제정 촉구 10만 서명 캠페인",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/digitalrightskorea/posts/pfbid0Xxd8fKfBNGmqpecPoWgHDGhg5Vx6dL1nQAJdiTNUYahjRudFu5KzHp5NVBk2uRTol",
+   "mentions": [
+    "정보인권연구소"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-016",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "author": "해리케터 컨설팅 | 배달장사,배달앱 최적화 컨설팅",
+   "date": "2026-12-27",
+   "title": "공공배달앱 생태계 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhbxOe0MhxV/",
+   "mentions": [
+    "배달의민족",
+    "쿠팡이츠"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-017",
+   "issue": "지역화폐·민생지원금",
+   "platform": "threads",
+   "author": "💡똑테크 💸부동산•재테크•자산관리",
+   "date": "2026-12-22",
+   "title": "민생지원금 신청 전 알아야 할 3가지",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@wealth_m.jason/post/DhO7k0PD8Yd",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-018",
+   "issue": "장애인 이동권·복지",
+   "platform": "threads",
+   "author": "푸드섹서",
+   "date": "2026-12-22",
+   "title": "전장연 장애인 이동권 시위 모음",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 13,
+   "comments": 2,
+   "url": "https://www.threads.com/@rlaalswl2243/post/DhN1xlZEr_R",
+   "mentions": [
+    "전장연"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-019",
+   "issue": "장애인 이동권·복지",
+   "platform": "facebook",
+   "author": "전장연",
+   "date": "2026-11-05",
+   "title": "2027 장애인 권리예산 투쟁 전국대회 포스터",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 47,
+   "comments": null,
+   "url": "https://www.facebook.com/sadd420/posts/pfbid02Sm6QhmaNYej4yjBUp5VHB9zz7SNNvfkNCaHW5HHJ6xqQwTMxmt5DK8RLZ4pfMpdKl",
+   "mentions": [
+    "전장연"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-020",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "threads",
+   "author": "sea_wind_rock",
+   "date": "2026-12-09",
+   "title": "온라인플랫폼법 재논의·수수료 법정화 기대",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@anesim35/post/DgtRJ06ElZW",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-021",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "김해경",
+   "date": "2026-12-09",
+   "title": "전자상거래법 개정 소비자·플랫폼 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dgtf8ybyDuy/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -87342,14 +87706,158 @@
    "platform": "instagram",
    "date": "2026-12-18",
    "url": "https://www.instagram.com/reel/DhFZcVpTnXg/"
+  },
+  {
+   "from_": "참여연대",
+   "to": "참여연대",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "date": "2026-11-27",
+   "url": "https://www.facebook.com/peoplepower21/posts/pfbid0xtukYz4MYtbXJdJgcjz5ZZHeQ3PnYFWp7txYpeXQQve2C8TzUr8a4koDqZgpbYQSl"
+  },
+  {
+   "from_": "참여연대",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "date": "2026-11-27",
+   "url": "https://www.facebook.com/peoplepower21/posts/pfbid0xtukYz4MYtbXJdJgcjz5ZZHeQ3PnYFWp7txYpeXQQve2C8TzUr8a4koDqZgpbYQSl"
+  },
+  {
+   "from_": "한창민",
+   "to": "한창민",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-08",
+   "url": "https://www.instagram.com/p/DgrZ5oRk35H/"
+  },
+  {
+   "from_": "법무법인 대륙아주: D&A LLC",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-12-18",
+   "url": "https://www.facebook.com/drajullc/posts/pfbid035dtYnnGGdoDWvJiMPhRfcMfiGVaYAfXSLHiRtvuDxNfHKbDFdcvZGxXEAJS1iAkAl"
+  },
+  {
+   "from_": "법무법인 대륙아주: D&A LLC",
+   "to": "법무법인 대륙아주",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-12-18",
+   "url": "https://www.facebook.com/drajullc/posts/pfbid035dtYnnGGdoDWvJiMPhRfcMfiGVaYAfXSLHiRtvuDxNfHKbDFdcvZGxXEAJS1iAkAl"
+  },
+  {
+   "from_": "모두의 IT",
+   "to": "게임물관리위원회",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제",
+   "platform": "instagram",
+   "date": "2026-11-23",
+   "url": "https://www.instagram.com/p/DgFK64hD41o/"
+  },
+  {
+   "from_": "전장연",
+   "to": "전장연",
+   "rel": "mentions",
+   "issue": "장애인 이동권·복지",
+   "platform": "facebook",
+   "date": "2026-11-05",
+   "url": "https://www.facebook.com/sadd420/posts/pfbid0poqUsGJk6o1atn6BXrkZyPQL2wMrVQBAmouSKRXJh8KBBgyKkL7Ri9sqF98zYc6ol"
+  },
+  {
+   "from_": "광주 변호사 임영빈(법무법인 씨엘 파트너)",
+   "to": "법무법인 씨엘",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-12-07",
+   "url": "https://www.instagram.com/p/Dgo9B2un9-S/"
+  },
+  {
+   "from_": "참여연대",
+   "to": "참여연대",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-11-27",
+   "url": "https://www.instagram.com/p/DgPc0rJvkFn/"
+  },
+  {
+   "from_": "참여연대",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-11-27",
+   "url": "https://www.instagram.com/p/DgPc0rJvkFn/"
+  },
+  {
+   "from_": "장길우",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "date": "2026-11-30",
+   "url": "https://www.threads.com/@girujang/post/DgXkCqGGLhU"
+  },
+  {
+   "from_": "정보인권연구소 페이스북",
+   "to": "정보인권연구소",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "date": "2026-11-03",
+   "url": "https://www.facebook.com/digitalrightskorea/posts/pfbid0Xxd8fKfBNGmqpecPoWgHDGhg5Vx6dL1nQAJdiTNUYahjRudFu5KzHp5NVBk2uRTol"
+  },
+  {
+   "from_": "해리케터 컨설팅 | 배달장사,배달앱 최적화 컨설팅",
+   "to": "배달의민족",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "date": "2026-12-27",
+   "url": "https://www.instagram.com/reel/DhbxOe0MhxV/"
+  },
+  {
+   "from_": "해리케터 컨설팅 | 배달장사,배달앱 최적화 컨설팅",
+   "to": "쿠팡이츠",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "date": "2026-12-27",
+   "url": "https://www.instagram.com/reel/DhbxOe0MhxV/"
+  },
+  {
+   "from_": "푸드섹서",
+   "to": "전장연",
+   "rel": "mentions",
+   "issue": "장애인 이동권·복지",
+   "platform": "threads",
+   "date": "2026-12-22",
+   "url": "https://www.threads.com/@rlaalswl2243/post/DhN1xlZEr_R"
+  },
+  {
+   "from_": "전장연",
+   "to": "전장연",
+   "rel": "mentions",
+   "issue": "장애인 이동권·복지",
+   "platform": "facebook",
+   "date": "2026-11-05",
+   "url": "https://www.facebook.com/sadd420/posts/pfbid02Sm6QhmaNYej4yjBUp5VHB9zz7SNNvfkNCaHW5HHJ6xqQwTMxmt5DK8RLZ4pfMpdKl"
   }
  ],
  "totals": {
-  "posts": 3450,
+  "posts": 3471,
   "channels": 12,
   "collecting": 4,
-  "edges": 2636,
-  "generatedAt": "2026-12-27 21:54 KST",
-  "last_delta_note": "2026-12-27 21:54 KST instagram10·threads6·facebook5 신규 21건, 언급간선 +18, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 2652,
+  "generatedAt": "2026-12-27 22:54 KST",
+  "last_delta_note": "2026-12-27 22:54 KST instagram10·threads6·facebook5 신규 21건, 언급간선 +16, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
