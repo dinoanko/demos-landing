@@ -1,11 +1,11 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 07:54 KST",
-  "total_rows": 1972,
+  "generatedAt": "2026-12-28 08:54 KST",
+  "total_rows": 1992,
   "by_layer": {
-   "현직": 475,
-   "현직-실무": 1206,
-   "전관": 203,
+   "현직": 476,
+   "현직-실무": 1223,
+   "전관": 205,
    "공석": 41,
    "공석-미확인": 15,
    "미확인-출석당시": 32
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 41,
-  "current_with_source": 1678,
-  "current_total": 1681
+  "current_with_source": 1696,
+  "current_total": 1699
  },
  "people": [
   {
@@ -23842,6 +23842,246 @@
    "contact": "",
    "note": "2026-12 조희대 대법원장 탄핵심판 대리인 선임 보도",
    "from_file": "delta-0754swarm"
+  },
+  {
+   "name": "조용범",
+   "org": "기획예산처",
+   "title": "차관",
+   "layer": "현직",
+   "issue": "예산·기금 편성 총괄·중장기 국가발전전략·재정집행",
+   "source_url": "https://www.korea.kr/briefing/presidentView.do?newsId=148968430",
+   "date": "2026-07-20",
+   "contact": "",
+   "note": "2026-07-20 예산실장에서 차관 임명(청와대 브리핑); 2026-12-16 재정성과위원회 주재로 현직 재확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "강영규",
+   "org": "기획예산처",
+   "title": "미래전략기획실장",
+   "layer": "현직-실무",
+   "issue": "중장기 국가발전전략·성과공유형 재정전환",
+   "source_url": "https://www.yna.co.kr/view/AKR20261209147900002",
+   "date": "2026-12-09",
+   "contact": "",
+   "note": "2026-01-02 실장급 인사로 임명; 2026-12-09 TF 킥오프 주재로 현직 확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "김명중",
+   "org": "기획예산처",
+   "title": "예산실장",
+   "layer": "현직-실무",
+   "issue": "예산 편성 총괄·미래대응기금",
+   "source_url": "https://www.yna.co.kr/view/AKR20261212045800002",
+   "date": "2026-12-12",
+   "contact": "",
+   "note": "2026-09-16 기획조정실장에서 예산실장 임명; 2026-12-12 현직 확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "정향우",
+   "org": "기획예산처",
+   "title": "기획조정실장",
+   "layer": "현직-실무",
+   "issue": "기획·재정담당·국회 협력 총괄",
+   "source_url": "https://www.pedien.com/html/view.php?idx=1260591",
+   "date": "2026-12-02",
+   "contact": "",
+   "note": "2026-12-01 지자체장 면담 기사에서 기획조정실장으로 확인; 임명일 미확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "박봉용",
+   "org": "기획예산처",
+   "title": "행정국방예산심의관",
+   "layer": "현직-실무",
+   "issue": "행정·국방 분야 예산 심의",
+   "source_url": "https://www.yna.co.kr/view/AKR20261212045800002",
+   "date": "2026-12-12",
+   "contact": "",
+   "note": "2026-01 재정성과국장→2026-02 정책기획관(기조실장 직무대리)→2026-12 행정국방예산심의관으로 확인(보직 이동)",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "박창환",
+   "org": "기획예산처",
+   "title": "예산총괄심의관",
+   "layer": "현직-실무",
+   "issue": "예산 총괄 심의",
+   "source_url": "https://www.breaknews.com/1236772",
+   "date": "2026-09-15",
+   "contact": "",
+   "note": "2026-02-25 예산총괄심의관 직무대리 인사; 2026-09 예산총괄심의관으로 확인(직무대리 해제 시점 미확인)",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "김태곤",
+   "org": "기획예산처",
+   "title": "경제예산심의관",
+   "layer": "현직-실무",
+   "issue": "경제 분야 예산 심의",
+   "source_url": "https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=66301&listUpdtDt=2026-06-04++10:00&menuSeq=971&bbsSeq=10",
+   "date": "2026-04-23",
+   "contact": "",
+   "note": "2026-01 정책기획관 직무대리→2026-02 경제예산심의관 직무대리→2026-04 경제예산심의관으로 활동 확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "이병연",
+   "org": "기획예산처",
+   "title": "통합성장정책관",
+   "layer": "현직-실무",
+   "issue": "포용·인구·상생협력 전략·지역거점",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794504",
+   "date": "2026-12-15",
+   "contact": "",
+   "note": "2026-01-02 통합성장정책관 직무대리 인사; 2026-12-15 간담회 주재로 현직 확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "천재호",
+   "org": "기획예산처",
+   "title": "성장기획정책관",
+   "layer": "현직-실무",
+   "issue": "미래전략·혁신경제전환·탄소중립",
+   "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57113&type=summary",
+   "date": "2026-08-13",
+   "contact": "",
+   "note": "2026-01-02 직위명칭 변경 인사; 2026-08-13 국회 회의록 출석으로 확인; 12월 현직 여부는 미확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "장문선",
+   "org": "기획예산처",
+   "title": "재정혁신정책관",
+   "layer": "현직-실무",
+   "issue": "재정혁신·지속가능재정",
+   "source_url": "https://www.khan.co.kr/article/202601041432011",
+   "date": "2026-01-04",
+   "contact": "",
+   "note": "2026-01-02 직위명칭 변경 인사로 확인; 하반기 현직 여부 미확인(델타 재확인 필요)",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "이용욱",
+   "org": "기획예산처",
+   "title": "재정참여정책관",
+   "layer": "현직-실무",
+   "issue": "재정 참여·국민참여예산",
+   "source_url": "https://www.khan.co.kr/article/202602251448001",
+   "date": "2026-02-25",
+   "contact": "",
+   "note": "2026-02-25 국장급 인사로 확인; 하반기 현직 여부 미확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "정창길",
+   "org": "기획예산처",
+   "title": "재정성과국장",
+   "layer": "현직-실무",
+   "issue": "재정성과관리·재정투자 심의",
+   "source_url": "https://www.khan.co.kr/article/202602251448001",
+   "date": "2026-02-25",
+   "contact": "",
+   "note": "2026-01 재정참여정책관→2026-02 재정성과국장; 하반기 현직 여부 미확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "오은실",
+   "org": "기획예산처",
+   "title": "복권위원회사무처장",
+   "layer": "현직-실무",
+   "issue": "복권 및 복권기금 사무",
+   "source_url": "https://www.khan.co.kr/article/202602251448001",
+   "date": "2026-02-25",
+   "contact": "",
+   "note": "2026-02-25 국장급 인사로 확인; 하반기 현직 여부 미확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "남경철",
+   "org": "기획예산처",
+   "title": "복지안전예산심의관",
+   "layer": "현직-실무",
+   "issue": "복지·안전 분야 예산 심의",
+   "source_url": "https://www.ajunews.com/search?page=3&sdate=2026.01.11&edate=2026.07.11&q=%EA%B8%B0%ED%9A%8D%EC%B2%98&dateview=3&ds=&writer=&writerId=&search_gubun=A",
+   "date": "2026-05-27",
+   "contact": "",
+   "note": "2026-05-27 간담회 발언으로 확인; 일부 기사 표기 복지예산심의관과 병기; 하반기 현직 여부 미확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "박문규",
+   "org": "기획예산처",
+   "title": "대변인(직무대리)",
+   "layer": "현직-실무",
+   "issue": "홍보·대변",
+   "source_url": "https://www.khan.co.kr/article/202601041432011",
+   "date": "2026-01-04",
+   "contact": "",
+   "note": "2026-01-02 국장급 직무대리 인사; 정식 대변인 임명 여부·현직 여부 미확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "김정애",
+   "org": "기획예산처",
+   "title": "예산정책과장",
+   "layer": "현직-실무",
+   "issue": "예산정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261212045800002",
+   "date": "2026-12-12",
+   "contact": "",
+   "note": "과장급 실무 디렉팅 층; 2026-12 닮고 싶은 상사 선정으로 현직 확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "진민규",
+   "org": "기획예산처",
+   "title": "국민복지예산과장",
+   "layer": "현직-실무",
+   "issue": "국민복지 예산",
+   "source_url": "https://www.yna.co.kr/view/AKR20261212045800002",
+   "date": "2026-12-12",
+   "contact": "",
+   "note": "과장급 실무 디렉팅 층; 2026-12 현직 확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "김건민",
+   "org": "기획예산처",
+   "title": "기금운용혁신과장",
+   "layer": "현직-실무",
+   "issue": "기금운용 혁신",
+   "source_url": "https://www.yna.co.kr/view/AKR20261212045800002",
+   "date": "2026-12-12",
+   "contact": "",
+   "note": "과장급 실무 디렉팅 층; 2026-12 현직 확인",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "임기근",
+   "org": "기획예산처",
+   "title": "전 차관(장관 직무대행 겸임)",
+   "layer": "전관",
+   "issue": "예산·재정정책 조정",
+   "source_url": "https://www.korea.kr/briefing/presidentView.do?newsId=148967973",
+   "date": "2026-07-10",
+   "contact": "",
+   "note": "초대 차관(2026-01-02~07-10)·장관 직무대행; 2026-07-10 국무조정실장 임명(기존 장부에 국조실장 현직 행 별도 존재); 일부 기사 10월 이동 표기는 청와대 브리핑 7월10일과 충돌해 브리핑 기준",
+   "from_file": "delta-0854swarm"
+  },
+  {
+   "name": "이혜훈",
+   "org": "기획예산처",
+   "title": "장관 후보자(지명 철회)",
+   "layer": "전관",
+   "issue": "재정정책",
+   "source_url": "https://www.koreatimes.co.kr/southkorea/politics/20260125/president-withdraws-nomination-of-budget-minister-candidate",
+   "date": "2026-01-25",
+   "contact": "",
+   "note": "2025-12-28 초대 장관 후보 지명→2026-01-25 지명 철회로 취임하지 않음; 장관 공석은 박홍근 장관 취임(2026-03-25)까지 지속",
+   "from_file": "delta-0854swarm"
   }
  ]
 }
