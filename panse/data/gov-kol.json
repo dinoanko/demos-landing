@@ -1,13 +1,13 @@
 {
  "stats": {
-  "generatedAt": "2026-12-27 22:54 KST",
-  "total_rows": 1826,
+  "generatedAt": "2026-12-27 23:54 KST",
+  "total_rows": 1837,
   "by_layer": {
-   "현직": 423,
-   "현직-실무": 1166,
-   "전관": 161,
+   "현직": 425,
+   "현직-실무": 1172,
+   "전관": 163,
    "공석": 40,
-   "공석-미확인": 4,
+   "공석-미확인": 5,
    "미확인-출석당시": 32
   },
   "current_by_org_top": [
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 40,
-  "current_with_source": 1586,
-  "current_total": 1589
+  "current_with_source": 1594,
+  "current_total": 1597
  },
  "people": [
   {
@@ -22090,6 +22090,138 @@
    "contact": "",
    "note": "공식 역대 원장소개 재임 2015-12-23~2019-04-21",
    "from_file": "delta-2254swarm"
+  },
+  {
+   "name": "정명자",
+   "org": "근로복지공단",
+   "title": "산재보상이사(상임이사)",
+   "layer": "현직",
+   "issue": "산재보상·요양·급여·재활",
+   "source_url": "https://www.yna.co.kr/view/AKR20261224128900530",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "2026-12-27 상임이사 임명 보도; 공모직위 주요직무는 고용노동부 2026-09-30 공고 기준",
+   "from_file": "delta-2354swarm"
+  },
+  {
+   "name": "오장근",
+   "org": "근로복지공단",
+   "title": "의료복지이사(상임이사)",
+   "layer": "현직",
+   "issue": "의료사업·직영병원·퇴직연금·저소득근로자 생활안정",
+   "source_url": "https://www.yna.co.kr/view/AKR20261224128900530",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "2026-12-27 상임이사 임명 보도; 과거 산업재해보상보험심사위원회 상임위원 전보 이력",
+   "from_file": "delta-2354swarm"
+  },
+  {
+   "name": "서윤석",
+   "org": "근로복지공단",
+   "title": "디지털혁신본부장",
+   "layer": "현직-실무",
+   "issue": "디지털·데이터",
+   "source_url": "https://moel.go.kr/common/downloadFile.do?file_seq=20261202662&bbs_seq=20463&bbs_id=12&file_ext=pdf",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "고용노동부 2026-12-23 보도자료 담당 책임자 본부장 서윤석; 직위명은 2024-07-01 전보 디지털혁신본부장 기준이라 현 직위명 재확인 필요",
+   "from_file": "delta-2354swarm"
+  },
+  {
+   "name": "김광수",
+   "org": "근로복지공단",
+   "title": "기획조정본부장",
+   "layer": "현직-실무",
+   "issue": "기획조정·예산",
+   "source_url": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0035&disclosureNo=&reportFormRootNo=3160",
+   "date": "2026-04-13",
+   "contact": "",
+   "note": "ALIO 2026년 1/4분기 공시 감독자 기획조정실 김광수; 본부장 직위명은 2024-07-01 전보 기준",
+   "from_file": "delta-2354swarm"
+  },
+  {
+   "name": "정순근",
+   "org": "근로복지공단",
+   "title": "감사실장",
+   "layer": "현직-실무",
+   "issue": "감사",
+   "source_url": "https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0035&disclosureNo=&reportFormRootNo=3160",
+   "date": "2026-04-13",
+   "contact": "",
+   "note": "ALIO 2026년 1/4분기 공시 확인자 감사실 정순근; 감사실장 직위명은 2024-07-01 전보 기준",
+   "from_file": "delta-2354swarm"
+  },
+  {
+   "name": "조보현",
+   "org": "근로복지공단",
+   "title": "산업재해보상보험심사위원회 상임위원(본부장)",
+   "layer": "현직-실무",
+   "issue": "산재심사",
+   "source_url": "https://www.seoul.co.kr:8888/index.php?keyword=%EA%B0%95%EB%B3%91%EB%A1%9C",
+   "date": "2026-10-23",
+   "contact": "",
+   "note": "서울신문 인사 2026-10-23 본부장 임명",
+   "from_file": "delta-2354swarm"
+  },
+  {
+   "name": "정용택",
+   "org": "근로복지공단",
+   "title": "산업재해보상보험심사위원회 위원장(본부장)",
+   "layer": "현직-실무",
+   "issue": "산재심사",
+   "source_url": "https://www.seoul.co.kr:8888/index.php?keyword=%EA%B0%95%EB%B3%91%EB%A1%9C",
+   "date": "2026-10-23",
+   "contact": "",
+   "note": "서울신문 인사 2026-10-23 본부장 전보",
+   "from_file": "delta-2354swarm"
+  },
+  {
+   "name": "송재영",
+   "org": "근로복지공단",
+   "title": "정보시스템실장(본부장)",
+   "layer": "현직-실무",
+   "issue": "정보시스템",
+   "source_url": "https://www.seoul.co.kr:8888/index.php?keyword=+%EC%98%88%EC%88%A0%EA%B7%B9%EC%9E%A5%EC%9E%A5",
+   "date": "2026-12-09",
+   "contact": "",
+   "note": "서울신문 인사 2026-12-09 본부장 정보시스템실장",
+   "from_file": "delta-2354swarm"
+  },
+  {
+   "name": "박종길",
+   "org": "근로복지공단",
+   "title": "전 이사장(제10대)",
+   "layer": "전관",
+   "issue": "산재보상·고용보험",
+   "source_url": "https://www.yna.co.kr/view/AKR20261222150100530",
+   "date": "2026-12-22",
+   "contact": "",
+   "note": "퇴임한 전 이사장으로 재산공개 보도; 임기만료 2026-05-29 이후 후임 박승흡 2026-09-30 취임",
+   "from_file": "delta-2354swarm"
+  },
+  {
+   "name": "강순희",
+   "org": "근로복지공단",
+   "title": "전 이사장(제9대)",
+   "layer": "전관",
+   "issue": "산재보험·근로복지",
+   "source_url": "https://chwho.co.kr/BP?command=mobile_view&num=453545",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "2020년 취임 첫 민간 출신; 후임 박종길 거쳐 박승흡 제11대",
+   "from_file": "delta-2354swarm"
+  },
+  {
+   "name": "",
+   "org": "근로복지공단",
+   "title": "디지털보험관리이사(상임이사)",
+   "layer": "공석-미확인",
+   "issue": "고용·산재보험 적용·가입·보험료 부과징수·정보화",
+   "source_url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=395642",
+   "date": "2026-09-30",
+   "contact": "",
+   "note": "2026-09-30 상임이사 3명 공모 중 2026-12-27 임명 보도에는 산재보상·의료복지 2명만 있어 디지털보험관리이사 임명 미확인; 공석 단정 아님 재확인 필요",
+   "from_file": "delta-2354swarm"
   }
  ]
 }
