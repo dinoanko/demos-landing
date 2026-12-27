@@ -1,11 +1,11 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 00:54 KST",
-  "total_rows": 1849,
+  "generatedAt": "2026-12-28 01:54 KST",
+  "total_rows": 1860,
   "by_layer": {
-   "현직": 427,
-   "현직-실무": 1179,
-   "전관": 166,
+   "현직": 429,
+   "현직-실무": 1181,
+   "전관": 173,
    "공석": 40,
    "공석-미확인": 5,
    "미확인-출석당시": 32
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 40,
-  "current_with_source": 1603,
-  "current_total": 1606
+  "current_with_source": 1607,
+  "current_total": 1610
  },
  "people": [
   {
@@ -22366,6 +22366,138 @@
    "contact": "",
    "note": "2024-09부터 1년9개월 원장직무대행(부원장); 김윤지 원장 취임 뒤 김도일 부원장 2026-09-21 임명으로 교체 확인",
    "from_file": "delta-0054swarm"
+  },
+  {
+   "name": "이상훈",
+   "org": "한국공정거래조정원",
+   "title": "부원장",
+   "layer": "현직",
+   "issue": "분쟁조정·연구교류 총괄",
+   "source_url": "https://www.kca.go.kr/kca/sub.do?menukey=5085&mode=view&no=1004487527&page=2",
+   "date": "2026-07-01",
+   "contact": "",
+   "note": "한국소비자원 공동 정책 심포지엄 축사자로 부원장 확인",
+   "from_file": "delta-0154swarm"
+  },
+  {
+   "name": "홍대원",
+   "org": "한국공정거래조정원",
+   "title": "공정거래분쟁조정협의회 위원장",
+   "layer": "현직",
+   "issue": "공정거래·약관 분쟁조정",
+   "source_url": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=47828&searchCtgry=01%2C02",
+   "date": "2026-07-31",
+   "contact": "",
+   "note": "2026-01-18 약관분쟁조정협의회 위원장으로도 확인돼 겸임 여부 병기 필요",
+   "from_file": "delta-0154swarm"
+  },
+  {
+   "name": "김도엽",
+   "org": "한국공정거래조정원",
+   "title": "분쟁조정1실장",
+   "layer": "현직-실무",
+   "issue": "공정거래·가맹·유통 분쟁조정",
+   "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=156761303",
+   "date": "2026-05-13",
+   "contact": "",
+   "note": "2025년 분쟁조정 현황 브리핑 답변자로 확인",
+   "from_file": "delta-0154swarm"
+  },
+  {
+   "name": "정연홍",
+   "org": "한국공정거래조정원",
+   "title": "기획조정실장",
+   "layer": "현직-실무",
+   "issue": "기획·예산·교육홍보·CP등급평가",
+   "source_url": "https://www.jipyong.com/a/250610_kofair_vol.07.pdf",
+   "date": "2025-06",
+   "contact": "",
+   "note": "조정원 간행물 공정한 동행 Vol.07 총괄로 확인; 2026년 현직 지속은 미확인",
+   "from_file": "delta-0154swarm"
+  },
+  {
+   "name": "최영근",
+   "org": "한국공정거래조정원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "분쟁조정·상생협력 총괄",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156759936",
+   "date": "2026-05-06",
+   "contact": "",
+   "note": "2026-05-06까지 원장 확인; 제7대 김정기 2026-05-29 취임으로 전관 전환",
+   "from_file": "delta-0154swarm"
+  },
+  {
+   "name": "김형배",
+   "org": "한국공정거래조정원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "분쟁조정·중소사업자 피해구제",
+   "source_url": "https://www.asiae.co.kr/lang/print.htm?idxno=2023010215105319253&lang=en",
+   "date": "2023-01-02",
+   "contact": "",
+   "note": "원장 신년사 확인; 후임 최영근 체제로 전관",
+   "from_file": "delta-0154swarm"
+  },
+  {
+   "name": "신호현",
+   "org": "한국공정거래조정원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "초기 분쟁조정·시장연구",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=155723381",
+   "date": "2011-02-22",
+   "contact": "",
+   "note": "2008년 개원기 원장; 2011-02-22 보도자료에서도 원장 확인",
+   "from_file": "delta-0154swarm"
+  },
+  {
+   "name": "차준영",
+   "org": "한국공정거래조정원",
+   "title": "전 사무국장 겸 상임이사",
+   "layer": "전관",
+   "issue": "사무국·이사회 운영",
+   "source_url": "https://dataset.nanet.go.kr/meeting/detail?conferNum=037507&totalCount=0",
+   "date": "2008-10-09",
+   "contact": "",
+   "note": "2008년 국정감사 간부 소개에서 확인",
+   "from_file": "delta-0154swarm"
+  },
+  {
+   "name": "박재걸",
+   "org": "한국공정거래조정원",
+   "title": "전 부원장",
+   "layer": "전관",
+   "issue": "분쟁조정·연구 총괄",
+   "source_url": "https://www.kca.go.kr/home/sub.do?menukey=6081&mode=view&no=1003345751&page=12",
+   "date": "2022-08-25",
+   "contact": "",
+   "note": "소비자원 공동 연구성과 발표회 축사자로 부원장 확인; 현 부원장 이상훈으로 전관",
+   "from_file": "delta-0154swarm"
+  },
+  {
+   "name": "복홍석",
+   "org": "한국공정거래조정원",
+   "title": "전 공정거래연구센터장",
+   "layer": "전관",
+   "issue": "공정거래 정책연구·경쟁영향분석·경제분석",
+   "source_url": "https://www.ajunews.com/search?page=2&sdate=2025.10.12&edate=2026.04.12&q=%EB%82%B4%EB%B6%80%EA%B1%B0%EB%9E%98&dateview=3&ds=&writer=&writerId=&search_gubun=A",
+   "date": "2026-02-02",
+   "contact": "",
+   "note": "전 센터장으로 법무법인 태평양 전문위원 영입 보도; 원문 URL이 검색 페이지라 재확인 필요",
+   "from_file": "delta-0154swarm"
+  },
+  {
+   "name": "김건식",
+   "org": "한국공정거래조정원",
+   "title": "전 공정거래연구센터장",
+   "layer": "전관",
+   "issue": "온라인플랫폼 분쟁조정 연구",
+   "source_url": "https://www.kca.go.kr:443/search/index.do?page=122&kwd=분쟁조정&kwd=분쟁조정&rsrch=N&srchopt=3&srchsite=&srchsort=&srchrng=&srchdty=&srchsdt=1987-07-01&srchedt=2026-10-23",
+   "date": "2022-08-25",
+   "contact": "",
+   "note": "2022년 공동 발표회에서 센터장 확인; 이후 복홍석 등 후임으로 전관",
+   "from_file": "delta-0154swarm"
   }
  ]
 }
