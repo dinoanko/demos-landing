@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-28 06:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-28 06:54 KST 델타 +20건 병합(3615→3635), 언급간선 +25, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-28 07:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-28 07:54 KST 델타 +20건 병합(3635→3655), 언급간선 +18, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 455,
+   "collected": 459,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2245,
+   "collected": 2258,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 800,
+   "collected": 803,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,10 +102,10 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 200,
+   "posts": 201,
    "platforms": {
     "facebook": 50,
-    "instagram": 113,
+    "instagram": 114,
     "threads": 28,
     "youtube": 9
    },
@@ -114,7 +114,7 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 68,
+    "해설": 69,
     "우려": 40,
     "반대": 4,
     "찬성": 9
@@ -245,21 +245,21 @@
   },
   {
    "issue": "가계대출·DSR 규제(신규 후보)",
-   "posts": 107,
+   "posts": 108,
    "platforms": {
-    "instagram": 84,
+    "instagram": 85,
     "threads": 17,
     "facebook": 6
    },
    "stance": {
     "neutral": 20,
     "concern": 8,
-    "우려": 15,
+    "우려": 16,
     "해설": 56,
     "explain": 8
    },
-   "likes_known": 21241,
-   "comments_known": 7745,
+   "likes_known": 21292,
+   "comments_known": 7784,
    "top": [
     {
      "id": "soc-2044",
@@ -391,9 +391,9 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 104,
+   "posts": 105,
    "platforms": {
-    "instagram": 63,
+    "instagram": 64,
     "facebook": 26,
     "threads": 14,
     "youtube": 1
@@ -403,7 +403,7 @@
     "concern": 21,
     "찬성": 3,
     "해설": 31,
-    "우려": 31
+    "우려": 32
    },
    "likes_known": 36997,
    "comments_known": 4855,
@@ -621,10 +621,10 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 90,
+   "posts": 91,
    "platforms": {
     "instagram": 51,
-    "facebook": 24,
+    "facebook": 25,
     "threads": 14,
     "youtube": 1
    },
@@ -634,12 +634,12 @@
     "concern": 9,
     "against": 6,
     "반대": 4,
-    "해설": 28,
+    "해설": 29,
     "찬성": 15,
     "explain": 5,
     "우려": 6
    },
-   "likes_known": 22605,
+   "likes_known": 22612,
    "comments_known": 1559,
    "top": [
     {
@@ -700,23 +700,23 @@
   },
   {
    "issue": "방산수출·방위산업(신규 후보)",
-   "posts": 55,
+   "posts": 56,
    "platforms": {
     "facebook": 21,
     "instagram": 28,
-    "threads": 6
+    "threads": 7
    },
    "stance": {
     "neutral": 13,
     "concern": 2,
     "for": 4,
     "찬성": 14,
-    "해설": 12,
+    "해설": 13,
     "우려": 2,
     "explain": 8
    },
    "likes_known": 32278,
-   "comments_known": 1029,
+   "comments_known": 1030,
    "top": [
     {
      "id": "soc-1345",
@@ -776,9 +776,9 @@
   },
   {
    "issue": "농어업·직불금(신규 후보)",
-   "posts": 54,
+   "posts": 57,
    "platforms": {
-    "instagram": 38,
+    "instagram": 41,
     "facebook": 15,
     "threads": 1
    },
@@ -786,11 +786,11 @@
     "neutral": 12,
     "concern": 5,
     "해설": 25,
-    "찬성": 1,
-    "우려": 1,
+    "찬성": 3,
+    "우려": 2,
     "explain": 10
    },
-   "likes_known": 1856,
+   "likes_known": 1890,
    "comments_known": 106,
    "top": [
     {
@@ -917,10 +917,10 @@
   },
   {
    "issue": "가상자산·금융소비자",
-   "posts": 54,
+   "posts": 55,
    "platforms": {
     "facebook": 13,
-    "instagram": 29,
+    "instagram": 30,
     "threads": 12
    },
    "stance": {
@@ -930,7 +930,7 @@
     "explain": 7,
     "for": 2,
     "우려": 2,
-    "해설": 2,
+    "해설": 3,
     "찬성": 2
    },
    "likes_known": 1608,
@@ -66893,6 +66893,356 @@
    ],
    "checked": "2026-12-28",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-001",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "명지미디어센터",
+   "date": "2026-11-20",
+   "title": "쿠팡 개인정보 유출, 한국 개인정보 보호의 균열",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Df80HADHRMX/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-002",
+   "issue": "반도체 수출통제(신규 후보)",
+   "platform": "threads",
+   "author": "은호레터",
+   "date": "2026-12-23",
+   "title": "미국 반도체 수출통제 현대화법, Citi 분석",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 26,
+   "comments": 1,
+   "url": "https://www.threads.com/@eunho.letter/post/DhSEi2xEzvc",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-003",
+   "issue": "반도체 수출통제(신규 후보)",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2026-12-23",
+   "title": "미 하원, 대중국 반도체 수출통제 강화법안 331-0 통과",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 400,
+   "comments": 44,
+   "url": "https://www.instagram.com/reel/DhSGL95Arab/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-004",
+   "issue": "반도체 수출통제(신규 후보)",
+   "platform": "facebook",
+   "author": "이준석",
+   "date": "2026-11-30",
+   "title": "미국 MATCH Act, 중국 내 ASML 장비 가동 중단 가능성",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 410,
+   "comments": 39,
+   "url": "https://www.facebook.com/junseokandylee/posts/pfbid02PrbbqNdJphzcVVTdh6kjEr41bSk23xiyovLCNBSWC3C8ahLaXZUWC9q3xYQpALWUl",
+   "mentions": [
+    "이준석",
+    "ASML"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-005",
+   "issue": "반도체 수출통제(신규 후보)",
+   "platform": "threads",
+   "author": "머니칸 | 주식 투자 경제",
+   "date": "2026-12-27",
+   "title": "삼성전자·SK하이닉스가 12월 31일을 주시하는 이유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 4,
+   "comments": 2,
+   "url": "https://www.threads.com/@moneytalk_kr_official/post/DhdCiCgjfoK",
+   "mentions": [
+    "삼성전자",
+    "SK하이닉스"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-006",
+   "issue": "반도체 수출통제(신규 후보)",
+   "platform": "instagram",
+   "author": "정보통",
+   "date": "2026-12-27",
+   "title": "미국의 대중국 반도체 수출 제한 강화 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhcCp9fD76X/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-007",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "author": "대한민국 방송미디어통신위원회",
+   "date": "2026-12-10",
+   "title": "구글·애플 인앱결제 강제 구조 설명",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 7,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/2381487302587917/",
+   "mentions": [
+    "방송미디어통신위원회",
+    "구글",
+    "애플"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-008",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "김연웅",
+   "date": "2026-12-26",
+   "title": "중대재해처벌법 대법원 양형기준 권고안 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhZXJKZoCv0/",
+   "mentions": [
+    "대법원 양형위원회"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-009",
+   "issue": "가상자산·금융소비자",
+   "platform": "instagram",
+   "author": "플러스랩 | 청약·지원금·재테크",
+   "date": "2026-12-05",
+   "title": "가상자산 과세 법안 동향 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgkisRbSNOr/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-010",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "돈나무가 자란다 l 재테크·신혼부부·생활꿀팁",
+   "date": "2026-11-16",
+   "title": "내년 주택담보대출 규제 강화안 정리",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 51,
+   "comments": 39,
+   "url": "https://www.instagram.com/p/DfxG5uro7_Q/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-011",
+   "issue": "방산수출·방위산업(신규 후보)",
+   "platform": "threads",
+   "author": "세모이",
+   "date": "2026-12-23",
+   "title": "미국 무기 기술 장벽 완화, 한국 방산 영향",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@semoee_/post/DhQU5IQiY5b",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-012",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "author": "가축위생방역지원본부",
+   "date": "2026-11-03",
+   "title": "농산물가격안정제 도입 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfRSZUYReVX/",
+   "mentions": [
+    "농림축산식품부"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-013",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "author": "국립종자원",
+   "date": "2026-11-04",
+   "title": "농산물가격안정제 도입, 생산비 이하 하락 시 지원",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 14,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfTpm1CAa6M/",
+   "mentions": [
+    "농림축산식품부",
+    "국립종자원"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-014",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "author": "목포MBC뉴스",
+   "date": "2026-11-16",
+   "title": "농산물 가격안정제 지원은 단 두 품목",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dfytbz_TqBW/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-015",
+   "issue": "대형마트 의무휴업(신규 후보)",
+   "platform": "instagram",
+   "author": "allfact magazine",
+   "date": "2026-12-04",
+   "title": "대형마트 일요일 의무휴업 폐지 논란 팩트체크",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DghTkh0k_l5/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-016",
+   "issue": "비대면진료(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 보건복지부(복지부)",
+   "date": "2026-12-22",
+   "title": "비대면진료, 의료법상 정식 제도로 시행",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 90,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DhPKE9jE4KQ/",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-017",
+   "issue": "비대면진료(신규 후보)",
+   "platform": "facebook",
+   "author": "박용진",
+   "date": "2026-12-24",
+   "title": "비대면진료 상시 제도화, 의료 접근성 확대",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 130,
+   "comments": 28,
+   "url": "https://www.facebook.com/yongjin.bag/posts/pfbid0XtBBs2zL7fFfQqDiacjiM4RakpdREXJ6EhWVSojnPTrY5kWHo4GsUYL8M6V6v7hZl",
+   "mentions": [
+    "박용진"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-018",
+   "issue": "비대면진료(신규 후보)",
+   "platform": "instagram",
+   "author": "건약",
+   "date": "2026-11-02",
+   "title": "건강사회를위한약사회 비대면진료 관련 성명",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 11,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfOeo7CgkVr/",
+   "mentions": [
+    "건강사회를위한약사회"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-019",
+   "issue": "비대면진료(신규 후보)",
+   "platform": "instagram",
+   "author": "약사공론",
+   "date": "2026-12-23",
+   "title": "대한약사회 비대면진료 관련 기자회견",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 18,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhSOqokIFf-/",
+   "mentions": [
+    "대한약사회",
+    "권영희"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-020",
+   "issue": "비대면진료(신규 후보)",
+   "platform": "threads",
+   "author": "전병식",
+   "date": "2026-12-24",
+   "title": "비대면진료 정식 시행 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.threads.com/@byeongsigjeon/post/DhUSuPwmkhk",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -92203,14 +92553,176 @@
    "platform": "instagram",
    "date": "2026-09-11",
    "url": "https://www.instagram.com/reel/DdImy-6R7hI/"
+  },
+  {
+   "from_": "명지미디어센터",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-11-20",
+   "url": "https://www.instagram.com/p/Df80HADHRMX/"
+  },
+  {
+   "from_": "이준석",
+   "to": "이준석",
+   "rel": "mentions",
+   "issue": "반도체 수출통제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-30",
+   "url": "https://www.facebook.com/junseokandylee/posts/pfbid02PrbbqNdJphzcVVTdh6kjEr41bSk23xiyovLCNBSWC3C8ahLaXZUWC9q3xYQpALWUl"
+  },
+  {
+   "from_": "이준석",
+   "to": "ASML",
+   "rel": "mentions",
+   "issue": "반도체 수출통제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-30",
+   "url": "https://www.facebook.com/junseokandylee/posts/pfbid02PrbbqNdJphzcVVTdh6kjEr41bSk23xiyovLCNBSWC3C8ahLaXZUWC9q3xYQpALWUl"
+  },
+  {
+   "from_": "머니칸 | 주식 투자 경제",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "반도체 수출통제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-27",
+   "url": "https://www.threads.com/@moneytalk_kr_official/post/DhdCiCgjfoK"
+  },
+  {
+   "from_": "머니칸 | 주식 투자 경제",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체 수출통제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-27",
+   "url": "https://www.threads.com/@moneytalk_kr_official/post/DhdCiCgjfoK"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회",
+   "to": "방송미디어통신위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-12-10",
+   "url": "https://www.facebook.com/reel/2381487302587917/"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회",
+   "to": "구글",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-12-10",
+   "url": "https://www.facebook.com/reel/2381487302587917/"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회",
+   "to": "애플",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-12-10",
+   "url": "https://www.facebook.com/reel/2381487302587917/"
+  },
+  {
+   "from_": "김연웅",
+   "to": "대법원 양형위원회",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-12-26",
+   "url": "https://www.instagram.com/p/DhZXJKZoCv0/"
+  },
+  {
+   "from_": "가축위생방역지원본부",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-03",
+   "url": "https://www.instagram.com/p/DfRSZUYReVX/"
+  },
+  {
+   "from_": "국립종자원",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-04",
+   "url": "https://www.instagram.com/p/DfTpm1CAa6M/"
+  },
+  {
+   "from_": "국립종자원",
+   "to": "국립종자원",
+   "rel": "mentions",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-04",
+   "url": "https://www.instagram.com/p/DfTpm1CAa6M/"
+  },
+  {
+   "from_": "대한민국 보건복지부(복지부)",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "비대면진료(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhPKE9jE4KQ/"
+  },
+  {
+   "from_": "박용진",
+   "to": "박용진",
+   "rel": "mentions",
+   "issue": "비대면진료(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-24",
+   "url": "https://www.facebook.com/yongjin.bag/posts/pfbid0XtBBs2zL7fFfQqDiacjiM4RakpdREXJ6EhWVSojnPTrY5kWHo4GsUYL8M6V6v7hZl"
+  },
+  {
+   "from_": "건약",
+   "to": "건강사회를위한약사회",
+   "rel": "mentions",
+   "issue": "비대면진료(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-02",
+   "url": "https://www.instagram.com/p/DfOeo7CgkVr/"
+  },
+  {
+   "from_": "약사공론",
+   "to": "대한약사회",
+   "rel": "mentions",
+   "issue": "비대면진료(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-23",
+   "url": "https://www.instagram.com/reel/DhSOqokIFf-/"
+  },
+  {
+   "from_": "약사공론",
+   "to": "권영희",
+   "rel": "mentions",
+   "issue": "비대면진료(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-23",
+   "url": "https://www.instagram.com/reel/DhSOqokIFf-/"
+  },
+  {
+   "from_": "전병식",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "비대면진료(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-24",
+   "url": "https://www.threads.com/@byeongsigjeon/post/DhUSuPwmkhk"
   }
  ],
  "totals": {
-  "posts": 3635,
+  "posts": 3655,
   "channels": 12,
   "collecting": 4,
-  "edges": 2812,
-  "generatedAt": "2026-12-28 06:54 KST",
-  "last_delta_note": "2026-12-28 06:54 KST instagram13·facebook6·threads1 신규 20건, 언급간선 +25, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 2830,
+  "generatedAt": "2026-12-28 07:54 KST",
+  "last_delta_note": "2026-12-28 07:54 KST instagram13·threads4·facebook3 신규 20건, 언급간선 +18, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
