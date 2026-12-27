@@ -1,12 +1,12 @@
 {
  "stats": {
-  "generatedAt": "2026-12-27 16:54 KST",
-  "total_rows": 1767,
+  "generatedAt": "2026-12-27 17:54 KST",
+  "total_rows": 1776,
   "by_layer": {
-   "현직": 410,
-   "현직-실무": 1137,
-   "전관": 148,
-   "공석": 36,
+   "현직": 412,
+   "현직-실무": 1140,
+   "전관": 151,
+   "공석": 37,
    "공석-미확인": 4,
    "미확인-출석당시": 32
   },
@@ -174,9 +174,9 @@
     22
    ]
   ],
-  "vacancies": 36,
-  "current_with_source": 1544,
-  "current_total": 1547
+  "vacancies": 37,
+  "current_with_source": 1549,
+  "current_total": 1552
  },
  "people": [
   {
@@ -21382,6 +21382,114 @@
    "contact": "",
    "note": "2023년 상임이사 선임 2년 재임 후 2025년 가을 호서대 교수 전직 한국은행 | 공공기관",
    "from_file": "delta-1654swarm"
+  },
+  {
+   "name": "김창규",
+   "org": "인천국제공항공사",
+   "title": "부사장직무대리 겸 운영본부장",
+   "layer": "현직",
+   "issue": "공항 운영·항공물류·자율주행 실증",
+   "source_url": "http://www.sisafact.kr/news/articleViewAmp.html?idxno=331136",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "2026-12-25 행사에서 부사장직무대리 겸 운영본부장으로 확인(2026-12-27 보도); 2026-12-01 운영본부장 명의 MOU | 공공기관(시장형 공기업)",
+   "from_file": "delta-1754swarm"
+  },
+  {
+   "name": "장종현",
+   "org": "인천국제공항공사",
+   "title": "상임감사위원",
+   "layer": "현직",
+   "issue": "감사·청렴윤리·공직기강",
+   "source_url": "https://womannews.net/detail.php?number=461226",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "2026-12-13 감사인대회 수상 보도에서 상임감사위원 명의 확인; 단 임기 2026-10-27 만료·후임 임명 미확인 보도(CEO저널 2026-12-18)와 충돌해 연임/직무수행 여부 병기 필요 | 공공기관(시장형 공기업)",
+   "from_file": "delta-1754swarm"
+  },
+  {
+   "name": "조용수",
+   "org": "인천국제공항공사",
+   "title": "운항본부장",
+   "layer": "현직-실무",
+   "issue": "항공안전·운항·동계 성수기 대응",
+   "source_url": "https://www.segyelocalnews.com/article/1065591906192810",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "2026-12-22 동계 합동 항공안전 캠페인에서 운항본부장으로 확인 | 공공기관(시장형 공기업)",
+   "from_file": "delta-1754swarm"
+  },
+  {
+   "name": "이상용",
+   "org": "인천국제공항공사",
+   "title": "신사업본부장",
+   "layer": "현직-실무",
+   "issue": "항공 AI 혁신허브·신사업",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261126084600065",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "2026-11-26 ACI 세계공항혁신상 최고 공항리더 수상 보도에서 신사업본부장으로 확인 | 공공기관(시장형 공기업)",
+   "from_file": "delta-1754swarm"
+  },
+  {
+   "name": "배영민",
+   "org": "인천국제공항공사",
+   "title": "인프라본부장",
+   "layer": "현직-실무",
+   "issue": "공항 인프라·시설·ESG",
+   "source_url": "http://mediaknews.co.kr/news/view.php?idx=12029",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "2026-10-15 승강기 안전 캠페인 및 2026-11-04 보도에서 인프라본부장으로 확인; 12월 명의 재확인 필요 | 공공기관(시장형 공기업)",
+   "from_file": "delta-1754swarm"
+  },
+  {
+   "name": "이학재",
+   "org": "인천국제공항공사",
+   "title": "전 사장(제10대)",
+   "layer": "전관",
+   "issue": "공항 운영·인사 갈등",
+   "source_url": "https://www.mk.co.kr/news/politics/11969180",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "2023-06 취임 임기 3년; 2026-02-23 임기 4개월 남기고 사의 표명·02-25 이임식(일부 보도는 3월 면직으로 병기) | 공공기관(시장형 공기업)",
+   "from_file": "delta-1754swarm"
+  },
+  {
+   "name": "김범호",
+   "org": "인천국제공항공사",
+   "title": "전 부사장·사장 직무대행",
+   "layer": "전관",
+   "issue": "사장 직무대행·국정감사 대응·자회사 교대제",
+   "source_url": "https://news.nate.com/view/20261022n37235?mid=n0100",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "이학재 퇴임 후 부사장으로서 사장 직무대행(2026-10-22 국감 확인); 2026-11-23 박남춘 취임으로 대행 종료, 2026-12-25 부사장직무대리는 김창규로 확인돼 현직 아님·이임 사유 미확인 | 공공기관(시장형 공기업)",
+   "from_file": "delta-1754swarm"
+  },
+  {
+   "name": "김경욱",
+   "org": "인천국제공항공사",
+   "title": "전 사장(이학재 전임)",
+   "layer": "전관",
+   "issue": "공항 운영·정부 인사 갈등",
+   "source_url": "https://www.kmib.co.kr/en/article/20261117502068",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "이학재 전임 사장; 정부 교체 뒤 인사 배제 정황을 이유로 임기 약 10개월 남기고 사임했다고 2026-11-17 보도 | 공공기관(시장형 공기업)",
+   "from_file": "delta-1754swarm"
+  },
+  {
+   "name": "",
+   "org": "인천국제공항공사",
+   "title": "부사장",
+   "layer": "공석",
+   "issue": "경영 총괄·사장 직무대행 순위",
+   "source_url": "http://www.sisafact.kr/news/articleViewAmp.html?idxno=331136",
+   "date": "2026-12-27",
+   "contact": "",
+   "note": "공석; 2026-12-25 기준 김창규 운영본부장이 부사장직무대리 겸임, 정식 부사장 임명 보도 미확인 | 공공기관(시장형 공기업)",
+   "from_file": "delta-1754swarm"
   }
  ]
 }
