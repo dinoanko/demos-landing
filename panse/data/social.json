@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27 11:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-27 11:54 KST 델타 +38건 병합(3135→3173), 언급간선 +16, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-27 12:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-27 12:54 KST 델타 +36건 병합(3173→3209), 언급간선 +26, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 364,
+   "collected": 368,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 1997,
+   "collected": 2021,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 688,
+   "collected": 696,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -176,10 +176,10 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 98,
+   "posts": 100,
    "platforms": {
-    "instagram": 45,
-    "threads": 28,
+    "instagram": 46,
+    "threads": 29,
     "facebook": 21,
     "youtube": 4
    },
@@ -188,12 +188,12 @@
     "concern": 10,
     "against": 1,
     "우려": 3,
-    "해설": 37,
+    "해설": 39,
     "반대": 1,
     "찬성": 1
    },
-   "likes_known": 4828,
-   "comments_known": 1842,
+   "likes_known": 4830,
+   "comments_known": 1843,
    "top": [
     {
      "id": "soc-0008",
@@ -314,19 +314,19 @@
   },
   {
    "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-   "posts": 80,
+   "posts": 82,
    "platforms": {
     "facebook": 25,
-    "instagram": 41,
+    "instagram": 43,
     "threads": 14
    },
    "stance": {
-    "해설": 70,
-    "우려": 5,
+    "해설": 71,
+    "우려": 6,
     "찬성": 4,
     "반대": 1
    },
-   "likes_known": 28178,
+   "likes_known": 28182,
    "comments_known": 2511,
    "top": [
     {
@@ -462,9 +462,9 @@
   },
   {
    "issue": "배달앱 수수료(신규 후보)",
-   "posts": 73,
+   "posts": 74,
    "platforms": {
-    "instagram": 55,
+    "instagram": 56,
     "facebook": 8,
     "threads": 10
    },
@@ -474,7 +474,7 @@
     "concern": 9,
     "우려": 16,
     "찬성": 1,
-    "해설": 23,
+    "해설": 24,
     "support": 3,
     "oppose": 1,
     "반대": 1
@@ -542,9 +542,9 @@
   },
   {
    "issue": "게임 확률형 규제(신규 후보)",
-   "posts": 54,
+   "posts": 55,
    "platforms": {
-    "instagram": 35,
+    "instagram": 36,
     "threads": 13,
     "facebook": 6
    },
@@ -552,12 +552,12 @@
     "concern": 10,
     "neutral": 12,
     "찬성": 2,
-    "해설": 15,
+    "해설": 16,
     "우려": 10,
     "explain": 5
    },
    "likes_known": 4503,
-   "comments_known": 285,
+   "comments_known": 287,
    "top": [
     {
      "id": "soc-1333",
@@ -1726,16 +1726,16 @@
   },
   {
    "issue": "연금개혁(신규 후보)",
-   "posts": 44,
+   "posts": 46,
    "platforms": {
-    "instagram": 39,
+    "instagram": 40,
     "facebook": 2,
-    "threads": 3
+    "threads": 4
    },
    "stance": {
     "concern": 4,
     "neutral": 14,
-    "해설": 17,
+    "해설": 19,
     "우려": 3,
     "support": 5,
     "oppose": 1
@@ -1943,24 +1943,24 @@
   },
   {
    "issue": "노란봉투법·노동조합법(신규 후보)",
-   "posts": 44,
+   "posts": 49,
    "platforms": {
-    "instagram": 29,
+    "instagram": 31,
     "threads": 3,
-    "facebook": 12
+    "facebook": 15
    },
    "stance": {
-    "해설": 16,
-    "찬성": 4,
-    "반대": 12,
+    "해설": 18,
+    "찬성": 6,
+    "반대": 13,
     "우려": 1,
     "for": 1,
     "explain": 4,
     "against": 3,
     "concern": 3
    },
-   "likes_known": 89519,
-   "comments_known": 6514,
+   "likes_known": 89764,
+   "comments_known": 6516,
    "top": [
     {
      "id": "soc-1411",
@@ -2814,9 +2814,9 @@
   },
   {
    "issue": "의료개혁·의대증원(신규 후보)",
-   "posts": 42,
+   "posts": 45,
    "platforms": {
-    "instagram": 25,
+    "instagram": 28,
     "threads": 9,
     "facebook": 8
    },
@@ -2825,15 +2825,15 @@
     "against": 5,
     "for": 2,
     "concern": 5,
-    "해설": 4,
+    "해설": 7,
     "우려": 3,
     "반대": 2,
     "찬성": 2,
     "support": 3,
     "oppose": 5
    },
-   "likes_known": 11928,
-   "comments_known": 563,
+   "likes_known": 12156,
+   "comments_known": 581,
    "top": [
     {
      "id": "soc-1754-008",
@@ -3326,11 +3326,11 @@
   },
   {
    "issue": "대형마트·유통규제(신규 후보)",
-   "posts": 41,
+   "posts": 43,
    "platforms": {
     "instagram": 17,
-    "facebook": 9,
-    "threads": 4,
+    "facebook": 10,
+    "threads": 5,
     "youtube": 11
    },
    "stance": {
@@ -3338,8 +3338,8 @@
     "against": 4,
     "for": 4,
     "반대": 3,
-    "우려": 4,
-    "해설": 4,
+    "우려": 5,
+    "해설": 5,
     "oppose": 2,
     "concern": 4,
     "explain": 3
@@ -3406,10 +3406,10 @@
   },
   {
    "issue": "택시·모빌리티 요금(신규 후보)",
-   "posts": 41,
+   "posts": 42,
    "platforms": {
     "instagram": 20,
-    "facebook": 7,
+    "facebook": 8,
     "threads": 3,
     "youtube": 11
    },
@@ -3420,10 +3420,11 @@
     "concern": 6,
     "해설": 15,
     "explain": 3,
-    "oppose": 2
+    "oppose": 2,
+    "우려": 1
    },
-   "likes_known": 45735,
-   "comments_known": 2788,
+   "likes_known": 45742,
+   "comments_known": 2790,
    "top": [
     {
      "id": "soc-1783",
@@ -3552,10 +3553,10 @@
   },
   {
    "issue": "최저임금·주휴수당(신규 후보)",
-   "posts": 41,
+   "posts": 42,
    "platforms": {
     "instagram": 21,
-    "threads": 9,
+    "threads": 10,
     "youtube": 11
    },
    "stance": {
@@ -3563,7 +3564,7 @@
     "neutral": 14,
     "우려": 4,
     "반대": 1,
-    "해설": 6,
+    "해설": 7,
     "explain": 9,
     "oppose": 1
    },
@@ -3842,22 +3843,22 @@
   },
   {
    "issue": "전세사기·주거(신규 후보)",
-   "posts": 40,
+   "posts": 42,
    "platforms": {
-    "instagram": 25,
+    "instagram": 26,
     "threads": 5,
-    "facebook": 10
+    "facebook": 11
    },
    "stance": {
     "concern": 2,
     "neutral": 11,
-    "해설": 16,
-    "찬성": 5,
+    "해설": 17,
+    "찬성": 6,
     "우려": 1,
     "support": 5
    },
-   "likes_known": 15671,
-   "comments_known": 2159,
+   "likes_known": 15810,
+   "comments_known": 2176,
    "top": [
     {
      "id": "soc-0262",
@@ -3917,9 +3918,9 @@
   },
   {
    "issue": "상법개정·주주권(신규 후보)",
-   "posts": 40,
+   "posts": 43,
    "platforms": {
-    "instagram": 25,
+    "instagram": 28,
     "facebook": 9,
     "threads": 6
    },
@@ -3927,14 +3928,14 @@
     "neutral": 20,
     "for": 2,
     "concern": 3,
-    "해설": 6,
+    "해설": 8,
     "반대": 1,
     "찬성": 5,
-    "우려": 1,
+    "우려": 2,
     "support": 2
    },
-   "likes_known": 7185,
-   "comments_known": 488,
+   "likes_known": 7213,
+   "comments_known": 489,
    "top": [
     {
      "id": "soc-1289",
@@ -4072,10 +4073,10 @@
   },
   {
    "issue": "원전·에너지전환(신규 후보)",
-   "posts": 40,
+   "posts": 42,
    "platforms": {
-    "facebook": 22,
-    "instagram": 13,
+    "facebook": 23,
+    "instagram": 14,
     "threads": 5
    },
    "stance": {
@@ -4085,10 +4086,11 @@
     "concern": 5,
     "해설": 9,
     "우려": 2,
-    "support": 5
+    "support": 5,
+    "찬성": 2
    },
-   "likes_known": 20544,
-   "comments_known": 2369,
+   "likes_known": 20825,
+   "comments_known": 2372,
    "top": [
     {
      "id": "soc-1697",
@@ -4221,22 +4223,22 @@
   },
   {
    "issue": "기후·탄소중립(신규 후보)",
-   "posts": 40,
+   "posts": 42,
    "platforms": {
     "facebook": 13,
-    "instagram": 27
+    "instagram": 29
    },
    "stance": {
     "neutral": 16,
     "for": 3,
     "concern": 3,
-    "찬성": 6,
-    "해설": 6,
+    "찬성": 7,
+    "해설": 7,
     "반대": 1,
     "support": 5
    },
-   "likes_known": 31781,
-   "comments_known": 1336,
+   "likes_known": 31826,
+   "comments_known": 1337,
    "top": [
     {
      "id": "soc-1308",
@@ -4364,9 +4366,9 @@
   },
   {
    "issue": "검찰개혁·사법개혁(신규 후보)",
-   "posts": 40,
+   "posts": 43,
    "platforms": {
-    "instagram": 24,
+    "instagram": 27,
     "facebook": 15,
     "threads": 1
    },
@@ -4377,13 +4379,13 @@
     "for": 2,
     "찬성": 4,
     "우려": 3,
-    "해설": 3,
+    "해설": 6,
     "반대": 1,
     "support": 2,
     "oppose": 3
    },
-   "likes_known": 142763,
-   "comments_known": 11342,
+   "likes_known": 142810,
+   "comments_known": 11347,
    "top": [
     {
      "id": "soc-1736",
@@ -4870,18 +4872,18 @@
   },
   {
    "issue": "쿠팡 개인정보/과징금",
-   "posts": 13,
+   "posts": 17,
    "platforms": {
-    "instagram": 6,
+    "instagram": 9,
     "threads": 5,
-    "facebook": 2
+    "facebook": 3
    },
    "stance": {
-    "우려": 9,
-    "해설": 4
+    "우려": 11,
+    "해설": 6
    },
-   "likes_known": 85,
-   "comments_known": 3,
+   "likes_known": 2380,
+   "comments_known": 73,
    "top": [
     {
      "id": "delta-0454-022",
@@ -58764,6 +58766,626 @@
    "mentions": [],
    "checked": "2026-12-27",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-001",
+   "issue": "쿠팡 개인정보/과징금",
+   "platform": "instagram",
+   "author": "이훈기",
+   "date": "2026-11-05",
+   "title": "법원, 쿠팡 개인정보 유출 과징금 4천억원 부과 유지·가처분 기각",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1700,
+   "comments": 43,
+   "url": "https://www.instagram.com/p/DfWvrRLTriH/",
+   "mentions": [
+    "쿠팡",
+    "이훈기"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-002",
+   "issue": "쿠팡 개인정보/과징금",
+   "platform": "facebook",
+   "author": "이훈기",
+   "date": "2026-11-05",
+   "title": "쿠팡 개인정보 유출 과징금 유지 법원 판단 속보",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 590,
+   "comments": 26,
+   "url": "https://www.facebook.com/hoongihoongi/posts/pfbid0baR9u7nSSjfFWAorR95s7gpLhdMBD5jkpfz95opNTcqKGcatWHpyCERVhraM1QxNl",
+   "mentions": [
+    "쿠팡",
+    "이훈기"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-003",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "facebook",
+   "author": "황교안 Hwang Kyo-ahn",
+   "date": "2026-11-26",
+   "title": "노란봉투법 악법 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 170,
+   "comments": 1,
+   "url": "https://www.facebook.com/promisehwang/posts/pfbid02GwuM9cJhS86WkWuG3AyytdPh4fNKWtCiQrmmjhZtNtewBKsb6QWHSFy4XCFveDArl",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-004",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "울산MBC",
+   "date": "2026-11-06",
+   "title": "HD현대중공업 노란봉투법 이후 하청노조 첫 단체교섭",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 14,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DfYe6GujvzO/",
+   "mentions": [
+    "HD현대중공업"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-005",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "facebook",
+   "author": "정의당",
+   "date": "2026-12-22",
+   "title": "대구가톨릭대의료원장 노동자 모욕·교섭 거부 중단 촉구",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 51,
+   "comments": 1,
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid0TnXpqPD37FRWg1nfZDMtkb9iTfwdELLLFgCiVMP3V5x6Sh4DsHU4eKv6EouGEiqNl",
+   "mentions": [
+    "정의당",
+    "대구가톨릭대의료원"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-006",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2026-11-05",
+   "title": "32년 만의 국립의대 신설과 지역 갈등 보도",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 180,
+   "comments": 14,
+   "url": "https://www.instagram.com/reel/DfWZI8zj-vT/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-007",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "instagram",
+   "author": "sangwon | 프랜차이즈 | 인테리어",
+   "date": "2026-11-15",
+   "title": "배달의민족 수수료 산정 방식 변경 안내",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dfwmw07MJCU/",
+   "mentions": [
+    "배달의민족"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-008",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "박홍배",
+   "date": "2026-12-17",
+   "title": "자사주 은닉 대기업 기준 회피 기사와 박홍배 언급",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 19,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhDPM7BDyot/",
+   "mentions": [
+    "박홍배"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-009",
+   "issue": "원전·에너지전환(신규 후보)",
+   "platform": "facebook",
+   "author": "현대자동차그룹 : Hyundai",
+   "date": "2026-12-16",
+   "title": "원전 강국의 꿈, 현대건설 원자력 사업 소개",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 270,
+   "comments": 3,
+   "url": "https://www.facebook.com/hyundaimotorgroup/posts/pfbid028tpemgJ8nceWk5vKeRVeb3mhLBcqqwfiYj1YNSaEaQcbrWFJbUkttjryfkYGzULvl",
+   "mentions": [
+    "현대자동차그룹",
+    "현대건설"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-010",
+   "issue": "검찰개혁·사법개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "공소청",
+   "date": "2026-12-03",
+   "title": "공소청 관련 이야기 2부 인터뷰",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 17,
+   "comments": 4,
+   "url": "https://www.instagram.com/reel/Dgd18R-gLYz/",
+   "mentions": [
+    "공소청"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-011",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "threads",
+   "author": "AZIT",
+   "date": "2026-12-03",
+   "title": "2027 최저임금 시간당 10,700원 인상 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@09azit/post/Dgdyy3hCEJJ",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-012",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "facebook",
+   "author": "박순성",
+   "date": "2026-12-01",
+   "title": "유통산업발전법 대형마트 의무휴업·영업시간 제한 논쟁 분석",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/soonsungpark/posts/pfbid02oxNsnZ7rrzj3B7RywNdyRHe9LLtf9A3QbuNKBtzxAqL3eAW7dXrZPN8AQfbzuhEol",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-013",
+   "issue": "대형마트·유통규제(신규 후보)",
+   "platform": "threads",
+   "author": "quite.middling",
+   "date": "2026-12-22",
+   "title": "대형마트 의무휴업 정책과 관광특구 휴무 지적",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@quite.middling/post/DhPm2KlkkN3",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-014",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "facebook",
+   "author": "박원섭",
+   "date": "2026-12-21",
+   "title": "서울개인택시협의회 자율주행 플랫폼 수수료 공개 요구",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 7,
+   "comments": 2,
+   "url": "https://www.facebook.com/reel/1193592626530826/",
+   "mentions": [
+    "서울개인택시협의회"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-015",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "author": "기후에너지환경부",
+   "date": "2026-11-20",
+   "title": "오늘의 실천, 기후행동 공익 영상",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 31,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Df82uGyhOIQ/",
+   "mentions": [
+    "기후에너지환경부"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-016",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "author": "제주특별자치도의회",
+   "date": "2026-12-17",
+   "title": "온실가스감축인지 예산제도 정책세미나 안내",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 14,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DhCiG6VAxHq/",
+   "mentions": [
+    "제주특별자치도의회"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-017",
+   "issue": "쿠팡 개인정보/과징금",
+   "platform": "instagram",
+   "author": "(사)녹색소비자연대전국협의회",
+   "date": "2026-11-27",
+   "title": "쿠팡 개인정보 유출 1년, 소비자 보호 점검",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DgOh_WDE_Tg/",
+   "mentions": [
+    "녹색소비자연대전국협의회",
+    "쿠팡"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-018",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "Lawmadi OS",
+   "date": "2026-11-05",
+   "title": "AI기본법 핵심 정리",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfVle5pkoD1/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-019",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "facebook",
+   "author": "금속노조 거제통영고성조선하청지회",
+   "date": "2026-11-27",
+   "title": "한화오션 원청교섭 8차 브리핑",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid07y5hTYWmJz6zG4mU9soH9hsVhVVWWcdLnxpX2oAivdXzXE7Ha3UFCpMYwknB7iJkl&id=100057033866825",
+   "mentions": [
+    "금속노조 거제통영고성조선하청지회",
+    "한화오션"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-020",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "김형규 변호사",
+   "date": "2026-11-25",
+   "title": "원청교섭 체크리스트 5 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgKRBMKwBDb/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-021",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "학부모를 위한 입시 정보",
+   "date": "2026-11-07",
+   "title": "지역의사제 중학교 적용 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 19,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dfbz05mCRO6/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-022",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "그림으로 보는 돈과 정책",
+   "date": "2026-12-13",
+   "title": "국민연금 13% 내고 43% 받는 구조 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dg4yLjMNPxQ/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-023",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "threads",
+   "author": "tiploom",
+   "date": "2026-12-12",
+   "title": "국민연금 보험료율 2027년 10% 인상 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@tiploom.kr/post/Dg0zolyE0h7",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-024",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "세줄이슈",
+   "date": "2026-11-24",
+   "title": "은행 주도 원화 코인 뉴스 요약",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgH2QemEWf-/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-025",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "김광민 | 전 경기도의원·변호사",
+   "date": "2026-12-02",
+   "title": "스테이블코인법 안전한 독점 비판",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dgb-M-eh0gY/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-026",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "author": "염태영",
+   "date": "2026-11-10",
+   "title": "전세사기 피해자 지원 정책 활동",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 120,
+   "comments": 17,
+   "url": "https://www.facebook.com/suwon.mayor/posts/pfbid0iFMMDpHeY2c6gAXRBGZsCsa1vbCcgb8bGEL5CZHYr2WqTuPG4kyFXSdMc3KyRo88l",
+   "mentions": [
+    "염태영"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-027",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "instagram",
+   "author": "이승현 변호사ㅣ이변있는 부동산ㅣ대구변호사",
+   "date": "2026-11-18",
+   "title": "전세사기 최소보장제도 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 19,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Df4PbCjhjHf/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-028",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "비히어 Behere",
+   "date": "2026-12-09",
+   "title": "자사주 9개월 소각 의무 제도 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DgsuRHuEq-y/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-029",
+   "issue": "원전·에너지전환(신규 후보)",
+   "platform": "instagram",
+   "author": "원자력안전위원회",
+   "date": "2026-12-23",
+   "title": "해양수산부·원자력안전위원회 해양 SMR 안전규제 협약",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 11,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhSPoYqJYBD/",
+   "mentions": [
+    "원자력안전위원회",
+    "해양수산부"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-030",
+   "issue": "쿠팡 개인정보/과징금",
+   "platform": "instagram",
+   "author": "WHY NOW",
+   "date": "2026-12-07",
+   "title": "쿠팡 개인정보 유출 정부24 자가확인·청구 안내",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgpbO4FTho5/",
+   "mentions": [
+    "쿠팡",
+    "정부24"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-031",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "정윤섭",
+   "date": "2026-12-08",
+   "title": "API만 써도 AI 기본법 사업자 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": 1,
+   "url": "https://www.threads.com/@younsubjung/post/Dgq_SfpDNgN",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-032",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "의협신문 뉴스",
+   "date": "2026-12-07",
+   "title": "지역의사제 관련 의료계 보도",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 29,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/Dgo6qxvOwhA/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-033",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "털털한 녀석들 official",
+   "date": "2026-11-02",
+   "title": "확률 정보 공개 안내",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DfOG_8rmZyv/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-034",
+   "issue": "검찰개혁·사법개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "VOK_original",
+   "date": "2026-12-26",
+   "title": "검찰 수사권 폐지 등 사법개혁 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 15,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhZtmNzx677/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-035",
+   "issue": "검찰개혁·사법개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "강성신 변호사 | 형사·생활법률",
+   "date": "2026-11-01",
+   "title": "검찰청 폐지 시 검사 거취 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 15,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DfMkzvTD0JQ/",
+   "mentions": [
+    "검찰청"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-036",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "느긋한 개미 | 주식 ▪︎ 재테크 ▪︎ 경제",
+   "date": "2026-12-03",
+   "title": "저PBR 기업 자사주 소각 결정 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgfC0kiE1V4/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -80483,14 +81105,248 @@
    "platform": "instagram",
    "date": "2026-12-17",
    "url": "https://www.instagram.com/reel/DhCB4jwB4EN/"
+  },
+  {
+   "from_": "이훈기",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보/과징금",
+   "platform": "instagram",
+   "date": "2026-11-05",
+   "url": "https://www.instagram.com/p/DfWvrRLTriH/"
+  },
+  {
+   "from_": "이훈기",
+   "to": "이훈기",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보/과징금",
+   "platform": "instagram",
+   "date": "2026-11-05",
+   "url": "https://www.instagram.com/p/DfWvrRLTriH/"
+  },
+  {
+   "from_": "이훈기",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보/과징금",
+   "platform": "facebook",
+   "date": "2026-11-05",
+   "url": "https://www.facebook.com/hoongihoongi/posts/pfbid0baR9u7nSSjfFWAorR95s7gpLhdMBD5jkpfz95opNTcqKGcatWHpyCERVhraM1QxNl"
+  },
+  {
+   "from_": "이훈기",
+   "to": "이훈기",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보/과징금",
+   "platform": "facebook",
+   "date": "2026-11-05",
+   "url": "https://www.facebook.com/hoongihoongi/posts/pfbid0baR9u7nSSjfFWAorR95s7gpLhdMBD5jkpfz95opNTcqKGcatWHpyCERVhraM1QxNl"
+  },
+  {
+   "from_": "울산MBC",
+   "to": "HD현대중공업",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-06",
+   "url": "https://www.instagram.com/reel/DfYe6GujvzO/"
+  },
+  {
+   "from_": "정의당",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-22",
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid0TnXpqPD37FRWg1nfZDMtkb9iTfwdELLLFgCiVMP3V5x6Sh4DsHU4eKv6EouGEiqNl"
+  },
+  {
+   "from_": "정의당",
+   "to": "대구가톨릭대의료원",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-22",
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid0TnXpqPD37FRWg1nfZDMtkb9iTfwdELLLFgCiVMP3V5x6Sh4DsHU4eKv6EouGEiqNl"
+  },
+  {
+   "from_": "sangwon | 프랜차이즈 | 인테리어",
+   "to": "배달의민족",
+   "rel": "mentions",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-15",
+   "url": "https://www.instagram.com/reel/Dfwmw07MJCU/"
+  },
+  {
+   "from_": "박홍배",
+   "to": "박홍배",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/p/DhDPM7BDyot/"
+  },
+  {
+   "from_": "현대자동차그룹 : Hyundai",
+   "to": "현대자동차그룹",
+   "rel": "mentions",
+   "issue": "원전·에너지전환(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-16",
+   "url": "https://www.facebook.com/hyundaimotorgroup/posts/pfbid028tpemgJ8nceWk5vKeRVeb3mhLBcqqwfiYj1YNSaEaQcbrWFJbUkttjryfkYGzULvl"
+  },
+  {
+   "from_": "현대자동차그룹 : Hyundai",
+   "to": "현대건설",
+   "rel": "mentions",
+   "issue": "원전·에너지전환(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-16",
+   "url": "https://www.facebook.com/hyundaimotorgroup/posts/pfbid028tpemgJ8nceWk5vKeRVeb3mhLBcqqwfiYj1YNSaEaQcbrWFJbUkttjryfkYGzULvl"
+  },
+  {
+   "from_": "공소청",
+   "to": "공소청",
+   "rel": "mentions",
+   "issue": "검찰개혁·사법개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-03",
+   "url": "https://www.instagram.com/reel/Dgd18R-gLYz/"
+  },
+  {
+   "from_": "AZIT",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@09azit/post/Dgdyy3hCEJJ"
+  },
+  {
+   "from_": "박원섭",
+   "to": "서울개인택시협의회",
+   "rel": "mentions",
+   "issue": "택시·모빌리티 요금(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-21",
+   "url": "https://www.facebook.com/reel/1193592626530826/"
+  },
+  {
+   "from_": "기후에너지환경부",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-20",
+   "url": "https://www.instagram.com/reel/Df82uGyhOIQ/"
+  },
+  {
+   "from_": "제주특별자치도의회",
+   "to": "제주특별자치도의회",
+   "rel": "mentions",
+   "issue": "기후·탄소중립(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/p/DhCiG6VAxHq/"
+  },
+  {
+   "from_": "(사)녹색소비자연대전국협의회",
+   "to": "녹색소비자연대전국협의회",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보/과징금",
+   "platform": "instagram",
+   "date": "2026-11-27",
+   "url": "https://www.instagram.com/p/DgOh_WDE_Tg/"
+  },
+  {
+   "from_": "(사)녹색소비자연대전국협의회",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보/과징금",
+   "platform": "instagram",
+   "date": "2026-11-27",
+   "url": "https://www.instagram.com/p/DgOh_WDE_Tg/"
+  },
+  {
+   "from_": "금속노조 거제통영고성조선하청지회",
+   "to": "금속노조 거제통영고성조선하청지회",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-27",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid07y5hTYWmJz6zG4mU9soH9hsVhVVWWcdLnxpX2oAivdXzXE7Ha3UFCpMYwknB7iJkl&id=100057033866825"
+  },
+  {
+   "from_": "금속노조 거제통영고성조선하청지회",
+   "to": "한화오션",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-27",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid07y5hTYWmJz6zG4mU9soH9hsVhVVWWcdLnxpX2oAivdXzXE7Ha3UFCpMYwknB7iJkl&id=100057033866825"
+  },
+  {
+   "from_": "염태영",
+   "to": "염태영",
+   "rel": "mentions",
+   "issue": "전세사기·주거(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-10",
+   "url": "https://www.facebook.com/suwon.mayor/posts/pfbid0iFMMDpHeY2c6gAXRBGZsCsa1vbCcgb8bGEL5CZHYr2WqTuPG4kyFXSdMc3KyRo88l"
+  },
+  {
+   "from_": "원자력안전위원회",
+   "to": "원자력안전위원회",
+   "rel": "mentions",
+   "issue": "원전·에너지전환(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-23",
+   "url": "https://www.instagram.com/p/DhSPoYqJYBD/"
+  },
+  {
+   "from_": "원자력안전위원회",
+   "to": "해양수산부",
+   "rel": "mentions",
+   "issue": "원전·에너지전환(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-23",
+   "url": "https://www.instagram.com/p/DhSPoYqJYBD/"
+  },
+  {
+   "from_": "WHY NOW",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보/과징금",
+   "platform": "instagram",
+   "date": "2026-12-07",
+   "url": "https://www.instagram.com/reel/DgpbO4FTho5/"
+  },
+  {
+   "from_": "WHY NOW",
+   "to": "정부24",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보/과징금",
+   "platform": "instagram",
+   "date": "2026-12-07",
+   "url": "https://www.instagram.com/reel/DgpbO4FTho5/"
+  },
+  {
+   "from_": "강성신 변호사 | 형사·생활법률",
+   "to": "검찰청",
+   "rel": "mentions",
+   "issue": "검찰개혁·사법개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-01",
+   "url": "https://www.instagram.com/reel/DfMkzvTD0JQ/"
   }
  ],
  "totals": {
-  "posts": 3173,
+  "posts": 3209,
   "channels": 12,
   "collecting": 4,
-  "edges": 2413,
-  "generatedAt": "2026-12-27 11:54 KST",
-  "last_delta_note": "2026-12-27 11:54 KST instagram20·threads8·facebook10 신규 38건, 언급간선 +16, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 2439,
+  "generatedAt": "2026-12-27 12:54 KST",
+  "last_delta_note": "2026-12-27 12:54 KST instagram24·threads4·facebook8 신규 36건, 언급간선 +26, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
