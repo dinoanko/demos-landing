@@ -1,13 +1,13 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 03:54 KST",
-  "total_rows": 1892,
+  "generatedAt": "2026-12-28 04:54 KST",
+  "total_rows": 1912,
   "by_layer": {
-   "현직": 443,
-   "현직-실무": 1189,
-   "전관": 179,
+   "현직": 448,
+   "현직-실무": 1193,
+   "전관": 186,
    "공석": 41,
-   "공석-미확인": 8,
+   "공석-미확인": 12,
    "미확인-출석당시": 32
   },
   "current_by_org_top": [
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 41,
-  "current_with_source": 1629,
-  "current_total": 1632
+  "current_with_source": 1638,
+  "current_total": 1641
  },
  "people": [
   {
@@ -22882,6 +22882,246 @@
    "contact": "",
    "note": "직제만 확인 임명자 이름 공식 출처 미확인 공석 단정 아님",
    "from_file": "delta-0354swarm"
+  },
+  {
+   "name": "이재승",
+   "org": "고위공직자범죄수사처",
+   "title": "차장",
+   "layer": "현직",
+   "issue": "고위공직자범죄 수사 총괄 보좌",
+   "source_url": "https://ko.wikipedia.org/wiki/대한민국의_고위공직자범죄수사처_차장",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "2024-07-30 취임;2025-11 특검 기소 보도에도 현직 표기",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "나창수",
+   "org": "고위공직자범죄수사처",
+   "title": "수사1부장검사",
+   "layer": "현직",
+   "issue": "조희대 대법원장 사건 등 수사1부",
+   "source_url": "https://www.edaily.co.kr/News/Read?newsId=03670326645681144",
+   "date": "2026-12-22",
+   "contact": "",
+   "note": "2025-05-26 임용;2026-12 보도에서 수사1부장 확인",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "김수환",
+   "org": "고위공직자범죄수사처",
+   "title": "수사2부장검사",
+   "layer": "현직",
+   "issue": "판사 뇌물 등 수사2부",
+   "source_url": "https://www.kmib.co.kr/article/20250523500485",
+   "date": "2025-05-23",
+   "contact": "",
+   "note": "2025-05-26 임용 예정 보도;이후 수사2부장 보도 지속",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "이대환",
+   "org": "고위공직자범죄수사처",
+   "title": "수사3부장검사",
+   "layer": "현직",
+   "issue": "이종근 변호사 의혹 등 수사3부",
+   "source_url": "https://www.fnnews.com/news/202612011243088679",
+   "date": "2026-12-01",
+   "contact": "",
+   "note": "2024-11-04 수사4부장에서 수사3부장으로 전보",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "차정현",
+   "org": "고위공직자범죄수사처",
+   "title": "수사4부장검사",
+   "layer": "현직",
+   "issue": "한동훈 의원 고발 등 수사4부",
+   "source_url": "https://www.fnnews.com/news/202612011243088679",
+   "date": "2026-12-01",
+   "contact": "",
+   "note": "2024-11-04 수사기획관에서 수사4부장으로 전보",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "김백기",
+   "org": "고위공직자범죄수사처",
+   "title": "대변인실 과장",
+   "layer": "현직-실무",
+   "issue": "공보·언론·온라인 소통",
+   "source_url": "https://kaienpolice.tistory.com/entry/%EA%B3%A0%EC%9C%84%EA%B3%B5%EC%A7%81%EC%9E%90%EB%B2%84%EC%A3%84%EC%88%98%EC%82%AC%EC%B2%98-%EC%A3%BC%EC%9A%94%EC%A7%81%EC%9C%84-%EB%AA%85%EB%B6%80-1",
+   "date": "2024-10-31",
+   "contact": "",
+   "note": "인사혁신처 주요직위명부 기준;2026 현직 여부 미확인",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "하민상",
+   "org": "고위공직자범죄수사처",
+   "title": "운영지원담당관",
+   "layer": "현직-실무",
+   "issue": "조직·인사·회계·정보화",
+   "source_url": "https://kaienpolice.tistory.com/entry/%EA%B3%A0%EC%9C%84%EA%B3%B5%EC%A7%81%EC%9E%90%EB%B2%84%EC%A3%84%EC%88%98%EC%82%AC%EC%B2%98-%EC%A3%BC%EC%9A%94%EC%A7%81%EC%9C%84-%EB%AA%85%EB%B6%80-1",
+   "date": "2024-10-31",
+   "contact": "",
+   "note": "인사혁신처 주요직위명부 기준;2026 현직 여부 미확인",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "노흥섭",
+   "org": "고위공직자범죄수사처",
+   "title": "검사",
+   "layer": "현직-실무",
+   "issue": "수사 실무",
+   "source_url": "https://cio.go.kr/cwsattach/attach/66/5266_202512190930238081.pdf",
+   "date": "2025-12-19",
+   "contact": "",
+   "note": "2025-12-22 신규 임용 평검사 4명 중 1명",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "정수진",
+   "org": "고위공직자범죄수사처",
+   "title": "검사",
+   "layer": "현직-실무",
+   "issue": "디지털포렌식·수사 실무",
+   "source_url": "https://cio.go.kr/cwsattach/attach/66/5266_202512190930238081.pdf",
+   "date": "2025-12-19",
+   "contact": "",
+   "note": "공수처 수사관 출신 2025-12-22 신규 임용",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "김진욱",
+   "org": "고위공직자범죄수사처",
+   "title": "초대 처장",
+   "layer": "전관",
+   "issue": "공수처 출범·초기 운영",
+   "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%A0%EC%9C%84%EA%B3%B5%EC%A7%81%EC%9E%90%EB%B2%84%EC%A3%84%EC%88%98%EC%82%AC%EC%B2%98%EC%9E%A5",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "2021-01-21~2024-01-20 임기 만료 퇴임",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "여운국",
+   "org": "고위공직자범죄수사처",
+   "title": "초대 차장",
+   "layer": "전관",
+   "issue": "처장 직무대리",
+   "source_url": "https://ko.wikipedia.org/wiki/대한민국의_고위공직자범죄수사처_차장",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "2021-01-29~2024-01-28 임기 만료 퇴임",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "김선규",
+   "org": "고위공직자범죄수사처",
+   "title": "전 수사1부장검사",
+   "layer": "전관",
+   "issue": "처장 직무대행·채상병 수사",
+   "source_url": "https://www.news1.kr/society/general-society/5954558",
+   "date": "2025-11-26",
+   "contact": "",
+   "note": "2024 상반기 처장 직무대행;전 부장검사로 보도",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "송창진",
+   "org": "고위공직자범죄수사처",
+   "title": "전 수사2부장검사",
+   "layer": "전관",
+   "issue": "차장 직무대행·채상병 수사",
+   "source_url": "https://www.news1.kr/society/general-society/5954558",
+   "date": "2025-11-26",
+   "contact": "",
+   "note": "2024 상반기 차장 직무대행;전 부장검사로 보도",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "박석일",
+   "org": "고위공직자범죄수사처",
+   "title": "전 수사3부장검사",
+   "layer": "전관",
+   "issue": "송창진 위증 고발 사건 담당",
+   "source_url": "https://news.nate.com/view/20251126n25674",
+   "date": "2025-11-26",
+   "contact": "",
+   "note": "전 수사3부장검사로 기소 보도",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "김명석",
+   "org": "고위공직자범죄수사처",
+   "title": "전 수사1부장검사",
+   "layer": "전관",
+   "issue": "수사1부 지휘",
+   "source_url": "https://www.seoul.co.kr:8888/index.php?keyword=부장검사 영입&page=2",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "2023-02 보도에서 수사1부장;현재 재직 여부 미확인이라 전관 후보로 병기",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "문상호",
+   "org": "고위공직자범죄수사처",
+   "title": "전 대변인",
+   "layer": "전관",
+   "issue": "공보",
+   "source_url": "https://www.fnnews.com/ampNews/202104221318257686",
+   "date": "2021-04-22",
+   "contact": "",
+   "note": "초기 대변인;현재 직위 미확인",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "미확인",
+   "org": "고위공직자범죄수사처",
+   "title": "인권감찰관",
+   "layer": "공석-미확인",
+   "issue": "내부 감사·감찰·인권 보호",
+   "source_url": "https://cio.go.kr/cwsattach/attach/49/5149_202503040924148531.pdf",
+   "date": "2025-03-04",
+   "contact": "",
+   "note": "초대 임기 2025-07-18 만료로 개방형 공모;2025-08 재공모 확인·충원 여부 미확인",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "미확인",
+   "org": "고위공직자범죄수사처",
+   "title": "수사기획관",
+   "layer": "공석-미확인",
+   "issue": "범죄정보·수사 기획 조정",
+   "source_url": "https://cio.go.kr/cwsattach/attach/97/5097_202411040911231841.pdf",
+   "date": "2024-11-04",
+   "contact": "",
+   "note": "2024-11 전보로 공석·차장 직접 지휘;후임 충원 미확인",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "미확인",
+   "org": "고위공직자범죄수사처",
+   "title": "인권수사정책관",
+   "layer": "공석-미확인",
+   "issue": "인권 수사 정책",
+   "source_url": "https://cio.go.kr/cwsattach/attach/97/5097_202411040911231841.pdf",
+   "date": "2024-11-04",
+   "contact": "",
+   "note": "2024-11 공석·차장 직접 지휘;후임 충원 미확인",
+   "from_file": "delta-0454swarm"
+  },
+  {
+   "name": "미확인",
+   "org": "고위공직자범죄수사처",
+   "title": "기획조정관",
+   "layer": "공석-미확인",
+   "issue": "기획·조정",
+   "source_url": "https://kaienpolice.tistory.com/entry/%EA%B3%A0%EC%9C%84%EA%B3%B5%EC%A7%81%EC%9E%90%EB%B2%84%EC%A3%84%EC%88%98%EC%82%AC%EC%B2%98-%EC%A3%BC%EC%9A%94%EC%A7%81%EC%9C%84-%EB%AA%85%EB%B6%80-1",
+   "date": "2024-10-31",
+   "contact": "",
+   "note": "주요직위명부에서 기획조정관 실명 미확인;직제상 존재 여부 포함 미확인",
+   "from_file": "delta-0454swarm"
   }
  ]
 }
