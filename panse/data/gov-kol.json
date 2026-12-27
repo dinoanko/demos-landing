@@ -1,12 +1,12 @@
 {
  "stats": {
-  "generatedAt": "2026-12-27 11:54 KST",
-  "total_rows": 1725,
+  "generatedAt": "2026-12-27 12:54 KST",
+  "total_rows": 1734,
   "by_layer": {
-   "현직": 385,
+   "현직": 389,
    "현직-실무": 1137,
-   "전관": 135,
-   "공석": 32,
+   "전관": 139,
+   "공석": 33,
    "공석-미확인": 4,
    "미확인-출석당시": 32
   },
@@ -174,9 +174,9 @@
     22
    ]
   ],
-  "vacancies": 32,
-  "current_with_source": 1519,
-  "current_total": 1522
+  "vacancies": 33,
+  "current_with_source": 1523,
+  "current_total": 1526
  },
  "people": [
   {
@@ -20878,6 +20878,114 @@
    "contact": "",
    "note": "ALIO 임원현황 임기 2022-12-12~2024-12-11",
    "from_file": "delta-1154swarm-govkol/2026-12-27-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이현빈",
+   "org": "한국남동발전",
+   "title": "사장",
+   "layer": "현직",
+   "issue": "에너지전환·발전공기업 통합·AX",
+   "source_url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=10&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10527&orgCd=&boardId=1897140&boardMasterId=22&boardCategoryId=&decorator=",
+   "date": "2026-10-02",
+   "contact": "",
+   "note": "제10대 사장; 임기 2026-10-02~2029-10-01 기후에너지환경부 정부인사발령 통지; 전 한전 경영관리부사장",
+   "from_file": "delta-1254swarm-govkol/2026-12-27-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조영혁",
+   "org": "한국남동발전",
+   "title": "경영혁신부사장(상임이사)",
+   "layer": "현직",
+   "issue": "경영혁신·비상경영",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156774507",
+   "date": "2026-08-14",
+   "contact": "",
+   "note": "2026-02-19 강기윤 퇴임 후 사장 직무대행 수행(2026-08-14 정책브리핑 MOU까지 확인); 2026-10-02 신임 사장 취임 후 경영혁신부사장 복귀 여부는 재확인 필요",
+   "from_file": "delta-1254swarm-govkol/2026-12-27-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이영기",
+   "org": "한국남동발전",
+   "title": "안전기술부사장(상임이사)",
+   "layer": "현직",
+   "issue": "안전·기술·양수발전",
+   "source_url": "http://www.inpnews.kr/news/articleView.html?idxno=8602",
+   "date": "2026-12-18",
+   "contact": "",
+   "note": "2026-12-17 금산양수발전 추진지역 지원금 전달식 참석 안전기술부사장으로 보도",
+   "from_file": "delta-1254swarm-govkol/2026-12-27-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "백상원",
+   "org": "한국남동발전",
+   "title": "상임감사위원",
+   "layer": "현직",
+   "issue": "감사·청렴·내부통제",
+   "source_url": "https://www.newsjinju.kr/news/ampArticleView.html?idxno=63628",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "2026-12 종합청렴도 1등급 보도에서 상임감사위원으로 확인; 2026-09-10 상임감사위원 모집공고와 선임·연임 관계는 미확인",
+   "from_file": "delta-1254swarm-govkol/2026-12-27-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "",
+   "org": "한국남동발전",
+   "title": "비상임이사",
+   "layer": "공석",
+   "issue": "이사회 심의·의결",
+   "source_url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=394855",
+   "date": "2026-09-18",
+   "contact": "",
+   "note": "공석; 비상임이사 1명 모집공고 2026-09-18~09-29 정책브리핑; 선임 결과 미확인이라 공석으로 기록",
+   "from_file": "delta-1254swarm-govkol/2026-12-27-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "강기윤",
+   "org": "한국남동발전",
+   "title": "사장(제9대)",
+   "layer": "전관",
+   "issue": "에너지전환·해상풍력·수소",
+   "source_url": "https://mcee.go.kr/home/web/board/read.do;jsessionid=Eg5fKfZiuNtbUF1oxfsa0nhjrvsvMIQpFGwPJGN1.mehome2?pagerOffset=280&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10527&orgCd=&boardMasterId=22&boardCategoryId=&boardId=1843520&decorator=",
+   "date": "2026-02-13",
+   "contact": "",
+   "note": "2024-11 취임; 기후에너지환경부 통지 2026-02-13 원에 의하여 면함(실제 퇴임식 2026-02-19 보도); 지방선거 출마 사유 보도",
+   "from_file": "delta-1254swarm-govkol/2026-12-27-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임우택",
+   "org": "한국남동발전",
+   "title": "비상임이사(감사위원)",
+   "layer": "전관",
+   "issue": "감사위원회",
+   "source_url": "https://news.nate.com/view/20261015n31980?mid=n0300",
+   "date": "2026-10-15",
+   "contact": "",
+   "note": "2026-10-15 보도 기준 임기 만료; 후임 선임 미확인(2026-09 비상임이사 공모와 연결 여부 미확인)",
+   "from_file": "delta-1254swarm-govkol/2026-12-27-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "유향열",
+   "org": "한국남동발전",
+   "title": "사장(제7대)",
+   "layer": "전관",
+   "issue": "에너지전환·신재생",
+   "source_url": "https://www.motir.go.kr/kor/article/ATCLb41cda0c5/24082/view?mno=&pageIndex=439",
+   "date": "2021-01-18",
+   "contact": "",
+   "note": "산업통상부 2021-01-18 현장점검에서 사장으로 확인; 재임 2018~2021은 역대 사장 명단 병기",
+   "from_file": "delta-1254swarm-govkol/2026-12-27-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "허엽",
+   "org": "한국남동발전",
+   "title": "사장(제5대)",
+   "layer": "전관",
+   "issue": "발전·전력수급",
+   "source_url": "https://www.motir.go.kr/kor/article/ATCLb41cda0c5/18034/view?mno=&pageIndex=891",
+   "date": "2013-09-23",
+   "contact": "",
+   "note": "산업통상부 임명장 전수식: 2013-09-23 임명; 재임 2013~2016은 역대 사장 명단 병기",
+   "from_file": "delta-1254swarm-govkol/2026-12-27-1254swarm-govkol-rows.csv"
   }
  ]
 }
