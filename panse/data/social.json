@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27 15:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-27 15:54 KST 델타 +33건 병합(3270→3303), 언급간선 +24, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-27 16:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-27 16:54 KST 델타 +28건 병합(3303→3331), 언급간선 +28, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 390,
+   "collected": 398,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2067,
+   "collected": 2080,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 717,
+   "collected": 720,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 129,
+   "collected": 133,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -102,11 +102,11 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 153,
+   "posts": 155,
    "platforms": {
     "facebook": 34,
-    "instagram": 87,
-    "threads": 23,
+    "instagram": 88,
+    "threads": 24,
     "youtube": 9
    },
    "stance": {
@@ -115,12 +115,12 @@
     "concern": 18,
     "neutral": 49,
     "해설": 51,
-    "우려": 18,
-    "반대": 2,
+    "우려": 19,
+    "반대": 3,
     "찬성": 3
    },
-   "likes_known": 6050,
-   "comments_known": 610,
+   "likes_known": 6057,
+   "comments_known": 613,
    "top": [
     {
      "id": "soc-2914",
@@ -176,24 +176,24 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 118,
+   "posts": 120,
    "platforms": {
-    "instagram": 52,
+    "instagram": 53,
     "threads": 36,
-    "facebook": 26,
+    "facebook": 27,
     "youtube": 4
    },
    "stance": {
     "neutral": 45,
     "concern": 10,
     "against": 1,
-    "우려": 6,
-    "해설": 52,
+    "우려": 7,
+    "해설": 53,
     "반대": 1,
     "찬성": 3
    },
-   "likes_known": 5285,
-   "comments_known": 1884,
+   "likes_known": 5297,
+   "comments_known": 1888,
    "top": [
     {
      "id": "soc-0008",
@@ -314,21 +314,21 @@
   },
   {
    "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-   "posts": 96,
+   "posts": 101,
    "platforms": {
-    "facebook": 30,
-    "instagram": 48,
-    "threads": 15,
+    "facebook": 31,
+    "instagram": 50,
+    "threads": 17,
     "youtube": 3
    },
    "stance": {
-    "해설": 81,
-    "우려": 8,
+    "해설": 85,
+    "우려": 9,
     "찬성": 4,
     "반대": 3
    },
-   "likes_known": 28401,
-   "comments_known": 2538,
+   "likes_known": 28443,
+   "comments_known": 2550,
    "top": [
     {
      "id": "soc-1102",
@@ -463,26 +463,26 @@
   },
   {
    "issue": "배달앱 수수료(신규 후보)",
-   "posts": 78,
+   "posts": 83,
    "platforms": {
-    "instagram": 58,
+    "instagram": 59,
     "facebook": 8,
-    "threads": 10,
-    "youtube": 2
+    "threads": 11,
+    "youtube": 5
    },
    "stance": {
     "neutral": 14,
     "for": 5,
     "concern": 9,
-    "우려": 16,
-    "찬성": 1,
+    "우려": 19,
+    "찬성": 3,
     "해설": 28,
     "support": 3,
     "oppose": 1,
     "반대": 1
    },
-   "likes_known": 6856,
-   "comments_known": 1571,
+   "likes_known": 6875,
+   "comments_known": 1572,
    "top": [
     {
      "id": "soc-1861",
@@ -619,11 +619,12 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 63,
+   "posts": 64,
    "platforms": {
     "instagram": 36,
     "facebook": 16,
-    "threads": 11
+    "threads": 11,
+    "youtube": 1
    },
    "stance": {
     "for": 10,
@@ -632,7 +633,7 @@
     "against": 6,
     "반대": 3,
     "해설": 15,
-    "찬성": 4,
+    "찬성": 5,
     "explain": 5,
     "우려": 4
    },
@@ -2611,24 +2612,24 @@
   },
   {
    "issue": "재건축·재개발 규제(신규 후보)",
-   "posts": 46,
+   "posts": 59,
    "platforms": {
-    "instagram": 31,
-    "facebook": 5,
-    "threads": 10
+    "instagram": 39,
+    "facebook": 6,
+    "threads": 14
    },
    "stance": {
     "for": 4,
     "neutral": 18,
     "concern": 2,
-    "찬성": 3,
-    "우려": 1,
-    "해설": 10,
+    "찬성": 6,
+    "우려": 2,
+    "해설": 19,
     "support": 7,
     "oppose": 1
    },
-   "likes_known": 29663,
-   "comments_known": 3882,
+   "likes_known": 30036,
+   "comments_known": 3919,
    "top": [
     {
      "id": "soc-1754-059",
@@ -60986,6 +60987,500 @@
    ],
    "checked": "2026-12-27",
    "source": "youtube 공개 웹검색 색인"
+  },
+  {
+   "id": "delta-1654swarm-001",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "중대재해처벌법·산재 | 사장님 책임 리포트",
+   "date": "2026-12-11",
+   "title": "충북 산재 사망 대표 실형 0명 KBS 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DgzQViauUXk/",
+   "mentions": [
+    "KBS"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-002",
+   "issue": "노동/중대재해",
+   "platform": "threads",
+   "author": "순순",
+   "date": "2026-12-16",
+   "title": "서왕진 의원 중대재해처벌법 개정안 반대 인포그래픽",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 4,
+   "comments": 2,
+   "url": "https://www.threads.com/@soon_soon_e/post/Dg_tdp1EoN8",
+   "mentions": [
+    "서왕진"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-003",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "instagram",
+   "author": "중소벤처기업부(중기부)",
+   "date": "2026-12-02",
+   "title": "배민 지역 수수료 보도 관련 중소벤처기업부 해명",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 18,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgbzEQ3EkyR/",
+   "mentions": [
+    "중소벤처기업부",
+    "배달의민족"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-004",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "threads",
+   "author": "ANTRICH",
+   "date": "2026-12-14",
+   "title": "배달앱 수수료 상한 연내 무산과 15%안 설명",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.threads.com/@antrichforyou/post/Dg7jYIrISGR",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-005",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "제로라인 브리프 | 경제·IT 뉴스 요약",
+   "date": "2026-12-08",
+   "title": "AI 생성물 표시 의무 사각지대 정책 논의 정리",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 12,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DgqpxZMD0BQ/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-006",
+   "issue": "AI 기본법",
+   "platform": "facebook",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-12-27",
+   "title": "고영향 AI 인간 관리·감독 법적 의무 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/korea.ai.law/posts/pfbid0XPnJLLkvjz97uewCyGAFgcsRFYJJepZ6tumhXzLS6CKxXSt9eeKpZzwTn7ea21ebl",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-007",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-08",
+   "title": "자영업자 온라인플랫폼법·배달수수료 상한제 처리 촉구 국회 기자회견",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=EOKcwJ-OO9s",
+   "mentions": [
+    "국회",
+    "윤종오",
+    "김형연",
+    "한창민",
+    "공정한플랫폼을위한사장협회"
+   ],
+   "checked": "2026-12-27",
+   "source": "youtube 공개 웹검색 색인"
+  },
+  {
+   "id": "delta-1654swarm-008",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-07",
+   "title": "자영업자 배달앱 수수료 호소 온라인 플랫폼법·상한제 요구",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/B-QeHH96e9I",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-27",
+   "source": "youtube 공개 웹검색 색인"
+  },
+  {
+   "id": "delta-1654swarm-009",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-17",
+   "title": "배달앱 포장 주문 이중가격 한국소비자연맹 조사",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/QwCYr8xBbao",
+   "mentions": [
+    "한국소비자연맹",
+    "배달의민족",
+    "쿠팡이츠",
+    "요기요"
+   ],
+   "checked": "2026-12-27",
+   "source": "youtube 공개 웹검색 색인"
+  },
+  {
+   "id": "delta-1654swarm-010",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-26",
+   "title": "배달비 3천원 소비자 주문 감소 설문과 수수료 상한제 중단 이유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/vMEGhfR3Hs4",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "youtube 공개 웹검색 색인"
+  },
+  {
+   "id": "delta-1654swarm-011",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "박홍근",
+   "date": "2026-12-17",
+   "title": "특정건축물 정리에 관한 특별조치법 시행 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 170,
+   "comments": 19,
+   "url": "https://www.facebook.com/maumgil/posts/pfbid02NtaomX5YPs1qT1NpRNbrFq1RN2K8JE5gAWGcCzk2imfsJ8hFVTiVwUdKuTKcJ2CSl",
+   "mentions": [
+    "박홍근",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-012",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "박홍근",
+   "date": "2026-12-17",
+   "title": "불법건축물 양성화 특정건축물 특별조치법 시행",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 28,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DhCuHfLORb2/",
+   "mentions": [
+    "박홍근",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-013",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "재개발노트｜재건축·분담금·정비사업",
+   "date": "2026-12-19",
+   "title": "재개발·재건축 정비구역 지정 제도 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhIBzM1hXHv/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-014",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "김대열",
+   "date": "2026-12-15",
+   "title": "재개발·재건축 속도 정책 뉴스 그래픽",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dg9jVL0iTEP/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-015",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "경주시",
+   "date": "2026-12-18",
+   "title": "경주시 특정건축물 특별조치법 시행 공지",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 34,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhFO-OVvzd7/",
+   "mentions": [
+    "경주시"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-016",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "이슈냥이",
+   "date": "2026-12-25",
+   "title": "1기 신도시 재건축 구역 지정 뒤 착공 절차 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhXc1cFJrtt/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-017",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "author": "금소장",
+   "date": "2026-12-15",
+   "title": "국토부 도시정비법 시행령 개정 입법예고 공유",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.threads.com/@golds.lee/post/Dg9A7DRllj8",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-018",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "오늘의 화제 · 금융 · 부동산 · 생활",
+   "date": "2026-12-16",
+   "title": "국토부 대규모 주택 재개발 공원·녹지 기준 개정안",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhAZCjeGOen/",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-019",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "author": "카이저랩",
+   "date": "2026-12-10",
+   "title": "국토부 재건축·재개발 허용 확대 검토 소식",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": 1,
+   "url": "https://www.threads.com/@kalab_first/post/DgwwVqtk8ya",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-020",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "author": "알파고뉴스 태규",
+   "date": "2026-12-26",
+   "title": "국토부 도시정비법 시행령 개정 입법예고 1000세대 재개발",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@jotaegyu2/post/DhZNev4AfXR",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-021",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "국토교통부(국토부)",
+   "date": "2026-12-17",
+   "title": "국토교통부 주택공급 정책 안내 캐러셀",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 42,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DhCCyqVERcg/",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-022",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "나는 패션우파",
+   "date": "2026-12-26",
+   "title": "재건축·재개발 속도 주택공급 3법 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhaTWWWOxS0/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-023",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "author": "오춘식 | 1:1 부동산 컨설턴트",
+   "date": "2026-12-10",
+   "title": "토지거래허가구역 규제와 서울 주택 매수 제한 비판",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 96,
+   "comments": 11,
+   "url": "https://www.threads.com/@ohchunshik/post/DgxKDiIjcQl",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-024",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "author": "Third Impact",
+   "date": "2026-12-14",
+   "title": "원화 스테이블코인 인가 쟁점 정리",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@12sboy/post/Dg7AD9Gkhk7",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-025",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "이엑스",
+   "date": "2026-12-22",
+   "title": "카카오페이 원화 스테이블코인 추진 해설",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhPrHeGjtuR/",
+   "mentions": [
+    "카카오페이"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-026",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "author": "Mark Kim",
+   "date": "2026-12-21",
+   "title": "카카오페이 원화 스테이블코인 협약 소식",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 6,
+   "comments": null,
+   "url": "https://www.threads.com/@keemdhk/post/DhMrmGWmHtl",
+   "mentions": [
+    "카카오페이"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-027",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "금융위원회(금융위)",
+   "date": "2026-12-09",
+   "title": "코리아 핀테크 위크 AI·블록체인·디지털자산 전시",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 22,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DguGaDksnvE/",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-028",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 금융위원회",
+   "date": "2026-12-09",
+   "title": "코리아 핀테크 위크 2026 디지털자산·블록체인 현장",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 12,
+   "comments": 11,
+   "url": "https://www.facebook.com/reel/1197723339715520/",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -83425,14 +83920,266 @@
    "platform": "youtube",
    "date": "2026-11-30",
    "url": "https://www.youtube.com/watch?v=yl1cSbt99Hk"
+  },
+  {
+   "from_": "중대재해처벌법·산재 | 사장님 책임 리포트",
+   "to": "KBS",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-12-11",
+   "url": "https://www.instagram.com/reel/DgzQViauUXk/"
+  },
+  {
+   "from_": "순순",
+   "to": "서왕진",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "threads",
+   "date": "2026-12-16",
+   "url": "https://www.threads.com/@soon_soon_e/post/Dg_tdp1EoN8"
+  },
+  {
+   "from_": "중소벤처기업부(중기부)",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-02",
+   "url": "https://www.instagram.com/p/DgbzEQ3EkyR/"
+  },
+  {
+   "from_": "중소벤처기업부(중기부)",
+   "to": "배달의민족",
+   "rel": "mentions",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-02",
+   "url": "https://www.instagram.com/p/DgbzEQ3EkyR/"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=EOKcwJ-OO9s"
+  },
+  {
+   "from_": "",
+   "to": "윤종오",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=EOKcwJ-OO9s"
+  },
+  {
+   "from_": "",
+   "to": "김형연",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=EOKcwJ-OO9s"
+  },
+  {
+   "from_": "",
+   "to": "한창민",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=EOKcwJ-OO9s"
+  },
+  {
+   "from_": "",
+   "to": "공정한플랫폼을위한사장협회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=EOKcwJ-OO9s"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/shorts/B-QeHH96e9I"
+  },
+  {
+   "from_": "",
+   "to": "한국소비자연맹",
+   "rel": "mentions",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/shorts/QwCYr8xBbao"
+  },
+  {
+   "from_": "",
+   "to": "배달의민족",
+   "rel": "mentions",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/shorts/QwCYr8xBbao"
+  },
+  {
+   "from_": "",
+   "to": "쿠팡이츠",
+   "rel": "mentions",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/shorts/QwCYr8xBbao"
+  },
+  {
+   "from_": "",
+   "to": "요기요",
+   "rel": "mentions",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/shorts/QwCYr8xBbao"
+  },
+  {
+   "from_": "박홍근",
+   "to": "박홍근",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-17",
+   "url": "https://www.facebook.com/maumgil/posts/pfbid02NtaomX5YPs1qT1NpRNbrFq1RN2K8JE5gAWGcCzk2imfsJ8hFVTiVwUdKuTKcJ2CSl"
+  },
+  {
+   "from_": "박홍근",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-17",
+   "url": "https://www.facebook.com/maumgil/posts/pfbid02NtaomX5YPs1qT1NpRNbrFq1RN2K8JE5gAWGcCzk2imfsJ8hFVTiVwUdKuTKcJ2CSl"
+  },
+  {
+   "from_": "박홍근",
+   "to": "박홍근",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/p/DhCuHfLORb2/"
+  },
+  {
+   "from_": "박홍근",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/p/DhCuHfLORb2/"
+  },
+  {
+   "from_": "경주시",
+   "to": "경주시",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-18",
+   "url": "https://www.instagram.com/p/DhFO-OVvzd7/"
+  },
+  {
+   "from_": "금소장",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-15",
+   "url": "https://www.threads.com/@golds.lee/post/Dg9A7DRllj8"
+  },
+  {
+   "from_": "오늘의 화제 · 금융 · 부동산 · 생활",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-16",
+   "url": "https://www.instagram.com/p/DhAZCjeGOen/"
+  },
+  {
+   "from_": "카이저랩",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@kalab_first/post/DgwwVqtk8ya"
+  },
+  {
+   "from_": "알파고뉴스 태규",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-26",
+   "url": "https://www.threads.com/@jotaegyu2/post/DhZNev4AfXR"
+  },
+  {
+   "from_": "국토교통부(국토부)",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/p/DhCCyqVERcg/"
+  },
+  {
+   "from_": "이엑스",
+   "to": "카카오페이",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhPrHeGjtuR/"
+  },
+  {
+   "from_": "Mark Kim",
+   "to": "카카오페이",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-21",
+   "url": "https://www.threads.com/@keemdhk/post/DhMrmGWmHtl"
+  },
+  {
+   "from_": "금융위원회(금융위)",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-09",
+   "url": "https://www.instagram.com/reel/DguGaDksnvE/"
+  },
+  {
+   "from_": "대한민국 금융위원회",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-09",
+   "url": "https://www.facebook.com/reel/1197723339715520/"
   }
  ],
  "totals": {
-  "posts": 3303,
+  "posts": 3331,
   "channels": 12,
   "collecting": 4,
-  "edges": 2493,
-  "generatedAt": "2026-12-27 15:54 KST",
-  "last_delta_note": "2026-12-27 15:54 KST instagram16·facebook9·threads5·youtube3 신규 33건, 언급간선 +24, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 2521,
+  "generatedAt": "2026-12-27 16:54 KST",
+  "last_delta_note": "2026-12-27 16:54 KST instagram13·threads8·youtube4·facebook3 신규 28건, 언급간선 +28, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
