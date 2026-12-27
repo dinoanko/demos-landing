@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27 22:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-27 22:54 KST 델타 +21건 병합(3450→3471), 언급간선 +16, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-27 23:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-27 23:54 KST 델타 +22건 병합(3471→3493), 언급간선 +16, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 423,
+   "collected": 431,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2157,
+   "collected": 2163,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 758,
+   "collected": 766,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,9 +102,9 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 179,
+   "posts": 181,
    "platforms": {
-    "facebook": 42,
+    "facebook": 44,
     "instagram": 103,
     "threads": 25,
     "youtube": 9
@@ -114,12 +114,12 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 57,
+    "해설": 59,
     "우려": 33,
     "반대": 4,
     "찬성": 6
    },
-   "likes_known": 13651,
+   "likes_known": 13678,
    "comments_known": 1148,
    "top": [
     {
@@ -176,10 +176,10 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 127,
+   "posts": 129,
    "platforms": {
     "instagram": 55,
-    "threads": 37,
+    "threads": 39,
     "facebook": 31,
     "youtube": 4
    },
@@ -188,12 +188,12 @@
     "concern": 10,
     "against": 1,
     "우려": 7,
-    "해설": 59,
+    "해설": 60,
     "반대": 1,
-    "찬성": 4
+    "찬성": 5
    },
-   "likes_known": 5707,
-   "comments_known": 2022,
+   "likes_known": 5907,
+   "comments_known": 2034,
    "top": [
     {
      "id": "soc-0008",
@@ -390,21 +390,21 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 83,
+   "posts": 86,
    "platforms": {
-    "instagram": 48,
-    "facebook": 24,
-    "threads": 11
+    "instagram": 49,
+    "facebook": 25,
+    "threads": 12
    },
    "stance": {
     "neutral": 18,
     "concern": 21,
     "찬성": 3,
-    "해설": 19,
-    "우려": 22
+    "해설": 20,
+    "우려": 24
    },
-   "likes_known": 21661,
-   "comments_known": 2759,
+   "likes_known": 21804,
+   "comments_known": 2763,
    "top": [
     {
      "id": "soc-0026",
@@ -619,10 +619,10 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 71,
+   "posts": 73,
    "platforms": {
-    "instagram": 40,
-    "facebook": 18,
+    "instagram": 41,
+    "facebook": 19,
     "threads": 12,
     "youtube": 1
    },
@@ -633,12 +633,12 @@
     "against": 6,
     "반대": 3,
     "해설": 19,
-    "찬성": 8,
+    "찬성": 10,
     "explain": 5,
     "우려": 4
    },
-   "likes_known": 15649,
-   "comments_known": 1045,
+   "likes_known": 15743,
+   "comments_known": 1051,
    "top": [
     {
      "id": "soc-2054-022",
@@ -63980,6 +63980,388 @@
    "mentions": [],
    "checked": "2026-12-27",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-001",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "대한민국 고용노동부",
+   "date": "2026-12-24",
+   "title": "주간 고용노동부 12월 4주·중대재해 사고 백서 발간",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 27,
+   "comments": null,
+   "url": "https://www.facebook.com/moel.tomorrow/posts/pfbid02QgZ6osRbEy8cLctT1oJqgYpJ9N3C8jmpsh2U68YJAUCEA9Un5hRj52Bcrgi9UwBkl",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-002",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "매일안전신문",
+   "date": "2026-11-12",
+   "title": "고용노동부 전국 불시 감독 실시 보도",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02fY67PDrDvwLZkczVDCy2z4QbA7B2s6jbHsPUEuGziZ2u592exo2ozCR8zeTYwHTrl&id=61573287935589",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-003",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "안철수",
+   "date": "2026-11-26",
+   "title": "안철수 의원 AI 관련 입법 제안 홍보",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 200,
+   "comments": 11,
+   "url": "https://www.threads.com/@ahncheolsoo/post/DgM1ql7iW0D",
+   "mentions": [
+    "안철수"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-004",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "오늘의 시선 노트",
+   "date": "2026-12-27",
+   "title": "AI 기본법 시행 1년·계도기간 종료 일정 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@dailyview.note/post/DhcOePDmYPW",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-005",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "풀무원 Pulmuone 공식 인스타그램",
+   "date": "2026-12-15",
+   "title": "풀무원 개인정보 유출 사과문",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 120,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/Dg9isOcHItB/",
+   "mentions": [
+    "풀무원"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-006",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "author": "대한민국 중소벤처기업부",
+   "date": "2026-11-15",
+   "title": "민간 AI 솔루션 개인정보 유출 관련 중기부 공지",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 23,
+   "comments": 1,
+   "url": "https://www.facebook.com/mss1357/posts/pfbid02BBVhUBrWyH2HkFcDoYd7yh5b6gxH5kBUckJuGoG4iV6g3ATv3VLcwjgtmE61SnL9l",
+   "mentions": [
+    "중소벤처기업부"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-007",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "author": "SBS뉴스",
+   "date": "2026-12-25",
+   "title": "통관 신고 사이트 해킹·개인정보 유출 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@sbsnews/post/DhXRfGyGIdM",
+   "mentions": [
+    "SBS"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-008",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "author": "송재봉",
+   "date": "2026-11-16",
+   "title": "송재봉 의원 상임위 온라인플랫폼 법안 제안설명",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 20,
+   "comments": 3,
+   "url": "https://www.facebook.com/reel/1448391685029624/",
+   "mentions": [
+    "송재봉"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-009",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "이기범",
+   "date": "2026-11-05",
+   "title": "국회 앞 소상공인 온라인플랫폼 규제 촉구 집회",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 74,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DfWyJNUkjda/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-010",
+   "issue": "배달앱 수수료",
+   "platform": "threads",
+   "author": "THENEWCODE",
+   "date": "2026-12-13",
+   "title": "배달앱 수수료 15% 상한 법안 3건 국회 계류 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@newcode.today/post/Dg4dDOPlX5B",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-011",
+   "issue": "배달앱 수수료",
+   "platform": "threads",
+   "author": "BuzzShine",
+   "date": "2026-12-21",
+   "title": "배달앱 수수료 15% 상한 연내 처리 불발 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@buzz.shine/post/DhMe04dlAN_",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-012",
+   "issue": "가계대출·DSR 규제",
+   "platform": "threads",
+   "author": "김태규",
+   "date": "2026-12-07",
+   "title": "법적 근거 없는 대출총량규제 헌법소원 세미나",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 780,
+   "comments": 16,
+   "url": "https://www.threads.com/@taekyuster/post/DgphJuUn5nf",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-013",
+   "issue": "가계대출·DSR 규제",
+   "platform": "facebook",
+   "author": "시사저널e.",
+   "date": "2026-12-14",
+   "title": "금융위·금감원 고위험 주담대 자본규제 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.facebook.com/sisajournal.e/posts/pfbid02da6HT5Gc22mRnqAaN8JBywV2t859V9G1G6JjB5FVshCNqv3fygAUb5D6MTWod4zpl",
+   "mentions": [
+    "금융위원회",
+    "금융감독원"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-014",
+   "issue": "게임 확률형 규제",
+   "platform": "facebook",
+   "author": "스브스뉴스",
+   "date": "2026-12-01",
+   "title": "확률 공개 요구 확산·가챠 문화 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/1142119262072217/",
+   "mentions": [
+    "SBS"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-015",
+   "issue": "게임 확률형 규제",
+   "platform": "facebook",
+   "author": "디케이소프트",
+   "date": "2026-11-12",
+   "title": "EU 비디오게임 확률형 규제 조치 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/1189229423451984/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-016",
+   "issue": "지역화폐·민생지원금",
+   "platform": "instagram",
+   "author": "jetaek_",
+   "date": "2026-12-16",
+   "title": "설 민생지원금 3.5조·지역화폐 예산 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dg_okiMIfcy/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-017",
+   "issue": "지역화폐·민생지원금",
+   "platform": "threads",
+   "author": "직장인의 돈 이야기",
+   "date": "2026-12-18",
+   "title": "정부 3.5조 민생지원·지역화폐 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@workermoney99/post/DhFqI9PkvKi",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-018",
+   "issue": "장애인 이동권·복지",
+   "platform": "instagram",
+   "author": "전국장애인차별철폐연대",
+   "date": "2026-12-03",
+   "title": "전국장애인차별철폐연대 성명 그래픽",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 60,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dgd6Fr2j-AW/",
+   "mentions": [
+    "전국장애인차별철폐연대"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-019",
+   "issue": "장애인 이동권·복지",
+   "platform": "facebook",
+   "author": "사)경기도장애인복지단체연합회",
+   "date": "2026-12-15",
+   "title": "경기도의회 장애인복지단체 간담회",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 20,
+   "comments": 2,
+   "url": "https://www.facebook.com/gfwod13/posts/pfbid02MRiyHQAxBEbGUadufiJ9QK5Dr6cBoWEsx7XcAowwfQgVYHXzFP65BaGGW9nuvEYpl",
+   "mentions": [
+    "경기도장애인복지단체연합회",
+    "경기도의회"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-020",
+   "issue": "장애인 이동권·복지",
+   "platform": "instagram",
+   "author": "김예지",
+   "date": "2026-12-23",
+   "title": "김예지 의원 장애인 관련 행사 축사",
+   "stance": "neutral",
+   "stance_ko": "해설",
+   "likes": 58,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DhSEEnak6Mm/",
+   "mentions": [
+    "김예지"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-021",
+   "issue": "딥페이크 규제",
+   "platform": "instagram",
+   "author": "여성신문",
+   "date": "2026-11-21",
+   "title": "패리스 힐튼 AI 딥페이크 성범죄 규제 촉구 보도",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 2800,
+   "comments": 11,
+   "url": "https://www.instagram.com/p/Df-yTZyFIaw/",
+   "mentions": [],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-022",
+   "issue": "딥페이크 규제",
+   "platform": "threads",
+   "author": "KBS 뉴스",
+   "date": "2026-12-08",
+   "title": "청주 중학생 딥페이크 제작 입건 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.threads.com/@kbsnews/post/Dgrogn-k6sE",
+   "mentions": [
+    "KBS"
+   ],
+   "checked": "2026-12-27",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -87850,14 +88232,158 @@
    "platform": "facebook",
    "date": "2026-11-05",
    "url": "https://www.facebook.com/sadd420/posts/pfbid02Sm6QhmaNYej4yjBUp5VHB9zz7SNNvfkNCaHW5HHJ6xqQwTMxmt5DK8RLZ4pfMpdKl"
+  },
+  {
+   "from_": "대한민국 고용노동부",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "date": "2026-12-24",
+   "url": "https://www.facebook.com/moel.tomorrow/posts/pfbid02QgZ6osRbEy8cLctT1oJqgYpJ9N3C8jmpsh2U68YJAUCEA9Un5hRj52Bcrgi9UwBkl"
+  },
+  {
+   "from_": "매일안전신문",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "date": "2026-11-12",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02fY67PDrDvwLZkczVDCy2z4QbA7B2s6jbHsPUEuGziZ2u592exo2ozCR8zeTYwHTrl&id=61573287935589"
+  },
+  {
+   "from_": "안철수",
+   "to": "안철수",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "date": "2026-11-26",
+   "url": "https://www.threads.com/@ahncheolsoo/post/DgM1ql7iW0D"
+  },
+  {
+   "from_": "풀무원 Pulmuone 공식 인스타그램",
+   "to": "풀무원",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-12-15",
+   "url": "https://www.instagram.com/p/Dg9isOcHItB/"
+  },
+  {
+   "from_": "대한민국 중소벤처기업부",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "date": "2026-11-15",
+   "url": "https://www.facebook.com/mss1357/posts/pfbid02BBVhUBrWyH2HkFcDoYd7yh5b6gxH5kBUckJuGoG4iV6g3ATv3VLcwjgtmE61SnL9l"
+  },
+  {
+   "from_": "SBS뉴스",
+   "to": "SBS",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "date": "2026-12-25",
+   "url": "https://www.threads.com/@sbsnews/post/DhXRfGyGIdM"
+  },
+  {
+   "from_": "송재봉",
+   "to": "송재봉",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-11-16",
+   "url": "https://www.facebook.com/reel/1448391685029624/"
+  },
+  {
+   "from_": "THENEWCODE",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "threads",
+   "date": "2026-12-13",
+   "url": "https://www.threads.com/@newcode.today/post/Dg4dDOPlX5B"
+  },
+  {
+   "from_": "시사저널e.",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제",
+   "platform": "facebook",
+   "date": "2026-12-14",
+   "url": "https://www.facebook.com/sisajournal.e/posts/pfbid02da6HT5Gc22mRnqAaN8JBywV2t859V9G1G6JjB5FVshCNqv3fygAUb5D6MTWod4zpl"
+  },
+  {
+   "from_": "시사저널e.",
+   "to": "금융감독원",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제",
+   "platform": "facebook",
+   "date": "2026-12-14",
+   "url": "https://www.facebook.com/sisajournal.e/posts/pfbid02da6HT5Gc22mRnqAaN8JBywV2t859V9G1G6JjB5FVshCNqv3fygAUb5D6MTWod4zpl"
+  },
+  {
+   "from_": "스브스뉴스",
+   "to": "SBS",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제",
+   "platform": "facebook",
+   "date": "2026-12-01",
+   "url": "https://www.facebook.com/reel/1142119262072217/"
+  },
+  {
+   "from_": "전국장애인차별철폐연대",
+   "to": "전국장애인차별철폐연대",
+   "rel": "mentions",
+   "issue": "장애인 이동권·복지",
+   "platform": "instagram",
+   "date": "2026-12-03",
+   "url": "https://www.instagram.com/p/Dgd6Fr2j-AW/"
+  },
+  {
+   "from_": "사)경기도장애인복지단체연합회",
+   "to": "경기도장애인복지단체연합회",
+   "rel": "mentions",
+   "issue": "장애인 이동권·복지",
+   "platform": "facebook",
+   "date": "2026-12-15",
+   "url": "https://www.facebook.com/gfwod13/posts/pfbid02MRiyHQAxBEbGUadufiJ9QK5Dr6cBoWEsx7XcAowwfQgVYHXzFP65BaGGW9nuvEYpl"
+  },
+  {
+   "from_": "사)경기도장애인복지단체연합회",
+   "to": "경기도의회",
+   "rel": "mentions",
+   "issue": "장애인 이동권·복지",
+   "platform": "facebook",
+   "date": "2026-12-15",
+   "url": "https://www.facebook.com/gfwod13/posts/pfbid02MRiyHQAxBEbGUadufiJ9QK5Dr6cBoWEsx7XcAowwfQgVYHXzFP65BaGGW9nuvEYpl"
+  },
+  {
+   "from_": "김예지",
+   "to": "김예지",
+   "rel": "mentions",
+   "issue": "장애인 이동권·복지",
+   "platform": "instagram",
+   "date": "2026-12-23",
+   "url": "https://www.instagram.com/p/DhSEEnak6Mm/"
+  },
+  {
+   "from_": "KBS 뉴스",
+   "to": "KBS",
+   "rel": "mentions",
+   "issue": "딥페이크 규제",
+   "platform": "threads",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@kbsnews/post/Dgrogn-k6sE"
   }
  ],
  "totals": {
-  "posts": 3471,
+  "posts": 3493,
   "channels": 12,
   "collecting": 4,
-  "edges": 2652,
-  "generatedAt": "2026-12-27 22:54 KST",
-  "last_delta_note": "2026-12-27 22:54 KST instagram10·threads6·facebook5 신규 21건, 언급간선 +16, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 2668,
+  "generatedAt": "2026-12-27 23:54 KST",
+  "last_delta_note": "2026-12-27 23:54 KST facebook8·threads8·instagram6 신규 22건, 언급간선 +16, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
