@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28 09:54 KST",
+ "generatedAt": "2026-12-28 10:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1386,6 +1386,13 @@
   "hosts": 3,
   "edge_candidate_rows": 33,
   "date_empty": 9,
+  "live_edges_delta": 0
+ },
+ "hostCensus1054_1228": {
+  "note": "호스트 3곳(rank6570 한국여성단체협의회 www.kncw.or.kr·6681 한국장애인단체총연맹 kofdo.kr·6682 한국장애인단체총연합회 kofod.or.kr) 부분확인(게시판 전수 미완), 간선 후보 33행은 후보층이며 본간선 합산 금지. source_date 빈칸 2/33(6.1%). 장부 여협 주소 kncw.uriweb.kr/79는 공식 근거 없어 교체 검토 필요. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 33,
+  "date_empty": 2,
   "live_edges_delta": 0
  }
 }
