@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29 05:54 KST",
+ "generatedAt": "2026-12-29 06:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1519,6 +1519,13 @@
   "hosts": 3,
   "edge_candidate_rows": 30,
   "date_empty": 11,
+  "live_edges_delta": 0
+ },
+ "hostCensus0654_1229": {
+  "note": "상세 대기+웹사이트 3곳(rank986 한국회계정책학회 kasa2002.com·987 한국장애인문화콘텐츠협회 kdcca.com·994 한국단미사료협회 kfeedia.org→실공홈 kfeedia.or.kr 불일치 기록) 부분확인(게시판 분모 미확인, 전수 아님), 간선 후보 30행 후보층 본간선 합산 금지. source_date 빈칸 14/30(46.7%, 전부 source_no_date) 승격 보류. 공홈 본문 추출 실패 2/3(987·994) 공식 출처 우회, 유사명 병합 금지 병기. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 30,
+  "date_empty": 14,
   "live_edges_delta": 0
  }
 }
