@@ -1,11 +1,11 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 20:54 KST",
-  "total_rows": 2183,
+  "generatedAt": "2026-12-28 21:54 KST",
+  "total_rows": 2199,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 1319,
-   "전관": 238,
+   "현직-실무": 1332,
+   "전관": 241,
    "공석": 44,
    "공석-미확인": 15,
    "미확인-출석당시": 32
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 44,
-  "current_with_source": 1851,
-  "current_total": 1854
+  "current_with_source": 1864,
+  "current_total": 1867
  },
  "people": [
   {
@@ -904,12 +904,12 @@
    "org": "국가데이터처",
    "title": "처장",
    "layer": "현직",
-   "issue": "국가통계·데이터 정책",
-   "source_url": "https://slownews.net/script/20261222_H4Ng0JcGbCM/index.html",
-   "date": "2026-12-25",
+   "issue": "국가통계·데이터 총괄",
+   "source_url": "https://mods.go.kr/boardDownload.es?bid=246&list_no=448228&seq=2",
+   "date": "2026-12-07",
    "contact": "",
-   "note": "2026-12-22 국무회의 명단 대조 | 6처 처장",
-   "from_file": "from-official.csv"
+   "note": "공홈 보도자료 처장 표기. 초대 처장(2025-10-01~) 공홈 역대기관장 대조. 제자리 갱신 대상",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
   },
   {
    "name": "강윤진",
@@ -4841,11 +4841,11 @@
    "title": "차장",
    "layer": "현직-실무",
    "issue": "국가통계·데이터 총괄 조정",
-   "source_url": "https://mods.go.kr/boardDownload.es?bid=11444&list_no=445772&seq=2",
-   "date": "2026-12-25",
+   "source_url": "https://mods.go.kr/boardDownload.es?bid=11825&list_no=447964&seq=3",
+   "date": "2026-11-17",
    "contact": "",
-   "note": "국가데이터처 공식 정책실명제 사업내역서(2026-11 보고분) 이명호 차장 표기. 위키백과 공석 표기와 충돌해 공식 문서 기준",
-   "from_file": "delta-1854/additions.csv"
+   "note": "공홈 보도자료 차장 표기. 공홈 차장 페이지 2025-11-10~ 재임. 위키 공석 표기와 충돌, 공식 기준. 제자리 갱신 대상",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
   },
   {
    "name": "이민경",
@@ -4854,10 +4854,10 @@
    "layer": "현직-실무",
    "issue": "인구주택총조사·등록센서스",
    "source_url": "https://mods.go.kr/boardDownload.es?bid=11444&list_no=445772&seq=2",
-   "date": "2026-12-25",
+   "date": "2026-11-23",
    "contact": "",
-   "note": "정책실명제 사업내역서 인구주택총조사 담당 이민경 국장 표기(조사관리국 사업). 기존 외교부 아시아태평양국장 이민경과 동명이인 가능해 병합하지 않음",
-   "from_file": "delta-1854/additions.csv"
+   "note": "공홈 정책실명제 사업내역서 이민경 국장(2026-11-23 보고). 외교부 동명이인과 병합 금지. 제자리 갱신 대상",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
   },
   {
    "name": "김민영",
@@ -15572,8 +15572,8 @@
    "source_url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156793960",
    "date": "2026-12-16",
    "contact": "",
-   "note": "정책브리핑 부처 브리핑 2026년 11월 고용동향(2026-12-16) 빈현준 사회통계국장 브리핑 표기",
-   "from_file": "delta-0354-swarm/rows-new.csv"
+   "note": "정책브리핑 고용동향 브리핑 표기. 제자리 갱신 대상",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
   },
   {
    "name": "임재수",
@@ -26374,6 +26374,198 @@
    "contact": "",
    "note": "2025 국정감사 명단 법령해석국장 손대수; 2026-10-15 명단은 박종구-교체 확인, 현 직위 미확인",
    "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "공미숙",
+   "org": "국가데이터처",
+   "title": "국가데이터관리본부장",
+   "layer": "현직-실무",
+   "issue": "범정부 데이터 총괄·조정",
+   "source_url": "https://www.gov.kr/portal/gvrnPolicy?srchOrder&&pageIndex=572",
+   "date": "2026-11-02",
+   "contact": "",
+   "note": "정부24 정책뉴스 본부장 표기(2026-11-02). 2025-12-14 인사 보도에서 본부장 전보 확인",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김보경",
+   "org": "국가데이터처",
+   "title": "통계정책국장",
+   "layer": "현직-실무",
+   "issue": "통계정책·국제통계기준",
+   "source_url": "https://www.yna.co.kr/view/AKR20261209067700002?section=local/all",
+   "date": "2026-12-09",
+   "contact": "",
+   "note": "연합뉴스 UNODC MOU 기사 통계정책국장 표기(데이터처 제공 사진). 2026-01-11 인사 전보",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "우영제",
+   "org": "국가데이터처",
+   "title": "통계서비스국장",
+   "layer": "현직-실무",
+   "issue": "통계서비스·KOSIS",
+   "source_url": "https://www.gov.kr/portal/gvrnPolicy?srchOrder&&pageIndex=572",
+   "date": "2026-11-02",
+   "contact": "",
+   "note": "정부24 정책뉴스 우영제 국장 표기. 직위명은 2026-01-11 인사 보도 통계서비스국장 승진",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "서운주",
+   "org": "국가데이터처",
+   "title": "경제통계국장",
+   "layer": "현직-실무",
+   "issue": "경제통계·경제총조사",
+   "source_url": "https://en.sedaily.com/news/2025/12/14/personnel-appointments-national-data-agency-korea-forest",
+   "date": "2025-12-14",
+   "contact": "",
+   "note": "인사 보도(2025-12-14) 경제통계국장 전보. 이후 교체 여부 미확인",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박상영",
+   "org": "국가데이터처",
+   "title": "국가데이터기획협력관",
+   "layer": "현직-실무",
+   "issue": "데이터 연계·협력·국가통계위원회",
+   "source_url": "https://mods.go.kr/orgEmpeGuid.es?mid=a10605020801&ogId=1240476",
+   "date": "2026-01-11",
+   "contact": "",
+   "note": "공홈 조직안내 국장 박상영 표기. 날짜는 2026-01-11 인사 보도 승진 기준",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정동욱",
+   "org": "국가데이터처",
+   "title": "국가데이터허브정책관",
+   "layer": "현직-실무",
+   "issue": "데이터 허브 정책",
+   "source_url": "https://www.ajunews.com/search?page=60&sdate=2025.07.25&edate=2026.01.25&q=%EA%B5%AD%EA%B0%80&dateview=3&ds=&writer=&writerId=&search_gubun=A",
+   "date": "2026-01-11",
+   "contact": "",
+   "note": "인사 보도 정동욱 표기 다수. 일부 보도 정동영 표기와 충돌 병기, 공식 조직도 재확인 필요",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이두원",
+   "org": "국가데이터처",
+   "title": "경제동향통계심의관",
+   "layer": "현직-실무",
+   "issue": "소비자물가·산업활동동향",
+   "source_url": "https://www.newsis.com/view/NISI20261202_0021552324",
+   "date": "2026-12-02",
+   "contact": "",
+   "note": "뉴시스 2026-11월 소비자물가동향 발표 사진 캡션 심의관 표기",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "황호숙",
+   "org": "국가데이터처",
+   "title": "대변인",
+   "layer": "현직-실무",
+   "issue": "홍보·브리핑",
+   "source_url": "https://www.ajunews.com/search?page=60&sdate=2025.07.25&edate=2026.01.25&q=%EA%B5%AD%EA%B0%80&dateview=3&ds=&writer=&writerId=&search_gubun=A",
+   "date": "2026-01-11",
+   "contact": "",
+   "note": "인사 보도 대변인 전보(2026-01-11). 2026-02 3급 승진 보도도 있음",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이진석",
+   "org": "국가데이터처",
+   "title": "기획재정담당관",
+   "layer": "현직-실무",
+   "issue": "기획·예산",
+   "source_url": "https://mods.go.kr/boardDownload.es?bid=0082&list_no=445510&seq=1",
+   "date": "2026-06-02",
+   "contact": "",
+   "note": "공홈 보도자료 기획조정관실 기획재정담당관 책임자 과장 표기. 기획조정관 본인 이름은 미확인",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박윤영",
+   "org": "국가데이터처",
+   "title": "국제협력담당관",
+   "layer": "현직-실무",
+   "issue": "국제협력·OECD",
+   "source_url": "https://mods.go.kr/boardDownload.es?bid=11825&list_no=447964&seq=3",
+   "date": "2026-11-17",
+   "contact": "",
+   "note": "공홈 보도자료 국제협력담당관 책임자 과장 표기",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임경은",
+   "org": "국가데이터처",
+   "title": "경제통계기획과장",
+   "layer": "현직-실무",
+   "issue": "경제통계 기획",
+   "source_url": "https://mods.go.kr/boardDownload.es?bid=0082&list_no=445510&seq=1",
+   "date": "2026-06-02",
+   "contact": "",
+   "note": "공홈 보도자료 경제통계국 경제통계기획과 책임자 과장 표기",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김유미",
+   "org": "국가데이터처",
+   "title": "물가동향과장",
+   "layer": "현직-실무",
+   "issue": "소비자물가",
+   "source_url": "https://mods.go.kr/boardDownload.es?bid=213&list_no=446746&seq=2",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "공홈 소비자물가동향 보도자료 물가동향과 책임자 과장 표기",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박현정",
+   "org": "국가데이터처",
+   "title": "사회통계기획과장",
+   "layer": "현직-실무",
+   "issue": "사회통계 기획",
+   "source_url": "https://www.seoul.co.kr:8888/index.php?keyword=%EC%82%AC%ED%9A%8C%ED%86%B5%EA%B3%84",
+   "date": "2026-11-06",
+   "contact": "",
+   "note": "인사 보도(2026-11-06) 사회통계기획과장 전보. 전임 김서영(2026-06 공홈 표기)과 교체로 보임",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이형일",
+   "org": "국가데이터처",
+   "title": "전 통계청장(20대)",
+   "layer": "전관",
+   "issue": "경제정책·통계",
+   "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B5%AD%EA%B0%80%EB%8D%B0%EC%9D%B0%ED%84%B0%EC%B2%98%EC%9E%A5",
+   "date": "2026-12-20",
+   "contact": "",
+   "note": "임기 2023-07-06~2025-06-11. 이후 재정경제부 1차관 등 현직 이동 보도 있어 전관 층은 출신 기준. 공홈 역대기관장 통계청 표 미노출이라 위키 대조",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "한훈",
+   "org": "국가데이터처",
+   "title": "전 통계청장(19대)",
+   "layer": "전관",
+   "issue": "통계·물가",
+   "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B5%AD%EA%B0%80%EB%8D%B0%EC%9D%B0%ED%84%B0%EC%B2%98%EC%9E%A5",
+   "date": "2026-12-20",
+   "contact": "",
+   "note": "임기 2022-05-13~2023-07-02. 이후 농식품부 차관 경유",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "류근관",
+   "org": "국가데이터처",
+   "title": "전 통계청장(18대)",
+   "layer": "전관",
+   "issue": "통계정책·경제학",
+   "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B5%AD%EA%B0%80%EB%8D%B0%EC%9D%B0%ED%84%B0%EC%B2%98%EC%9E%A5",
+   "date": "2026-12-20",
+   "contact": "",
+   "note": "임기 2020-12-25~2022-05-13. 서울대 명예교수 등 학계 활동 보도",
+   "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
   }
  ]
 }
