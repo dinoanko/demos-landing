@@ -1,12 +1,12 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 09:54 KST",
-  "total_rows": 2007,
+  "generatedAt": "2026-12-28 10:54 KST",
+  "total_rows": 2025,
   "by_layer": {
-   "현직": 479,
-   "현직-실무": 1231,
-   "전관": 209,
-   "공석": 41,
+   "현직": 481,
+   "현직-실무": 1240,
+   "전관": 215,
+   "공석": 42,
    "공석-미확인": 15,
    "미확인-출석당시": 32
   },
@@ -174,9 +174,9 @@
     22
    ]
   ],
-  "vacancies": 41,
-  "current_with_source": 1707,
-  "current_total": 1710
+  "vacancies": 42,
+  "current_with_source": 1718,
+  "current_total": 1721
  },
  "people": [
   {
@@ -24262,6 +24262,222 @@
    "contact": "",
    "note": "임기 2020-03-23~2021-08-05; 역대 청장 명단 기준이라 공식 출처 재확인 권장",
    "from_file": "delta-0954swarm"
+  },
+  {
+   "name": "이경진",
+   "org": "국립생물자원관",
+   "title": "생물다양성연구부장",
+   "layer": "현직",
+   "issue": "생물다양성 연구 총괄",
+   "source_url": "https://mcee.go.kr/home/web/board/read.do;jsessionid=SgXMrOvoZ2Z5yqY44nkjMhBCHC1E_AUe2hBlNFMc.mehome1?pagerOffset=520&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10527&orgCd=&boardId=1737760&boardMasterId=22&boardCategoryId=&decorator=",
+   "date": "2025-03-31",
+   "contact": "",
+   "note": "생물소재분석과장에서 승진 보임 임기 2025.3.31.~2027.3.30.",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김지연",
+   "org": "국립생물자원관",
+   "title": "생물자원활용부장",
+   "layer": "현직",
+   "issue": "생물자원 활용·산업화 총괄",
+   "source_url": "https://mcee.go.kr/home/file/readDownloadFile.do;jsessionid=5wFqAZkXI9NtTThBzmBIY-FI5LILzsSlFM0F5VOk.mehome2?fileId=322896&fileSeq=2",
+   "date": "2026-04-28",
+   "contact": "",
+   "note": "풀무원 업무협약 보도자료 참석자 명단에서 확인",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정지민",
+   "org": "국립생물자원관",
+   "title": "운영관리과장",
+   "layer": "현직-실무",
+   "issue": "운영·인사·재무 관리",
+   "source_url": "https://mcee.go.kr/home/web/board/read.do;jsessionid=MrWuIVq-ZwahPavFW8eoupzlvz6Aiom_7tJMoh_p.mehome1?pagerOffset=110&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10527&orgCd=&boardId=1872840&boardMasterId=22&boardCategoryId=&decorator=",
+   "date": "2026-06-23",
+   "contact": "",
+   "note": "과장급 전보 인사발령 전임 문정호 명예퇴직 직후 보임",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "유성",
+   "org": "국립생물자원관",
+   "title": "전략기획과장",
+   "layer": "현직-실무",
+   "issue": "전략기획·홍보",
+   "source_url": "https://mcee.go.kr/home/web/board/read.do;jsessionid=LKCVN_ePgwhVOmWRKZx24LKfC22KAXOhObFpiOv1.mehome2?pagerOffset=460&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10527&orgCd=&boardId=1749000&boardMasterId=22&boardCategoryId=&decorator=",
+   "date": "2025-06-25",
+   "contact": "",
+   "note": "감사관실 환경조사담당관에서 전보 2026-04-30 풀무원 협약 참석자 명단에서도 전략기획과장 확인",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "허인",
+   "org": "국립생물자원관",
+   "title": "유전자원정보관리센터장",
+   "layer": "현직-실무",
+   "issue": "유전자원 법제도·나고야의정서 대응",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156752304",
+   "date": "2026-04-01",
+   "contact": "",
+   "note": "인사혁신처 정부 민간인재 영입 전 한국지식재산연구원 연구위원",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "곽명해",
+   "org": "국립생물자원관",
+   "title": "생물소재연구과장",
+   "layer": "현직-실무",
+   "issue": "자생생물 소재 발굴·균주 연구",
+   "source_url": "https://m.mcee.go.kr/m/file/readDownloadFile.do;jsessionid=qXoPWuJI7wJ8voJT3b7N06CB-aFjgRZwCWDB4HJ8.mehome1?fileId=338618&fileSeq=2",
+   "date": "2026-12-04",
+   "contact": "",
+   "note": "지평주조 협약 보도자료 책임자란 보도시점 2026-12-07",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이병희",
+   "org": "국립생물자원관",
+   "title": "생물소재활용과장",
+   "layer": "현직-실무",
+   "issue": "생물소재 활용·식품소재 산업화",
+   "source_url": "https://mcee.go.kr/home/file/readDownloadFile.do;jsessionid=5wFqAZkXI9NtTThBzmBIY-FI5LILzsSlFM0F5VOk.mehome2?fileId=322896&fileSeq=2",
+   "date": "2026-04-28",
+   "contact": "",
+   "note": "풀무원 업무협약 보도자료 책임자란·참석자 명단",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박선재",
+   "org": "국립생물자원관",
+   "title": "기후환경생물연구과장",
+   "layer": "현직-실무",
+   "issue": "기후·도시 야생동물·대발생 곤충 연구",
+   "source_url": "https://m.mcee.go.kr/home/file/readDownloadFile.do;jsessionid=DyvQ5ZZIApkQADdejD9Mj_8X3wDTtdAG_HK9Xm23.mehome1?fileId=335292&fileSeq=2",
+   "date": "2026-10-28",
+   "contact": "",
+   "note": "도시 야생동물 심포지엄 보도자료 책임자란 전임 길현종은 국가생물다양성센터로 이동 추정 아닌 별도 확인",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "길현종",
+   "org": "국립생물자원관",
+   "title": "국가생물다양성센터 과장",
+   "layer": "현직-실무",
+   "issue": "국가생물종목록·생물다양성 통계",
+   "source_url": "https://m.mcee.go.kr/m/file/readDownloadFile.do;jsessionid=3OvC5j9_DwAQm05xuYnTM4HsFfz0lBeYemwD6Dq7.mehome2?fileId=337938&fileSeq=2",
+   "date": "2026-11-27",
+   "contact": "",
+   "note": "통계자료집 보도자료 책임자란 2026-04에는 기후환경생물연구과장으로 확인돼 보직 이동",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조가연",
+   "org": "국립생물자원관",
+   "title": "생물다양성교육과장",
+   "layer": "현직-실무",
+   "issue": "생물다양성 교육·전시",
+   "source_url": "https://mcee.go.kr/home/file/readDownloadFile.do?fileId=326240&fileSeq=1",
+   "date": "2026-06-19",
+   "contact": "",
+   "note": "2026년 2학기 생물다양성교육 보도자료 책임자란",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김창무",
+   "org": "국립생물자원관",
+   "title": "생물종다양성연구과장",
+   "layer": "현직-실무",
+   "issue": "생물종다양성·미생물 자원 연구",
+   "source_url": "https://mcee.go.kr/home/file/readDownloadFile.do;jsessionid=FP_0bppiLjITdSrDYdubdOrMJRiTXG_7WVZx5vW8.mehome2?fileId=308418&fileSeq=2",
+   "date": "2025-10-01",
+   "contact": "",
+   "note": "최신 확인 시점 2025-10 2026년 재확인 못해 델타 재순회 필요",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "",
+   "org": "국립생물자원관",
+   "title": "국가생물다양성센터장",
+   "layer": "공석",
+   "issue": "국가생물다양성전략·통계 총괄",
+   "source_url": "https://mcee.go.kr/home/web/board/read.do;jsessionid=g0rrpu8OQ5qBfpMAkNM6iaJnqmaNymrPZ2c5FjrQ.mehome1?pagerOffset=50&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10527&orgCd=&boardMasterId=22&boardCategoryId=&boardId=1887890&decorator=",
+   "date": "2026-08-31",
+   "contact": "",
+   "note": "강재신 센터장 명예퇴직 이후 후임 인사발령 미확인 2026-11 보도자료는 길현종 과장이 책임자",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "서민환",
+   "org": "국립생물자원관",
+   "title": "전 관장",
+   "layer": "전관",
+   "issue": "생물다양성·국가생물종목록",
+   "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=51934&type=view&spksort=2&temsort=-1&&schwrd=환경노동",
+   "date": "2024-10-14",
+   "contact": "",
+   "note": "2024 국정감사 관장 확인 후임 유호 2025-05-01 보임 위키 현직 표기는 stale",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "배연재",
+   "org": "국립생물자원관",
+   "title": "전 관장",
+   "layer": "전관",
+   "issue": "곤충 분류·자생생물 발굴",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156392226",
+   "date": "2020-05-27",
+   "contact": "",
+   "note": "환경부 보도자료 관장 확인 이후 고려대 교수로 표기되는 보도자료도 있음",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "백운석",
+   "org": "국립생물자원관",
+   "title": "전 관장",
+   "layer": "전관",
+   "issue": "생물주권·나고야의정서 대응",
+   "source_url": "https://mcee.go.kr/home/web/board/read.do;jsessionid=3uWdsSAgpQaoe7kNWtOPQlbKXpNctDObpyug5n0d.mehome2?pagerOffset=8440&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10598&orgCd=&boardMasterId=939&boardCategoryId=&boardId=819060&decorator=",
+   "date": "2017-10-16",
+   "contact": "",
+   "note": "개관 10주년 행사 보도자료 관장 확인 날짜는 행사일 기준",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박진영",
+   "org": "국립생물자원관",
+   "title": "전 생물다양성연구부장",
+   "layer": "전관",
+   "issue": "생물다양성 연구 총괄",
+   "source_url": "https://mcee.go.kr/home/web/board/read.do;jsessionid=oIdim5m-QionW9NsrATjzA9v.mehome2?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey&searchValue&menuId=10527&orgCd&boardId=1715110&boardMasterId=22&boardCategoryId&decorator",
+   "date": "2024-12-16",
+   "contact": "",
+   "note": "명예퇴직 인사발령 후임 이경진 2025-03-31 보임",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "강재신",
+   "org": "국립생물자원관",
+   "title": "전 국가생물다양성센터장",
+   "layer": "전관",
+   "issue": "국가생물다양성전략·통계",
+   "source_url": "https://mcee.go.kr/home/web/board/read.do;jsessionid=g0rrpu8OQ5qBfpMAkNM6iaJnqmaNymrPZ2c5FjrQ.mehome1?pagerOffset=50&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10527&orgCd=&boardMasterId=22&boardCategoryId=&boardId=1887890&decorator=",
+   "date": "2026-08-31",
+   "contact": "",
+   "note": "명예퇴직 2026-06 보도자료에서는 센터 과장으로 표기돼 직위 표기 시점 차이 병기",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "문정호",
+   "org": "국립생물자원관",
+   "title": "전 운영관리과장",
+   "layer": "전관",
+   "issue": "운영·인사·재무 관리",
+   "source_url": "https://mcee.go.kr/home/web/board/read.do;jsessionid=SIPtb13ZFHFvgyPbOg8AtnBhBjTp06_im1f4uv0z.mehome2?pagerOffset=130&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10527&orgCd=&boardId=1872050&boardMasterId=22&boardCategoryId=&decorator=",
+   "date": "2026-06-19",
+   "contact": "",
+   "note": "명예퇴직 후임 정지민 2026-06-23 보임",
+   "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
   }
  ]
 }
