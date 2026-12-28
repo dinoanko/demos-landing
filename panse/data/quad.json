@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29 04:54 KST",
+ "generatedAt": "2026-12-29 05:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1512,6 +1512,13 @@
   "hosts": 3,
   "edge_candidate_rows": 30,
   "date_empty": 4,
+  "live_edges_delta": 0
+ },
+ "hostCensus0554_1229": {
+  "note": "상세 대기+웹사이트 3곳(rank983 한국융합신호처리학회 kisps.or.kr·984 한국의지보조기학회 ispokorea.org·985 한국통합사례관리학회 kaocm.com) 부분확인(게시판 분모 미확인, 전수 아님), 간선 후보 30행 후보층 본간선 합산 금지. source_date 빈칸 11/30(36.7%, 전부 source_no_date) 승격 보류. 공홈 직접 접속 2/3 실패(983 실패·985 타임아웃) KCI·공식 출처 우회, 유사명 병합 금지 병기. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 30,
+  "date_empty": 11,
   "live_edges_delta": 0
  }
 }
