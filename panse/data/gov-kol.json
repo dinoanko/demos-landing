@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 13:54 KST",
-  "total_rows": 2074,
+  "generatedAt": "2026-12-28 14:54 KST",
+  "total_rows": 2091,
   "by_layer": {
-   "현직": 494,
-   "현직-실무": 1274,
+   "현직": 510,
+   "현직-실무": 1275,
    "전관": 217,
    "공석": 42,
    "공석-미확인": 15,
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 42,
-  "current_with_source": 1765,
-  "current_total": 1768
+  "current_with_source": 1782,
+  "current_total": 1785
  },
  "people": [
   {
@@ -1613,11 +1613,11 @@
    "title": "사장",
    "layer": "현직",
    "issue": "수출지원·투자유치·해외무역관",
-   "source_url": "https://m.etnews.com/20261202000352",
-   "date": "2026-12-25",
+   "source_url": "https://m.etnews.com/20261218000277",
+   "date": "2026-12-18",
    "contact": "",
-   "note": "2026-12-02 확인 | 공공기관",
-   "from_file": "from-agencies.csv"
+   "note": "기존행 갱신(병합 시 중복 제거 전제) | 2024-11 제22대 사장 취임·임기 3년 | 2026-12-18 램리서치 MOU 보도 현직 확인",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
   },
   {
    "name": "이재명",
@@ -25066,6 +25066,210 @@
    "contact": "",
    "note": "2025-12-30 인사 부서장급 전보(지사장). 2026년 하반기 인사 변동 여부 미확인",
    "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이희상",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "수석부사장",
+   "layer": "현직",
+   "issue": "경영총괄·인재육성·조직문화",
+   "source_url": "https://biz.heraldcorp.com/article/10958253",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "2026-12-02 인적자원개발 대상 수상 보도 현직 확인 | 동명이인 병합 금지: 이희상(문화체육관광부 비상안전기획관·한국도로공사 대구경북본부장)",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김관묵",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "부사장 겸 경제안보통상협력본부장",
+   "layer": "현직",
+   "issue": "경제안보·통상협력·관세 대응",
+   "source_url": "https://www.etnews.com/20261209000336",
+   "date": "2026-12-09",
+   "contact": "",
+   "note": "2026-03-27 상임이사 보임(아주경제 인사) | 2026-12-09 통상환경 설명회 개회사 현직 확인",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "강상엽",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "부사장 겸 중소중견기업본부장",
+   "layer": "현직",
+   "issue": "중소중견기업 수출지원·관세 환급·해외취업",
+   "source_url": "https://m.etnews.com/20261217000455",
+   "date": "2026-12-17",
+   "contact": "",
+   "note": "2026-12-16 국회 토론회 발표 보도 현직 확인",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안영주",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "부사장 겸 AI무역투자본부장",
+   "layer": "현직",
+   "issue": "AI 무역지원·지역·청년기업 수출",
+   "source_url": "https://biz.heraldcorp.com/article/print/10964850",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "2026-03-27 상임이사 보임(아주경제 인사) | 2026-12-10 제주 AI무역지원센터 보도 현직 확인",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조경환",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "상임감사",
+   "layer": "현직",
+   "issue": "감사·내부통제·해외무역관 교차감사",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261222134300030",
+   "date": "2026-12-22",
+   "contact": "",
+   "note": "2026-01-12 상임감사 모집공고(산업통상부) 뒤 선임 추정 | 2026-12-16 코이카·2026-12-22 관광공사 교차감사 협약 현직 확인",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김태형",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "Invest KOREA 대표",
+   "layer": "현직",
+   "issue": "외국인투자 유치·지역 투자유치",
+   "source_url": "https://www.investkorea.org/ik-en/bbs/i-459/detail.do?ntt_sn=491498",
+   "date": "2026-11-23",
+   "contact": "",
+   "note": "충돌 병기: 2026-11-23 보도 현직이나 Invest KOREA 대표 공개모집 공고(접수 마감 2026-11-19·12월 중순 면접 예정)가 병행돼 후임 선임 진행 중으로 보임",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이금하",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "북미지역본부장",
+   "layer": "현직",
+   "issue": "북미 시장 진출전략·관세 대응",
+   "source_url": "https://www.hankyung.com/article/2026121027071",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "2026-12-08 세계시장 진출전략 설명회 연사 현직 확인",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김연재",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "유럽지역본부장",
+   "layer": "현직",
+   "issue": "유럽 시장 진출전략·방산 공급망",
+   "source_url": "https://www.hankyung.com/article/2026121027071",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "2026-12-08 세계시장 진출전략 설명회 연사 현직 확인",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박용민",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "일본지역본부장",
+   "layer": "현직",
+   "issue": "일본 시장 진출전략·전력기기·MRO",
+   "source_url": "https://www.hankyung.com/article/2026121027071",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "2026-12-08 세계시장 진출전략 설명회 연사 현직 확인 | 동명이인 병합 금지: 박용민(국가기술표준원 표준정책과장)",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "구본경",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "동남아대양주지역본부장",
+   "layer": "현직",
+   "issue": "동남아·대양주 시장 진출전략·반도체 후공정",
+   "source_url": "https://www.hankyung.com/article/2026121027071",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "2026-12-08 세계시장 진출전략 설명회 연사 현직 확인",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김준규",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "중동지역본부장",
+   "layer": "현직",
+   "issue": "중동 시장 진출전략·방산·에너지 복구",
+   "source_url": "https://www.edaily.co.kr/News/Read?newsId=02486246645676552&mediaCodeNo=257",
+   "date": "2026-12-08",
+   "contact": "",
+   "note": "2025-08-05 인사 지역통상조사실장→중동지역본부장 이동 확인(실장 후임 미확인)",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "장상해",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "중국지역본부장",
+   "layer": "현직",
+   "issue": "중국 시장 진출전략·공급망 진입",
+   "source_url": "https://www.edaily.co.kr/News/Read?newsId=02486246645676552&mediaCodeNo=257",
+   "date": "2026-12-08",
+   "contact": "",
+   "note": "2026-12-08 세계시장 진출전략 설명회 연사 현직 확인",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김지엽",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "중남미지역본부장",
+   "layer": "현직",
+   "issue": "중남미 시장 진출전략·EPC·공동생산",
+   "source_url": "https://www.cstimes.com/news/articleView.html?idxno=731144",
+   "date": "2026-12-09",
+   "contact": "",
+   "note": "2026-12-08 세계시장 진출전략 설명회 연사 | 기사일은 검색 색인 기준(2026-12-09경)",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "장충식",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "아프리카지역본부장",
+   "layer": "현직",
+   "issue": "아프리카 시장 진출전략·국제기구 재원 사업",
+   "source_url": "https://www.cstimes.com/news/articleView.html?idxno=731144",
+   "date": "2026-12-09",
+   "contact": "",
+   "note": "2026-12-08 세계시장 진출전략 설명회 연사 | 기사일은 검색 색인 기준(2026-12-09경)",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍두영",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "CIS지역본부장",
+   "layer": "현직",
+   "issue": "CIS 시장 진출전략·온라인 유통",
+   "source_url": "https://www.cstimes.com/news/articleView.html?idxno=731144",
+   "date": "2026-12-09",
+   "contact": "",
+   "note": "2026-12-08 세계시장 진출전략 설명회 연사 | 기사일은 검색 색인 기준(2026-12-09경)",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김동현",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "서남아지역본부장",
+   "layer": "현직",
+   "issue": "서남아(인도) 시장 진출전략·AI·반도체·조선",
+   "source_url": "https://www.cstimes.com/news/articleView.html?idxno=731144",
+   "date": "2026-12-09",
+   "contact": "",
+   "note": "2026-12-08 세계시장 진출전략 설명회 연사 | 기사일은 검색 색인 기준(2026-12-09경) | 동명이인 병합 금지: 김동현(농림축산식품부 식량정책과장·금융정보분석원 제도운영과장)",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정근용",
+   "org": "대한무역투자진흥공사(KOTRA)",
+   "title": "방산물자교역지원센터장",
+   "layer": "현직-실무",
+   "issue": "방산물자 교역지원",
+   "source_url": "https://news.nate.com/view/20261022n38455",
+   "date": "2026-10-22",
+   "contact": "",
+   "note": "2026-10-22 산업통상부 국장급 승진 인사(연합뉴스) 현직 확인",
+   "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
   }
  ]
 }
