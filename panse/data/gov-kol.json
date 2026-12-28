@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 12:54 KST",
-  "total_rows": 2058,
+  "generatedAt": "2026-12-28 13:54 KST",
+  "total_rows": 2074,
   "by_layer": {
-   "현직": 491,
-   "현직-실무": 1261,
+   "현직": 494,
+   "현직-실무": 1274,
    "전관": 217,
    "공석": 42,
    "공석-미확인": 15,
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 42,
-  "current_with_source": 1749,
-  "current_total": 1752
+  "current_with_source": 1765,
+  "current_total": 1768
  },
  "people": [
   {
@@ -2848,12 +2848,12 @@
    "org": "한국무역보험공사",
    "title": "사장",
    "layer": "현직",
-   "issue": "무역보험·수출신용보증",
-   "source_url": "https://www.mt.co.kr/economy/2026/12/11/2026121112593827401",
-   "date": "2026-12-25",
+   "issue": "무역보험 공급·상생 무역금융 총괄",
+   "source_url": "https://m.etnews.com/20261214000222",
+   "date": "2026-12-14",
    "contact": "",
-   "note": "2026-12-11 확인 | 공공기관",
-   "from_file": "from-agencies.csv"
+   "note": "기존행 갱신(병합 시 중복 제거 전제): 기존 장부 사장 1행 최신 근거로 갱신. 제12대 사장 2024-03-18 취임(뉴스핌 인터뷰 2026-03-04), 전 산업통상자원부 제1차관. 2026-12-14 제4회 은행나무 포럼 참석 사장으로 확인. 동명이인 주의: 장부에 보건복지부 보험정책과장 장영진 별도 행 있음, 병합 금지",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
   },
   {
    "name": "전윤종",
@@ -24874,6 +24874,198 @@
    "contact": "",
    "note": "공단 공식 조직도 확인일 기준",
    "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "유승희",
+   "org": "한국무역보험공사",
+   "title": "부사장(중소중견사업본부)",
+   "layer": "현직",
+   "issue": "중소·중견기업 수출금융·수출공급망 강화보증",
+   "source_url": "https://m.segye.com/ampView/20261214510277",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "2025-12-30 인사에서 AI디지털사업본부장 신규보임(한국경제 인사) 후 2026-11-25 중소중견사업본부 부사장(한국경제)으로, 2026-12-14 은행나무 포럼 부사장으로 확인. 부사장 임명일·AI디지털사업본부장 후임은 미확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박성현",
+   "org": "한국무역보험공사",
+   "title": "상임감사",
+   "layer": "현직",
+   "issue": "감사·내부통제·청렴",
+   "source_url": "https://www.fnnews.com/news/202612161439330207",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "2026-12-15 감사자문위원 위촉식 상임감사로 확인(공사 보도자료 기반). 충돌 병기: 정책브리핑에 감사 공모공고(2026-05-15 등록, 임기 2년)가 있어 임기 만료·재공모로 보이나 선임 결과 공식 근거 미확인, 12월에도 박성현 재직 보도. 동명이인 주의: 장부에 여수광양항만공사 사장 박성현(전관) 별도 행 있음, 병합 금지",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박식원",
+   "org": "한국무역보험공사",
+   "title": "전략산업금융본부장",
+   "layer": "현직",
+   "issue": "전략산업 금융지원·미국 투자 진출 지원",
+   "source_url": "https://m.newspic.kr:443/view.html?nid=2026112709032440511&pn=181",
+   "date": "2026-11-27",
+   "contact": "",
+   "note": "2025년 중반 인사(뉴스클레임, 정확한 날짜 미확인)에서 전략산업금융본부장 신규보임, 2026-11-25 중견련 미국 텍사스 진출 지원 협약식 참석으로 재직 재확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김민수",
+   "org": "한국무역보험공사",
+   "title": "기획조정실장",
+   "layer": "현직-실무",
+   "issue": "기획·조정 총괄",
+   "source_url": "https://www.hankyung.com/article/2025123035021",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "2025년 중반 인사에서 기획조정실장 전보 후 2025-12-30 인사 승진 명단에 동일 직위. 2026년 하반기 인사 변동 여부 미확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김학성",
+   "org": "한국무역보험공사",
+   "title": "리스크총괄실장",
+   "layer": "현직-실무",
+   "issue": "리스크 총괄",
+   "source_url": "https://www.hankyung.com/article/2025123035021",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "2025년 중반 인사에서 리스크총괄실장 전보 후 2025-12-30 인사 승진 명단에 동일 직위. 2026년 하반기 인사 변동 여부 미확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "원준연",
+   "org": "한국무역보험공사",
+   "title": "인사부장",
+   "layer": "현직-실무",
+   "issue": "인사",
+   "source_url": "https://www.hankyung.com/article/2025123035021",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "2025-12-30 인사 부서장급 승진. 2026년 하반기 인사 변동 여부 미확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박희선",
+   "org": "한국무역보험공사",
+   "title": "ESG혁신부장",
+   "layer": "현직-실무",
+   "issue": "ESG·혁신",
+   "source_url": "https://www.hankyung.com/article/2025123035021",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "2025-12-30 인사 부서장급 승진. 2026년 하반기 인사 변동 여부 미확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "염호창",
+   "org": "한국무역보험공사",
+   "title": "단기보험사업부장",
+   "layer": "현직-실무",
+   "issue": "단기수출보험 사업",
+   "source_url": "https://www.hankyung.com/article/2025123035021",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "2025-12-30 인사 부서장급 승진. 2026년 하반기 인사 변동 여부 미확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임재석",
+   "org": "한국무역보험공사",
+   "title": "프로젝트구조개선부장",
+   "layer": "현직-실무",
+   "issue": "프로젝트 구조개선",
+   "source_url": "https://www.hankyung.com/article/2025123035021",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "2025-12-30 인사 부서장급 승진. 2026년 하반기 인사 변동 여부 미확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최인한",
+   "org": "한국무역보험공사",
+   "title": "법무준법부장",
+   "layer": "현직-실무",
+   "issue": "법무·준법",
+   "source_url": "https://www.hankyung.com/article/2025123035021",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "2025-12-30 인사 부서장급 승진. 2026년 하반기 인사 변동 여부 미확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최창훈",
+   "org": "한국무역보험공사",
+   "title": "홍보부장",
+   "layer": "현직-실무",
+   "issue": "홍보",
+   "source_url": "https://www.hankyung.com/article/2025123035021",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "2025-12-30 인사 부서장급 승진. 2026년 하반기 인사 변동 여부 미확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김영일",
+   "org": "한국무역보험공사",
+   "title": "안전보건자산관리부장",
+   "layer": "현직-실무",
+   "issue": "안전보건·자산관리",
+   "source_url": "https://www.hankyung.com/article/2025123035021",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "2025-12-30 인사 부서장급 전보. 동명이인 주의: 장부에 경상북도 정무부지사 김영일(전관) 별도 행 있음, 병합 금지. 2026년 하반기 인사 변동 여부 미확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김철영",
+   "org": "한국무역보험공사",
+   "title": "중견기업부장",
+   "layer": "현직-실무",
+   "issue": "중견기업 지원",
+   "source_url": "https://www.hankyung.com/article/2025123035021",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "2025년 중반 인사 홍보부장 승진 후 2025-12-30 인사 중견기업부장 전보. 2026년 하반기 인사 변동 여부 미확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김건영",
+   "org": "한국무역보험공사",
+   "title": "조사부장",
+   "layer": "현직-실무",
+   "issue": "조사·신용평가",
+   "source_url": "https://www.hankyung.com/article/2025123035021",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "2025년 중반 인사 충북지사장 승진 후 2025-12-30 인사 조사부장 전보. 동명이인 주의: 장부에 재정경제부 소득법인세정책관 김건영 별도 행 있음, 병합 금지. 2026년 하반기 인사 변동 여부 미확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박재연",
+   "org": "한국무역보험공사",
+   "title": "해양산업금융부장",
+   "layer": "현직-실무",
+   "issue": "해양산업 금융",
+   "source_url": "https://www.hankyung.com/article/2025123035021",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "2025년 중반 인사 프로젝트구조개선부장 승진 후 2025-12-30 인사 해양산업금융부장 전보. 2026년 하반기 인사 변동 여부 미확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍광숙",
+   "org": "한국무역보험공사",
+   "title": "중앙지사장",
+   "layer": "현직-실무",
+   "issue": "중앙지사 영업 총괄",
+   "source_url": "https://www.hankyung.com/article/2025123035021",
+   "date": "2025-12-30",
+   "contact": "",
+   "note": "2025-12-30 인사 부서장급 전보(지사장). 2026년 하반기 인사 변동 여부 미확인",
+   "from_file": "2026-12-28-1354swarm-govkol-rows.csv"
   }
  ]
 }
