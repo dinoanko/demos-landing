@@ -1,12 +1,12 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 21:54 KST",
-  "total_rows": 2199,
+  "generatedAt": "2026-12-28 22:54 KST",
+  "total_rows": 2215,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 1332,
-   "전관": 241,
-   "공석": 44,
+   "현직-실무": 1343,
+   "전관": 245,
+   "공석": 45,
    "공석-미확인": 15,
    "미확인-출석당시": 32
   },
@@ -174,9 +174,9 @@
     22
    ]
   ],
-  "vacancies": 44,
-  "current_with_source": 1864,
-  "current_total": 1867
+  "vacancies": 45,
+  "current_with_source": 1875,
+  "current_total": 1878
  },
  "people": [
   {
@@ -1829,11 +1829,11 @@
    "title": "청장",
    "layer": "현직",
    "issue": "병역판정·징집·사회복무",
-   "source_url": "https://mobile.newsis.com/view_amp.html?ar_id=NISI20261223_0021578486",
-   "date": "2026-12-25",
+   "source_url": "https://www.mma.go.kr/board/boardView.do?mc=mma0000392&gesipan_id=15&gsgeul_no=1523516",
+   "date": "2026-11-18",
    "contact": "",
-   "note": "2026-12-23 보도(병무청 제공 사진) | 19청 청장",
-   "from_file": "from-official.csv"
+   "note": "기존 겹침 제자리 갱신 대상; 제29대 청장 2025-07-14 취임(정책브리핑 2025-07-14 인선 보도), 개청 이래 첫 여성·내부 출신",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
   },
   {
    "name": "이형훈",
@@ -9545,11 +9545,11 @@
    "title": "차장",
    "layer": "현직-실무",
    "issue": "병역 판정·입영·예비전력",
-   "source_url": "https://ko.wikipedia.org/wiki/대한민국_병무청_차장",
-   "date": "2026-12-25",
+   "source_url": "https://www.mma.go.kr/board/boardView.do?mc=mma0000392&gesipan_id=15&gsgeul_no=1523516",
+   "date": "2026-11-18",
    "contact": "",
-   "note": "제36대 차장 2025-11-28 취임 표기(위키백과). 병무청 문서 차장 표기는 전임 최규석으로 충돌 병기, 공식 조직도 재확인 필요",
-   "from_file": "delta-1954/additions.csv"
+   "note": "기존 겹침 제자리 갱신 대상; 공홈 차장약력 2025-11-28~ 차장 표기로 위키백과 병무청 문서의 최규석 차장 표기 충돌 해소(전임)",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
   },
   {
    "name": "강준혁",
@@ -15608,8 +15608,8 @@
    "source_url": "https://m.korea.kr/briefing/policyBriefingView.do?newsId=156791161",
    "date": "2026-11-27",
    "contact": "",
-   "note": "정책브리핑 부처 브리핑에서 본인 직위 표기",
-   "from_file": "delta-0454-swarm/rows-new.csv"
+   "note": "기존 겹침 제자리 갱신 대상; 정책브리핑 부처 브리핑 본인 직위 표기(확인신체검사 개선)",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
   },
   {
    "name": "최정효",
@@ -15617,11 +15617,11 @@
    "title": "입영동원국장",
    "layer": "현직-실무",
    "issue": "현역 입영·병력동원훈련",
-   "source_url": "https://m.korea.kr/briefing/policyBriefingView.do?newsId=156746217",
+   "source_url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156746217",
    "date": "2026-02-26",
    "contact": "",
-   "note": "정책브리핑 부처 브리핑 본인 표기; 이후 전보 공식 확인 없음",
-   "from_file": "delta-0454-swarm/rows-new.csv"
+   "note": "기존 겹침 제자리 갱신 대상; 2025-05-06 고위공무원 승진 보도, 이후 전보 공식 확인 없음(최신성 한계)",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
   },
   {
    "name": "남궁재용",
@@ -26566,6 +26566,198 @@
    "contact": "",
    "note": "임기 2020-12-25~2022-05-13. 서울대 명예교수 등 학계 활동 보도",
    "from_file": "2026-12-28-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "서승일",
+   "org": "병무청",
+   "title": "사회복무국장",
+   "layer": "현직-실무",
+   "issue": "사회복무·산업지원인력·병역지정업체",
+   "source_url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156765885",
+   "date": "2026-06-10",
+   "contact": "",
+   "note": "신규; 정책브리핑 부처 브리핑 본인 직위 표기(2027년도 병역지정업체 선정 기준)",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김인환",
+   "org": "병무청",
+   "title": "기획조정관",
+   "layer": "현직-실무",
+   "issue": "병무정책 종합조정·예산·국회",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198601826&tblKey=GMN",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "신규; 국방예산 보도자료 담당부서 표기 기획조정관 책임자 국장 김인환; 2025-11-07에는 병역자원국장 표기라 이후 이동",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김미옥",
+   "org": "병무청",
+   "title": "감사담당관",
+   "layer": "현직-실무",
+   "issue": "자체감사·공직기강·부패방지",
+   "source_url": "https://shout-out.org/news?date=2026-07-19&pressId=cm0f0vml20005z9c9q81c1wwm",
+   "date": "2026-07-19",
+   "contact": "",
+   "note": "신규; 한국일보 2026-07-19 인사 과장급 개방형 직위 임용 감사담당관 김미옥; 2026-05-04 인사혁신처 개방형 공개모집 뒤 임용",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "문경식",
+   "org": "병무청",
+   "title": "서울지방병무청장",
+   "layer": "현직-실무",
+   "issue": "서울 지역 징집·소집·사회복무",
+   "source_url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=295&gsgeul_no=1522692&pageIndex=1&searchCondition=&searchKeyword=&pageUnit=10&mc=mma0002018&jbc_gonggibodo=0",
+   "date": "2026-02-05",
+   "contact": "",
+   "note": "신규; 공홈 성실복무 언론보도 모음에 문경식 서울병무청장 표기(영등포신문 2026-02-05 인용); 고위공무원 전보 보도와 일치",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "배철훈",
+   "org": "병무청",
+   "title": "경인지방병무청장",
+   "layer": "현직-실무",
+   "issue": "경기 지역 병역판정·입영·사회복무",
+   "source_url": "https://kyeonggi.com/article/20261206580105",
+   "date": "2026-12-06",
+   "contact": "",
+   "note": "신규; 경기일보 인터뷰 배철훈 경인지방병무청장 취임 8개월 표기",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임준모",
+   "org": "병무청",
+   "title": "대구경북지방병무청장",
+   "layer": "현직-실무",
+   "issue": "대구·경북 지역 징집·소집·사회복무",
+   "source_url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=295&gsgeul_no=1522692&pageIndex=1&searchCondition=&searchKeyword=&pageUnit=10&mc=mma0002018&jbc_gonggibodo=0",
+   "date": "2026-02-26",
+   "contact": "",
+   "note": "신규; 공홈 성실복무 언론보도 모음에 임준모 대구경북병무청장 표기(뉴시스 2026-02-26 인용)",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임재하",
+   "org": "병무청",
+   "title": "대전충남지방병무청장",
+   "layer": "현직-실무",
+   "issue": "대전·세종·충남 지역 징집·소집·사회복무",
+   "source_url": "http://www.cctimes.kr/news/articleViewAmp.html?idxno=942255",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "신규; 제13회 사회복무대상 시상식 임재하 청장 표기",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "한순영",
+   "org": "병무청",
+   "title": "부산울산지방병무청장",
+   "layer": "현직-실무",
+   "issue": "부산·울산 지역 징집·소집·사회복무",
+   "source_url": "https://www.gukjenews.com/news/articleViewAmp.html?idxno=3782843",
+   "date": "2026-12-15",
+   "contact": "",
+   "note": "신규; 제13회 사회복무대상 자체 시상식 한순영 부산울산병무청장 표기; 2025-05-06 고위공무원 승진 보도와 연속",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "배종현",
+   "org": "병무청",
+   "title": "경남지방병무청장",
+   "layer": "현직-실무",
+   "issue": "경남 지역 징집·소집·사회복무",
+   "source_url": "https://www.mma.go.kr/gyeongnam/board/boardView.do?mc=usr0000112&gesipan_id=52&gsgeul_no=1523666",
+   "date": "2026-12-12",
+   "contact": "",
+   "note": "신규; 공홈 경남지방병무청 보도자료 청장 배종현; 2025-12-18 대변인 표기 뒤 2026-06-30 과장급 전보로 경남청장 이동(경향신문 인사)이라 대변인 현직 아님",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "전재천",
+   "org": "병무청",
+   "title": "기획재정담당관",
+   "layer": "현직-실무",
+   "issue": "주요사업계획·예산·국회사무",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198601826&tblKey=GMN",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "신규; 국방예산 보도자료 담당부서 표기 기획재정담당관 담당자 과장 전재천",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "강진호",
+   "org": "병무청",
+   "title": "병역판정검사과장",
+   "layer": "현직-실무",
+   "issue": "병역판정검사·입영판정검사",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198592154&tblKey=GMN",
+   "date": "2026-11-18",
+   "contact": "",
+   "note": "신규; 수능시험일 병역판정검사 휴무 보도자료 담당부서 병역판정검사과 책임자 과장 강진호 표기",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김종철",
+   "org": "병무청",
+   "title": "전 청장(제28대)",
+   "layer": "전관",
+   "issue": "병역판정·징집·사회복무",
+   "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148945935",
+   "date": "2025-07-14",
+   "contact": "",
+   "note": "신규; 후임 홍소영 청장 인선 보도일 기준 전임; 임기 2024-05-13~2025-07-14는 역대 청장 명단(위키백과) 병기, 현 소속 미확인 빈칸 유지",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이기식",
+   "org": "병무청",
+   "title": "전 청장(제27대)",
+   "layer": "전관",
+   "issue": "병역판정·징집·사회복무",
+   "source_url": "https://ko.wikipedia.org/wiki/대한민국_병무청장",
+   "date": "2024-05-12",
+   "contact": "",
+   "note": "신규; 역대 청장 명단 임기 2022-05-13~2024-05-12, 해군 출신; date는 임기 종료일, 현 소속 미확인",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정석환",
+   "org": "병무청",
+   "title": "전 청장(제26대)",
+   "layer": "전관",
+   "issue": "병역판정·징집·사회복무",
+   "source_url": "https://ko.wikipedia.org/wiki/대한민국_병무청장",
+   "date": "2022-05-13",
+   "contact": "",
+   "note": "신규; 역대 청장 명단 임기 2021-03-26~2022-05-13, 공군 출신; date는 임기 종료일, 현 소속 미확인",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최규석",
+   "org": "병무청",
+   "title": "전 차장",
+   "layer": "전관",
+   "issue": "병역 판정·입영·예비전력",
+   "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EB%B3%91%EB%AC%B4%EC%B2%AD",
+   "date": "2025-11-27",
+   "contact": "",
+   "note": "신규; 위키백과 병무청 문서 차장 최규석 표기는 김용무 차장 취임(2025-11-28, 공홈 약력) 이전 전임 표기로 충돌 병기; date는 임기 종료일(2024-01-16~2025-11-27, 역대 차장 명단 대조), 현 소속 미확인",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "",
+   "org": "병무청",
+   "title": "대전충남지방병무청 병역판정관",
+   "layer": "공석",
+   "issue": "병역판정검사·병역처분",
+   "source_url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400592",
+   "date": "2026-11-26",
+   "contact": "",
+   "note": "신규; 나라일터 병무청 과장급 공모직위 공개모집 재공고(대전충남청 병역판정관) 등록 2026-11-26 접수마감 2026-12-04; 공모 진행 중이라 공석/충원 중으로 표기, 현직자·후임 확인 못 함",
+   "from_file": "2026-12-28-2254swarm-govkol-rows.csv"
   }
  ]
 }
