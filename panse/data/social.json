@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-28 13:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-28 13:54 KST 델타 +20건 병합(3755→3775), 언급간선 +16, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-28 14:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-28 14:54 KST 델타 +20건 병합(3775→3795), 언급간선 +16, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 471,
+   "collected": 472,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2332,
+   "collected": 2349,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 837,
+   "collected": 839,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -69372,6 +69372,356 @@
    ],
    "checked": "2026-12-28",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-001",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "author": "yes__jam_",
+   "date": "2026-07-31",
+   "title": "쿠팡 개인정보 유출 1인당 10만원 배상 판결",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3500,
+   "comments": 680,
+   "url": "https://www.instagram.com/p/Dbch-3SD0eX/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-002",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "author": "layer 레이어",
+   "date": "2026-07-31",
+   "title": "쿠팡 정보유출 피해자 1인당 배상 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2000,
+   "comments": 240,
+   "url": "https://www.instagram.com/p/DbckvdtkXfS/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-003",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "author": "365실시간예능",
+   "date": "2026-07-31",
+   "title": "쿠팡 개인정보 유출 속보",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2000,
+   "comments": 250,
+   "url": "https://www.instagram.com/p/DbcxlK7k0QG/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-004",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "author": "메디컬뉴스룸 medical_newsroom",
+   "date": "2026-07-31",
+   "title": "쿠팡 정보유출 피해자 1인당 10만원 배상 결정",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 220,
+   "comments": 18,
+   "url": "https://www.instagram.com/p/Dbcqv59vfCn/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-005",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "author": "HYPEBEAST Korea",
+   "date": "2025-12-29",
+   "title": "쿠팡 개인정보 유출 보상 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 640,
+   "comments": 61,
+   "url": "https://www.instagram.com/p/DS1Ecu_gfGh/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-006",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "instagram",
+   "author": "만산월 오메가신타로 청주만산",
+   "date": "2025-06-11",
+   "title": "가상자산 기본법 제정 전망",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 14,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DKvY1-mTPC2/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-007",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "threads",
+   "author": "John Yoo",
+   "date": "2025-10-16",
+   "title": "이더리움 담보 스테이블코인 발행 모델 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 140,
+   "comments": 5,
+   "url": "https://www.threads.com/@gt2john/post/DP3iSG-ka_f",
+   "mentions": [
+    "BMNR"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-008",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "instagram",
+   "author": "해피비트코이너♡",
+   "date": "2026-10-23",
+   "title": "디지털자산기본법으로 코인 투자자에게 달라지는 것",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/De1wITgGuP7/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-009",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "instagram",
+   "author": "moneysudal",
+   "date": "2025-08-19",
+   "title": "한국 10월 스테이블코인 법안 제출 예정",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DNhWFfYzCs0/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-010",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "instagram",
+   "author": "경제&라이프스타일 매거진 | MOFY",
+   "date": "2025-08-11",
+   "title": "서클 인터넷 그룹-하나은행 스테이블코인 MOU 체결",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 48,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DNNhr1lTLFJ/",
+   "mentions": [
+    "서클",
+    "하나은행"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-011",
+   "issue": "플랫폼/노동",
+   "platform": "facebook",
+   "author": "박옥주",
+   "date": "2026-11-04",
+   "title": "민주노총 특고·플랫폼 노동자 노동자성 인정 캠페인",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 29,
+   "comments": 1,
+   "url": "https://www.facebook.com/mauloj/posts/pfbid02zx3KkNmd2YXdEiXp99MvtD49XLnyCh7JmKxCYvXsK33AyFnoqPgbSmx8cTBYFPhbl",
+   "mentions": [
+    "민주노총"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-012",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "author": "119_union",
+   "date": "2026-01-15",
+   "title": "플랫폼·긱워커 등 비정형 노동자 870만명 보호 주장",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 53,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DThjZlEDk3j/",
+   "mentions": [
+    "직장갑질119"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-013",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "author": "연세토론학회 YDT",
+   "date": "2025-10-02",
+   "title": "플랫폼 노동자 보호 토론 교류전",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 17,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DPSatnqk9hy/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-014",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "author": "윤종오",
+   "date": "2026-07-09",
+   "title": "배달 라이더 노동자성 첫 인정 판결 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 20,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DajvDATk9n2/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-015",
+   "issue": "플랫폼/노동",
+   "platform": "facebook",
+   "author": "차헌호",
+   "date": "2026-11-21",
+   "title": "일하는 사람 기본법 관련 성명서",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 100,
+   "comments": 4,
+   "url": "https://www.facebook.com/chaheonho/posts/pfbid0YmbNqeGV37gysWPX8oUrqCeCPBsvdANd6cXktfL5oMiwhdCgsWuGcaoAjJun3Xagl",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-016",
+   "issue": "농산물 가격안정",
+   "platform": "instagram",
+   "author": "대한민국 정부",
+   "date": "2026-06-26",
+   "title": "물가 안정 위해 1조 원 투입",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 370,
+   "comments": 66,
+   "url": "https://www.instagram.com/p/DaCoTHxHRTn/",
+   "mentions": [
+    "대한민국정부"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-017",
+   "issue": "농산물 가격안정",
+   "platform": "instagram",
+   "author": "기획재정부(기재부) | 경제",
+   "date": "2025-09-22",
+   "title": "농산물 가격·물가 안정 정책 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 190,
+   "comments": 41,
+   "url": "https://www.instagram.com/p/DO5Tg6Nj5k_/",
+   "mentions": [
+    "기획재정부"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-018",
+   "issue": "농산물 가격안정",
+   "platform": "instagram",
+   "author": "농림축산식품부",
+   "date": "2025-09-11",
+   "title": "장바구니 물가·농산물 수급 안정 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 140,
+   "comments": 84,
+   "url": "https://www.instagram.com/p/DOcxmVVknD-/",
+   "mentions": [
+    "농림축산식품부"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-019",
+   "issue": "농산물 가격안정",
+   "platform": "instagram",
+   "author": "대한민국 정부",
+   "date": "2026-04-30",
+   "title": "과일 등 농산물 가격 안정 정책 홍보",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 210,
+   "comments": 19,
+   "url": "https://www.instagram.com/p/DXv63QNEgA6/",
+   "mentions": [
+    "대한민국정부"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-020",
+   "issue": "농산물 가격안정",
+   "platform": "instagram",
+   "author": "국무총리실",
+   "date": "2025-11-04",
+   "title": "김민석 총리 경동시장 농산물 물가 점검",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 620,
+   "comments": 11,
+   "url": "https://www.instagram.com/reel/DQn_4T8ETkz/",
+   "mentions": [
+    "국무총리실",
+    "김민석"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -95906,14 +96256,158 @@
    "platform": "facebook",
    "date": "2026-10-16",
    "url": "https://www.facebook.com/samsanmyeon/posts/pfbid0GN2T1kCRhEwRDT9RK13Dgcg3eHxNMiMAizYNf7tkkcsL2AFENpBF1P9gsRQBMifml"
+  },
+  {
+   "from_": "yes__jam_",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2026-07-31",
+   "url": "https://www.instagram.com/p/Dbch-3SD0eX/"
+  },
+  {
+   "from_": "layer 레이어",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2026-07-31",
+   "url": "https://www.instagram.com/p/DbckvdtkXfS/"
+  },
+  {
+   "from_": "365실시간예능",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2026-07-31",
+   "url": "https://www.instagram.com/p/DbcxlK7k0QG/"
+  },
+  {
+   "from_": "메디컬뉴스룸 medical_newsroom",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2026-07-31",
+   "url": "https://www.instagram.com/p/Dbcqv59vfCn/"
+  },
+  {
+   "from_": "HYPEBEAST Korea",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2025-12-29",
+   "url": "https://www.instagram.com/p/DS1Ecu_gfGh/"
+  },
+  {
+   "from_": "John Yoo",
+   "to": "BMNR",
+   "rel": "mentions",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "threads",
+   "date": "2025-10-16",
+   "url": "https://www.threads.com/@gt2john/post/DP3iSG-ka_f"
+  },
+  {
+   "from_": "경제&라이프스타일 매거진 | MOFY",
+   "to": "서클",
+   "rel": "mentions",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "instagram",
+   "date": "2025-08-11",
+   "url": "https://www.instagram.com/p/DNNhr1lTLFJ/"
+  },
+  {
+   "from_": "경제&라이프스타일 매거진 | MOFY",
+   "to": "하나은행",
+   "rel": "mentions",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "instagram",
+   "date": "2025-08-11",
+   "url": "https://www.instagram.com/p/DNNhr1lTLFJ/"
+  },
+  {
+   "from_": "박옥주",
+   "to": "민주노총",
+   "rel": "mentions",
+   "issue": "플랫폼/노동",
+   "platform": "facebook",
+   "date": "2026-11-04",
+   "url": "https://www.facebook.com/mauloj/posts/pfbid02zx3KkNmd2YXdEiXp99MvtD49XLnyCh7JmKxCYvXsK33AyFnoqPgbSmx8cTBYFPhbl"
+  },
+  {
+   "from_": "119_union",
+   "to": "직장갑질119",
+   "rel": "mentions",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "date": "2026-01-15",
+   "url": "https://www.instagram.com/reel/DThjZlEDk3j/"
+  },
+  {
+   "from_": "대한민국 정부",
+   "to": "대한민국정부",
+   "rel": "mentions",
+   "issue": "농산물 가격안정",
+   "platform": "instagram",
+   "date": "2026-06-26",
+   "url": "https://www.instagram.com/p/DaCoTHxHRTn/"
+  },
+  {
+   "from_": "기획재정부(기재부) | 경제",
+   "to": "기획재정부",
+   "rel": "mentions",
+   "issue": "농산물 가격안정",
+   "platform": "instagram",
+   "date": "2025-09-22",
+   "url": "https://www.instagram.com/p/DO5Tg6Nj5k_/"
+  },
+  {
+   "from_": "농림축산식품부",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "농산물 가격안정",
+   "platform": "instagram",
+   "date": "2025-09-11",
+   "url": "https://www.instagram.com/p/DOcxmVVknD-/"
+  },
+  {
+   "from_": "대한민국 정부",
+   "to": "대한민국정부",
+   "rel": "mentions",
+   "issue": "농산물 가격안정",
+   "platform": "instagram",
+   "date": "2026-04-30",
+   "url": "https://www.instagram.com/p/DXv63QNEgA6/"
+  },
+  {
+   "from_": "국무총리실",
+   "to": "국무총리실",
+   "rel": "mentions",
+   "issue": "농산물 가격안정",
+   "platform": "instagram",
+   "date": "2025-11-04",
+   "url": "https://www.instagram.com/reel/DQn_4T8ETkz/"
+  },
+  {
+   "from_": "국무총리실",
+   "to": "김민석",
+   "rel": "mentions",
+   "issue": "농산물 가격안정",
+   "platform": "instagram",
+   "date": "2025-11-04",
+   "url": "https://www.instagram.com/reel/DQn_4T8ETkz/"
   }
  ],
  "totals": {
-  "posts": 3775,
+  "posts": 3795,
   "channels": 12,
   "collecting": 4,
-  "edges": 2948,
-  "generatedAt": "2026-12-28 13:54 KST",
-  "last_delta_note": "2026-12-28 13:54 KST instagram12·facebook8 신규 20건, 언급간선 +16, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 2964,
+  "generatedAt": "2026-12-28 14:54 KST",
+  "last_delta_note": "2026-12-28 14:54 KST instagram17·facebook2·threads1 신규 20건, 언급간선 +16, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
