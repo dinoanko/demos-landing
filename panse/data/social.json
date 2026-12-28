@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-28 09:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-28 09:54 KST 델타 +20건 병합(3675→3695), 언급간선 +14, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-28 10:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-28 10:54 KST 델타 +20건 병합(3695→3715), 언급간선 +16, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 462,
+   "collected": 468,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2290,
+   "collected": 2297,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 808,
+   "collected": 815,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -67947,6 +67947,353 @@
    "mentions": [],
    "checked": "2026-12-28",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-001",
+   "issue": "쿠팡 개인정보",
+   "platform": "facebook",
+   "author": "Hs Kim",
+   "date": "2026-12-16",
+   "title": "쿠팡 개인정보 유출 3,756만 건 백서 분석",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02HBEmAT1pXM3UAeQBoFks4KHtkMrqFnFixqkvQrfGpD1AEGvLtgGoj5ZG9DQe2u68l&id=61575169607670",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-002",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "author": "사과문깎는노인",
+   "date": "2026-12-12",
+   "title": "유출 한 달 뒤 쿠팡 대응 비판 캐러셀",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dg2EADyIQnd/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-003",
+   "issue": "플랫폼/노동",
+   "platform": "facebook",
+   "author": "Daeseung Park",
+   "date": "2026-11-14",
+   "title": "일하는 사람 기본법 논쟁 분석, 특고·플랫폼 144만 명",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 95,
+   "comments": 3,
+   "url": "https://www.facebook.com/daeseung.park/posts/pfbid0ChQkfKg9uHprYXRk5e9qRDTw9b7YvJDnAhdnsgrFLCauMDas3FeZqKGeyoqHpvjUl",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-004",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "author": "소란｜사건·논란 뉴스",
+   "date": "2026-12-15",
+   "title": "프리랜서도 근로자처럼? 일터기본법 충돌 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dg9rQkWDUrD/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-005",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "author": "팩트뉴스 FAiCTnews | 정치·경제 카드뉴스",
+   "date": "2026-12-27",
+   "title": "플랫폼 노동자 보호 2법 연내 무산 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dhb53PgvUrf/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-006",
+   "issue": "플랫폼/노동",
+   "platform": "threads",
+   "author": "whitemom",
+   "date": "2026-11-27",
+   "title": "일하는 사람 기본법이 프리랜서·라이더 지킬까 우려",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@whitemom111/post/DgP2B6hirWA",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-007",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "facebook",
+   "author": "김정훈",
+   "date": "2026-12-28",
+   "title": "원화 스테이블코인 입법 지연 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/1237083828983333/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-008",
+   "issue": "플랫폼/노동",
+   "platform": "facebook",
+   "author": "정의당",
+   "date": "2026-11-05",
+   "title": "소상공인과 플랫폼 노동자 생존 대책 마련하라",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 40,
+   "comments": 20,
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid02qksuCf5CF7AkyhPRVFPsXBhJJ3b4HW7jZE2c6dQh9g5ZPcfAGvsiRYmsKMYX4JtLl",
+   "mentions": [
+    "정의당"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-009",
+   "issue": "농산물 가격안정",
+   "platform": "instagram",
+   "author": "재정경제부",
+   "date": "2026-12-14",
+   "title": "재정경제부 농산물 가격안정 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 62,
+   "comments": 16,
+   "url": "https://www.instagram.com/p/Dg7C4xNhnYT/",
+   "mentions": [
+    "재정경제부"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-010",
+   "issue": "쿠팡 개인정보",
+   "platform": "threads",
+   "author": "early potat0",
+   "date": "2026-12-18",
+   "title": "쿠팡 개인정보 유출 국회 청문회 김범석 등 불출석 요약",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@early_potat0/post/DhF0TsKk9pR",
+   "mentions": [
+    "쿠팡",
+    "김범석",
+    "국회"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-011",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "author": "언더독 | 기울어진 세상에서 살아남기",
+   "date": "2026-12-19",
+   "title": "쿠팡 김범석 증거 은폐 지시 의혹 보도",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhGLbhxH2nB/",
+   "mentions": [
+    "쿠팡",
+    "김범석"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-012",
+   "issue": "쿠팡 개인정보",
+   "platform": "facebook",
+   "author": "사단법인 김용균재단",
+   "date": "2026-12-17",
+   "title": "쿠팡 본사 앞 노동 추모 기자회견",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 38,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0LrCWY7Hc7m1TfFoMmHg7BnNcw7BhpKq75W1JBJ54VLQ4PdaJ1BMHLscLk4P8bvQNl&id=100080668087039",
+   "mentions": [
+    "쿠팡",
+    "김용균재단"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-013",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "threads",
+   "author": "freedom_korea_sj",
+   "date": "2026-12-18",
+   "title": "대한상의 가상자산 거래소 대주주 지분상한 주요국엔 없어",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 10,
+   "comments": 1,
+   "url": "https://www.threads.com/@freedom_korea_sj/post/DhFMolYkRVd",
+   "mentions": [
+    "대한상공회의소"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-014",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "facebook",
+   "author": "슬로우뉴스",
+   "date": "2026-12-02",
+   "title": "금융위 가상자산 거래소 지분 제한 추진 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.facebook.com/slownewskr/posts/pfbid02Cwj4ncreSMsY7pr9G3NWdMdB4F6WfbWwX6JTX8fcnWmajSKyBdqHBadMEBifVUdjl",
+   "mentions": [
+    "금융위원회",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-015",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "threads",
+   "author": "오늘의 월급 | 증시·수급·뉴스",
+   "date": "2026-12-01",
+   "title": "한경협 거래소 지분 20% 상한 경고 성명",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.threads.com/@justwhale.official/post/DgZTPaUjxGp",
+   "mentions": [
+    "한국경제인협회"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-016",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "author": "공정 시사 매거진 | fairmag",
+   "date": "2026-12-27",
+   "title": "노란봉투법 내년 3월 10일 시행 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhbzRYqT2Wa/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-017",
+   "issue": "플랫폼/노동",
+   "platform": "instagram",
+   "author": "이문형",
+   "date": "2026-12-23",
+   "title": "노란봉투법 핵심 쟁점 3가지 원청 책임·손배 제한",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhRS5McIMly/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-018",
+   "issue": "플랫폼/노동",
+   "platform": "threads",
+   "author": "잡다한 변호사 트리니",
+   "date": "2026-12-10",
+   "title": "노란봉투법 첫 원청 사용자성 인정 판정 보고",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@labor_trinity/post/Dgv-PYNDgvz",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-019",
+   "issue": "플랫폼/노동",
+   "platform": "threads",
+   "author": "김용관",
+   "date": "2026-12-23",
+   "title": "노란봉투법 1년 교섭 요청 467곳 중 타결 17곳",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.threads.com/@outsourcingtime/post/DhQ-jIrCMoB",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-020",
+   "issue": "농산물 가격안정",
+   "platform": "facebook",
+   "author": "노현기",
+   "date": "2026-12-21",
+   "title": "농민 권리 캠페인 거리 현장",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 49,
+   "comments": 2,
+   "url": "https://www.facebook.com/nohyeongi.2025/posts/pfbid0Lrre1W1ktE9uqrStZa6u83y5RFSnQyvUmwKyyS6wf7UVMEn3okoMHrnWFtohy3H3l",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -93716,14 +94063,158 @@
    "platform": "instagram",
    "date": "2026-11-10",
    "url": "https://www.instagram.com/p/DfizSzWmQSR/"
+  },
+  {
+   "from_": "Hs Kim",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "facebook",
+   "date": "2026-12-16",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02HBEmAT1pXM3UAeQBoFks4KHtkMrqFnFixqkvQrfGpD1AEGvLtgGoj5ZG9DQe2u68l&id=61575169607670"
+  },
+  {
+   "from_": "사과문깎는노인",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2026-12-12",
+   "url": "https://www.instagram.com/p/Dg2EADyIQnd/"
+  },
+  {
+   "from_": "Daeseung Park",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "플랫폼/노동",
+   "platform": "facebook",
+   "date": "2026-11-14",
+   "url": "https://www.facebook.com/daeseung.park/posts/pfbid0ChQkfKg9uHprYXRk5e9qRDTw9b7YvJDnAhdnsgrFLCauMDas3FeZqKGeyoqHpvjUl"
+  },
+  {
+   "from_": "정의당",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "플랫폼/노동",
+   "platform": "facebook",
+   "date": "2026-11-05",
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid02qksuCf5CF7AkyhPRVFPsXBhJJ3b4HW7jZE2c6dQh9g5ZPcfAGvsiRYmsKMYX4JtLl"
+  },
+  {
+   "from_": "재정경제부",
+   "to": "재정경제부",
+   "rel": "mentions",
+   "issue": "농산물 가격안정",
+   "platform": "instagram",
+   "date": "2026-12-14",
+   "url": "https://www.instagram.com/p/Dg7C4xNhnYT/"
+  },
+  {
+   "from_": "early potat0",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "threads",
+   "date": "2026-12-18",
+   "url": "https://www.threads.com/@early_potat0/post/DhF0TsKk9pR"
+  },
+  {
+   "from_": "early potat0",
+   "to": "김범석",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "threads",
+   "date": "2026-12-18",
+   "url": "https://www.threads.com/@early_potat0/post/DhF0TsKk9pR"
+  },
+  {
+   "from_": "early potat0",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "threads",
+   "date": "2026-12-18",
+   "url": "https://www.threads.com/@early_potat0/post/DhF0TsKk9pR"
+  },
+  {
+   "from_": "언더독 | 기울어진 세상에서 살아남기",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2026-12-19",
+   "url": "https://www.instagram.com/p/DhGLbhxH2nB/"
+  },
+  {
+   "from_": "언더독 | 기울어진 세상에서 살아남기",
+   "to": "김범석",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "instagram",
+   "date": "2026-12-19",
+   "url": "https://www.instagram.com/p/DhGLbhxH2nB/"
+  },
+  {
+   "from_": "사단법인 김용균재단",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "facebook",
+   "date": "2026-12-17",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0LrCWY7Hc7m1TfFoMmHg7BnNcw7BhpKq75W1JBJ54VLQ4PdaJ1BMHLscLk4P8bvQNl&id=100080668087039"
+  },
+  {
+   "from_": "사단법인 김용균재단",
+   "to": "김용균재단",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보",
+   "platform": "facebook",
+   "date": "2026-12-17",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0LrCWY7Hc7m1TfFoMmHg7BnNcw7BhpKq75W1JBJ54VLQ4PdaJ1BMHLscLk4P8bvQNl&id=100080668087039"
+  },
+  {
+   "from_": "freedom_korea_sj",
+   "to": "대한상공회의소",
+   "rel": "mentions",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "threads",
+   "date": "2026-12-18",
+   "url": "https://www.threads.com/@freedom_korea_sj/post/DhFMolYkRVd"
+  },
+  {
+   "from_": "슬로우뉴스",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "facebook",
+   "date": "2026-12-02",
+   "url": "https://www.facebook.com/slownewskr/posts/pfbid02Cwj4ncreSMsY7pr9G3NWdMdB4F6WfbWwX6JTX8fcnWmajSKyBdqHBadMEBifVUdjl"
+  },
+  {
+   "from_": "슬로우뉴스",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "facebook",
+   "date": "2026-12-02",
+   "url": "https://www.facebook.com/slownewskr/posts/pfbid02Cwj4ncreSMsY7pr9G3NWdMdB4F6WfbWwX6JTX8fcnWmajSKyBdqHBadMEBifVUdjl"
+  },
+  {
+   "from_": "오늘의 월급 | 증시·수급·뉴스",
+   "to": "한국경제인협회",
+   "rel": "mentions",
+   "issue": "스테이블코인/디지털자산기본법",
+   "platform": "threads",
+   "date": "2026-12-01",
+   "url": "https://www.threads.com/@justwhale.official/post/DgZTPaUjxGp"
   }
  ],
  "totals": {
-  "posts": 3695,
+  "posts": 3715,
   "channels": 12,
   "collecting": 4,
-  "edges": 2863,
-  "generatedAt": "2026-12-28 09:54 KST",
-  "last_delta_note": "2026-12-28 09:54 KST instagram18·threads1·facebook1 신규 20건, 언급간선 +14, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 2879,
+  "generatedAt": "2026-12-28 10:54 KST",
+  "last_delta_note": "2026-12-28 10:54 KST facebook7·instagram7·threads6 신규 20건, 언급간선 +16, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
