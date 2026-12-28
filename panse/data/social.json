@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-28 20:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-28 20:54 KST 델타 +20건 병합(3875→3895), 언급간선 +20, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-28 21:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-28 21:54 KST 델타 +20건 병합(3895→3915), 언급간선 +20, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 486,
+   "collected": 488,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2413,
+   "collected": 2426,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 861,
+   "collected": 866,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,10 +102,10 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 216,
+   "posts": 221,
    "platforms": {
     "facebook": 53,
-    "instagram": 126,
+    "instagram": 131,
     "threads": 28,
     "youtube": 9
    },
@@ -114,13 +114,13 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 79,
-    "우려": 43,
+    "해설": 83,
+    "우려": 44,
     "반대": 5,
     "찬성": 10
    },
-   "likes_known": 17460,
-   "comments_known": 1422,
+   "likes_known": 20537,
+   "comments_known": 1578,
    "top": [
     {
      "id": "soc-2914",
@@ -176,25 +176,25 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 166,
+   "posts": 171,
    "platforms": {
-    "instagram": 76,
-    "threads": 47,
-    "facebook": 38,
+    "instagram": 78,
+    "threads": 48,
+    "facebook": 40,
     "youtube": 5
    },
    "stance": {
     "neutral": 45,
     "concern": 10,
     "against": 1,
-    "우려": 11,
-    "해설": 91,
+    "우려": 12,
+    "해설": 95,
     "반대": 1,
     "찬성": 6,
     "중립": 1
    },
-   "likes_known": 20581,
-   "comments_known": 2282,
+   "likes_known": 22889,
+   "comments_known": 2362,
    "top": [
     {
      "id": "soc-0008",
@@ -391,22 +391,22 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 127,
+   "posts": 132,
    "platforms": {
-    "instagram": 79,
-    "facebook": 32,
-    "threads": 15,
+    "instagram": 82,
+    "facebook": 33,
+    "threads": 16,
     "youtube": 1
    },
    "stance": {
     "neutral": 18,
     "concern": 21,
     "찬성": 3,
-    "해설": 43,
-    "우려": 42
+    "해설": 44,
+    "우려": 46
    },
-   "likes_known": 69129,
-   "comments_known": 7065,
+   "likes_known": 76182,
+   "comments_known": 7448,
    "top": [
     {
      "id": "soc-0026",
@@ -621,10 +621,10 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 104,
+   "posts": 109,
    "platforms": {
-    "instagram": 58,
-    "facebook": 28,
+    "instagram": 61,
+    "facebook": 30,
     "threads": 17,
     "youtube": 1
    },
@@ -634,12 +634,12 @@
     "concern": 9,
     "against": 6,
     "반대": 4,
-    "해설": 39,
+    "해설": 43,
     "찬성": 15,
     "explain": 5,
-    "우려": 9
+    "우려": 10
    },
-   "likes_known": 22887,
+   "likes_known": 22914,
    "comments_known": 1576,
    "top": [
     {
@@ -71500,6 +71500,366 @@
    ],
    "checked": "2026-12-28",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-001",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2026-08-27",
+   "title": "CJ제일제당 협력사 안전 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 28,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dch-vjmoBdJ/",
+   "mentions": [
+    "CJ제일제당"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-002",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "박주민",
+   "date": "2025-07-29",
+   "title": "이재명 대통령 반복 산재 발언 기사 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2100,
+   "comments": 44,
+   "url": "https://www.instagram.com/p/DMruTQHpUms/",
+   "mentions": [
+    "이재명"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-003",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "국회입법조사처 NARS",
+   "date": "2025-08-28",
+   "title": "국회입법조사처 기자회견 사진",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 20,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DN498WkADMG/",
+   "mentions": [
+    "국회입법조사처"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-004",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "KHH",
+   "date": "2026-10-30",
+   "title": "한국보건복지인재원 중대재해처벌법 교육 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 19,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DfHwUy7E3Ar/",
+   "mentions": [
+    "한국보건복지인재원"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-005",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "스브스뉴스",
+   "date": "2025-05-25",
+   "title": "권영국·김문수 중대재해 토론 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 910,
+   "comments": 110,
+   "url": "https://www.instagram.com/reel/DKDWRzUhP_t/",
+   "mentions": [
+    "권영국"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-006",
+   "issue": "AI 기본법",
+   "platform": "facebook",
+   "author": "안철수",
+   "date": "2026-07-26",
+   "title": "안철수 의원 인포그래픽 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 170,
+   "comments": 24,
+   "url": "https://www.facebook.com/ahncs111/posts/pfbid02X8Wjtebnnz8JDjHmbr9M7D6qsKSPAjFY8b6vQZ9CFz42EKCwhgq3ioMdnasm2Zysl",
+   "mentions": [
+    "안철수"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-007",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "삼성SDS | 공식 인스타그램",
+   "date": "2026-04-30",
+   "title": "삼성SDS 생성형 AI 법률 고려사항 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 44,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DXvyQwvD0X0/",
+   "mentions": [
+    "삼성SDS"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-008",
+   "issue": "AI 기본법",
+   "platform": "facebook",
+   "author": "Innhye Annie Jeong",
+   "date": "2026-01-22",
+   "title": "SBS AI 기본법 시행 보도 화면 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 28,
+   "comments": 2,
+   "url": "https://www.facebook.com/innhyej/posts/pfbid0q7ea9WBHcbN8DoyuTPyv2iyfgmvJ6hcC5y5wF9XaYp3bZ6Ukxko6XABKc6pawFadl",
+   "mentions": [
+    "SBS"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-009",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "layer 레이어",
+   "date": "2025-12-15",
+   "title": "국회 본회의장 사진 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 66,
+   "comments": 7,
+   "url": "https://www.instagram.com/p/DSQ_vrBEq7W/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-010",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "거리의광대 | 수원맛집ㆍ서울맛집ㆍ전국맛집",
+   "date": "2025-12-10",
+   "title": "정부 AI 생성물 표시 의무 기사 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2000,
+   "comments": 47,
+   "url": "https://www.threads.com/@miroiter_eat/post/DSEZe3piX6M",
+   "mentions": [
+    "정부"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-011",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2026-11-09",
+   "title": "SM엔터 개인정보 유출 게시",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 21,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dff-8a8ypJj/",
+   "mentions": [
+    "SM엔터테인먼트"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-012",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "author": "대한민국 중소벤처기업부",
+   "date": "2026-11-14",
+   "title": "중소벤처기업부 개인정보 유출 사실은 이렇습니다",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 18,
+   "comments": 2,
+   "url": "https://www.facebook.com/mss1357/posts/pfbid02MZngmRwPFSZMZw5q8NQoEnBbAKUDKPkFEYHirui3b7epZLMAm1W3EsVbs9mgESfCl",
+   "mentions": [
+    "중소벤처기업부"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-013",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "author": "연합뉴스 공식 인스타그램",
+   "date": "2026-11-30",
+   "title": "인터넷우체국 해킹 개인정보 유출 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 19,
+   "comments": 7,
+   "url": "https://www.threads.com/@yonhap_news/post/DgXO9FjGOZ2",
+   "mentions": [
+    "인터넷우체국"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-014",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "fastpaper 패스트페이퍼",
+   "date": "2025-11-29",
+   "title": "쿠팡 고객계정 개인정보 유출 게시",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 6900,
+   "comments": 370,
+   "url": "https://www.instagram.com/p/DRowTkCCef7/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-015",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "메디컬뉴스룸 medical_newsroom",
+   "date": "2026-04-27",
+   "title": "듀오 해킹 개인정보 유출 게시",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 95,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DXoGoQHD5e1/",
+   "mentions": [
+    "듀오"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-016",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "author": "김홍민",
+   "date": "2026-12-02",
+   "title": "국회 배달플랫폼 토론회 비교 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.facebook.com/Hongmin1957/posts/pfbid0Bu7eoMstd89Go93RFYwx4KtsDbkorHssCKhFL3ttmRTE8vTwX9xF6YJsv9Rd7UYfl",
+   "mentions": [
+    "김민전"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-017",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "전국카페사장협동조합",
+   "date": "2026-09-17",
+   "title": "중소기업중앙회 앞 기자회견 사진",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 20,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DdYs5hSk8Ev/",
+   "mentions": [
+    "중소기업중앙회"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-018",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "소상공인연합회",
+   "date": "2026-09-21",
+   "title": "소상공인연합회 배달플랫폼 기자회견 사진",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Ddh6HnmIzMx/",
+   "mentions": [
+    "소상공인연합회"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-019",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "오늘부터 오터하세요",
+   "date": "2026-11-12",
+   "title": "오터 배달앱 상생 수수료 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dfn652vF5s1/",
+   "mentions": [
+    "오터"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-020",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "author": "Samiksha Kumar",
+   "date": "2026-10-13",
+   "title": "조선비즈 배달앱 수수료 상한 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/groups/955135713747210/permalink/1145219668072146/",
+   "mentions": [
+    "조선비즈"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -99078,14 +99438,194 @@
    "platform": "instagram",
    "date": "2026-01-28",
    "url": "https://www.instagram.com/p/DUC0HHlAdXm/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "CJ제일제당",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-08-27",
+   "url": "https://www.instagram.com/p/Dch-vjmoBdJ/"
+  },
+  {
+   "from_": "박주민",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2025-07-29",
+   "url": "https://www.instagram.com/p/DMruTQHpUms/"
+  },
+  {
+   "from_": "국회입법조사처 NARS",
+   "to": "국회입법조사처",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2025-08-28",
+   "url": "https://www.instagram.com/p/DN498WkADMG/"
+  },
+  {
+   "from_": "KHH",
+   "to": "한국보건복지인재원",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-10-30",
+   "url": "https://www.instagram.com/p/DfHwUy7E3Ar/"
+  },
+  {
+   "from_": "스브스뉴스",
+   "to": "권영국",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2025-05-25",
+   "url": "https://www.instagram.com/reel/DKDWRzUhP_t/"
+  },
+  {
+   "from_": "안철수",
+   "to": "안철수",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "facebook",
+   "date": "2026-07-26",
+   "url": "https://www.facebook.com/ahncs111/posts/pfbid02X8Wjtebnnz8JDjHmbr9M7D6qsKSPAjFY8b6vQZ9CFz42EKCwhgq3ioMdnasm2Zysl"
+  },
+  {
+   "from_": "삼성SDS | 공식 인스타그램",
+   "to": "삼성SDS",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2026-04-30",
+   "url": "https://www.instagram.com/p/DXvyQwvD0X0/"
+  },
+  {
+   "from_": "Innhye Annie Jeong",
+   "to": "SBS",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "facebook",
+   "date": "2026-01-22",
+   "url": "https://www.facebook.com/innhyej/posts/pfbid0q7ea9WBHcbN8DoyuTPyv2iyfgmvJ6hcC5y5wF9XaYp3bZ6Ukxko6XABKc6pawFadl"
+  },
+  {
+   "from_": "layer 레이어",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2025-12-15",
+   "url": "https://www.instagram.com/p/DSQ_vrBEq7W/"
+  },
+  {
+   "from_": "거리의광대 | 수원맛집ㆍ서울맛집ㆍ전국맛집",
+   "to": "정부",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "date": "2025-12-10",
+   "url": "https://www.threads.com/@miroiter_eat/post/DSEZe3piX6M"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "SM엔터테인먼트",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-11-09",
+   "url": "https://www.instagram.com/p/Dff-8a8ypJj/"
+  },
+  {
+   "from_": "대한민국 중소벤처기업부",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "date": "2026-11-14",
+   "url": "https://www.facebook.com/mss1357/posts/pfbid02MZngmRwPFSZMZw5q8NQoEnBbAKUDKPkFEYHirui3b7epZLMAm1W3EsVbs9mgESfCl"
+  },
+  {
+   "from_": "연합뉴스 공식 인스타그램",
+   "to": "인터넷우체국",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "date": "2026-11-30",
+   "url": "https://www.threads.com/@yonhap_news/post/DgXO9FjGOZ2"
+  },
+  {
+   "from_": "fastpaper 패스트페이퍼",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-11-29",
+   "url": "https://www.instagram.com/p/DRowTkCCef7/"
+  },
+  {
+   "from_": "메디컬뉴스룸 medical_newsroom",
+   "to": "듀오",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-04-27",
+   "url": "https://www.instagram.com/p/DXoGoQHD5e1/"
+  },
+  {
+   "from_": "김홍민",
+   "to": "김민전",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-12-02",
+   "url": "https://www.facebook.com/Hongmin1957/posts/pfbid0Bu7eoMstd89Go93RFYwx4KtsDbkorHssCKhFL3ttmRTE8vTwX9xF6YJsv9Rd7UYfl"
+  },
+  {
+   "from_": "전국카페사장협동조합",
+   "to": "중소기업중앙회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-09-17",
+   "url": "https://www.instagram.com/p/DdYs5hSk8Ev/"
+  },
+  {
+   "from_": "소상공인연합회",
+   "to": "소상공인연합회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-09-21",
+   "url": "https://www.instagram.com/p/Ddh6HnmIzMx/"
+  },
+  {
+   "from_": "오늘부터 오터하세요",
+   "to": "오터",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-11-12",
+   "url": "https://www.instagram.com/p/Dfn652vF5s1/"
+  },
+  {
+   "from_": "Samiksha Kumar",
+   "to": "조선비즈",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-10-13",
+   "url": "https://www.facebook.com/groups/955135713747210/permalink/1145219668072146/"
   }
  ],
  "totals": {
-  "posts": 3895,
+  "posts": 3915,
   "channels": 12,
   "collecting": 4,
-  "edges": 3064,
-  "generatedAt": "2026-12-28 20:54 KST",
-  "last_delta_note": "2026-12-28 20:54 KST instagram16·facebook3·threads1 신규 20건, 언급간선 +20, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3084,
+  "generatedAt": "2026-12-28 21:54 KST",
+  "last_delta_note": "2026-12-28 21:54 KST instagram13·facebook5·threads2 신규 20건, 언급간선 +20, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
