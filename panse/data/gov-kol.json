@@ -1,11 +1,11 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 15:54 KST",
-  "total_rows": 2110,
+  "generatedAt": "2026-12-28 16:54 KST",
+  "total_rows": 2129,
   "by_layer": {
-   "현직": 521,
-   "현직-실무": 1282,
-   "전관": 218,
+   "현직": 526,
+   "현직-실무": 1291,
+   "전관": 223,
    "공석": 42,
    "공석-미확인": 15,
    "미확인-출석당시": 32
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 42,
-  "current_with_source": 1800,
-  "current_total": 1803
+  "current_with_source": 1814,
+  "current_total": 1817
  },
  "people": [
   {
@@ -2885,11 +2885,11 @@
    "title": "이사장",
    "layer": "현직",
    "issue": "직업능력개발·자격검정·외국인 고용",
-   "source_url": "https://webzine.hrdkorea.or.kr/section/press/view?id=13574&page=4",
-   "date": "2026-12-25",
+   "source_url": "https://www.yna.co.kr/view/PYH20261211045000013",
+   "date": "2026-12-11",
    "contact": "",
-   "note": "2026-06-15 제17대 이사장 임명 | 공공기관",
-   "from_file": "from-agencies.csv"
+   "note": "제17대 이사장 2026-06-15 임명·임기 2029-06-14까지 | 기존 행과 동일 (org,name) 제자리 갱신 대상",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
   },
   {
    "name": "손주석",
@@ -25498,6 +25498,234 @@
    "contact": "",
    "note": "2025-07 임기 만료 후 유임하다 2026-01-28 인태연 제5대 이사장 선임으로 교체; date는 후임 선임 보도일",
    "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박상철",
+   "org": "한국산업인력공단",
+   "title": "기획운영이사",
+   "layer": "현직",
+   "issue": "기획·경영·예산",
+   "source_url": "https://www.joongang.co.kr/article/25487561",
+   "date": "2026-12-15",
+   "contact": "",
+   "note": "2026년 4월 임명 | 이사장 공석기(2026-04~06) 직무대행 수행 | 현대차노조·전국금속노조위원장 출신",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "노길준",
+   "org": "한국산업인력공단",
+   "title": "능력개발이사",
+   "layer": "현직",
+   "issue": "능력개발·NCS·직무능력은행",
+   "source_url": "https://moel.go.kr/common/downloadFile.do?file_seq=20261201317&bbs_seq=20389&bbs_id=12&file_ext=pdf",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "2026-10-06 임명 발표·임기 2028-10-05까지 | 전 경기도노동위원회 위원장",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "문현태",
+   "org": "한국산업인력공단",
+   "title": "능력평가이사",
+   "layer": "현직",
+   "issue": "능력평가·국가자격 검정",
+   "source_url": "https://www.ajupress.com/view/20261006112470364",
+   "date": "2026-10-06",
+   "contact": "",
+   "note": "2026-10-06 임명 발표·임기 2028-10-05까지 | 전 글로벌숙련기술진흥원장",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "권통일",
+   "org": "한국산업인력공단",
+   "title": "상임감사",
+   "layer": "현직",
+   "issue": "감사·내부통제·청렴",
+   "source_url": "https://www.news1.kr/local/ulsan/6376226",
+   "date": "2026-12-04",
+   "contact": "",
+   "note": "2024년 취임 | 2026-09-22 상임감사 공개모집 공고와 병존해 후임 모집 여부 미확인(12월에도 현직 활동 확인)",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임승묵",
+   "org": "한국산업인력공단",
+   "title": "국제인력본부장",
+   "layer": "현직",
+   "issue": "외국인 고용·해외취업·국제협력",
+   "source_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=18950",
+   "date": "2026-02-10",
+   "contact": "",
+   "note": "2026년 11월 행사에서도 국제인력본부장으로 참석 확인(조선대 뉴스)",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "하상진",
+   "org": "한국산업인력공단",
+   "title": "직업능력국장",
+   "layer": "현직-실무",
+   "issue": "직업능력개발·HRD 콘퍼런스",
+   "source_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20260900631&bbs_seq=19916&bbs_id=12&file_ext=pdf",
+   "date": "2026-09-10",
+   "contact": "",
+   "note": "보도자료 담당 책임자 국장으로 확인",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김재영",
+   "org": "한국산업인력공단",
+   "title": "직무능력표준국장",
+   "layer": "현직-실무",
+   "issue": "NCS 개발·활용확산",
+   "source_url": "https://moel.go.kr/common/downloadFile.do?file_seq=20261201317&bbs_seq=20389&bbs_id=12&file_ext=pdf",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "NCS 활용확산협의회 참석 명단",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박정욱",
+   "org": "한국산업인력공단",
+   "title": "외국인력국장",
+   "layer": "현직-실무",
+   "issue": "외국인력 도입·EPS·귀환근로자",
+   "source_url": "https://nbcambodia.com/archives/1001482",
+   "date": "2026-12-04",
+   "contact": "",
+   "note": "캄보디아 귀환근로자 재통합 지원센터 개소식 참석",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최진혁",
+   "org": "한국산업인력공단",
+   "title": "해외취업국장",
+   "layer": "현직-실무",
+   "issue": "해외취업 지원",
+   "source_url": "https://www3.chosun.ac.kr/chosun/2607/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGY2hvc3VuJTJGNzIlMkYyODI5NzQlMkZhcnRjbFZpZXcuZG8lM0Y%3D",
+   "date": "2026-11-18",
+   "contact": "",
+   "note": "전남광주 Global Career 박람회 참석 | 날짜는 행사일 기준 추정·기사 게시일 미확인",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김호연",
+   "org": "한국산업인력공단",
+   "title": "광주지역본부장",
+   "layer": "현직-실무",
+   "issue": "지역 HRD·자격검정",
+   "source_url": "https://www3.chosun.ac.kr/chosun/2607/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGY2hvc3VuJTJGNzIlMkYyODI5NzQlMkZhcnRjbFZpZXcuZG8lM0Y%3D",
+   "date": "2026-11-18",
+   "contact": "",
+   "note": "전남광주 Global Career 박람회 참석 | 날짜는 행사일 기준 추정·기사 게시일 미확인",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍제용",
+   "org": "한국산업인력공단",
+   "title": "경인지역본부장",
+   "layer": "현직-실무",
+   "issue": "지역 HRD·산업현장교수",
+   "source_url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=509095",
+   "date": "2026-12-04",
+   "contact": "",
+   "note": "대한민국산업현장교수단 경인협의회 정기총회 참석",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최용일",
+   "org": "한국산업인력공단",
+   "title": "직무능력기획부장",
+   "layer": "현직-실무",
+   "issue": "NCS·직무능력은행",
+   "source_url": "https://moel.go.kr/common/downloadFile.do?file_seq=20261100085&bbs_seq=20183&bbs_id=12&file_ext=pdf",
+   "date": "2026-11-03",
+   "contact": "",
+   "note": "아세안+3 HRD 포럼 발표자",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김미정",
+   "org": "한국산업인력공단",
+   "title": "일학습운영부장",
+   "layer": "현직-실무",
+   "issue": "일학습병행",
+   "source_url": "https://moel.go.kr/common/downloadFile.do?file_seq=20261100584&bbs_seq=20233&bbs_id=12&file_ext=pdf",
+   "date": "2026-11-11",
+   "contact": "",
+   "note": "보도자료 담당 책임자 부장으로 확인",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박상우",
+   "org": "한국산업인력공단",
+   "title": "자격품질기획부장",
+   "layer": "현직-실무",
+   "issue": "국가기술자격 품질·통계",
+   "source_url": "http://www.moel.go.kr/common/downloadFile.do?file_seq=20260901858&bbs_seq=20027&bbs_id=12",
+   "date": "2026-09-30",
+   "contact": "",
+   "note": "보도자료 담당 책임자 부장으로 확인",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이우영",
+   "org": "한국산업인력공단",
+   "title": "전 이사장",
+   "layer": "전관",
+   "issue": "직업능력개발·자격검정",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156735969",
+   "date": "2025-12-19",
+   "contact": "",
+   "note": "제16대 이사장 2023-11 취임·2026년 이병훈으로 교체 | 전 한국폴리텍대학 이사장",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "어수봉",
+   "org": "한국산업인력공단",
+   "title": "전 이사장",
+   "layer": "전관",
+   "issue": "고용보험·NCS",
+   "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EC%9D%B8%EB%A0%A5%EA%B3%B5%EB%8B%A8",
+   "date": "2026-11-27",
+   "contact": "",
+   "note": "제15대 이사장 2021-03~2023-06 | 전 최저임금위원회 위원장",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김동만",
+   "org": "한국산업인력공단",
+   "title": "전 이사장",
+   "layer": "전관",
+   "issue": "직업능력개발",
+   "source_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EC%9D%B8%EB%A0%A5%EA%B3%B5%EB%8B%A8",
+   "date": "2026-11-27",
+   "contact": "",
+   "note": "역대 이사장 명단 기준(대수 표기 출처 간 충돌 가능) | 전 한국노총 위원장 여부는 미확인으로 비움",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김규석",
+   "org": "한국산업인력공단",
+   "title": "전 능력개발이사",
+   "layer": "전관",
+   "issue": "능력개발·NCS",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156766317",
+   "date": "2026-06-12",
+   "contact": "",
+   "note": "임기 2026-09-29까지·2026-10 노길준 후임 임명으로 전관 전환 | 전 대구지방고용노동청장",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김평희",
+   "org": "한국산업인력공단",
+   "title": "전 국제인력본부장",
+   "layer": "전관",
+   "issue": "해외취업·국제협력",
+   "source_url": "https://www.ajunews.com/view/20260926091447655",
+   "date": "2026-09-26",
+   "contact": "",
+   "note": "2026년 현재 숙명여대 객원교수·필자 이력에 전직 표기 | 전 KOTRA 무역관장",
+   "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
   }
  ]
 }
