@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28 12:54 KST",
+ "generatedAt": "2026-12-28 13:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1407,6 +1407,13 @@
   "hosts": 3,
   "edge_candidate_rows": 33,
   "date_empty": 12,
+  "live_edges_delta": 0
+ },
+ "hostCensus1354_1228": {
+  "note": "호스트 3곳(rank639 한국코다이협회 www.kodaly.or.kr·856 한국장애인농축산기술협회 www.kath.co.kr·991 한국장애인소비자연합 www.kdcu.or.kr) 부분확인(게시판 전수 미완: 코다이 관련기관 링크 8건/전체 미확인 Wix 속페이지 미추출, 농축산 메인 노출 언론보도5·공지4/전체 미확인, 소비자연합 메인 접속 실패로 검색 경유만), 간선 후보 33행은 후보층이며 본간선 합산 금지. source_date 빈칸 25/33(75.8%, source_no_date 16·relative_date 6·url_path_date_only 3) 승격 보류. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 33,
+  "date_empty": 25,
   "live_edges_delta": 0
  }
 }
