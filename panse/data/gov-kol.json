@@ -1,11 +1,11 @@
 {
  "stats": {
-  "generatedAt": "2026-12-29 01:54 KST",
-  "total_rows": 2275,
+  "generatedAt": "2026-12-29 02:54 KST",
+  "total_rows": 2295,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 1389,
-   "전관": 259,
+   "현직-실무": 1403,
+   "전관": 265,
    "공석": 45,
    "공석-미확인": 15,
    "미확인-출석당시": 32
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 1921,
-  "current_total": 1924
+  "current_with_source": 1935,
+  "current_total": 1938
  },
  "people": [
   {
@@ -27478,6 +27478,246 @@
    "contact": "",
    "note": "부처 공홈 역대처장: 제31대 황기철 2020.12.31~2022.5.13 임기 종료일",
    "from_file": "2026-12-29-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "우경석",
+   "org": "국방부",
+   "title": "정책기획관",
+   "layer": "현직-실무",
+   "issue": "국방정책 기획·교육훈련·정신전력",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791795",
+   "date": "2026-12-01",
+   "contact": "",
+   "note": "정책브리핑 공식 보도자료(영평훈련장 갈등관리협의회 주관) 현직 확인",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김학조",
+   "org": "국방부",
+   "title": "국제정책관",
+   "layer": "현직-실무",
+   "issue": "국방 외교·국제정책·KADIZ",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198595610&tblKey=GMN",
+   "date": "2026-11-24",
+   "contact": "",
+   "note": "정책브리핑 공식 보도자료 책임자 국장 표기; 2026-12-18 류윤상 국제정책관 직무대리 언론 보도 병기(전보·대리 사유 미확인)",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최용삼",
+   "org": "국방부",
+   "title": "방위정책관",
+   "layer": "현직-실무",
+   "issue": "방위정책·북핵대응·미사일우주정책",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156783476&gubun=pressRelease&pageIndex=1&repCode=A00005",
+   "date": "2026-09-29",
+   "contact": "",
+   "note": "정책브리핑 공식 보도자료(우주분과 정책협의회) 현직 확인",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이인구",
+   "org": "국방부",
+   "title": "인사기획관",
+   "layer": "현직-실무",
+   "issue": "군 인사정책·병영정책",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198602898&tblKey=GMN",
+   "date": "2026-12-04",
+   "contact": "",
+   "note": "정책브리핑 공식 보도자료 책임자 국장 표기",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김선봉",
+   "org": "국방부",
+   "title": "예비전력정책관",
+   "layer": "현직-실무",
+   "issue": "예비전력·동원 정책",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791221",
+   "date": "2026-11-27",
+   "contact": "",
+   "note": "정책브리핑 공식 보도자료 책임자 국장 표기; 2026-02-27 국방보좌관 승진 임용 보도 이후 보직 이동으로 추정(공식 전보 자료 미확인 병기)",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "차원준",
+   "org": "국방부",
+   "title": "국방개혁기획관",
+   "layer": "현직-실무",
+   "issue": "국방개혁·미래국방전략",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198605521&tblKey=GMN",
+   "date": "2026-12-08",
+   "contact": "",
+   "note": "정책브리핑 공식 보도자료 책임자 국장 표기",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김종덕",
+   "org": "국방부",
+   "title": "기획관리관(직무대리)",
+   "layer": "현직-실무",
+   "issue": "기획·조직·혁신행정",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198593171&tblKey=GMN",
+   "date": "2026-11-19",
+   "contact": "",
+   "note": "정책브리핑 공식 보도자료 국장(代) 표기; 정식 기획관리관 임용 여부 미확인",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "양성태",
+   "org": "국방부",
+   "title": "계획예산관",
+   "layer": "현직-실무",
+   "issue": "국방예산 편성·재정계획",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198545121&tblKey=GMN",
+   "date": "2026-09-03",
+   "contact": "",
+   "note": "정책브리핑 공식 보도자료 책임자 국장 표기",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "전준범",
+   "org": "국방부",
+   "title": "국방인공지능기획국장",
+   "layer": "현직-실무",
+   "issue": "국방 AI·유무인복합체계·국방데이터",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198601408&tblKey=GMN",
+   "date": "2026-12-02",
+   "contact": "",
+   "note": "정책브리핑 공식 보도자료 책임자 국장 표기",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김기영",
+   "org": "국방부",
+   "title": "전력정책국장",
+   "layer": "현직-실무",
+   "issue": "전력정책·핵추진잠수함 정책",
+   "source_url": "https://www.newspim.com/news/view/20260528000959",
+   "date": "2026-05-28",
+   "contact": "",
+   "note": "언론 보도(뉴스핌) 기준; 2026-11-20 국방방산포럼 대독 언론 보도도 있으나 공식 보도자료 책임자 표기 미확인 병기",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이갑수",
+   "org": "국방부",
+   "title": "군수관리국장",
+   "layer": "현직-실무",
+   "issue": "군수정책·군수 AI",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198584030&tblKey=GMN",
+   "date": "2026-11-04",
+   "contact": "",
+   "note": "정책브리핑 공식 공동 보도자료 책임자 국장 표기",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이광표",
+   "org": "국방부",
+   "title": "법무관리관",
+   "layer": "현직-실무",
+   "issue": "군 사법정책·법령",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198593818&tblKey=GMN",
+   "date": "2026-11-20",
+   "contact": "",
+   "note": "정책브리핑 공식 보도자료 책임자 국장 표기; 2026-10-15 군사법원 국정감사 인사문에서도 현직 확인",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이동명",
+   "org": "국방부",
+   "title": "정책기획과장",
+   "layer": "현직-실무",
+   "issue": "국방정책 기획 실무",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198595576&tblKey=GMN",
+   "date": "2026-11-24",
+   "contact": "",
+   "note": "정책브리핑 공식 보도자료 담당 과장 표기(과장급 보충)",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이록희",
+   "org": "국방부",
+   "title": "국방일자리정책과장",
+   "layer": "현직-실무",
+   "issue": "전직지원·국방일자리 정책",
+   "source_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20260900801&bbs_seq=19933&bbs_id=12&file_ext=pdf",
+   "date": "2026-09-13",
+   "contact": "",
+   "note": "고용노동부 공식 보도자료 보건복지관실 책임자 과장 표기(과장급 보충); 보건복지관 본인 아님에 유의",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안규백",
+   "org": "국방부",
+   "title": "전 장관",
+   "layer": "전관",
+   "issue": "국방정책 총괄(제51대 장관)",
+   "source_url": "https://en.yna.co.kr/view/AEN20260831009800315",
+   "date": "2026-08-31",
+   "contact": "",
+   "note": "언론 보도(연합뉴스 영문) 기준; 임기 2025-07-25~2026-09-22, 후임 강신철 현직 행과 구분",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "신원식",
+   "org": "국방부",
+   "title": "전 장관",
+   "layer": "전관",
+   "issue": "국방정책 총괄(제49대 장관)",
+   "source_url": "https://www.donga.com/en/article/all/20240813/5110408/1",
+   "date": "2024-08-13",
+   "contact": "",
+   "note": "언론 보도(동아일보 영문) 기준; 임기 2023-10-07~2024-09-06",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "서욱",
+   "org": "국방부",
+   "title": "전 장관",
+   "layer": "전관",
+   "issue": "국방정책 총괄(제47대 장관)",
+   "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B5%AD%EB%B0%A9%EB%B6%80_%EC%9E%A5%EA%B4%80",
+   "date": "2026-12-20",
+   "contact": "",
+   "note": "역대 장관 명단(위키) 대조 기준, 공식 명단 미확인 병기; 임기 2020-09-18~2022-05-11",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정경두",
+   "org": "국방부",
+   "title": "전 장관",
+   "layer": "전관",
+   "issue": "국방정책 총괄(제46대 장관)",
+   "source_url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B5%AD%EB%B0%A9%EB%B6%80_%EC%9E%A5%EA%B4%80",
+   "date": "2026-12-20",
+   "contact": "",
+   "note": "역대 장관 명단(위키) 대조 기준, 공식 명단 미확인 병기; 임기 2018-09-21~2020-09-18",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조현기",
+   "org": "국방부",
+   "title": "전 자원관리실장",
+   "layer": "전관",
+   "issue": "군수·군사시설·군공항 이전 정책",
+   "source_url": "https://admin2.korea.kr/briefing/pressReleaseView.do?newsId=156679213&pWise=mSub&pWiseSub=C8",
+   "date": "2025-03-17",
+   "contact": "",
+   "note": "정책브리핑 공식 실장급 임용 보도자료; 자원관리실은 2026-01-02 조직개편으로 폐지돼 전관 분류, 이후 보직 미확인 병기",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍창식",
+   "org": "국방부",
+   "title": "전 법무관리관",
+   "layer": "전관",
+   "issue": "군 사법정책·법령",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156650030",
+   "date": "2024-09-10",
+   "contact": "",
+   "note": "정책브리핑 공식 임용 보도자료(2024-09-09 임용); 2026-12-22 전 법무관리관으로 언론 보도돼 전관 분류",
+   "from_file": "2026-12-29-0254swarm-govkol-rows.csv"
   }
  ]
 }
