@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-28 15:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-28 15:54 KST 델타 +20건 병합(3795→3815), 언급간선 +16, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-28 16:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-28 16:54 KST 델타 +20건 병합(3815→3835), 언급간선 +19, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 473,
+   "collected": 479,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2365,
+   "collected": 2371,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 842,
+   "collected": 850,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -176,11 +176,11 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 146,
+   "posts": 151,
    "platforms": {
     "instagram": 66,
-    "threads": 40,
-    "facebook": 35,
+    "threads": 43,
+    "facebook": 37,
     "youtube": 5
    },
    "stance": {
@@ -188,13 +188,13 @@
     "concern": 10,
     "against": 1,
     "우려": 8,
-    "해설": 75,
+    "해설": 80,
     "반대": 1,
     "찬성": 5,
     "중립": 1
    },
-   "likes_known": 7919,
-   "comments_known": 2082,
+   "likes_known": 8004,
+   "comments_known": 2093,
    "top": [
     {
      "id": "soc-0008",
@@ -391,22 +391,22 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 105,
+   "posts": 112,
    "platforms": {
-    "instagram": 64,
-    "facebook": 26,
-    "threads": 14,
+    "instagram": 69,
+    "facebook": 27,
+    "threads": 15,
     "youtube": 1
    },
    "stance": {
     "neutral": 18,
     "concern": 21,
     "찬성": 3,
-    "해설": 31,
-    "우려": 32
+    "해설": 34,
+    "우려": 36
    },
-   "likes_known": 36997,
-   "comments_known": 4855,
+   "likes_known": 50869,
+   "comments_known": 6026,
    "top": [
     {
      "id": "soc-0026",
@@ -621,11 +621,11 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 91,
+   "posts": 94,
    "platforms": {
-    "instagram": 51,
-    "facebook": 25,
-    "threads": 14,
+    "instagram": 52,
+    "facebook": 26,
+    "threads": 15,
     "youtube": 1
    },
    "stance": {
@@ -634,13 +634,13 @@
     "concern": 9,
     "against": 6,
     "반대": 4,
-    "해설": 29,
+    "해설": 31,
     "찬성": 15,
     "explain": 5,
-    "우려": 6
+    "우려": 7
    },
-   "likes_known": 22612,
-   "comments_known": 1559,
+   "likes_known": 22719,
+   "comments_known": 1562,
    "top": [
     {
      "id": "soc-2054-022",
@@ -1732,22 +1732,23 @@
   },
   {
    "issue": "연금개혁(신규 후보)",
-   "posts": 49,
+   "posts": 54,
    "platforms": {
     "instagram": 43,
-    "facebook": 2,
-    "threads": 4
+    "facebook": 6,
+    "threads": 5
    },
    "stance": {
     "concern": 4,
     "neutral": 14,
-    "해설": 21,
+    "해설": 25,
     "우려": 4,
     "support": 5,
-    "oppose": 1
+    "oppose": 1,
+    "찬성": 1
    },
-   "likes_known": 17692,
-   "comments_known": 1965,
+   "likes_known": 19743,
+   "comments_known": 2610,
    "top": [
     {
      "id": "soc-1754-079",
@@ -70072,6 +70073,361 @@
    ],
    "checked": "2026-12-28",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-001",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "대한민국 국가정보원",
+   "date": "2026-07-02",
+   "title": "美 하원 법사위 ‘쿠팡 보고서’에 대한 국정원 입장",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 200,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/DaSVE8ZknHn/",
+   "mentions": [
+    "국가정보원",
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-002",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "fastpaper 패스트페이퍼",
+   "date": "2025-12-10",
+   "title": "쿠팡 박대준 대표, 개인정보 유출 책임지고 사퇴",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1200,
+   "comments": 68,
+   "url": "https://www.instagram.com/p/DSEpXmICam9/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-003",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "반짝마미✨아이와 여행｜교육 정보｜꿀템 맛집",
+   "date": "2025-11-30",
+   "title": "유출된 쿠팡 개인정보, 지금 바로 삭제하세요",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 7800,
+   "comments": 720,
+   "url": "https://www.instagram.com/reel/DRrMAw3kXfv/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-004",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "청년스피릿",
+   "date": "2025-11-30",
+   "title": "쿠팡 개인정보 유출 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 4200,
+   "comments": 320,
+   "url": "https://www.instagram.com/p/DRqI8GSku4z/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-005",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "중앙일보 joongangilbo",
+   "date": "2025-12-02",
+   "title": "쿠팡 집단소송 카페 확산, 소비자 행동 본격화",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 290,
+   "comments": 36,
+   "url": "https://www.instagram.com/p/DRw36jMgSmS/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-006",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "author": "노컷뉴스",
+   "date": "2025-12-19",
+   "title": "김의성, 쿠팡 회원 탈퇴 공식화",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 180,
+   "comments": 19,
+   "url": "https://www.facebook.com/nocutnews/posts/pfbid0f5r4UNVxht1UWHv68oXyFhAcNWX1q86YQf13NqiyJ1Ltd3VDMMkkoqepmfAs8mWxl",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-007",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "author": "WIKITREE 위키트리",
+   "date": "2026-02-27",
+   "title": "쿠팡 김범석 의장, 개인정보 유출 재차 사과·신뢰 회복 약속",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.threads.com/@wikitree/post/DVPYgeKk5CE",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-008",
+   "issue": "AI 기본법",
+   "platform": "facebook",
+   "author": "Namkug Kim",
+   "date": "2026-02-26",
+   "title": "한국 AI 기본법, 의료인을 위한 가이드 논설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 83,
+   "comments": 10,
+   "url": "https://www.facebook.com/namkug.kim/posts/pfbid02R5nJXu9mcpMidLirahaU5YjMnVUpcCBrUPhKJ4MUZfSScrpBcFi8sqwWApTHfx97l",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-009",
+   "issue": "AI 기본법",
+   "platform": "facebook",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-10-13",
+   "title": "고영향 AI 사업자 AI 기본법 준수 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/korea.ai.law/posts/pfbid028xVwEVNFdKvMiSw4JxbBmRjDHwtXA8GHFyntPeCPKTJMDxGBzi4eiReiC1vb6xeFl",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-010",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "클로브AI",
+   "date": "2026-03-30",
+   "title": "AI 기본법 시행, 개발 기업만이 대상 아님",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": 1,
+   "url": "https://www.threads.com/@clobe.ai/post/DWgO3zMEbpt",
+   "mentions": [
+    "클로브AI"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-011",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "이정재",
+   "date": "2026-12-28",
+   "title": "12월 28일 AI 뉴스, AI 기본법 시행 1주년 규제 항목",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@leejayjay8/post/Dheca7algz7",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-012",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-12-01",
+   "title": "AI 기본법 제10조, 특별위원회 심의 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@korea.ai.law/post/DgZ0n5PjZhK",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-013",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "author": "김성주",
+   "date": "2026-10-22",
+   "title": "국민연금 ‘1가구 1연금’에서 ‘1인 1연금’으로 구조개혁",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 110,
+   "comments": 13,
+   "url": "https://www.facebook.com/kimsungju21/posts/pfbid0YQAwGz2qB53VFkefQs1kvBkg7PU17oDJe1tS1S8kU1zcXr1CTNJLmbRQLMQbVyXRl",
+   "mentions": [
+    "국민연금공단",
+    "김성주"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-014",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "author": "국민연금공단",
+   "date": "2025-07-22",
+   "title": "국민연금 임의가입 제도 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 13,
+   "comments": 1,
+   "url": "https://www.facebook.com/proNPS/posts/pfbid024fn5FGMYfGorqxBThzjXbTpLSqs5HPnoT4WFciJQi9AxYT7jYH1xMwdsB4pcTQVsl",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-015",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "author": "이준석",
+   "date": "2025-03-22",
+   "title": "국회 연금개혁 관련 기자회견",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 920,
+   "comments": 150,
+   "url": "https://www.facebook.com/junseokandylee/videos/1198250408612201/",
+   "mentions": [
+    "이준석"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-016",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "author": "더불어민주당",
+   "date": "2025-01-31",
+   "title": "이재명 ‘연금개혁 반드시 추진’",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 1000,
+   "comments": 480,
+   "url": "https://www.facebook.com/theminjookr/videos/525175967261542/",
+   "mentions": [
+    "더불어민주당",
+    "이재명"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-017",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "threads",
+   "author": "인사이트",
+   "date": "2026-05-18",
+   "title": "국민연금 정책 변화, 월 소득 519만 원 기준 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8,
+   "comments": 1,
+   "url": "https://www.threads.com/@insight.co.kr/post/DYdsuiXoFzq",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-018",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "threads",
+   "author": "ccp_outout",
+   "date": "2026-07-09",
+   "title": "방미통위, 정보통신망법 개정에 따른 플랫폼 9곳 지정",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8,
+   "comments": 1,
+   "url": "https://www.threads.com/@ccp_outout/post/Dakd4kNE_oH",
+   "mentions": [
+    "방송미디어통신위원회"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-019",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "author": "Paul Jeong",
+   "date": "2026-10-29",
+   "title": "배달플랫폼 정부 감독 비판, 공정위 감시 책임 지적",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/groups/1595782260665393/permalink/4557129301197326/",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-020",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "대한민국 공정거래위원회(공정위)",
+   "date": "2026-03-23",
+   "title": "공정위 데이터 경쟁 정책 이니셔티브 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 99,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DWNVc5FgbBU/",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -96894,14 +97250,185 @@
    "platform": "instagram",
    "date": "2025-06-18",
    "url": "https://www.instagram.com/reel/DLBlAPqzRRe/"
+  },
+  {
+   "from_": "대한민국 국가정보원",
+   "to": "국가정보원",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-07-02",
+   "url": "https://www.instagram.com/p/DaSVE8ZknHn/"
+  },
+  {
+   "from_": "대한민국 국가정보원",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-07-02",
+   "url": "https://www.instagram.com/p/DaSVE8ZknHn/"
+  },
+  {
+   "from_": "fastpaper 패스트페이퍼",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-12-10",
+   "url": "https://www.instagram.com/p/DSEpXmICam9/"
+  },
+  {
+   "from_": "반짝마미✨아이와 여행｜교육 정보｜꿀템 맛집",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-11-30",
+   "url": "https://www.instagram.com/reel/DRrMAw3kXfv/"
+  },
+  {
+   "from_": "청년스피릿",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-11-30",
+   "url": "https://www.instagram.com/p/DRqI8GSku4z/"
+  },
+  {
+   "from_": "중앙일보 joongangilbo",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-12-02",
+   "url": "https://www.instagram.com/p/DRw36jMgSmS/"
+  },
+  {
+   "from_": "노컷뉴스",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "date": "2025-12-19",
+   "url": "https://www.facebook.com/nocutnews/posts/pfbid0f5r4UNVxht1UWHv68oXyFhAcNWX1q86YQf13NqiyJ1Ltd3VDMMkkoqepmfAs8mWxl"
+  },
+  {
+   "from_": "WIKITREE 위키트리",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "date": "2026-02-27",
+   "url": "https://www.threads.com/@wikitree/post/DVPYgeKk5CE"
+  },
+  {
+   "from_": "클로브AI",
+   "to": "클로브AI",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "date": "2026-03-30",
+   "url": "https://www.threads.com/@clobe.ai/post/DWgO3zMEbpt"
+  },
+  {
+   "from_": "김성주",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-22",
+   "url": "https://www.facebook.com/kimsungju21/posts/pfbid0YQAwGz2qB53VFkefQs1kvBkg7PU17oDJe1tS1S8kU1zcXr1CTNJLmbRQLMQbVyXRl"
+  },
+  {
+   "from_": "김성주",
+   "to": "김성주",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-10-22",
+   "url": "https://www.facebook.com/kimsungju21/posts/pfbid0YQAwGz2qB53VFkefQs1kvBkg7PU17oDJe1tS1S8kU1zcXr1CTNJLmbRQLMQbVyXRl"
+  },
+  {
+   "from_": "국민연금공단",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-07-22",
+   "url": "https://www.facebook.com/proNPS/posts/pfbid024fn5FGMYfGorqxBThzjXbTpLSqs5HPnoT4WFciJQi9AxYT7jYH1xMwdsB4pcTQVsl"
+  },
+  {
+   "from_": "이준석",
+   "to": "이준석",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-03-22",
+   "url": "https://www.facebook.com/junseokandylee/videos/1198250408612201/"
+  },
+  {
+   "from_": "더불어민주당",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-01-31",
+   "url": "https://www.facebook.com/theminjookr/videos/525175967261542/"
+  },
+  {
+   "from_": "더불어민주당",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-01-31",
+   "url": "https://www.facebook.com/theminjookr/videos/525175967261542/"
+  },
+  {
+   "from_": "인사이트",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "threads",
+   "date": "2026-05-18",
+   "url": "https://www.threads.com/@insight.co.kr/post/DYdsuiXoFzq"
+  },
+  {
+   "from_": "ccp_outout",
+   "to": "방송미디어통신위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "threads",
+   "date": "2026-07-09",
+   "url": "https://www.threads.com/@ccp_outout/post/Dakd4kNE_oH"
+  },
+  {
+   "from_": "Paul Jeong",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-10-29",
+   "url": "https://www.facebook.com/groups/1595782260665393/permalink/4557129301197326/"
+  },
+  {
+   "from_": "대한민국 공정거래위원회(공정위)",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-03-23",
+   "url": "https://www.instagram.com/p/DWNVc5FgbBU/"
   }
  ],
  "totals": {
-  "posts": 3815,
+  "posts": 3835,
   "channels": 12,
   "collecting": 4,
-  "edges": 2980,
-  "generatedAt": "2026-12-28 15:54 KST",
-  "last_delta_note": "2026-12-28 15:54 KST instagram16·facebook3·threads1 신규 20건, 언급간선 +16, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 2999,
+  "generatedAt": "2026-12-28 16:54 KST",
+  "last_delta_note": "2026-12-28 16:54 KST instagram6·facebook8·threads6 신규 20건, 언급간선 +19, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
