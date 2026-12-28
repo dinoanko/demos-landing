@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-29 05:54 KST",
-  "total_rows": 2355,
+  "generatedAt": "2026-12-29 06:54 KST",
+  "total_rows": 2375,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 1460,
+   "현직-실무": 1480,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 1992,
-  "current_total": 1995
+  "current_with_source": 2012,
+  "current_total": 2015
  },
  "people": [
   {
@@ -4382,13 +4382,13 @@
   {
    "name": "김정",
    "org": "관세청",
-   "title": "조사국장",
+   "title": "인천공항세관장",
    "layer": "현직-실무",
    "issue": "밀수·관세조사 총괄",
    "source_url": "http://www.joseilbo.com/news/htmls/2026/07/20260706571318.html",
    "date": "2026-12-25",
    "contact": "",
-   "note": "2025-11-10 보임; 2026-07-06 현직 확인 | 청 국장",
+   "note": "2025-11-10 보임; 2026-07-06 현직 확인 | 청 국장 | 2026-12-29 06:54 판정: 2026-07-14 인천공항세관장 전보(정책브리핑 관세청 인사 2026-07-15).",
    "from_file": "from-working4.csv"
   },
   {
@@ -28438,6 +28438,246 @@
    "contact": "",
    "note": "정책브리핑 경찰청 보도자료(2026-12-01)에서 국제치안협력국장으로 명시",
    "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김태한",
+   "org": "소방청",
+   "title": "중앙소방학교장",
+   "layer": "현직-실무",
+   "issue": "소방 교육·재난대응 훈련",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156747288",
+   "date": "2026-03-05",
+   "contact": "",
+   "note": "정책브리핑 소방청 보도자료가 '중앙소방학교(학교장 김태한)'로 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김수환",
+   "org": "소방청",
+   "title": "중앙119구조본부장",
+   "layer": "현직-실무",
+   "issue": "특수재난 구조·국제구조대",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156765613",
+   "date": "2026-06-09",
+   "contact": "",
+   "note": "정책브리핑 소방청 보도자료가 '중앙119구조본부장(김수환 본부장)'으로 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김학근",
+   "org": "소방청",
+   "title": "119종합상황실장",
+   "layer": "현직-실무",
+   "issue": "119 신고·상황관리",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156784318",
+   "date": "2026-10-02",
+   "contact": "",
+   "note": "정책브리핑 소방청 보도자료가 '김학근 119종합상황실장'으로 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이종욱",
+   "org": "해양경찰청",
+   "title": "동해지방해양경찰청장 직무대리",
+   "layer": "현직-실무",
+   "issue": "동해 해양치안·연안 안전",
+   "source_url": "https://www.kcg.go.kr/donghaecgh/na/ntt/selectNttInfo.do?nttSn=74597&mi=2685",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "해양경찰청 공홈 보도자료가 '동해지방해양경찰청(청장 직무대리 이종욱)'으로 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "백학선",
+   "org": "해양경찰청",
+   "title": "서해지방해양경찰청장",
+   "layer": "현직-실무",
+   "issue": "서해 해양치안·해양오염 방제",
+   "source_url": "https://www.kcg.go.kr/seohaecgh/na/ntt/selectNttInfo.do?nttSn=74463",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "해양경찰청 공홈 보도자료가 '서해지방해양경찰청(청장 백학선)'으로 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박재화",
+   "org": "해양경찰청",
+   "title": "남해지방해양경찰청장",
+   "layer": "현직-실무",
+   "issue": "남해 해양치안·해양범죄 수사",
+   "source_url": "https://www.kcg.go.kr/namhaecgh/na/ntt/selectNttInfo.do?nttSn=74343",
+   "date": "2026-12-17",
+   "contact": "",
+   "note": "해양경찰청 공홈 보도자료가 '남해지방해양경찰청(청장 박재화)'으로 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김한규",
+   "org": "해양경찰청",
+   "title": "해양오염방제국장",
+   "layer": "현직-실무",
+   "issue": "해양오염 예방·방제",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791757",
+   "date": "2026-11-28",
+   "contact": "",
+   "note": "정책브리핑 해양경찰청 보도자료가 '김한규 해양오염방제국장'으로 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이형석",
+   "org": "방위사업청",
+   "title": "방위산업진흥국장",
+   "layer": "현직-실무",
+   "issue": "방위산업 진흥·절충교역",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198579630&tblKey=GMN",
+   "date": "2026-10-29",
+   "contact": "",
+   "note": "정책브리핑 방위사업청 보도자료 본문·담당부서가 '이형석 방위산업진흥국장'으로 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김태곤",
+   "org": "방위사업청",
+   "title": "국제협력관",
+   "layer": "현직-실무",
+   "issue": "방산수출·국제 방산협력",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198604978&tblKey=GMN",
+   "date": "2026-12-08",
+   "contact": "",
+   "note": "정책브리핑 방위사업청 보도자료 담당부서란이 '국제협력관 김태곤'으로 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최경호",
+   "org": "방위사업청",
+   "title": "방위사업교육원장 직무대리",
+   "layer": "현직-실무",
+   "issue": "방위사업 전문인력 교육·국방사업관리사",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791211",
+   "date": "2026-11-27",
+   "contact": "",
+   "note": "정책브리핑 방위사업청 보도자료가 '최경호 방위사업교육원장 직무대리'로 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "성제훈",
+   "org": "농촌진흥청",
+   "title": "국립농업과학원장",
+   "layer": "현직-실무",
+   "issue": "농업환경·농산물 안전성 연구",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156790793",
+   "date": "2026-11-25",
+   "contact": "",
+   "note": "정책브리핑 농촌진흥청 보도자료가 '국립농업과학원 성제훈 원장'으로 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김병석",
+   "org": "농촌진흥청",
+   "title": "국립식량과학원장",
+   "layer": "현직-실무",
+   "issue": "식량작물 품종·푸드테크 연구",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156752640",
+   "date": "2026-04-02",
+   "contact": "",
+   "note": "정책브리핑 농촌진흥청 보도자료가 '국립식량과학원 김병석 원장'으로 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김대현",
+   "org": "농촌진흥청",
+   "title": "국립원예특작과학원장",
+   "layer": "현직-실무",
+   "issue": "원예·특용작물 연구",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156750903",
+   "date": "2026-03-25",
+   "contact": "",
+   "note": "정책브리핑 농촌진흥청 보도자료가 '국립원예특작과학원 김대현 원장'으로 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조용민",
+   "org": "농촌진흥청",
+   "title": "국립축산과학원장",
+   "layer": "현직-실무",
+   "issue": "축산 연구·식육과학",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156774593",
+   "date": "2026-08-17",
+   "contact": "",
+   "note": "정책브리핑 농촌진흥청 보도자료가 '국립축산과학원 조용민 원장'으로 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "고범석",
+   "org": "경찰청",
+   "title": "서울특별시경찰청장",
+   "layer": "현직-실무",
+   "issue": "서울 치안·수사",
+   "source_url": "https://www.yna.co.kr/view/AKR20261217187100004",
+   "date": "2026-12-18",
+   "contact": "",
+   "note": "연합뉴스가 서울경찰청 발표를 인용해 '고범석 서울경찰청장'으로 명시(공홈 인사자료 미색인)",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "유승렬",
+   "org": "경찰청",
+   "title": "인천광역시경찰청장",
+   "layer": "현직-실무",
+   "issue": "인천 치안·예방경찰",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261223058500065",
+   "date": "2026-12-23",
+   "contact": "",
+   "note": "연합뉴스가 인천경찰청 발표를 인용해 '유승렬 인천경찰청장'으로 명시(공홈 인사자료 미색인)",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김병기",
+   "org": "경찰청",
+   "title": "부산광역시경찰청장",
+   "layer": "현직-실무",
+   "issue": "부산 치안·수사",
+   "source_url": "https://www.yna.co.kr/view/AKR20261127136600051",
+   "date": "2026-11-27",
+   "contact": "",
+   "note": "연합뉴스가 부산경찰청 제공 자료로 '김병기 제38대 부산경찰청장' 취임 명시(공홈 인사자료 미색인)",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김용식",
+   "org": "관세청",
+   "title": "서울본부세관장",
+   "layer": "현직-실무",
+   "issue": "서울 권역 통관·조사·심사",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156725420",
+   "date": "2025-11-06",
+   "contact": "",
+   "note": "정책브리핑 관세청 인사 보도자료가 '서울세관장 김용식' 전보 명시(2026-07-24 관세청 자료에서도 서울본부세관장 확인)",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "유영한",
+   "org": "관세청",
+   "title": "부산본부세관장",
+   "layer": "현직-실무",
+   "issue": "부산항 통관·마약단속",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156725420",
+   "date": "2025-11-06",
+   "contact": "",
+   "note": "정책브리핑 관세청 인사 보도자료가 '부산세관장 유영한' 전보 명시(2026-12-14 부산세관 행사에서도 현직 확인)",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "오현진",
+   "org": "관세청",
+   "title": "관세평가분류원장",
+   "layer": "현직-실무",
+   "issue": "관세 평가·품목분류",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156786304&gubun=pressRelease&pageIndex=1&repCode=",
+   "date": "2026-10-23",
+   "contact": "",
+   "note": "정책브리핑 관세청 인사 보도자료가 '관세평가분류원장 오현진' 부이사관 승진 명시",
+   "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
   }
  ]
 }
