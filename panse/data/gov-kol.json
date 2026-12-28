@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 11:54 KST",
-  "total_rows": 2041,
+  "generatedAt": "2026-12-28 12:54 KST",
+  "total_rows": 2058,
   "by_layer": {
-   "현직": 485,
-   "현직-실무": 1250,
+   "현직": 491,
+   "현직-실무": 1261,
    "전관": 217,
    "공석": 42,
    "공석-미확인": 15,
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 42,
-  "current_with_source": 1732,
-  "current_total": 1735
+  "current_with_source": 1749,
+  "current_total": 1752
  },
  "people": [
   {
@@ -3062,14 +3062,14 @@
   {
    "name": "차광명",
    "org": "한국환경공단",
-   "title": "이사장 직무대행",
+   "title": "이사장 직무대행(경영기획이사)",
    "layer": "현직",
-   "issue": "환경시설·전기차 충전·자원순환",
-   "source_url": "https://www.kukinews.com/article/view/kuk202612040091",
-   "date": "2026-12-25",
+   "issue": "경영기획본부 총괄·이사장 직무대행",
+   "source_url": "https://www.keco.or.kr/group03/lay1/bbs/S298T658C666/A/20/view.do?article_seq=101222&cpage=1&rows=10&condition=&keyword=",
+   "date": "2026-12-24",
    "contact": "",
-   "note": "임상준 이사장 2026-05-29 직무정지 뒤 경영기획이사가 직무대행 대행자 본인 임기도 2026-07-31 만료 보도 | 공공기관",
-   "from_file": "from-agencies.csv"
+   "note": "기존행 갱신(병합 시 중복 제거 전제): 기존 장부 이사장 직무대행 1행 최신 근거로 갱신. 공단 보도자료(2026-12-24)와 조직도(2026-12-28 확인)는 경영기획이사 표기, 언론보도(2026-10-15 국정감사·2026-12 초)는 이사장 직무대행 표기 및 경영기획이사 임기 2026-07-31 만료 후 후임 미임명으로 직무 지속 보도. 충돌 병기",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
   },
   {
    "name": "곽병진",
@@ -24670,6 +24670,210 @@
    "contact": "",
    "note": "산업통상부 보도자료 책임자란(제품 안전성조사 계획); 2026-11-17 보도자료에서는 제품안전정책과 과장(代)로 표기돼 겸임·대행 여부 병기",
    "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임상준",
+   "org": "한국환경공단",
+   "title": "이사장",
+   "layer": "현직",
+   "issue": "공단 경영 총괄",
+   "source_url": "https://mcee.go.kr/home/web/board/read.do?pagerOffset=570&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=&orgCd=&boardMasterId=22&boardCategoryId=&boardId=1722150&decorator=",
+   "date": "2025-01-24",
+   "contact": "",
+   "note": "기후에너지환경부 인사발령 통지: 이사장 임함(2025.1.31~2028.1.30). 충돌 병기: 공단 조직도(2026-12-28 확인)는 이사장 임상준 표기 유지하나 언론보도(2026-10-15 국정감사 등)는 2026-05-29 직무정지 후 차광명 직무대행 체제로 보도. 공식 직무정지 공고 미확인",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤용희",
+   "org": "한국환경공단",
+   "title": "기후환경이사",
+   "layer": "현직",
+   "issue": "기후환경본부 총괄",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안병용",
+   "org": "한국환경공단",
+   "title": "물환경이사",
+   "layer": "현직",
+   "issue": "물환경본부 총괄",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "문갑생",
+   "org": "한국환경공단",
+   "title": "자원순환이사",
+   "layer": "현직",
+   "issue": "자원순환본부 총괄",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준. 자원순환이사 모집공고(정책브리핑 2026-02-10) 후 임용으로 추정되나 임용일 공식 근거 미확인이라 빈칸 처리 대신 확인일 사용",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이준석",
+   "org": "한국환경공단",
+   "title": "환경시설이사",
+   "layer": "현직",
+   "issue": "환경시설본부 총괄",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "양지용",
+   "org": "한국환경공단",
+   "title": "감사",
+   "layer": "현직",
+   "issue": "감사",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "송봉석",
+   "org": "한국환경공단",
+   "title": "윤리경영실장",
+   "layer": "현직-실무",
+   "issue": "윤리경영 총괄",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "예성현",
+   "org": "한국환경공단",
+   "title": "비서실장",
+   "layer": "현직-실무",
+   "issue": "비서실 업무",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김순옥",
+   "org": "한국환경공단",
+   "title": "홍보실장",
+   "layer": "현직-실무",
+   "issue": "홍보 총괄",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임남구",
+   "org": "한국환경공단",
+   "title": "안전경영실장",
+   "layer": "현직-실무",
+   "issue": "안전경영",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김태헌",
+   "org": "한국환경공단",
+   "title": "AX혁신추진실장",
+   "layer": "현직-실무",
+   "issue": "AX혁신추진 총괄",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임성진",
+   "org": "한국환경공단",
+   "title": "감사실장",
+   "layer": "현직-실무",
+   "issue": "감사 업무 총괄",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤현식",
+   "org": "한국환경공단 수도권동부환경본부",
+   "title": "본부장",
+   "layer": "현직-실무",
+   "issue": "수도권동부환경본부 총괄",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤완우",
+   "org": "한국환경공단 수도권서부환경본부",
+   "title": "본부장",
+   "layer": "현직-실무",
+   "issue": "수도권서부환경본부 총괄",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "서승명",
+   "org": "한국환경공단 부산울산경남환경본부",
+   "title": "본부장",
+   "layer": "현직-실무",
+   "issue": "부산울산경남환경본부 총괄",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최창완",
+   "org": "한국환경공단 대구경북환경본부",
+   "title": "본부장",
+   "layer": "현직-실무",
+   "issue": "대구경북환경본부 총괄",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "송건범",
+   "org": "한국환경공단 충청권환경본부",
+   "title": "본부장",
+   "layer": "현직-실무",
+   "issue": "충청권환경본부 총괄",
+   "source_url": "https://www.keco.or.kr/web/lay1/program/S1T1234C1235/staff/search/staff_list.do",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "공단 공식 조직도 확인일 기준",
+   "from_file": "2026-12-28-1254swarm-govkol-rows.csv"
   }
  ]
 }
