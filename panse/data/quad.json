@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28 11:54 KST",
+ "generatedAt": "2026-12-28 12:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1400,6 +1400,13 @@
   "hosts": 3,
   "edge_candidate_rows": 33,
   "date_empty": 18,
+  "live_edges_delta": 0
+ },
+ "hostCensus1254_1228": {
+  "note": "호스트 3곳(rank8075 재단법인 남도장터 namdomarket.or.kr·8477 전북환경운동연합 jeonbuk.ekfem.or.kr·612 사단법인 전국고용서비스협회 www.knesa.org) 부분확인(게시판 전수 미완: 남도장터 메인 노출 각 5건, 전북 목록 0건 추출 JS 렌더링, 고용서비스협회 공지 1페이지 27행/전체 최소 266건+), 간선 후보 33행은 후보층이며 본간선 합산 금지. source_date 빈칸 12/33(36.4%, source_no_date 7·relative_date 4·url_path_date_only 1). rank612/1483 전국고용서비스협회 중복 행 병합 단정 없이 병기. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 33,
+  "date_empty": 12,
   "live_edges_delta": 0
  }
 }
