@@ -1,11 +1,11 @@
 {
  "stats": {
-  "generatedAt": "2026-12-29 03:54 KST",
-  "total_rows": 2315,
+  "generatedAt": "2026-12-29 04:54 KST",
+  "total_rows": 2335,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 1423,
-   "전관": 265,
+   "현직-실무": 1441,
+   "전관": 267,
    "공석": 45,
    "공석-미확인": 15,
    "미확인-출석당시": 32
@@ -28,16 +28,16 @@
     47
    ],
    [
+    "국토교통부",
+    47
+   ],
+   [
     "대통령비서실",
     47
    ],
    [
     "보건복지부",
     47
-   ],
-   [
-    "국토교통부",
-    46
    ],
    [
     "문화체육관광부",
@@ -56,15 +56,23 @@
     35
    ],
    [
+    "농림축산식품부",
+    32
+   ],
+   [
     "교육부",
     31
    ],
    [
-    "농림축산식품부",
-    31
+    "국방부",
+    30
    ],
    [
     "금융위원회",
+    30
+   ],
+   [
+    "해양수산부",
     30
    ],
    [
@@ -76,20 +84,12 @@
     29
    ],
    [
-    "해양수산부",
+    "과학기술정보통신부",
     28
    ],
    [
     "산업통상부",
     26
-   ],
-   [
-    "한국산업안전보건공단",
-    26
-   ],
-   [
-    "과학기술정보통신부",
-    25
    ]
   ],
   "working_by_org_top": [
@@ -106,12 +106,12 @@
     49
    ],
    [
-    "보건복지부",
+    "국토교통부",
     44
    ],
    [
-    "국토교통부",
-    43
+    "보건복지부",
+    44
    ],
    [
     "한국도로공사",
@@ -143,10 +143,18 @@
    ],
    [
     "농림축산식품부",
-    29
+    30
    ],
    [
     "국무조정실",
+    28
+   ],
+   [
+    "국방부",
+    28
+   ],
+   [
+    "해양수산부",
     28
    ],
    [
@@ -154,8 +162,8 @@
     26
    ],
    [
-    "해양수산부",
-    26
+    "과학기술정보통신부",
+    25
    ],
    [
     "산업통상부",
@@ -164,19 +172,11 @@
    [
     "건강보험심사평가원",
     23
-   ],
-   [
-    "한국수력원자력",
-    23
-   ],
-   [
-    "과학기술정보통신부",
-    22
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 1955,
-  "current_total": 1958
+  "current_with_source": 1973,
+  "current_total": 1976
  },
  "people": [
   {
@@ -10491,12 +10491,12 @@
    "name": "권기환",
    "org": "외교부",
    "title": "글로벌다자외교조정관",
-   "layer": "현직-실무",
+   "layer": "전관",
    "issue": "다자외교 정책·교섭 총괄 조정",
    "source_url": "https://policywiki.kr/index.php?title=%EC%99%B8%EA%B5%90%EB%B6%80&oldid=23211",
    "date": "2026-12-25",
    "contact": "",
-   "note": "2차 출처(policywiki 간부 명단, 기준일 미확인). 공식 조직도 대조 전 확정 금지",
+   "note": "2차 출처(policywiki 간부 명단, 기준일 미확인). 공식 조직도 대조 전 확정 금지 | 2026-12-29 04:54 판정: 공식 출처로 후임 확정(차관보 정의혜·글로벌다자외교조정관 장욱진), 전관 층 이동. 이임일 미확인 빈칸.",
    "from_file": "delta-1654/additions.csv"
   },
   {
@@ -10575,12 +10575,12 @@
    "name": "정병원",
    "org": "외교부",
    "title": "차관보",
-   "layer": "현직-실무",
+   "layer": "전관",
    "issue": "장관·제1차관 보좌, 지역국 관장",
    "source_url": "https://policywiki.kr/index.php?title=%EC%99%B8%EA%B5%90%EB%B6%80&oldid=23211",
    "date": "2026-12-25",
    "contact": "",
-   "note": "2차 출처(policywiki 간부 명단, 조태열 장관 시절 표기라 현행 여부 미확인). 공식 조직도 대조 전 확정 금지",
+   "note": "2차 출처(policywiki 간부 명단, 조태열 장관 시절 표기라 현행 여부 미확인). 공식 조직도 대조 전 확정 금지 | 2026-12-29 04:54 판정: 공식 출처로 후임 확정(차관보 정의혜·글로벌다자외교조정관 장욱진), 전관 층 이동. 이임일 미확인 빈칸.",
    "from_file": "delta-1654/additions.csv"
   },
   {
@@ -27958,6 +27958,246 @@
    "contact": "",
    "note": "정책브리핑 통일부 과장급 인사발령(2026-09-15) 명시; 이후 전보 미확인 병기",
    "from_file": "2026-12-29-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "유정율",
+   "org": "국방부",
+   "title": "군사시설국장 직무대리",
+   "layer": "현직-실무",
+   "issue": "군사시설·기지 보호 정책",
+   "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57395&type=summary",
+   "date": "2026-10-26",
+   "contact": "",
+   "note": "2026-10-26 국회 국방위 국정감사 피감사기관 참석자 명단(국회회의록) 명시. 12월 장성 인사로 변동 가능해 델타 재확인 필요",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "오성식",
+   "org": "국방부",
+   "title": "기획관리관",
+   "layer": "현직-실무",
+   "issue": "국방 기획·조직 관리",
+   "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57395&type=summary",
+   "date": "2026-10-26",
+   "contact": "",
+   "note": "2026-10-26 국감 참석자 명단 명시. 기존 장부 김종덕 기획관리관(직무대리) 행과 직위 충돌 가능해 코디네이터 대조 필요",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "성기욱",
+   "org": "국방부",
+   "title": "보건복지관",
+   "layer": "현직-실무",
+   "issue": "군 보건·복지 정책",
+   "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57395&type=summary",
+   "date": "2026-10-26",
+   "contact": "",
+   "note": "2026-10-26 국감 참석자 명단 명시. 델타 재확인 필요",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "천승현",
+   "org": "국방부",
+   "title": "군공항이전사업단장",
+   "layer": "현직-실무",
+   "issue": "군공항 이전 사업",
+   "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57395&type=summary",
+   "date": "2026-10-26",
+   "contact": "",
+   "note": "2026-10-26 국감 참석자 명단 명시. 델타 재확인 필요",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박승홍",
+   "org": "국방부",
+   "title": "국방정보화국장",
+   "layer": "현직-실무",
+   "issue": "국방 정보화·정보자원 관리",
+   "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57395&type=summary",
+   "date": "2026-10-26",
+   "contact": "",
+   "note": "2026-10-26 국감 참석자 명단 명시. 델타 재확인 필요",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김신숙",
+   "org": "국방부",
+   "title": "감사관",
+   "layer": "현직-실무",
+   "issue": "국방 감사·직무감찰",
+   "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57395&type=summary",
+   "date": "2026-10-26",
+   "contact": "",
+   "note": "2026-10-26 국감 참석자 명단 명시. 델타 재확인 필요",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김미성",
+   "org": "국방부",
+   "title": "군인권개선추진단장",
+   "layer": "현직-실무",
+   "issue": "군 인권 개선 추진",
+   "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57395&type=summary",
+   "date": "2026-10-26",
+   "contact": "",
+   "note": "2026-10-26 국감 참석자 명단 명시. 델타 재확인 필요",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍순정",
+   "org": "국방부",
+   "title": "정보보안정책관 직무대리",
+   "layer": "현직-실무",
+   "issue": "국방 정보·방첩·보안 정책",
+   "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57395&type=summary",
+   "date": "2026-10-26",
+   "contact": "",
+   "note": "2026-10-26 국감 참석자 명단 명시. 동명이인 주의: 과기정통부 홍순정 과학기술정책국장과 별개 행으로 병합 금지",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "유희승",
+   "org": "국방부",
+   "title": "국방보좌관",
+   "layer": "현직-실무",
+   "issue": "장관 군사 보좌",
+   "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57395&type=summary",
+   "date": "2026-10-26",
+   "contact": "",
+   "note": "2026-10-26 국감 참석자 명단 명시. 델타 재확인 필요",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김남훈",
+   "org": "법무부",
+   "title": "법무실장",
+   "layer": "현직-실무",
+   "issue": "법령안 심사·법률자문·국가송무 총괄",
+   "source_url": "https://www.kwnews.co.kr/article/20260930501181",
+   "date": "2026-09-30",
+   "contact": "",
+   "note": "법무부 검사 인사(2026-09-29 발표·10-02 부임)로 법무실장 보임 보도. 기존 장부 법무실장 공석-미확인 행 해소 후보",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "강남수",
+   "org": "법무부",
+   "title": "감찰관",
+   "layer": "현직-실무",
+   "issue": "법무·검찰 감사·비위 조사 총괄",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156763454",
+   "date": "2026-05-26",
+   "contact": "",
+   "note": "정책브리핑 법무부 보도자료: 2026-05-26자로 공석 감찰관에 임용",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최태은",
+   "org": "법무부",
+   "title": "대변인",
+   "layer": "현직-실무",
+   "issue": "법무부 대언론·홍보",
+   "source_url": "https://www.khan.co.kr/article/202601291656001",
+   "date": "2026-01-29",
+   "contact": "",
+   "note": "법무부 2026-01-29 검사 전보 인사 대변인 보임. 연초 인사라 델타 재확인 필요",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김상권",
+   "org": "법무부",
+   "title": "정책기획관",
+   "layer": "현직-실무",
+   "issue": "법무 정책 기획·조정",
+   "source_url": "https://www.hani.co.kr/arti/society/internalmove/1242977.html",
+   "date": "2026-02-03",
+   "contact": "",
+   "note": "2026-02-03 인사 고위공무원 정책기획관 승진 보도. 델타 재확인 필요",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "서경춘",
+   "org": "과학기술정보통신부",
+   "title": "성과평가정책국장",
+   "layer": "현직-실무",
+   "issue": "과학기술 성과평가 정책",
+   "source_url": "https://dongascience.com/ko/news/81597",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "2026-12-28 국장급 전보 인사",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이진수",
+   "org": "과학기술정보통신부",
+   "title": "인공지능정책기획관",
+   "layer": "현직-실무",
+   "issue": "인공지능 정책·안전·신뢰 제도",
+   "source_url": "https://www.sportschosun.com/life/2026-12-14/202612140000000000006501",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "2026-12-14 모두의 AI 행사에서 인공지능정책기획관(국장)으로 발언 보도",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍성완",
+   "org": "과학기술정보통신부",
+   "title": "정보통신정책관",
+   "layer": "현직-실무",
+   "issue": "정보통신·디지털포용 정책",
+   "source_url": "https://www.dailian.co.kr/news/view/1730377/AI-%EC%8B%9C%EB%8C%80-%EB%94%94%EC%A7%80%ED%84%B8%ED%8F%AC%EC%9A%A9-%ED%95%B4%EB%B2%95-%EB%AA%A8%EC%83%89%EB%82%B4%EB%85%84-2026",
+   "date": "2026-12-22",
+   "contact": "",
+   "note": "2026-12-22 디지털포용 포럼에서 정보통신정책관으로 발언 보도",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임영조",
+   "org": "농림축산식품부",
+   "title": "국제농식품협력관실 지원근무(국장급)",
+   "layer": "현직-실무",
+   "issue": "국제 농식품 협력",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261211160500030",
+   "date": "2026-12-11",
+   "contact": "",
+   "note": "2026-12-11 국장급 파견복귀 인사: 정식 국장 보직 전 지원근무라 직위 표기 그대로 유지",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김태경",
+   "org": "해양수산부",
+   "title": "감사관 직무대리",
+   "layer": "현직-실무",
+   "issue": "해양수산 감사",
+   "source_url": "https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=67580&menuSeq=380&bbsSeq=14",
+   "date": "2026-07-24",
+   "contact": "",
+   "note": "해수부 공식 인사발령(2026-07-27부터 후임자 임명시까지 감사관 직무대리). 동명이인 주의: 교육부 김태경과 별개",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "지윤식",
+   "org": "해양수산부",
+   "title": "군산지방해양수산청장",
+   "layer": "현직-실무",
+   "issue": "군산항·지방해양수산 행정",
+   "source_url": "https://www.mt.co.kr/amp/society/2026/12/18/2026121812580431497",
+   "date": "2026-12-18",
+   "contact": "",
+   "note": "2026-12-18 전보 인사. 국장급/과장급 표기 매체 간 상이해 직위만 기록",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤영중",
+   "org": "국토교통부",
+   "title": "12·29 여객기참사 피해자 지원단장",
+   "layer": "현직-실무",
+   "issue": "여객기참사 피해자 지원 총괄",
+   "source_url": "https://www.yna.co.kr/view/AKR20261208175400003",
+   "date": "2026-12-08",
+   "contact": "",
+   "note": "2026-12-08 국장급 전보 인사",
+   "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
   }
  ]
 }
