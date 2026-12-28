@@ -1,12 +1,12 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 16:54 KST",
-  "total_rows": 2129,
+  "generatedAt": "2026-12-28 18:54 KST",
+  "total_rows": 2148,
   "by_layer": {
-   "현직": 526,
-   "현직-실무": 1291,
-   "전관": 223,
-   "공석": 42,
+   "현직": 529,
+   "현직-실무": 1302,
+   "전관": 227,
+   "공석": 43,
    "공석-미확인": 15,
    "미확인-출석당시": 32
   },
@@ -174,9 +174,9 @@
     22
    ]
   ],
-  "vacancies": 42,
-  "current_with_source": 1814,
-  "current_total": 1817
+  "vacancies": 43,
+  "current_with_source": 1828,
+  "current_total": 1831
  },
  "people": [
   {
@@ -2992,12 +2992,12 @@
    "org": "한국장애인고용공단",
    "title": "비상임이사",
    "layer": "현직",
-   "issue": "",
+   "issue": "이사회 심의·의결",
    "source_url": "https://www.ngonews.kr/news/articleView.html?idxno=245280",
    "date": "2026-12-11",
-   "contact": "단체 접점: 한국시각장애인연합회 회장; 현 소속 표기: 한국장애인고용공단 비상임이사·한국장애인단체총연맹 상임대표",
-   "note": "people 구분은 임원(전관 미표기), 비고 근거로 추출; 제16기 회장·2026년 4월부터 활동; 한국장총 상임대표 선출 | 현직-공공기관 임원 | 공공기관·국책·기타공공",
-   "from_file": "from-existing.csv"
+   "contact": "",
+   "note": "기존 gov-kol-listing.csv 행과 (org,name) 겹침 — 제자리 갱신 대상; 한국시각장애인연합회 회장(2026-04~)·한국장애인단체총연맹 상임대표(2026-12-11 확정, 임기 ~2028-09-30); 뉴시스 기사는 비상임이사를 과거 경력으로 표기해 현직 여부 표기 충돌 — NGO뉴스·서울복지신문은 현재 맡고 있다고 표기",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
   },
   {
    "name": "김동철",
@@ -25726,6 +25726,234 @@
    "contact": "",
    "note": "2026년 현재 숙명여대 객원교수·필자 이력에 전직 표기 | 전 KOTRA 무역관장",
    "from_file": "2026-12-28-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이종성",
+   "org": "한국장애인고용공단",
+   "title": "이사장",
+   "layer": "현직",
+   "issue": "장애인 고용의무·부담금·고용서비스 총괄",
+   "source_url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20428",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "16대 이사장(2024~현재); 전 21대 국회의원·한국지체장애인협회 사무총장; 2026-12-16 승강기안전공단 MOU 보도자료에서 현직 확인",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "민길수",
+   "org": "한국장애인고용공단",
+   "title": "기획관리이사(상임이사)",
+   "layer": "현직",
+   "issue": "사업계획·조직·예산·인사·직업능력개발·홍보 총괄",
+   "source_url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=508194",
+   "date": "2026-12-01",
+   "contact": "",
+   "note": "신임 임명; 임기 2026-12-01~2028-11-30; 전 인천지방노동위원장; 2026-09-16~09-29 공모 거쳐 임명",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "류정진",
+   "org": "한국장애인고용공단",
+   "title": "고용촉진이사(상임이사)",
+   "layer": "현직",
+   "issue": "취업지원·기업서비스·직무개발",
+   "source_url": "https://view.asiae.co.kr/article/2026120313423390454",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "2026-12-03 금감원 챌린지 시상식에서 공단 이사로 참석; 고용촉진이사 직함은 2026-09-16 정책브리핑 보도자료(https://m.korea.kr/briefing/pressReleaseView.do?newsId=156781985)로 확인; 2024-12-17 공모 거쳐 임명 추정(임명일 미확인)",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "",
+   "org": "한국장애인고용공단",
+   "title": "비상임감사",
+   "layer": "공석",
+   "issue": "자체감사·경영 투명성",
+   "source_url": "https://news.nate.com/view/20261015n31980?mid=n0300",
+   "date": "2026-10-15",
+   "contact": "",
+   "note": "공석; 전임 이성준 2024-03 임기만료 후 2년 넘게 후임 미임명(2026-10-15 보도, 2026-09-30 기준 분석); 비상임이사 4명·비상임감사 1명 공모가 2026-06-17~06-25와 2026-07-22~08-03 두 차례 있었으나 선임 결과 공식 확인 없음",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "문보경",
+   "org": "한국장애인고용공단",
+   "title": "장애인서비스국장",
+   "layer": "현직-실무",
+   "issue": "장애인 취업지원·근로지원",
+   "source_url": "https://www.kmib.co.kr/article/20260211500617",
+   "date": "2026-02-11",
+   "contact": "",
+   "note": "2026-02-11 국민일보 인사 전보; 2026-12-18 서울경제진흥원 MOU 기사에서도 장애인서비스국장으로 참석 확인",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "문상식",
+   "org": "한국장애인고용공단",
+   "title": "기업서비스국장",
+   "layer": "현직-실무",
+   "issue": "기업 고용컨설팅·표준사업장",
+   "source_url": "https://www.kmib.co.kr/article/20260211500617",
+   "date": "2026-02-11",
+   "contact": "",
+   "note": "2026-02-11 국민일보 인사 전보",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "송춘섭",
+   "org": "한국장애인고용공단",
+   "title": "일자리안정국장",
+   "layer": "현직-실무",
+   "issue": "고용안정·근로지원인·보조공학",
+   "source_url": "https://www.kmib.co.kr/article/20260211500617",
+   "date": "2026-02-11",
+   "contact": "",
+   "note": "2026-02-11 국민일보 인사 전보",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "전상철",
+   "org": "한국장애인고용공단",
+   "title": "감사실장",
+   "layer": "현직-실무",
+   "issue": "내부감사·청렴",
+   "source_url": "https://www.kmib.co.kr/article/20260211500617",
+   "date": "2026-02-11",
+   "contact": "",
+   "note": "2026-02-11 국민일보 인사 전보",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이동영",
+   "org": "한국장애인고용공단",
+   "title": "고용개발원장",
+   "layer": "현직-실무",
+   "issue": "장애인 고용 정책·제도 연구(EDI)",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156786532",
+   "date": "2026-10-26",
+   "contact": "",
+   "note": "2026-10-26 한국장애인직업재활시설협회 MOU 보도자료에서 원장으로 확인; 전임 조윤경(2024년 보도 기준)",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이영우",
+   "org": "한국장애인고용공단",
+   "title": "소통협력실장",
+   "layer": "현직-실무",
+   "issue": "홍보·사회공헌·대외협력",
+   "source_url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20392",
+   "date": "2026-12-11",
+   "contact": "",
+   "note": "2026-12-11 고용노동부 보도자료 담당 책임자 실장으로 표기",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김대규",
+   "org": "한국장애인고용공단",
+   "title": "부산지역본부장",
+   "layer": "현직-실무",
+   "issue": "부산권 장애인 고용서비스",
+   "source_url": "https://www.kmib.co.kr/article/20260211500617",
+   "date": "2026-02-11",
+   "contact": "",
+   "note": "2026-02-11 국민일보 인사 전보",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "한윤경",
+   "org": "한국장애인고용공단",
+   "title": "대구지역본부장",
+   "layer": "현직-실무",
+   "issue": "대구권 장애인 고용서비스",
+   "source_url": "https://www.kmib.co.kr/article/20260211500617",
+   "date": "2026-02-11",
+   "contact": "",
+   "note": "2026-02-11 국민일보 인사 전보",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김정연",
+   "org": "한국장애인고용공단",
+   "title": "광주지역본부장",
+   "layer": "현직-실무",
+   "issue": "광주권 장애인 고용서비스",
+   "source_url": "https://www.kmib.co.kr/article/20260211500617",
+   "date": "2026-02-11",
+   "contact": "",
+   "note": "2026-02-11 국민일보 인사 전보",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "전보영",
+   "org": "한국장애인고용공단",
+   "title": "대전지역본부장",
+   "layer": "현직-실무",
+   "issue": "대전권 장애인 고용서비스",
+   "source_url": "https://www.kmib.co.kr/article/20260211500617",
+   "date": "2026-02-11",
+   "contact": "",
+   "note": "2026-02-11 국민일보 인사 전보",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박중석",
+   "org": "한국장애인고용공단",
+   "title": "경기지역본부장",
+   "layer": "현직-실무",
+   "issue": "경기권 장애인 고용서비스",
+   "source_url": "https://www.kmib.co.kr/article/20260211500617",
+   "date": "2026-02-11",
+   "contact": "",
+   "note": "2026-02-11 국민일보 인사 전보",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조향현",
+   "org": "한국장애인고용공단",
+   "title": "전 이사장",
+   "layer": "전관",
+   "issue": "장애인 고용정책",
+   "source_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20240102134&bbs_seq=16109&bbs_id=12",
+   "date": "2024-01-23",
+   "contact": "",
+   "note": "15대 이사장(2021~2024); 후임 이종성 2024년 취임; 위키백과 조향현 문서는 아직 현직으로 표기해 충돌 — 실제 후임 취임 보도와 대조해 전관으로 분류",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조종란",
+   "org": "한국장애인고용공단",
+   "title": "전 이사장",
+   "layer": "전관",
+   "issue": "장애인 고용정책",
+   "source_url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/6636718.html",
+   "date": "2018-10-18",
+   "contact": "",
+   "note": "14대 이사장(2017~2021)",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "차정훈",
+   "org": "한국장애인고용공단",
+   "title": "전 고용촉진이사(상임이사)",
+   "layer": "전관",
+   "issue": "취업지원·기업서비스",
+   "source_url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=17274",
+   "date": "2024-11-23",
+   "contact": "",
+   "note": "2021-09-02 상임이사 인사로 임명; 2024-11-23 행사까지 고용촉진이사 확인; 후임 공모 2024-12-17~12-27, 후임 류정진",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이성준",
+   "org": "한국장애인고용공단",
+   "title": "전 비상임감사",
+   "layer": "전관",
+   "issue": "자체감사·경영 투명성",
+   "source_url": "https://news.nate.com/view/20261015n31980?mid=n0300",
+   "date": "2026-10-15",
+   "contact": "",
+   "note": "2024-03 임기만료; 후임 미임명으로 비상임감사 공석 지속(공석 행 참조)",
+   "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
   }
  ]
 }
