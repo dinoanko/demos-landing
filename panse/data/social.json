@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-28 16:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-28 16:54 KST 델타 +20건 병합(3815→3835), 언급간선 +19, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-28 18:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-28 18:54 KST 델타 +20건 병합(3835→3855), 언급간선 +25, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 479,
+   "collected": 482,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2371,
+   "collected": 2384,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 850,
+   "collected": 854,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,10 +102,10 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 201,
+   "posts": 206,
    "platforms": {
-    "facebook": 50,
-    "instagram": 114,
+    "facebook": 52,
+    "instagram": 117,
     "threads": 28,
     "youtube": 9
    },
@@ -114,13 +114,13 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 69,
-    "우려": 40,
+    "해설": 72,
+    "우려": 42,
     "반대": 4,
     "찬성": 9
    },
-   "likes_known": 14350,
-   "comments_known": 1164,
+   "likes_known": 15508,
+   "comments_known": 1336,
    "top": [
     {
      "id": "soc-2914",
@@ -176,10 +176,10 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 151,
+   "posts": 156,
    "platforms": {
-    "instagram": 66,
-    "threads": 43,
+    "instagram": 69,
+    "threads": 45,
     "facebook": 37,
     "youtube": 5
    },
@@ -187,14 +187,14 @@
     "neutral": 45,
     "concern": 10,
     "against": 1,
-    "우려": 8,
-    "해설": 80,
+    "우려": 10,
+    "해설": 83,
     "반대": 1,
     "찬성": 5,
     "중립": 1
    },
-   "likes_known": 8004,
-   "comments_known": 2093,
+   "likes_known": 8014,
+   "comments_known": 2094,
    "top": [
     {
      "id": "soc-0008",
@@ -391,10 +391,10 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 112,
+   "posts": 117,
    "platforms": {
-    "instagram": 69,
-    "facebook": 27,
+    "instagram": 72,
+    "facebook": 29,
     "threads": 15,
     "youtube": 1
    },
@@ -402,11 +402,11 @@
     "neutral": 18,
     "concern": 21,
     "찬성": 3,
-    "해설": 34,
-    "우려": 36
+    "해설": 36,
+    "우려": 39
    },
-   "likes_known": 50869,
-   "comments_known": 6026,
+   "likes_known": 62920,
+   "comments_known": 6857,
    "top": [
     {
      "id": "soc-0026",
@@ -1732,23 +1732,23 @@
   },
   {
    "issue": "연금개혁(신규 후보)",
-   "posts": 54,
+   "posts": 59,
    "platforms": {
-    "instagram": 43,
+    "instagram": 47,
     "facebook": 6,
-    "threads": 5
+    "threads": 6
    },
    "stance": {
     "concern": 4,
     "neutral": 14,
-    "해설": 25,
-    "우려": 4,
+    "해설": 27,
+    "우려": 6,
     "support": 5,
     "oppose": 1,
-    "찬성": 1
+    "찬성": 2
    },
-   "likes_known": 19743,
-   "comments_known": 2610,
+   "likes_known": 29479,
+   "comments_known": 4511,
    "top": [
     {
      "id": "soc-1754-079",
@@ -70428,6 +70428,366 @@
    ],
    "checked": "2026-12-28",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-001",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "홍준표",
+   "date": "2026-10-08",
+   "title": "중대재해 기소 235건·판결 167건 전수조사 리포트",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 46,
+   "comments": 8,
+   "url": "https://www.facebook.com/newsinha/posts/pfbid02BWFwZHgifzh6qnGEzhxEPiNJvf9eDSaefHBRz1u14vNWTHpY9RsTU9KKuiftCPrhl",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-002",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "무역킹",
+   "date": "2026-10-02",
+   "title": "산재 사망 3명 초과 시 매출 5% 과징금 산업안전법 통과 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1100,
+   "comments": 160,
+   "url": "https://www.instagram.com/p/Dd-GsHvhI-z/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-003",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "법무법인 으뜸",
+   "date": "2026-10-15",
+   "title": "중대재해 Q&A, 우리 회사 사고도 중대재해인가",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 7,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DegUEpSidvG/",
+   "mentions": [
+    "법무법인 으뜸"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-004",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "김연웅",
+   "date": "2026-12-24",
+   "title": "2026년 3분기 누적 산업재해 통계",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/gim.yeon.ung.27873/posts/pfbid0y37V1XwAr8QHo15wLWKMFVBKo5SKikUUyGEwBejsEnZD8bcqND6jkGHao5vbftv9l",
+   "mentions": [
+    "삼성생명"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-005",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "김연웅",
+   "date": "2026-12-27",
+   "title": "중대재해처벌법 1호 기소 항소심, 법인 벌금 3억원 판결 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhbtjYkJf0M/",
+   "mentions": [
+    "대전고등법원",
+    "삼성생명"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-006",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-12-08",
+   "title": "AI 기본계획 일정 변경, 경미한 변경의 조건",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgqjyJ3lbxK/",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-007",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-12-03",
+   "title": "AI 기본법이 AI 전문인력 양성비용을 자동 지원하는가",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.threads.com/@korea.ai.law/post/DgeHVA5EYiY",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-008",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "AI_뉴스_한트럭",
+   "date": "2026-12-19",
+   "title": "과기정통부 AI 기본법 공청회, 규제 범위 놓고 업계·시민사회 이견",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhHAJ94gYI_/",
+   "mentions": [
+    "과학기술정보통신부",
+    "삼성전기",
+    "삼성전자"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-009",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "김경만",
+   "date": "2026-12-18",
+   "title": "직원 ChatGPT 사용 기업도 AI 기본법 적용 대상인가",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.threads.com/@rudaks75/post/DhFzrePkh0r",
+   "mentions": [],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-010",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "경북대 인공지능혁신융합대학사업단",
+   "date": "2026-01-28",
+   "title": "AI 기본법 브리핑, 고영향 AI 10개 분야와 표시 의무",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 7,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DUCJB8Lk9nk/",
+   "mentions": [
+    "경북대 인공지능혁신융합대학사업단",
+    "과학기술정보통신부"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-011",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "개인정보보호위원회",
+   "date": "2026-10-20",
+   "title": "AI 악용 해킹으로 개인정보 유출·2차 피해 증가 경고",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 19,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DetI_coqcOa/",
+   "mentions": [
+    "개인정보보호위원회"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-012",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "박성훈",
+   "date": "2026-10-13",
+   "title": "개인정보 유출 신고 급증에도 현장조사 5.7%, 국감 지적",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 18,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Deatpw1mXJO/",
+   "mentions": [
+    "박성훈",
+    "개인정보보호위원회",
+    "국민의힘"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-013",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "송경희",
+   "date": "2026-12-10",
+   "title": "개인정보보호위원회 회의 주재",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgxFww7xlx_/",
+   "mentions": [
+    "개인정보보호위원회",
+    "송경희"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-014",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "author": "뉴스피릿 탐사추적",
+   "date": "2026-10-19",
+   "title": "공공기관 정보유출은 왜 보상하지 않나, 개인정보보호 청문회",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 12000,
+   "comments": 830,
+   "url": "https://www.facebook.com/reel/1904810224229276/",
+   "mentions": [
+    "개인정보보호위원회",
+    "국세청"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-015",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "author": "지란지교소프트",
+   "date": "2026-10-28",
+   "title": "개정 개인정보보호법 2026 정리, 기업이 먼저 할 일",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": 1,
+   "url": "https://www.facebook.com/jiransoft/posts/pfbid0HwzEJ9vGpA2ty4zcWrtBpDDTejTrkRsAzZeDYUoQ6c1GSTKNQHRgfNVafiRAw2AQl",
+   "mentions": [
+    "지란지교소프트"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-016",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "NH-Amundi Asset Management",
+   "date": "2026-12-28",
+   "title": "2027 국민연금 개혁, 보험료율 10% 연금 생존 가이드",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dhe8FUNH7q_/",
+   "mentions": [
+    "NH-Amundi Asset Management"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-017",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "연금연구회",
+   "date": "2026-12-28",
+   "title": "정부 연금개혁 Q&A 팩트체크, 필요보험료율 39.2% 지적",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dhes662GKIr/",
+   "mentions": [
+    "연금연구회"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-018",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "threads",
+   "author": "메리텟",
+   "date": "2026-12-12",
+   "title": "국민연금 보험료율 9.5%에서 10%로 인상 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@meritette_official/post/Dg1wR1VHMbN",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-019",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "김미애",
+   "date": "2026-10-01",
+   "title": "국민연금법 개정안 2건 본회의 통과, 군복무 기간 인정·외국인 추납 제한",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 35,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/Dd8dyl6xHe-/",
+   "mentions": [
+    "김미애",
+    "국민의힘",
+    "국회"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-020",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "연금개혁청년행동",
+   "date": "2025-10-07",
+   "title": "국민연금 보험료율 9%에서 13% 인상 확정, 청년 부담 우려",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 9700,
+   "comments": 1900,
+   "url": "https://www.instagram.com/reel/DPfpxXZjYUy/",
+   "mentions": [
+    "연금개혁청년행동"
+   ],
+   "checked": "2026-12-28",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -97421,14 +97781,239 @@
    "platform": "instagram",
    "date": "2026-03-23",
    "url": "https://www.instagram.com/p/DWNVc5FgbBU/"
+  },
+  {
+   "from_": "법무법인 으뜸",
+   "to": "법무법인 으뜸",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-10-15",
+   "url": "https://www.instagram.com/p/DegUEpSidvG/"
+  },
+  {
+   "from_": "김연웅",
+   "to": "삼성생명",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "date": "2026-12-24",
+   "url": "https://www.facebook.com/gim.yeon.ung.27873/posts/pfbid0y37V1XwAr8QHo15wLWKMFVBKo5SKikUUyGEwBejsEnZD8bcqND6jkGHao5vbftv9l"
+  },
+  {
+   "from_": "김연웅",
+   "to": "대전고등법원",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-12-27",
+   "url": "https://www.instagram.com/p/DhbtjYkJf0M/"
+  },
+  {
+   "from_": "김연웅",
+   "to": "삼성생명",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-12-27",
+   "url": "https://www.instagram.com/p/DhbtjYkJf0M/"
+  },
+  {
+   "from_": "AI_뉴스_한트럭",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2026-12-19",
+   "url": "https://www.instagram.com/p/DhHAJ94gYI_/"
+  },
+  {
+   "from_": "AI_뉴스_한트럭",
+   "to": "삼성전기",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2026-12-19",
+   "url": "https://www.instagram.com/p/DhHAJ94gYI_/"
+  },
+  {
+   "from_": "AI_뉴스_한트럭",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2026-12-19",
+   "url": "https://www.instagram.com/p/DhHAJ94gYI_/"
+  },
+  {
+   "from_": "경북대 인공지능혁신융합대학사업단",
+   "to": "경북대 인공지능혁신융합대학사업단",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2026-01-28",
+   "url": "https://www.instagram.com/p/DUCJB8Lk9nk/"
+  },
+  {
+   "from_": "경북대 인공지능혁신융합대학사업단",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2026-01-28",
+   "url": "https://www.instagram.com/p/DUCJB8Lk9nk/"
+  },
+  {
+   "from_": "개인정보보호위원회",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-10-20",
+   "url": "https://www.instagram.com/reel/DetI_coqcOa/"
+  },
+  {
+   "from_": "박성훈",
+   "to": "박성훈",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-10-13",
+   "url": "https://www.instagram.com/p/Deatpw1mXJO/"
+  },
+  {
+   "from_": "박성훈",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-10-13",
+   "url": "https://www.instagram.com/p/Deatpw1mXJO/"
+  },
+  {
+   "from_": "박성훈",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-10-13",
+   "url": "https://www.instagram.com/p/Deatpw1mXJO/"
+  },
+  {
+   "from_": "송경희",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-12-10",
+   "url": "https://www.instagram.com/p/DgxFww7xlx_/"
+  },
+  {
+   "from_": "송경희",
+   "to": "송경희",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-12-10",
+   "url": "https://www.instagram.com/p/DgxFww7xlx_/"
+  },
+  {
+   "from_": "뉴스피릿 탐사추적",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "date": "2026-10-19",
+   "url": "https://www.facebook.com/reel/1904810224229276/"
+  },
+  {
+   "from_": "뉴스피릿 탐사추적",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "date": "2026-10-19",
+   "url": "https://www.facebook.com/reel/1904810224229276/"
+  },
+  {
+   "from_": "지란지교소프트",
+   "to": "지란지교소프트",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "date": "2026-10-28",
+   "url": "https://www.facebook.com/jiransoft/posts/pfbid0HwzEJ9vGpA2ty4zcWrtBpDDTejTrkRsAzZeDYUoQ6c1GSTKNQHRgfNVafiRAw2AQl"
+  },
+  {
+   "from_": "NH-Amundi Asset Management",
+   "to": "NH-Amundi Asset Management",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-28",
+   "url": "https://www.instagram.com/p/Dhe8FUNH7q_/"
+  },
+  {
+   "from_": "연금연구회",
+   "to": "연금연구회",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-28",
+   "url": "https://www.instagram.com/p/Dhes662GKIr/"
+  },
+  {
+   "from_": "메리텟",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-12",
+   "url": "https://www.threads.com/@meritette_official/post/Dg1wR1VHMbN"
+  },
+  {
+   "from_": "김미애",
+   "to": "김미애",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-01",
+   "url": "https://www.instagram.com/p/Dd8dyl6xHe-/"
+  },
+  {
+   "from_": "김미애",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-01",
+   "url": "https://www.instagram.com/p/Dd8dyl6xHe-/"
+  },
+  {
+   "from_": "김미애",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-01",
+   "url": "https://www.instagram.com/p/Dd8dyl6xHe-/"
+  },
+  {
+   "from_": "연금개혁청년행동",
+   "to": "연금개혁청년행동",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-10-07",
+   "url": "https://www.instagram.com/reel/DPfpxXZjYUy/"
   }
  ],
  "totals": {
-  "posts": 3835,
+  "posts": 3855,
   "channels": 12,
   "collecting": 4,
-  "edges": 2999,
-  "generatedAt": "2026-12-28 16:54 KST",
-  "last_delta_note": "2026-12-28 16:54 KST instagram6·facebook8·threads6 신규 20건, 언급간선 +19, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3024,
+  "generatedAt": "2026-12-28 18:54 KST",
+  "last_delta_note": "2026-12-28 18:54 KST instagram13·facebook4·threads3 신규 20건, 언급간선 +25, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
