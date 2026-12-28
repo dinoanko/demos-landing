@@ -1,12 +1,12 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 18:54 KST",
-  "total_rows": 2148,
+  "generatedAt": "2026-12-28 19:54 KST",
+  "total_rows": 2167,
   "by_layer": {
-   "현직": 529,
-   "현직-실무": 1302,
-   "전관": 227,
-   "공석": 43,
+   "현직": 534,
+   "현직-실무": 1308,
+   "전관": 234,
+   "공석": 44,
    "공석-미확인": 15,
    "미확인-출석당시": 32
   },
@@ -174,9 +174,9 @@
     22
    ]
   ],
-  "vacancies": 43,
-  "current_with_source": 1828,
-  "current_total": 1831
+  "vacancies": 44,
+  "current_with_source": 1839,
+  "current_total": 1842
  },
  "people": [
   {
@@ -2237,11 +2237,11 @@
    "title": "원장",
    "layer": "현직",
    "issue": "AI·소프트웨어·디지털 산업 진흥",
-   "source_url": "http://m.inews24.com/v/2030702",
-   "date": "2026-12-25",
+   "source_url": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56018&fileOrd=2",
+   "date": "2026-12-23",
    "contact": "",
-   "note": "2026-11-26 확인 | 공공기관",
-   "from_file": "from-agencies.csv"
+   "note": "제6대 원장 임기 2025-03-29~2028-03-28(ALIO) | 전 과기정통부 제2차관 | 기존 gov-kol-listing.csv 동일 (org,name) 제자리 갱신 대상",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
   },
   {
    "name": "백승보",
@@ -25954,6 +25954,234 @@
    "contact": "",
    "note": "2024-03 임기만료; 후임 미임명으로 비상임감사 공석 지속(공석 행 참조)",
    "from_file": "2026-12-28-1854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김득중",
+   "org": "정보통신산업진흥원",
+   "title": "부원장",
+   "layer": "현직",
+   "issue": "AI 산업·글로벌 협력",
+   "source_url": "https://m.etnews.com/20261214000397",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "2026-12-10 기술 선도기업 경진대회 참석 부원장 확인 | 2022년 AI산업본부장 출신",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍성완",
+   "org": "정보통신산업진흥원",
+   "title": "비상임이사(당연직)",
+   "layer": "현직",
+   "issue": "정보통신정책",
+   "source_url": "https://www.alio.go.kr/item/itemReport.do?seq=2026030703125728&disclosureNo=2026030703125728",
+   "date": "2026-03-06",
+   "contact": "",
+   "note": "임기 2026-02-19~재직기간 | 과기정통부 정보통신정책관(현) 당연직 | ALIO 기준일 2026-02-25",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김태곤",
+   "org": "정보통신산업진흥원",
+   "title": "비상임이사(당연직)",
+   "layer": "현직",
+   "issue": "예산·재정",
+   "source_url": "https://www.alio.go.kr/item/itemReport.do?seq=2026030703125728&disclosureNo=2026030703125728",
+   "date": "2026-03-06",
+   "contact": "",
+   "note": "임기 2026-02-25~재직기간 | 기획예산처 경제예산심의관(현) 당연직 | 전임 박창환 교체",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정성호",
+   "org": "정보통신산업진흥원",
+   "title": "비상임이사",
+   "layer": "현직",
+   "issue": "정보통신공학·통신 정책",
+   "source_url": "https://www.alio.go.kr/item/itemReport.do?seq=2026030703125728&disclosureNo=2026030703125728",
+   "date": "2026-03-06",
+   "contact": "",
+   "note": "임기 2025-02-07~2027-02-06 | 한국외대 정보통신공학과 교수",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍석철",
+   "org": "정보통신산업진흥원",
+   "title": "비상임이사",
+   "layer": "현직",
+   "issue": "경제 정책",
+   "source_url": "https://www.alio.go.kr/item/itemReport.do?seq=2026030703125728&disclosureNo=2026030703125728",
+   "date": "2026-03-06",
+   "contact": "",
+   "note": "임기 2025-03-24~2027-03-23 | 서울대 경제학부 교수",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "원상호",
+   "org": "정보통신산업진흥원",
+   "title": "AI인프라본부장",
+   "layer": "현직-실무",
+   "issue": "AI 인프라·GPU·클라우드",
+   "source_url": "https://www.apexnews-sea.com/ko-KR/news/원상호-nipa-본부장-클라우드-ai-서비스-구현하는-핵심-플랫폼으로-진화-28acd8d3261214ko_kr",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "2026-12-14 클라우드 컨퍼런스 발언 | NIPA 실명제 사업내역서 본부장 수행기간 2026-03-09~현재",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "문장원",
+   "org": "정보통신산업진흥원",
+   "title": "AI활용본부장",
+   "layer": "현직-실무",
+   "issue": "독자 AI 파운데이션 모델·AI 에이전트",
+   "source_url": "https://kbthink.com/news-list/view.html?newsId=20261221080003469",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "2026-12-18 에이전틱 AI 커넥트에서 2027 사업계획 발표",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍상균",
+   "org": "정보통신산업진흥원",
+   "title": "AI반도체지원본부장",
+   "layer": "현직-실무",
+   "issue": "국산 AI 반도체·NPU 생태계",
+   "source_url": "https://m.mk.co.kr/amp/12221155",
+   "date": "2026-11-30",
+   "contact": "",
+   "note": "2026-11-26 성과보고회 기자간담회 발언 | 직함 표기 AI반도체본부장/AI반도체지원본부장 혼용",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정수진",
+   "org": "정보통신산업진흥원",
+   "title": "지역AX본부장",
+   "layer": "현직-실무",
+   "issue": "지역 AX·피지컬 AI 실증",
+   "source_url": "https://biz.chosun.com/industry/business_info/2026/12/17/DGJECBIPNBB7TKAF72HIAQUZQE/",
+   "date": "2026-12-17",
+   "contact": "",
+   "note": "피지컬 AI 얼라이언스 사무국장 겸임 표기 확인(2026-12) | 2022년 지역디지털혁신추진단장 출신",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이경록",
+   "org": "정보통신산업진흥원",
+   "title": "소프트웨어융합본부장",
+   "layer": "현직-실무",
+   "issue": "소프트웨어 발주·SW융합",
+   "source_url": "https://www.nipa.kr/home/4-4-1/17025",
+   "date": "2026-12-04",
+   "contact": "",
+   "note": "NIPA 공식 보도자료(2026-12-04 SW 발주 행사) 본부장 발언 | 2022년 SW산업본부장 출신",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박원재",
+   "org": "정보통신산업진흥원",
+   "title": "부설 소프트웨어정책연구소장",
+   "layer": "현직-실무",
+   "issue": "소프트웨어·AI 정책연구",
+   "source_url": "https://news.nate.com/view/20261015n15243",
+   "date": "2026-10-15",
+   "contact": "",
+   "note": "2026-10-15 국회 과방위 국감 인사말 | 2026-04 연구소장 초빙 공고 뒤에도 동일인 확인",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "허성욱",
+   "org": "정보통신산업진흥원",
+   "title": "전 원장(제5대)",
+   "layer": "전관",
+   "issue": "정보통신 정책·규제",
+   "source_url": "https://www.ajunews.com/search?page=36&sdate=2025.05.05&edate=2025.11.05&q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4&dateview=3&ds=&writer=&writerId=&search_gubun=A",
+   "date": "2025-05-18",
+   "contact": "",
+   "note": "2022~2025 원장 | 퇴임 후 법무법인 태평양 고문 영입 보도(2025-05)",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "변상혁",
+   "org": "정보통신산업진흥원",
+   "title": "전 AI인프라본부장",
+   "layer": "전관",
+   "issue": "AI 인프라·GPU",
+   "source_url": "https://www.edaily.co.kr/search/news/?keyword=%EA%B5%AD%EB%AF%BC%EC%84%B1%EC%9E%A5%ED%8E%80%EB%93%9C&page=45",
+   "date": "2026-01-21",
+   "contact": "",
+   "note": "2026-01-21 통합 사업설명회 당시 AI인프라본부장 | 2026-03-09부터 원상호 본부장 실명제 확인으로 교체 추정·현 보직 미확인",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이기정",
+   "org": "정보통신산업진흥원",
+   "title": "비상임감사",
+   "layer": "전관",
+   "issue": "감사·회계",
+   "source_url": "https://www.alio.go.kr/item/itemReport.do?seq=2026030703125728&disclosureNo=2026030703125728",
+   "date": "2026-03-06",
+   "contact": "",
+   "note": "임기 2023-08-18~2025-08-17 종료 | ALIO 2026-02-25 기준 명단 수록이나 임기 경과·후임/연임 미확인 충돌 병기",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조준희",
+   "org": "정보통신산업진흥원",
+   "title": "비상임이사",
+   "layer": "전관",
+   "issue": "SW산업",
+   "source_url": "https://www.alio.go.kr/item/itemReport.do?seq=2026030703125728&disclosureNo=2026030703125728",
+   "date": "2026-03-06",
+   "contact": "",
+   "note": "임기 2022-10-21~2025-10-20 종료 | ALIO 명단 수록이나 임기 경과·후임/연임 미확인 충돌 병기 | 한국AI·SW산업협회장",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박기호",
+   "org": "정보통신산업진흥원",
+   "title": "비상임이사",
+   "layer": "전관",
+   "issue": "벤처캐피탈·투자",
+   "source_url": "https://www.alio.go.kr/item/itemReport.do?seq=2026030703125728&disclosureNo=2026030703125728",
+   "date": "2026-03-06",
+   "contact": "",
+   "note": "임기 2023-06-07~2025-06-06 종료 | ALIO 명단 수록이나 임기 경과·후임/연임 미확인 충돌 병기",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이혁재",
+   "org": "정보통신산업진흥원",
+   "title": "비상임이사",
+   "layer": "전관",
+   "issue": "반도체",
+   "source_url": "https://www.alio.go.kr/item/itemReport.do?seq=2026030703125728&disclosureNo=2026030703125728",
+   "date": "2026-03-06",
+   "contact": "",
+   "note": "임기 2023-06-07~2025-06-06 종료 | ALIO 명단 수록이나 임기 경과·후임/연임 미확인 충돌 병기 | 서울대 공과대학 교수",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "장혜원",
+   "org": "정보통신산업진흥원",
+   "title": "비상임이사",
+   "layer": "전관",
+   "issue": "여성벤처·정보통신 기업",
+   "source_url": "https://www.alio.go.kr/item/itemReport.do?seq=2026030703125728&disclosureNo=2026030703125728",
+   "date": "2026-03-06",
+   "contact": "",
+   "note": "임기 2023-06-07~2025-06-06 종료 | ALIO 명단 수록이나 임기 경과·후임/연임 미확인 충돌 병기",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "",
+   "org": "정보통신산업진흥원",
+   "title": "비상임이사",
+   "layer": "공석",
+   "issue": "이사회",
+   "source_url": "https://www.alio.go.kr/item/itemReport.do?seq=2026030703125728&disclosureNo=2026030703125728",
+   "date": "2026-03-06",
+   "contact": "",
+   "note": "ALIO 2026-02-25 기준 비상임이사 공석 4석 표기 | 본 행은 공석 4석 대표 1행",
+   "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
   }
  ]
 }
