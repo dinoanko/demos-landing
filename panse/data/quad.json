@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28 20:54 KST",
+ "generatedAt": "2026-12-28 21:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1456,6 +1456,13 @@
   "hosts": 3,
   "edge_candidate_rows": 30,
   "date_empty": 19,
+  "live_edges_delta": 0
+ },
+ "hostCensus2154_1228": {
+  "note": "호스트 3곳(rank2425 낭만연구소 www.nml.co.kr·3009 한국교통장애인 경북협회 kb.gyotong.org·3144 광주광역시광산구장애인협회) 부분확인(게시판 분모 미확인, 전수 아님), 간선 후보 30행 후보층 본간선 합산 금지. source_date 빈칸 11/30(36.7%, 전부 source_no_date) 승격 보류. 낭만연구소는 협회 아닌 음식기업 형태, 경북협회·광산구협회 명칭·대표 표기 충돌 병기. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 30,
+  "date_empty": 11,
   "live_edges_delta": 0
  }
 }
