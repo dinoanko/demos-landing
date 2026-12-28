@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29 00:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-29 00:54 KST 델타 +20건 병합(3955→3975), 언급간선 +20, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-29 01:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-29 01:54 KST 델타 +20건 병합(3975→3995), 언급간선 +19, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 493,
+   "collected": 496,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2466,
+   "collected": 2481,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 881,
+   "collected": 883,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -316,21 +316,21 @@
   },
   {
    "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-   "posts": 109,
+   "posts": 114,
    "platforms": {
-    "facebook": 32,
-    "instagram": 55,
+    "facebook": 34,
+    "instagram": 58,
     "threads": 19,
     "youtube": 3
    },
    "stance": {
-    "해설": 91,
-    "우려": 9,
+    "해설": 94,
+    "우려": 10,
     "찬성": 6,
-    "반대": 3
+    "반대": 4
    },
-   "likes_known": 28492,
-   "comments_known": 2553,
+   "likes_known": 28539,
+   "comments_known": 2555,
    "top": [
     {
      "id": "soc-1102",
@@ -548,22 +548,22 @@
   },
   {
    "issue": "게임 확률형 규제(신규 후보)",
-   "posts": 60,
+   "posts": 65,
    "platforms": {
-    "instagram": 38,
-    "threads": 14,
+    "instagram": 42,
+    "threads": 15,
     "facebook": 8
    },
    "stance": {
     "concern": 10,
     "neutral": 12,
     "찬성": 2,
-    "해설": 20,
-    "우려": 11,
+    "해설": 22,
+    "우려": 14,
     "explain": 5
    },
-   "likes_known": 4521,
-   "comments_known": 287,
+   "likes_known": 4578,
+   "comments_known": 296,
    "top": [
     {
      "id": "soc-1333",
@@ -1520,23 +1520,24 @@
   },
   {
    "issue": "딥페이크 규제(신규 후보)",
-   "posts": 49,
+   "posts": 54,
    "platforms": {
-    "instagram": 40,
-    "threads": 5,
+    "instagram": 44,
+    "threads": 6,
     "facebook": 4
    },
    "stance": {
     "concern": 6,
     "neutral": 8,
-    "해설": 19,
+    "해설": 20,
     "우려": 5,
-    "찬성": 2,
+    "찬성": 3,
     "explain": 2,
-    "for": 7
+    "for": 7,
+    "중립": 3
    },
-   "likes_known": 7207,
-   "comments_known": 806,
+   "likes_known": 19017,
+   "comments_known": 1062,
    "top": [
     {
      "id": "soc-1179",
@@ -1953,24 +1954,24 @@
   },
   {
    "issue": "노란봉투법·노동조합법(신규 후보)",
-   "posts": 49,
+   "posts": 54,
    "platforms": {
-    "instagram": 31,
-    "threads": 3,
+    "instagram": 35,
+    "threads": 4,
     "facebook": 15
    },
    "stance": {
-    "해설": 18,
+    "해설": 22,
     "찬성": 6,
-    "반대": 13,
+    "반대": 14,
     "우려": 1,
     "for": 1,
     "explain": 4,
     "against": 3,
     "concern": 3
    },
-   "likes_known": 89764,
-   "comments_known": 6516,
+   "likes_known": 91076,
+   "comments_known": 6540,
    "top": [
     {
      "id": "soc-1411",
@@ -72943,6 +72944,357 @@
    ],
    "checked": "2026-12-29",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-001",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "author": "윤상현",
+   "date": "2026-11-27",
+   "title": "금융위 디지털자산기본법안 거래소 대주주 지분 20% 제한 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 41,
+   "comments": 1,
+   "url": "https://www.facebook.com/yoonsanghyun1962/posts/pfbid035RyRt761wD8QCJfgdgUUGJonSDDcD2i1fa3UbiiDPeVfKrWkVDRN5RbeyoqmqfCLl",
+   "mentions": [
+    "윤상현",
+    "금융위원회"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-002",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "author": "Chung Ji-Yeal",
+   "date": "2026-03-19",
+   "title": "가상자산 거래소 대주주 지분 제한 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": null,
+   "url": "https://www.facebook.com/chung.jiyeal/posts/pfbid02wUn7RmZZkUkeVtUDXiibQfSSuSvn6eHmfYk6YUdTd9MbLvZd5L7CP3Cb6mkDB5mWl",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-003",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "자산지킴이 | Asset Guardian",
+   "date": "2026-12-03",
+   "title": "두나무·업비트와 네이버파이낸셜 주식교환 규제 쟁점 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DgdWS80txaX/",
+   "mentions": [
+    "두나무",
+    "업비트",
+    "네이버파이낸셜",
+    "금융위원회"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-004",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "뉴스블립",
+   "date": "2026-11-24",
+   "title": "금융위 가상자산 거래소 대주주 지분 제한안 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgHmU7Hk4PV/",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-005",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "알파경제",
+   "date": "2026-11-25",
+   "title": "네이버·두나무, 지분 20% 규제에 위기 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgKM3FKPwdF/",
+   "mentions": [
+    "네이버",
+    "두나무"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-006",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "박성훈",
+   "date": "2026-10-22",
+   "title": "박성훈 의원 정무위 국감 공정거래위원장 질의 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 13,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dex8-dOPtvU/",
+   "mentions": [
+    "박성훈",
+    "공정거래위원회"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-007",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "김작가 이슈 | 영상크리에이터",
+   "date": "2026-01-30",
+   "title": "넥슨 메이플키우기 확률 조작 논란 보도 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 10,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DUG_fQ8k-jq/",
+   "mentions": [
+    "넥슨"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-008",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "layer 레이어",
+   "date": "2026-02-05",
+   "title": "운빨 존망겜 확률형 아이템 소비자 문제 그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 25,
+   "comments": 7,
+   "url": "https://www.instagram.com/p/DUXMwAMktso/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-009",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대한변호사협회",
+   "date": "2025-04-04",
+   "title": "역대 최대 보상금 219억 원 게임 아이템 확률 조작 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 9,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DIAQNZ1zsSR/",
+   "mentions": [
+    "대한변호사협회"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-010",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "threads",
+   "author": "Sammy The Nomad",
+   "date": "2026-11-28",
+   "title": "EU 게임 수익화·확률형 아이템 규제 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@sammy.the.nomad/post/DgSXdK8lhCf",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-011",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "차지호 | 경기 오산시 국회의원",
+   "date": "2026-02-11",
+   "title": "차지호 의원 딥페이크 관련 법안 인포그래픽",
+   "stance": "neutral",
+   "stance_ko": "중립",
+   "likes": 92,
+   "comments": 5,
+   "url": "https://www.instagram.com/p/DUm48JWCaZ0/",
+   "mentions": [
+    "차지호"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-012",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "박은정",
+   "date": "2025-10-26",
+   "title": "딥페이크·디지털 성범죄 정책토론회 사진 캐러셀",
+   "stance": "neutral",
+   "stance_ko": "중립",
+   "likes": 9900,
+   "comments": 180,
+   "url": "https://www.instagram.com/p/DQRAnRdkto5/",
+   "mentions": [
+    "박은정"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-013",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "GRM Daily",
+   "date": "2025-01-07",
+   "title": "영국 딥페이크 이미지 제작·공유 형사범죄화 보도",
+   "stance": "neutral",
+   "stance_ko": "중립",
+   "likes": 1700,
+   "comments": 41,
+   "url": "https://www.instagram.com/p/DEhxxCutvEL/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-014",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 국회도서관",
+   "date": "2025-12-09",
+   "title": "최신외국입법정보 2025-24호 딥페이크 해외 입법 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DSBo6xvEukK/",
+   "mentions": [
+    "국회도서관"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-015",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "threads",
+   "author": "이소영",
+   "date": "2026-12-14",
+   "title": "디지털 성범죄 미성년 피해자 재피해 방지 국회 청원 공유",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 110,
+   "comments": 29,
+   "url": "https://www.threads.com/@kong_kong9684/post/Dg62luiE9rr",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-016",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "나경원",
+   "date": "2026-10-13",
+   "title": "나경원 의원 환노위 국감 고용노동부 장관 노란봉투법 질의",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 1300,
+   "comments": 24,
+   "url": "https://www.instagram.com/reel/DebzUTOy5hf/",
+   "mentions": [
+    "나경원",
+    "고용노동부"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-017",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "change_perspective_khu",
+   "date": "2026-11-29",
+   "title": "경희대 워라밸 노란봉투법 개선안 제안 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgUujHpAcle/",
+   "mentions": [
+    "경희대학교"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-018",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "하늘아빠",
+   "date": "2026-12-29",
+   "title": "노란봉투법과 4만7천 원의 의미 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dhf09BpRQqU/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-019",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "threads",
+   "author": "이문형",
+   "date": "2026-12-23",
+   "title": "노란봉투법 핵심 쟁점 3가지 정리 글 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@munhyeonglee/post/DhRS6WNDBsB",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-020",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "hcs_magazine",
+   "date": "2026-11-07",
+   "title": "노란봉투법 시행과 HR 실무 영향 교육 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfbfR3UmRXx/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -101241,14 +101593,185 @@
    "platform": "instagram",
    "date": "2026-09-07",
    "url": "https://www.instagram.com/p/Dc-CsYvCUj4/"
+  },
+  {
+   "from_": "윤상현",
+   "to": "윤상현",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-27",
+   "url": "https://www.facebook.com/yoonsanghyun1962/posts/pfbid035RyRt761wD8QCJfgdgUUGJonSDDcD2i1fa3UbiiDPeVfKrWkVDRN5RbeyoqmqfCLl"
+  },
+  {
+   "from_": "윤상현",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-27",
+   "url": "https://www.facebook.com/yoonsanghyun1962/posts/pfbid035RyRt761wD8QCJfgdgUUGJonSDDcD2i1fa3UbiiDPeVfKrWkVDRN5RbeyoqmqfCLl"
+  },
+  {
+   "from_": "자산지킴이 | Asset Guardian",
+   "to": "두나무",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-03",
+   "url": "https://www.instagram.com/reel/DgdWS80txaX/"
+  },
+  {
+   "from_": "자산지킴이 | Asset Guardian",
+   "to": "업비트",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-03",
+   "url": "https://www.instagram.com/reel/DgdWS80txaX/"
+  },
+  {
+   "from_": "자산지킴이 | Asset Guardian",
+   "to": "네이버파이낸셜",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-03",
+   "url": "https://www.instagram.com/reel/DgdWS80txaX/"
+  },
+  {
+   "from_": "자산지킴이 | Asset Guardian",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-03",
+   "url": "https://www.instagram.com/reel/DgdWS80txaX/"
+  },
+  {
+   "from_": "뉴스블립",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-24",
+   "url": "https://www.instagram.com/reel/DgHmU7Hk4PV/"
+  },
+  {
+   "from_": "알파경제",
+   "to": "네이버",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-25",
+   "url": "https://www.instagram.com/reel/DgKM3FKPwdF/"
+  },
+  {
+   "from_": "알파경제",
+   "to": "두나무",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-25",
+   "url": "https://www.instagram.com/reel/DgKM3FKPwdF/"
+  },
+  {
+   "from_": "박성훈",
+   "to": "박성훈",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-22",
+   "url": "https://www.instagram.com/reel/Dex8-dOPtvU/"
+  },
+  {
+   "from_": "박성훈",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-22",
+   "url": "https://www.instagram.com/reel/Dex8-dOPtvU/"
+  },
+  {
+   "from_": "김작가 이슈 | 영상크리에이터",
+   "to": "넥슨",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-01-30",
+   "url": "https://www.instagram.com/p/DUG_fQ8k-jq/"
+  },
+  {
+   "from_": "대한변호사협회",
+   "to": "대한변호사협회",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-04-04",
+   "url": "https://www.instagram.com/p/DIAQNZ1zsSR/"
+  },
+  {
+   "from_": "차지호 | 경기 오산시 국회의원",
+   "to": "차지호",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-11",
+   "url": "https://www.instagram.com/p/DUm48JWCaZ0/"
+  },
+  {
+   "from_": "박은정",
+   "to": "박은정",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-10-26",
+   "url": "https://www.instagram.com/p/DQRAnRdkto5/"
+  },
+  {
+   "from_": "대한민국 국회도서관",
+   "to": "국회도서관",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-09",
+   "url": "https://www.instagram.com/p/DSBo6xvEukK/"
+  },
+  {
+   "from_": "나경원",
+   "to": "나경원",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-13",
+   "url": "https://www.instagram.com/reel/DebzUTOy5hf/"
+  },
+  {
+   "from_": "나경원",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-13",
+   "url": "https://www.instagram.com/reel/DebzUTOy5hf/"
+  },
+  {
+   "from_": "change_perspective_khu",
+   "to": "경희대학교",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-29",
+   "url": "https://www.instagram.com/p/DgUujHpAcle/"
   }
  ],
  "totals": {
-  "posts": 3975,
+  "posts": 3995,
   "channels": 12,
   "collecting": 4,
-  "edges": 3144,
-  "generatedAt": "2026-12-29 00:54 KST",
-  "last_delta_note": "2026-12-29 00:54 KST instagram13·facebook5·threads2 신규 20건, 언급간선 +20, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3163,
+  "generatedAt": "2026-12-29 01:54 KST",
+  "last_delta_note": "2026-12-29 01:54 KST instagram15·threads3·facebook2 신규 20건(스테이블코인·게임확률형·딥페이크·노란봉투 각 5), 언급간선 +19, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
