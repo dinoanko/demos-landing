@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28 10:54 KST",
+ "generatedAt": "2026-12-28 11:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1393,6 +1393,13 @@
   "hosts": 3,
   "edge_candidate_rows": 33,
   "date_empty": 2,
+  "live_edges_delta": 0
+ },
+ "hostCensus1154_1228": {
+  "note": "호스트 3곳(rank7643 가톨릭아동청소년재단 www.yism.or.kr·8063 여수환경운동연합 ys.ekfem.or.kr·8074 장흥환경운동연합 jh.ekfem.or.kr) 부분확인(게시판 전수 미완, 장흥 공식 게시글 0건이라 외부 근거 중심), 간선 후보 33행은 후보층이며 본간선 합산 금지. source_date 빈칸 18/33(54.5%, relative_date 7·url_path_date_only 3·source_no_date 3·attachment_date_only 2·month_only 2·parse_miss 1). 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 33,
+  "date_empty": 18,
   "live_edges_delta": 0
  }
 }
