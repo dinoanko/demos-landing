@@ -1,11 +1,11 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 19:54 KST",
-  "total_rows": 2167,
+  "generatedAt": "2026-12-28 20:54 KST",
+  "total_rows": 2183,
   "by_layer": {
-   "현직": 534,
-   "현직-실무": 1308,
-   "전관": 234,
+   "현직": 535,
+   "현직-실무": 1319,
+   "전관": 238,
    "공석": 44,
    "공석-미확인": 15,
    "미확인-출석당시": 32
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 44,
-  "current_with_source": 1839,
-  "current_total": 1842
+  "current_with_source": 1851,
+  "current_total": 1854
  },
  "people": [
   {
@@ -1816,12 +1816,12 @@
    "org": "법제처",
    "title": "처장",
    "layer": "현직",
-   "issue": "법령 심사·입법 지원",
-   "source_url": "https://slownews.net/script/20261222_H4Ng0JcGbCM/index.html",
-   "date": "2026-12-25",
+   "issue": "법령 심사·정부입법 총괄·형벌 합리화",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156790800",
+   "date": "2026-11-25",
    "contact": "",
-   "note": "2026-12-22 국무회의 명단 대조 | 6처 처장",
-   "from_file": "from-official.csv"
+   "note": "정책브리핑 법제처 보도자료 처장 조원철 표기; 2025-07-14 취임(위키 역대 명단); 기존 행 제자리 갱신 대상",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
   },
   {
    "name": "홍소영",
@@ -9530,14 +9530,14 @@
   {
    "name": "최영찬",
    "org": "법제처",
-   "title": "차장",
+   "title": "차장·범정부 형벌 합리화 추진단장(겸임)",
    "layer": "현직-실무",
-   "issue": "법령 심사·법제 자문",
-   "source_url": "https://ko.wikipedia.org/wiki/대한민국_법제처_차장",
-   "date": "2026-12-25",
+   "issue": "법령 심사·형벌 합리화 추진단",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156790800",
+   "date": "2026-11-25",
    "contact": "",
-   "note": "제23대 차장 2025-11-28~ 표기(위키백과). 공식 조직도 재확인 필요",
-   "from_file": "delta-1954/additions.csv"
+   "note": "정책브리핑 단장 최영찬 법제처 차장 표기; 제23대 차장 2025-11-28~; 기존 행 제자리 갱신 대상(공식 출처로 교체)",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
   },
   {
    "name": "김용무",
@@ -15497,11 +15497,11 @@
    "title": "법제조정정책관",
    "layer": "현직-실무",
    "issue": "의원입법 검토·법제 조정",
-   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792162",
-   "date": "2026-12-03",
+   "source_url": "https://slownews.net/audit/2026/20261015_bo2fzJXyubU/source.html",
+   "date": "2026-10-15",
    "contact": "",
-   "note": "정책브리핑 법제처 공식 보도자료(2026-12-03 입법 세미나) 금창섭 법제조정정책관 발언 표기",
-   "from_file": "delta-0354-swarm/rows-new.csv"
+   "note": "2026 국정감사 간부 소개; 기존 행 제자리 갱신 대상",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
   },
   {
    "name": "최형욱",
@@ -15772,12 +15772,12 @@
    "org": "법제처",
    "title": "법제정보지원국장",
    "layer": "현직-실무",
-   "issue": "국가법령정보·AI 법령비서",
-   "source_url": "https://korea.kr/news/policyNewsView.do?newsId=156770618",
-   "date": "2026-07-13",
+   "issue": "국가법령정보·AI 법령비서·자치법제 지원",
+   "source_url": "https://slownews.net/audit/2026/20261015_bo2fzJXyubU/source.html",
+   "date": "2026-10-15",
    "contact": "",
-   "note": "정책브리핑 AI 법령비서 시범서비스 브리핑 본인 직위 표기",
-   "from_file": "delta-0554-swarm/rows-new.csv"
+   "note": "2026 국정감사 간부 소개; 기존 행 제자리 갱신 대상(직위 표기 법제정보지원국장으로 통일)",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
   },
   {
    "name": "박성희",
@@ -26182,6 +26182,198 @@
    "contact": "",
    "note": "ALIO 2026-02-25 기준 비상임이사 공석 4석 표기 | 본 행은 공석 4석 대표 1행",
    "from_file": "2026-12-28-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안상현",
+   "org": "법제처",
+   "title": "기획조정관",
+   "layer": "현직-실무",
+   "issue": "기획·예산·법제정보 총괄",
+   "source_url": "https://slownews.net/audit/2026/20261015_bo2fzJXyubU/source.html",
+   "date": "2026-10-15",
+   "contact": "",
+   "note": "2026 국정감사 간부 소개 명단; 2025-11-28 기획조정관 전보 보도와 일치",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "양미향",
+   "org": "법제처",
+   "title": "법제정책국장",
+   "layer": "현직-실무",
+   "issue": "법제정책·국가기본법제",
+   "source_url": "https://slownews.net/audit/2026/20261015_bo2fzJXyubU/source.html",
+   "date": "2026-10-15",
+   "contact": "",
+   "note": "2026 국정감사 간부 소개; 2026-05-06 인사 법제정책국장 양미향과 일치",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤재흥",
+   "org": "법제처",
+   "title": "법령정비국장",
+   "layer": "현직-실무",
+   "issue": "법령 정비·행정규칙 정비",
+   "source_url": "https://slownews.net/audit/2026/20261015_bo2fzJXyubU/source.html",
+   "date": "2026-10-15",
+   "contact": "",
+   "note": "2026 국정감사 간부 소개; 2026-05-06 인사 법령정비국장 김진과 충돌-이후 교체로 추정, 교체 인사 보도 미확인",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "채양석",
+   "org": "법제처",
+   "title": "행정법제국장",
+   "layer": "현직-실무",
+   "issue": "행정법제 심사",
+   "source_url": "https://slownews.net/audit/2026/20261015_bo2fzJXyubU/source.html",
+   "date": "2026-10-15",
+   "contact": "",
+   "note": "2026 국정감사 간부 소개 채양석 표기; 2025-11-28 인사 보도는 채향석 표기로 이름 표기 충돌 병기",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "배지숙",
+   "org": "법제처",
+   "title": "경제법제국장",
+   "layer": "현직-실무",
+   "issue": "경제법제 심사",
+   "source_url": "https://slownews.net/audit/2026/20261015_bo2fzJXyubU/source.html",
+   "date": "2026-10-15",
+   "contact": "",
+   "note": "2026 국정감사 간부 소개; 2025-11-28 경제법제국장 권태웅 이후 교체로 추정, 교체 보도 미확인",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤광욱",
+   "org": "법제처",
+   "title": "사회문화법제국장",
+   "layer": "현직-실무",
+   "issue": "사회문화법제 심사",
+   "source_url": "https://slownews.net/audit/2026/20261015_bo2fzJXyubU/source.html",
+   "date": "2026-10-15",
+   "contact": "",
+   "note": "2026 국정감사 간부 소개 윤광욱 표기; 2025-11-29 사회문화법제국장 박종구·2025-12-01 국회사무처 파견 윤강욱 표기와 충돌 병기-동일인 여부 미확인",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박종구",
+   "org": "법제처",
+   "title": "법령해석국장",
+   "layer": "현직-실무",
+   "issue": "법령해석·법령해석심의위원회",
+   "source_url": "https://slownews.net/audit/2026/20261015_bo2fzJXyubU/source.html",
+   "date": "2026-10-15",
+   "contact": "",
+   "note": "2026 국정감사 간부 소개; 2025-11-29 사회문화법제국장 박종구에서 이동 추정",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최성희",
+   "org": "법제처",
+   "title": "법제자문조정관",
+   "layer": "현직-실무",
+   "issue": "법적 쟁점 자문 조정",
+   "source_url": "https://slownews.net/audit/2026/20261015_bo2fzJXyubU/source.html",
+   "date": "2026-10-15",
+   "contact": "",
+   "note": "2026 국정감사 간부 소개; 2026-05-06 인사 법제자문조정관 최성희와 일치",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안은경",
+   "org": "법제처",
+   "title": "대변인",
+   "layer": "현직-실무",
+   "issue": "공보·시행법령 브리핑",
+   "source_url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156783892",
+   "date": "2026-10-01",
+   "contact": "",
+   "note": "정책브리핑 10월 주요 시행법령 브리핑 안은경 대변인 표기",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정해성",
+   "org": "법제처",
+   "title": "행정법제국 법제심의관",
+   "layer": "현직-실무",
+   "issue": "행정법제 심의",
+   "source_url": "https://www.kmib.co.kr/article/20260506500475",
+   "date": "2026-05-06",
+   "contact": "",
+   "note": "2026-05-06 고위공무원 인사 행정법제국 법제심의관 정해성; 이후 변동 미확인",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안민선",
+   "org": "법제처",
+   "title": "운영지원과장",
+   "layer": "현직-실무",
+   "issue": "인사·운영지원",
+   "source_url": "https://www.busan.com/view/busan/view.php?code=2025091522523498625",
+   "date": "2025-09-15",
+   "contact": "",
+   "note": "2025-09-15 과장급 전보 운영지원과장 안민선; 후임·현직 여부 미확인",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이주원",
+   "org": "법제처",
+   "title": "형벌 합리화 자문위원회 위원장(비상임)",
+   "layer": "현직",
+   "issue": "행정형벌 합리화 자문",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156790800",
+   "date": "2026-11-25",
+   "contact": "",
+   "note": "정책브리핑: 고려대 법학전문대학원 교수, 2026-09-18부터 자문위원회 구성·총 25명; 비상임위원 층",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이완규",
+   "org": "법제처",
+   "title": "전 처장(35대)",
+   "layer": "전관",
+   "issue": "법령 심사",
+   "source_url": "https://ko.wikipedia.org/wiki/대한민국_법제처장",
+   "date": "2025-07-04",
+   "contact": "",
+   "note": "임기 2022-05-13~2025-07-04; 헌법재판관 지명 철회 보도 있음; 현 소속 미확인",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김창범",
+   "org": "법제처",
+   "title": "전 차장(22대)·처장 직무대리",
+   "layer": "전관",
+   "issue": "법령 심사·조세법",
+   "source_url": "https://ko.wikipedia.org/wiki/대한민국_법제처_차장",
+   "date": "2025-11-27",
+   "contact": "",
+   "note": "차장 2022-07-25~2025-11-27, 처장 직무대리 2025-07-04~07-13; 후임 최영찬 확인, 본인 행선 미확인",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김진",
+   "org": "법제처",
+   "title": "전 법령정비국장",
+   "layer": "전관",
+   "issue": "법령 정비",
+   "source_url": "https://www.kmib.co.kr/article/20260506500475",
+   "date": "2026-05-06",
+   "contact": "",
+   "note": "2026-05-06 법령정비국장 김진 인사 후 2026-10-15 명단은 윤재흥-교체 확인, 김진 현 직위 미확인이라 전관으로 임시 분류",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "손대수",
+   "org": "법제처",
+   "title": "전 법령해석국장",
+   "layer": "전관",
+   "issue": "법령해석",
+   "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=55499&type=view",
+   "date": "2025-10-24",
+   "contact": "",
+   "note": "2025 국정감사 명단 법령해석국장 손대수; 2026-10-15 명단은 박종구-교체 확인, 현 직위 미확인",
+   "from_file": "2026-12-28-2054swarm-govkol-rows.csv"
   }
  ]
 }
