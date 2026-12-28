@@ -1,11 +1,11 @@
 {
  "stats": {
-  "generatedAt": "2026-12-29 04:54 KST",
-  "total_rows": 2335,
+  "generatedAt": "2026-12-29 05:54 KST",
+  "total_rows": 2355,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 1441,
-   "전관": 267,
+   "현직-실무": 1460,
+   "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
    "미확인-출석당시": 32
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 1973,
-  "current_total": 1976
+  "current_with_source": 1992,
+  "current_total": 1995
  },
  "people": [
   {
@@ -11630,25 +11630,25 @@
   {
    "name": "조경원",
    "org": "중소벤처기업부",
-   "title": "창업정책관",
+   "title": "소상공인정책실장",
    "layer": "현직-실무",
    "issue": "창업정책",
    "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=55651&type=view&spksort=1260&temsort=-1&&schwrd=크리에이터",
    "date": "2026-10-14",
    "contact": "",
-   "note": "국회 회의록 간부 소개 및 2026-10 전후 보도; 최신 교체 미확인",
+   "note": "국회 회의록 간부 소개 및 2026-10 전후 보도; 최신 교체 미확인 | 2026-12-29 05:54 판정: 정책브리핑 2026-11-05, 2026-11-06자 소상공인정책실장 임명.",
    "from_file": "from-working2.csv"
   },
   {
    "name": "최원영",
    "org": "중소벤처기업부",
    "title": "소상공인정책실장",
-   "layer": "현직-실무",
+   "layer": "전관",
    "issue": "소상공인 정책",
    "source_url": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=55651&type=view&spksort=1260&temsort=-1&&schwrd=크리에이터",
    "date": "2026-10-14",
    "contact": "",
-   "note": "국회 회의록 간부 소개 및 2026-10 전후 보도; 최신 교체 미확인",
+   "note": "국회 회의록 간부 소개 및 2026-10 전후 보도; 최신 교체 미확인 | 2026-12-29 05:54 판정: 조경원 소상공인정책실장 임명(2026-11-06자)으로 전임, 전관 층 이동. 이임일 미확인 빈칸.",
    "from_file": "from-working2.csv"
   },
   {
@@ -15086,13 +15086,13 @@
   {
    "name": "황권순",
    "org": "국가유산청",
-   "title": "무형유산국장",
+   "title": "자연유산국장",
    "layer": "현직-실무",
    "issue": "무형유산 전승·활용 정책",
    "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156741468&pWise=mSub&pWiseSub=C9",
    "date": "2026-01-27",
    "contact": "",
-   "note": "정책브리핑 국가유산청 공식 인사발령(2026-01-27자 국장급 전보). 이후 교체 색인 미확인",
+   "note": "정책브리핑 국가유산청 공식 인사발령(2026-01-27자 국장급 전보). 이후 교체 색인 미확인 | 2026-12-29 05:54 판정: 2026-08-07 인사로 자연유산국장 전보, 무형유산국장은 이종훈 신규 행.",
    "from_file": "delta-0054-swarm/additions.csv"
   },
   {
@@ -28198,6 +28198,246 @@
    "contact": "",
    "note": "2026-12-08 국장급 전보 인사",
    "from_file": "2026-12-29-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "권순재",
+   "org": "중소벤처기업부",
+   "title": "지역기업정책관",
+   "layer": "현직-실무",
+   "issue": "지역기업·스마트공장·제조혁신 정책",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156790407&pWise=sub&pWiseSub=C5",
+   "date": "2026-11-23",
+   "contact": "",
+   "note": "정책브리핑 중기부 보도자료(2026-11-23)에서 지역기업정책관으로 명시",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "양광석",
+   "org": "중소벤처기업부",
+   "title": "특구혁신기획단장",
+   "layer": "현직-실무",
+   "issue": "규제자유특구·지역특화발전특구 정책",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792235",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "정책브리핑 중기부 보도자료(2026-12-03)에서 특구혁신기획단장으로 명시. 2026-12-10 워크숍 보도도 동일 직위",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "고영일",
+   "org": "국세청",
+   "title": "개인납세국장",
+   "layer": "현직-실무",
+   "issue": "개인납세·부가가치세·소득세 정책",
+   "source_url": "https://nts.go.kr/nts/nts/deptEmpList.do?upperOrgnztCode=027&mi=6740",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "국세청 공식 조직도(조직과 기능)에서 개인납세국 국장으로 명시. date는 조직도 확인일(2026-12-29)이며 임명일 아님",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이성글",
+   "org": "국세청",
+   "title": "조사국장",
+   "layer": "현직-실무",
+   "issue": "세무조사 정책·역외탈세 대응",
+   "source_url": "https://nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1355740&mi=2201",
+   "date": "2026-10-27",
+   "contact": "",
+   "note": "국세청 공식 보도자료(2026-10-27)에서 조사국장으로 명시",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "류충선",
+   "org": "국세청",
+   "title": "국제조세관리관",
+   "layer": "현직-실무",
+   "issue": "국제조세·고액체납 해외재산 추적",
+   "source_url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156784521",
+   "date": "2026-10-07",
+   "contact": "",
+   "note": "정책브리핑 국세청 브리핑(2026-10-07)에서 국제조세관리관으로 명시",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "손무조",
+   "org": "인사혁신처",
+   "title": "인재채용국장",
+   "layer": "현직-실무",
+   "issue": "공무원 채용제도·지역인재 채용",
+   "source_url": "https://m.korea.kr/briefing/policyBriefingView.do?newsId=156750365",
+   "date": "2026-03-23",
+   "contact": "",
+   "note": "정책브리핑 인사혁신처 브리핑(2026-03-23)에서 인재채용국장으로 명시. 근거일이 9개월 경과해 델타 재확인 필요",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "유상진",
+   "org": "기상청",
+   "title": "기후과학국장",
+   "layer": "현직-실무",
+   "issue": "기후위기 진단·기후예측 정책",
+   "source_url": "https://www.kma.go.kr/kma/servlet/NeoboardProcess?mode=download&bid=press&num=1194634&fno=3&callback=https%3a%2f%2fwww.kma.go.kr%2fkma%2fnews%2fpress.jsp&ses=USERSESSION&k=ATC202604201412123_b01aa1a4-f15e-49ca-937f-63072aac4d42.pdf",
+   "date": "2026-04-20",
+   "contact": "",
+   "note": "기상청 공식 보도자료(온라인 2026-04-20)에서 기후과학국장으로 명시. 델타 재확인 필요",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이은정",
+   "org": "기상청",
+   "title": "관측기반국장",
+   "layer": "현직-실무",
+   "issue": "기상관측망·도로위험 기상정보",
+   "source_url": "https://www.kma.go.kr/kma/servlet/NeoboardProcess?mode=download&bid=press&num=1194666&fno=3&callback=https%3a%2f%2fwww.kma.go.kr%2fkma%2fnews%2fpress.jsp&ses=USERSESSION&k=ATC202606151553523_8abe64cb-ba7e-4a1f-a489-8e33e39639cc.pdf",
+   "date": "2026-06-15",
+   "contact": "",
+   "note": "기상청 공식 보도자료(2026-06-15)에서 관측기반국장으로 명시",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "인희진",
+   "org": "기상청",
+   "title": "강원지방기상청장",
+   "layer": "현직-실무",
+   "issue": "강원 지역 기상·기후 서비스",
+   "source_url": "https://www.kma.go.kr/kma/servlet/NeoboardProcess?mode=download&bid=press&num=1194769&fno=3&callback=https%3a%2f%2fwww.kma.go.kr%2fkma%2fnews%2fpress_01.jsp&ses=USERSESSION&k=ATC202611110752273_42be217e-053d-47d1-ac5c-54c3aa59dd2b.pdf",
+   "date": "2026-11-11",
+   "contact": "",
+   "note": "기상청 공식 인사발령 보도자료(2026-11-11, 11-12자)에서 강원지방기상청장 전보 명시. 기존 장부 김정희 기상서비스진흥국장 행과 정합(인희진 전임)",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "한선",
+   "org": "소방청",
+   "title": "대변인",
+   "layer": "현직-실무",
+   "issue": "소방 정책 홍보·대언론",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156775157",
+   "date": "2026-08-22",
+   "contact": "",
+   "note": "정책브리핑 소방청 보도자료(2026-08-22) 담당 부서 책임자 대변인으로 명시",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김경호",
+   "org": "방위사업청",
+   "title": "기획조정관 직무대리",
+   "layer": "현직-실무",
+   "issue": "방위사업 기획·예산 조정",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198545121&tblKey=GMN",
+   "date": "2026-09-03",
+   "contact": "",
+   "note": "정책브리핑 보도자료(2026-09-03)에서 기획조정관 책임자 국장(代)으로 명시. 기존 장부 김종출 기획조정관 전관 행과 직위 충돌 가능성은 없으나 정식 임명 여부 코디네이터 대조 필요",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조규형",
+   "org": "국가유산청",
+   "title": "궁능유적본부장",
+   "layer": "현직-실무",
+   "issue": "궁궐·조선왕릉 관람·보존 관리",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795484",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "정책브리핑 국가유산청 보도자료(2026-12-28)에서 궁능유적본부장으로 명시",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김동대",
+   "org": "국가유산청",
+   "title": "문화유산국 역사유적정책관",
+   "layer": "현직-실무",
+   "issue": "역사유적 보존 정책",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156773645",
+   "date": "2026-08-07",
+   "contact": "",
+   "note": "정책브리핑 국가유산청 인사발령(2026-08-07)에서 국장급 전보로 명시",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이종훈",
+   "org": "국가유산청",
+   "title": "무형유산국장",
+   "layer": "현직-실무",
+   "issue": "무형유산 보존·전승 정책",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156773645",
+   "date": "2026-08-07",
+   "contact": "",
+   "note": "정책브리핑 국가유산청 인사발령(2026-08-07)에서 무형유산국장 명시. 기존 장부 황권순 무형유산국장 행과 직위 충돌하나 같은 인사에서 황권순은 자연유산국장으로 전보돼 코디네이터 대조 필요",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김기동",
+   "org": "관세청",
+   "title": "정보데이터정책관",
+   "layer": "현직-실무",
+   "issue": "관세행정 정보화·데이터 정책",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156757757",
+   "date": "2026-04-24",
+   "contact": "",
+   "note": "정책브리핑 관세청 인사 보도자료(2026-04-24, 04-27자 고위공무원 나급)에서 정보데이터정책관 명시. 델타 재확인 필요",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "송준호",
+   "org": "산림청",
+   "title": "북부지방산림청장",
+   "layer": "현직-실무",
+   "issue": "북부 국유림·산림재난 대응",
+   "source_url": "https://m.korea.kr/news/pressReleaseView.do?newsId=156793854&pWise=mSub&pWiseSub=C5",
+   "date": "2026-12-15",
+   "contact": "",
+   "note": "정책브리핑 산림청 보도자료(2026-12-15)에서 북부지방산림청장으로 명시",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이상호",
+   "org": "농촌진흥청",
+   "title": "기획조정관",
+   "layer": "현직-실무",
+   "issue": "농촌진흥 기획·AI 농업 서비스",
+   "source_url": "https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&prgId=day_farmprmninfoEntry&currPage=1&dataNo=100000815108&mode=updateCnt&searchSDate=&searchEDate=&searchOrgDeptKey=&searchOrgDeptVal=&searchKey=&searchVal=",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "농촌진흥청 공식 보도자료(2026-12-28)에서 기획조정관으로 명시. 동명이인 주의: 해양수산부 정책기획관 이상호·한국소비자원 스마트제품시험국장 이상호와 병합 금지",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "문귀임",
+   "org": "식품의약품안전처",
+   "title": "식품기준기획관",
+   "layer": "현직-실무",
+   "issue": "식품 기준·규격 정책",
+   "source_url": "https://www.mfds.go.kr/brd/99/down.do?brd_id=ntc0021&seq=50163&data_tp=A&file_seq=2",
+   "date": "2026-07-03",
+   "contact": "",
+   "note": "식약처 공식 보도자료(2026-07-03)에서 식품기준기획관으로 명시. 델타 재확인 필요",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "강석연",
+   "org": "식품의약품안전처",
+   "title": "식품의약품안전평가원장",
+   "layer": "현직-실무",
+   "issue": "식품·의약품 안전평가·위해평가",
+   "source_url": "https://rsedu.mfds.go.kr/boardDownload.es?mid=a10404000000&bid=0002&list_no=1754&seq=1",
+   "date": "2026-11-18",
+   "contact": "",
+   "note": "식약처 공식 보도참고자료(2026-11-18)에서 식품의약품안전평가원 원장으로 명시",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김동권",
+   "org": "경찰청",
+   "title": "국제치안협력국장",
+   "layer": "현직-실무",
+   "issue": "국제치안협력·초국가범죄 공동대응",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198600251&tblKey=GMN",
+   "date": "2026-12-01",
+   "contact": "",
+   "note": "정책브리핑 경찰청 보도자료(2026-12-01)에서 국제치안협력국장으로 명시",
+   "from_file": "2026-12-29-0554swarm-govkol-rows.csv"
   }
  ]
 }
