@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28 23:54 KST",
+ "generatedAt": "2026-12-29 00:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1477,6 +1477,13 @@
   "hosts": 3,
   "edge_candidate_rows": 30,
   "date_empty": 21,
+  "live_edges_delta": 0
+ },
+ "hostCensus0054_1229": {
+  "note": "상위100 대기 3곳(rank25 한국블록체인산업진흥협회 kbipa.org·46 한국AI데이터산업협회 kodia.kr·47 한국인공지능클라우드산업협회 kcloud.or.kr) 부분확인(게시판 분모 미확인, 전수 아님), 간선 후보 30행 후보층 본간선 합산 금지. source_date 빈칸 16/30(53.3%, 전부 source_no_date) 승격 보류. KODIA 회원수 충돌·명칭 변경, KACI 회장 표기 혼재 병기. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 30,
+  "date_empty": 16,
   "live_edges_delta": 0
  }
 }
