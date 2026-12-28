@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29 05:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-29 05:54 KST 델타 +20건 병합(4055→4075), 언급간선 +14, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-29 06:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-29 06:54 KST 델타 +20건 병합(4075→4095), 언급간선 +19, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 510,
+   "collected": 513,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2529,
+   "collected": 2544,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 901,
+   "collected": 903,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -1736,23 +1736,24 @@
   },
   {
    "issue": "연금개혁(신규 후보)",
-   "posts": 59,
+   "posts": 64,
    "platforms": {
-    "instagram": 47,
+    "instagram": 52,
     "facebook": 6,
     "threads": 6
    },
    "stance": {
     "concern": 4,
     "neutral": 14,
-    "해설": 27,
-    "우려": 6,
+    "해설": 28,
+    "우려": 9,
     "support": 5,
     "oppose": 1,
-    "찬성": 2
+    "찬성": 2,
+    "반대": 1
    },
-   "likes_known": 29479,
-   "comments_known": 4511,
+   "likes_known": 63549,
+   "comments_known": 6054,
    "top": [
     {
      "id": "soc-1754-079",
@@ -1954,24 +1955,24 @@
   },
   {
    "issue": "노란봉투법·노동조합법(신규 후보)",
-   "posts": 54,
+   "posts": 59,
    "platforms": {
-    "instagram": 35,
-    "threads": 4,
-    "facebook": 15
+    "instagram": 38,
+    "threads": 5,
+    "facebook": 16
    },
    "stance": {
-    "해설": 22,
+    "해설": 23,
     "찬성": 6,
-    "반대": 14,
+    "반대": 18,
     "우려": 1,
     "for": 1,
     "explain": 4,
     "against": 3,
     "concern": 3
    },
-   "likes_known": 91076,
-   "comments_known": 6540,
+   "likes_known": 100143,
+   "comments_known": 6891,
    "top": [
     {
      "id": "soc-1411",
@@ -2825,10 +2826,10 @@
   },
   {
    "issue": "의료개혁·의대증원(신규 후보)",
-   "posts": 45,
+   "posts": 50,
    "platforms": {
-    "instagram": 28,
-    "threads": 9,
+    "instagram": 31,
+    "threads": 11,
     "facebook": 8
    },
    "stance": {
@@ -2836,15 +2837,15 @@
     "against": 5,
     "for": 2,
     "concern": 5,
-    "해설": 7,
+    "해설": 10,
     "우려": 3,
     "반대": 2,
-    "찬성": 2,
+    "찬성": 4,
     "support": 3,
     "oppose": 5
    },
-   "likes_known": 12156,
-   "comments_known": 581,
+   "likes_known": 12621,
+   "comments_known": 617,
    "top": [
     {
      "id": "soc-1754-008",
@@ -3931,24 +3932,24 @@
   },
   {
    "issue": "상법개정·주주권(신규 후보)",
-   "posts": 43,
+   "posts": 48,
    "platforms": {
-    "instagram": 28,
-    "facebook": 9,
+    "instagram": 32,
+    "facebook": 10,
     "threads": 6
    },
    "stance": {
     "neutral": 20,
     "for": 2,
     "concern": 3,
-    "해설": 8,
+    "해설": 11,
     "반대": 1,
-    "찬성": 5,
+    "찬성": 7,
     "우려": 2,
     "support": 2
    },
-   "likes_known": 7213,
-   "comments_known": 489,
+   "likes_known": 12486,
+   "comments_known": 729,
    "top": [
     {
      "id": "soc-1289",
@@ -74678,6 +74679,359 @@
    "mentions": [],
    "checked": "2026-12-29",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-001",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "연금개혁청년행동",
+   "date": "2025-10-12",
+   "title": "미적립부채 2,060조원 지적하며 보험료율 인상 분석",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 4600,
+   "comments": 560,
+   "url": "https://www.instagram.com/reel/DPsgMKYjZMT/",
+   "mentions": [
+    "연금개혁청년행동"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-002",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "돈독한 형제들 | 경제 · AI · 트렌드 매거진",
+   "date": "2025-12-29",
+   "title": "44% 더 내고 고작 7% 더 받는 2026 국민연금 비판",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1300,
+   "comments": 130,
+   "url": "https://www.instagram.com/p/DS2Ep0_kuTj/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-003",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "스브스뉴스",
+   "date": "2025-04-03",
+   "title": "받지도 못하는데 왜 내나, 연금개혁에 화난 청년들",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 18000,
+   "comments": 660,
+   "url": "https://www.instagram.com/reel/DH_DMOCuJAb/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-004",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "경린이의 경제공부 | 경제툰",
+   "date": "2025-04-26",
+   "title": "줄어드는 청년이 늘어나는 노인을 부양하는 국민연금 개혁안 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 9900,
+   "comments": 180,
+   "url": "https://www.instagram.com/reel/DI6QJXWzpUQ/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-005",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "유승민",
+   "date": "2025-03-22",
+   "title": "공적연금 개혁 비판 캡션과 이재명 대표 사진 게시",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 270,
+   "comments": 13,
+   "url": "https://www.instagram.com/p/DHfK1NMTw2l/",
+   "mentions": [
+    "유승민",
+    "이재명"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-006",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "GROUND C",
+   "date": "2026-03-11",
+   "title": "한국 경제 헬게이트 열렸다며 노란봉투법 논평",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 5200,
+   "comments": 80,
+   "url": "https://www.instagram.com/reel/DVvM2eHiWc1/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-007",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "threads",
+   "author": "주진우",
+   "date": "2026-03-12",
+   "title": "노란봉투법 시행일 맞아 국민의힘 의원 논평 영상",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 67,
+   "comments": 7,
+   "url": "https://www.threads.com/@_joojinwoo/post/DVxW7qGinhZ",
+   "mentions": [
+    "주진우",
+    "국민의힘"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-008",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "facebook",
+   "author": "김영훈 고용노동부장관",
+   "date": "2026-04-27",
+   "title": "노란봉투법 시행 49일 현황 보고, 교섭 요구 399건 공개",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 100,
+   "comments": 11,
+   "url": "https://www.facebook.com/ministerhoon/posts/pfbid0XyVxL2gDdcCvHJ6hvWKxfAEWuYJEdygqUpRZWo4LCFeucg81Gwrxaiobsc5rAKEjl",
+   "mentions": [
+    "김영훈",
+    "고용노동부"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-009",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "이상봉",
+   "date": "2025-08-25",
+   "title": "법 통과 전부터 노조가 대기업을 겨냥했다는 노란봉투법 논평",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 1000,
+   "comments": 83,
+   "url": "https://www.instagram.com/reel/DNw1fsd5iPX/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-010",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "바른청년연합",
+   "date": "2025-07-30",
+   "title": "무기한 파업 논란법이라며 노란봉투법 해설",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 2700,
+   "comments": 170,
+   "url": "https://www.instagram.com/reel/DMuT5LLSMEY/",
+   "mentions": [
+    "바른청년연합"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-011",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "threads",
+   "author": "엘보라이팅",
+   "date": "2025-04-17",
+   "title": "내년 의대 증원 0명, 교육부 의료계 건의 수용 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 350,
+   "comments": 31,
+   "url": "https://www.threads.com/@elbow999/post/DIi2lArJuvS",
+   "mentions": [
+    "교육부",
+    "동아일보"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-012",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "threads",
+   "author": "뉴시스",
+   "date": "2026-01-31",
+   "title": "정부 의대 정원 증원 발표 앞두고 의료계 대치 예고",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.threads.com/@new_s_is/post/DUJoX-Pk4pc",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-013",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 보건복지부(복지부)",
+   "date": "2026-11-27",
+   "title": "지역필수의료 강화 위한 건강보험 포괄수가제 전면 개편 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 48,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DgPN31gE_TR/",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-014",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "너스케입",
+   "date": "2025-08-19",
+   "title": "보건복지부 지역닥터제·공공의관학교 설립 계획 소개",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 12,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DNhJx99O-wU/",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-015",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 보건복지부(복지부)",
+   "date": "2026-11-03",
+   "title": "2027년부터 달라지는 건강보험, 지역 치료 안전 목표 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 54,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DfQ-WRLk30X/",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-016",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "박주민",
+   "date": "2025-02-27",
+   "title": "상법 개정은 윤석열 정부가 먼저 띄웠다는 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2800,
+   "comments": 38,
+   "url": "https://www.instagram.com/p/DGjytmgSa01/",
+   "mentions": [
+    "박주민",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-017",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "도혜연 세무사",
+   "date": "2026-11-29",
+   "title": "상법 개정 뒤 자사주 소각의 세무 영향 설명",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 33,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DgUe4GHRFS6/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-018",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "facebook",
+   "author": "이소영 중기부장관/국회의원",
+   "date": "2026-02-25",
+   "title": "3차 상법 개정안 자사주 소각 의무화 통과 소식",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 1900,
+   "comments": 160,
+   "url": "https://www.facebook.com/imsoyoung.kr/posts/pfbid02N9pmueGSpRQ7dhKCWh61oT7moDjPEcoJCiavQfKxwLxeNeanxcbGtoimXSGGf286l",
+   "mentions": [
+    "이소영"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-019",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "이소영 중기부장관/국회의원",
+   "date": "2026-02-25",
+   "title": "3차 상법 개정안 자사주 소각 의무화 본회의 통과 완료 그래픽",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 410,
+   "comments": 33,
+   "url": "https://www.instagram.com/p/DVLD6s7iZzb/",
+   "mentions": [
+    "이소영"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-020",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "author": "한민수",
+   "date": "2026-02-25",
+   "title": "상법 일부개정법률안 대안 본회의 표결 전광판",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 130,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/DVLEyftkraJ/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -103660,14 +104014,185 @@
    "platform": "instagram",
    "date": "2025-04-01",
    "url": "https://www.instagram.com/p/DH3kesGsEgv/"
+  },
+  {
+   "from_": "연금개혁청년행동",
+   "to": "연금개혁청년행동",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-10-12",
+   "url": "https://www.instagram.com/reel/DPsgMKYjZMT/"
+  },
+  {
+   "from_": "돈독한 형제들 | 경제 · AI · 트렌드 매거진",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-29",
+   "url": "https://www.instagram.com/p/DS2Ep0_kuTj/"
+  },
+  {
+   "from_": "유승민",
+   "to": "유승민",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-22",
+   "url": "https://www.instagram.com/p/DHfK1NMTw2l/"
+  },
+  {
+   "from_": "유승민",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-03-22",
+   "url": "https://www.instagram.com/p/DHfK1NMTw2l/"
+  },
+  {
+   "from_": "주진우",
+   "to": "주진우",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "threads",
+   "date": "2026-03-12",
+   "url": "https://www.threads.com/@_joojinwoo/post/DVxW7qGinhZ"
+  },
+  {
+   "from_": "주진우",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "threads",
+   "date": "2026-03-12",
+   "url": "https://www.threads.com/@_joojinwoo/post/DVxW7qGinhZ"
+  },
+  {
+   "from_": "김영훈 고용노동부장관",
+   "to": "김영훈",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-04-27",
+   "url": "https://www.facebook.com/ministerhoon/posts/pfbid0XyVxL2gDdcCvHJ6hvWKxfAEWuYJEdygqUpRZWo4LCFeucg81Gwrxaiobsc5rAKEjl"
+  },
+  {
+   "from_": "김영훈 고용노동부장관",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-04-27",
+   "url": "https://www.facebook.com/ministerhoon/posts/pfbid0XyVxL2gDdcCvHJ6hvWKxfAEWuYJEdygqUpRZWo4LCFeucg81Gwrxaiobsc5rAKEjl"
+  },
+  {
+   "from_": "바른청년연합",
+   "to": "바른청년연합",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-07-30",
+   "url": "https://www.instagram.com/reel/DMuT5LLSMEY/"
+  },
+  {
+   "from_": "엘보라이팅",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "threads",
+   "date": "2025-04-17",
+   "url": "https://www.threads.com/@elbow999/post/DIi2lArJuvS"
+  },
+  {
+   "from_": "엘보라이팅",
+   "to": "동아일보",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "threads",
+   "date": "2025-04-17",
+   "url": "https://www.threads.com/@elbow999/post/DIi2lArJuvS"
+  },
+  {
+   "from_": "대한민국 보건복지부(복지부)",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-27",
+   "url": "https://www.instagram.com/p/DgPN31gE_TR/"
+  },
+  {
+   "from_": "너스케입",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-08-19",
+   "url": "https://www.instagram.com/p/DNhJx99O-wU/"
+  },
+  {
+   "from_": "대한민국 보건복지부(복지부)",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-03",
+   "url": "https://www.instagram.com/p/DfQ-WRLk30X/"
+  },
+  {
+   "from_": "박주민",
+   "to": "박주민",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-02-27",
+   "url": "https://www.instagram.com/p/DGjytmgSa01/"
+  },
+  {
+   "from_": "박주민",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-02-27",
+   "url": "https://www.instagram.com/p/DGjytmgSa01/"
+  },
+  {
+   "from_": "이소영 중기부장관/국회의원",
+   "to": "이소영",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-02-25",
+   "url": "https://www.facebook.com/imsoyoung.kr/posts/pfbid02N9pmueGSpRQ7dhKCWh61oT7moDjPEcoJCiavQfKxwLxeNeanxcbGtoimXSGGf286l"
+  },
+  {
+   "from_": "이소영 중기부장관/국회의원",
+   "to": "이소영",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-25",
+   "url": "https://www.instagram.com/p/DVLD6s7iZzb/"
+  },
+  {
+   "from_": "한민수",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-02-25",
+   "url": "https://www.instagram.com/p/DVLEyftkraJ/"
   }
  ],
  "totals": {
-  "posts": 4075,
+  "posts": 4095,
   "channels": 12,
   "collecting": 4,
-  "edges": 3220,
-  "generatedAt": "2026-12-29 05:54 KST",
-  "last_delta_note": "2026-12-29 05:54 KST instagram9·threads6·facebook5 신규 20건(반도체·상속세·부동산종부세·AI저작권 각 5), 언급간선 +14, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3239,
+  "generatedAt": "2026-12-29 06:54 KST",
+  "last_delta_note": "2026-12-29 06:54 KST instagram15·threads3·facebook2 신규 20건(연금개혁·노란봉투법·의료개혁·상법개정 각 5), 언급간선 +19, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
