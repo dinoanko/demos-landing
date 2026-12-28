@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-29 06:54 KST",
-  "total_rows": 2375,
+  "generatedAt": "2026-12-29 07:54 KST",
+  "total_rows": 2395,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 1480,
+   "현직-실무": 1500,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 2012,
-  "current_total": 2015
+  "current_with_source": 2032,
+  "current_total": 2035
  },
  "people": [
   {
@@ -15158,13 +15158,13 @@
   {
    "name": "이광호",
    "org": "산림청",
-   "title": "산림보호국장",
+   "title": "동부지방산림청장",
    "layer": "현직-실무",
    "issue": "산불·산림병해충·산림재난 대응",
    "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156741574",
    "date": "2026-01-28",
    "contact": "",
-   "note": "정책브리핑 산림청 공식 인사발령(2026-01-28자 국장급 전보). 본체 국가교육위원회 상임위원 이광호와 동명이인으로 병합 금지, 별도 인물 행",
+   "note": "정책브리핑 산림청 공식 인사발령(2026-01-28자 국장급 전보). 본체 국가교육위원회 상임위원 이광호와 동명이인으로 병합 금지, 별도 인물 행 | 2026-12-29 07:54 판정: 2026-11-01자 동부지방산림청장 전보·취임.",
    "from_file": "delta-0054-swarm/additions.csv"
   },
   {
@@ -28678,6 +28678,246 @@
    "contact": "",
    "note": "정책브리핑 관세청 인사 보도자료가 '관세평가분류원장 오현진' 부이사관 승진 명시",
    "from_file": "2026-12-29-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김상봉",
+   "org": "식품의약품안전처",
+   "title": "서울지방식품의약품안전청장",
+   "layer": "현직-실무",
+   "issue": "서울·경기북부·강원 식품·의약품 안전관리",
+   "source_url": "https://www.mfds.go.kr/brd/m_826/down.do?brd_id=rgn0004&seq=44019&data_tp=A&file_seq=2",
+   "date": "2026-06-16",
+   "contact": "",
+   "note": "식약처 공식 보도자료(2026-06-16)에서 서울지방식품의약품안전청(청장 김상봉)으로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "주선태",
+   "org": "식품의약품안전처",
+   "title": "부산지방식품의약품안전청장",
+   "layer": "현직-실무",
+   "issue": "부산·울산·경남 식품·의약품 안전관리",
+   "source_url": "https://www.mfds.go.kr/brd/m_766/down.do?brd_id=rgn0004&seq=44016&data_tp=A&file_seq=2",
+   "date": "2026-05-28",
+   "contact": "",
+   "note": "식약처 공식 보도자료(2026-05-28)에서 부산지방식품의약품안전청(청장 주선태)으로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "채규한",
+   "org": "식품의약품안전처",
+   "title": "마약안전기획관",
+   "layer": "현직-실무",
+   "issue": "의료용 마약류 안전관리·오남용 단속",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156752397",
+   "date": "2026-04-01",
+   "contact": "",
+   "note": "정책브리핑 국조실·식약처 보도자료(2026-04-01)에서 식품의약품안전처 마약안전기획관으로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김지훈",
+   "org": "국세청",
+   "title": "중부지방국세청장",
+   "layer": "현직-실무",
+   "issue": "중부권 국세 부과·징수·체납관리",
+   "source_url": "https://j.nts.go.kr/jungbunts/na/ntt/selectNttInfo.do?nttSn=1353156&mi=4685",
+   "date": "2026-07-08",
+   "contact": "",
+   "note": "국세청 공식 주요뉴스에서 제29대 중부지방국세청장 취임(8일)으로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "심욱기",
+   "org": "국세청",
+   "title": "대전지방국세청장",
+   "layer": "현직-실무",
+   "issue": "대전·충청권 국세 부과·징수",
+   "source_url": "https://d.nts.go.kr/daejeonnts/na/ntt/selectNttInfo.do?nttSn=1353159&mi=5116",
+   "date": "2026-07-08",
+   "contact": "",
+   "note": "국세청 공식 주요뉴스에서 제62대 대전지방국세청장 취임식(2026-07-08)으로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "오상훈",
+   "org": "국세청",
+   "title": "부산지방국세청장",
+   "layer": "현직-실무",
+   "issue": "부산·경남권 국세 부과·징수",
+   "source_url": "https://b.nts.go.kr/busannts/na/ntt/selectNttInfo.do?nttSn=1355271&mi=5961",
+   "date": "2026-09-29",
+   "contact": "",
+   "note": "국세청 공식 주요뉴스(작성일 2026-09-29) 제목에서 오상훈 부산지방국세청장으로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박정열",
+   "org": "국세청",
+   "title": "대구지방국세청장",
+   "layer": "현직-실무",
+   "issue": "대구·경북권 국세 부과·징수",
+   "source_url": "https://www.nts.go.kr/daegunts/na/ntt/selectNttInfo.do?nttSn=1353333&mi=5701",
+   "date": "2026-07-16",
+   "contact": "",
+   "note": "국세청 공식 주요뉴스(작성일 2026-07-16)에서 제51대 대구지방국세청 박정열 청장 취임으로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김인천",
+   "org": "산림청",
+   "title": "서부지방산림청장",
+   "layer": "현직-실무",
+   "issue": "서부권 국유림·산림복지·규제합리화",
+   "source_url": "https://m.korea.kr/news/pressReleaseView.do?newsId=156784942&pWise=mSub&pWiseSub=C5",
+   "date": "2026-10-13",
+   "contact": "",
+   "note": "정책브리핑 산림청 보도자료(2026-10-13)에서 서부지방산림청(청장 김인천)으로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안병기",
+   "org": "산림청",
+   "title": "국립수목원장",
+   "layer": "현직-실무",
+   "issue": "산림생물다양성·수목원 정책",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156782361",
+   "date": "2026-09-18",
+   "contact": "",
+   "note": "정책브리핑 산림청 인사발령(2026-09-18자)에서 국립수목원장 안병기 임명으로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김만주",
+   "org": "산림청",
+   "title": "산림항공본부장",
+   "layer": "현직-실무",
+   "issue": "산불진화 항공전력·산림재난 대응",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793235",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "정책브리핑 산림청 보도자료(2026-12-10)에서 산림항공본부(본부장 김만주)로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "여인욱",
+   "org": "조달청",
+   "title": "조달품질원장",
+   "layer": "현직-실무",
+   "issue": "조달물자 품질관리·우수제품 규격",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156753255",
+   "date": "2026-04-07",
+   "contact": "",
+   "note": "정책브리핑 조달청 보도자료(2026-04-07)에서 조달품질원(원장 여인욱)으로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤경자",
+   "org": "조달청",
+   "title": "대구지방조달청장",
+   "layer": "현직-실무",
+   "issue": "대구·경북 공공조달 지원",
+   "source_url": "https://www.pps.go.kr/daegu/bbs/view.do;jsessionid=RgW-VO22hmTchCbxnxPfdMUOpiKoZJ2jBJeZEnDe65tRgLI4AS7J!-2044782520?key=00556&bbsSn=2612280014",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "조달청 대구지방조달청 공식 게시(등록일 2026-12-28)에서 대구지방조달청(청장 윤경자)으로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김영훈",
+   "org": "조달청",
+   "title": "부산지방조달청장",
+   "layer": "현직-실무",
+   "issue": "부산·울산 공공조달·우수제품 판로",
+   "source_url": "https://www.sedaily.com/article/20122393",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "서울경제 기사(2026-12-03)에서 김영훈 부산지방조달청장으로 명시; 고용노동부 장관 김영훈 등과 동명이인으로 병합 금지",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍기만",
+   "org": "기상청",
+   "title": "부산지방기상청장",
+   "layer": "현직-실무",
+   "issue": "부산·울산·경남 기상·기후 서비스",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156774562",
+   "date": "2026-08-18",
+   "contact": "",
+   "note": "정책브리핑 기상청 인사발령(2026-08-18자)에서 부산지방기상청장 홍기만 고공단 승진으로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤기한",
+   "org": "기상청",
+   "title": "대전지방기상청장",
+   "layer": "현직-실무",
+   "issue": "대전·세종·충남 기상·기후 서비스",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156769562",
+   "date": "2026-07-06",
+   "contact": "",
+   "note": "정책브리핑 기상청 인사발령(2026-07-06자)에서 대전지방기상청장 윤기한 3급 승진으로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이시우",
+   "org": "기상청",
+   "title": "대구지방기상청장",
+   "layer": "현직-실무",
+   "issue": "대구·경북 기상·기후 서비스",
+   "source_url": "https://www.kma.go.kr/kma/servlet/NeoboardProcess?mode=download&bid=press&num=1194769&fno=3&callback=https%3a%2f%2fwww.kma.go.kr%2fkma%2fnews%2fpress_01.jsp&ses=USERSESSION&k=ATC202611110752273_42be217e-053d-47d1-ac5c-54c3aa59dd2b.pdf",
+   "date": "2026-11-12",
+   "contact": "",
+   "note": "기상청 공식 인사발령 보도자료(2026-11-12자)에서 대구지방기상청장 이시우 3급 전보로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김회철",
+   "org": "기상청",
+   "title": "국가태풍센터장",
+   "layer": "현직-실무",
+   "issue": "태풍 예보·분석",
+   "source_url": "https://www.kma.go.kr/kma/servlet/NeoboardProcess?mode=download&bid=press&num=1194769&fno=3&callback=https%3a%2f%2fwww.kma.go.kr%2fkma%2fnews%2fpress_01.jsp&ses=USERSESSION&k=ATC202611110752273_42be217e-053d-47d1-ac5c-54c3aa59dd2b.pdf",
+   "date": "2026-11-12",
+   "contact": "",
+   "note": "기상청 공식 인사발령 보도자료(2026-11-12자)에서 예보국 국가태풍센터장 김회철 3급 전보로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조경숙",
+   "org": "질병관리청",
+   "title": "수도권질병대응센터장",
+   "layer": "현직-실무",
+   "issue": "수도권 감염병 대응·만성질환 관리",
+   "source_url": "https://kdca.go.kr/bbs/capital/153/309275/download.do",
+   "date": "2026-08-27",
+   "contact": "",
+   "note": "질병관리청 공식 보도참고자료(2026-08-27)에서 수도권질병대응센터(센터장 조경숙)로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤현덕",
+   "org": "질병관리청",
+   "title": "국립인천공항검역소장",
+   "layer": "현직-실무",
+   "issue": "인천공항 해외감염병 검역",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156740579",
+   "date": "2026-01-21",
+   "contact": "",
+   "note": "정책브리핑 질병관리청 보도자료(2026-01-21)에서 윤현덕 국립인천공항검역소장으로 명시; 이후 교체 색인 미확인",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이동한",
+   "org": "질병관리청",
+   "title": "충청권질병대응센터장",
+   "layer": "현직-실무",
+   "issue": "충청권 감염병 대응·만성질환 관리",
+   "source_url": "https://new.dailypharm.com/user/news/today-focus?highlight=11970&page=9",
+   "date": "2026-06-30",
+   "contact": "",
+   "note": "데일리팜 인사 기사(2026-06-30)에서 질병관리청 과장급 전보 충청권질병대응센터장 이동한으로 명시",
+   "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
   }
  ]
 }
