@@ -1,11 +1,11 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 14:54 KST",
-  "total_rows": 2091,
+  "generatedAt": "2026-12-28 15:54 KST",
+  "total_rows": 2110,
   "by_layer": {
-   "현직": 510,
-   "현직-실무": 1275,
-   "전관": 217,
+   "현직": 521,
+   "현직-실무": 1282,
+   "전관": 218,
    "공석": 42,
    "공석-미확인": 15,
    "미확인-출석당시": 32
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 42,
-  "current_with_source": 1782,
-  "current_total": 1785
+  "current_with_source": 1800,
+  "current_total": 1803
  },
  "people": [
   {
@@ -1972,12 +1972,12 @@
    "org": "소상공인시장진흥공단",
    "title": "이사장",
    "layer": "현직",
-   "issue": "소상공인 정책자금·상권·공공배달앱",
-   "source_url": "https://www.fnnews.com/news/202612211825109335",
-   "date": "2026-12-25",
+   "issue": "소상공인 정책자금·상권·공공배달앱·총생산지표",
+   "source_url": "https://www.daejonilbo.com/news/articleView.html?idxno=2322566",
+   "date": "2026-12-22",
    "contact": "",
-   "note": "2026-12-21 확인 | 공공기관",
-   "from_file": "from-agencies.csv"
+   "note": "기존행 갱신(병합 시 중복 제거 전제); 제5대 이사장 2026-01-28 선임(매일경제)·임기 3년; 12-22 소공인 페스타 참석 확인",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
   },
   {
    "name": "오유경",
@@ -25270,6 +25270,234 @@
    "contact": "",
    "note": "2026-10-22 산업통상부 국장급 승진 인사(연합뉴스) 현직 확인",
    "from_file": "2026-12-28-1454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안태용",
+   "org": "소상공인시장진흥공단",
+   "title": "부이사장",
+   "layer": "현직",
+   "issue": "기관경영 총괄·인권경영",
+   "source_url": "https://www.etoday.co.kr/news/view/2657469?trc=view_joinnews",
+   "date": "2026-12-07",
+   "contact": "",
+   "note": "인권경영시스템 재인증 기념촬영 사진 설명에서 확인",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김유오",
+   "org": "소상공인시장진흥공단",
+   "title": "상임이사",
+   "layer": "현직",
+   "issue": "소상공인 사회안전망·지역상권 데이터",
+   "source_url": "https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=511589",
+   "date": "2026-12-07",
+   "contact": "",
+   "note": "12-04 경주 간담회 참석; 동명이인 병합 금지",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김영기",
+   "org": "소상공인시장진흥공단",
+   "title": "기획경영본부장",
+   "layer": "현직",
+   "issue": "기획·경영·상생배달앱 정책",
+   "source_url": "http://www.semas.or.kr/common/download.kmdc?f=s1P6gzHHwXrIehZSM%2FnGMS1Cp01bmUqg6%2FMreto830aBkvf1dJjhuu0jjHKLxfCK%0D%0A&c=33629",
+   "date": "2026-10-13",
+   "contact": "",
+   "note": "2026-04-20부 인사발령으로 보임(공단 인사동정); 동명이인 병합 금지",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이봉희",
+   "org": "소상공인시장진흥공단",
+   "title": "시장상권본부장",
+   "layer": "현직",
+   "issue": "전통시장·상점가·상권 활성화",
+   "source_url": "https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=511589",
+   "date": "2026-12-07",
+   "contact": "",
+   "note": "2026-04-20부 인사발령 보임 후 12-07 재확인",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김원범",
+   "org": "소상공인시장진흥공단",
+   "title": "혁신평가본부장",
+   "layer": "현직",
+   "issue": "혁신·평가·소비자중심경영",
+   "source_url": "https://www.semas.or.kr/common/download.kmdc?f=hU5NB8RZqPCJBJJcm5Cc3xWW%2B7UhxywIflKJPm9Ebb77DBf8O5qt06%2BDJCgawQ6Q%0D%0A&c=33779",
+   "date": "2026-12-11",
+   "contact": "",
+   "note": "정책학회 미래도약상 시상식 사진 설명에서 확인",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "위평량",
+   "org": "소상공인시장진흥공단",
+   "title": "금융사업본부장",
+   "layer": "현직",
+   "issue": "소상공인 정책금융·금융피해 예방",
+   "source_url": "https://www.semas.or.kr/common/download.kmdc?f=h63W5CwwEhtfCUiELZ7DxuZyLHD22BcW%2BYDFC2SQr00mszvWH5GlCgst5dHYbNJ1%0D%0A&c=33710",
+   "date": "2026-11-11",
+   "contact": "",
+   "note": "한국노인인력개발원 업무협약 사진 설명에서 확인",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "천성모",
+   "org": "소상공인시장진흥공단",
+   "title": "본부장",
+   "layer": "현직",
+   "issue": "AI·디지털 전환·소상공인365",
+   "source_url": "https://www.semas.or.kr/common/download.kmdc?f=syfg8tqiQMlu7bQWJlGvrCbMCQ%2B6igXdt%2FBWGEuEASDOeKCJvj%2B0vUts%2BE%2FTJAso%0D%0A&c=33723",
+   "date": "2026-11-18",
+   "contact": "",
+   "note": "신한카드·KCB AI 협약 사진 설명에서 본부장 표기만 확인; 소속 본부명 미확인이라 빈칸 처리(추정 금지)",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "양갑수",
+   "org": "소상공인시장진흥공단",
+   "title": "소상공인정책연구소장",
+   "layer": "현직",
+   "issue": "소상공인 정책연구·AI 지원",
+   "source_url": "https://m.etnews.com/20261204000323",
+   "date": "2026-12-04",
+   "contact": "",
+   "note": "소상공인정책학회 추계학술대회 발언 보도",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이혁주",
+   "org": "소상공인시장진흥공단",
+   "title": "전북지역본부장",
+   "layer": "현직",
+   "issue": "전북 소상공인·전통시장 상생협력",
+   "source_url": "https://www.jeollailbo.com/news/articleView.html?idxno=819060",
+   "date": "2026-12-07",
+   "contact": "",
+   "note": "2026-04-20부 인사발령 보임 후 12-07 행사 보도 재확인; 기사 입력일 색인 기준",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김현석",
+   "org": "소상공인시장진흥공단",
+   "title": "대구경북지역본부장",
+   "layer": "현직",
+   "issue": "대구경북 상권 활성화·온누리상품권",
+   "source_url": "https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=511589",
+   "date": "2026-12-07",
+   "contact": "",
+   "note": "충돌 병기: 2026-02-06 대한적십자사 보도에서는 정희가 대구경북지역본부장으로 표기돼 연중 교체로 보임; 동명이인 병합 금지",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이도열",
+   "org": "소상공인시장진흥공단",
+   "title": "광주전남제주지역본부장",
+   "layer": "현직",
+   "issue": "광주전남제주 소상공인·정책금융",
+   "source_url": "https://www.semas.or.kr/common/download.kmdc?f=h63W5CwwEhtfCUiELZ7DxuZyLHD22BcW%2BYDFC2SQr00mszvWH5GlCgst5dHYbNJ1%0D%0A&c=33710",
+   "date": "2026-11-11",
+   "contact": "",
+   "note": "2026-07-01부 인사발령 보임 후 11-11 재확인",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박찬열",
+   "org": "소상공인시장진흥공단",
+   "title": "홍보실장",
+   "layer": "현직-실무",
+   "issue": "홍보·대언론",
+   "source_url": "https://www.semas.or.kr/common/download.kmdc?f=s6MHehkuf4Q5BRqtmxxGD0LDfOylIHXkLSL%2BAY2WXPb9NUFoEuamFk%2FWAcpPfkf1%0D%0A&c=33815",
+   "date": "2026-12-18",
+   "contact": "",
+   "note": "공단 보도자료 배포 담당 표기에서 확인; 개인연락처 수집 안 함",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "오윤배",
+   "org": "소상공인시장진흥공단",
+   "title": "시장경영지원실장",
+   "layer": "현직-실무",
+   "issue": "전통시장 경영지원",
+   "source_url": "https://www.semas.or.kr/common/download.kmdc?f=s6MHehkuf4Q5BRqtmxxGD0LDfOylIHXkLSL%2BAY2WXPb9NUFoEuamFk%2FWAcpPfkf1%0D%0A&c=33815",
+   "date": "2026-12-18",
+   "contact": "",
+   "note": "공단 보도자료 문의 담당 표기에서 확인",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박종대",
+   "org": "소상공인시장진흥공단",
+   "title": "소공인지원실장",
+   "layer": "현직-실무",
+   "issue": "소공인 지원·숙련기술",
+   "source_url": "https://www.semas.or.kr/common/download.kmdc?f=96Q77rwGEu4litDDxHcScS672PI0%2FzZf0WLFY%2BHT9%2B%2FtH%2Fr%2BvhB2lg%2BJEpUq68HD%0D%0A&c=33820",
+   "date": "2026-12-22",
+   "contact": "",
+   "note": "소공인 페스타 사진 설명에서 확인; date는 행사·확인일",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김홍석",
+   "org": "소상공인시장진흥공단",
+   "title": "인사실장",
+   "layer": "현직-실무",
+   "issue": "인사·채용·인적자원개발",
+   "source_url": "https://www.semas.or.kr/common/download.kmdc?f=qN788NQCvjmZTcCteoV%2Bknf1fdU7Xpk6zhCyKKrBzeYgfWXnTEJyN3um55Y1k7C9%0D%0A&c=33713",
+   "date": "2026-11-16",
+   "contact": "",
+   "note": "2026-04-20부 인사발령 보임 후 11-16 재확인; 동명이인 병합 금지",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최찬우",
+   "org": "소상공인시장진흥공단",
+   "title": "혁신성과실장",
+   "layer": "현직-실무",
+   "issue": "혁신성과·정책평가",
+   "source_url": "https://www.semas.or.kr/common/download.kmdc?f=hU5NB8RZqPCJBJJcm5Cc3xWW%2B7UhxywIflKJPm9Ebb77DBf8O5qt06%2BDJCgawQ6Q%0D%0A&c=33779",
+   "date": "2026-12-11",
+   "contact": "",
+   "note": "2026-04-20부 인사발령 보임 후 12-11 재확인",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김준호",
+   "org": "소상공인시장진흥공단",
+   "title": "ESG경영실장",
+   "layer": "현직-실무",
+   "issue": "ESG·인권경영·지역사회공헌",
+   "source_url": "https://www.semas.or.kr/common/download.kmdc?f=4Ja4QHlHfhN7rFS9f%2FWcubkqM2xKlPQBCqCeMDfIpQaYW1%2FpnQOXGdlj0rAy0wG0%0D%0A&c=33817",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "2026-04-20부 인사발령 보임 후 12-21 재확인; 동명이인 병합 금지",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박진희",
+   "org": "소상공인시장진흥공단",
+   "title": "금융정책실장",
+   "layer": "현직-실무",
+   "issue": "정책금융 기획·금융피해 예방",
+   "source_url": "https://www.semas.or.kr/common/download.kmdc?f=h63W5CwwEhtfCUiELZ7DxuZyLHD22BcW%2BYDFC2SQr00mszvWH5GlCgst5dHYbNJ1%0D%0A&c=33710",
+   "date": "2026-11-11",
+   "contact": "",
+   "note": "2026-07-01부 인사발령으로 보임(전임 이재형은 로컬창업육성실장으로 이동) 후 11-11 재확인; 동명이인 병합 금지",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박성효",
+   "org": "소상공인시장진흥공단",
+   "title": "전 이사장(4대)",
+   "layer": "전관",
+   "issue": "소상공인 정책(전임 기관장)",
+   "source_url": "https://www.mk.co.kr/news/politics/11945559",
+   "date": "2026-01-28",
+   "contact": "",
+   "note": "2025-07 임기 만료 후 유임하다 2026-01-28 인태연 제5대 이사장 선임으로 교체; date는 후임 선임 보도일",
+   "from_file": "2026-12-28-1554swarm-govkol-rows.csv"
   }
  ]
 }
