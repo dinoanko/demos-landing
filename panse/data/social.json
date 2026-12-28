@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29 02:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-29 02:54 KST 델타 +20건 병합(3995→4015), 언급간선 +11, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-29 03:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-29 03:54 KST 델타 +20건 병합(4015→4035), 언급간선 +13, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 500,
+   "collected": 503,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2494,
+   "collected": 2506,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 886,
+   "collected": 891,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -3781,25 +3781,25 @@
   },
   {
    "issue": "반도체·산업정책",
-   "posts": 45,
+   "posts": 50,
    "platforms": {
-    "facebook": 24,
-    "instagram": 15,
+    "facebook": 26,
+    "instagram": 18,
     "threads": 6
    },
    "stance": {
     "for": 2,
     "neutral": 21,
     "concern": 5,
-    "찬성": 5,
-    "해설": 7,
+    "찬성": 7,
+    "해설": 8,
     "우려": 2,
     "support": 1,
-    "중립": 1,
-    "반대": 1
+    "중립": 2,
+    "반대": 2
    },
-   "likes_known": 22069,
-   "comments_known": 3045,
+   "likes_known": 25066,
+   "comments_known": 3515,
    "top": [
     {
      "id": "soc-1454-038",
@@ -73637,6 +73637,351 @@
    "mentions": [],
    "checked": "2026-12-29",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-001",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "경제&라이프스타일 매거진 | 에크케",
+   "date": "2026-09-03",
+   "title": "미국 상무장관 러트닉 CNBC 인터뷰 클립",
+   "stance": "neutral",
+   "stance_ko": "중립",
+   "likes": 320,
+   "comments": 58,
+   "url": "https://www.instagram.com/reel/Dczcv3QCj74/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-002",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "산업통상부(산업부)",
+   "date": "2024-12-30",
+   "title": "산업부 장관 정책 메시지 게시물",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 37,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DEMjsQGvgOx/",
+   "mentions": [
+    "산업통상부"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-003",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "정청래의 알콩달콩",
+   "date": "2026-06-28",
+   "title": "호남권 민간 반도체 투자 환영",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 1000,
+   "comments": 200,
+   "url": "https://www.facebook.com/cheongrae1/posts/pfbid0UtVgM1T9mLtzXBquwF1FbJAFeoNvCGNuZyMR2aGDMHuTxJE3hDjUHLEm1i6hvn69l",
+   "mentions": [
+    "더불어민주당"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-004",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "SK하이닉스",
+   "date": "2025-12-24",
+   "title": "반도체 공장 투자 팩트 설명 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 140,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DSoeyZtkrE1/",
+   "mentions": [
+    "SK하이닉스"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-005",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "나경원",
+   "date": "2026-07-21",
+   "title": "호남 반도체 클러스터 기업 선택 주장 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 1500,
+   "comments": 210,
+   "url": "https://www.facebook.com/nakw1963/posts/pfbid02Vb7wHBK9gmHXBywFunNdSdcYKFUFzScgQc1WCLFbLopzfYFh3q4exGQnNccAM35Zl",
+   "mentions": [
+    "대한상공회의소"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-006",
+   "issue": "상속세·세제개편",
+   "platform": "instagram",
+   "author": "KTV 국민방송",
+   "date": "2025-09-11",
+   "title": "대통령 취임 100일 기자회견 상속세 질의 답변",
+   "stance": "neutral",
+   "stance_ko": "중립",
+   "likes": 1700,
+   "comments": 67,
+   "url": "https://www.instagram.com/reel/DOdCGjxkXGX/",
+   "mentions": [
+    "KTV 국민방송"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-007",
+   "issue": "상속세·세제개편",
+   "platform": "instagram",
+   "author": "이승희 세무사 | 싹풀TV",
+   "date": "2025-05-16",
+   "title": "상속세 관련 세무 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 31,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DJtPsA_yuYo/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-008",
+   "issue": "상속세·세제개편",
+   "platform": "instagram",
+   "author": "더블유엠디 WMD",
+   "date": "2026-09-27",
+   "title": "1000억 기업 상속세 500억 논의 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 14,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Ddyc9s9vCKU/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-009",
+   "issue": "상속세·세제개편",
+   "platform": "instagram",
+   "author": "보험아저씨",
+   "date": "2025-09-13",
+   "title": "2025년 세제개편안 핵심 요약",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 15,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DOiihSXDxr1/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-010",
+   "issue": "상속세·세제개편",
+   "platform": "instagram",
+   "author": "젠틀홍",
+   "date": "2024-12-31",
+   "title": "2024년 세법개정 상속세 개편 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 77,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DEPmlxwSZNz/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-011",
+   "issue": "부동산·종부세",
+   "platform": "threads",
+   "author": "세무사 이종명 | 부동산세금 전문",
+   "date": "2026-11-30",
+   "title": "국세청 종부세 보도참고자료 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 40,
+   "comments": 2,
+   "url": "https://www.threads.com/@taxshield89/post/DgWH2ZOn0yV",
+   "mentions": [
+    "국세청"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-012",
+   "issue": "부동산·종부세",
+   "platform": "threads",
+   "author": "cheongluv",
+   "date": "2026-12-07",
+   "title": "2026년 종부세 고지서 수령 게시물",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1400,
+   "comments": 130,
+   "url": "https://www.threads.com/@cheongluv/post/Dgof3Cakip0",
+   "mentions": [
+    "국세청"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-013",
+   "issue": "부동산·종부세",
+   "platform": "threads",
+   "author": "제이비ㅣ인테리어 크리에이터",
+   "date": "2026-12-02",
+   "title": "2026년 종부세 세액 산출근거 공유",
+   "stance": "neutral",
+   "stance_ko": "중립",
+   "likes": 300,
+   "comments": 26,
+   "url": "https://www.threads.com/@jb_interiorcreator/post/DgcAxMKnZ2n",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-014",
+   "issue": "부동산·종부세",
+   "platform": "instagram",
+   "author": "국세청",
+   "date": "2026-09-11",
+   "title": "종부세 안내 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 27,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DdJE-YZkb1x/",
+   "mentions": [
+    "국세청"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-015",
+   "issue": "부동산·종부세",
+   "platform": "facebook",
+   "author": "Soo-Young Park",
+   "date": "2026-12-02",
+   "title": "1주택 종부세 공제 상한 신설 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 570,
+   "comments": 5,
+   "url": "https://www.facebook.com/sooyoung.park.165/posts/pfbid02kngpn8w92MdNdKH8eWdm2ZakRJ6qRfXQzT5YZ92o4RsPYJfAmNR9cZUAfZU89k9Jl",
+   "mentions": [
+    "박수영"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-016",
+   "issue": "AI 저작권",
+   "platform": "instagram",
+   "author": "HIGH CUT 하이컷",
+   "date": "2025-10-30",
+   "title": "작가들의 AI 저작권 소송 관련 게시물",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 970,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DQbhpyskmDM/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-017",
+   "issue": "AI 저작권",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2025-06-13",
+   "title": "디즈니·유니버설의 AI 저작권 침해 소송 보도",
+   "stance": "neutral",
+   "stance_ko": "중립",
+   "likes": 35,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DK1c2l7SaqJ/",
+   "mentions": [
+    "디즈니",
+    "유니버설 스튜디오"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-018",
+   "issue": "AI 저작권",
+   "platform": "facebook",
+   "author": "Futurism",
+   "date": "2026-12-15",
+   "title": "AI 저작권 관련 법원 판결 보도",
+   "stance": "neutral",
+   "stance_ko": "중립",
+   "likes": 6000,
+   "comments": 410,
+   "url": "https://www.facebook.com/futurism/posts/pfbid02DkNJpLCdKgSwtJPL3v9Q8gJ2QapuVHsjJtKWSHQBScbc2daxrQZ6YUnBaXKg3tyKl",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-019",
+   "issue": "AI 저작권",
+   "platform": "instagram",
+   "author": "Resident Advisor",
+   "date": "2026-07-31",
+   "title": "독일 법원 Suno AI 음악 저작권 침해 판결 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 21000,
+   "comments": 560,
+   "url": "https://www.instagram.com/p/DbdGW16nbKl/",
+   "mentions": [
+    "Suno"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-020",
+   "issue": "AI 저작권",
+   "platform": "facebook",
+   "author": "Nature",
+   "date": "2026-05-11",
+   "title": "Elsevier의 AI 기업 상대 저작권 소송 합류 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 270,
+   "comments": 13,
+   "url": "https://www.facebook.com/Nature/posts/pfbid0xrW1ASMwVaYytzuzm7YJNu6Kh3LEp51McuHQKp9u6Hfq1QvbSDeWKTYiN7aGqdDyl",
+   "mentions": [
+    "Elsevier"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -102205,14 +102550,131 @@
    "platform": "instagram",
    "date": "2025-11-06",
    "url": "https://www.instagram.com/p/DQsnt-SAX7V/"
+  },
+  {
+   "from_": "산업통상부(산업부)",
+   "to": "산업통상부",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "date": "2024-12-30",
+   "url": "https://www.instagram.com/p/DEMjsQGvgOx/"
+  },
+  {
+   "from_": "정청래의 알콩달콩",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-06-28",
+   "url": "https://www.facebook.com/cheongrae1/posts/pfbid0UtVgM1T9mLtzXBquwF1FbJAFeoNvCGNuZyMR2aGDMHuTxJE3hDjUHLEm1i6hvn69l"
+  },
+  {
+   "from_": "SK하이닉스",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "date": "2025-12-24",
+   "url": "https://www.instagram.com/p/DSoeyZtkrE1/"
+  },
+  {
+   "from_": "나경원",
+   "to": "대한상공회의소",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-07-21",
+   "url": "https://www.facebook.com/nakw1963/posts/pfbid02Vb7wHBK9gmHXBywFunNdSdcYKFUFzScgQc1WCLFbLopzfYFh3q4exGQnNccAM35Zl"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "KTV 국민방송",
+   "rel": "mentions",
+   "issue": "상속세·세제개편",
+   "platform": "instagram",
+   "date": "2025-09-11",
+   "url": "https://www.instagram.com/reel/DOdCGjxkXGX/"
+  },
+  {
+   "from_": "세무사 이종명 | 부동산세금 전문",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "부동산·종부세",
+   "platform": "threads",
+   "date": "2026-11-30",
+   "url": "https://www.threads.com/@taxshield89/post/DgWH2ZOn0yV"
+  },
+  {
+   "from_": "cheongluv",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "부동산·종부세",
+   "platform": "threads",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@cheongluv/post/Dgof3Cakip0"
+  },
+  {
+   "from_": "국세청",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "부동산·종부세",
+   "platform": "instagram",
+   "date": "2026-09-11",
+   "url": "https://www.instagram.com/p/DdJE-YZkb1x/"
+  },
+  {
+   "from_": "Soo-Young Park",
+   "to": "박수영",
+   "rel": "mentions",
+   "issue": "부동산·종부세",
+   "platform": "facebook",
+   "date": "2026-12-02",
+   "url": "https://www.facebook.com/sooyoung.park.165/posts/pfbid02kngpn8w92MdNdKH8eWdm2ZakRJ6qRfXQzT5YZ92o4RsPYJfAmNR9cZUAfZU89k9Jl"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "디즈니",
+   "rel": "mentions",
+   "issue": "AI 저작권",
+   "platform": "instagram",
+   "date": "2025-06-13",
+   "url": "https://www.instagram.com/p/DK1c2l7SaqJ/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "유니버설 스튜디오",
+   "rel": "mentions",
+   "issue": "AI 저작권",
+   "platform": "instagram",
+   "date": "2025-06-13",
+   "url": "https://www.instagram.com/p/DK1c2l7SaqJ/"
+  },
+  {
+   "from_": "Resident Advisor",
+   "to": "Suno",
+   "rel": "mentions",
+   "issue": "AI 저작권",
+   "platform": "instagram",
+   "date": "2026-07-31",
+   "url": "https://www.instagram.com/p/DbdGW16nbKl/"
+  },
+  {
+   "from_": "Nature",
+   "to": "Elsevier",
+   "rel": "mentions",
+   "issue": "AI 저작권",
+   "platform": "facebook",
+   "date": "2026-05-11",
+   "url": "https://www.facebook.com/Nature/posts/pfbid0xrW1ASMwVaYytzuzm7YJNu6Kh3LEp51McuHQKp9u6Hfq1QvbSDeWKTYiN7aGqdDyl"
   }
  ],
  "totals": {
-  "posts": 4015,
+  "posts": 4035,
   "channels": 12,
   "collecting": 4,
-  "edges": 3174,
-  "generatedAt": "2026-12-29 02:54 KST",
-  "last_delta_note": "2026-12-29 02:54 KST instagram13·threads4·facebook3 신규 20건(반도체·상속세·부동산종부세·AI저작권 각 5), 언급간선 +11, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3187,
+  "generatedAt": "2026-12-29 03:54 KST",
+  "last_delta_note": "2026-12-29 03:54 KST instagram13·threads4·facebook3 신규 20건(반도체·상속세·부동산종부세·AI저작권 각 5), 언급간선 +13, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
