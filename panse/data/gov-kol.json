@@ -1,11 +1,11 @@
 {
  "stats": {
-  "generatedAt": "2026-12-28 10:54 KST",
-  "total_rows": 2025,
+  "generatedAt": "2026-12-28 11:54 KST",
+  "total_rows": 2041,
   "by_layer": {
-   "현직": 481,
-   "현직-실무": 1240,
-   "전관": 215,
+   "현직": 485,
+   "현직-실무": 1250,
+   "전관": 217,
    "공석": 42,
    "공석-미확인": 15,
    "미확인-출석당시": 32
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 42,
-  "current_with_source": 1718,
-  "current_total": 1721
+  "current_with_source": 1732,
+  "current_total": 1735
  },
  "people": [
   {
@@ -4826,14 +4826,14 @@
   {
    "name": "박종섭",
    "org": "국가기술표준원",
-   "title": "표준정책국장(원장 직무대리)",
-   "layer": "현직-실무",
-   "issue": "표준·인증 정책",
-   "source_url": "https://www.yna.co.kr/view/AKR20261201189900003",
-   "date": "2026-12-02",
+   "title": "원장 직무대리(표준정책국장 겸직)",
+   "layer": "현직",
+   "issue": "표준정책·국가표준",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792481",
+   "date": "2026-12-07",
    "contact": "",
-   "note": "김규성 원장 무역투자실장 이동 후 직무대리; 소속기관",
-   "from_file": "from-working2.csv"
+   "note": "기존행 갱신: 2026-12-02 김규성 무역투자실장 전보로 원장 공석·박종섭 직무대리 명(산업통상부 인사발령 실장급 전보 등 2026-12-02); 12-07·12-16 보도자료에서 원장 직무대리로 재확인",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
   },
   {
    "name": "이명호",
@@ -13610,14 +13610,14 @@
   {
    "name": "김상모",
    "org": "국가기술표준원",
-   "title": "제품안전정책국장",
+   "title": "전 제품안전정책국장",
    "layer": "전관",
-   "issue": "제조·반도체·자동차·조선",
-   "source_url": "https://www.electimes.com/news/articleView.html?idxno=371478",
-   "date": "2026-08-20",
-   "contact": "단체 접점: 한국기계산업진흥회 상근부회장",
-   "note": "출처종류 기사; 현 직위 상근부회장 2026-08-20 이사회 선임; 산업통상부 기계로봇과장·산업기술융합정책관·대변인 역임 | 전관-단체임원·실무 | 공공기관·국책·기타공공",
-   "from_file": "from-existing.csv"
+   "issue": "제품안전·해외직구 KC인증",
+   "source_url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de/4475287/view?searchCategory=3",
+   "date": "2025-11-17",
+   "contact": "",
+   "note": "기존행 갱신·충돌 병기: 기존 장부 날짜 2026-08-20이나 산업통상부 인사발령(국장급 퇴직 등) 등록 2025-11-14·발령 2025-11-17 원에 의하여 직 면함, 후임 이귀현 보함",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
   },
   {
    "name": "이남우",
@@ -15040,12 +15040,12 @@
    "org": "국가기술표준원",
    "title": "원장",
    "layer": "공석",
-   "issue": "표준·인증·제품안전 정책",
-   "source_url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de/4475361/view?",
-   "date": "2026-12-02",
+   "issue": "기관장",
+   "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792481",
+   "date": "2026-12-07",
    "contact": "",
-   "note": "김규성 원장 2026-12-02 산업통상부 무역투자실장 전보(산업부 공식 인사발령), 박종섭 표준정책국장이 원장 직무대리(본체 기수록). 원장 본직 공석 행이 본체에 없어 신설",
-   "from_file": "delta-2354-swarm/additions.csv"
+   "note": "기존행 갱신: 김규성 원장 2026-12-02 무역투자실장 전보 후 직무대리 체제, 정식 원장 공석",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
   },
   {
    "name": "채수희",
@@ -24478,6 +24478,198 @@
    "contact": "",
    "note": "명예퇴직 후임 정지민 2026-06-23 보임",
    "from_file": "2026-12-28-1054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "서영진",
+   "org": "국가기술표준원",
+   "title": "기술규제대응국장",
+   "layer": "현직",
+   "issue": "해외 기술규제·TBT·해외인증",
+   "source_url": "https://www.korea.kr/common/download.do?fileId=198595972&tblKey=GMN",
+   "date": "2026-11-25",
+   "contact": "",
+   "note": "개방형 임용 2025-04-14~2028-04-13(산업통상부 인사발령 국장급 임용 등); 2026-11-25 한-GSO 설명회·12-07 해외인증 보도에서 현직 재확인",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조웅환",
+   "org": "국가기술표준원",
+   "title": "적합성정책국장",
+   "layer": "현직",
+   "issue": "적합성평가·시험인증",
+   "source_url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de/4475316/view?",
+   "date": "2026-03-23",
+   "contact": "",
+   "note": "산업통상부 인사발령(국장급 전보 등) 2026-03-20 등록·03-23 발령, 지방시대위원회 파견복귀 후 보함; 이후 교체 발령 미확인",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "양홍석",
+   "org": "국가기술표준원",
+   "title": "제품안전정책국장",
+   "layer": "현직",
+   "issue": "제품안전·제품시장관리",
+   "source_url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de/4475329/view?mno=&pageIndex=4",
+   "date": "2026-05-28",
+   "contact": "",
+   "note": "공모직위 공개모집(2026-04-29) 후 2026-05-28 보함; 2026-11-17 제품안전의 날 보도자료에서 현직 재확인",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김규성",
+   "org": "국가기술표준원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "표준정책·첨단산업 표준",
+   "source_url": "https://www.motir.go.kr/search/search.do?site=main&kwd=%EC%9D%B8%EC%82%AC&category=c1&reSrchFlag=%C2%A4tPage=1&detailSearch=&srchFd=&sort=d&date=&start-date=&end-date=&preCondi=&rowPerPage=10&fdTot=%24param.fdTot&fdTitle=%24param.fdTitle&fdContent=%24param.fdContent&fdFile=%24param.fdFile&fdNotice=%24param.fdNotice&ppkFlag=weekly&searchRange=fdTot&searchOptionAnd=&searchOptionOr=",
+   "date": "2026-12-02",
+   "contact": "",
+   "note": "2026-10-09 원장 보함 후 2026-12-01 보도까지 원장, 12-02 무역투자실장으로 전보(산업통상부 인사발령 실장급 전보 등)",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김대자",
+   "org": "국가기술표준원",
+   "title": "전 원장",
+   "layer": "전관",
+   "issue": "기술규제·국제표준·제품안전",
+   "source_url": "https://www.motir.go.kr/search/search.do?site=main&kwd=%EC%9D%B8%EC%82%AC&category=c1&reSrchFlag=%C2%A4tPage=1&detailSearch=&srchFd=&sort=d&date=&start-date=&end-date=&preCondi=&rowPerPage=10&fdTot=%24param.fdTot&fdTitle=%24param.fdTitle&fdContent=%24param.fdContent&fdFile=%24param.fdFile&fdNotice=%24param.fdNotice&ppkFlag=weekly&searchRange=fdTot&searchOptionAnd=&searchOptionOr=",
+   "date": "2026-10-09",
+   "contact": "",
+   "note": "산업통상부 인사발령(실장급 승진 등) 2026-10-09: 김규성 원장 보함·김대자 국가공무원법 제74조의2에 따라 직 면함; 2026-10-02 ISO 보도까지 원장",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박용민",
+   "org": "국가기술표준원",
+   "title": "표준정책국 표준정책과장",
+   "layer": "현직-실무",
+   "issue": "표준정책 총괄",
+   "source_url": "http://www.motir.go.kr/kor/article/ATCL6e90bb9de/4475364/view?searchCategory=3",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "산업통상부 인사발령(국장급 파견복귀 등) 2026-12-14, 기술규제정책과장에서 전보",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "배진석",
+   "org": "국가기술표준원",
+   "title": "제품안전정책국 제품안전정책과장",
+   "layer": "현직-실무",
+   "issue": "제품안전정책",
+   "source_url": "http://www.motir.go.kr/kor/article/ATCL6e90bb9de/4475364/view?searchCategory=3",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "산업통상부 인사발령 2026-12-14, 국제표준협력과장에서 전보",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김정기",
+   "org": "국가기술표준원",
+   "title": "적합성정책국 시험인증정책과장",
+   "layer": "현직-실무",
+   "issue": "시험인증정책",
+   "source_url": "http://www.motir.go.kr/kor/article/ATCL6e90bb9de/4475364/view?searchCategory=3",
+   "date": "2026-12-14",
+   "contact": "",
+   "note": "산업통상부 인사발령 2026-12-14 부이사관 승진·보함",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이경희",
+   "org": "국가기술표준원",
+   "title": "표준정책국 전기전자정보표준과장",
+   "layer": "현직-실무",
+   "issue": "AI·전기전자 국제표준",
+   "source_url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/80f9caa826d9cdef7fad154db2695eb1/9a9db098b587ee18b321c826f3707a49",
+   "date": "2026-11-26",
+   "contact": "",
+   "note": "산업통상부 보도자료 책임자란(산업 인공지능 표준화 포럼 총회)",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김용득",
+   "org": "국가기술표준원",
+   "title": "표준정책국 기계융합산업표준과장",
+   "layer": "현직-실무",
+   "issue": "기계융합·로봇 표준",
+   "source_url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/65908a46506681816647f6729d2fe455",
+   "date": "2026-11-27",
+   "contact": "",
+   "note": "산업통상부 보도자료 책임자란(AI 로봇 데이터 KS); 2026-12-16 수열원 히트펌프 보도도 기계융합산업표준과",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박해범",
+   "org": "국가기술표준원",
+   "title": "제품안전정책국 제품안전정보과장",
+   "layer": "현직-실무",
+   "issue": "제품안전정보·위해제품",
+   "source_url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/579071b0c43fd0782365c695249442a4/778bdbf5db9ced7c8fd52756c00bf0cd",
+   "date": "2026-12-01",
+   "contact": "",
+   "note": "산업통상부 보도자료 책임자란(온열피복 안전 캠페인)",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정병락",
+   "org": "국가기술표준원",
+   "title": "기술규제대응국 무역기술장벽협상과장",
+   "layer": "현직-실무",
+   "issue": "WTO TBT·무역기술장벽 협상",
+   "source_url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/6b90f46980c2219b0c828357e850f076",
+   "date": "2026-11-13",
+   "contact": "",
+   "note": "산업통상부 보도자료 책임자란(WTO TBT 위원회)",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍순파",
+   "org": "국가기술표준원",
+   "title": "적합성정책국 계량측정제도과장",
+   "layer": "현직-실무",
+   "issue": "계량·측정제도",
+   "source_url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/cba5fc5c9ffa6cd050911aa4436573ba",
+   "date": "2026-09-08",
+   "contact": "",
+   "note": "산업통상부 보도자료 책임자란(계량법 개정안); 2025-11-29 인증산업진흥과장 직무대리 겸임 이력",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "배진한",
+   "org": "국가기술표준원",
+   "title": "표준정책국 산업표준혁신과장",
+   "layer": "현직-실무",
+   "issue": "KS인증·산업표준화법",
+   "source_url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/ac17c43ff163ca7657cca0219304306a",
+   "date": "2026-09-08",
+   "contact": "",
+   "note": "산업통상부 보도자료 책임자란(산업표준화법 개정)",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이용현",
+   "org": "국가기술표준원",
+   "title": "적합성정책국 인증산업진흥과장",
+   "layer": "현직-실무",
+   "issue": "신기술·신제품 인증",
+   "source_url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/eddf6ddca362e023a114533402994897",
+   "date": "2026-05-17",
+   "contact": "",
+   "note": "산업통상부 보도자료 책임자란(신기술·신제품 인증); 이후 교체 여부 미확인",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최형기",
+   "org": "국가기술표준원",
+   "title": "제품안전정책국 제품시장관리과장",
+   "layer": "현직-실무",
+   "issue": "제품시장관리·안전성조사",
+   "source_url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/7b3f51686789f777e16ee8d739168d3b/9a9db098b587ee18b321c826f3707a49",
+   "date": "2026-01-13",
+   "contact": "",
+   "note": "산업통상부 보도자료 책임자란(제품 안전성조사 계획); 2026-11-17 보도자료에서는 제품안전정책과 과장(代)로 표기돼 겸임·대행 여부 병기",
+   "from_file": "2026-12-28-1154swarm-govkol-rows.csv"
   }
  ]
 }
