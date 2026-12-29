@@ -1550,14 +1550,15 @@
   "live_edges_delta": 0
  },
  "hostCensus1054_1229": {
-  "note": "상세 대기+웹사이트 3곳(rank1044 대한수면연구학회 sleepnet.or.kr·1045 대한의사학회 medhist.or.kr·1047 대한통합치과학회 kagd.org) 부분확인(게시판 분모 미확인, 전수 아님), 간선 후보 30행 후보층 본간선 합산 금지. source_date 빈칸 19/30(63.3%, 전부 source_no_date, observed_at 30/30 채움) 승격 보류. 부분확인 3/3(1044 공지 406개 중 1페이지, 1045 속페이지 별도 도메인 미접속, 1047 팝업·리다이렉트 불안정), 공식 출처 우회, 유사명 병합 금지. 여섯 쌍 본간선 Δ 전부 0.",
+  "note": "상세 대기+웹사이트 3곳(rank1044 대한수면연구학회 sleepnet.or.kr·1045 대한의사학회 medhist.or.kr·1047 대한통합치과학회 kagd.org) 부분확인(게시판 분모 미확인, 전수 아님), 간선 후보 30행 후보층 본간선 합산 금지. source_date 빈칸 19/30(63.3%, 전부 source_no_date, observed_at source_no_date 19/19만 유효, dated 11건은 규칙 이전 이탈) 승격 보류. 부분확인 3/3(1044 공지 406개 중 1페이지, 1045 속페이지 별도 도메인 미접속, 1047 팝업·리다이렉트 불안정), 공식 출처 우회, 유사명 병합 금지. 여섯 쌍 본간선 Δ 전부 0.",
   "hosts": 3,
   "edge_candidate_rows": 30,
-  "date_empty": 17,
-  "live_edges_delta": 0
+  "date_empty": 19,
+  "live_edges_delta": 0,
+  "date_empty_corrected": "2026-12-29 12:54 병목 루프: 17->19 (note 19/30과 일치)"
  },
  "hostCensus1154_1229": {
-  "note": "상세 대기+웹사이트 3곳(rank1051 한국소비자정책교육학회 cope.or.kr·1053 한국화재소방학회 kifse.or.kr·1054 한국화훼학회 ksfs.kr) 부분확인(공홈 3곳 직접 접속 실패: IP차단2·네트워크오류1, 게시판 분모 미확인 0페이지, 검색색인 보완, 전수 아님), 간선 후보 30행 후보층 본간선 합산 금지. source_date 빈칸 13/30 전부 source_no_date, observed_at 30/30. 여섯 쌍 본간선 Δ 전부 0.",
+  "note": "상세 대기+웹사이트 3곳(rank1051 한국소비자정책교육학회 cope.or.kr·1053 한국화재소방학회 kifse.or.kr·1054 한국화훼학회 ksfs.kr) 부분확인(공홈 3곳 직접 접속 실패: IP차단2·네트워크오류1, 게시판 분모 미확인 0페이지, 검색색인 보완, 전수 아님), 간선 후보 30행 후보층 본간선 합산 금지. source_date 빈칸 13/30 전부 source_no_date, observed_at source_no_date 13/13만 유효, dated 17건은 규칙 이전 이탈. 여섯 쌍 본간선 Δ 전부 0.",
   "hosts": 3,
   "edge_candidate_rows": 30,
   "date_empty": 13,
