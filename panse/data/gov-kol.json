@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-29 07:54 KST",
-  "total_rows": 2395,
+  "generatedAt": "2026-12-29 08:54 KST",
+  "total_rows": 2415,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 1500,
+   "현직-실무": 1520,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -24,11 +24,11 @@
     51
    ],
    [
-    "공정거래위원회",
-    47
+    "국토교통부",
+    49
    ],
    [
-    "국토교통부",
+    "공정거래위원회",
     47
    ],
    [
@@ -40,6 +40,10 @@
     47
    ],
    [
+    "기후에너지환경부",
+    43
+   ],
+   [
     "문화체육관광부",
     41
    ],
@@ -48,12 +52,8 @@
     40
    ],
    [
-    "기후에너지환경부",
-    37
-   ],
-   [
     "고용노동부",
-    35
+    36
    ],
    [
     "농림축산식품부",
@@ -107,11 +107,15 @@
    ],
    [
     "국토교통부",
-    44
+    46
    ],
    [
     "보건복지부",
     44
+   ],
+   [
+    "기후에너지환경부",
+    40
    ],
    [
     "한국도로공사",
@@ -130,12 +134,8 @@
     36
    ],
    [
-    "기후에너지환경부",
-    34
-   ],
-   [
     "고용노동부",
-    33
+    34
    ],
    [
     "교육부",
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 2032,
-  "current_total": 2035
+  "current_with_source": 2052,
+  "current_total": 2055
  },
  "people": [
   {
@@ -28918,6 +28918,246 @@
    "contact": "",
    "note": "데일리팜 인사 기사(2026-06-30)에서 질병관리청 과장급 전보 충청권질병대응센터장 이동한으로 명시",
    "from_file": "2026-12-29-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "양영우",
+   "org": "경찰청",
+   "title": "광주광역시경찰청장",
+   "layer": "현직-실무",
+   "issue": "광주 치안·수사 총괄",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 치안감 전보 기사(2026-09-02)에서 광주경찰청장 양영우로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최보현",
+   "org": "경찰청",
+   "title": "울산광역시경찰청장",
+   "layer": "현직-실무",
+   "issue": "울산 치안·수사 총괄",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 치안감 전보 기사(2026-09-02)에서 울산경찰청장 최보현으로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이승협",
+   "org": "경찰청",
+   "title": "경기도북부경찰청장",
+   "layer": "현직-실무",
+   "issue": "경기북부 치안·수사 총괄",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 치안감 전보 기사(2026-09-02)에서 경기북부경찰청장 이승협으로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "곽병우",
+   "org": "경찰청",
+   "title": "강원특별자치도경찰청장",
+   "layer": "현직-실무",
+   "issue": "강원 치안·수사 총괄",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 치안감 전보 기사(2026-09-02)에서 강원경찰청장 곽병우로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박종섭",
+   "org": "경찰청",
+   "title": "충청북도경찰청장",
+   "layer": "현직-실무",
+   "issue": "충북 치안·수사 총괄",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 치안감 전보 기사(2026-09-02)에서 충북경찰청장 박종섭으로 명시; 국가기술표준원 박종섭과 동명이인으로 병합 금지",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "신효섭",
+   "org": "경찰청",
+   "title": "전북특별자치도경찰청장",
+   "layer": "현직-실무",
+   "issue": "전북 치안·수사 총괄",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 치안감 전보 기사(2026-09-02)에서 전북경찰청장 신효섭으로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김호승",
+   "org": "경찰청",
+   "title": "전라남도경찰청장",
+   "layer": "현직-실무",
+   "issue": "전남 치안·수사 총괄",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 치안감 전보 기사(2026-09-02)에서 전남경찰청장 김호승으로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이재영",
+   "org": "경찰청",
+   "title": "경상남도경찰청장",
+   "layer": "현직-실무",
+   "issue": "경남 치안·수사 총괄",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 치안감 전보 기사(2026-09-02)에서 경남경찰청장 이재영으로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김병찬",
+   "org": "경찰청",
+   "title": "제주특별자치도경찰청장",
+   "layer": "현직-실무",
+   "issue": "제주 치안·수사 총괄",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 치안감 전보 기사(2026-09-02)에서 제주경찰청장 김병찬으로 명시; 한국관광공사 상임감사 김병찬과 동명이인으로 병합 금지",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이승환",
+   "org": "기후에너지환경부",
+   "title": "한강유역환경청장",
+   "layer": "현직-실무",
+   "issue": "수도권 식수원·유해화학물질·지정폐기물 관리",
+   "source_url": "https://mcee.go.kr/hg/web/board/read.do;jsessionid=lfuD2NdPcwbiX58z41NrZEZb7a1ju7ec8aYyQAij.mehome2?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=1283&orgCd=&boardId=1903630&boardMasterId=339&boardCategoryId=&decorator=",
+   "date": "2026-09-07",
+   "contact": "",
+   "note": "기후에너지환경부 공식 인터뷰 게시(투데이에너지 2026-09-07 인터뷰)에서 이승환 한강유역환경청장으로 명시; 헌법재판소 수석부장연구관 이승환과 동명이인으로 병합 금지",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이형섭",
+   "org": "기후에너지환경부",
+   "title": "낙동강유역환경청장",
+   "layer": "현직-실무",
+   "issue": "낙동강 수계 물관리·환경관리",
+   "source_url": "https://eng.mcee.go.kr/ndg/web/board/read.do;jsessionid=8RX_gI3Fi8eAfLa_iVXKOF87nws_XqcW46ZyqdPu.mehome2?pagerOffset=70&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=3290&orgCd=&boardMasterId=157&boardCategoryId=&boardId=1861620&decorator=",
+   "date": "2026-05-04",
+   "contact": "",
+   "note": "기후에너지환경부 공식 보도자료(등록 2026-05-04)에서 제39대 낙동강유역환경청장 이형섭 부임으로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "마재정",
+   "org": "기후에너지환경부",
+   "title": "금강유역환경청장",
+   "layer": "현직-실무",
+   "issue": "금강 수계 물관리·수해 예방",
+   "source_url": "https://mcee.go.kr/home/web/board/read.do;jsessionid=lRgLOZLEZHkdPx5bASAm_Giv2BHnFxoI5_w0pccG.mehome2?pagerOffset=190&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=10527&orgCd=&boardMasterId=22&boardCategoryId=&boardId=1860040&decorator=",
+   "date": "2026-04-24",
+   "contact": "",
+   "note": "기후에너지환경부 공식 인사발령 통지(2026-04-24자)에서 금강유역환경청장에 마재정 보임으로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김영민",
+   "org": "기후에너지환경부",
+   "title": "영산강유역환경청장",
+   "layer": "현직-실무",
+   "issue": "영산강·섬진강 수계 물관리·환경관리",
+   "source_url": "https://www.mcee.go.kr/ysg/web/board/read.do;jsessionid=kQp2NbnwAdFKq1iPa_XxtyPkNHQjtG1xDrgEJmYu.mehome2?pagerOffset=50&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=4291&orgCd=&boardMasterId=310&boardCategoryId=592&boardId=1858250&decorator=",
+   "date": "2026-04-17",
+   "contact": "",
+   "note": "기후에너지환경부 공식 보도자료(등록 2026-04-17)에서 제35대 김영민 영산강유역환경청장 취임으로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "차은철",
+   "org": "기후에너지환경부",
+   "title": "전북지방환경청장",
+   "layer": "현직-실무",
+   "issue": "전북 환경관리·새만금 유역관리",
+   "source_url": "https://mcee.go.kr/smg/web/board/read.do;jsessionid=WOCqgCpSue6I0xxsfstkaW8KPJTXsbIHcXxt3zA2.mehome1?pagerOffset=0&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=&orgCd=&boardId=1890620&boardMasterId=292&boardCategoryId=&decorator=",
+   "date": "2026-09-14",
+   "contact": "",
+   "note": "기후에너지환경부 공식 보도자료(등록 2026-09-14)에서 차은철 제27대 전북지방환경청장 취임으로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박소영",
+   "org": "기후에너지환경부",
+   "title": "원주지방환경청장",
+   "layer": "현직-실무",
+   "issue": "강원·충북 환경관리·하천관리",
+   "source_url": "https://niwdc.mcee.go.kr/wonju/web/board/read.do?menuId=1056&boardId=1903680&boardMasterId=258&condition.hideCate=1",
+   "date": "2026-11-04",
+   "contact": "",
+   "note": "기후에너지환경부 원주지방환경청 공식 보도자료(등록 2026-11-04)에서 원주지방환경청(청장 박소영)으로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정구현",
+   "org": "국가데이터처",
+   "title": "호남지방데이터청장",
+   "layer": "현직-실무",
+   "issue": "광주·전남북·제주 지역통계 생산",
+   "source_url": "https://mods.go.kr/boardDownload.es?bid=5149&list_no=444128&seq=3",
+   "date": "2026-03-19",
+   "contact": "",
+   "note": "국가데이터처 공식 보도자료(보도시점 2026-03-19)에서 호남지방데이터청(청장 정구현)으로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안형익",
+   "org": "국가데이터처",
+   "title": "동북지방데이터청장",
+   "layer": "현직-실무",
+   "issue": "대구·경북·강원 지역통계 생산",
+   "source_url": "https://mods.go.kr/boardDownload.es?bid=12041&list_no=443874&seq=3",
+   "date": "2026-03-06",
+   "contact": "",
+   "note": "국가데이터처 공식 보도자료(보도시점 2026-03-06)에서 안형익 동북지방데이터청장으로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이상일",
+   "org": "국토교통부",
+   "title": "대전지방국토관리청장",
+   "layer": "현직-실무",
+   "issue": "충청권 국도 건설·유지관리·건설안전",
+   "source_url": "https://newspim.com/news/view/20260327000438",
+   "date": "2026-03-27",
+   "contact": "",
+   "note": "뉴스핌 인사 기사(2026-03-27)에서 이상일 제42대 대전지방국토관리청장 취임으로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이우제",
+   "org": "국토교통부",
+   "title": "부산지방국토관리청장",
+   "layer": "현직-실무",
+   "issue": "영남권 국도 건설·유지관리·건설안전",
+   "source_url": "https://viva100.com/article/20260413500983",
+   "date": "2026-04-13",
+   "contact": "",
+   "note": "브릿지경제 인사 기사(2026-04-13)에서 국토교통부 국장급 전보 부산지방국토관리청장 이우제로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "권태성",
+   "org": "고용노동부",
+   "title": "서울지방고용노동청장",
+   "layer": "현직-실무",
+   "issue": "서울 근로감독·고용서비스·산업안전",
+   "source_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092758",
+   "date": "2026-12-08",
+   "contact": "",
+   "note": "신아일보 기사(2026-12-08)에서 권태성 서울지방고용노동청장으로 명시",
+   "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
   }
  ]
 }
