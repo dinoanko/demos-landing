@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-29 10:54 KST",
+ "generatedAt": "2026-12-29 10:59 KST",
  "orgsTotal": 9809,
  "websiteHeld": 2112,
  "status": {
   "완료": 91,
-  "대기": 7758,
+  "대기": 7755,
   "채널부분-재순회대기": 164,
   "배정": 54,
-  "심층부분-재순회대기": 267,
+  "심층부분-재순회대기": 270,
   "채널조사완료-심층대기": 2,
   "주소확보-순회대기": 1473
  },
@@ -2499,5 +2499,40 @@
   "status_changed": 6,
   "unmatched_orgs": 0,
   "note": "09:54 병합 뒤 sync_queue_from_ledger 1회 실행(안코 10:03·10:53 요청). 심층부분 261->267, 대기 ledger 7758, status 합 9809 일치, exit 0."
+ },
+ "swarm1054_1229": {
+  "org_hosts": 3,
+  "org_candidate_rows": 30,
+  "org_date_empty": 17,
+  "social_delta": 20,
+  "social_total": 4175,
+  "govkol_delta": 20,
+  "govkol_total": 2455,
+  "govkol_adj": 0,
+  "approval_pending": 0,
+  "new_hosts": 3,
+  "six_pair_delta": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "note": "상세 대기 3곳(rank1030·1038·1040) 부분확인 완료 91 유지, 대기 7761→7758·심층부분 264→267, observed_at 30/30 채움(회귀 해소). 경찰청7·고용노동부6·국가데이터처3·국토교통부3·기후에너지환경부1 20행 신규(전부 현직-실무, 겹침 0), 직무대리 2곳 공석 추정 기록. 소셜 +20(4175→4175) 언급간선 +6(3288→3288)."
+ },
+ "sync1059": {
+  "queue_status_synced": 3,
+  "unmatched_orgs": 0,
+  "ledger_status": {
+   "완료": 91,
+   "심층부분-재순회대기": 270,
+   "채널부분-재순회대기": 164,
+   "배정": 54,
+   "채널조사완료-심층대기": 2,
+   "대기": 7755,
+   "주소확보-순회대기": 1473
+  },
+  "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
  }
 }
