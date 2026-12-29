@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30 05:54 KST",
+ "generatedAt": "2026-12-30 06:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1685,6 +1685,13 @@
  },
  "hostCensus0554_1230": {
   "note": "상세 대기+웹사이트 3곳(rank1150 한국사이코드라마.소시오드라마학회 www.kpsychodrama.com 공홈 fetch 실패 대체 출처, 1152 한국보건의료기술평가학회 www.kahta.or.kr 공홈 직접확인, 1154 한국인공지능융합기술학회 www.kaicts.or.kr 공홈 직접확인) 확인 11행/부분 19행, 게시판 전체 분모 3/3 미확인(전수 아님), 간선 후보 30행 후보층 본간선 합산 금지. source_date 빈칸 11/30 전부 source_no_date, observed_at 빈칸행 11/11. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 30,
+  "date_empty": 11,
+  "live_edges_delta": 0
+ },
+ "hostCensus0654_1230": {
+  "note": "상세 대기+웹사이트 3곳(rank1162 사단법인 한국국제농업개발학회 www.eksia.com 공홈 IP차단 대체 출처, 1167 한국농업기계학회 www.ksam76.or.kr 공홈 fetch 타임아웃 대체 출처, 1168 한국소비자·광고심리학회 www.kscap.co.kr 공홈 메인 직접확인) 확인 6행/부분 24행, 게시판 전체 분모 3/3 미확인(전수 아님), 간선 후보 30행 후보층 본간선 합산 금지. source_date 빈칸 11/30 전부 source_no_date, observed_at 빈칸행 11/11. 여섯 쌍 본간선 Δ 전부 0.",
   "hosts": 3,
   "edge_candidate_rows": 30,
   "date_empty": 11,
