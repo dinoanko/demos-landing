@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29 22:54 KST",
+ "generatedAt": "2026-12-29 23:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1639,6 +1639,13 @@
   "hosts": 3,
   "edge_candidate_rows": 30,
   "date_empty": 17,
+  "live_edges_delta": 0
+ },
+ "hostCensus2354_1229": {
+  "note": "상세 대기+웹사이트 3곳(rank1116 한국일본사상사학회 www.kajt.co.kr 공홈 IP 차단으로 KCI 등 대체, 1119 한국전략경영학회 www.krsms.org 공홈 학회장 인사말·임원 명단·학술대회 게시판 확인, 1123 한국제임스조이스학회 www.joycesociety.or.kr 공홈 접속 실패로 KCI·ScholarWorks 대체) 확인 7행/부분 23행, 게시판 전체 분모 3/3 미확인(전수 아님), 간선 후보 30행 후보층 본간선 합산 금지. source_date 빈칸 19/30 전부 source_no_date, observed_at 빈칸행 19/19. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 30,
+  "date_empty": 19,
   "live_edges_delta": 0
  }
 }
