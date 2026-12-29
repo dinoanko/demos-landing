@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-29 12:54 KST",
-  "total_rows": 2495,
+  "generatedAt": "2026-12-29 13:54 KST",
+  "total_rows": 2515,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 1600,
+   "현직-실무": 1620,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -80,12 +80,12 @@
     30
    ],
    [
-    "최저임금위원회",
+    "과학기술정보통신부",
     29
    ],
    [
-    "과학기술정보통신부",
-    28
+    "최저임금위원회",
+    29
    ],
    [
     "경찰청",
@@ -166,17 +166,17 @@
     26
    ],
    [
-    "금융위원회",
+    "과학기술정보통신부",
     26
    ],
    [
-    "과학기술정보통신부",
-    25
+    "금융위원회",
+    26
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 2132,
-  "current_total": 2135
+  "current_with_source": 2152,
+  "current_total": 2155
  },
  "people": [
   {
@@ -30118,6 +30118,246 @@
    "contact": "",
    "note": "2026-12-28 인사종합; 인천시선거관리위원회 사무처장",
    "from_file": "2026-12-29-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "지은경",
+   "org": "과학기술정보통신부",
+   "title": "정보보호기획과장",
+   "layer": "현직-실무",
+   "issue": "정보보호 정책 기획",
+   "source_url": "https://www.etnews.com/20261228000145",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "2026-12-28 인사 보도 3급 승진 정보보호기획과장. 같은 보도 성과평가정책국장 서경춘은 기존 적재로 제외",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안희정",
+   "org": "금융보안원",
+   "title": "총무부 부서장",
+   "layer": "현직-실무",
+   "issue": "금융보안원 총무·경영지원",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "2026-12-28 2027년 조직개편·정기인사 신임 부서장",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정재식",
+   "org": "금융보안원",
+   "title": "정보보호실 부서장",
+   "layer": "현직-실무",
+   "issue": "자체 정보보호·CISO 조직",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "신임 부서장. 팀장에서 정보보호실장으로 발탁 보도. 정보보호실 부서 단위 확대",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이신일",
+   "org": "금융보안원",
+   "title": "IT정보부 부서장",
+   "layer": "현직-실무",
+   "issue": "IT시스템 개발·운영",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "신임 부서장. IT정보부 금융AI보안연구소 편제 보도",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "황종모",
+   "org": "금융보안원",
+   "title": "기획부 부서장",
+   "layer": "현직-실무",
+   "issue": "금융보안 기획",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "부서 이동 부서장",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍시환",
+   "org": "금융보안원",
+   "title": "보안위협대응센터 부서장",
+   "layer": "현직-실무",
+   "issue": "보안위협 대응·침해사고조사·보안관제",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "부서 이동 부서장. 보안위협대응본부 체제 개편",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "장재환",
+   "org": "금융보안원",
+   "title": "정보보호인증실 부서장",
+   "layer": "현직-실무",
+   "issue": "정보보호 인증·평가",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "부서 이동 부서장",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "유재필",
+   "org": "금융보안원",
+   "title": "금융플랫폼평가부 부서장",
+   "layer": "현직-실무",
+   "issue": "클라우드·핀테크·신원인증 평가",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "부서 이동 부서장. 디지털인증평가부·클라우드평가부 통합 금융플랫폼평가부",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이수미",
+   "org": "금융보안원",
+   "title": "개인정보평가부 부서장",
+   "layer": "현직-실무",
+   "issue": "개인정보 평가",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "부서 이동 부서장",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "서호진",
+   "org": "금융보안원",
+   "title": "AI보안지원센터 부서장",
+   "layer": "현직-실무",
+   "issue": "AI 보안위협 연구·지원",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "부서 이동 부서장. 보안연구부·AI보안총괄부 통합 AI보안지원센터",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "고규만",
+   "org": "금융보안원",
+   "title": "금융보안교육센터 부서장",
+   "layer": "현직-실무",
+   "issue": "금융보안 교육",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "부서 유임 부서장. 부서장 17명 중 8명 유임 보도",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김기철",
+   "org": "금융보안원",
+   "title": "침해대응부 부서장",
+   "layer": "현직-실무",
+   "issue": "침해사고 대응·조사",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "부서 유임 부서장",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김신영",
+   "org": "금융보안원",
+   "title": "보안평가부 부서장",
+   "layer": "현직-실무",
+   "issue": "취약점 분석·보안 평가",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "부서 유임 부서장",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "유정각",
+   "org": "금융보안원",
+   "title": "RED IRIS부 부서장",
+   "layer": "현직-실무",
+   "issue": "모의해킹·RED IRIS",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "부서 유임 부서장. 모의해킹 조직 부서 승격 보도",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "허세경",
+   "org": "금융보안원",
+   "title": "디지털자산실 부서장",
+   "layer": "현직-실무",
+   "issue": "디지털자산 보안",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "부서 유임 부서장",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이혁준",
+   "org": "금융보안원",
+   "title": "AI혁신부 부서장",
+   "layer": "현직-실무",
+   "issue": "AI 혁신·보안",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "부서 유임 부서장",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "유영록",
+   "org": "금융보안원",
+   "title": "ASAP실 부서장",
+   "layer": "현직-실무",
+   "issue": "ASAP 보안 지원",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "부서 유임 부서장",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김동진",
+   "org": "금융보안원",
+   "title": "팀장",
+   "layer": "현직-실무",
+   "issue": "금융보안 실무",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "신임 팀장. 소속 팀 원문 미표기. 공채 1기 최초 팀장 발탁 4명 중 1명",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "서상헌",
+   "org": "금융보안원",
+   "title": "팀장",
+   "layer": "현직-실무",
+   "issue": "금융보안 실무",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "신임 팀장. 소속 팀 원문 미표기. 공채 1기 최초 팀장 발탁 4명 중 1명",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김민성",
+   "org": "금융보안원",
+   "title": "팀장",
+   "layer": "현직-실무",
+   "issue": "금융보안 실무",
+   "source_url": "https://www.bikorea.net/news/articleView.html?idxno=48210",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "신임 팀장. 소속 팀 원문 미표기. 동명이인 주의: 기존 국무조정실 민관합동규제합리화추진단 부단장 김민성과 별개 인물로 병합 금지",
+   "from_file": "2026-12-29-1354swarm-govkol-rows.csv"
   }
  ]
 }
