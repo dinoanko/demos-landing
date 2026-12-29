@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29 14:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-29 14:54 KST 델타 +20건 병합(4235→4255), 언급간선 +14, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-29 15:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-29 15:54 KST 델타 +20건 병합(4255→4275), 언급간선 +17, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 547,
+   "collected": 550,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2646,
+   "collected": 2659,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 927,
+   "collected": 931,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,10 +102,10 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 276,
+   "posts": 281,
    "platforms": {
-    "facebook": 65,
-    "instagram": 166,
+    "facebook": 67,
+    "instagram": 169,
     "threads": 36,
     "youtube": 9
    },
@@ -114,14 +114,14 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 110,
-    "우려": 68,
-    "반대": 6,
+    "해설": 112,
+    "우려": 70,
+    "반대": 7,
     "찬성": 12,
     "중립": 1
    },
-   "likes_known": 33009,
-   "comments_known": 3208,
+   "likes_known": 35632,
+   "comments_known": 3672,
    "top": [
     {
      "id": "soc-2914",
@@ -177,10 +177,10 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 226,
+   "posts": 231,
    "platforms": {
-    "instagram": 103,
-    "threads": 67,
+    "instagram": 107,
+    "threads": 68,
     "facebook": 51,
     "youtube": 5
    },
@@ -189,13 +189,13 @@
     "concern": 10,
     "against": 1,
     "우려": 25,
-    "해설": 136,
+    "해설": 141,
     "반대": 2,
     "찬성": 6,
     "중립": 1
    },
-   "likes_known": 24979,
-   "comments_known": 2563,
+   "likes_known": 25175,
+   "comments_known": 2566,
    "top": [
     {
      "id": "soc-0008",
@@ -392,9 +392,9 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 187,
+   "posts": 192,
    "platforms": {
-    "instagram": 131,
+    "instagram": 136,
     "facebook": 38,
     "threads": 17,
     "youtube": 1
@@ -403,13 +403,13 @@
     "neutral": 18,
     "concern": 21,
     "찬성": 6,
-    "해설": 74,
-    "우려": 63,
+    "해설": 75,
+    "우려": 67,
     "중립": 4,
     "반대": 1
    },
-   "likes_known": 122045,
-   "comments_known": 9936,
+   "likes_known": 124755,
+   "comments_known": 10240,
    "top": [
     {
      "id": "soc-0026",
@@ -5031,22 +5031,22 @@
   },
   {
    "issue": "스테이블코인",
-   "posts": 34,
+   "posts": 39,
    "platforms": {
     "youtube": 6,
-    "threads": 6,
-    "instagram": 17,
-    "facebook": 5
+    "threads": 8,
+    "instagram": 18,
+    "facebook": 7
    },
    "stance": {
     "neutral": 4,
     "concern": 2,
-    "해설": 22,
-    "우려": 4,
+    "해설": 25,
+    "우려": 6,
     "반대": 2
    },
-   "likes_known": 2739,
-   "comments_known": 79,
+   "likes_known": 2933,
+   "comments_known": 98,
    "top": [
     {
      "id": "soc-d0254-0001",
@@ -77799,6 +77799,357 @@
    ],
    "checked": "2026-12-29",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-001",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "한국청소년활동진흥원",
+   "date": "2026-03-12",
+   "title": "인공지능 기본법 시행 관련 AI 안전 활용 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 12,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DVxqt9TkbwW/",
+   "mentions": [
+    "한국청소년활동진흥원"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-002",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "대한민국 방송미디어통신위원회(방미통위)",
+   "date": "2026-01-20",
+   "title": "AI 사업자 이용자보호 가이드북 발간 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 13,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DTuMs-4AQ0n/",
+   "mentions": [
+    "방송미디어통신위원회"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-003",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "lifeplan",
+   "date": "2026-12-01",
+   "title": "인공지능 기본법과 윤리 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgZNPTrqH11/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-004",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-11-29",
+   "title": "AI 법 생활 판정소 기본법 조항 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.threads.com/@korea.ai.law/post/DgT0JUkgu-4",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-005",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "황정아",
+   "date": "2025-08-08",
+   "title": "AI 입법연구포럼 국회 세미나 AI 기본법 발전 방향",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 170,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DNFzLJ_P-r-/",
+   "mentions": [
+    "황정아"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-006",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "법무법인 위온",
+   "date": "2026-12-17",
+   "title": "대법원 중대재해처벌법 적용범위 판결 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DhCTfy7ARjo/",
+   "mentions": [
+    "법무법인 위온"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-007",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "스브스뉴스",
+   "date": "2026-04-30",
+   "title": "산업재해 사망 노동자 추모 집회",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 170,
+   "comments": 19,
+   "url": "https://www.instagram.com/p/DXwIsLSj2Qn/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-008",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "황교안 Hwang Kyo-ahn",
+   "date": "2026-07-16",
+   "title": "노란봉투법 총파업 민주노총 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 500,
+   "comments": 24,
+   "url": "https://www.facebook.com/promisehwang/posts/pfbid0ie7QfCA97VhLGbZhAwEwfjq7hYX474iTamJDdLy5Gxg8UdmUgGXaTuDPTmdjQkFUl",
+   "mentions": [
+    "민주노총",
+    "황교안"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-009",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "비주얼매거진",
+   "date": "2025-07-29",
+   "title": "노란봉투법 노동조합법 2·3조 개정 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1100,
+   "comments": 290,
+   "url": "https://www.instagram.com/p/DMq8CsrBm4G/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-010",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "송영길",
+   "date": "2026-07-25",
+   "title": "군산 조선소 노동자 사망 사고 애도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 850,
+   "comments": 130,
+   "url": "https://www.facebook.com/songyounggil63/posts/pfbid02pMQwikzjSGoHoskjQbVs2vKwSA15EJ6nYZ956oBkqFz5niCAxE1RQd4pEXAQbb3Tl",
+   "mentions": [
+    "송영길"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-011",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "헤이뉴스 Hey.News.JTBC",
+   "date": "2025-12-29",
+   "title": "쿠팡 정보유출 1인당 5만 원 구매이용권 보상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 760,
+   "comments": 170,
+   "url": "https://www.instagram.com/p/DS1CqfsE4Ia/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-012",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2026-12-11",
+   "title": "롯데온 데이터 유출 뉴스 그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 200,
+   "comments": 10,
+   "url": "https://www.instagram.com/p/Dgyo6d8oIxG/",
+   "mentions": [
+    "롯데온"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-013",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "생활꿀통",
+   "date": "2025-09-19",
+   "title": "롯데카드 해킹 사고 요약",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1000,
+   "comments": 93,
+   "url": "https://www.instagram.com/p/DOxCvMTj5O4/",
+   "mentions": [
+    "롯데카드",
+    "SK텔레콤"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-014",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "헤이뉴스 Hey.News.JTBC",
+   "date": "2025-09-18",
+   "title": "롯데카드 297만 회원 정보 유출 전액 보상 방침",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 640,
+   "comments": 26,
+   "url": "https://www.instagram.com/p/DOuz1kPk6uK/",
+   "mentions": [
+    "롯데카드"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-015",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "KTV 국민방송",
+   "date": "2025-09-18",
+   "title": "롯데카드 해킹 297만 명 정보 유출 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 110,
+   "comments": 5,
+   "url": "https://www.instagram.com/reel/DOvbFsfERCq/",
+   "mentions": [
+    "롯데카드"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-016",
+   "issue": "스테이블코인",
+   "platform": "facebook",
+   "author": "임이자",
+   "date": "2026-10-12",
+   "title": "국정감사 한국은행 총재 스테이블코인 안전성 질의",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 120,
+   "comments": 6,
+   "url": "https://www.facebook.com/reel/1079929634906389/",
+   "mentions": [
+    "임이자",
+    "한국은행"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-017",
+   "issue": "스테이블코인",
+   "platform": "threads",
+   "author": "진현수",
+   "date": "2026-06-20",
+   "title": "USDT 테더 거래 위험 경고",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 45,
+   "comments": 10,
+   "url": "https://www.threads.com/@coin_lawyer/post/DZyxn2CHWLg",
+   "mentions": [
+    "테더"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-018",
+   "issue": "스테이블코인",
+   "platform": "threads",
+   "author": "BSCN",
+   "date": "2026-12-29",
+   "title": "GENIUS Act USDT 미국 거래소 거래 금지 예고",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@bscncrypto/post/DhgklEQoVhb",
+   "mentions": [
+    "테더"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-019",
+   "issue": "스테이블코인",
+   "platform": "instagram",
+   "author": "경제냥이 | 재테크툰",
+   "date": "2025-06-23",
+   "title": "한국 스테이블코인 준비 만화 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 29,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DLOhBIWTWlw/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-020",
+   "issue": "스테이블코인",
+   "platform": "facebook",
+   "author": "블록체인투데이",
+   "date": "2026-11-28",
+   "title": "원화 스테이블코인 서울 일러스트 게시물",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/blockchaintoday.co.kr/posts/pfbid0mEaYzJUB92Z3hnrzrfpQxL5R3LPwoTKMAyfE3Y1P1S8JxPLPQk1rJ3TL3ncZJAKl",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -107960,14 +108311,167 @@
    "platform": "threads",
    "date": "2026-12-10",
    "url": "https://www.threads.com/@btcpentagon/post/DgweSIGgcUR"
+  },
+  {
+   "from_": "한국청소년활동진흥원",
+   "to": "한국청소년활동진흥원",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2026-03-12",
+   "url": "https://www.instagram.com/p/DVxqt9TkbwW/"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회(방미통위)",
+   "to": "방송미디어통신위원회",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2026-01-20",
+   "url": "https://www.instagram.com/p/DTuMs-4AQ0n/"
+  },
+  {
+   "from_": "황정아",
+   "to": "황정아",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2025-08-08",
+   "url": "https://www.instagram.com/p/DNFzLJ_P-r-/"
+  },
+  {
+   "from_": "법무법인 위온",
+   "to": "법무법인 위온",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/p/DhCTfy7ARjo/"
+  },
+  {
+   "from_": "황교안 Hwang Kyo-ahn",
+   "to": "민주노총",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "date": "2026-07-16",
+   "url": "https://www.facebook.com/promisehwang/posts/pfbid0ie7QfCA97VhLGbZhAwEwfjq7hYX474iTamJDdLy5Gxg8UdmUgGXaTuDPTmdjQkFUl"
+  },
+  {
+   "from_": "황교안 Hwang Kyo-ahn",
+   "to": "황교안",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "date": "2026-07-16",
+   "url": "https://www.facebook.com/promisehwang/posts/pfbid0ie7QfCA97VhLGbZhAwEwfjq7hYX474iTamJDdLy5Gxg8UdmUgGXaTuDPTmdjQkFUl"
+  },
+  {
+   "from_": "송영길",
+   "to": "송영길",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "date": "2026-07-25",
+   "url": "https://www.facebook.com/songyounggil63/posts/pfbid02pMQwikzjSGoHoskjQbVs2vKwSA15EJ6nYZ956oBkqFz5niCAxE1RQd4pEXAQbb3Tl"
+  },
+  {
+   "from_": "헤이뉴스 Hey.News.JTBC",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-12-29",
+   "url": "https://www.instagram.com/p/DS1CqfsE4Ia/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "롯데온",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-12-11",
+   "url": "https://www.instagram.com/p/Dgyo6d8oIxG/"
+  },
+  {
+   "from_": "생활꿀통",
+   "to": "롯데카드",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-09-19",
+   "url": "https://www.instagram.com/p/DOxCvMTj5O4/"
+  },
+  {
+   "from_": "생활꿀통",
+   "to": "SK텔레콤",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-09-19",
+   "url": "https://www.instagram.com/p/DOxCvMTj5O4/"
+  },
+  {
+   "from_": "헤이뉴스 Hey.News.JTBC",
+   "to": "롯데카드",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-09-18",
+   "url": "https://www.instagram.com/p/DOuz1kPk6uK/"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "롯데카드",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-09-18",
+   "url": "https://www.instagram.com/reel/DOvbFsfERCq/"
+  },
+  {
+   "from_": "임이자",
+   "to": "임이자",
+   "rel": "mentions",
+   "issue": "스테이블코인",
+   "platform": "facebook",
+   "date": "2026-10-12",
+   "url": "https://www.facebook.com/reel/1079929634906389/"
+  },
+  {
+   "from_": "임이자",
+   "to": "한국은행",
+   "rel": "mentions",
+   "issue": "스테이블코인",
+   "platform": "facebook",
+   "date": "2026-10-12",
+   "url": "https://www.facebook.com/reel/1079929634906389/"
+  },
+  {
+   "from_": "진현수",
+   "to": "테더",
+   "rel": "mentions",
+   "issue": "스테이블코인",
+   "platform": "threads",
+   "date": "2026-06-20",
+   "url": "https://www.threads.com/@coin_lawyer/post/DZyxn2CHWLg"
+  },
+  {
+   "from_": "BSCN",
+   "to": "테더",
+   "rel": "mentions",
+   "issue": "스테이블코인",
+   "platform": "threads",
+   "date": "2026-12-29",
+   "url": "https://www.threads.com/@bscncrypto/post/DhgklEQoVhb"
   }
  ],
  "totals": {
-  "posts": 4255,
+  "posts": 4275,
   "channels": 12,
   "collecting": 4,
-  "edges": 3351,
-  "generatedAt": "2026-12-29 14:54 KST",
-  "last_delta_note": "2026-12-29 14:54 KST {'instagram': 14, 'facebook': 2, 'threads': 4} 신규 20건(AI 기본법·노동/중대재해·개인정보/정보보호·스테이블코인 각 5), 언급간선 +14, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3368,
+  "generatedAt": "2026-12-29 15:54 KST",
+  "last_delta_note": "2026-12-29 15:54 KST {'instagram': 13, 'threads': 3, 'facebook': 4} 신규 20건(AI 기본법·노동/중대재해·개인정보/정보보호·스테이블코인 각 5), 언급간선 +17, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
