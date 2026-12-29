@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29 08:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-29 08:54 KST 델타 +20건 병합(4115→4135), 언급간선 +16, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-29 09:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-29 09:54 KST 델타 +20건 병합(4135→4155), 언급간선 +15, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 525,
+   "collected": 531,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2567,
+   "collected": 2578,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 908,
+   "collected": 911,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,10 +102,10 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 246,
+   "posts": 251,
    "platforms": {
-    "facebook": 60,
-    "instagram": 146,
+    "facebook": 61,
+    "instagram": 150,
     "threads": 31,
     "youtube": 9
    },
@@ -114,14 +114,14 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 95,
-    "우려": 54,
+    "해설": 96,
+    "우려": 58,
     "반대": 6,
     "찬성": 11,
     "중립": 1
    },
-   "likes_known": 24402,
-   "comments_known": 1901,
+   "likes_known": 24968,
+   "comments_known": 1914,
    "top": [
     {
      "id": "soc-2914",
@@ -177,25 +177,25 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 196,
+   "posts": 201,
    "platforms": {
-    "instagram": 89,
-    "threads": 57,
-    "facebook": 45,
+    "instagram": 90,
+    "threads": 60,
+    "facebook": 46,
     "youtube": 5
    },
    "stance": {
     "neutral": 45,
     "concern": 10,
     "against": 1,
-    "우려": 15,
-    "해설": 116,
+    "우려": 17,
+    "해설": 119,
     "반대": 2,
     "찬성": 6,
     "중립": 1
    },
-   "likes_known": 23507,
-   "comments_known": 2475,
+   "likes_known": 23538,
+   "comments_known": 2478,
    "top": [
     {
      "id": "soc-0008",
@@ -316,21 +316,21 @@
   },
   {
    "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-   "posts": 124,
+   "posts": 129,
    "platforms": {
-    "facebook": 35,
-    "instagram": 64,
-    "threads": 22,
+    "facebook": 36,
+    "instagram": 65,
+    "threads": 25,
     "youtube": 3
    },
    "stance": {
-    "해설": 103,
-    "우려": 10,
-    "찬성": 6,
+    "해설": 106,
+    "우려": 11,
+    "찬성": 7,
     "반대": 5
    },
-   "likes_known": 29558,
-   "comments_known": 2697,
+   "likes_known": 29584,
+   "comments_known": 2702,
    "top": [
     {
      "id": "soc-1102",
@@ -392,9 +392,9 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 157,
+   "posts": 162,
    "platforms": {
-    "instagram": 103,
+    "instagram": 108,
     "facebook": 36,
     "threads": 17,
     "youtube": 1
@@ -403,11 +403,11 @@
     "neutral": 18,
     "concern": 21,
     "찬성": 5,
-    "해설": 53,
-    "우려": 56,
+    "해설": 57,
+    "우려": 57,
     "중립": 4
    },
-   "likes_known": 103603,
+   "likes_known": 103650,
    "comments_known": 9023,
    "top": [
     {
@@ -75723,6 +75723,350 @@
    "mentions": [],
    "checked": "2026-12-29",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-001",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "대한민국 no.1 AI 뉴스 | KOREA AI LEADERS NEWS",
+   "date": "2026-05-04",
+   "title": "시행 100일 맞은 AI기본법, 현장은 아직 혼란 중",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DX6COS6FvE2/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-002",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "예방 변호사 l 임호균 변호사",
+   "date": "2026-02-11",
+   "title": "AI 기본법 개발·이용사업자 구분 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 21,
+   "comments": 1,
+   "url": "https://www.threads.com/@lawyer_people/post/DUnlgJpAgVR",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-003",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "이제영",
+   "date": "2026-05-08",
+   "title": "AI 챗봇 서비스 인공지능기본법 의무 적용 질의",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3,
+   "comments": 2,
+   "url": "https://www.threads.com/@now_zer000/post/DYDhsPcE0Wr",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-004",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "안재윤 | AI 업무혁신·영업 실무",
+   "date": "2026-01-23",
+   "title": "AI 생성물 표시 가이드 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.threads.com/@tonyahn_80/post/DT1YzT0E2Lk",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-005",
+   "issue": "AI 기본법",
+   "platform": "facebook",
+   "author": "Maximilian Kolbe",
+   "date": "2026-02-05",
+   "title": "AI 생성물 표시 의무 규정 표 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.facebook.com/yongheon.roh/posts/pfbid02hjYXX4Mgp8ZzuVc1pdZ2hVb56T4PgTMeRTeG4ccvZoavU9CB27Qay89my7kEULPPl",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-006",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "조국혁신당",
+   "date": "2026-10-20",
+   "title": "아리셀 화재 박순관 징역 4년 확정 논평",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 150,
+   "comments": 5,
+   "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid02SXDUPKvyra8WHtM9FZQ8H19rvQE4coazvhqTG1Di7JYCjxxpcgkWdMGfTWuRwHvCl",
+   "mentions": [
+    "조국혁신당",
+    "아리셀"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-007",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "평택맛집 평택카페 안성맛집 안성카페 오산맛집 오산카페",
+   "date": "2026-11-09",
+   "title": "안성 건설현장 사망 산업재해 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 150,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/Dfgn1Xsk7Qd/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-008",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "부산맛집 부산핫플 서면맛집 해운대맛집 광안리맛집 기장맛집 부산데이트 부산나드리",
+   "date": "2026-10-26",
+   "title": "기장 아파트 공사장 11m 추락 사망·대표 집행유예",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 200,
+   "comments": null,
+   "url": "https://www.instagram.com/p/De8VCr8I-uF/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-009",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "강서·마곡·양천 실시간 소식 | 숨은 현금 찾기",
+   "date": "2026-11-30",
+   "title": "60대 하청노동자 사다리 추락 사망 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 38,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DgVMHXpksQw/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-010",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "김주영",
+   "date": "2025-08-14",
+   "title": "민주당 산재예방 TF DL건설 현장 긴급 안전점검",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 28,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DNVEET2ybiV/",
+   "mentions": [
+    "김주영",
+    "DL건설",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-011",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "개인정보보호위원회",
+   "date": "2026-11-12",
+   "title": "개인정보 한컷브리핑 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfoRy6pGvGy/",
+   "mentions": [
+    "개인정보보호위원회"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-012",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "이영연 행정사 가맹거래사",
+   "date": "2026-02-20",
+   "title": "개인정보 관련 행정 안내 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 17,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DU9cyJ5E1-F/",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-013",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "쿠키뉴스",
+   "date": "2026-07-30",
+   "title": "KT 과징금 540억원 부과 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DbZlmTzBWsJ/",
+   "mentions": [
+    "KT",
+    "개인정보보호위원회"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-014",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "시사저널e",
+   "date": "2026-07-30",
+   "title": "KT 해킹·개인정보 과징금 이슈 그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DbaJlY6E0S8/",
+   "mentions": [
+    "KT"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-015",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "개인정보보호위원회",
+   "date": "2026-03-17",
+   "title": "개인정보 처분 관련 브리핑 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 21,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DV-QI5-ilnO/",
+   "mentions": [
+    "개인정보보호위원회"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-016",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "author": "코유부",
+   "date": "2026-01-28",
+   "title": "KRW 스테이블코인 홍보 그래픽",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 10,
+   "comments": 3,
+   "url": "https://www.threads.com/@co.yubu/post/DUChE4_kufd",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-017",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "facebook",
+   "author": "Chung Ji-Yeal",
+   "date": "2026-01-07",
+   "title": "원화코인 합종연횡 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 13,
+   "comments": null,
+   "url": "https://www.facebook.com/chung.jiyeal/posts/pfbid02FMcxgMZ8xp5RAuYkNWT6zfNKT4gnMrTHdWKUPTbMxoFhfzRS5pLBKqttN34aRQaAl",
+   "mentions": [],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-018",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "author": "ernesto lee",
+   "date": "2026-07-21",
+   "title": "하나은행 두나무 지분투자와 스테이블코인 행보",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@vibevault.nesto/post/DbCm0f_mlKO",
+   "mentions": [
+    "하나은행",
+    "두나무"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-019",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "복옥고파파",
+   "date": "2025-12-10",
+   "title": "스테이블코인 주요 쟁점별 입장 비교",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DSEnJBWksgO/",
+   "mentions": [
+    "한국은행"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-020",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "author": "핸디의 헤드라인 너머",
+   "date": "2026-12-21",
+   "title": "카카오페이-코인베이스 원화 스테이블코인 협력 해석",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@handdyoo/post/DhNK-j7CTpD",
+   "mentions": [
+    "카카오페이",
+    "Coinbase"
+   ],
+   "checked": "2026-12-29",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -105128,14 +105472,149 @@
    "platform": "instagram",
    "date": "2026-11-26",
    "url": "https://www.instagram.com/reel/DgMx1rFP5P8/"
+  },
+  {
+   "from_": "조국혁신당",
+   "to": "조국혁신당",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "date": "2026-10-20",
+   "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid02SXDUPKvyra8WHtM9FZQ8H19rvQE4coazvhqTG1Di7JYCjxxpcgkWdMGfTWuRwHvCl"
+  },
+  {
+   "from_": "조국혁신당",
+   "to": "아리셀",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "date": "2026-10-20",
+   "url": "https://www.facebook.com/RebuildingKorea/posts/pfbid02SXDUPKvyra8WHtM9FZQ8H19rvQE4coazvhqTG1Di7JYCjxxpcgkWdMGfTWuRwHvCl"
+  },
+  {
+   "from_": "김주영",
+   "to": "김주영",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2025-08-14",
+   "url": "https://www.instagram.com/p/DNVEET2ybiV/"
+  },
+  {
+   "from_": "김주영",
+   "to": "DL건설",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2025-08-14",
+   "url": "https://www.instagram.com/p/DNVEET2ybiV/"
+  },
+  {
+   "from_": "김주영",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2025-08-14",
+   "url": "https://www.instagram.com/p/DNVEET2ybiV/"
+  },
+  {
+   "from_": "개인정보보호위원회",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-11-12",
+   "url": "https://www.instagram.com/p/DfoRy6pGvGy/"
+  },
+  {
+   "from_": "쿠키뉴스",
+   "to": "KT",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-07-30",
+   "url": "https://www.instagram.com/p/DbZlmTzBWsJ/"
+  },
+  {
+   "from_": "쿠키뉴스",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-07-30",
+   "url": "https://www.instagram.com/p/DbZlmTzBWsJ/"
+  },
+  {
+   "from_": "시사저널e",
+   "to": "KT",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-07-30",
+   "url": "https://www.instagram.com/p/DbaJlY6E0S8/"
+  },
+  {
+   "from_": "개인정보보호위원회",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-03-17",
+   "url": "https://www.instagram.com/reel/DV-QI5-ilnO/"
+  },
+  {
+   "from_": "ernesto lee",
+   "to": "하나은행",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "date": "2026-07-21",
+   "url": "https://www.threads.com/@vibevault.nesto/post/DbCm0f_mlKO"
+  },
+  {
+   "from_": "ernesto lee",
+   "to": "두나무",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "date": "2026-07-21",
+   "url": "https://www.threads.com/@vibevault.nesto/post/DbCm0f_mlKO"
+  },
+  {
+   "from_": "복옥고파파",
+   "to": "한국은행",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-12-10",
+   "url": "https://www.instagram.com/p/DSEnJBWksgO/"
+  },
+  {
+   "from_": "핸디의 헤드라인 너머",
+   "to": "카카오페이",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-21",
+   "url": "https://www.threads.com/@handdyoo/post/DhNK-j7CTpD"
+  },
+  {
+   "from_": "핸디의 헤드라인 너머",
+   "to": "Coinbase",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-21",
+   "url": "https://www.threads.com/@handdyoo/post/DhNK-j7CTpD"
   }
  ],
  "totals": {
-  "posts": 4135,
+  "posts": 4155,
   "channels": 12,
   "collecting": 4,
-  "edges": 3267,
-  "generatedAt": "2026-12-29 08:54 KST",
-  "last_delta_note": "2026-12-29 08:54 KST instagram15·threads3·facebook2 신규 20건(AI 기본법·노동/중대재해·개인정보/정보보호·스테이블코인 각 5), 언급간선 +16, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3282,
+  "generatedAt": "2026-12-29 09:54 KST",
+  "last_delta_note": "2026-12-29 09:54 KST instagram11·threads6·facebook3 신규 20건(AI 기본법·노동/중대재해·개인정보/정보보호·스테이블코인 각 5), 언급간선 +15, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
