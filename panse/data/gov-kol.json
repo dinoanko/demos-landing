@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-29 08:54 KST",
-  "total_rows": 2415,
+  "generatedAt": "2026-12-29 09:54 KST",
+  "total_rows": 2435,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 1520,
+   "현직-실무": 1540,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -20,12 +20,12 @@
     70
    ],
    [
-    "행정안전부",
-    51
+    "국토교통부",
+    52
    ],
    [
-    "국토교통부",
-    49
+    "행정안전부",
+    51
    ],
    [
     "공정거래위원회",
@@ -41,7 +41,11 @@
    ],
    [
     "기후에너지환경부",
-    43
+    44
+   ],
+   [
+    "고용노동부",
+    42
    ],
    [
     "문화체육관광부",
@@ -50,10 +54,6 @@
    [
     "한국도로공사",
     40
-   ],
-   [
-    "고용노동부",
-    36
    ],
    [
     "농림축산식품부",
@@ -88,8 +88,8 @@
     28
    ],
    [
-    "산업통상부",
-    26
+    "경찰청",
+    27
    ]
   ],
   "working_by_org_top": [
@@ -102,12 +102,12 @@
     67
    ],
    [
-    "행정안전부",
+    "국토교통부",
     49
    ],
    [
-    "국토교통부",
-    46
+    "행정안전부",
+    49
    ],
    [
     "보건복지부",
@@ -115,6 +115,10 @@
    ],
    [
     "기후에너지환경부",
+    41
+   ],
+   [
+    "고용노동부",
     40
    ],
    [
@@ -132,10 +136,6 @@
    [
     "공정거래위원회",
     36
-   ],
-   [
-    "고용노동부",
-    34
    ],
    [
     "교육부",
@@ -158,6 +158,10 @@
     28
    ],
    [
+    "경찰청",
+    26
+   ],
+   [
     "금융위원회",
     26
    ],
@@ -168,15 +172,11 @@
    [
     "산업통상부",
     24
-   ],
-   [
-    "건강보험심사평가원",
-    23
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 2052,
-  "current_total": 2055
+  "current_with_source": 2072,
+  "current_total": 2075
  },
  "people": [
   {
@@ -29158,6 +29158,246 @@
    "contact": "",
    "note": "신아일보 기사(2026-12-08)에서 권태성 서울지방고용노동청장으로 명시",
    "from_file": "2026-12-29-0854swarm-govkol-rows.csv"
+  },
+  {
+   "name": "황창선",
+   "org": "경찰청",
+   "title": "경기도남부경찰청장",
+   "layer": "현직-실무",
+   "issue": "경기남부 치안·수사 총괄",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 전보 기사(2026-09-02)에서 경기남부경찰청장 황창선 현직 유지로 명시",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "백동흠",
+   "org": "경찰청",
+   "title": "대전광역시경찰청장",
+   "layer": "현직-실무",
+   "issue": "대전 치안·수사 총괄",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 전보 기사(2026-09-02)에서 대전경찰청장 백동흠 현직 유지로 명시",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김홍근",
+   "org": "경찰청",
+   "title": "세종특별자치시경찰청장",
+   "layer": "현직-실무",
+   "issue": "세종 치안·수사 총괄",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 전보 기사(2026-09-02)에서 세종경찰청장 김홍근 현직 유지로 명시",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박헌수",
+   "org": "경찰청",
+   "title": "경상북도경찰청장",
+   "layer": "현직-실무",
+   "issue": "경북 치안·수사 총괄",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 치안감 전보 기사(2026-09-02)에서 경북경찰청장 박헌수로 명시",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박준성",
+   "org": "경찰청",
+   "title": "대구광역시경찰청장 직무대리",
+   "layer": "현직-실무",
+   "issue": "대구 치안·수사 총괄(직무대리)",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 치안감 전보 기사(2026-09-02)에서 대구경찰청장 직무대리 박준성으로 명시; 정식 청장 공석 추정",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이서영",
+   "org": "경찰청",
+   "title": "충청남도경찰청장 직무대리",
+   "layer": "현직-실무",
+   "issue": "충남 치안·수사 총괄(직무대리)",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 치안감 전보 기사(2026-09-02)에서 충남경찰청장 직무대리 이서영으로 명시; 정식 청장 공석 추정",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김성희",
+   "org": "경찰청",
+   "title": "부산광역시경찰청장",
+   "layer": "현직-실무",
+   "issue": "부산 치안·수사 총괄",
+   "source_url": "https://www.breaknews.com/1233667",
+   "date": "2026-09-02",
+   "contact": "",
+   "note": "브레이크뉴스 경찰청 하반기 전보 기사(2026-09-02)에서 부산경찰청장 김성희 현직 유지로 명시",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조은희",
+   "org": "기후에너지환경부",
+   "title": "대구지방환경청장",
+   "layer": "현직-실무",
+   "issue": "대구·경북 환경관리·화학안전",
+   "source_url": "https://mcee.go.kr/home/web/board/read.do;jsessionid=x_DCL4TYFfxt36C7BQh2Jm-kWMYcRrhfnygrflox.mehome1?pagerOffset=310&maxPageItems=10&maxIndexPages=10&searchKey=&searchValue=&menuId=&orgCd=&boardMasterId=22&boardCategoryId=&boardId=1824230&decorator=",
+   "date": "2025-11-28",
+   "contact": "",
+   "note": "기후에너지환경부 공식 인사발령 통지(등록 2025-11-28)에서 조은희 대구지방환경청장에 보함으로 명시",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "송영선",
+   "org": "국가데이터처",
+   "title": "경인지방데이터청장",
+   "layer": "현직-실무",
+   "issue": "서울·인천·경기 지역통계 생산",
+   "source_url": "https://www.ajunews.com/search?page=93&sdate=2025.11.08&edate=2026.05.08&q=%EA%B2%BD&dateview=3&ds=&writer=&writerId=&search_gubun=A",
+   "date": "2026-01-11",
+   "contact": "",
+   "note": "아주경제 오늘의 인사(2026-01-11)에서 국가데이터처 경인지방데이터청장 송영선으로 명시",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "서경숙",
+   "org": "국가데이터처",
+   "title": "충청지방데이터청장",
+   "layer": "현직-실무",
+   "issue": "대전·세종·충청 지역통계 생산",
+   "source_url": "https://www.ajunews.com/search?page=93&sdate=2025.11.08&edate=2026.05.08&q=%EA%B2%BD&dateview=3&ds=&writer=&writerId=&search_gubun=A",
+   "date": "2026-01-11",
+   "contact": "",
+   "note": "아주경제 오늘의 인사(2026-01-11)에서 국가데이터처 충청지방데이터청장 서경숙으로 명시; 국민건강보험공단 징수상임이사 서경숙과 동명이인으로 병합 금지",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "채관병",
+   "org": "국가데이터처",
+   "title": "동남지방데이터청장",
+   "layer": "현직-실무",
+   "issue": "부산·울산·경남 지역통계 생산",
+   "source_url": "https://mods.go.kr/menu.es?mid=a60601000000",
+   "date": "2026-12-17",
+   "contact": "",
+   "note": "국가데이터처 동남지방데이터청 공식 인사말에서 동남지방데이터청장 채관병으로 명시(2026-12-17 사천시 청년통계 설명회 참석 기사로 현직 재확인)",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "백승호",
+   "org": "국토교통부",
+   "title": "익산지방국토관리청장",
+   "layer": "현직-실무",
+   "issue": "호남권 국도 건설·유지관리·건설안전",
+   "source_url": "https://www.pressian.com/pages/articles/2026120815161144465",
+   "date": "2026-12-08",
+   "contact": "",
+   "note": "프레시안 기사(2026-12-08)에서 백승호 익산지방국토관리청장으로 명시; 2026-05-29 국장급 승진 인사로 부임",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김영한",
+   "org": "국토교통부",
+   "title": "서울지방국토관리청장",
+   "layer": "현직-실무",
+   "issue": "수도권 도로 계획·운영·건설안전",
+   "source_url": "https://www.mpm.go.kr/flexer/html/bbs_0000000000000130/20250529/7651322d9cde672d7.xlsx.files/sheet5.html",
+   "date": "2025-04-30",
+   "contact": "",
+   "note": "인사혁신처 국토교통부 주요직위 명부(2025.4.30. 기준)에서 서울지방국토관리청장 김영한으로 명시; 이후 전보 여부 재확인 필요",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이동민",
+   "org": "국토교통부",
+   "title": "원주지방국토관리청장",
+   "layer": "현직-실무",
+   "issue": "강원권 국도 건설·유지관리·건설안전",
+   "source_url": "https://www.fnnews.com/news/202503051048052532",
+   "date": "2025-03-05",
+   "contact": "",
+   "note": "파이낸셜뉴스 기사(2025-03-05)에서 이동민 원주청장으로 명시; 이후 전보 여부 재확인 필요",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "양정열",
+   "org": "고용노동부",
+   "title": "경기지방고용노동청장",
+   "layer": "현직-실무",
+   "issue": "경기 근로감독·고용서비스·산업안전",
+   "source_url": "https://www.moel.go.kr/local/gyeonggi/news/reportexplan/view.do?bbs_seq=20261000141",
+   "date": "2026-10-06",
+   "contact": "",
+   "note": "고용노동부 경기지방고용노동청 공식 보도자료(등록 2026-10-06)에서 양정열 제2대 경기고용노동청장 취임으로 명시",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최관병",
+   "org": "고용노동부",
+   "title": "중부지방고용노동청장",
+   "layer": "현직-실무",
+   "issue": "인천·경기·강원 근로감독·고용서비스·산업안전",
+   "source_url": "https://www.kyeongin.com/article/1776048",
+   "date": "2026-12-04",
+   "contact": "",
+   "note": "경인일보 인터뷰 기사(2026.12.4)에서 최관병 제32대 중부지방고용노동청장(9월 취임)으로 명시",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이창길",
+   "org": "고용노동부",
+   "title": "부산지방고용노동청장",
+   "layer": "현직-실무",
+   "issue": "부산·울산·경남 근로감독·고용서비스·산업안전",
+   "source_url": "https://www.moel.go.kr/local/busan/news/reportexplan/view.do?bbs_seq=20260900600",
+   "date": "2026-09-18",
+   "contact": "",
+   "note": "고용노동부 부산지방고용노동청 공식 보도자료(등록 2026-09-18)에서 이창길 신임 부산고용노동청장 취임으로 명시",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "마성균",
+   "org": "고용노동부",
+   "title": "대전지방고용노동청장",
+   "layer": "현직-실무",
+   "issue": "대전·세종·충청 근로감독·고용서비스·산업안전",
+   "source_url": "https://moel.go.kr/common/downloadFile.do?file_seq=20260700902&bbs_seq=20260700537&bbs_id=20&file_ext=pdf",
+   "date": "2026-07-01",
+   "contact": "",
+   "note": "고용노동부 대전지방고용노동청 종합감사 결과(2026.07.)에서 청장 마성균(2026.02.23.~)으로 명시",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "황종철",
+   "org": "고용노동부",
+   "title": "대구지방고용노동청장",
+   "layer": "현직-실무",
+   "issue": "대구·경북 근로감독·고용서비스·산업안전",
+   "source_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156782336",
+   "date": "2026-09-17",
+   "contact": "",
+   "note": "정책브리핑 고용노동부 대구지방고용노동청 보도자료(2026.09.17)에서 청장 황종철로 명시",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이도영",
+   "org": "고용노동부",
+   "title": "광주지방고용노동청장",
+   "layer": "현직-실무",
+   "issue": "광주·전라·제주 근로감독·고용서비스·산업안전",
+   "source_url": "https://moel.go.kr/local/gwangju/news/reportexplan/view.do?bbs_seq=20250201379",
+   "date": "2025-02-24",
+   "contact": "",
+   "note": "고용노동부 광주지방고용노동청 공식 보도자료(등록 2025-02-24)에서 이도영 제32대 광주지방고용노동청장 취임으로 명시; 2026-12-02 연합뉴스 기사로 현직 재확인",
+   "from_file": "2026-12-29-0954swarm-govkol-rows.csv"
   }
  ]
 }
