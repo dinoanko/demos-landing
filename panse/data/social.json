@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30 07:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 07:54 KST 델타 +20건 병합(4575→4595), 언급간선 +21, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-30 08:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 08:54 KST 델타 +20건 병합(4595→4615), 언급간선 +21, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 615,
+   "collected": 618,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2854,
+   "collected": 2870,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 991,
+   "collected": 992,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -177,10 +177,10 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 311,
+   "posts": 316,
    "platforms": {
-    "instagram": 149,
-    "threads": 88,
+    "instagram": 153,
+    "threads": 89,
     "facebook": 69,
     "youtube": 5
    },
@@ -188,14 +188,14 @@
     "neutral": 45,
     "concern": 10,
     "against": 1,
-    "우려": 34,
-    "해설": 207,
+    "우려": 35,
+    "해설": 210,
     "반대": 2,
-    "찬성": 11,
+    "찬성": 12,
     "중립": 1
    },
-   "likes_known": 30358,
-   "comments_known": 2774,
+   "likes_known": 43449,
+   "comments_known": 2919,
    "top": [
     {
      "id": "soc-0008",
@@ -624,10 +624,10 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 149,
+   "posts": 154,
    "platforms": {
-    "instagram": 87,
-    "facebook": 40,
+    "instagram": 91,
+    "facebook": 41,
     "threads": 21,
     "youtube": 1
    },
@@ -637,14 +637,14 @@
     "concern": 9,
     "against": 6,
     "반대": 5,
-    "해설": 62,
+    "해설": 64,
     "찬성": 24,
     "explain": 5,
-    "우려": 18,
+    "우려": 21,
     "중립": 3
    },
-   "likes_known": 31458,
-   "comments_known": 2533,
+   "likes_known": 31479,
+   "comments_known": 2534,
    "top": [
     {
      "id": "soc-2054-022",
@@ -83665,6 +83665,359 @@
    "mentions": [],
    "checked": "2026-12-30",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-001",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "FASHIONBIZ 패션비즈",
+   "date": "2026-02-10",
+   "title": "AI 생성 표시 의무화, 미표시 시 제재 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 870,
+   "comments": 14,
+   "url": "https://www.instagram.com/p/DUkY4UhEXpX/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-002",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "Tech in Asia",
+   "date": "2025-12-15",
+   "title": "한국, 2026년 1월 세계 첫 포괄 AI 규제 시행 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 12000,
+   "comments": 99,
+   "url": "https://www.instagram.com/p/DSSBpe2Eksc/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-003",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-12-06",
+   "title": "Legal AI Check 30: AI 기본법 과태료 점검 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@korea.ai.law/post/Dgmlz9CDspv",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-004",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "ItInsight.kr",
+   "date": "2026-11-06",
+   "title": "AI 글 미표시 게시 시 신고되는 이유 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DfZHs7liHFr/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-005",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "안철수",
+   "date": "2026-08-25",
+   "title": "안철수 AI법·조세특례제한법 개정안 홍보",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 220,
+   "comments": 31,
+   "url": "https://www.instagram.com/p/Dcc16APEuzU/",
+   "mentions": [
+    "안철수",
+    "국민의힘"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-006",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "Ways and Means Committee",
+   "date": "2025-02-26",
+   "title": "미 하원 청문회: 온라인플랫폼 독점규제법·공정위 질의",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 13,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DGgbnDkybMB/",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-007",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "굿리스너ㅣ청년 정책싱크탱크",
+   "date": "2026-11-21",
+   "title": "한미 통상협상 긴급진단 포럼(박수영 의원 주최)",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 6,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Df_TEBuhZv7/",
+   "mentions": [
+    "박수영",
+    "굿리스너"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-008",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "author": "Seoungtae Chang",
+   "date": "2026-06-29",
+   "title": "Fox News: 온라인플랫폼 공정화법 캘리포니아 손실 주장 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.facebook.com/seongtae.chang.1/posts/pfbid02vqeVGrxC79nUucHTK5bceM4tW6ePTgUmiuqCBxLKzjxU2pThtyRaFytAyzjSbPJvl",
+   "mentions": [
+    "이재명"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-009",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "팩트온 FactOn",
+   "date": "2026-10-29",
+   "title": "앱마켓 인앱결제 강제, 과징금으로 충분한가 찬반",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DfDtyG5goTw/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-010",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "AllThatAI",
+   "date": "2026-10-29",
+   "title": "구글·애플 인앱결제 강제 과징금 637억 원 결론",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfDIE-XE3zf/",
+   "mentions": [
+    "구글",
+    "애플"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-011",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "author": "빠뉴스 [빠른 뉴스]",
+   "date": "2025-06-10",
+   "title": "이재명 정부 vs 배민, 수수료 상한 정치만화",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 7,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DKskVQ-z91-/",
+   "mentions": [
+    "배달의민족"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-012",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "author": "장사의 몫TV",
+   "date": "2026-11-07",
+   "title": "배달앱 수수료 15% 상한제 사장님 영향 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfbRfrsEpyc/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-013",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "author": "법무법인 상원 프랜차이즈 | 가맹변호사",
+   "date": "2026-10-30",
+   "title": "배달앱 수수료 15% 상한, 가맹본부 부담 브리핑",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DfGlV9WTsoU/",
+   "mentions": [
+    "법무법인 상원"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-014",
+   "issue": "배달앱 수수료",
+   "platform": "threads",
+   "author": "멜바바 | 퇴근 줄이는 실전 AI",
+   "date": "2026-12-18",
+   "title": "2만 원 주문 수수료 3천 원 상한, 배달비 포함 여부",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@melbaba.brain/post/DhEyNhGjOFE",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-015",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "author": "김주원",
+   "date": "2026-12-19",
+   "title": "배달 수수료 15% 상한제, 왜 멈췄나 인포그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhHKAOCzUeB/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-016",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "threads",
+   "author": "주진우",
+   "date": "2026-01-23",
+   "title": "3월 노봉법 시행, 경영마비 신호탄 주장",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 115,
+   "comments": 0,
+   "url": "https://www.threads.com/@_joojinwoo/post/DT2Ktc1kgwY",
+   "mentions": [
+    "주진우",
+    "금속노조"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-017",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "instagram",
+   "author": "박해철",
+   "date": "2026-04-04",
+   "title": "원청 사용자성 인정 결정 옹호 서면브리핑",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 11,
+   "comments": 0,
+   "url": "https://www.instagram.com/p/DWtIVJyDjAv/",
+   "mentions": [
+    "박해철",
+    "국민의힘",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-018",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "instagram",
+   "author": "OBMC | 원바이트머니클럽",
+   "date": "2025-08-26",
+   "title": "노란봉투법 국회 통과, 하청노조 원청 교섭 확산·기업 우려",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 38,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DNz0hKt5hju/",
+   "mentions": [
+    "네이버"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-019",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "instagram",
+   "author": "청년행동",
+   "date": "2026-04-21",
+   "title": "화물연대 BGF리테일 교섭 촉구 집회, 노동부 입장",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 219,
+   "comments": 67,
+   "url": "https://www.instagram.com/p/DXYYtsgk8ff/",
+   "mentions": [
+    "화물연대",
+    "BGF리테일",
+    "고용노동부"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-020",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "instagram",
+   "author": "노무법인 광해",
+   "date": "2026-08-24",
+   "title": "노란봉투법 사용자 확대 현장 혼란 우려 KBS 인터뷰",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 34,
+   "comments": 0,
+   "url": "https://www.instagram.com/p/DcaPi8vB-uz/",
+   "mentions": [
+    "노무법인 광해",
+    "KBS"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -116031,14 +116384,203 @@
    "platform": "facebook",
    "date": "2026-01-09",
    "url": "https://www.facebook.com/jongsam.won/posts/pfbid02SB2rtgWNSrr6ddgfFyUAyunxF9DajWnNnxETz52xxKxPQ5ievSwMhM6im46hBQAbl"
+  },
+  {
+   "from_": "안철수",
+   "to": "안철수",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2026-08-25",
+   "url": "https://www.instagram.com/p/Dcc16APEuzU/"
+  },
+  {
+   "from_": "안철수",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2026-08-25",
+   "url": "https://www.instagram.com/p/Dcc16APEuzU/"
+  },
+  {
+   "from_": "Ways and Means Committee",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2025-02-26",
+   "url": "https://www.instagram.com/reel/DGgbnDkybMB/"
+  },
+  {
+   "from_": "굿리스너ㅣ청년 정책싱크탱크",
+   "to": "박수영",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-11-21",
+   "url": "https://www.instagram.com/reel/Df_TEBuhZv7/"
+  },
+  {
+   "from_": "굿리스너ㅣ청년 정책싱크탱크",
+   "to": "굿리스너",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-11-21",
+   "url": "https://www.instagram.com/reel/Df_TEBuhZv7/"
+  },
+  {
+   "from_": "Seoungtae Chang",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-06-29",
+   "url": "https://www.facebook.com/seongtae.chang.1/posts/pfbid02vqeVGrxC79nUucHTK5bceM4tW6ePTgUmiuqCBxLKzjxU2pThtyRaFytAyzjSbPJvl"
+  },
+  {
+   "from_": "AllThatAI",
+   "to": "구글",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-10-29",
+   "url": "https://www.instagram.com/p/DfDIE-XE3zf/"
+  },
+  {
+   "from_": "AllThatAI",
+   "to": "애플",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-10-29",
+   "url": "https://www.instagram.com/p/DfDIE-XE3zf/"
+  },
+  {
+   "from_": "빠뉴스 [빠른 뉴스]",
+   "to": "배달의민족",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "date": "2025-06-10",
+   "url": "https://www.instagram.com/reel/DKskVQ-z91-/"
+  },
+  {
+   "from_": "법무법인 상원 프랜차이즈 | 가맹변호사",
+   "to": "법무법인 상원",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "date": "2026-10-30",
+   "url": "https://www.instagram.com/reel/DfGlV9WTsoU/"
+  },
+  {
+   "from_": "주진우",
+   "to": "주진우",
+   "rel": "mentions",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "threads",
+   "date": "2026-01-23",
+   "url": "https://www.threads.com/@_joojinwoo/post/DT2Ktc1kgwY"
+  },
+  {
+   "from_": "주진우",
+   "to": "금속노조",
+   "rel": "mentions",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "threads",
+   "date": "2026-01-23",
+   "url": "https://www.threads.com/@_joojinwoo/post/DT2Ktc1kgwY"
+  },
+  {
+   "from_": "박해철",
+   "to": "박해철",
+   "rel": "mentions",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "instagram",
+   "date": "2026-04-04",
+   "url": "https://www.instagram.com/p/DWtIVJyDjAv/"
+  },
+  {
+   "from_": "박해철",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "instagram",
+   "date": "2026-04-04",
+   "url": "https://www.instagram.com/p/DWtIVJyDjAv/"
+  },
+  {
+   "from_": "박해철",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "instagram",
+   "date": "2026-04-04",
+   "url": "https://www.instagram.com/p/DWtIVJyDjAv/"
+  },
+  {
+   "from_": "OBMC | 원바이트머니클럽",
+   "to": "네이버",
+   "rel": "mentions",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "instagram",
+   "date": "2025-08-26",
+   "url": "https://www.instagram.com/p/DNz0hKt5hju/"
+  },
+  {
+   "from_": "청년행동",
+   "to": "화물연대",
+   "rel": "mentions",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "instagram",
+   "date": "2026-04-21",
+   "url": "https://www.instagram.com/p/DXYYtsgk8ff/"
+  },
+  {
+   "from_": "청년행동",
+   "to": "BGF리테일",
+   "rel": "mentions",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "instagram",
+   "date": "2026-04-21",
+   "url": "https://www.instagram.com/p/DXYYtsgk8ff/"
+  },
+  {
+   "from_": "청년행동",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "instagram",
+   "date": "2026-04-21",
+   "url": "https://www.instagram.com/p/DXYYtsgk8ff/"
+  },
+  {
+   "from_": "노무법인 광해",
+   "to": "노무법인 광해",
+   "rel": "mentions",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "instagram",
+   "date": "2026-08-24",
+   "url": "https://www.instagram.com/p/DcaPi8vB-uz/"
+  },
+  {
+   "from_": "노무법인 광해",
+   "to": "KBS",
+   "rel": "mentions",
+   "issue": "노란봉투법/노동조합법",
+   "platform": "instagram",
+   "date": "2026-08-24",
+   "url": "https://www.instagram.com/p/DcaPi8vB-uz/"
   }
  ],
  "totals": {
-  "posts": 4595,
+  "posts": 4615,
   "channels": 12,
   "collecting": 4,
-  "edges": 3596,
-  "generatedAt": "2026-12-30 07:54 KST",
-  "last_delta_note": "2026-12-30 07:54 KST {'instagram': 12, 'facebook': 6, 'threads': 2} 신규 20건(AI 기본법·온라인플랫폼·플랫폼 규제·배달앱 수수료·노란봉투법·노동조합법 각 5), 언급간선 +21, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3617,
+  "generatedAt": "2026-12-30 08:54 KST",
+  "last_delta_note": "2026-12-30 08:54 KST {'instagram': 16, 'threads': 3, 'facebook': 1} 신규 20건(AI 기본법·온라인플랫폼/플랫폼 규제·배달앱 수수료·노란봉투법·노동조합법 각 5), 언급간선 +21, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
