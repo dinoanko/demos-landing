@@ -76,7 +76,7 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 48px;color:var(--mut);font-
 </div></header>
 <nav><div class="wrap">
 <a href="#/">홈</a><a href="#/contact">접촉 강도</a><a href="#/clause">조항 대치</a><a href="#/witness">증인 소속</a><a href="#/revolving">회전문</a><a href="#/money">돈 흐름</a><a href="#/shift">입장 변동</a><a href="#/outcome">정책 반영</a>
-<span class="sep">|</span><a href="#/association">단체</a><a href="#/company">기업</a><a href="#/lawmaker">의원</a><a href="#/evidence">증거 원장</a><a href="#/method">방법론</a>
+<span class="sep">|</span><a href="#/entities">엔티티 전체</a><a href="#/association">단체</a><a href="#/company">기업</a><a href="#/lawmaker">의원</a><a href="#/evidence">증거 원장</a><a href="#/method">방법론</a>
 <form id="navsearch"><input name="q" placeholder="단체·기업·의원·조항 검색" size="18"><button>검색</button></form>
 </div></nav>
 <main id="app"><section><p>라이브 데이터 불러오는 중…</p></section></main>
@@ -95,10 +95,19 @@ const getJSON=async url=>{const r=await fetch(url);if(!r.ok)throw new Error(url+
 const LOCAL={
  s67:{total:5257,confirmed:16,candidate:5228,rejected:13,stanceShiftConfirmed:0,policyConfirmed:16,
    batches:[["batchA-gov.csv",810,16,786,8],["batchB-assembly.csv",900,0,895,5],["batchC-orgs.csv",1792,0,1792,0],["batchD-media.csv",801,0,801,0],["batchE-db.csv",954,0,954,0]]},
- rev:{total:316,namedRows:268,namedPersons:253,unnamed:48}};
-const PANSE_NEO_V='20261229-1654';
+ // 2층 승격본 요약 (2026-12-29, data/README.md). 파일 로드 전 화면 숫자용이며 원행은 지연 로딩한다.
+ s67c:{total:31,confirmed:24,candidateStrong:7,stanceShiftConfirmed:0,policyConfirmed:24,candidatePool:77836},
+ rev:{total:4681,namedRows:4633,namedPersons:2841,unnamed:48,newRows:4454},
+ aides:{rows:548,names:537,members:138,movements:39},
+ seminars:{total:23002},
+ fara:{total:448,active:25,principals:252,registrations:283,activePrincipals:19,activeRegistrants:21},
+ pa:{total:44,moveRows:592,confirmed:0},
+ dues:{total:1370,public:125,found:47,partial:78,notFound:1245,amountText:79},
+ tierA:{total:6308,listed:2773,group:3520,homonymRows:4},
+ contact:{copresence:39520,copresenceGe2:11228,cohost:7948,hostLawmaker:3783,witness:2020}};
+const PANSE_NEO_V='20261229-1730-fill2';
 const INT_FALLBACK={"asOf": "2026-12-29 KST", "formula_version": "intensity-v2-45/20/20/15", "evidence_cutoff": "2026-12-29", "half_life_years": 3, "weights": {"depth": 45, "frequency": 20, "recency": 20, "persistence": 15}, "rounding": "1dp_half_up", "rule": "공적 접촉·협력 강도(공개 기록 관측 기준) 100점 = 깊이45(1 동석·2 간담회/공동주최·3 의견제출/증인·4 제도적·재정 결합(공동사업·보조사업·MOU)·5 정책반영, 각 9점) + 빈도20(사건 단위 중복 제거 후 20*log1p(사건수)/log1p(10), 상한 20) + 최신성20(20*exp(-경과연수/3), 날짜 없으면 0) + 지속성15(날짜 확인 연도 수 k, 15*min(1,(k-1)/3)). 단일 사건 쌍은 최종 44점 상한(clamp, raw_score 병기). 본층 밴드 약함<25·보통25~44·강함45~64·매우강함>=65, 후보층은 밴드 표시 금지(tier=candidate, band=null). 층별 분포이며 층 간 합산 금지. 접촉≠입장·동의. 깊이5(정책반영) 확인 쌍 0쌍.", "footnote": "표시 점수는 단일 근거 상한 44 적용 후 값 · raw_score는 clamp 전 원점수(검수 전용, 밴드 없음)", "note": "사건수 근사: 원자료에 event_id가 없어 행 단위 소스(포트폴리오·재정후보)는 쌍 내 서로 다른 날짜를 사건으로 세고 날짜 없는 행은 행마다 1건으로 더했다(날짜가 아예 없으면 행수). 집계 소스(clean-1454 events_or_pairs, 동석 events)는 제공된 사건수를 그대로 썼다. 지속성 연도 수 k는 각 소스 날짜 필드 전수 수집 기준이며, 집계 소스는 first_date/last_date만 있어 k가 하한이다. 빈도 정규화는 log1p(n)/log1p(10) 상한 20을 유지한다.", "depth5_note": "정책반영(깊이5)으로 확인된 쌍은 현재 층들에 0쌍이다. 없는 값을 만들지 않았다.", "warnings": [{"code": "clamped_44", "n": 2600}], "pairs": {"company-org": [{"kind": "portfolio", "label": "포트폴리오 소속 (고유 쌍, 본간선 행수와 분모 다름)", "pairs": 4902, "tier": "main", "bands": {"약함": 2346, "보통": 2333, "강함": 151, "매우 강함": 72}, "depth": {"1": 0, "2": 4059, "3": 0, "4": 843, "5": 0}, "mean": 32.0, "median": 26.9, "dated": 2209, "events_ge2": 530, "clamped_44": 265, "years_k": {"0": 2693, "1": 2036, "2": 119, "3": 24, "4": 25, "5": 4, "6": 1}, "top": [{"name": "삼성전자 ↔ 한국전자정보통신산업진흥회", "raw_score": 89.1, "score": 89.1, "tier": "main", "band": "매우 강함", "depth": 4, "events": 8, "years_k": 4, "last": "2026-12-17", "warnings": []}, {"name": "11번가 ↔ 한국온라인쇼핑협회 (KOLSA)", "raw_score": 86.8, "score": 86.8, "tier": "main", "band": "매우 강함", "depth": 4, "events": 6, "years_k": 5, "last": "2026-12-03", "warnings": []}, {"name": "LG에너지솔루션 ↔ 한국배터리산업협회", "raw_score": 86.1, "score": 86.1, "tier": "main", "band": "매우 강함", "depth": 4, "events": 6, "years_k": 4, "last": "2026-10-29", "warnings": []}, {"name": "SK온 ↔ 한국배터리산업협회", "raw_score": 86.1, "score": 86.1, "tier": "main", "band": "매우 강함", "depth": 4, "events": 6, "years_k": 4, "last": "2026-10-29", "warnings": []}, {"name": "삼성SDI ↔ 한국배터리산업협회", "raw_score": 86.1, "score": 86.1, "tier": "main", "band": "매우 강함", "depth": 4, "events": 6, "years_k": 4, "last": "2026-10-29", "warnings": []}]}], "org-assembly": [{"kind": "contact-candidate", "label": "접촉 후보 (세미나 공동주최·증인 출석, 입장·동의 아님)", "pairs": 4451, "tier": "candidate", "bands": null, "depth": {"1": 0, "2": 4093, "3": 358, "4": 0, "5": 0}, "mean": 31.9, "median": 30.9, "dated": 4451, "events_ge2": 1053, "clamped_44": 13, "years_k": {"0": 0, "1": 3686, "2": 765, "3": 0}, "top": [{"name": "참여연대 ↔ 윤종오", "raw_score": 69.2, "score": 69.2, "tier": "candidate", "band": null, "depth": 3, "events": 14, "years_k": 2, "last": "2026-07-14", "warnings": []}, {"name": "환경운동연합 ↔ 안호영", "raw_score": 64.4, "score": 64.4, "tier": "candidate", "band": null, "depth": 3, "events": 8, "years_k": 2, "last": "2025-12-10", "warnings": []}, {"name": "한국장애인단체총연합회 ↔ 최보윤", "raw_score": 64.2, "score": 64.2, "tier": "candidate", "band": null, "depth": 3, "events": 5, "years_k": 2, "last": "2026-07-22", "warnings": []}, {"name": "한국환자단체연합회 ↔ 이수진", "raw_score": 63.1, "score": 63.1, "tier": "candidate", "band": null, "depth": 3, "events": 7, "years_k": 2, "last": "2025-11-17", "warnings": []}, {"name": "참여연대 ↔ 김남근", "raw_score": 60.2, "score": 60.2, "tier": "candidate", "band": null, "depth": 2, "events": 15, "years_k": 2, "last": "2026-07-14", "warnings": []}]}], "company-assembly": [{"kind": "contact-candidate", "label": "접촉 후보 (세미나 공동주최·증인 출석, 입장·동의 아님)", "pairs": 1083, "tier": "candidate", "bands": null, "depth": {"1": 0, "2": 26, "3": 1057, "4": 0, "5": 0}, "mean": 39.8, "median": 37.7, "dated": 1083, "events_ge2": 405, "clamped_44": 72, "years_k": {"0": 0, "1": 981, "2": 102, "3": 0}, "top": [{"name": "KT ↔ 김현", "raw_score": 65.6, "score": 65.6, "tier": "candidate", "band": null, "depth": 3, "events": 17, "years_k": 2, "last": "2025-10-29", "warnings": []}, {"name": "KT ↔ 이훈기", "raw_score": 65.6, "score": 65.6, "tier": "candidate", "band": null, "depth": 3, "events": 12, "years_k": 2, "last": "2025-10-29", "warnings": []}, {"name": "KT ↔ 황정아", "raw_score": 65.6, "score": 65.6, "tier": "candidate", "band": null, "depth": 3, "events": 16, "years_k": 2, "last": "2025-10-29", "warnings": []}, {"name": "구글코리아 ↔ 황정아", "raw_score": 63.9, "score": 63.9, "tier": "candidate", "band": null, "depth": 3, "events": 8, "years_k": 2, "last": "2025-10-30", "warnings": []}, {"name": "KT ↔ 노종면", "raw_score": 63.8, "score": 63.8, "tier": "candidate", "band": null, "depth": 3, "events": 8, "years_k": 2, "last": "2025-10-21", "warnings": []}]}], "gov-assembly": [{"kind": "contact-candidate", "label": "접촉 후보 (세미나 공동주최·증인 출석, 입장·동의 아님)", "pairs": 745, "tier": "candidate", "bands": null, "depth": {"1": 0, "2": 524, "3": 221, "4": 0, "5": 0}, "mean": 36.2, "median": 35.3, "dated": 745, "events_ge2": 246, "clamped_44": 17, "years_k": {"0": 0, "1": 611, "2": 134, "3": 0}, "top": [{"name": "교육부 ↔ 강경숙", "raw_score": 66.2, "score": 66.2, "tier": "candidate", "band": null, "depth": 3, "events": 13, "years_k": 2, "last": "2025-12-22", "warnings": []}, {"name": "교육부 ↔ 고민정", "raw_score": 66.2, "score": 66.2, "tier": "candidate", "band": null, "depth": 3, "events": 19, "years_k": 2, "last": "2025-12-22", "warnings": []}, {"name": "교육부 ↔ 진선미", "raw_score": 66.2, "score": 66.2, "tier": "candidate", "band": null, "depth": 3, "events": 17, "years_k": 2, "last": "2025-12-22", "warnings": []}, {"name": "교육부 ↔ 정성국", "raw_score": 65.6, "score": 65.6, "tier": "candidate", "band": null, "depth": 3, "events": 11, "years_k": 2, "last": "2025-10-30", "warnings": []}, {"name": "농림축산식품부 ↔ 이원택", "raw_score": 65.6, "score": 65.6, "tier": "candidate", "band": null, "depth": 3, "events": 11, "years_k": 2, "last": "2025-11-05", "warnings": []}]}], "org-gov": [{"kind": "contact", "label": "접촉 본층 (세미나 동석, 중앙행정기관+지자체, 입장·동의 아님)", "pairs": 2543, "tier": "main", "bands": {"약함": 1523, "보통": 844, "강함": 176, "매우 강함": 0}, "depth": {"1": 2444, "2": 99, "3": 0, "4": 0, "5": 0}, "mean": 24.9, "median": 22.0, "dated": 2543, "events_ge2": 1037, "clamped_44": 0, "years_k": {"0": 0, "1": 1566, "2": 977, "3": 0}, "top": [{"name": "한국수산업경영인중앙연합회 ↔ 해양수산부", "raw_score": 61.2, "score": 61.2, "tier": "main", "band": "강함", "depth": 2, "events": 21, "years_k": 2, "last": "2026-09-16", "warnings": []}, {"name": "중소기업중앙회 ↔ 중소벤처기업부", "raw_score": 61.1, "score": 61.1, "tier": "main", "band": "강함", "depth": 2, "events": 53, "years_k": 2, "last": "2026-09-09", "warnings": []}, {"name": "사단법인 한국후계농업경영인중앙연합회 ↔ 농림축산식품부", "raw_score": 60.7, "score": 60.7, "tier": "main", "band": "강함", "depth": 2, "events": 15, "years_k": 2, "last": "2026-08-19", "warnings": []}, {"name": "한국아동단체협의회 ↔ 보건복지부", "raw_score": 60.5, "score": 60.5, "tier": "main", "band": "강함", "depth": 2, "events": 9, "years_k": 2, "last": "2026-09-21", "warnings": []}, {"name": "대한변호사협회 ↔ 국가인권위원회", "raw_score": 59.8, "score": 59.8, "tier": "main", "band": "강함", "depth": 2, "events": 13, "years_k": 2, "last": "2026-06-18", "warnings": []}]}, {"kind": "fiscal", "label": "재정·MOU 후보 (보조사업자–교부기관 등, 입장 아님, 접촉층과 합산 금지)", "pairs": 609, "tier": "candidate", "bands": null, "depth": {"1": 0, "2": 10, "3": 7, "4": 592, "5": 0}, "mean": 43.5, "median": 44.0, "dated": 609, "events_ge2": 0, "clamped_44": 315, "years_k": {"0": 0, "1": 609, "2": 0, "3": 0}, "top": [{"name": "한국AI·로봇산업협회 ↔ 새만금개발청", "raw_score": 61.6, "score": 44.0, "tier": "candidate", "band": null, "depth": 4, "events": 1, "years_k": 1, "last": "2026-12-18", "warnings": ["clamped_44"]}, {"name": "한국경제인협회 ↔ 국가데이터처", "raw_score": 61.6, "score": 44.0, "tier": "candidate", "band": null, "depth": 4, "events": 1, "years_k": 1, "last": "2026-12-19", "warnings": ["clamped_44"]}, {"name": "전국택시운송사업조합연합회 ↔ 기후에너지환경부", "raw_score": 61.2, "score": 44.0, "tier": "candidate", "band": null, "depth": 4, "events": 1, "years_k": 1, "last": "2026-11-24", "warnings": ["clamped_44"]}, {"name": "한국화학산업협회 ↔ 관세청", "raw_score": 60.0, "score": 44.0, "tier": "candidate", "band": null, "depth": 4, "events": 1, "years_k": 1, "last": "2026-09-16", "warnings": ["clamped_44"]}, {"name": "한국온라인쇼핑협회 (KOLSA) ↔ 식품의약품안전처", "raw_score": 59.6, "score": 44.0, "tier": "candidate", "band": null, "depth": 4, "events": 1, "years_k": 1, "last": "2026-08-27", "warnings": ["clamped_44"]}]}], "company-gov": [{"kind": "contact", "label": "접촉 본층 (세미나 동석, 중앙행정기관+지자체, 입장·동의 아님)", "pairs": 1079, "tier": "main", "bands": {"약함": 692, "보통": 366, "강함": 21, "매우 강함": 0}, "depth": {"1": 1076, "2": 3, "3": 0, "4": 0, "5": 0}, "mean": 23.3, "median": 20.5, "dated": 1079, "events_ge2": 311, "clamped_44": 0, "years_k": {"0": 0, "1": 809, "2": 270, "3": 0}, "top": [{"name": "법무법인세종 ↔ 과학기술정보통신부", "raw_score": 52.1, "score": 52.1, "tier": "main", "band": "강함", "depth": 1, "events": 25, "years_k": 2, "last": "2026-09-11", "warnings": []}, {"name": "현대건설 ↔ 국토교통부", "raw_score": 52.0, "score": 52.0, "tier": "main", "band": "강함", "depth": 1, "events": 17, "years_k": 2, "last": "2026-09-03", "warnings": []}, {"name": "현대자동차 ↔ 산업통상부", "raw_score": 51.5, "score": 51.5, "tier": "main", "band": "강함", "depth": 1, "events": 19, "years_k": 2, "last": "2026-08-06", "warnings": []}, {"name": "SK텔레콤 ↔ 과학기술정보통신부", "raw_score": 51.2, "score": 51.2, "tier": "main", "band": "강함", "depth": 1, "events": 21, "years_k": 2, "last": "2026-07-16", "warnings": []}, {"name": "법무법인 율촌 ↔ 금융위원회", "raw_score": 51.2, "score": 51.2, "tier": "main", "band": "강함", "depth": 1, "events": 13, "years_k": 2, "last": "2026-07-14", "warnings": []}]}, {"kind": "fiscal", "label": "재정·MOU 후보 (보조사업자–교부기관 등, 입장 아님, 접촉층과 합산 금지)", "pairs": 2303, "tier": "candidate", "bands": null, "depth": {"1": 0, "2": 2, "3": 6, "4": 2295, "5": 0}, "mean": 43.8, "median": 44.0, "dated": 2303, "events_ge2": 0, "clamped_44": 1918, "years_k": {"0": 0, "1": 2303, "2": 0, "3": 0}, "top": [{"name": "㈜한국인삼공사 ↔ 국가유산청", "raw_score": 61.7, "score": 44.0, "tier": "candidate", "band": null, "depth": 4, "events": 1, "years_k": 1, "last": "2026-12-22", "warnings": ["clamped_44"]}, {"name": "(주)오차드씨앤씨 ↔ 문화체육관광부", "raw_score": 59.2, "score": 44.0, "tier": "candidate", "band": null, "depth": 4, "events": 1, "years_k": 1, "last": "2026-07-30", "warnings": ["clamped_44"]}, {"name": "(주)창일텍스타일 ↔ 기후에너지환경부", "raw_score": 59.1, "score": 44.0, "tier": "candidate", "band": null, "depth": 4, "events": 1, "years_k": 1, "last": "2026-07-23", "warnings": ["clamped_44"]}, {"name": "주식회사 소소한소통 ↔ 문화체육관광부", "raw_score": 59.1, "score": 44.0, "tier": "candidate", "band": null, "depth": 4, "events": 1, "years_k": 1, "last": "2026-07-22", "warnings": ["clamped_44"]}, {"name": "(주)신광엠앤피 ↔ 기후에너지환경부", "raw_score": 58.9, "score": 44.0, "tier": "candidate", "band": null, "depth": 4, "events": 1, "years_k": 1, "last": "2026-07-13", "warnings": ["clamped_44"]}]}]}};
-const D={meta:{},stances:{stances:[],shifts:[],shiftAudit:{}},portfolio:{orgNames:[],companies:[],feeRank:[],stats:{}},gov:{people:[],stats:{}},internal:{lawmakers:[],clauseBundles:{},personMoves:[]},intensity:INT_FALLBACK,s67:null,rev:null,liveOk:false,localOk:{}};
+const D={meta:{},stances:{stances:[],shifts:[],shiftAudit:{}},portfolio:{orgNames:[],companies:[],feeRank:[],stats:{}},gov:{people:[],stats:{}},internal:{lawmakers:[],clauseBundles:{},personMoves:[]},intensity:INT_FALLBACK,s67:null,rev:null,orgs:null,bills:null,'org-issues':null,people:null,'witness-pairs':null,aides:null,dues:null,s67c:null,tierA:null,pa:null,fara:null,seminars:null,'contact-copresence':null,'contact-cohost':null,'contact-host':null,'witness-a':null,liveOk:false,localOk:{}};
 const strong=b=>b?((b["강함"]||0)+(b["매우 강함"]||0)):0;
 const pairOf=k=>(D.intensity.pairs&&D.intensity.pairs[k]&&D.intensity.pairs[k][0])||INT_FALLBACK.pairs[k][0];
 // 각주/미주: 본문에는 [n] 마커만, 출처·근거·방법론·한계·반대해석은 페이지 하단 미주로 모은다.
@@ -140,7 +149,7 @@ function topTable(rows){
 const srcLink=(url,label)=>safe(url)?`<a href="${esc(safe(url))}" target="_blank" rel="noopener">${esc(label||"원문")}</a>`:"<span class='small'>출처 없음</span>";
 const LABEL={for:["찬성","b-teal"],conditional_for:["조건부 찬성","b-teal"],against:["반대","b-red"],concern:["우려","b-amber"],neutral:["중립·모니터",""]};
 const labelBadge=l=>{const x=LABEL[l]||[l,""];return `<span class="badge ${x[1]}">${esc(x[0])}</span>`};
-const gradeBadge=g=>g==="confirmed"?`<span class="badge b-teal">확정</span>`:g==="rejected_false_positive"?`<span class="badge b-red">오탐 제외</span>`:`<span class="badge b-amber">후보 ${esc(g)}</span>`;
+const gradeBadge=g=>g==="confirmed"?`<span class="badge b-teal">확정</span>`:g==="candidate_strong"?`<span class="badge b-amber">강후보</span>`:g==="rejected_false_positive"?`<span class="badge b-red">오탐 제외</span>`:`<span class="badge b-amber">후보 ${esc(g)}</span>`;
 function pager(base,page,total,per){
  const pages=Math.max(1,Math.ceil(total/per));
  if(pages<=1)return `<p class="small">${fmt(total)}건</p>`;
@@ -153,6 +162,8 @@ function searchForm(action,q,extra){
 }
 // ---------- 인덱스 ----------
 let IX=null;
+// 동명(homonym_count_in_master>1, auto_join_allowed=false)은 이름으로 합치지 않고 집단으로 구분한 별도 페이지 키를 쓴다.
+const tierADisplayKey=r=>r.auto_join_allowed?r.name_normalized:`${r.name_normalized} (${r.group||r.slug})`;
 function buildIndex(){
  const pf=D.portfolio,companies=new Map(),orgMembers=new Map(),fee=new Map();
  for(const c of pf.companies||[]){companies.set(c.n,c);
@@ -169,7 +180,66 @@ function buildIndex(){
  const lawmakers=new Map((D.internal.lawmakers||[]).map(l=>[l.name,l]));
  const govByOrg=new Map();
  for(const p of D.gov.people||[]){if(!govByOrg.has(p.org))govByOrg.set(p.org,[]);govByOrg.get(p.org).push(p);}
- IX={companies,orgMembers,fee,stanceByOrg,issues,lawmakers,govByOrg};
+ // 1층 연결: 이미 라이브에 있던 파일들의 인덱스 (없으면 빈 Map = graceful 빈칸)
+ const orgByName=new Map(((D.orgs&&D.orgs.orgs)||[]).map(o=>[o.name,o]));
+ const billsByProposer=new Map();
+ for(const b of (D.bills&&D.bills.bills)||[]){
+  if(!billsByProposer.has(b.proposer))billsByProposer.set(b.proposer,[]);
+  billsByProposer.get(b.proposer).push(b);}
+ for(const v of billsByProposer.values())v.sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+ const oiParents=(D['org-issues']&&D['org-issues'].parents)||[];
+ const oiRows=((D['org-issues']&&D['org-issues'].rows)||[]).map((r,i)=>({id:"oi-"+i,org:r[0],parentIdx:r[1],
+  parent:oiParents[r[1]]||null,issue:r[2],labelKo:r[3],isStance:!!r[4],law:r[5],url:r[6],date:r[7],srcKind:r[8],note:r[9]}));
+ const oiByOrg=new Map(),oiByParent=new Map();
+ for(const r of oiRows){
+  if(!oiByOrg.has(r.org))oiByOrg.set(r.org,[]);oiByOrg.get(r.org).push(r);
+  if(r.parent){if(!oiByParent.has(r.parent.name))oiByParent.set(r.parent.name,[]);oiByParent.get(r.parent.name).push(r);}}
+ const peopleRows=((D.people&&D.people.people)||[]).map((r,i)=>({id:"ppl-"+i,org:r[0],name:r[1],title:r[2],kind:r[3],
+  prevOrg:r[4],prevTitle:r[5],affil:r[6],url:r[7],date:r[8],srcKind:r[9],note:r[10]}));
+ const peopleByOrg=new Map(),peopleByName=new Map();
+ for(const r of peopleRows){
+  if(!peopleByOrg.has(r.org))peopleByOrg.set(r.org,[]);peopleByOrg.get(r.org).push(r);
+  if(!peopleByName.has(r.name))peopleByName.set(r.name,[]);peopleByName.get(r.name).push(r);}
+ const witnessRows=(D['witness-pairs']&&D['witness-pairs'].topAggregate)||[];
+ const witnessByLawmaker=new Map();
+ for(const r of witnessRows){
+  if(!witnessByLawmaker.has(r["의원"]))witnessByLawmaker.set(r["의원"],[]);
+  witnessByLawmaker.get(r["의원"]).push(r);}
+ const feeByOrg=new Map();
+ for(const f of pf.feeRank||[])for(const t of String(f.orgs||"").split(";").map(x=>x.trim()).filter(Boolean)){
+  if(!feeByOrg.has(t))feeByOrg.set(t,[]);feeByOrg.get(t).push(f);}
+ // 2층 인덱스 (로드된 파일만; 없으면 빈 Map = 빈칸)
+ const aidesByMember=new Map(),aidesByName=new Map();
+ for(const r of (D.aides&&D.aides.rows)||[]){
+  if(!aidesByMember.has(r.member))aidesByMember.set(r.member,[]);aidesByMember.get(r.member).push(r);
+  if(!aidesByName.has(r.name))aidesByName.set(r.name,[]);aidesByName.get(r.name).push(r);}
+ const aideMovesByName=new Map();
+ for(const r of (D.aides&&D.aides.movements)||[]){
+  if(!aideMovesByName.has(r.name))aideMovesByName.set(r.name,[]);aideMovesByName.get(r.name).push(r);}
+ const duesByOrg=new Map(((D.dues&&D.dues.rows)||[]).map(r=>[r.org,r]));
+ const tierAByKey=new Map(),tierAByNorm=new Map();
+ for(const r of (D.tierA&&D.tierA.rows)||[]){
+  tierAByKey.set(tierADisplayKey(r),r);
+  if(r.auto_join_allowed&&!tierAByNorm.has(r.name_normalized))tierAByNorm.set(r.name_normalized,r);}
+ const paByName=new Map(((D.pa&&D.pa.rows)||[]).map(r=>[r.candidate_name,r]));
+ const faraByPrincipal=new Map(),faraByRegistrant=new Map();
+ for(const r of (D.fara&&D.fara.rows)||[]){
+  if(!faraByPrincipal.has(r.principal))faraByPrincipal.set(r.principal,[]);faraByPrincipal.get(r.principal).push(r);
+  if(!faraByRegistrant.has(r.registrant_name))faraByRegistrant.set(r.registrant_name,[]);faraByRegistrant.get(r.registrant_name).push(r);}
+ // 접촉·증인 A등급 쌍 (지연 로딩 후에만 존재). 이름 문자열 키, 동명 자동 조인 금지.
+ const contactByName=new Map(),witnessAByName=new Map();
+ const addPair=(map,layer,depth,r)=>{
+  const row={layer,depth,...r,events:r.events??r.witness_rows};
+  for(const n of [r.a,r.b]){if(!map.has(n))map.set(n,[]);map.get(n).push(row);}};
+ for(const r of (D['contact-copresence']&&D['contact-copresence'].rows)||[])addPair(contactByName,"동석",1,r);
+ for(const r of (D['contact-cohost']&&D['contact-cohost'].rows)||[])addPair(contactByName,"공동주최",2,r);
+ for(const r of (D['contact-host']&&D['contact-host'].rows)||[])addPair(contactByName,"주최-의원",2,r);
+ for(const r of (D['witness-a']&&D['witness-a'].rows)||[])addPair(witnessAByName,"증인 출석",3,r);
+ const seminarsById=new Map(((D.seminars&&D.seminars.rows)||[]).map(r=>[r.id,r]));
+ IX={companies,orgMembers,fee,stanceByOrg,issues,lawmakers,govByOrg,orgByName,billsByProposer,
+  oiParents,oiRows,oiByOrg,oiByParent,peopleRows,peopleByOrg,peopleByName,witnessRows,witnessByLawmaker,feeByOrg,
+  aidesByMember,aidesByName,aideMovesByName,duesByOrg,tierAByKey,tierAByNorm,paByName,
+  faraByPrincipal,faraByRegistrant,contactByName,witnessAByName,seminarsById};
 }
 const clashIssues=()=>[...IX.issues.values()].filter(r=>r.for>0&&(r.against>0||r.concern>0))
  .sort((a,b)=>(b.for+b.against+b.concern)-(a.for+a.against+a.concern));
@@ -180,6 +250,8 @@ const govAsOf=()=>esc((D.gov.stats&&D.gov.stats.generatedAt)||"—");
 function pageHome(){
  const c=D.meta.counts||{},og=pairOf("org-gov"),cg=pairOf("company-gov"),ca=pairOf("company-assembly");
  const clash=clashIssues(),audit=D.stances.shiftAudit||{};
+ const oiSplit=IX.oiParents.filter(p=>p.split).sort((a,b)=>b.evN-a.evN);
+ const stanceTotal=(D.stances.stances||[]).length+IX.oiRows.length;
  const companies=(D.portfolio.companies||[]).map(x=>({name:x.n,orgs:new Set((x.o||[]).map(r=>D.portfolio.orgNames[r[0]]).filter(Boolean)).size,rows:(x.o||[]).length})).sort((a,b)=>b.orgs-a.orgs);
  const multi3=(D.portfolio.stats&&D.portfolio.stats.multi3)??companies.filter(x=>x.orgs>=3).length;
  return [
@@ -192,29 +264,32 @@ function pageHome(){
  gate("02 · 조항 대치","같은 쟁점에 찬반이 동시에 붙은 곳",
   "법률이 아니라 조항 단위 대치가 기사다. 찬성과 반대·우려가 같은 쟁점에 공존하는 곳이 실제 전선이다.",
   "입장 행은 자동 추출·검수 필요 행이 섞여 있고, 쟁점 단위 집계는 조항별 입장의 합산일 뿐이다.",
-  [fmt(clash.length),"개 쟁점",`조항 묶음 ${fmt(c.clauseBundles)}개 · 입장 행 ${fmt(c.stances)}건 · 쟁점 ${fmt(IX.issues.size)}개 기준. 찬반 동시 존재 쟁점만 센다.`],
-  clash.length?`<table><tr><th>쟁점</th><th class="num">찬성</th><th class="num">반대</th><th class="num">우려</th><th class="num">단체</th></tr>
+  [fmt(oiSplit.length||clash.length),"개 대치 쟁점",`부모 쟁점 ${fmt(IX.oiParents.length)}개 중 찬반이 갈린(split) 쟁점 · 입장 행 ${fmt(stanceTotal)}건(stances ${fmt((D.stances.stances||[]).length)} + org-issues ${fmt(IX.oiRows.length)}) · 조항 묶음 ${fmt(c.clauseBundles)}개. 건의·모니터링은 찬반이 아니다.`],
+  oiSplit.length?`<table><tr><th>쟁점</th><th class="num">찬성</th><th class="num">반대</th><th class="num">우려·수정</th><th class="num">건의</th><th class="num">단체</th></tr>
+   ${oiSplit.slice(0,10).map(p=>`<tr><td>${entityLink("clause",p.name)}</td><td class="num">${fmt(p.for)}</td><td class="num">${fmt(p.against)}</td><td class="num">${fmt(p.concern)}</td><td class="num">${fmt(p.propose)}</td><td class="num">${fmt(p.orgN)}곳</td></tr>`).join("")}</table>
+   <p class="small"><a href="#/clause">조항 대치 전수 →</a></p>`
+   :clash.length?`<table><tr><th>쟁점</th><th class="num">찬성</th><th class="num">반대</th><th class="num">우려</th><th class="num">단체</th></tr>
    ${clash.slice(0,10).map(r=>`<tr><td>${entityLink("clause",r.issue)}</td><td class="num">${fmt(r.for)}</td><td class="num">${fmt(r.against)}</td><td class="num">${fmt(r.concern)}</td><td class="num">${fmt(r.orgs.size)}곳</td></tr>`).join("")}</table>`
    :`<div class="empty">찬반 동시 존재 쟁점이 아직 없다. 빈칸으로 둔다.</div>`,
-  `<span>출처 라이브 stances.json</span><span>기준 ${asOf()}</span>`),
+  `<span>출처 라이브 stances.json · org-issues.json</span><span>기준 ${asOf()}</span>`),
  gate("03 · 증인 소속","국회 증인석에 기업이 앉는 빈도",
   "증인 출석은 접촉 중 가장 깊은 층(깊이3)이다. 어느 기업이 의원실과 반복해서 만나는지가 보인다.",
   "출석은 동의가 아니고, 의원실이 부른 것인지 기업이 원한 것인지는 이 숫자만으로 모른다.",
-  [fmt((ca.depth||{})["3"]),"쌍",`기업↔의회 후보 ${fmt(ca.pairs)}쌍 중 증인·의견제출 깊이3 · 2회 이상 반복 ${fmt(ca.events_ge2)}쌍 · 의원-증인 집계 행 ${fmt(c.witnessAggregateRows)}건(라이브 meta)`],
+  [fmt((ca.depth||{})["3"]),"쌍",`기업↔의회 후보 ${fmt(ca.pairs)}쌍 중 증인·의견제출 깊이3 · 2회 이상 반복 ${fmt(ca.events_ge2)}쌍 · 의원-증인 집계 ${fmt(c.witnessAggregateRows)}행 중 공개 상위 ${fmt(IX.witnessRows.length)}행 연결 · 증인 승격 A등급 ${fmt(LOCAL.contact.witness)}쌍(기반영 제외분)은 의원 증인 탭에서 지연 로딩`],
   topTable(ca.top)+`<p class="small"><a href="#/witness">의원별 증인 페이지 →</a></p>`,
   `<span>출처 국회 증인·참고인 집계 · 세미나 공동주최</span><span>기준 ${esc(D.intensity.asOf||"2026-12-29")}</span>`),
  gate("04 · 회전문","사람이 정부와 민간 사이를 오간 기록",
   "로비스트 맵의 본체는 조직이 아니라 사람이다. 이동 기록이 쌓일수록 전관 영입 기사가 된다.",
-  "30년 조사 1차 배치(1998–2026, 빈 연도 다수)라 전수가 아니고, 연 1,000건 분모(2020–25 추정) 대비 씨앗 수준이다. 이동이 곧 청탁은 아니다. 정부KOL 전관 층은 별도 층이라 합산하지 않는다.",
-  [fmt(LOCAL.rev.namedRows),"행 실명",`병합 ${fmt(LOCAL.rev.total)}행 중 실명 행 ${fmt(LOCAL.rev.namedRows)} · 고유 인물 ${fmt(LOCAL.rev.namedPersons)}명 · 비실명 ${fmt(LOCAL.rev.unnamed)}행. 라이브 meta의 이동 기록 ${fmt(c.personMoves)}건은 구본이라 로컬 병합본을 쓴다.`],
+  "취업이력공시 기명분 중심이라 1996~2014는 기명 공시 원천 부재로 빈칸이 정직한 값이고, 연 1,000건 분모(2020–25 추정) 대비 아직 씨앗 수준이다. 이동이 곧 청탁은 아니다. 정부KOL 전관 층은 별도 층이라 합산하지 않는다.",
+  [fmt(LOCAL.rev.namedRows),"행 실명",`병합 v2 ${fmt(LOCAL.rev.total)}행(신규 공시 ${fmt(LOCAL.rev.newRows)}행 포함, 구본 316행 교체) 중 실명 행 ${fmt(LOCAL.rev.namedRows)} · 고유 이름 ${fmt(LOCAL.rev.namedPersons)}명(동명이인 미분리) · 무기명 ${fmt(LOCAL.rev.unnamed)}행. 라이브 meta의 이동 기록 ${fmt(c.personMoves)}건은 구본이라 로컬 병합본을 쓴다.`],
   `<p><a href="#/revolving">회전문 원장·연도별 분포 →</a></p><div class="stats">
    <div class="stat"><div class="n">${fmt(LOCAL.rev.total)}</div><div class="l">병합 행</div></div>
    <div class="stat"><div class="n">${fmt((D.gov.stats.by_layer||{})["전관"])}</div><div class="l">정부KOL 전관 층 행</div></div></div>`,
-  `<span>출처 로컬 revolving-door-30y merged-v1.csv</span><span>기준 2026-12-29</span><span>정부KOL 기준 ${govAsOf()}</span>`),
+  `<span>출처 로컬 data/revolving-v2.json (merged-v2.csv)</span><span>기준 2026-12-29</span><span>정부KOL 기준 ${govAsOf()}</span>`),
  gate("05 · 돈 흐름","회비를 겹쳐 내는 기업",
   "의뢰인 돈이 어디로 흐르는지가 로비의 방향이다. 단체를 겹쳐 든 기업은 입장 포트폴리오를 산 것이다.",
-  "회원 명단 공개 단체 100곳 기준이라 비공개 단체 회비는 빠졌고, 금액은 추정 구간이다.",
-  [fmt(multi3),"곳",`단체 3곳 이상에 겹쳐 든 기업 · 포트폴리오 고유 쌍 ${fmt(c.portfolioPairs)} · 기업 ${fmt(c.portfolioCompanies)}곳 · 단체 ${fmt(c.portfolioOrgs)}곳 기준`],
+  "회원 명단 공개 단체 100곳 기준이라 비공개 단체 회비는 빠졌고, 금액은 추정 구간이다. 회비 체계 자체를 공개한 단체는 확인 1,370곳 중 125곳뿐이다.",
+  [fmt(multi3),"곳",`단체 3곳 이상에 겹쳐 든 기업 · 포트폴리오 고유 쌍 ${fmt(c.portfolioPairs)} · 기업 ${fmt(c.portfolioCompanies)}곳 · 단체 ${fmt(c.portfolioOrgs)}곳 기준 · 회비 확인 ${fmt(LOCAL.dues.total)}곳 중 공개 ${fmt(LOCAL.dues.public)}곳·비공개 확인 ${fmt(LOCAL.dues.notFound)}곳(비공개가 값, 0원 아님)`],
   `<table><tr><th>기업</th><th class="num">소속 단체</th><th class="num">근거 행</th></tr>
    ${companies.slice(0,10).map(x=>`<tr><td>${entityLink("company",x.name)}</td><td class="num">${fmt(x.orgs)}곳</td><td class="num">${fmt(x.rows)}</td></tr>`).join("")}</table>
    <p class="small"><a href="#/money">회비 추정·돈 흐름 전수 →</a></p>`,
@@ -222,16 +297,24 @@ function pageHome(){
  gate("06 · 입장 변동","입장을 바꾼 단체는 실제로 몇 곳인가",
   "변동 후보와 확정은 다르다. 검수에서 살아남은 숫자만 기사다.",
   "확정 0은 '변동이 없다'가 아니라 '같은 주체·같은 조항의 전후 원문이 아직 안 붙었다'는 뜻이다.",
-  ["0","건 확정",`6·7 전수조사 ${fmt(LOCAL.s67.total)}행 중 입장변동 확정 0 · 후보 ${fmt(LOCAL.s67.candidate)}행 · 오탐 제외 ${fmt(LOCAL.s67.rejected)}행. 라이브 검수본도 후보 ${fmt(audit.candidate??0)}·확정 ${fmt(audit.confirmed??0)}이다.`],
+  ["0","건 확정",`입장변동 확정 0건(v2 감사 후에도 0). 후보 풀 ${fmt(LOCAL.s67c.candidatePool)}행은 전 행 후보라 확정처럼 표시하지 않고 이 화면에 싣지 않는다. v1 원장 ${fmt(LOCAL.s67.total)}행 중 후보 ${fmt(LOCAL.s67.candidate)}행·오탐 제외 ${fmt(LOCAL.s67.rejected)}행.`],
   `<div class="empty">확정된 입장 변동이 아직 없다. 후보를 확정처럼 쓰지 않는다. <a href="#/shift">후보 원장 보기 →</a></div>`,
   `<span>출처 로컬 section67 batchA–E · 라이브 입장 변동 검수 ${esc(audit.auditedAt||"")}</span><span>기준 2026-12-29</span>`),
  gate("07 · 정책 반영","접촉이 정책으로 이어졌다고 말할 수 있는 건",
   "가장 중요한 숫자이자 가장 정직해야 하는 숫자다. 반영을 명시한 공식 발표가 있는 건만 확정으로 센다.",
-  "확정 16건도 인과 단정이 아니다. 정부 발표가 '의견 반영'을 명시한 건이며, 누가 얼마나 기여했는지는 분리되지 않는다.",
-  [fmt(LOCAL.s67.policyConfirmed),"건 확정",`6·7 전수조사 ${fmt(LOCAL.s67.total)}행(채널 150곳) 중 정책반영 확정 ${fmt(LOCAL.s67.policyConfirmed)}건 전부 정부 채널(batchA ${fmt(LOCAL.s67.batches[0][1])}행)에서 나왔다. 후보 ${fmt(LOCAL.s67.candidate)}행은 확정 아님.`],
-  `<p><a href="#/outcome">확정 16건 근거 표 →</a></p>`,
-  `<span>출처 로컬 section67 batchA–E</span><span>기준 2026-12-29</span><span>시간 순서≠인과</span>`)
- ].join("");
+  "확정 24건도 인과 단정이 아니다. 공식 발표가 '의견 반영'을 명시한 건이며, 누가 얼마나 기여했는지는 분리되지 않는다. 강후보 7건은 공포·날짜 확인 전 승격 금지다.",
+  [fmt(LOCAL.s67c.policyConfirmed),"건 확정",`정책반영 확정 ${fmt(LOCAL.s67c.policyConfirmed)}건 + 강후보 ${fmt(LOCAL.s67c.candidateStrong)}건(v2 확정층 ${fmt(LOCAL.s67c.total)}행). 후보 풀 ${fmt(LOCAL.s67c.candidatePool)}행은 확정 아님.`],
+  `<p><a href="#/outcome">확정 24건·강후보 7건 근거 표 →</a></p>`,
+  `<span>출처 로컬 section67 v2 확정층</span><span>기준 2026-12-29</span><span>시간 순서≠인과</span>`)
+ ].join("")+`<section><div class="kicker">원장 확장 · 2층 승격 (2026-12-29)</div><h2>회의·해외 로비·보좌진·기업 마스터가 페이지로 붙었다${fn("<b>지연 로딩</b> 회의 23,002건과 접촉 A등급 쌍(동석 39,520·공동주최 7,948·주최-의원 3,783·증인 2,020)은 큰 파일이라 초기 로드에 넣지 않고 해당 목록·프로필 탭 진입 시 읽는다. 층 간 합산 금지, 접촉≠입장·동의.")}</h2>
+  <div class="stats">
+   <div class="stat"><div class="n">${fmt(LOCAL.seminars.total)}</div><div class="l"><a href="#/entities/meeting">회의(정책세미나)</a></div></div>
+   <div class="stat"><div class="n">${fmt(LOCAL.fara.total)}</div><div class="l"><a href="#/entities/foreign-filing">해외 로비 등록(FARA 한국 principal 행, 활성 ${fmt(LOCAL.fara.active)})</a></div></div>
+   <div class="stat"><div class="n">${fmt(LOCAL.aides.names)}</div><div class="l"><a href="#/entities/aide">보좌진 실명(의원 ${fmt(LOCAL.aides.members)}명분)</a></div></div>
+   <div class="stat"><div class="n">${fmt(LOCAL.tierA.total)}</div><div class="l"><a href="#/company">기업 마스터 tierA</a></div></div>
+   <div class="stat"><div class="n">${fmt(LOCAL.pa.total)}</div><div class="l"><a href="#/entities/law-firm">전관이 간 로펌(PA펌 확정 0곳)</a></div></div>
+   <div class="stat"><div class="n">${fmt(LOCAL.dues.public)}</div><div class="l"><a href="#/money">회비 공개 단체 / 확인 ${fmt(LOCAL.dues.total)}곳</a></div></div>
+  </div></section>`;
 }
 // ---------- 섹션 랜딩 ----------
 function pageContact(){
@@ -244,7 +327,14 @@ function pageContact(){
   "어느 층에서 누가 강하게 붙어 있는지가 로비 지형이다. 층을 합치면 지형이 사라진다.",
   "공적 접촉·협력 강도(공개 기록 관측 기준) 가중치(깊이45·빈도20·최신성20·지속성15)는 설계값이라 분포와 근거 없이 점수만 인용하면 안 된다. 후보층은 밴드를 표시하지 않고, 단일 사건 쌍은 44점 상한이다. 동석·출석은 입장·동의가 아니다.",
   [fmt(strong(og.bands)),"쌍",`단체↔정부 ${fmt(og.pairs)}쌍 중 강함 이상. 아래 네 층은 합산하지 않는다.`],
-  body+`<p class="small" id="intensity-footnote">${esc(D.intensity.footnote||"")}</p>`,`<span>출처 intensity.json 원행 산출</span><span>기준 ${esc(D.intensity.asOf||"2026-12-29")}</span><span>쌍 단위 원행은 라이브 미공개 — 상위 쌍만 표시(빈칸)</span>`);
+  body+`<h3>접촉 A등급 쌍 원장 (프로필 접촉 탭에서 전수, 지연 로딩)</h3>
+   <table><tr><th>층</th><th class="num">A등급 쌍</th><th>비고</th></tr>
+   <tr><td>동석 깊이1</td><td class="num">${fmt(LOCAL.contact.copresence)}</td><td class="small">2회 이상 반복 ${fmt(LOCAL.contact.copresenceGe2)}쌍</td></tr>
+   <tr><td>공동주최 깊이2</td><td class="num">${fmt(LOCAL.contact.cohost)}</td><td class="small">세미나 공동주최 교차</td></tr>
+   <tr><td>주최-의원 깊이2</td><td class="num">${fmt(LOCAL.contact.hostLawmaker)}</td><td class="small">라이브 clean 기반영 4,489행 제외분</td></tr>
+   <tr><td>증인 출석 깊이3</td><td class="num">${fmt(LOCAL.contact.witness)}</td><td class="small">라이브 clean 기반영 1,696행 제외분, 의원 증인 탭</td></tr></table>
+   <p class="small">A등급(A_candidate)은 마스터 대조 통과 후보층이며 실체 검증 완료가 아니다. 동석·공동주최·증인은 같은 사건에서 파생돼 겹치므로 층 간 합산하지 않는다. 접촉은 입장·동의·찬성이 아니다. 단체·기업·의원·정부기관 프로필의 접촉 탭에서 상대 전수를 본다.</p>
+   <p class="small" id="intensity-footnote">${esc(D.intensity.footnote||"")}</p>`,`<span>출처 intensity.json 원행 산출 · 로컬 contact-*-a.json · witness-promoted-a.json</span><span>기준 ${esc(D.intensity.asOf||"2026-12-29")}</span>`);
 }
 function pageClauseList(q){
  const clash=clashIssues(),all=[...IX.issues.values()].sort((a,b)=>b.rows.length-a.rows.length);
@@ -253,22 +343,127 @@ function pageClauseList(q){
  return gate("섹션 · 조항 대치","조항 대치 — 찬반이 동시에 붙은 전선",
   "찬반 양쪽 실조직이 같은 쟁점에 대치로 보이면 그 자체가 기사 한 꼭지다.",
   "쟁점 단위 입장은 조항별 입장의 합산이고, 조항 묶음 340개(조세특례 등 3개 법률)와 입장 행의 연결은 아직 비어 있다. 자동 추출 행은 검수 전이다.",
-  [fmt(clash.length),"개 쟁점",`쟁점 ${fmt(all.length)}개 · 입장 행 ${fmt((D.stances.stances||[]).length)}건 중 찬반 동시 존재. 조항 묶음은 ${fmt(cb.total)}개(${esc((cb.coverage||{}).scope||"")}).`],
+  [fmt(IX.oiParents.filter(x=>x.split).length||clash.length),"개 대치 쟁점",`부모 쟁점 ${fmt(IX.oiParents.length)}개 · 입장 행 ${fmt((D.stances.stances||[]).length+IX.oiRows.length)}건(stances ${fmt((D.stances.stances||[]).length)} + org-issues ${fmt(IX.oiRows.length)}) · 조항 묶음 ${fmt(cb.total)}개(${esc((cb.coverage||{}).scope||"")}). 건의·모니터링은 찬반으로 세지 않는다.`],
   searchForm("#/clause",q)+
+  (IX.oiParents.length?`<h3>부모 쟁점 (org-issues, 찬반 갈린 쟁점 먼저)</h3>
+   <table><tr><th>쟁점</th><th>법률</th><th class="num">찬성</th><th class="num">반대</th><th class="num">우려·수정</th><th class="num">건의</th><th class="num">단체</th><th class="num">행</th></tr>
+   ${[...IX.oiParents].filter(x=>!q||x.name.includes(q)||String(x.law).includes(q)).sort((a,b)=>(b.split-a.split)||b.evN-a.evN).slice(0,100).map(x=>`<tr><td>${entityLink("clause",x.name)} ${x.split?'<span class="badge b-red">대치</span>':""}</td><td class="small">${esc(x.law||"")}</td><td class="num">${fmt(x.for)}</td><td class="num">${fmt(x.against)}</td><td class="num">${fmt(x.concern)}</td><td class="num">${fmt(x.propose)}</td><td class="num">${fmt(x.orgN)}곳</td><td class="num">${fmt(x.evN)}</td></tr>`).join("")}</table>
+   <p class="small">부모 쟁점 ${fmt(IX.oiParents.length)}개 중 검색·정렬 상위 100개 표시. 각 쟁점이 프로필 페이지를 가진다.</p>`:"")+
   `<table><tr><th>쟁점</th><th class="num">찬성</th><th class="num">반대</th><th class="num">우려</th><th class="num">중립</th><th class="num">단체</th><th>연결 법률</th></tr>
    ${rows.map(r=>`<tr><td>${entityLink("clause",r.issue)} ${r.for>0&&(r.against>0||r.concern>0)?'<span class="badge b-red">대치</span>':""}</td><td class="num">${fmt(r.for)}</td><td class="num">${fmt(r.against)}</td><td class="num">${fmt(r.concern)}</td><td class="num">${fmt(r.neutral)}</td><td class="num">${fmt(r.orgs.size)}곳</td><td class="small">${esc([...r.bills].slice(0,3).join(" · "))}</td></tr>`).join("")}</table>
    <h3>조항 묶음 상위 (발의 행 기준, 입장 연결 빈칸)${fn(`<b>법률별 묶음</b> ${(cb.statutes||[]).map(x=>`${esc(x[0])} ${fmt(x[1])}개`).join(" · ")} · 대상 의안 ${fmt((cb.coverage||{}).targetBills)}건 중 추출 ${fmt((cb.coverage||{}).extractedBills)}건`)}</h3>
    <table><tr><th>조항</th><th class="num">묶음 행</th><th class="num">발의 의원</th><th class="num">공동발의</th></tr>
    ${(cb.top||[]).map(t=>`<tr><td>${entityLink("clause",t[0])}</td><td class="num">${fmt(t[1])}</td><td class="num">${fmt(t[2])}</td><td class="num">${fmt(t[3])}</td></tr>`).join("")}</table>
-   `,
-  `<span>출처 라이브 stances.json · internal.json clauseBundles</span><span>기준 ${asOf()}</span>`);
+   <p class="small">조항 엔티티 전수는 <a href="#/entities/clause">조항 목록</a>에서 검색한다. 각 조항이 페이지를 가진다.</p>`,
+  `<span>출처 라이브 stances.json · org-issues.json · internal.json clauseBundles</span><span>기준 ${asOf()}</span>`);
 }
 function stanceRowsTable(rows){
  return `<table><tr><th>단체</th><th>입장</th><th>날짜</th><th>증거</th></tr>
  ${rows.map(s=>`<tr><td>${entityLink("association",s.org)}</td><td>${labelBadge(s.label)}${fnParts("근거",[esc(s.quote||s.subject||""),esc(s.billRef||""),esc(s.basis||"")])}</td>
   <td>${esc(s.date||"—")}</td><td><a href="#/evidence/stance-${esc(s.id)}">원장</a> · ${srcLink(s.url)}</td></tr>`).join("")}</table>`;
 }
+const OI_LABEL={"찬성":"b-teal","반대":"b-red","수정요구":"b-amber","건의":"b-blue","모니터링":"","동향":""};
+const oiBadge=l=>`<span class="badge ${OI_LABEL[l]||""}">${esc(l)}</span>`;
+function oiRowsTable(rows,showOrg){
+ const sorted=[...rows].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+ return `<table><tr>${showOrg?"<th>단체</th>":""}<th>입장</th><th>쟁점·조항</th><th>날짜</th><th>증거</th></tr>
+ ${sorted.slice(0,100).map(r=>`<tr>${showOrg?`<td>${entityLink("association",r.org)}</td>`:""}
+  <td>${oiBadge(r.labelKo)}${fnParts("근거",[esc(r.note||""),esc(r.law||""),esc(r.srcKind||"")])}</td>
+  <td class="small">${r.parent?entityLink("clause",r.parent.name):""} — ${esc(r.issue)}</td>
+  <td>${esc(r.date||"—")}</td><td><a href="#/evidence/${r.id}">원장</a> · ${srcLink(r.url)}</td></tr>`).join("")}</table>
+ ${sorted.length>100?`<p class="small">행 ${fmt(sorted.length)}건 중 최근 100건 표시. 전수는 증거 원장 검색.</p>`:""}`;
+}
+function peopleTable(rows,showOrg){
+ return `<table><tr><th>사람</th>${showOrg?"<th>단체</th>":""}<th>직함·구분</th><th>전직·소속 병기</th><th>날짜</th><th>증거</th></tr>
+ ${rows.slice(0,100).map(r=>`<tr><td>${entityLink("person",r.name)}</td>${showOrg?`<td>${entityLink("association",r.org)}</td>`:""}
+  <td class="small">${esc(r.title)} <span class="badge ${r.kind==="전관"?"b-amber":""}">${esc(r.kind)}</span>${fnParts("근거",[esc(r.note||""),esc(r.srcKind||"")])}</td>
+  <td class="small">${esc([r.prevOrg,r.prevTitle].filter(Boolean).join(" ")||r.affil||"빈칸")}</td>
+  <td>${esc(r.date||"—")}</td><td><a href="#/evidence/${r.id}">원장</a> · ${srcLink(r.url)}</td></tr>`).join("")}</table>
+ ${rows.length>100?`<p class="small">행 ${fmt(rows.length)}건 중 100건 표시.</p>`:""}`;
+}
+function witnessTable(rows){
+ return `<table><tr><th>상대(증인·참고인)</th><th>구분</th><th>소속·직위</th><th class="num">회의</th><th class="num">질의</th><th>최근</th><th>위원회</th></tr>
+ ${rows.map(r=>`<tr><td>${entityLink("person",r["상대이름"])}</td><td class="small">${esc(r["상대구분"])}</td>
+  <td class="small">${esc([r["상대소속"],r["상대직위"]].filter(Boolean).join(" ")||"빈칸")}</td>
+  <td class="num">${fmt(r["회의수"])}</td><td class="num">${fmt(r["질의횟수"])}</td>
+  <td>${esc(String(r["최근일시"]||"").slice(0,10)||"—")}</td><td class="small">${esc(r["위원회"]||"")}</td></tr>`).join("")}</table>`;
+}
+const AXIS_TYPE={"단체":"association","기업":"company","정부":"gov-org","의회":"lawmaker"};
+function pairSideLink(name,axis){
+ const t=AXIS_TYPE[axis];
+ if(t&&ENT&&ENT[t]&&ENT[t].has(name))return entityLink(t,name);
+ if(axis==="의회"&&IX.lawmakers.has(name))return entityLink("lawmaker",name);
+ return esc(name);
+}
+// 접촉·증인 A등급 쌍 표. A_candidate = 마스터 대조 통과 후보층(실체 검증 완료 아님). 접촉≠입장·동의.
+function contactPairTable(rows,selfName){
+ const sorted=[...rows].sort((a,b)=>(b.events||0)-(a.events||0)||String(b.last_date).localeCompare(String(a.last_date)));
+ return `<table><tr><th>상대</th><th>층</th><th class="num">사건</th><th>기간</th><th>등급</th><th>증거</th></tr>
+ ${sorted.slice(0,100).map(r=>{const other=r.a===selfName?[r.b,r.axis_b]:[r.a,r.axis_a];
+  return `<tr><td>${pairSideLink(other[0],other[1])} <span class="small">${esc(other[1]||"")}</span></td>
+  <td class="small">${esc(r.layer)} 깊이${r.depth}${fnParts("대조 방식",[esc(r.match||""),esc(r.kind||"")])}</td>
+  <td class="num">${fmt(r.events)}</td><td class="small">${esc(r.first_date||"—")} ~ ${esc(r.last_date||"—")}</td>
+  <td><span class="badge b-amber">A 후보</span></td>
+  <td><a href="#/evidence/${esc(r.id)}">원장</a> · ${srcLink(r.source_url)}</td></tr>`;}).join("")}</table>
+ ${sorted.length>100?`<p class="small">쌍 ${fmt(sorted.length)}건 중 사건 많은 순 100건 표시. 층 간 합산 금지(동석·공동주최·증인은 같은 사건에서 파생돼 겹친다).</p>`:""}`;
+}
+function contactBlockFor(name){
+ const rows=IX.contactByName.get(name)||[];
+ if(!D['contact-copresence']&&!D['contact-cohost']&&!D['contact-host'])
+  return `<div class="empty">접촉 A등급 원장(동석 ${fmt(LOCAL.contact.copresence)}쌍·공동주최 ${fmt(LOCAL.contact.cohost)}쌍·주최-의원 ${fmt(LOCAL.contact.hostLawmaker)}쌍)은 큰 파일이라 이 탭에서 지연 로딩한다. 아직 읽지 못했다.</div>`;
+ return rows.length?`<p class="small">접촉 쌍 ${fmt(rows.length)}건 (층별: ${["동석","공동주최","주최-의원"].map(l=>`${l} ${fmt(rows.filter(r=>r.layer===l).length)}`).join(" · ")}). A등급은 마스터 대조 통과 후보층이며 실체 검증 완료가 아니다. 접촉·동석은 입장·동의·찬성이 아니다.</p>${contactPairTable(rows,name)}`
+  :`<div class="empty">접촉 A등급 쌍에 이 이름이 없다. 접촉이 없다는 뜻이 아니라 A등급(마스터 대조 통과) 쌍이 없다는 뜻이다. 이름 문자열 키라 동명 자동 조인은 하지 않는다.</div>`;
+}
+function witnessABlockFor(name){
+ const rows=IX.witnessAByName.get(name)||[];
+ if(!D['witness-a'])return `<div class="empty">증인 승격 A등급 원장(${fmt(LOCAL.contact.witness)}쌍, 라이브 기반영분 제외)은 이 탭에서 지연 로딩한다. 아직 읽지 못했다.</div>`;
+ return rows.length?`<p class="small">증인·참고인 출석 쌍 ${fmt(rows.length)}건 (깊이3, 라이브 clean 기반영 1,696행 제외분). 출석은 찬성·동의가 아니다.</p>${contactPairTable(rows,name)}`
+  :`<div class="empty">증인 승격 A등급 쌍에 이 이름이 없다. 기반영분은 기존 증인 집계에 있을 수 있다.</div>`;
+}
+function duesBlockFor(name){
+ const r=IX.duesByOrg.get(name);
+ if(!D.dues)return `<div class="empty">회비 확인 원장(${fmt(LOCAL.dues.total)}곳)은 아직 읽지 못했다.</div>`;
+ if(!r)return `<div class="empty">회비 확인 대상 ${fmt(LOCAL.dues.total)}곳에 이 단체가 없다. 회비 체계를 추정하지 않는다.</div>`;
+ return `<p>회비 체계 공개 상태: <span class="badge ${r.public?"b-teal":"b-amber"}">${esc(r.status_label)}</span>
+  ${r.dues_text?`<br><span class="small">${esc(r.dues_text)}</span>`:""}
+  ${fnParts("회비 확인 근거",[r.tiers_n?`등급 ${fmt(r.tiers_n)}개`:"",r.member_count_est?`회원수 추정 ${fmt(r.member_count_est)}`:"",`포트폴리오 쌍(라이브) ${fmt(r.portfolio_pairs_live)}`,`기준 ${esc(r.as_of||"")}`])}
+  <br>${srcLink(r.source_url,"공식 홈페이지")} · <a href="#/evidence/${esc(r.id)}">원장</a></p>
+  ${r.public?"":`<p class="small">비공개(확인함)는 공식 홈페이지에 회비 체계가 없다는 사실 자체가 값이다. 0원으로 표기하거나 추정하지 않는다.</p>`}`;
+}
+function tierABlockFor(name){
+ const r=IX.tierAByKey.get(name)||IX.tierAByNorm.get(name);
+ if(!r)return "";
+ const li=r.listing||{};
+ return `<h3>기업 마스터 (tierA)</h3><table>
+  ${[["정식 명칭",r.name],["업종",r.industry],["지역",r.region],["규모 구간(국민연금 가입자)",r.size_band],
+     ["상장",li.listed===true?`상장 ${li.market||""} ${li.ticker||""}`:li.listed===false?"비상장":"빈칸(확인중)"],
+     ["소속 집단",r.group],["출처",r.source],["기준일",r.source_date],
+     ["동명 여부",r.auto_join_allowed?"마스터 내 동명 없음(이름 조인 허용)":`동명 ${fmt(r.homonym_count_in_master)}곳 — 이름 자동조인 금지, 집단으로 구분`]]
+    .filter(([,v])=>v!=null&&v!=="").map(([k,v])=>`<tr><th style="width:190px">${esc(k)}</th><td class="small">${esc(v)}</td></tr>`).join("")}</table>
+  <p class="small">빈칸은 확인중이며 비상장·미소속으로 단정하지 않는다. 사업자번호·가입자수 원수는 싣지 않는다.</p>`;
+}
+function billsTable(rows){
+ return `<table><tr><th>의안</th><th>소관</th><th>단계</th><th>날짜</th><th>쟁점</th></tr>
+ ${rows.slice(0,100).map(b=>`<tr><td>${entityLink("bill",b.id)} <span class="small">${esc(b.title)}</span>${fnParts("의안",[esc(b.no||""),esc(b.src||""),safe(b.url)?`<a href="${esc(safe(b.url))}" target="_blank" rel="noopener">원문</a>`:""])}</td>
+  <td class="small">${esc(b.committee||"빈칸")}</td><td class="small">${esc(b.stage||"")}</td><td>${esc(b.date||"—")}</td>
+  <td class="small">${esc((b.issues||[]).join(" · "))}</td></tr>`).join("")}</table>
+ ${rows.length>100?`<p class="small">연결 행 ${fmt(rows.length)}건 중 최근 100건 표시.</p>`:""}`;
+}
 function pageClause(name,tab){
+ const parent=IX.oiParents.find(x=>x.name===name);
+ if(parent){
+  const rows=IX.oiByParent.get(name)||[];
+  const side=(title,rs)=>`<div><h4>${title} ${fmt(rs.length)}건</h4>${rs.length?`<ul>${rs.slice(0,30).map(r=>`<li>${entityLink("association",r.org)} ${oiBadge(r.labelKo)} <span class="small">${esc(r.date||"")}</span> <a href="#/evidence/${r.id}">원장</a></li>`).join("")}</ul>`:`<div class="empty">빈칸 — 이쪽 행 없음</div>`}</div>`;
+  const tabs=tabBar("clause",name,tab,[["stance","대치표"],["evidence","증거"]]);
+  return gate("조항·쟁점 프로필",esc(name),
+   "찬반 양쪽 실조직과 원문이 한 화면에 대치로 떨어지는지가 이 페이지의 보도 가치다.",
+   "건의·모니터링 행은 찬반이 아니고, 접촉 강도는 이 쟁점에 연결되지 않았다(빈칸). 행은 기사·성명·건의서 등 출처 종류가 섞여 있다.",
+   [fmt(parent.for),"찬성 행",`입장·건의 행 ${fmt(rows.length)}건 · 단체 ${fmt(parent.orgN)}곳 · 반대 ${fmt(parent.against)} · 우려·수정 ${fmt(parent.concern)} · 건의 ${fmt(parent.propose)} · 모니터링 ${fmt(parent.monitor)} · 법률 ${esc(parent.law||"빈칸")}`],
+   tabs+`<div class="vs">${side("찬성 쪽",rows.filter(r=>r.labelKo==="찬성"))}${side("반대·수정요구 쪽",rows.filter(r=>r.labelKo==="반대"||r.labelKo==="수정요구"))}</div>
+    <h3>행 전수 (건의·모니터링 포함, 찬반 아님)</h3>${oiRowsTable(rows,true)}
+    <h3>빈칸·한계</h3><div class="empty">접촉 상대(정부 실무자·의원)·수혜자·반영 추적은 이 쟁점에 아직 붙지 않았다.</div>`,
+   `<span>출처 라이브 org-issues.json 부모 쟁점 ${esc(parent.id)}</span><span>기준 ${asOf()}</span>`);
+ }
  const r=IX.issues.get(name),cb=D.internal.clauseBundles||{};
  const bundle=(cb.top||[]).find(t=>t[0]===name);
  if(!r&&bundle){
@@ -280,7 +475,7 @@ function pageClause(name,tab){
     <p><a href="#/clause">조항 대치 목록으로 →</a></p>`,
    `<span>출처 라이브 internal.json clauseBundles</span><span>기준 ${asOf()}</span>`);
  }
- if(!r)return notFound("조항",name,"#/clause");
+ if(!r)return pageGenericEntity("clause",name,tab);
  const side=(title,rows,cls)=>`<div><h4>${title} ${fmt(rows.length)}건</h4>${rows.length?`<ul>${rows.map(s=>`<li>${entityLink("association",s.org)} ${labelBadge(s.label)} <span class="small">${esc(s.date||"")}</span> <a href="#/evidence/stance-${esc(s.id)}">원장</a></li>`).join("")}</ul>`:`<div class="empty">빈칸 — 이쪽 입장 행 없음</div>`}</div>`;
  const tabs=tabBar("clause",name,tab,[["stance","대치표"],["evidence","증거"]]);
  return gate("조항·쟁점 프로필",esc(name),
@@ -302,21 +497,17 @@ function notFound(kind,name,listHash){
 }
 // ---------- 단체·기업 ----------
 function pageAssociationList(q,page){
- const orgs=D.portfolio.orgNames.map(name=>{
-  const mem=IX.orgMembers.get(name)||[],st=IX.stanceByOrg.get(name)||[];
-  return{name,members:new Set(mem.map(m=>m.company)).size,rows:mem.length,stances:st.length};})
-  .filter(o=>!q||o.name.includes(q)).sort((a,b)=>b.members-a.members);
- const per=50,rows=orgs.slice((page-1)*per,page*per);
- const stanceOnly=[...IX.stanceByOrg.keys()].filter(n=>!D.portfolio.orgNames.includes(n));
- return gate("단체 목록","단체·협회 — 회원 포트폴리오가 공개된 곳부터",
-  "회원수가 아니라 어떤 기업이 돈 대고 들어가 있는지가 단체의 실체다.",
-  "목록 분모는 회원 명단 공개 단체 100곳이다. 로비 접촉이 확인 안 된 단체는 맵에 없고, 입장만 있는 단체는 아래 따로 센다.",
-  [fmt(D.portfolio.orgNames.length),"곳",`포트폴리오 공개 단체 · 고유 쌍 ${fmt((D.portfolio.stats||{}).pairs)} · 입장 행만 있는 단체 ${fmt(stanceOnly.length)}곳(회원 명단 빈칸)`],
-  searchForm("#/association",q)+pager(`#/association${q?`?q=${slug(q)}`:""}`,page,orgs.length,per)+
-  `<table><tr><th>단체</th><th class="num">회원 기업</th><th class="num">근거 행</th><th class="num">입장 행</th></tr>
-   ${rows.map(o=>`<tr><td>${entityLink("association",o.name)}</td><td class="num">${fmt(o.members)}곳</td><td class="num">${fmt(o.rows)}</td><td class="num">${fmt(o.stances)}</td></tr>`).join("")}</table>
-   ${stanceOnly.length?`<h3>입장 행만 있는 단체 (회원 포트폴리오 빈칸)</h3><p>${stanceOnly.map(n=>entityLink("association",n)).join(" · ")}</p>`:""}`,
-  `<span>출처 라이브 portfolio.json · stances.json</span><span>기준 ${asOf()}</span>`);
+ const all=entityRows("association");
+ const rows=all.filter(o=>!q||o.name.includes(q)||String(o.sub||"").includes(q));
+ const per=50,slice=rows.slice((page-1)*per,page*per);
+ return gate("단체 목록","단체·협회 — 등록부 전수, 데이터 있는 곳부터가 아니다",
+  "모든 단체가 페이지를 가진다. 회원 포트폴리오가 비어 있으면 빈칸 페이지로 존재한다.",
+  "분모는 라이브 orgs.json 등록부 9,809곳이다. 회원 명단 공개는 100곳뿐이라 나머지는 포트폴리오 빈칸이며, 빈칸이 곧 활동 없음은 아니다.",
+  [fmt(all.length),"곳",`등록부 전수 · 회원 포트폴리오 공개 ${fmt(D.portfolio.orgNames.length)}곳 · 입장 행 보유 ${fmt(new Set([...IX.stanceByOrg.keys(),...IX.oiByOrg.keys()]).size)}곳 · 사람 행 보유 ${fmt(IX.peopleByOrg.size)}곳`],
+  searchForm("#/association",q)+pager(`#/association${q?`?q=${slug(q)}`:""}`,page,rows.length,per)+
+  `<table><tr><th>단체</th><th>분야·지역</th><th class="num">회원 기업</th><th class="num">입장 행</th><th class="num">사람 행</th></tr>
+   ${slice.map(o=>`<tr><td>${entityLink("association",o.name)}</td><td class="small">${esc(o.sub||"빈칸")}</td><td class="num">${o.members?fmt(o.members)+"곳":"빈칸"}</td><td class="num">${o.stances?fmt(o.stances):"빈칸"}</td><td class="num">${o.peopleRows?fmt(o.peopleRows):"빈칸"}</td></tr>`).join("")}</table>`,
+  `<span>출처 라이브 orgs.json · portfolio.json · stances.json · org-issues.json · people.json</span><span>기준 ${asOf()}</span>`);
 }
 function intensityTopFor(name){
  const hits=[];
@@ -324,63 +515,113 @@ function intensityTopFor(name){
   for(const t of layer.top||[])if(t.name.includes(name))hits.push({layer:layer.label,...t});
  return hits;
 }
+function orgFieldRows(o){
+ if(!o)return [];
+ const urlList=v=>Array.isArray(v)?v.map(u=>safe(u)?`<a href="${esc(safe(u))}" target="_blank" rel="noopener">${esc(String(u).slice(0,60))}</a>`:esc(u)).join("<br>"):"";
+ const linkList=v=>{if(!v||typeof v!=="object")return "";
+  return Object.entries(v).flatMap(([k,arr])=>(arr||[]).slice(0,5).map(x=>`${esc(k)}: ${safe(x.url)?`<a href="${esc(safe(x.url))}" target="_blank" rel="noopener">${esc(x.anchor||x.url)}</a>`:esc(x.anchor||"")}`)).join("<br>");};
+ const rows=[
+  ["등록 근거",o.registry],["법인형태",o.form],["법인 상태",o.entityStatus],["등록 기준일",o.registryBasis],
+  ["분야",o.cluster],["지역",o.region],["대표",o.rep?`${o.rep} ${o.repTitle||""}`:""],["별칭",o.aka],
+  ["소개",o.desc],["회원수(공개분)",o.members],["회원수 근거",o.memberBasis],["주소",o.address],
+  ["홈페이지",o.website?`<a href="${esc(safe(o.website)||"#")}" target="_blank" rel="noopener">${esc(o.website)}</a>`:""],
+  ["홈페이지 근거",o.websiteBasis],["최종 URL",o.finalUrl],["페이지 제목",o.pageTitle],
+  ["아카이브",o.wayback?`<a href="${esc(safe(o.wayback)||"#")}" target="_blank" rel="noopener">wayback</a> ${esc(o.waybackStatus||"")}`:o.waybackStatus],
+  ["속페이지 링크",linkList(o.links)],["출처 URL",urlList(o.srcs)],
+  ["검증",o.verif],["검증 출처",String(o.verifSrc||"").split(";").map(x=>x.trim()).filter(Boolean).map(u=>safe(u)?`<a href="${esc(safe(u))}" target="_blank" rel="noopener">${esc(u.slice(0,60))}</a>`:esc(u)).join("<br>")],
+  ["검증 메모",o.verifNote],["확인일",o.checked],["메모",o.note],
+  ["근거 카운터",[["ev",o.evN],["사람",o.peopleN],["쟁점",o.issueN],["행사",o.eventN],["뉴스",o.newsN],["고유",o.uniq]].filter(([,v])=>v).map(([k,v])=>`${k} ${fmt(v)}`).join(" · ")],
+  ["학회지 도메인",o.jams],["등록부 순위",o.rank],["단체 ID(oid)",o.oid],["상위 100",o.top100?"예":""]];
+ return rows.filter(([,v])=>v!=null&&v!=="");
+}
 function pageAssociation(name,tab){
  const mem=IX.orgMembers.get(name)||[],st=IX.stanceByOrg.get(name)||[],hits=intensityTopFor(name);
- if(!mem.length&&!st.length&&!hits.length)return notFound("단체",name,"#/association");
+ const org=IX.orgByName.get(name),oi=IX.oiByOrg.get(name)||[],ppl=IX.peopleByOrg.get(name)||[];
+ if(!mem.length&&!st.length&&!hits.length&&!org&&!oi.length&&!ppl.length)return pageGenericEntity("association",name,tab);
  const members=[...new Map(mem.map(m=>[m.company,m])).values()];
  const tabs=tabBar("association",name,tab,[["members","회원 포트폴리오"],["clause","조항·입장"],["contact","접촉"],["money","돈"],["people","사람"],["shift","입장 변동"]]);
  const membersBlock=`<h3>회원 포트폴리오 (돈 대는 기업)</h3>${mem.length?`<table><tr><th>기업</th><th>등급·역할</th><th>날짜</th><th>출처</th></tr>
   ${mem.slice(0,100).map(m=>`<tr><td>${entityLink("company",m.company)}</td><td>${esc(m.row[1]||"")} ${esc(m.row[2]||"")}${fnParts("근거",[esc(m.row[3]||""),esc(m.row[6]||"")])}</td><td>${esc(m.row[4]||"—")}</td><td>${srcLink(m.row[5])}</td></tr>`).join("")}</table>
   ${mem.length>100?`<p class="small">근거 행 ${fmt(mem.length)}건 중 100건 표시. 전수는 증거 원장·라이브 portfolio.json에서 확인.</p>`:""}`
   :`<div class="empty">회원 명단 빈칸 — 공개 명단에서 확인되지 않았다. 회원수를 추정하지 않는다.</div>`}`;
- const clauseBlock=`<h3>조항·입장</h3>${st.length?stanceRowsTable(st):`<div class="empty">입장 행 빈칸 — 조항 특정 입장이 아직 없다.</div>`}`;
- const contactBlock=`<h3>접촉 (강도 상위 쌍에 등장한 경우만)</h3>${hits.length?topTable(hits):`<div class="empty">쌍 단위 접촉 원장이 라이브에 공개되지 않아 이 단체의 접촉 상대는 빈칸이다. 층 분포는 <a href="#/contact">접촉 강도</a>에서 본다.</div>`}`;
- const moneyBlock=`<h3>돈 (회비 체계·재무)</h3><div class="empty">회비 체계·재무 공개분은 이 단체 기준으로 아직 연결되지 않았다. 회원 등급은 포트폴리오 표에서, 기업별 회비 추정은 <a href="#/money">돈 흐름</a>에서 본다.</div>`;
- const peopleBlock=`<h3>사람 (사무국·전관)</h3><div class="empty">사무국 전관·보좌진 출신 연결은 아직 빈칸이다. 회전문 원장에서 이 단체를 검색할 수 있다: <a href="#/evidence?q=${slug(name)}">증거 원장 검색</a></div>`;
- const shiftBlock=`<h3>입장 변동</h3><div class="empty">확정된 입장 변동 0건(전체 기준). 후보는 <a href="#/evidence?q=${slug(name)}">증거 원장</a>에서 후보 배지로 확인한다.</div>`;
+ const fieldRows=orgFieldRows(org);
+ const registryBlock=fieldRows.length?`<h3>등록부·공개 필드 ${fmt(fieldRows.length)}개${fnParts("수집 메타",[org&&org.status?`홈페이지 상태 ${esc(org.status)}`:"",org&&org.http?`HTTP ${esc(org.http)}`:"",org&&org.bytes?`${fmt(org.bytes)} bytes`:"",org&&org.fetchedAt?`수집 ${esc(org.fetchedAt)}`:""])}</h3>
+  <table>${fieldRows.map(([k,v])=>`<tr><th style="width:150px">${esc(k)}</th><td class="small">${v}</td></tr>`).join("")}</table>`:"";
+ const clauseBlock=`<h3>조항·입장</h3>${st.length?`<h4>입장 기록 ${fmt(st.length)}건 (stances)</h4>${stanceRowsTable(st)}`:""}
+  ${oi.length?`<h4>단체 쟁점 행 ${fmt(oi.length)}건 (org-issues, 건의·모니터링은 찬반 아님)</h4>${oiRowsTable(oi,false)}`:""}
+  ${!st.length&&!oi.length?`<div class="empty">입장 행 빈칸 — 조항 특정 입장이 아직 없다.</div>`:""}`;
+ const contactBlock=`<h3>접촉 (A등급 쌍 전수, 지연 로딩)</h3>${contactBlockFor(name)}
+  ${hits.length?`<h4>강도 상위 쌍 등장분</h4>${topTable(hits)}`:""}`;
+ const feeRows=IX.feeByOrg.get(name)||[];
+ const moneyBlock=`<h3>돈 (회비 체계·재무)</h3>
+  <h4>회비 체계 공개 여부 (확인 ${fmt(LOCAL.dues.total)}곳 중 공개 ${fmt(LOCAL.dues.public)}곳)</h4>${duesBlockFor(name)}
+  ${org&&org.memberBasis?`<p class="small">회원수 근거: ${esc(org.memberBasis)}</p>`:""}
+  ${feeRows.length?`<p class="small">이 단체를 대상에 포함한 기업 회비 추정 ${fmt(feeRows.length)}곳 (부분합계, 단체별 회비액 아님)</p>
+   <table><tr><th>기업</th><th class="num">추정 구간(원)</th><th>대상 단체</th></tr>
+   ${feeRows.slice(0,50).map(f=>`<tr><td>${entityLink("company",f.n)}</td><td class="num">${fmt(f.lo)}~${fmt(f.hi)}${fnParts("추정",[esc(f.est||""),esc(f.part||""),"기준 "+esc(f.d||"")])}</td><td class="small">${esc(f.orgs)}</td></tr>`).join("")}</table>`
+  :`<div class="empty">회비 추정 연결 빈칸. 회원 등급은 포트폴리오 표에서, 기업별 회비 추정은 <a href="#/money">돈 흐름</a>에서 본다.</div>`}`;
+ const peopleBlock=`<h3>사람 (임원·사무국·전관)</h3>${ppl.length?peopleTable(ppl,false)
+  :`<div class="empty">사람 행 빈칸 — 임원·사무국 공개 행이 아직 연결되지 않았다. 회전문 원장 검색: <a href="#/evidence?q=${slug(name)}">증거 원장</a></div>`}`;
+ const shifts=(D.stances.shifts||[]).filter(x=>x.org===name);
+ const shiftBlock=`<h3>입장 변동</h3>${shifts.length?`<table><tr><th>쟁점</th><th>변화(후보)</th><th>등급</th></tr>
+   ${shifts.map(x=>`<tr><td>${entityLink("clause",x.issue)}</td><td class="small">${esc((x.from||{}).label||"")} ${esc((x.from||{}).date||"")} → ${esc((x.to||{}).label||"")} ${esc((x.to||{}).date||"")}${fnParts("검수",[esc(x.audit||""),esc(x.detected||"")])}</td><td><span class="badge b-amber">후보</span></td></tr>`).join("")}</table>
+   <p class="small">확정된 입장 변동은 전체 기준 0건이다. 위 행은 검수 후보일 뿐 확정으로 쓰지 않는다.</p>`
+  :`<div class="empty">확정된 입장 변동 0건(전체 기준), 이 단체 후보 행도 없다. 후보는 <a href="#/evidence?q=${slug(name)}">증거 원장</a>에서 확인한다.</div>`}`;
  const blocks={members:membersBlock,clause:clauseBlock,contact:contactBlock,money:moneyBlock,people:peopleBlock,shift:shiftBlock};
- const body=tabs+(tab&&blocks[tab]?blocks[tab]:membersBlock+clauseBlock+contactBlock+moneyBlock+peopleBlock+shiftBlock);
+ const contactSummary=`<h3>접촉</h3><p class="small">접촉 A등급 쌍(동석·공동주최·주최-의원) 전수는 <a href="#/association/${slug(name)}/contact">접촉 탭</a>에서 지연 로딩으로 본다. 접촉≠입장·동의.</p>${hits.length?topTable(hits):""}`;
+ const body=tabs+(tab&&blocks[tab]?blocks[tab]:registryBlock+membersBlock+clauseBlock+contactSummary+moneyBlock+peopleBlock+shiftBlock);
  return gate("단체 프로필",esc(name),
   "돈 대는 기업과 실제 입장 방향이 맞는지가 이 단체 페이지의 보도 가치다.",
   "회원 소속은 배경일 뿐 로비 증거가 아니고, 입장 행은 자동 추출 검수 전 행이 섞여 있다.",
-  [fmt(members.length),"곳 회원 기업",`근거 행 ${fmt(mem.length)}건 · 입장 행 ${fmt(st.length)}건 · 접촉 상위 쌍 등장 ${fmt(hits.length)}건`],
-  body,`<span>출처 라이브 portfolio.json · stances.json · intensity.json</span><span>기준 ${asOf()} / 강도 ${esc(D.intensity.asOf||"2026-12-29")}</span>`);
+  [fmt(members.length),"곳 회원 기업",`근거 행 ${fmt(mem.length)}건 · 입장 행 ${fmt(st.length+oi.length)}건 · 사람 행 ${fmt(ppl.length)}건 · 공개 필드 ${fmt(fieldRows.length)}개 · 접촉 상위 쌍 등장 ${fmt(hits.length)}건`],
+  body,`<span>출처 라이브 orgs.json · portfolio.json · stances.json · org-issues.json · people.json · intensity.json · 로컬 dues.json · contact-*-a.json</span><span>기준 ${asOf()} / 강도 ${esc(D.intensity.asOf||"2026-12-29")}</span>`);
 }
 function pageCompanyList(q,page){
- const rows=(D.portfolio.companies||[]).map(c=>({name:c.n,orgs:new Set((c.o||[]).map(r=>D.portfolio.orgNames[r[0]]).filter(Boolean)).size,rows:(c.o||[]).length,fee:IX.fee.get(c.n)}))
-  .filter(c=>!q||c.name.includes(q)).sort((a,b)=>b.orgs-a.orgs||b.rows-a.rows);
+ const pfRows=(D.portfolio.companies||[]).map(c=>({name:c.n,orgs:new Set((c.o||[]).map(r=>D.portfolio.orgNames[r[0]]).filter(Boolean)).size,rows:(c.o||[]).length,fee:IX.fee.get(c.n),src:"포트폴리오"}));
+ const pfNames=new Set(pfRows.map(c=>c.name));
+ // tierA 6,308행: 이름 조인 허용분 중 기존 포트폴리오와 겹치는 곳은 기존 페이지에 합치고, 동명(auto_join 금지)은 집단 구분 별도 페이지로 둔다.
+ const tierRows=((D.tierA&&D.tierA.rows)||[]).filter(r=>!(r.auto_join_allowed&&pfNames.has(r.name_normalized)))
+  .map(r=>({name:tierADisplayKey(r),orgs:0,rows:0,fee:IX.fee.get(r.name_normalized),src:r.auto_join_allowed?"tierA 마스터":"tierA 동명(조인 금지)",sub:[r.industry,r.region,r.group].filter(Boolean).join(" · ")}));
+ const all=[...pfRows,...tierRows];
+ const rows=all.filter(c=>!q||c.name.includes(q)||String(c.sub||"").includes(q)).sort((a,b)=>b.orgs-a.orgs||b.rows-a.rows||a.name.localeCompare(b.name,"ko"));
  const per=50,slice=rows.slice((page-1)*per,page*per);
- return gate("기업 목록","기업 — 단체를 겹쳐 든 곳부터",
-  "국내에선 협회 뒤에 숨는 기업이 어느 단체에 겹쳐 돈을 대는지가 의뢰인 축이다.",
-  "회원 명단 공개 단체 100곳 기준이라 실제 소속 단체 수는 이보다 많을 수 있다(하한).",
-  [fmt((D.portfolio.stats||{}).companies),"곳",`포트폴리오 기업 · 3곳 이상 겹친 기업 ${fmt((D.portfolio.stats||{}).multi3)}곳 · 고유 쌍 ${fmt((D.portfolio.stats||{}).pairs)}`],
+ return gate("기업 목록","기업 — 단체를 겹쳐 든 곳부터, 마스터 전수까지",
+  "국내에선 협회 뒤에 숨는 기업이 어느 단체에 겹쳐 돈을 대는지가 의뢰인 축이다. 소속이 비어도 기업 페이지는 존재한다.",
+  "회원 명단 공개 단체 100곳 기준이라 실제 소속 단체 수는 이보다 많을 수 있다(하한). tierA는 공정위 지정집단·KRX 상장·기존 포트폴리오 기준이라 전체 기업 분모(마스터 171,319행)가 아니다. 동명 기업은 이름으로 자동 조인하지 않는다.",
+  [fmt(all.length),"곳",`이 목록 기준 ${fmt(all.length)}곳 = 포트폴리오 ${fmt(pfRows.length)}곳 + tierA 신규 ${fmt(tierRows.length)}곳(tierA ${fmt(LOCAL.tierA.total)}행 중 기존 이름과 겹친 조인 허용분은 기존 페이지에 병합, 동명 ${fmt(LOCAL.tierA.homonymRows)}행은 집단 구분 별도 페이지). 회비 추정·법무법인 명칭으로만 잡힌 기업까지 포함한 엔티티 총수는 엔티티 전체에서 본다 · 3곳 이상 겹친 기업 ${fmt((D.portfolio.stats||{}).multi3)}곳`],
   searchForm("#/company",q)+pager(`#/company${q?`?q=${slug(q)}`:""}`,page,rows.length,per)+
-  `<table><tr><th>기업</th><th class="num">소속 단체</th><th class="num">근거 행</th><th>회비 추정(부분합계)</th></tr>
-   ${slice.map(c=>`<tr><td>${entityLink("company",c.name)}</td><td class="num">${fmt(c.orgs)}곳</td><td class="num">${fmt(c.rows)}</td><td>${c.fee?`${fmt(c.fee.lo)}~${fmt(c.fee.hi)}원${fnParts("추정 방식",[esc(c.fee.est||"")])}`:"<span class='small'>빈칸</span>"}</td></tr>`).join("")}</table>`,
-  `<span>출처 라이브 portfolio.json</span><span>기준 ${asOf()}</span>`);
+  `<table><tr><th>기업</th><th>출처 층</th><th class="num">소속 단체</th><th class="num">근거 행</th><th>회비 추정(부분합계)</th></tr>
+   ${slice.map(c=>`<tr><td>${entityLink("company",c.name)}${c.sub?` <span class="small">${esc(c.sub)}</span>`:""}</td><td class="small">${esc(c.src)}</td><td class="num">${c.orgs?fmt(c.orgs)+"곳":"빈칸"}</td><td class="num">${c.rows?fmt(c.rows):"빈칸"}</td><td>${c.fee?`${fmt(c.fee.lo)}~${fmt(c.fee.hi)}원${fnParts("추정 방식",[esc(c.fee.est||"")])}`:"<span class='small'>빈칸</span>"}</td></tr>`).join("")}</table>`,
+  `<span>출처 라이브 portfolio.json · 로컬 data/company-tierA.json</span><span>기준 ${asOf()} / 2026-12-29</span>`);
 }
 function pageCompany(name,tab){
  const c=IX.companies.get(name),hits=intensityTopFor(name),fee=IX.fee.get(name);
- if(!c&&!hits.length)return notFound("기업",name,"#/company");
+ const tierA=IX.tierAByKey.get(name)||IX.tierAByNorm.get(name);
+ if(!c&&!hits.length&&!tierA)return pageGenericEntity("company",name,tab);
  const rows=c?(c.o||[]).map(r=>({org:D.portfolio.orgNames[r[0]],row:r})).filter(x=>x.org):[];
  const orgs=new Set(rows.map(x=>x.org));
  const tabs=tabBar("company",name,tab,[["associations","겹쳐 든 단체"],["contact","접촉·증인"],["clause","조항"],["people","대관·전관"],["money","돈"],["overseas","해외 로비"]]);
  const assocBlock=`<h3>겹쳐 든 단체 (의뢰인 포트폴리오)</h3>${rows.length?`<table><tr><th>단체</th><th>등급·역할</th><th>날짜</th><th>출처</th></tr>
   ${rows.map(x=>`<tr><td>${entityLink("association",x.org)}</td><td>${esc(x.row[1]||"")} ${esc(x.row[2]||"")}${fnParts("근거",[esc(x.row[3]||""),esc(x.row[6]||"")])}</td><td>${esc(x.row[4]||"—")}</td><td>${srcLink(x.row[5])}</td></tr>`).join("")}</table>`
   :`<div class="empty">소속 단체 근거 행 빈칸.</div>`}`;
- const contactBlock=`<h3>접촉·증인 (강도 상위 쌍 등장분)</h3>${hits.length?topTable(hits):`<div class="empty">쌍 단위 접촉·증인 원장이 라이브에 공개되지 않아 빈칸이다. 기업↔의회 깊이3 ${fmt((pairOf("company-assembly").depth||{})["3"])}쌍의 분포는 <a href="#/witness">증인 소속</a>에서 본다.</div>`}`;
+ const contactBlock=`<h3>접촉 (A등급 쌍 전수, 지연 로딩)</h3>${contactBlockFor(name)}
+  <h4>증인 출석 A등급 (깊이3)</h4>${witnessABlockFor(name)}
+  ${hits.length?`<h4>강도 상위 쌍 등장분</h4>${topTable(hits)}`:""}`;
  const clauseBlock=`<h3>조항</h3><div class="empty">이 기업 명의의 조항 특정 입장 행은 아직 연결되지 않았다. 소속 단체의 입장이 곧 기업 입장은 아니다.</div>`;
  const peopleBlock=`<h3>대관·전관 영입</h3><p>회전문 원장에서 이 기업으로 이동한 사람을 찾는다: <a href="#/evidence?q=${slug(name)}">증거 원장 검색</a></p>`;
  const moneyBlock=`<h3>돈 (회비 추정)</h3>${fee?`<p><b>${fmt(fee.lo)}~${fmt(fee.hi)}원</b> (부분합계)${fnParts("회비 추정",[esc(fee.orgs||""),esc((fee.t||[]).map(t=>t[0]).join(" · ")),esc(fee.d||""),esc(fee.est||""),esc(fee.part||"")])}</p>`
   :`<div class="empty">회비 추정 빈칸 — 추정 불가 단체만 들었거나 명단에 없다. 금액을 만들지 않는다.</div>`}`;
- const overseasBlock=`<h3>해외 로비 (LDA/FARA)</h3><div class="empty">해외 등록 연결은 아직 빈칸이다. 국내 비공개와 해외 공개의 대조는 다음 수집 과제다.</div>`;
+ const faraRows=[...(IX.faraByPrincipal.get(name)||[]),...(IX.faraByRegistrant.get(name)||[])];
+ const overseasBlock=`<h3>해외 로비 (FARA)</h3>${faraRows.length?`<table><tr><th>등록</th><th>외국 principal</th><th>등록 대리인</th><th>상태</th></tr>
+   ${faraRows.map(r=>`<tr><td>${entityLink("foreign-filing",r.id)}</td><td class="small">${esc(r.principal)}</td><td class="small">${esc(r.registrant_name)}</td><td>${r.active?'<span class="badge b-teal">활성</span>':'<span class="badge">종료</span>'}</td></tr>`).join("")}</table>`
+  :`<div class="empty">FARA 한국 principal ${fmt(LOCAL.fara.total)}행(활성 ${fmt(LOCAL.fara.active)}행)에 이 기업 이름과 정확히 일치하는 행이 없다. 영문 표기 차이로 연결되지 않았을 수 있어 빈칸으로 둔다. 전수는 <a href="#/entities/foreign-filing">해외 로비 등록 목록</a>에서 본다. LDA 연결은 아직 빈칸이다.</div>`}`;
  const blocks={associations:assocBlock,contact:contactBlock,clause:clauseBlock,people:peopleBlock,money:moneyBlock,overseas:overseasBlock};
  return gate("기업 프로필",esc(name),
   "어느 단체에 겹쳐 돈을 대고, 어느 의원실 증인석에 반복해서 앉는지가 이 기업의 로비 지형이다.",
   "소속은 배경일 뿐 입장·동의가 아니고, 회비는 부분합계 추정이다.",
   [fmt(orgs.size),"곳 소속 단체",`근거 행 ${fmt(rows.length)}건 · 접촉 상위 쌍 등장 ${fmt(hits.length)}건 · 회비 추정 ${fee?"있음(부분합계)":"빈칸"}`],
-  tabs+(tab&&blocks[tab]?blocks[tab]:assocBlock+contactBlock+moneyBlock+clauseBlock+peopleBlock+overseasBlock),
-  `<span>출처 라이브 portfolio.json · intensity.json</span><span>기준 ${asOf()}</span>`);
+  tabs+(tab&&blocks[tab]?blocks[tab]:tierABlockFor(name)+assocBlock+`<h3>접촉·증인</h3><p class="small">접촉·증인 A등급 쌍 전수는 <a href="#/company/${slug(name)}/contact">접촉 탭</a>에서 지연 로딩으로 본다. 접촉≠입장·동의.</p>${hits.length?topTable(hits):""}`+moneyBlock+clauseBlock+peopleBlock+overseasBlock),
+  `<span>출처 라이브 portfolio.json · intensity.json · 로컬 company-tierA.json · contact-*-a.json · witness-promoted-a.json · fara-korea.json</span><span>기준 ${asOf()} / 2026-12-29</span>`);
 }
 function pageMoney(q,page){
  const rows=(D.portfolio.feeRank||[]).filter(f=>!q||f.n.includes(q)||String(f.orgs).includes(q));
@@ -391,20 +632,32 @@ function pageMoney(q,page){
   [fmt((D.portfolio.feeRank||[]).length),"곳",`회비 추정 가능 기업 · 포트폴리오 기업 ${fmt((D.portfolio.stats||{}).companies)}곳 중. 나머지는 빈칸이다.`],
   searchForm("#/money",q)+pager(`#/money${q?`?q=${slug(q)}`:""}`,page,rows.length,per)+
   `<table><tr><th>기업</th><th class="num">추정 구간(원)</th><th>대상 단체</th></tr>
-   ${slice.map(f=>`<tr><td>${entityLink("company",f.n)}</td><td class="num">${fmt(f.lo)}~${fmt(f.hi)}${fnParts("추정",[esc(f.est||""),esc(f.part||""),"기준 "+esc(f.d||"")])}</td><td class="small">${esc(f.orgs)}</td></tr>`).join("")}</table>`,
-  `<span>출처 라이브 portfolio.json feeRank</span><span>기준 ${asOf()}</span>`);
+   ${slice.map(f=>`<tr><td>${entityLink("company",f.n)}</td><td class="num">${fmt(f.lo)}~${fmt(f.hi)}${fnParts("추정",[esc(f.est||""),esc(f.part||""),"기준 "+esc(f.d||"")])}</td><td class="small">${esc(f.orgs)}</td></tr>`).join("")}</table>
+   <h3>단체 회비 체계 공개 여부 — 확인 ${fmt(LOCAL.dues.total)}곳 중 공개 ${fmt(LOCAL.dues.public)}곳</h3>
+   <p class="small">공개(found ${fmt(LOCAL.dues.found)}·부분공개 ${fmt(LOCAL.dues.partial)}) ${fmt(LOCAL.dues.public)}곳, 금액 텍스트 보유 ${fmt(LOCAL.dues.amountText)}행. 비공개 확인 ${fmt(LOCAL.dues.notFound)}곳은 공식 홈페이지에 회비 체계가 없다는 사실이 값이며 0원으로 표기·추정하지 않는다. 단체별 상태는 단체 프로필 돈 탭에서 본다.</p>
+   ${D.dues?`<table><tr><th>단체</th><th>공개 상태</th><th>회비 체계</th><th>증거</th></tr>
+   ${D.dues.rows.filter(r=>r.public&&(!q||r.org.includes(q))).slice(0,100).map(r=>`<tr><td>${entityLink("association",r.org)}</td><td><span class="badge b-teal">${esc(r.status_label)}</span></td><td class="small">${esc((r.dues_text||"빈칸").slice(0,120))}</td><td><a href="#/evidence/${esc(r.id)}">원장</a> · ${srcLink(r.source_url)}</td></tr>`).join("")}</table>
+   <p class="small">공개 단체 중 검색·상위 100곳 표시. 비공개 ${fmt(LOCAL.dues.notFound)}곳 전수는 증거 원장 검색(dues-)과 단체 돈 탭에서 확인한다.</p>`
+   :`<div class="empty">data/dues.json을 읽지 못해 공개 단체 표는 빈칸이다.</div>`}`,
+  `<span>출처 라이브 portfolio.json feeRank · 로컬 data/dues.json</span><span>기준 ${asOf()} / 2026-12-26</span>`);
 }
 // ---------- 의원·증인 ----------
 function pageWitness(){
  const ca=pairOf("company-assembly"),oa=pairOf("org-assembly");
  return gate("섹션 · 증인 소속","증인 소속 — 의원실 문턱을 넘는 기업·단체",
   "증인 출석(깊이3)은 접촉 중 가장 깊은 층이라, 반복 출석 쌍이 의원실-기업 라인을 드러낸다.",
-  "출석은 찬성이 아니고, 국감 증인은 의원실이 부른 경우가 많아 기업의 자발적 로비로 단정할 수 없다. 쌍 단위 전수 원장은 라이브 미공개라 상위 쌍만 보인다(빈칸).",
+  "출석은 찬성이 아니고, 국감 증인은 의원실이 부른 경우가 많아 기업의 자발적 로비로 단정할 수 없다. 의원-증인 행은 집계 전수가 아니라 공개 상위 행만 연결됐다(빈칸 명시).",
   [fmt((ca.depth||{})["3"]),"쌍 깊이3",`기업↔의회 후보 ${fmt(ca.pairs)}쌍 중 증인·의견제출 깊이3 · 반복 ${fmt(ca.events_ge2)}쌍. 단체↔의회는 후보 ${fmt(oa.pairs)}쌍 중 깊이3 ${fmt((oa.depth||{})["3"])}쌍, 후보층이라 밴드는 표시하지 않는다.`],
   `<h3>기업 ↔ 의원 반복 접촉 상위</h3>${topTable(ca.top||[])}
    <h3>단체 ↔ 의원 반복 접촉 상위</h3>${topTable(oa.top||[])}
+   <p class="small">공개 상위 ${fmt(IX.witnessRows.length)}행이 현직 의원 ${fmt([...IX.witnessByLawmaker.keys()].filter(n=>IX.lawmakers.has(n)).length)}명에 연결됐다. 의원 페이지 증인 탭에서 상대·회의·질의 횟수를 본다.</p>
+   <h3>증인 승격 A등급 쌍 ${fmt(LOCAL.contact.witness)}건 (라이브 기반영 제외분, 지연 로딩)</h3>
+   ${D['witness-a']?`<p class="small">종류별: ${Object.entries(D['witness-a'].kinds||{}).map(([k,v])=>`${esc(k)} ${fmt(v)}`).join(" · ")}. A등급은 마스터 대조 통과 후보층이며, 출석은 찬성·동의가 아니다. 아래는 출석 행 많은 순 상위 30쌍, 전수는 의원 증인 탭에서 본다.</p>
+   <table><tr><th>상대</th><th>의원</th><th class="num">출석 행</th><th>기간</th><th>등급</th><th>증거</th></tr>
+   ${[...D['witness-a'].rows].sort((a,b)=>(b.witness_rows||0)-(a.witness_rows||0)).slice(0,30).map(r=>`<tr><td>${pairSideLink(r.a,r.axis_a)} <span class="small">${esc(r.axis_a||"")}</span></td><td>${pairSideLink(r.b,r.axis_b)}</td><td class="num">${fmt(r.witness_rows)}</td><td class="small">${esc(r.first_date||"—")} ~ ${esc(r.last_date||"—")}</td><td><span class="badge b-amber">A 후보</span></td><td><a href="#/evidence/${esc(r.id)}">원장</a> · ${srcLink(r.source_url)}</td></tr>`).join("")}</table>`
+   :`<div class="empty">data/witness-promoted-a.json을 읽지 못해 승격 A등급 표는 빈칸이다.</div>`}
    <p><a href="#/lawmaker">의원 목록에서 의원별 증인 페이지로 →</a></p>`,
-  `<span>출처 intensity.json · 국회 증인 집계 행 ${fmt((D.meta.counts||{}).witnessAggregateRows)}건(라이브 meta)</span><span>기준 ${esc(D.intensity.asOf||"2026-12-29")}</span>`);
+  `<span>출처 intensity.json · witness-pairs.json(공개 상위 행) · 로컬 witness-promoted-a.json · 국회 증인 집계 행 ${fmt((D.meta.counts||{}).witnessAggregateRows)}건(라이브 meta)</span><span>기준 ${esc(D.intensity.asOf||"2026-12-29")}</span>`);
 }
 function pageLawmakerList(q,page){
  const rows=(D.internal.lawmakers||[]).filter(l=>!q||l.name.includes(q)||String(l.committee).includes(q))
@@ -413,11 +666,11 @@ function pageLawmakerList(q,page){
  return gate("의원 목록","의원 — 증인·조항·보좌진 라인의 중심",
   "의원실 문턱을 가장 자주 넘는 기업·단체가 표로 떨어지는지가 의원 페이지의 보도 가치다.",
   "대표발의 건수는 동의 층 숫자일 뿐 로비 성공이 아니고, 언급 집계는 적재량이라 허브 순위가 아니다.",
-  [fmt((D.internal.lawmakers||[]).length),"명",`라이브 internal.json 의원 명단 기준. 증인 쌍 단위 원장은 미공개라 의원별 증인 표는 상위 쌍·원장 연결분만 채워진다(빈칸 명시).`],
+  [fmt((D.internal.lawmakers||[]).length),"명",`라이브 internal.json 의원 명단 기준. 발의안 연결 ${fmt([...IX.billsByProposer.keys()].filter(n=>IX.lawmakers.has(n)).length)}명 · 증인 상위 행 연결 ${fmt([...IX.witnessByLawmaker.keys()].filter(n=>IX.lawmakers.has(n)).length)}명 · 보좌진 공개 명단 ${fmt(LOCAL.aides.members)}명분 ${fmt(LOCAL.aides.names)}명(의원실 탭).`],
   searchForm("#/lawmaker",q)+pager(`#/lawmaker${q?`?q=${slug(q)}`:""}`,page,rows.length,per)+
-  `<table><tr><th>의원</th><th>정당·상임위</th><th class="num">대표발의</th><th class="num">공동발의</th><th>지역구</th></tr>
-   ${slice.map(l=>`<tr><td>${entityLink("lawmaker",l.name)}</td><td class="small">${esc(l.party||"")} · ${esc(l.committee||"")}</td><td class="num">${fmt(l.repBillCount)}</td><td class="num">${fmt(l.coBillCount)}</td><td class="small">${esc(l.district||"")} ${esc(l.terms||"")}</td></tr>`).join("")}</table>`,
-  `<span>출처 라이브 internal.json lawmakers</span><span>기준 ${asOf()}</span>`);
+  `<table><tr><th>의원</th><th>정당·상임위</th><th class="num">대표발의</th><th class="num">발의안 연결</th><th class="num">증인 행</th><th>지역구</th></tr>
+   ${slice.map(l=>`<tr><td>${entityLink("lawmaker",l.name)}</td><td class="small">${esc(l.party||"")} · ${esc(l.committee||"")}</td><td class="num">${fmt(l.repBillCount)}</td><td class="num">${(IX.billsByProposer.get(l.name)||[]).length?fmt((IX.billsByProposer.get(l.name)||[]).length):"빈칸"}</td><td class="num">${(IX.witnessByLawmaker.get(l.name)||[]).length?fmt((IX.witnessByLawmaker.get(l.name)||[]).length):"빈칸"}</td><td class="small">${esc(l.district||"")} ${esc(l.terms||"")}</td></tr>`).join("")}</table>`,
+  `<span>출처 라이브 internal.json lawmakers · bills.json · witness-pairs.json</span><span>기준 ${asOf()}</span>`);
 }
 function s67ForLawmaker(name){
  if(!D.s67)return null;
@@ -425,11 +678,18 @@ function s67ForLawmaker(name){
 }
 function pageLawmaker(name,tab){
  const l=IX.lawmakers.get(name);
- if(!l)return notFound("의원",name,"#/lawmaker");
+ if(!l)return pageGenericEntity("lawmaker",name,tab);
  const hits=intensityTopFor(name),s67=s67ForLawmaker(name);
- const tabs=tabBar("lawmaker",name,tab,[["witness","증인"],["contact","접촉"],["clause","조항"],["aides","보좌진"],["money","후원"]]);
- const witnessBlock=`<h3>증인·반복 접촉 (강도 상위 쌍 등장분)</h3>${hits.length?topTable(hits)
-  :`<div class="empty">이 의원이 강도 상위 쌍에 없어 증인 표가 빈칸이다. 쌍 단위 증인 원장(${fmt((D.meta.counts||{}).witnessAggregateRows)}행 집계)은 라이브에 공개되지 않았다.</div>`}
+ const myBills=IX.billsByProposer.get(name)||[],wit=IX.witnessByLawmaker.get(name)||[];
+ const tabs=tabBar("lawmaker",name,tab,[["bills","발의"],["witness","증인"],["contact","접촉"],["clause","조항"],["aides","보좌진"],["money","후원"]]);
+ const billsBlock=`<h3>발의안 목록 (bills.json 제안자 연결 ${fmt(myBills.length)}건)</h3>${myBills.length?billsTable(myBills)
+  :`<div class="empty">발의안 연결 빈칸 — bills.json 제안자에 이 의원 이름이 없다. 대표발의 숫자와 연결 행수는 분모가 다르다.</div>`}
+  <p class="small">제안자 일치 행만 연결했다. 공동발의 명단은 bills.json에 없어 빈칸이며, 발의는 동의 층 숫자일 뿐 로비 성공이 아니다.</p>`;
+ const witnessBlock=`<h3>증인·참고인 (공개 상위 행 연결 ${fmt(wit.length)}건)</h3>${wit.length?witnessTable(wit)
+  +`<p class="small">증인 집계 ${fmt((D.meta.counts||{}).witnessAggregateRows)}행 중 공개 상위 ${fmt(IX.witnessRows.length)}행 기준이라 전수가 아니다. 출석은 찬성·동의가 아니고, 동명이인은 이름 기준으로 미분리다. 질의 태도는 정책 입장이 아니라 빈칸으로 둔다.</p>`
+  :`<div class="empty">증인 행 빈칸 — 공개 상위 ${fmt(IX.witnessRows.length)}행에 이 의원이 없다. 접촉이 없다는 뜻이 아니다.</div>`}
+  <h3>반복 접촉 (강도 상위 쌍 등장분)</h3>${hits.length?topTable(hits)
+  :`<div class="empty">강도 상위 쌍 등장분 없음.</div>`}
   <h3>6·7 원장에서 이 의원·의원실이 연결된 행</h3>${s67==null?`<div class="empty">로컬 원장(data/section67.json)을 읽지 못해 빈칸이다.</div>`
   :s67.length?`<table><tr><th>행</th><th>주체</th><th>조항·쟁점</th><th>등급</th><th>날짜</th></tr>
    ${s67.slice(0,50).map(r=>`<tr><td><a href="#/evidence/${r.id}">${r.id}</a></td><td>${esc(r.actor.slice(0,40))}</td><td class="small">${esc(r.clause.slice(0,70))}</td><td>${gradeBadge(r.grade)}</td><td>${esc(r.source_date||"—")}</td></tr>`).join("")}</table>
@@ -439,23 +699,36 @@ function pageLawmaker(name,tab){
   <div class="stat"><div class="n">${fmt(l.repBillCount)}</div><div class="l">대표발의</div></div>
   <div class="stat"><div class="n">${fmt(l.coBillCount)}</div><div class="l">공동발의</div></div>
   <div class="stat"><div class="n">${fmt(l.mentionTotal)}</div><div class="l">언급 집계(적재량, 허브 아님)</div></div></div>
-  <div class="empty">발의안별 조항 연결은 이 페이지에 아직 붙지 않았다. 조항 대치는 <a href="#/clause">조항 목록</a>에서 본다.</div>`;
- const aidesBlock=`<h3>보좌진 라인</h3><p>이 의원실 출신 이동 기록은 회전문·증거 원장에서 찾는다: <a href="#/evidence?q=${slug(name)}">증거 원장 검색</a></p>
-  <div class="empty">현직 보좌진 명단·담당 조항은 공개 근거가 붙은 행만 표시해야 해서 현재 빈칸이다.</div>`;
- const moneyBlock=`<h3>후원 (공개분)</h3><div class="empty">후원회 공개분 연결은 아직 빈칸이다. 추정하지 않는다.</div>`;
- const blocks={witness:witnessBlock,contact:witnessBlock,clause:clauseBlock,aides:aidesBlock,money:moneyBlock};
+  ${(()=>{const tags={};for(const b of myBills)for(const t of b.issues||[])tags[t]=(tags[t]||0)+1;
+   const rows=Object.entries(tags).sort((a,b)=>b[1]-a[1]);
+   return rows.length?`<p class="small">발의안 쟁점 태그: ${rows.map(([t,n])=>`${entityLink("issue",t)} ${fmt(n)}건`).join(" · ")}</p>`
+   :`<div class="empty">발의안 쟁점 태그 빈칸. 조항 대치는 <a href="#/clause">조항 목록</a>에서 본다.</div>`;})()}
+  <p class="small"><a href="#/lawmaker/${slug(name)}/bills">발의안 목록 →</a></p>`;
+ const myAides=IX.aidesByMember.get(name)||[];
+ const aidesBlock=`<h3>보좌진 라인 (공개 명단 실명)</h3>
+  ${D.aides?(myAides.length?`<table><tr><th>보좌진</th><th>직급</th><th>정당·상임위</th><th>확인일</th><th>증거</th></tr>
+   ${myAides.map(r=>`<tr><td>${entityLink("aide",r.name)}</td><td class="small">${esc(r.rank||"")}</td><td class="small">${esc(r.party||"")} · ${esc(r.committee||"")}</td><td>${esc(r.checked_date||"—")}</td><td><a href="#/evidence/${esc(r.id)}">원장</a> · ${srcLink(r.source_url)}</td></tr>`).join("")}</table>
+   <p class="small">공개 명단 기준 ${fmt(myAides.length)}명. 전체 보좌진 명단은 의원 ${fmt(LOCAL.aides.members)}명분(${fmt(LOCAL.aides.rows)}행·고유 이름 ${fmt(LOCAL.aides.names)}명)이라 전수가 아니다. 담당 조항은 공개 근거가 없어 빈칸이다. 동명 보좌진은 이름만으로 병합하지 않는다.</p>`
+   :`<div class="empty">공개 보좌진 명단(의원 ${fmt(LOCAL.aides.members)}명분)에 이 의원이 없다. 보좌진이 없다는 뜻이 아니다.</div>`)
+  :`<div class="empty">data/aides.json을 읽지 못해 보좌진 명단은 빈칸이다.</div>`}
+  <p>이 의원실 출신 이동 기록은 회전문·증거 원장에서 찾는다: <a href="#/evidence?q=${slug(name)}">증거 원장 검색</a></p>`;
+ const moneyBlock=`<h3>후원 (공개분)</h3><div class="empty">후원회 총액 연결은 아직 빈칸이다. 기부자 실명은 법률검토 전 페이지화하지 않으며, 총액만 채우는 것이 원칙이다. 추정하지 않는다.</div>`;
+ const witnessFull=witnessBlock+`<h3>증인 승격 A등급 쌍 (기반영 제외분)</h3>${witnessABlockFor(name)}`;
+ const contactFull=`<h3>접촉 A등급 쌍 전수 (동석·공동주최·주최-의원, 지연 로딩)</h3>${contactBlockFor(name)}
+  ${hits.length?`<h4>강도 상위 쌍 등장분</h4>${topTable(hits)}`:""}`;
+ const blocks={bills:billsBlock,witness:witnessFull,contact:contactFull,clause:clauseBlock,aides:aidesBlock,money:moneyBlock};
  return gate("의원 프로필",`${esc(name)} <span class="badge b-blue">${esc(l.party||"")}</span> <span class="badge">${esc(l.committee||"")}</span>`,
   "이 의원실 문턱을 가장 자주 넘는 기업·단체와, 보좌진 라인이 어디로 갔는지가 기사다.",
   "증인 출석·공동주최를 찬성으로 쓰지 않는다. 상위 쌍에 없으면 증인 표는 빈칸이며, 이는 접촉이 없다는 뜻이 아니다.",
-  [fmt(l.repBillCount),"건 대표발의",`${esc(l.district||"")} ${esc(l.terms||"")} · 공동발의 ${fmt(l.coBillCount)}건 · 강도 상위 쌍 등장 ${fmt(hits.length)}건 · 6·7 원장 연결 ${s67==null?"미확인":fmt(s67.length)+"행"}`],
-  tabs+(tab&&blocks[tab]?blocks[tab]:witnessBlock+clauseBlock+aidesBlock+moneyBlock),
-  `<span>출처 라이브 internal.json · intensity.json · 로컬 section67</span><span>기준 ${asOf()} / 2026-12-29</span>`);
+  [fmt(l.repBillCount),"건 대표발의",`${esc(l.district||"")} ${esc(l.terms||"")} · 공동발의 ${fmt(l.coBillCount)}건 · 발의안 연결 ${fmt(myBills.length)}건 · 증인 행 ${fmt(wit.length)}건 · 6·7 원장 연결 ${s67==null?"미확인":fmt(s67.length)+"행"}`],
+  tabs+(tab&&blocks[tab]?blocks[tab]:billsBlock+witnessBlock+clauseBlock+aidesBlock+moneyBlock+`<h3>접촉·증인 A등급</h3><p class="small">접촉 A등급 쌍 전수는 <a href="#/lawmaker/${slug(name)}/contact">접촉 탭</a>, 증인 승격 A등급은 <a href="#/lawmaker/${slug(name)}/witness">증인 탭</a>에서 지연 로딩으로 본다. 접촉·출석≠입장·동의.</p>`),
+  `<span>출처 라이브 internal.json · bills.json · witness-pairs.json · intensity.json · 로컬 section67 · aides.json · contact-*-a.json · witness-promoted-a.json</span><span>기준 ${asOf()} / 2026-12-29</span>`);
 }
 // ---------- 회전문·사람 ----------
 function pageRevolving(q,page){
  if(!D.rev)return gate("섹션 · 회전문","회전문","사람 이동이 로비스트 맵의 본체다.","로컬 원장을 읽지 못했다.",
   [fmt(LOCAL.rev.namedRows),"행 실명",`병합 ${fmt(LOCAL.rev.total)}행 요약만 표시한다.`],
-  `<div class="empty">data/revolving.json을 읽지 못해 원행 표는 빈칸이다. 요약 숫자만으로 페이지를 채우지 않는다.</div>`,
+  `<div class="empty">data/revolving-v2.json을 읽지 못해 원행 표는 빈칸이다. 요약 숫자만으로 페이지를 채우지 않는다.</div>`,
   `<span>기준 2026-12-29</span>`);
  const rows=D.rev.rows.filter(r=>!q||[r.person,r.from_org,r.to_org,r.move_type,r.committee].join(" ").includes(q));
  const per=50,slice=rows.slice((page-1)*per,page*per);
@@ -463,32 +736,57 @@ function pageRevolving(q,page){
  const maxY=Math.max(...Object.values(byYear),1);
  return gate("섹션 · 회전문","회전문 — 정부와 민간 사이를 오간 사람",
   "전관·보좌진 출신이 어느 협회·기업·로펌으로 갔는지가 로비스트 공급 지도다.",
-  "30년 조사 1차 배치(전수 아님)라 연도별 건수는 수집량이지 실제 이동량이 아니다. 2015년 관피아방지법 전후 제도 단절, 2026년은 확인연도 포함이라 왜곡 주의. 이동이 곧 청탁은 아니다.",
-  [fmt(D.rev.named_rows),"행 실명",`병합 ${fmt(D.rev.total)}행 · 고유 인물 ${fmt(D.rev.named_persons)}명 · 비실명 ${fmt(D.rev.unnamed_rows)}행 · 분모는 2020–25 연 1,100건+ 추정(심사 통계 기준)`],
+  "취업이력공시 기명분 중심이라 연도별 건수는 수집량이지 실제 이동량이 아니다. 1996~2014는 기명 공시 원천 부재로 빈칸이 정직한 값이고, 2015년 관피아방지법 전후 제도 단절이 있다. 이동이 곧 청탁은 아니다.",
+  [fmt(D.rev.named_rows),"행 실명",`병합 v2 ${fmt(D.rev.total)}행(신규 ${fmt(D.rev.new_rows)} + 구본 잔존 ${fmt(D.rev.retained_v1_rows)}, 구본 316행 교체) · 고유 이름 ${fmt(D.rev.unique_names)}명(동명이인 미분리) · 무기명 ${fmt(D.rev.unnamed_rows)}행 · 층별 ${Object.entries(D.rev.layers||{}).map(([k,v])=>`${esc(k)} ${fmt(v)}`).join(" · ")}`],
   `<h3>연도별 수집 행 (수집량, 실제 이동량 아님)</h3>
    <table><tr><th>연도</th><th style="width:55%">행</th><th class="num">건수</th></tr>
    ${Object.keys(byYear).sort().map(y=>`<tr><td>${y}</td><td><div class="bar"><i style="width:${byYear[y]/maxY*100}%;background:var(--blue)"></i></div></td><td class="num">${fmt(byYear[y])}</td></tr>`).join("")}</table>
-   <p class="small">1996·1997·1999–2004·2011·2014년은 0건(미수집/원천 부재)이라 표에 없다.</p>
+   <p class="small">연도 없는 행과 1996~2014 기명 공시 원천 부재 구간은 표에서 비어 있을 수 있다. 빈칸이 정직한 값이다.</p>
    ${searchForm("#/revolving",q)}${pager(`#/revolving${q?`?q=${slug(q)}`:""}`,page,rows.length,per)}
-   <table><tr><th>연도</th><th>사람</th><th>이동</th><th>유형</th><th>의원·상임위</th><th>증거</th></tr>
-   ${slice.map(r=>`<tr><td>${esc(r.year||"—")}</td><td>${r.person?entityLink("person",r.person):"<span class='small'>비실명</span>"}</td>
-    <td class="small">${esc(r.from_org)} ${esc(r.from_role)} → ${esc(r.to_org)} ${esc(r.to_role)}</td><td class="small">${esc(r.move_type)}</td>
-    <td class="small">${esc(r.assembly_member)} ${esc(r.committee)}</td><td><a href="#/evidence/${r.id}">원장</a> · ${srcLink(r.source_url)}</td></tr>`).join("")}</table>`,
-  `<span>출처 로컬 data/revolving.json (merged-v1.csv)</span><span>기준 ${esc(D.rev.as_of)}</span>`);
+   <table><tr><th>연도</th><th>사람</th><th>이동</th><th>유형·층</th><th>의원·상임위</th><th>증거</th></tr>
+   ${slice.map(r=>`<tr><td>${esc(r.year||"—")}</td><td>${r.person?entityLink("person",r.person):"<span class='small'>무기명</span>"}${String(r.confidence||"").startsWith("low")?' <span class="badge b-amber">귀속 추론</span>':""}</td>
+    <td class="small">${esc(r.from_org||"")} ${esc(r.from_role||"")} → ${esc(r.to_org||"")} ${esc(r.to_role||"")}${fnParts("근거",[esc(r.evidence_level||""),esc(r.confidence||""),esc(r.batch||""),r.retire_date?`퇴직 ${esc(r.retire_date)}`:"",r.hire_date?`취업 ${esc(r.hire_date)}`:""])}</td><td class="small">${esc(r.move_type||"")} · ${esc(r.layer||"")}</td>
+    <td class="small">${esc(r.assembly_member||"")} ${esc(r.committee||"")}</td><td><a href="#/evidence/${r.id}">원장</a> · ${srcLink(r.source_url)}</td></tr>`).join("")}</table>
+   <p class="small">confidence=low 행은 병합셀 귀속 추론이라 배지로 분리 표시한다. 무기명 행은 사람 페이지 없이 이동 기록으로만 존재한다.</p>`,
+  `<span>출처 로컬 data/revolving-v2.json (merged-v2.csv)</span><span>기준 ${esc(D.rev.as_of)}</span>`);
 }
-function pagePerson(name){
+function pagePerson(name,tab){
  const rows=D.rev?D.rev.rows.filter(r=>r.person===name):[];
- if(!rows.length)return notFound("사람",name,"#/revolving");
+ const ppl=IX.peopleByName.get(name)||[];
+ const govRows=(D.gov.people||[]).filter(x=>x.name===name);
+ const witRows=IX.witnessRows.filter(r=>r["상대이름"]===name);
+ if(!rows.length&&!ppl.length&&!govRows.length&&!witRows.length)return pageGenericEntity("person",name,tab);
+ if(!rows.length){
+  const tabs=tabBar("person",name,tab,[["career","경력"],["contact","접촉"],["clause","조항"],["clients","의뢰인"],["moves","이동"],["evidence","증거"]]);
+  const govBlock=govRows.length?`<h3>정부 소속·직함</h3><table><tr><th>기관</th><th>직함·층</th><th>쟁점</th><th>날짜</th><th>출처</th></tr>
+   ${govRows.map(x=>`<tr><td>${entityLink("gov-org",x.org)}</td><td class="small">${esc(x.title)} · ${esc(x.layer)}${fnParts("근거",[esc(x.note||""),esc(x.contact||"")])}</td><td class="small">${esc(x.issue||"")}</td><td>${esc(x.date||"—")}</td><td>${srcLink(x.source_url)}</td></tr>`).join("")}</table>`:"";
+  const pplBlock=ppl.length?`<h3>단체 임원·사무국·전관 행</h3>${peopleTable(ppl,true)}`:"";
+  const witBlock=witRows.length?`<h3>증인·참고인 출석 (접촉 기록, 입장 아님)</h3>
+   <table><tr><th>의원</th><th>구분</th><th class="num">회의</th><th class="num">질의</th><th>최근</th></tr>
+   ${witRows.map(r=>`<tr><td>${entityLink("lawmaker",r["의원"])}</td><td class="small">${esc(r["상대구분"])}</td><td class="num">${fmt(r["회의수"])}</td><td class="num">${fmt(r["질의횟수"])}</td><td>${esc(String(r["최근일시"]||"").slice(0,10))}</td></tr>`).join("")}</table>`:"";
+  const blocks={career:govBlock+pplBlock,contact:witBlock,clause:`<div class="empty">붙은 조항 빈칸.</div>`,
+   clients:`<div class="empty">의뢰인(누구를 위해) 빈칸. 소속을 의뢰로 쓰지 않는다.</div>`,
+   moves:`<div class="empty">회전문 이동 기록 빈칸.</div>`,evidence:pplBlock+govBlock};
+  return gate("사람 프로필",esc(name),
+   "이 사람이 어디 소속으로, 누구를 만나는지가 한 화면에 떨어지는지가 보도 가치다.",
+   "소속·출석은 입장·동의가 아니고, 동명이인은 이름 기준으로 합쳐졌을 수 있다. 접촉 상대·의뢰인은 공개 근거가 있는 행만 표시한다.",
+   [fmt(ppl.length+govRows.length),"건 소속 행",`단체 행 ${fmt(ppl.length)}건 · 정부 행 ${fmt(govRows.length)}건 · 증인 출석 행 ${fmt(witRows.length)}건 · 이동 기록 빈칸`],
+   tabs+(tab&&blocks[tab]?blocks[tab]:govBlock+pplBlock+witBlock+
+    `<div class="empty">접촉 상대·붙은 조항·의뢰인 중 공개 근거가 없는 층은 빈칸이다.</div>`),
+   `<span>출처 라이브 people.json · gov-kol.json · witness-pairs.json</span><span>기준 ${asOf()} / 정부KOL ${govAsOf()}</span>`);
+ }
  return gate("사람 프로필",esc(name),
   "이 사람이 어디서 와서 지금 누구 편에서 누구를 만나는지가 한 화면에 떨어지는지가 보도 가치다.",
   "이동 기록만으로는 소관 조항 겹침·옛 동료 접촉을 말할 수 없다. 그 연결은 아직 빈칸이다.",
-  [fmt(rows.length),"건 이동 기록",`회전문 병합 ${fmt(LOCAL.rev.total)}행 중 이 인물 행. 접촉 상대·의뢰인은 빈칸이다.`],
+  [fmt(rows.length),"건 이동 기록",`회전문 병합 v2 ${fmt(LOCAL.rev.total)}행 중 이 이름 행(동명이인 미분리). 접촉 상대·의뢰인은 빈칸이다.`],
   `<table><tr><th>연도</th><th>이동</th><th>유형</th><th>의원·상임위</th><th>증거</th></tr>
    ${rows.map(r=>`<tr><td>${esc(r.year||"—")}</td><td class="small">${esc(r.from_org)} ${esc(r.from_role)} → ${esc(r.to_org)} ${esc(r.to_role)}</td>
     <td class="small">${esc(r.move_type)}</td><td class="small">${esc(r.assembly_member)} ${esc(r.committee)}</td>
     <td><a href="#/evidence/${r.id}">원장</a> · ${srcLink(r.source_url)} <span class="small">${esc(r.source_date)}</span></td></tr>`).join("")}</table>
-   <div class="empty">접촉 상대·붙은 조항·의뢰인(누구를 위해)은 아직 연결되지 않았다. 추정 금지, 빈칸으로 둔다.</div>`,
-  `<span>출처 로컬 data/revolving.json</span><span>기준 2026-12-29</span>`);
+   ${ppl.length?`<h3>단체 임원·사무국·전관 행</h3>${peopleTable(ppl,true)}`:""}
+   ${govRows.length?`<h3>정부 소속·직함</h3><p class="small">${govRows.map(x=>`${entityLink("gov-org",x.org)} ${esc(x.title)} (${esc(x.layer)})`).join(" · ")}</p>`:""}
+   <div class="empty">접촉 상대·붙은 조항·의뢰인(누구를 위해) 중 공개 근거가 없는 층은 빈칸이다. 추정 금지.</div>`,
+  `<span>출처 로컬 data/revolving-v2.json · 라이브 people.json · gov-kol.json</span><span>기준 2026-12-29 / ${asOf()}</span>`);
 }
 // ---------- 입장 변동·정책 반영 ----------
 function batchTable(){
@@ -501,23 +799,27 @@ function pageShift(){
  return gate("섹션 · 입장 변동","입장 변동 — 확정은 아직 0건이다",
   "같은 주체·같은 조항에서 찬→반이 원문으로 확인되면 그 자체가 기사다. 그래서 후보와 확정을 엄격히 나눈다.",
   "확정 0은 변동 부재가 아니라 전후 원문 연결 부재다. 후보 행을 확정처럼 인용하면 오보다.",
-  ["0","건 확정",`6·7 전수조사 ${fmt(LOCAL.s67.total)}행(채널 150곳) 중 입장변동 확정 0 · 후보 ${fmt(LOCAL.s67.candidate)}행 · 오탐 제외 ${fmt(LOCAL.s67.rejected)}행. 라이브 검수본: 후보 ${fmt(audit.candidate??0)} · 오탐 ${fmt(audit.excluded??0)} (${esc(audit.auditedAt||"")})`],
-  batchTable()+`<div class="empty">확정 행이 없어 근거 표는 빈칸이다. 후보 원장은 <a href="#/evidence?grade=candidate">증거 원장(후보)</a>에서 본다.${fnParts("검수 권고",[esc(audit.recommendation||"")])}</div>`,
-  `<span>출처 로컬 section67 batchA–E · 라이브 stances.json shiftAudit</span><span>기준 2026-12-29 / ${asOf()}</span>`);
+  ["0","건 확정",`입장변동 확정 0건 — v2 감사 후에도 0이다. 후보 풀 ${fmt(LOCAL.s67c.candidatePool)}행(전 행 후보)은 이 파일에 싣지 않으며 확정처럼 표시하지 않는다. v1 원장 ${fmt(LOCAL.s67.total)}행 중 후보 ${fmt(LOCAL.s67.candidate)}행·오탐 제외 ${fmt(LOCAL.s67.rejected)}행. 라이브 검수본: 후보 ${fmt(audit.candidate??0)} · 오탐 ${fmt(audit.excluded??0)} (${esc(audit.auditedAt||"")})`],
+  batchTable()+`<div class="empty">확정 행이 없어 근거 표는 빈칸이다. 정책반영 확정 ${fmt(LOCAL.s67c.confirmed)}건·강후보 ${fmt(LOCAL.s67c.candidateStrong)}건은 <a href="#/outcome">정책 반영</a>에서 본다. 후보 원장은 <a href="#/evidence?grade=candidate">증거 원장(후보)</a>에서 본다.${fnParts("검수 권고",[esc(audit.recommendation||"")])}</div>`,
+  `<span>출처 로컬 section67-confirmed-v2.json · section67 batchA–E · 라이브 stances.json shiftAudit</span><span>기준 2026-12-29 / ${asOf()}</span>`);
 }
 function pageOutcome(){
- const conf=D.s67?D.s67.rows.filter(r=>r.grade==="confirmed"):[];
- return gate("섹션 · 정책 반영","정책 반영 — 확정 16건, 전부 정부 발표가 반영을 명시한 건",
+ const rows=(D.s67c&&D.s67c.rows)||[];
+ const conf=rows.filter(r=>r.grade==="confirmed"),strong=rows.filter(r=>r.grade==="candidate_strong");
+ const tbl=(title,rs)=>`<h3>${title} ${fmt(rs.length)}건</h3>
+   <table><tr><th>행</th><th>채널·주체</th><th>조항·쟁점</th><th>접촉→변화</th><th>의원·상임위</th><th>출처</th></tr>
+   ${rs.map(r=>`<tr><td><a href="#/evidence/${r.id}">${r.id}</a></td><td class="small">${esc(r.channel||"")}<br>${esc(String(r.actor||"").slice(0,40))}${fnParts("근거·한계",[esc(r.note||"")])}</td>
+    <td class="small">${esc(String(r.clause_issue||"").slice(0,80))}</td><td class="small">${esc(r.contact_date||"—")} → ${esc(r.change_date||"—")}</td>
+    <td class="small">${r.lawmaker?entityLink("lawmaker",r.lawmaker):"빈칸"} ${esc(r.committee||"")}</td>
+    <td>${srcLink(r.source_url)}<br><span class="small">${esc(r.source_date||"")}</span></td></tr>`).join("")}</table>`;
+ return gate("섹션 · 정책 반영",`정책 반영 — 확정 ${fmt(LOCAL.s67c.confirmed)}건, 강후보 ${fmt(LOCAL.s67c.candidateStrong)}건`,
   "접촉이 정책으로 이어졌다고 말할 수 있는 건만 세는 것이 이 맵의 정직성이다.",
-  "확정 16건도 인과 단정이 아니다. 정부 발표·보도자료가 의견 반영을 명시한 건이며, 어느 로비스트가 얼마나 기여했는지는 분리되지 않는다. 후보 5,228행은 반영 증거가 아니다.",
-  [fmt(LOCAL.s67.policyConfirmed),"건 확정",`6·7 전수조사 ${fmt(LOCAL.s67.total)}행 중 확정 ${fmt(LOCAL.s67.confirmed)}건 전부 batchA 정부 채널(${fmt(LOCAL.s67.batches[0][1])}행). 국회·협회·언론·공공DB 배치 확정은 0건이다.`],
-  batchTable()+(D.s67?`<h3>확정 16건 근거 표</h3>
-   <table><tr><th>행</th><th>채널·주체</th><th>조항·쟁점</th><th>접촉→변화</th><th>출처</th></tr>
-   ${conf.map(r=>`<tr><td><a href="#/evidence/${r.id}">${r.id}</a></td><td class="small">${esc(r.channel)}<br>${esc(r.actor.slice(0,40))}</td>
-    <td class="small">${esc(r.clause.slice(0,80))}</td><td class="small">${esc(r.contact_date||"—")} → ${esc(r.change_date||"—")}</td>
-    <td>${srcLink(r.source_url)}<br><span class="small">${esc(r.source_date||"")}</span></td></tr>`).join("")}</table>`
-   :`<div class="empty">data/section67.json을 읽지 못해 확정 16건 표는 빈칸이다. 숫자만으로 채우지 않는다.</div>`),
-  `<span>출처 로컬 data/section67.json</span><span>기준 2026-12-29</span><span>시간 순서≠인과</span>`);
+  `확정 ${fmt(LOCAL.s67c.confirmed)}건도 인과 단정이 아니다. 공식 발표가 의견 반영을 명시한 건이며, 어느 로비스트가 얼마나 기여했는지는 분리되지 않는다. 강후보 ${fmt(LOCAL.s67c.candidateStrong)}건은 공포·날짜 확인 전 승격 금지이고, 후보 풀 ${fmt(LOCAL.s67c.candidatePool)}행은 반영 증거가 아니다. 입장변동 확정은 0건이다.`,
+  [fmt(LOCAL.s67c.policyConfirmed),"건 확정",`v2 확정층 ${fmt(LOCAL.s67c.total)}행 = 정책반영 확정 ${fmt(LOCAL.s67c.confirmed)} + 강후보 ${fmt(LOCAL.s67c.candidateStrong)}. 입장변동 확정 0건. 후보 풀 ${fmt(LOCAL.s67c.candidatePool)}행은 미포함.`],
+  (D.s67c?tbl("확정",conf)+tbl("강후보 (승격 금지)",strong)
+   :`<div class="empty">data/section67-confirmed-v2.json을 읽지 못해 확정 표는 빈칸이다. 숫자만으로 채우지 않는다.</div>`)
+  +`<h3>v1 후보 원장 배치 (후보층, 확정 아님)</h3>`+batchTable(),
+  `<span>출처 로컬 data/section67-confirmed-v2.json · section67 batchA–E</span><span>기준 2026-12-29</span><span>시간 순서≠인과</span>`);
 }
 // ---------- 증거 원장 ----------
 function evidenceRows(){
@@ -525,6 +827,20 @@ function evidenceRows(){
  if(D.s67)for(const r of D.s67.rows)rows.push({id:r.id,kind:"6·7 입장변동·정책반영",title:`${r.actor} — ${r.clause}`,grade:r.grade,date:r.source_date,url:r.source_url,raw:r});
  if(D.rev)for(const r of D.rev.rows)rows.push({id:r.id,kind:"회전문 이동",title:`${r.person||"비실명"} ${r.from_org} → ${r.to_org}`,grade:r.evidence_level,date:r.source_date,url:r.source_url,raw:r});
  for(const s of D.stances.stances||[])rows.push({id:"stance-"+s.id,kind:"입장 기록",title:`${s.org} — ${s.issue} (${(LABEL[s.label]||[s.label])[0]})`,grade:s.label,date:s.date,url:s.url,raw:s});
+ for(const r of IX.oiRows)rows.push({id:r.id,kind:"단체 쟁점 행",title:`${r.org} — ${r.issue} (${r.labelKo})`,grade:r.labelKo,date:r.date,url:r.url,
+  raw:{단체:r.org,부모쟁점:r.parent?r.parent.name:"",쟁점:r.issue,입장:r.labelKo,법률:r.law,날짜:r.date,출처종류:r.srcKind,메모:r.note,url:r.url}});
+ for(const r of IX.peopleRows)rows.push({id:r.id,kind:"단체 사람 행",title:`${r.org} — ${r.name} ${r.title} (${r.kind})`,grade:r.kind,date:r.date,url:r.url,
+  raw:{단체:r.org,사람:r.name,직함:r.title,구분:r.kind,전직기관:r.prevOrg,전직직함:r.prevTitle,소속병기:r.affil,날짜:r.date,출처종류:r.srcKind,메모:r.note,url:r.url}});
+ if(D.s67c)for(const r of D.s67c.rows)rows.push({id:r.id,kind:"6·7 v2 확정층",title:`${r.actor} — ${r.clause_issue}`,grade:r.grade,date:r.source_date,url:r.source_url,raw:r});
+ if(D.aides)for(const r of D.aides.rows)rows.push({id:r.id,kind:"보좌진 명단",title:`${r.name} — ${r.member} 의원실 ${r.rank}`,grade:"공개 명단",date:r.checked_date,url:r.source_url,raw:r});
+ if(D.aides)for(const r of D.aides.movements||[])rows.push({id:r.id,kind:"보좌진 이동",title:`${r.name} — ${r.prev_affiliation} → ${r.next_affiliation}`,grade:r.movement_type,date:r.checked_date,url:r.source_url,raw:r});
+ if(D.dues)for(const r of D.dues.rows)rows.push({id:r.id,kind:"회비 확인",title:`${r.org} — ${r.status_label}`,grade:r.status_label,date:r.as_of,url:r.source_url,raw:r});
+ if(D.fara)for(const r of D.fara.rows)rows.push({id:r.id,kind:"해외 로비 등록(FARA)",title:`${r.principal} — ${r.registrant_name}`,grade:r.active?"활성":"종료",date:r.source_date,url:r.source_url,
+  raw:{principal:r.principal,registrant:r.registrant_name,registration_number:r.registration_number,principal_registration_date:r.principal_registration_date,principal_termination_date:r.principal_termination_date,active:r.active,short_form_실명_카운트만:r.short_form_count_for_registration,url:r.source_url}});
+ // 접촉·증인 A등급은 지연 로딩된 경우에만 원장에 합류한다 (초기·원장 진입 시 전수 로드 금지)
+ for(const [key,kind] of [['contact-copresence',"접촉 동석 A후보"],['contact-cohost',"접촉 공동주최 A후보"],['contact-host',"접촉 주최-의원 A후보"],['witness-a',"증인 출석 A후보"]])
+  if(D[key])for(const r of D[key].rows)rows.push({id:r.id,kind,title:`${r.a} ↔ ${r.b} (접촉≠입장)`,grade:"A_candidate",date:r.last_date,url:r.source_url,raw:r});
+ if(D.seminars)for(const r of D.seminars.rows)rows.push({id:r.id,kind:"회의(정책세미나)",title:`${r.title} — ${r.host||""}`,grade:`${r.assembly}대`,date:r.date,url:r.source_url,raw:r});
  return rows;
 }
 function pageEvidence(q,grade,page){
@@ -534,7 +850,7 @@ function pageEvidence(q,grade,page){
  return gate("증거 원장","증거 원장 — 모든 숫자의 착지점",
   "기사 숫자는 행으로, 행은 원문으로 내려갈 수 있어야 한다. 이 원장이 그 사다리다.",
   "후보 행이 대부분이라 원장 건수를 성과로 세면 안 된다. 확정·후보·오탐을 배지로 나눠 본다.",
-  [fmt(all.length),"행",`6·7 원장 ${fmt(D.s67?D.s67.total:0)}행 + 회전문 ${fmt(D.rev?D.rev.total:0)}행 + 입장 기록 ${fmt((D.stances.stances||[]).length)}건. 로컬 JSON을 못 읽으면 그 층은 0행으로 표시된다.`],
+  [fmt(all.length),"행",`6·7 원장 ${fmt(D.s67?D.s67.total:0)}행 + v2 확정층 ${fmt(D.s67c?D.s67c.total:0)}행 + 회전문 v2 ${fmt(D.rev?D.rev.total:0)}행 + 입장 기록 ${fmt((D.stances.stances||[]).length)}건 + 단체 쟁점 행 ${fmt(IX.oiRows.length)}건 + 단체 사람 행 ${fmt(IX.peopleRows.length)}건 + 보좌진 ${fmt(D.aides?D.aides.total+(D.aides.movements||[]).length:0)}행 + 회비 확인 ${fmt(D.dues?D.dues.total:0)}행 + FARA ${fmt(D.fara?D.fara.total:0)}행${[['contact-copresence',"동석 A"],['contact-cohost',"공동주최 A"],['contact-host',"주최-의원 A"],['witness-a',"증인 A"],['seminars',"회의"]].filter(([k])=>D[k]).map(([k,l])=>` + ${l} ${fmt(D[k].total)}행(지연 로딩 합류)`).join("")}. 접촉·증인 A등급과 회의는 큰 파일이라 지연 로딩된 경우에만 합류한다(프로필 탭·회의 목록에서 진입). 못 읽은 파일의 층은 0행으로 표시된다.`],
   searchForm("#/evidence",q,`<select name="grade"><option value="">등급 전체</option>
    <option value="confirmed" ${grade==="confirmed"?"selected":""}>확정</option>
    <option value="candidate" ${grade==="candidate"?"selected":""}>후보</option>
@@ -544,7 +860,7 @@ function pageEvidence(q,grade,page){
    ${slice.map(r=>`<tr><td><a href="#/evidence/${esc(r.id)}">${esc(r.id)}</a></td><td class="small">${esc(r.kind)}</td>
     <td class="small">${esc(r.title.slice(0,70))}</td><td>${r.kind.startsWith("6·7")?gradeBadge(r.grade):`<span class="badge">${esc(r.grade)}</span>`}</td>
     <td>${esc(r.date||"—")}</td><td>${srcLink(r.url)}</td></tr>`).join("")}</table>`,
-  `<span>출처 로컬 data/section67.json · data/revolving.json · 라이브 stances.json</span><span>기준 2026-12-29 / ${asOf()}</span>`);
+  `<span>출처 로컬 data/section67.json · section67-confirmed-v2.json · revolving-v2.json · aides.json · dues.json · fara-korea.json · 라이브 stances.json · org-issues.json · people.json</span><span>기준 2026-12-29 / ${asOf()}</span>`);
 }
 function pageEvidenceDetail(id){
  const r=evidenceRows().find(x=>x.id===id);
@@ -569,46 +885,353 @@ function pageMethod(){
    ${[["소속","회원·임원·고용","소속=로비"],["접촉","동석·간담회·증인·의견제출","접촉=동의·찬성"],["입장","조항 특정 찬반 발언","조항 없는 입장"],["동의","공동발의·표결(의원만)","발의=로비 성공"],["돈","회비·후원·계약","금액 추정"],["이동","인사이동·회전문","이동=청탁"],["반영","접촉 후 조항 변화","인과 주장"]].map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td><td>${x[2]}</td></tr>`).join("")}</table>
    <h3>강도 점수 (접촉 층 전용)</h3><p>깊이 45(동석1·간담회/공동주최2·증인/의견제출3·제도적·재정 결합(공동사업·보조사업·MOU)4·정책반영5, 각 9점) + 빈도 20(사건 단위 log) + 최신성 20(3년 반감) + 지속성 15(근거 연도 수). 밴드 약함 &lt;25 · 보통 25–44 · 강함 45–64 · 매우강함 ≥65, 후보층은 밴드 미표시, 단일 사건 쌍 44점 상한. 평균 단독 표시 금지, 분포와 함께만.</p>
    <h3>데이터 출처와 기준일</h3><table><tr><th>층</th><th>출처</th><th>기준</th></tr>
-   <tr><td>라이브 JSON</td><td>meta·stances·portfolio·gov-kol·internal (${esc(BASE)})</td><td>${asOf()} (파일별 상이, 정부KOL ${govAsOf()})</td></tr>
+   <tr><td>라이브 JSON</td><td>meta·stances·portfolio·gov-kol·internal·org-issues·people·witness-pairs + 지연 로드 orgs·bills (${esc(BASE)})</td><td>${asOf()} (파일별 상이, 정부KOL ${govAsOf()})</td></tr>
    <tr><td>강도</td><td>로컬 intensity/intensity.json</td><td>${esc(D.intensity.asOf||"2026-12-29")}</td></tr>
-   <tr><td>6·7 원장</td><td>로컬 data/section67.json (채널 150곳, ${fmt(LOCAL.s67.total)}행)</td><td>2026-12-29</td></tr>
-   <tr><td>회전문</td><td>로컬 data/revolving.json (${fmt(LOCAL.rev.total)}행)</td><td>2026-12-29</td></tr></table>
+   <tr><td>6·7 원장</td><td>로컬 data/section67.json (채널 150곳, ${fmt(LOCAL.s67.total)}행) + section67-confirmed-v2.json (확정 ${fmt(LOCAL.s67c.confirmed)}·강후보 ${fmt(LOCAL.s67c.candidateStrong)}, 후보 풀 ${fmt(LOCAL.s67c.candidatePool)}행 미포함)</td><td>2026-12-29</td></tr>
+   <tr><td>회전문</td><td>로컬 data/revolving-v2.json (${fmt(LOCAL.rev.total)}행, 구본 316행 교체)</td><td>2026-12-29</td></tr>
+   <tr><td>접촉·증인 A등급</td><td>로컬 contact-copresence-a ${fmt(LOCAL.contact.copresence)}쌍 · contact-cohost-a ${fmt(LOCAL.contact.cohost)}쌍 · contact-host-lawmaker-a ${fmt(LOCAL.contact.hostLawmaker)}쌍 · witness-promoted-a ${fmt(LOCAL.contact.witness)}쌍 (지연 로딩, A_candidate=후보층)</td><td>2026-12-29</td></tr>
+   <tr><td>회의</td><td>로컬 data/seminars.json 정책세미나 ${fmt(LOCAL.seminars.total)}건 (지연 로딩)</td><td>2026-12-29</td></tr>
+   <tr><td>보좌진·회비·기업·해외</td><td>aides.json ${fmt(LOCAL.aides.rows)}행/${fmt(LOCAL.aides.names)}명 · dues.json ${fmt(LOCAL.dues.total)}곳(공개 ${fmt(LOCAL.dues.public)}) · company-tierA.json ${fmt(LOCAL.tierA.total)}행 · fara-korea.json ${fmt(LOCAL.fara.total)}행(활성 ${fmt(LOCAL.fara.active)}) · pa-candidates.json ${fmt(LOCAL.pa.total)}곳(전부 로펌, pa_firm_confirmed=false)</td><td>2026-12-29</td></tr></table>
    <h3>아직 빈칸인 것</h3><ul style="padding-left:18px">
-   <li>쌍 단위 접촉·증인 원장 라이브 미공개 — 프로필 접촉 표는 상위 쌍 등장분만</li>
-   <li>입장 변동 확정 0건 · 정책반영 확정 16건(인과 아님)</li>
-   <li>PA펌 의뢰인, 로펌 자문 흔적, 해외 LDA/FARA 연결, 후원회 공개분</li>
+   <li>접촉 A등급은 후보층이라 실체 검증 완료가 아니고, B등급 후보(동석 87,343쌍 등)는 싣지 않았다. 층 간 합산 금지</li>
+   <li>입장 변동 확정 0건 · 정책반영 확정 ${fmt(LOCAL.s67c.confirmed)}건(인과 아님) · 강후보 ${fmt(LOCAL.s67c.candidateStrong)}건 승격 금지</li>
+   <li>PA펌 확정 0곳 — 전관 이동처 후보 ${fmt(LOCAL.pa.total)}곳은 전부 로펌이며 pa_firm_confirmed=false로 명시한다. PA 의뢰인·로펌 자문 흔적은 빈칸</li>
+   <li>FARA는 금액이 bulk에 없어 빈칸이고 short-form 개인 실명은 카운트만 싣는다. LDA 연결, 후원회 총액(기부자 실명은 법률검토 전 페이지화 금지)</li>
+   <li>동명 기업·보좌진은 이름만으로 자동 조인·병합하지 않는다</li>
    <li>조항 묶음 340개와 입장 행의 조항 단위 연결</li>
    <li>사람 프로필의 접촉 상대·의뢰인, 정부 실무자 접촉 비대칭</li></ul>`,
   `<span>설계 정본 SITEMAP-ENTITY-PAGES.md · LOBBYIST-MAP-ALIGNMENT.md</span>`);
 }
 function pageSearch(q){
- if(!q)return `<section><h2>검색</h2>${searchForm("#/search","")}<div class="empty">단체·기업·의원·조항 이름을 넣어라.</div></section>`;
- const hit=(arr,f)=>arr.filter(f).slice(0,30);
- const orgs=hit(D.portfolio.orgNames,n=>n.includes(q)),comps=hit(D.portfolio.companies||[],c=>c.n.includes(q)),
-  laws=hit(D.internal.lawmakers||[],l=>l.name.includes(q)),issues=hit([...IX.issues.keys()],n=>n.includes(q)),
-  persons=D.rev?hit([...new Set(D.rev.rows.map(r=>r.person).filter(Boolean))],n=>n.includes(q)):[];
- const total=orgs.length+comps.length+laws.length+issues.length+persons.length;
- const list=(title,items,fn)=>items.length?`<h3>${title} ${fmt(items.length)}건</h3><p>${items.map(fn).join(" · ")}</p>`:"";
- return gate("검색",`'${esc(q)}' 검색 결과`,
-  "엔티티를 찾아 프로필로 바로 들어가는 관문이다.",
-  "검색 결과 건수는 적재량이지 중요도 순위가 아니다. 로컬 원장 인물은 회전문 로딩 후에만 잡힌다.",
-  [fmt(total),"건",`단체 ${fmt(orgs.length)} · 기업 ${fmt(comps.length)} · 의원 ${fmt(laws.length)} · 조항·쟁점 ${fmt(issues.length)} · 사람 ${fmt(persons.length)} (각 최대 30건 표시)`],
+ if(!q)return `<section><h2>검색</h2>${searchForm("#/search","")}<div class="empty">엔티티 23종 전체에서 이름을 넣어라. <a href="#/entities">엔티티 전체 목록</a></div></section>`;
+ const groups=[];
+ for(const t of ENTITY_TYPES){
+  const hits=entityRows(t.type).filter(e=>e.name.includes(q)||String(e.sub||"").includes(q));
+  if(hits.length)groups.push([t,hits]);
+ }
+ const total=groups.reduce((a,[,h])=>a+h.length,0);
+ return gate("검색",`검색 결과: ${esc(q)}`,
+  "엔티티 23종 전체에서 찾아 프로필로 바로 들어가는 관문이다.",
+  "검색 결과 건수는 적재량이지 중요도 순위가 아니다. 종류별 최대 30건만 표시하고 전수는 종류 목록에서 본다.",
+  [fmt(total),"건",groups.map(([t,h])=>`${t.label} ${fmt(h.length)}`).join(" · ")||"결과 없음"],
   searchForm("#/search",q)
-  +list("단체",orgs,n=>entityLink("association",n))+list("기업",comps,c=>entityLink("company",c.n))
-  +list("의원",laws,l=>entityLink("lawmaker",l.name))+list("조항·쟁점",issues,n=>entityLink("clause",n))
-  +list("사람",persons,n=>entityLink("person",n))
-  +(total?"":`<div class="empty">결과 없음. 없는 엔티티를 만들지 않는다.</div>`)
-  +`<p class="small">원장 행까지 찾으려면 <a href="#/evidence?q=${slug(q)}">증거 원장 검색</a></p>`,
-  `<span>출처 라이브 JSON + 로컬 원장</span><span>기준 ${asOf()} / 2026-12-29</span>`);
+  +groups.map(([t,h])=>`<h3>${t.label} ${fmt(h.length)}건</h3><p>${h.slice(0,30).map(e=>entityLink(t.type,e.name)).join(" · ")}</p><p class="small"><a href="#/entities/${t.type}?q=${slug(q)}">${t.label} 목록에서 전수 보기 →</a></p>`).join("")
+  +(total?"":`<div class="empty">결과 없음. 명단에 없는 이름도 종류를 골라 빈칸 페이지로 열 수 있다: <a href="#/entities">엔티티 전체</a></div>`)
+  +`<p class="small">회의 ${fmt(LOCAL.seminars.total)}건은 큰 파일이라 검색에 넣지 않았다. <a href="#/entities/meeting?q=${slug(q)}">회의 목록에서 검색</a> · 원장 행까지 찾으려면 <a href="#/evidence?q=${slug(q)}">증거 원장 검색</a></p>`,
+  `<span>출처 라이브 JSON + 로컬 원장 전수 레지스트리</span><span>기준 ${asOf()} / 2026-12-29</span>`);
 }
+
+// ---------- 전 엔티티 레지스트리 (23종, 모든 엔티티가 페이지를 가진다) ----------
+// 원칙: 명단에 있는 엔티티는 데이터가 비어도 빈칸 페이지로 존재한다. 명단에 없는 이름도
+// 종류 라우트로 열면 빈칸 페이지가 뜬다(404 없음). 보도 가치 게이트와 충돌하면 빈칸 명시가 이긴다.
+const ENTITY_TYPES=[
+ {type:"person",label:"사람",tabs:[["career","경력"],["contact","접촉"],["clause","조항"],["clients","의뢰인"],["moves","이동"],["evidence","증거"]],src:"정부KOL·회전문·의원·단체 사람 행(people.json) 합집합"},
+ {type:"former-official",label:"전관",tabs:[["review","심사"],["overlap","소관 겹침"],["contact","접촉"]],src:"정부KOL 전관 층"},
+ {type:"aide",label:"보좌진",tabs:[["clause","조항"],["moves","이동"],["events","사건"]],src:"공개 명단 aides.json 548행·537명(의원 138명분)+회전문 보좌진 출신+6·7 의원실 연결"},
+ {type:"lawmaker",label:"의원",tabs:[["bills","발의"],["witness","증인"],["contact","접촉"],["clause","조항"],["aides","보좌진"],["money","후원"]],src:"라이브 internal.json + bills.json 발의 + witness-pairs.json 증인"},
+ {type:"gov-official",label:"정부 실무자",tabs:[["contact","접촉"],["clause","조항"],["succession","승계"],["moves","이동"]],src:"정부KOL 현직·현직-실무 층"},
+ {type:"company",label:"기업",tabs:[["contact","접촉"],["clause","조항"],["associations","단체"],["people","사람"],["money","돈"],["overseas","해외 로비"]],src:"라이브 portfolio.json + 로컬 company-tierA.json 6,308행(동명 조인 금지)"},
+ {type:"association",label:"단체·협회",tabs:[["members","회원"],["contact","접촉"],["clause","조항"],["people","사람"],["money","돈"],["shift","입장 변동"]],src:"라이브 orgs.json 등록부 전수 + org-issues·people"},
+ {type:"pa-firm",label:"PA펌",tabs:[["people","사람"],["clients","의뢰인"],["clause","조항"],["moves","이동"]],src:"확정 0곳 — 전관 이동처 후보 44곳은 전부 로펌(pa_firm_confirmed=false), PA펌으로 표기 금지"},
+ {type:"law-firm",label:"로펌 규제팀",tabs:[["people","사람"],["contact","접촉"],["clause","조항"],["events","사건"]],src:"법무법인 명칭 식별분 + 전관이 간 로펌 44곳(pa-candidates, PA펌 아님)"},
+ {type:"gov-org",label:"정부기관",tabs:[["people","사람"],["contact","접촉"],["clause","조항"],["committees","위원회"],["money","돈"]],src:"정부KOL 소속·의안 제안자·접촉 A등급 상대"},
+ {type:"committee",label:"위원회",tabs:[["members","구성"],["witness","증인"],["clause","조항"],["bills","의안"],["aides","보좌진"]],src:"의원 상임위·의안 소관·6·7 원장"},
+ {type:"clause",label:"조항",tabs:[["stance","입장"],["contact","접촉"],["timeline","타임라인"],["outcome","반영"],["evidence","증거"]],src:"org-issues 부모 쟁점·입장 쟁점·조항 묶음 상위·6·7 원장 조항 문자열"},
+ {type:"issue",label:"쟁점",tabs:[["clauses","조항"],["stance","입장"]],src:"라이브 meta 쟁점 사전+입장 쟁점"},
+ {type:"bill",label:"의안",tabs:[["sponsors","발의자"],["clause","조항"],["timeline","타임라인"]],src:"라이브 bills.json"},
+ {type:"event",label:"접촉 사건",tabs:[["actors","주체"],["clause","조항"],["evidence","증거"]],src:"6·7 원장 행(후보 포함, 등급 표기)"},
+ {type:"stance",label:"입장 기록",tabs:[["compare","대조"],["evidence","증거"]],src:"라이브 stances.json 행"},
+ {type:"move",label:"인사이동 기록",tabs:[["overlap","겹침"],["review","심사"]],src:"회전문 v2 원장 행 4,681"},
+ {type:"funding",label:"돈 기록",tabs:[["evidence","증거"]],src:"회비 추정 부분합계 행 + 단체 회비 확인 1,370행(공개 125)"},
+ {type:"document",label:"증거 문서",tabs:[["links","연결"]],src:"증거 원장 행 전수"},
+ {type:"foreign-filing",label:"해외 로비 등록",tabs:[["client","의뢰인"],["issues","쟁점"]],src:"FARA 한국 principal 448행(활성 25), 금액 빈칸·short-form 실명 카운트만"},
+ {type:"sector",label:"산업·업종",tabs:[["clause","조항"],["orgs","단체"]],src:"단체 등록부 cluster"},
+ {type:"region",label:"지역",tabs:[["orgs","단체"],["clause","조항"]],src:"단체 등록부 region"},
+ {type:"meeting",label:"회의",tabs:[["actors","주최·발제"],["evidence","증거"]],src:"국회도서관 정책세미나 23,002건(지연 로딩)"}
+];
+const ENTITY_META=Object.fromEntries(ENTITY_TYPES.map(t=>[t.type,t]));
+let ENT=null;
+function entAdd(type,name,sub,fields,refs,links){
+ name=String(name||"").trim();if(!name)return null;
+ const m=ENT[type];let e=m.get(name);
+ if(!e){e={name,sub:sub||"",fields:[],refs:[],links:[]};m.set(name,e);}
+ if(sub&&!e.sub)e.sub=sub;
+ for(const f of fields||[])if(f&&f[1]!=null&&f[1]!==""&&!e.fields.some(x=>x[0]===f[0]&&x[1]===String(f[1])))e.fields.push([f[0],String(f[1])]);
+ for(const r of refs||[])if(r&&!e.refs.includes(r))e.refs.push(r);
+ for(const l of links||[])if(l&&l[1]&&!e.links.some(x=>x[0]===l[0]&&x[1]===l[1]))e.links.push(l);
+ return e;
+}
+const lawFirmNorm=n=>{
+ const map={"김장법률사무소":"김·장법률사무소","김ㆍ장법률사무소":"김·장법률사무소"};
+ for(const r of (D.pa&&D.pa.rows)||[])for(const v of r.raw_variants||[])map[v]=r.candidate_name;
+ return map[n]||n;};
+function buildEntities(){
+ ENT={};for(const t of ENTITY_TYPES)ENT[t.type]=new Map();
+ // 단체 전수 + 분야·지역
+ for(const o of (D.orgs&&D.orgs.orgs)||[]){
+  const e=entAdd("association",o.name,[o.cluster,o.region,o.form].filter(Boolean).join(" · "),
+   orgFieldRows(o).map(([k,v])=>[k,String(v).replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim()]),
+   [],[["sector",o.cluster],["region",o.region]]);
+  if(o.cluster)entAdd("sector",o.cluster,"단체 등록부 분야",[],[],[["association",o.name]]);
+  if(o.region)entAdd("region",o.region,"단체 등록부 지역",[],[],[["association",o.name]]);
+ }
+ for(const n of D.portfolio.orgNames||[])entAdd("association",n,"회원 포트폴리오 공개",[],[],[]);
+ for(const n of IX?IX.stanceByOrg.keys():[])entAdd("association",n,"입장 행 보유",[],[],[]);
+ // 기업·돈·로펌
+ for(const c of D.portfolio.companies||[]){
+  const orgs=new Set((c.o||[]).map(r=>D.portfolio.orgNames[r[0]]).filter(Boolean));
+  entAdd("company",c.n,`소속 단체 ${orgs.size}곳`,[["소속 단체 수",orgs.size],["근거 행",(c.o||[]).length]],[],[...orgs].map(o=>["association",o]));
+ }
+ for(const f of D.portfolio.feeRank||[]){
+  entAdd("funding",f.n,"회비 추정 부분합계",[["추정 구간(원)",`${fmt(f.lo)}~${fmt(f.hi)}`],["대상 단체",f.orgs],["기준일",f.d],["추정 방식",f.est]],[],[["company",f.n]]);
+  entAdd("company",f.n,"회비 추정 보유",[],[],[]);
+ }
+ const lawFirmNames=new Set();
+ for(const n of [...ENT.company.keys(),...ENT.association.keys()])if(n.includes("법무법인"))lawFirmNames.add(lawFirmNorm(n));
+ // 의원·위원회
+ for(const l of D.internal.lawmakers||[]){
+  entAdd("lawmaker",l.name,[l.party,l.committee].filter(Boolean).join(" · "),
+   [["정당",l.party],["상임위",l.committee],["지역구",l.district],["선수",l.terms],["대표발의",l.repBillCount],["공동발의",l.coBillCount]],[],[["committee",l.committee]]);
+  entAdd("person",l.name,"의원",[["역할","의원"]],[],[["lawmaker",l.name]]);
+  if(l.committee)entAdd("committee",l.committee,"국회 상임위",[],[],[["lawmaker",l.name]]);
+ }
+ // 정부 사람·기관
+ for(const p of D.gov.people||[]){
+  if(!p.name||String(p.layer).startsWith("공석")){ if(p.org)entAdd("gov-org",p.org,"정부기관",[],[],[]); continue; }
+  entAdd("person",p.name,[p.org,p.title].filter(Boolean).join(" · "),[["소속·직함",`${p.org||""} ${p.title||""}`],["층",p.layer],["쟁점",p.issue],["경력 연결",p.contact],["메모",p.note],["기준일",p.date],["출처",p.source_url]],[],[["gov-org",p.org]]);
+  if(String(p.layer).startsWith("현직"))entAdd("gov-official",p.name,[p.org,p.title].filter(Boolean).join(" · "),[["소속",p.org],["직함",p.title],["층",p.layer],["쟁점",p.issue],["경력 연결",p.contact],["메모",p.note],["기준일",p.date],["출처",p.source_url]],[],[["gov-org",p.org],["person",p.name]]);
+  if(p.layer==="전관")entAdd("former-official",p.name,[p.org,p.title].filter(Boolean).join(" · "),[["소속·직함",`${p.org||""} ${p.title||""}`],["쟁점",p.issue],["경력 연결",p.contact],["메모",p.note],["기준일",p.date],["출처",p.source_url]],[],[["gov-org",p.org],["person",p.name]]);
+  if(p.org)entAdd("gov-org",p.org,"정부기관",[],[],[]);
+ }
+ // 의안·정부기관·위원회
+ for(const b of (D.bills&&D.bills.bills)||[]){
+  const isLaw=ENT.lawmaker.has(b.proposer);
+  const isGov=!isLaw&&b.proposer&&!b.proposer.includes(",")&&!b.proposer.endsWith("위원장")&&(b.proposer.length>3||/(부|청|원|회|정부)$/.test(b.proposer));
+  entAdd("bill",b.id,b.title,[["제목",b.title],["번호",b.no],["제안자",b.proposer],["소관",b.committee],["날짜",b.date],["단계",b.stage],
+   ["쟁점",(b.issues||[]).join(" · ")],["단계 이력",(b.hist||[]).map(h=>Array.isArray(h)?h.join(" "):String(h)).join(" · ")],["출처 종류",b.src],["출처",b.url]],
+   [],[["committee",b.committee&&b.committee.includes("위원회")?b.committee:""],[isLaw?"lawmaker":isGov?"gov-org":"",b.proposer],
+   ...(b.issues||[]).map(t=>["issue",t])].filter(([t])=>t));
+  if(isLaw)entAdd("lawmaker",b.proposer,"",[],[],[["bill",b.id]]);
+  if(b.committee&&b.committee.includes("위원회"))entAdd("committee",b.committee,"의안 소관",[],[],[["bill",b.id]]);
+  if(isGov)entAdd("gov-org",b.proposer,"의안 제안 기관",[],[],[["bill",b.id]]);
+  for(const t of b.issues||[])entAdd("issue",t,"의안 쟁점 태그",[],[],[["bill",b.id]]);
+ }
+ // 쟁점·조항·입장
+ for(const i of D.meta.issues||[])entAdd("issue",i.ko,"쟁점 사전",[["slug",i.slug]],[],[]);
+ for(const s of D.stances.stances||[]){
+  entAdd("issue",s.issue,"입장 행 보유",[],[],[["association",s.org]]);
+  entAdd("clause",s.issue,"쟁점 단위 조항(입장 행)",[],["stance-"+s.id],[["association",s.org],["stance",s.id]]);
+  entAdd("stance",s.id,[s.org,s.issue].filter(Boolean).join(" · "),[["단체",s.org],["쟁점",s.issue],["입장",s.label],["날짜",s.date],["연결 법률",s.billRef],["출처",s.url],["근거",s.basis]],["stance-"+s.id],[["association",s.org],["clause",s.issue]]);
+  entAdd("document","stance-"+s.id,"입장 증거 행",[["단체",s.org],["쟁점",s.issue],["날짜",s.date],["출처",s.url]],["stance-"+s.id],[]);
+ }
+ for(const t of (D.internal.clauseBundles||{}).top||[])entAdd("clause",t[0],"조항 묶음 상위",[["묶음 행",t[1]],["발의 의원",t[2]],["공동발의",t[3]]],[],[]);
+ // 6·7 원장: 사건·문서·조항·보좌진·위원회
+ for(const r of (D.s67&&D.s67.rows)||[]){
+  entAdd("event",r.id,[r.actor,r.clause].filter(Boolean).join(" · ").slice(0,80),
+   [["주체",r.actor],["조항",r.clause],["채널",r.channel],["등급",r.grade],["접촉일",r.contact_date],["변화일",r.change_date],["의원",r.lawmaker],["상임위",r.committee],["출처",r.source_url]],[r.id],
+   [["clause",r.clause],["committee",r.committee],["lawmaker",r.lawmaker],["aide",r.aide]]);
+  entAdd("document",r.id,"6·7 증거 행",[["주체",r.actor],["조항",r.clause],["등급",r.grade],["날짜",r.source_date],["출처",r.source_url]],[r.id],[["event",r.id]]);
+  entAdd("clause",r.clause,"6·7 원장 조항",[],[r.id],[["event",r.id]]);
+  if(r.aide)entAdd("aide",r.aide,"의원실 단위(개인명 빈칸)",[],[r.id],[["event",r.id]]);
+  if(r.committee)entAdd("committee",r.committee,"6·7 원장 상임위",[],[r.id],[]);
+  if(r.channel)entAdd("gov-org",r.channel,"6·7 채널",[],[r.id],[]);
+ }
+ // 회전문: 이동·문서·사람·로펌/PA 후보
+ for(const r of (D.rev&&D.rev.rows)||[]){
+  entAdd("move",r.id,[r.person,r.from_org,"→",r.to_org].filter(Boolean).join(" "),
+   [["사람",r.person||"무기명"],["출발",`${r.from_org||""} ${r.from_role||""}`],["도착",`${r.to_org||""} ${r.to_role||""}`],["유형",r.move_type],["층",r.layer],["연도",r.year],["의원 연결",r.assembly_member],["상임위",r.committee],["증거 수준",r.evidence_level],["신뢰도",r.confidence],["퇴직일",r.retire_date],["취업일",r.hire_date],["출처",r.source_url]],[r.id],
+   [["person",r.person],["lawmaker",r.assembly_member],["committee",r.committee]]);
+  entAdd("document",r.id,"회전문 증거 행",[["사람",r.person||"비실명"],["이동",`${r.from_org||""} → ${r.to_org||""}`],["연도",r.year],["출처",r.source_url]],[r.id],[["move",r.id]]);
+  if(r.person)entAdd("person",r.person,"회전문 이동 기록",[["이동",`${r.from_org||""} → ${r.to_org||""}`],["연도",r.year]],[r.id],[["move",r.id]]);
+  if(r.person&&/보좌진|의원실/.test(r.move_type||""))entAdd("aide",r.person,"보좌진 출신 이동 기록",[["출발",`${r.from_org||""} ${r.from_role||""}`],["도착",`${r.to_org||""} ${r.to_role||""}`],["연도",r.year]],[r.id],[["person",r.person],["move",r.id]]);
+  for(const n of [r.from_org,r.to_org])if(n&&n.includes("법무법인"))lawFirmNames.add(lawFirmNorm(n));
+  // 이동 유형 '로펌/PA' 도착처는 실측상 전부 로펌이다. PA펌으로 표기하지 않고 로펌으로 분류한다(pa_firm_confirmed=false).
+  if(r.to_org&&/로펌\/PA/.test(r.move_type||"")&&!r.to_org.includes("법무법인"))
+   entAdd("law-firm",lawFirmNorm(r.to_org),"전관 이동처 로펌(PA펌 확정 아님, pa_firm_confirmed=false)",[["도착 직함",r.to_role],["연도",r.year],["PA펌 확정","false"],["원표기",r.to_org]],[r.id],[["person",r.person]]);
+ }
+ for(const n of lawFirmNames)entAdd("law-firm",n,"법무법인 명칭 식별",[],[],[["company",n]]);
+ // org-issues: 부모 쟁점·단체 입장 행
+ for(const x of IX.oiParents)entAdd("clause",x.name,"부모 쟁점(org-issues)",
+  [["법률",x.law],["찬성",x.for],["반대",x.against],["우려·수정",x.concern],["건의",x.propose],["모니터링",x.monitor],["단체 수",x.orgN],["행 수",x.evN]],
+  [],(x.orgs||[]).map(o=>["association",o]));
+ for(const r of IX.oiRows){
+  entAdd("association",r.org,"쟁점 행 보유",[],[r.id],r.parent?[["clause",r.parent.name]]:[]);
+  if(r.parent)entAdd("clause",r.parent.name,"",[],[r.id],[["association",r.org]]);
+  entAdd("stance",r.id,[r.org,r.issue].filter(Boolean).join(" · "),
+   [["단체",r.org],["쟁점",r.issue],["입장",r.labelKo],["법률",r.law],["날짜",r.date],["출처 종류",r.srcKind],["메모",r.note],["출처",r.url]],
+   [r.id],[["association",r.org],r.parent?["clause",r.parent.name]:null].filter(Boolean));
+  entAdd("document",r.id,"단체 쟁점 증거 행",[["단체",r.org],["쟁점",r.issue],["입장",r.labelKo],["날짜",r.date],["출처",r.url]],[r.id],[["stance",r.id]]);
+ }
+ // people: 단체 사람 행
+ for(const r of IX.peopleRows){
+  entAdd("person",r.name,[r.org,r.title].filter(Boolean).join(" · "),
+   [["단체·직함",`${r.org} ${r.title}`],["구분",r.kind],["전직",[r.prevOrg,r.prevTitle].filter(Boolean).join(" ")],["소속 병기",r.affil],
+    ["날짜",r.date],["출처 종류",r.srcKind],["메모",r.note],["출처",r.url]],[r.id],[["association",r.org]]);
+  entAdd("association",r.org,"사람 행 보유",[],[r.id],[["person",r.name]]);
+  if(r.kind==="전관")entAdd("former-official",r.name,[r.org,r.title].filter(Boolean).join(" · "),
+   [["단체·직함",`${r.org} ${r.title}`],["전직",[r.prevOrg,r.prevTitle].filter(Boolean).join(" ")],["날짜",r.date],["출처",r.url]],[r.id],[["association",r.org],["person",r.name]]);
+  entAdd("document",r.id,"단체 사람 증거 행",[["단체",r.org],["사람",r.name],["직함",r.title],["날짜",r.date],["출처",r.url]],[r.id],[["person",r.name]]);
+ }
+ // witness: 의원-증인 연결 (출석=접촉, 입장 아님)
+ for(const r of IX.witnessRows){
+  if(ENT.lawmaker.has(r["의원"]))entAdd("lawmaker",r["의원"],"",[],[],[["person",r["상대이름"]]]);
+  entAdd("person",r["상대이름"],[r["상대구분"],r["상대소속"],r["상대직위"]].filter(Boolean).join(" · "),
+   [["증인 구분",r["상대구분"]],["소속·직위",[r["상대소속"],r["상대직위"]].filter(Boolean).join(" ")],
+    ["질의 의원",r["의원"]],["회의 수",r["회의수"]],["질의 횟수",r["질의횟수"]],["최근",String(r["최근일시"]||"").slice(0,10)],["위원회",r["위원회"]]],
+   [],ENT.lawmaker.has(r["의원"])?[["lawmaker",r["의원"]]]:[]);
+ }
+ // gov-org 집계 필드 (govByOrg 인덱스 사용)
+ for(const [org,rows] of IX.govByOrg){
+  entAdd("gov-org",org,"정부기관",[["사람 행",rows.length],
+   ["현직",rows.filter(x=>String(x.layer).startsWith("현직")).length],
+   ["전관",rows.filter(x=>x.layer==="전관").length]],
+   [],rows.filter(x=>x.name).slice(0,50).map(x=>["person",x.name]));
+ }
+ // ---- 2층 승격 엔티티 ----
+ // 기업 tierA: 조인 허용+기존 이름 겹침은 기존 페이지 병합, 동명은 집단 구분 별도 페이지
+ for(const r of (D.tierA&&D.tierA.rows)||[]){
+  const li=r.listing||{};
+  entAdd("company",tierADisplayKey(r),[r.industry,r.region,r.group].filter(Boolean).join(" · ")||"tierA 마스터",
+   [["정식 명칭",r.name],["업종",r.industry],["지역",r.region],["규모 구간",r.size_band],
+    ["상장",li.listed===true?`상장 ${li.market||""} ${li.ticker||""}`:li.listed===false?"비상장":""],
+    ["소속 집단",r.group],["마스터 출처",r.source],["기준일",r.source_date],
+    ["동명 조인",r.auto_join_allowed?"허용(마스터 내 동명 없음)":`금지(동명 ${r.homonym_count_in_master}곳, 집단으로 구분)`]],[],[]);
+ }
+ // 보좌진 공개 명단: 이름 단위 페이지, 동명 미분리 명시
+ for(const r of (D.aides&&D.aides.rows)||[]){
+  entAdd("aide",r.name,`${r.member} 의원실 ${r.rank||""}`,
+   [["의원실",`${r.member} 의원실 ${r.rank||""}`],["정당",r.party],["상임위",r.committee],["확인일",r.checked_date],["출처",r.source_url],
+    ["동명 주의",(IX.aidesByName.get(r.name)||[]).length>1?"같은 이름 행이 복수 의원실에 있다 — 동명이인 미분리, 이름만으로 병합 금지":""]],
+   [r.id],[["lawmaker",r.member],["committee",r.committee]]);
+ }
+ for(const r of (D.aides&&D.aides.movements)||[])
+  entAdd("aide",r.name,"보좌진 이동 기록",[["이동",`${r.prev_affiliation||""} → ${r.next_affiliation||""}`],["유형",r.movement_type],["시기",r.period],["출처",r.source_url]],[r.id],[]);
+ // 회비 확인: 단체 필드 + 돈 기록
+ for(const r of (D.dues&&D.dues.rows)||[]){
+  entAdd("association",r.org,"회비 확인 대상",[["회비 공개 상태",r.status_label],["회비 체계",r.dues_text],["회비 확인 기준일",r.as_of]],[r.id],[]);
+  entAdd("funding",r.id,`회비 확인 · ${r.org}`,[["단체",r.org],["공개 상태",r.status_label],["회비 체계",r.dues_text],
+   ["등급 수",r.tiers_n||""],["회원수 추정",r.member_count_est||""],["기준일",r.as_of],["출처",r.source_url]],[r.id],[["association",r.org]]);
+ }
+ // 6·7 v2 확정층 사건·문서
+ for(const r of (D.s67c&&D.s67c.rows)||[]){
+  entAdd("event",r.id,[r.actor,r.clause_issue].filter(Boolean).join(" · ").slice(0,80),
+   [["주체",r.actor],["조항",r.clause_issue],["채널",r.channel],["등급",r.grade==="confirmed"?"정책반영 확정":"강후보(승격 금지)"],
+    ["접촉일",r.contact_date],["변화일",r.change_date],["의원",r.lawmaker],["상임위",r.committee],["근거·한계",r.note],["출처",r.source_url]],[r.id],
+   [["clause",r.clause_issue],["committee",r.committee],["lawmaker",r.lawmaker]]);
+  entAdd("document",r.id,"6·7 v2 확정층 증거 행",[["주체",r.actor],["조항",r.clause_issue],["등급",r.grade],["날짜",r.source_date],["출처",r.source_url]],[r.id],[["event",r.id]]);
+  if(r.clause_issue)entAdd("clause",r.clause_issue,"6·7 v2 조항",[],[r.id],[["event",r.id]]);
+ }
+ // 전관이 간 로펌 44곳 (PA펌 아님 명시)
+ for(const r of (D.pa&&D.pa.rows)||[]){
+  entAdd("law-firm",r.candidate_name,`전관 이동 ${fmt(r.move_rows)}행 · ${fmt(r.distinct_persons)}명 (로펌, PA펌 아님)`,
+   [["분류","로펌"],["PA펌 확정","false (pa_firm_confirmed=false) — PA 업무 수행의 증거 아님"],
+    ["전관 이동 행",r.move_rows],["고유 인물",r.distinct_persons],
+    ["도착 직함",Object.entries(r.to_roles||{}).map(([k,v])=>`${k} ${v}`).join(" · ")],
+    ["출발 기관 상위",Object.entries(r.from_orgs_top||{}).map(([k,v])=>`${k} ${v}`).join(" · ")],
+    ["표기 변형",(r.raw_variants||[]).join(" · ")],["근거",r.evidence],
+    ["출처",(r.source_urls||[])[0]||""]],[],[]);
+ }
+ // FARA 해외 로비 등록 (short-form 실명은 카운트만)
+ for(const r of (D.fara&&D.fara.rows)||[]){
+  const sf=r.short_form_count_for_registration||{};
+  entAdd("foreign-filing",r.id,`${r.principal} — ${r.registrant_name}`,
+   [["외국 principal",r.principal],["등록 대리인",r.registrant_name],["등록번호",r.registration_number],
+    ["principal 등록일",r.principal_registration_date],["principal 종료일",r.principal_termination_date],
+    ["상태",r.active?"활성":"종료"],["short-form 실명 카운트(등록 단위, 실명 미수록)",`전체 ${sf.total??"빈칸"} · 활성 ${sf.active??"빈칸"}`],
+    ["금액","빈칸 — FARA bulk에 금액 없음(미수집)"],["출처",r.source_url],["기준일",r.source_date]],[r.id],[]);
+ }
+ // 회의 (지연 로딩 후에만)
+ for(const r of (D.seminars&&D.seminars.rows)||[]){
+  entAdd("meeting",r.id,r.title,
+   [["제목",r.title],["주최",r.host],["날짜",r.date],["대수",r.assembly?`${r.assembly}대`:""],["장소",r.place],
+    ["발제",r.presenters],["토론",r.discussants],["위원회",r.committee],["출처",r.source_url]],[r.id],[]);
+ }
+ // association 집계 필드
+ for(const e of ENT.association.values()){
+  const mem=IX&&IX.orgMembers.get(e.name)||[],st=IX&&IX.stanceByOrg.get(e.name)||[];
+  e.members=new Set(mem.map(m=>m.company)).size;
+  e.stances=st.length+((IX&&IX.oiByOrg.get(e.name))||[]).length;
+  e.peopleRows=((IX&&IX.peopleByOrg.get(e.name))||[]).length;
+ }
+ return ENT;
+}
+function entityRows(type){if(!ENT)buildEntities();return [...(ENT[type]||new Map()).values()].sort((a,b)=>a.name.localeCompare(b.name,"ko"));}
+function pageEntitiesHub(){
+ // 회의 23,002건은 큰 파일이라 허브에서는 원장 총수로 표시하고 목록 진입 시 지연 로딩한다.
+ const rows=ENTITY_TYPES.map(t=>({t,n:t.type==="meeting"&&!D.seminars?LOCAL.seminars.total:entityRows(t.type).length}));
+ const total=rows.reduce((a,r)=>a+r.n,0);
+ return gate("엔티티 전체","모든 엔티티가 페이지를 가진다",
+  "명단에 있는 엔티티는 데이터가 비어도 빈칸 페이지로 존재한다. 목록에서 전부 진입하고 검색된다.",
+  "PA펌은 확정 0곳이라 0으로 표시한다(후보 44곳은 전부 로펌). 회의는 목록 진입 시 지연 로딩하며, 접촉·증인 A등급 쌍은 엔티티가 아니라 프로필 탭의 간선이라 이 총수에 넣지 않는다(층 간 합산 금지).",
+  [fmt(total),"개 페이지",`엔티티 23종 · 종류별 목록에서 전수 진입 · 각 프로필은 탭 서브페이지 포함`],
+  `<table><tr><th>종류</th><th class="num">페이지</th><th>분모 출처</th></tr>
+   ${rows.map(({t,n})=>`<tr><td><a href="#/entities/${t.type}">${t.label}</a></td><td class="num">${fmt(n)}</td><td class="small">${esc(t.src)}</td></tr>`).join("")}</table>`,
+  `<span>출처 라이브 orgs·bills·portfolio·gov-kol·internal·stances·meta·org-issues·people·witness-pairs + 로컬 section67·section67-confirmed-v2·revolving-v2·aides·dues·company-tierA·pa-candidates·fara-korea·seminars(지연)</span><span>기준 ${asOf()} / 2026-12-29</span>`);
+}
+function pageEntityList(type,q,page){
+ const meta=ENTITY_META[type];if(!meta)return notFound("엔티티 종류",type,"#/entities");
+ const all=entityRows(type),rows=all.filter(e=>!q||e.name.includes(q)||String(e.sub||"").includes(q));
+ const per=50,slice=rows.slice((page-1)*per,page*per);
+ return gate(`${meta.label} 목록`,`${meta.label} — 전수 목록`,
+  "목록의 모든 행이 프로필 페이지로 들어간다. 데이터 없는 엔티티도 빈칸 페이지로 존재한다.",
+  `분모는 ${meta.src} 기준이다. 명단 밖 엔티티는 아직 페이지가 없고, 빈칸이 곧 실체 없음은 아니다.`,
+  [fmt(all.length),"개",`${meta.label} 페이지 전수 · 검색 결과 ${fmt(rows.length)}건`],
+  searchForm(`#/entities/${type}`,q)+pager(`#/entities/${type}${q?`?q=${slug(q)}`:""}`,page,rows.length,per)+
+  (slice.length?`<table><tr><th>${meta.label}</th><th>요약</th><th class="num">증거 행</th></tr>
+   ${slice.map(e=>`<tr><td>${entityLink(type,e.name)}</td><td class="small">${esc(e.sub||"빈칸")}</td><td class="num">${e.refs.length?fmt(e.refs.length):"빈칸"}</td></tr>`).join("")}</table>`
+   :`<div class="empty">이 종류는 아직 수집된 엔티티가 없다. 빈칸으로 둔다.</div>`),
+  `<span>출처 ${esc(meta.src)}</span><span>기준 ${asOf()} / 2026-12-29</span>`);
+}
+function pageGenericEntity(type,name,tab){
+ const meta=ENTITY_META[type]||{label:type,tabs:[],src:"미등록 종류"};
+ if(!ENT)buildEntities();
+ const e=(ENT[type]||new Map()).get(name);
+ const tabs=tabBar(type,name,tab,meta.tabs||[]);
+ if(!e){
+  return gate(`${meta.label} 프로필`,esc(name),
+   "모든 엔티티가 페이지를 가진다. 데이터가 없으면 빈칸 페이지다.",
+   "명단에 없는 이름이라 실체를 확인하지 못했다. 없는 값을 만들지 않는다.",
+   ["빈칸","",`${meta.label} 명단(${esc(meta.src)})에 없는 이름 · 접촉·입장·돈·이동 전부 빈칸`],
+   tabs+`<div class="empty">이 엔티티의 공개 근거 행이 아직 없다. 수집되면 이 페이지에 채워진다.</div>
+   <p><a href="#/entities/${type}">${meta.label} 목록으로 →</a> · <a href="#/search?q=${slug(name)}">검색으로 찾기</a></p>`,
+   `<span>출처 ${esc(meta.src)}</span><span>기준 ${asOf()} / 2026-12-29</span>`);
+ }
+ const fieldTable=e.fields.length?`<table>${e.fields.slice(0,60).map(([k,v])=>`<tr><th style="width:160px">${esc(k)}</th><td>${/^https?:\/\//.test(v)?srcLink(v,v.slice(0,60)):esc(v)}</td></tr>`).join("")}</table>`
+  :`<div class="empty">공개 필드 빈칸.</div>`;
+ const refsBlock=e.refs.length?`<h3>증거 행 ${fmt(e.refs.length)}건</h3><p>${e.refs.slice(0,50).map(id=>`<a href="#/evidence/${esc(id)}">${esc(id)}</a>`).join(" · ")}${e.refs.length>50?` <span class="small">외 ${fmt(e.refs.length-50)}건은 증거 원장 검색</span>`:""}</p>`
+  :`<div class="empty">연결된 증거 행 빈칸.</div>`;
+ const linksBlock=e.links.length?`<h3>연결 엔티티</h3><p>${e.links.slice(0,50).map(([t,n])=>entityLink(t,n)).join(" · ")}</p>`:"";
+ const tabLabel=(meta.tabs||[]).find(([k])=>k===tab);
+ const contactTab=tab==="contact"?`<h3>접촉 A등급 쌍 전수 (지연 로딩)</h3>${contactBlockFor(name)}`
+  :tab==="witness"?`<h3>증인 출석 A등급 쌍 (지연 로딩)</h3>${witnessABlockFor(name)}`:"";
+ const body=contactTab?contactTab
+  :tab&&tabLabel
+  ?`<h3>${esc(tabLabel[1])}</h3>${e.refs.length||e.links.length?refsBlock+linksBlock:`<div class="empty">${esc(tabLabel[1])} 층 빈칸 — 공개 근거가 아직 붙지 않았다.</div>`}`
+  :fieldTable+refsBlock+linksBlock+`<h3>빈칸·한계</h3><div class="empty">접촉 상대·의뢰인·조항 연결 중 공개 근거가 없는 층은 빈칸이다. 소속·동석을 입장·동의로 쓰지 않는다.</div>`;
+ const displayTitle=type==="meeting"?esc(e.sub||name):esc(name);
+ return gate(`${meta.label} 프로필`,displayTitle,
+  "이 엔티티가 누구와, 어떤 조항을 두고, 얼마나 강하게 연결됐는지가 페이지의 보도 가치다.",
+  "공개 기록 기준 하한 지도다. 빈칸은 활동 없음이 아니라 수집·공개 부재다.",
+  [fmt(e.refs.length),"건 증거 행",`${esc(e.sub||"요약 빈칸")} · 연결 엔티티 ${fmt(e.links.length)}개 · 공개 필드 ${fmt(e.fields.length)}개`],
+  tabs+body+`<p class="small"><a href="#/entities/${type}">${meta.label} 목록으로 →</a></p>`,
+  `<span>출처 ${esc(meta.src)}</span><span>기준 ${asOf()} / 2026-12-29</span>`);
+}
+
 // ---------- 라우터 ----------
 const LEGACY={contact:"#/contact",clause:"#/clause",witness:"#/witness",revolving:"#/revolving",money:"#/money",shift:"#/shift",outcome:"#/outcome"};
 let localPromise={};
+// 로컬 2층 파일. 큰 파일(seminars 17MB·contact-copresence 12MB 등)은 초기 로드에 넣지 않고
+// 해당 목록·프로필 탭 진입 시에만 ensureLocal로 읽는다.
+const LOCAL_FILES={s67:"data/section67.json",rev:"data/revolving-v2.json",aides:"data/aides.json",
+ dues:"data/dues.json",s67c:"data/section67-confirmed-v2.json",tierA:"data/company-tierA.json",
+ pa:"data/pa-candidates.json",fara:"data/fara-korea.json",seminars:"data/seminars.json",
+ 'contact-copresence':"data/contact-copresence-a.json",'contact-cohost':"data/contact-cohost-a.json",
+ 'contact-host':"data/contact-host-lawmaker-a.json",'witness-a':"data/witness-promoted-a.json"};
 function ensureLocal(kind){
  if(D[kind])return Promise.resolve(true);
  if(localPromise[kind])return localPromise[kind];
- const path=kind==="s67"?"data/section67.json":"data/revolving.json";
- localPromise[kind]=getJSON(path).then(d=>{D[kind]=d;D.localOk[kind]=true;return true})
+ const path=LOCAL_FILES[kind]||BASE+kind+".json";
+ localPromise[kind]=getJSON(path).then(d=>{D[kind]=d;D.localOk[kind]=true;ENT=null;buildIndex();return true})
   .catch(()=>{D.localOk[kind]=false;return false});
  return localPromise[kind];
 }
@@ -620,12 +1243,42 @@ async function render(){
  const seg=pathPart.split("/").filter(Boolean).map(unslug);
  const params=new URLSearchParams(queryPart||"");
  const q=params.get("q")||"",page=Math.max(1,parseInt(params.get("p")||"1",10)||1);
- const needS67=["outcome","evidence"].includes(seg[0])||(seg[0]==="lawmaker"&&seg[1]);
- const needRev=["revolving","person","evidence","search"].includes(seg[0]);
+ const entityRoute=seg[0]==="entities"||ENTITY_META[seg[0]];
+ const tabSeg=seg[0]==="entities"?seg[3]:seg[2];
+ const needS67=["outcome","evidence"].includes(seg[0])||(seg[0]==="lawmaker"&&seg[1])||entityRoute||seg[0]==="search";
+ const needRev=["revolving","person","evidence","search"].includes(seg[0])||entityRoute;
+ const needOrgs=entityRoute||seg[0]==="search"||seg[0]==="association";
+ const needBills=entityRoute||seg[0]==="search";
+ const needFill=entityRoute||["search","evidence","witness","clause"].includes(seg[0])||!seg[0];
+ // 중간 크기 2층 파일: 관련 라우트에서만 읽는다(초기 로드 아님)
+ const needMedium=[];
+ if(entityRoute||seg[0]==="search"||seg[0]==="evidence"||seg[0]==="lawmaker"||seg[0]==="person")needMedium.push("aides");
+ if(entityRoute||seg[0]==="search"||seg[0]==="evidence"||seg[0]==="association"||seg[0]==="money")needMedium.push("dues");
+ if(entityRoute||seg[0]==="search"||seg[0]==="evidence"||seg[0]==="shift"||seg[0]==="outcome")needMedium.push("s67c");
+ if(entityRoute||seg[0]==="search"||seg[0]==="company")needMedium.push("tierA");
+ if(entityRoute||seg[0]==="search")needMedium.push("pa","fara");
+ // 큰 파일 지연 로딩: 접촉/증인 탭, 증인 섹션, 회의 목록·상세, 증거 행 직접 진입에서만
+ const needBig=[];
+ if(tabSeg==="contact")needBig.push("contact-copresence","contact-cohost","contact-host");
+ if(tabSeg==="witness"||seg[0]==="witness")needBig.push("witness-a");
+ if(seg[0]==="meeting"||(seg[0]==="entities"&&seg[1]==="meeting"))needBig.push("seminars");
+ if(seg[0]==="evidence"&&seg[1]){
+  if(seg[1].startsWith("copres-"))needBig.push("contact-copresence");
+  else if(seg[1].startsWith("cohost-"))needBig.push("contact-cohost");
+  else if(seg[1].startsWith("hostlm-"))needBig.push("contact-host");
+  else if(seg[1].startsWith("wit-"))needBig.push("witness-a");
+  else if(seg[1].startsWith("PAMP"))needBig.push("seminars");
+ }
  const waits=[];
  if(needS67&&!D.s67&&D.localOk.s67!==false)waits.push(ensureLocal("s67"));
  if(needRev&&!D.rev&&D.localOk.rev!==false)waits.push(ensureLocal("rev"));
- if(waits.length){$("#app").innerHTML=`<section><p>로컬 원장 불러오는 중…</p></section>`;await Promise.all(waits);
+ if(needOrgs&&!D.orgs&&D.localOk.orgs!==false)waits.push(ensureLocal("orgs"));
+ if(needBills&&!D.bills&&D.localOk.bills!==false)waits.push(ensureLocal("bills"));
+ if(needFill)for(const k of ["org-issues","people","witness-pairs"])
+  if(!D[k]&&D.localOk[k]!==false)waits.push(ensureLocal(k));
+ for(const k of [...needMedium,...needBig])
+  if(!D[k]&&D.localOk[k]!==false)waits.push(ensureLocal(k));
+ if(waits.length){$("#app").innerHTML=`<section><p>엔티티 명단 불러오는 중…</p></section>`;await Promise.all(waits);
   if((location.hash||"#/")!==hash)return;}
  fnReset();
  let html;
@@ -645,9 +1298,13 @@ async function render(){
  else if(type==="company")html=pageCompany(name,tab);
  else if(type==="lawmaker"&&!name)html=pageLawmakerList(q,page);
  else if(type==="lawmaker")html=pageLawmaker(name,tab);
- else if(type==="person"&&name)html=pagePerson(name);
+ else if(type==="person"&&name)html=pagePerson(name,tab);
  else if(type==="evidence"&&!name)html=pageEvidence(q,params.get("grade")||"",page);
  else if(type==="evidence")html=pageEvidenceDetail(name);
+ else if(type==="entities"&&!name)html=pageEntitiesHub();
+ else if(type==="entities")html=pageEntityList(name,q,page);
+ else if(ENTITY_META[type]&&!name)html=pageEntityList(type,q,page);
+ else if(ENTITY_META[type])html=pageGenericEntity(type,name,tab);
  else if(type==="method")html=pageMethod();
  else if(type==="search")html=pageSearch(q);
  else html=notFound("페이지",seg.join("/"),"#/");
@@ -678,11 +1335,14 @@ document.addEventListener("submit",e=>{
 });
 async function load(){
  const jobs=[["meta",BASE+"meta.json"],["stances",BASE+"stances.json"],["portfolio",BASE+"portfolio.json"],
-  ["gov",BASE+"gov-kol.json"],["internal",BASE+"internal.json"],["intensity","intensity/intensity.json"]];
+  ["gov",BASE+"gov-kol.json"],["internal",BASE+"internal.json"],["intensity","intensity/intensity.json"],
+  ["org-issues",BASE+"org-issues.json"],["people",BASE+"people.json"],["witness-pairs",BASE+"witness-pairs.json"]];
  const results=await Promise.allSettled(jobs.map(([,u])=>getJSON(u)));
- results.forEach((r,i)=>{if(r.status==="fulfilled"){D[jobs[i][0]]=r.value;if(i<5)D.liveOk=true;}});
+ results.forEach((r,i)=>{const k=jobs[i][0];
+  if(r.status==="fulfilled"){D[k]=r.value;D.localOk[k]=true;if(i<5)D.liveOk=true;}
+  else if(i>=6)D.localOk[k]=false;});
  buildIndex();
- $("#foot").innerHTML=`판세 neo · 한국의 로비스트 맵 · 라이브 기준 ${asOf()} (파일별 갱신 시각 상이, 정부KOL ${govAsOf()}) · 로컬 원장 2026-12-29 · 접촉은 입장·동의가 아니며 층 간 합산하지 않는다 · 없는 값은 빈칸 · 출처·근거·한계는 페이지 하단 미주 · <a href="#/method">방법론</a> · <a href="https://dinoanko.github.io/demos-landing/panse/" target="_blank" rel="noopener">기존 판세</a>`;
+ $("#foot").innerHTML=`판세 neo ${PANSE_NEO_V} · 한국의 로비스트 맵 · 라이브 기준 ${asOf()} (파일별 갱신 시각 상이, 정부KOL ${govAsOf()}) · 로컬 원장 2026-12-29 · 접촉은 입장·동의가 아니며 층 간 합산하지 않는다 · 없는 값은 빈칸 · 출처·근거·한계는 페이지 하단 미주 · <a href="#/method">방법론</a> · <a href="https://dinoanko.github.io/demos-landing/panse/" target="_blank" rel="noopener">기존 판세</a>`;
  await render();
 }
 window.addEventListener("hashchange",render);
