@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-29 15:54 KST",
-  "total_rows": 2555,
+  "generatedAt": "2026-12-29 16:54 KST",
+  "total_rows": 2575,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 1660,
+   "현직-실무": 1680,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -64,6 +64,10 @@
     31
    ],
    [
+    "국립공원공단",
+    31
+   ],
+   [
     "국무조정실",
     30
    ],
@@ -86,10 +90,6 @@
    [
     "최저임금위원회",
     29
-   ],
-   [
-    "경찰청",
-    27
    ]
   ],
   "working_by_org_top": [
@@ -138,6 +138,10 @@
     36
    ],
    [
+    "국립공원공단",
+    31
+   ],
+   [
     "교육부",
     30
    ],
@@ -168,15 +172,11 @@
    [
     "과학기술정보통신부",
     26
-   ],
-   [
-    "금융위원회",
-    26
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 2192,
-  "current_total": 2195
+  "current_with_source": 2212,
+  "current_total": 2215
  },
  "people": [
   {
@@ -30838,6 +30838,246 @@
    "contact": "",
    "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 본사 부장 인사",
    "from_file": "2026-12-29-1554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김정연",
+   "org": "국립공원공단",
+   "title": "행정처 인사부장",
+   "layer": "현직-실무",
+   "issue": "인사",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "동명이인(교육부 영유아지원관·한국장애인고용공단 광주지역본부장)과 병합 금지; 2026-12-29 연합뉴스 [인사] 국립공원공단 본사 부장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "권은정",
+   "org": "국립공원공단",
+   "title": "행정처 계약회계부장",
+   "layer": "현직-실무",
+   "issue": "계약·회계",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "행정처 통합 회계업무 수행 준비단장(TF) 겸직 표기; 2026-12-29 연합뉴스 [인사] 국립공원공단 본사 부장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최원욱",
+   "org": "국립공원공단",
+   "title": "자원보전처 보전정책부장",
+   "layer": "현직-실무",
+   "issue": "보전정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 본사 부장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이사현",
+   "org": "국립공원공단",
+   "title": "자원보전처 생태복원부장",
+   "layer": "현직-실무",
+   "issue": "생태복원",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 본사 부장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "강병선",
+   "org": "국립공원공단",
+   "title": "자원보전처 문화자원부장",
+   "layer": "현직-실무",
+   "issue": "문화자원",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 본사 부장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "곽병찬",
+   "org": "국립공원공단",
+   "title": "환경협력처 환경관리부장",
+   "layer": "현직-실무",
+   "issue": "환경관리",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 본사 부장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "차수민",
+   "org": "국립공원공단",
+   "title": "환경협력처 상생협력부장",
+   "layer": "현직-실무",
+   "issue": "상생협력",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 본사 부장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조미영",
+   "org": "국립공원공단",
+   "title": "탐방시설처 고객만족부장",
+   "layer": "현직-실무",
+   "issue": "고객만족·탐방시설",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 본사 부장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최수원",
+   "org": "국립공원공단",
+   "title": "재난안전처 재난관리부장",
+   "layer": "현직-실무",
+   "issue": "재난관리·안전",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 본사 부장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박창욱",
+   "org": "국립공원공단",
+   "title": "감사실 감사부장",
+   "layer": "현직-실무",
+   "issue": "감사",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 본사 부장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "선윤식",
+   "org": "국립공원공단",
+   "title": "감사실 청렴기획부장",
+   "layer": "현직-실무",
+   "issue": "청렴기획",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 본사 부장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박종길",
+   "org": "국립공원공단",
+   "title": "지리산국립공원경남사무소장",
+   "layer": "현직-실무",
+   "issue": "지리산 국립공원 관리",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "동명이인(근로복지공단 전 이사장)과 병합 금지; 2026-12-29 연합뉴스 [인사] 국립공원공단 사무소장·원장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "양수민",
+   "org": "국립공원공단",
+   "title": "지리산국립공원전북사무소장",
+   "layer": "현직-실무",
+   "issue": "지리산 국립공원 관리",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 사무소장·원장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김종희",
+   "org": "국립공원공단",
+   "title": "지리산국립공원전남사무소장",
+   "layer": "현직-실무",
+   "issue": "지리산 국립공원 관리",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 사무소장·원장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김석용",
+   "org": "국립공원공단",
+   "title": "경주국립공원사무소장",
+   "layer": "현직-실무",
+   "issue": "경주 국립공원 관리",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 사무소장·원장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "지인주",
+   "org": "국립공원공단",
+   "title": "한려해상국립공원동부사무소장",
+   "layer": "현직-실무",
+   "issue": "한려해상 국립공원 관리",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 사무소장·원장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안호경",
+   "org": "국립공원공단",
+   "title": "속리산국립공원사무소장",
+   "layer": "현직-실무",
+   "issue": "속리산 국립공원 관리",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 사무소장·원장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김동수",
+   "org": "국립공원공단",
+   "title": "내장산국립공원사무소장",
+   "layer": "현직-실무",
+   "issue": "내장산 국립공원 관리",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 사무소장·원장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김보영",
+   "org": "국립공원공단",
+   "title": "내장산국립공원백암사무소장",
+   "layer": "현직-실무",
+   "issue": "내장산 국립공원 관리",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 사무소장·원장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "서정혜",
+   "org": "국립공원공단",
+   "title": "주왕산국립공원사무소장",
+   "layer": "현직-실무",
+   "issue": "주왕산 국립공원 관리",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229100000530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국립공원공단 사무소장·원장 인사",
+   "from_file": "2026-12-29-1654swarm-govkol-rows.csv"
   }
  ]
 }
