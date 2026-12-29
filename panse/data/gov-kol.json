@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-29 22:54 KST",
-  "total_rows": 2695,
+  "generatedAt": "2026-12-29 23:54 KST",
+  "total_rows": 2715,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 1800,
+   "현직-실무": 1820,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -29,7 +29,7 @@
    ],
    [
     "국토교통부",
-    52
+    53
    ],
    [
     "행정안전부",
@@ -37,7 +37,7 @@
    ],
    [
     "공정거래위원회",
-    47
+    48
    ],
    [
     "대통령비서실",
@@ -46,6 +46,10 @@
    [
     "보건복지부",
     47
+   ],
+   [
+    "교육부",
+    46
    ],
    [
     "기후에너지환경부",
@@ -64,11 +68,11 @@
     40
    ],
    [
-    "교육부",
-    36
+    "농림축산식품부",
+    32
    ],
    [
-    "농림축산식품부",
+    "해양수산부",
     32
    ],
    [
@@ -85,10 +89,6 @@
    ],
    [
     "금융위원회",
-    30
-   ],
-   [
-    "해양수산부",
     30
    ]
   ],
@@ -110,12 +110,16 @@
     54
    ],
    [
+    "국토교통부",
+    50
+   ],
+   [
     "행정안전부",
     50
    ],
    [
-    "국토교통부",
-    49
+    "교육부",
+    45
    ],
    [
     "보건복지부",
@@ -143,11 +147,7 @@
    ],
    [
     "공정거래위원회",
-    36
-   ],
-   [
-    "교육부",
-    35
+    37
    ],
    [
     "산업연구원",
@@ -155,6 +155,10 @@
    ],
    [
     "농림축산식품부",
+    30
+   ],
+   [
+    "해양수산부",
     30
    ],
    [
@@ -166,17 +170,13 @@
     28
    ],
    [
-    "해양수산부",
-    28
-   ],
-   [
     "한국산업단지공단",
     27
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 2332,
-  "current_total": 2335
+  "current_with_source": 2352,
+  "current_total": 2355
  },
  "people": [
   {
@@ -32518,6 +32518,246 @@
    "contact": "",
    "note": "2026-12-29 연합뉴스 [인사] 교육부 과장급 인사",
    "from_file": "2026-12-29-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "문상연",
+   "org": "교육부",
+   "title": "중앙교육연수원 정책연수과장",
+   "layer": "현직-실무",
+   "issue": "교육공무원 정책연수",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229171700530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 교육부 과장급 인사 (18:42 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이진우",
+   "org": "교육부",
+   "title": "중등직업교육정책과장",
+   "layer": "현직-실무",
+   "issue": "중등 직업교육 정책",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229171700530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 교육부 과장급 인사 (18:42 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최현석",
+   "org": "교육부",
+   "title": "교원양성연수과장",
+   "layer": "현직-실무",
+   "issue": "교원 양성·연수",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229171700530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 교육부 과장급 인사 (18:42 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최하영",
+   "org": "교육부",
+   "title": "교육국제화지원과장",
+   "layer": "현직-실무",
+   "issue": "교육 국제화 지원",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229171700530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 교육부 과장급 인사 (18:42 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최윤정",
+   "org": "교육부",
+   "title": "재외교육지원과장",
+   "layer": "현직-실무",
+   "issue": "재외교육 지원",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229171700530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 교육부 과장급 인사 (18:42 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박소하",
+   "org": "교육부",
+   "title": "사학분쟁조정위원회지원팀장",
+   "layer": "현직-실무",
+   "issue": "사학분쟁 조정 지원",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229171700530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 교육부 과장급 인사 (18:42 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안경찬",
+   "org": "교육부",
+   "title": "수업평가혁신과장",
+   "layer": "현직-실무",
+   "issue": "수업·평가 혁신",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229171700530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 교육부 과장급 인사 (18:42 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이종원",
+   "org": "교육부",
+   "title": "교육공동체협력과장",
+   "layer": "현직-실무",
+   "issue": "교육공동체 협력",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229171700530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 교육부 과장급 인사 (18:42 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이용학",
+   "org": "교육부",
+   "title": "강원대학교 삼척캠퍼스 행정본부장",
+   "layer": "현직-실무",
+   "issue": "국립대 행정",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229171700530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 교육부 과장급 인사 (18:42 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김정원",
+   "org": "교육부",
+   "title": "학생보호정책과장",
+   "layer": "현직-실무",
+   "issue": "학생보호 정책",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229171700530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "동명이인(헌법재판소 전 사무처장)과 병합 금지; 2026-12-29 연합뉴스 [인사] 교육부 과장급 인사 (18:42 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안용운",
+   "org": "해양수산부",
+   "title": "수출가공진흥과장",
+   "layer": "현직-실무",
+   "issue": "수산물 수출·가공 진흥",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229155600051",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 해양수산부 과장급 전보 (17:17 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최문건",
+   "org": "해양수산부",
+   "title": "해양보전과장",
+   "layer": "현직-실무",
+   "issue": "해양보전",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229155600051",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 해양수산부 과장급 전보 (17:17 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김유진",
+   "org": "공정거래위원회",
+   "title": "경인지방공정거래사무소 총괄과장",
+   "layer": "현직-실무",
+   "issue": "경기·인천 공정거래 총괄",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229120500002",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 공정거래위원회 과장급 전보 (15:00 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조상원",
+   "org": "국토교통부",
+   "title": "서울지방항공청 공항안전국장",
+   "layer": "현직-실무",
+   "issue": "공항 안전 감독",
+   "source_url": "https://www.yna.co.kr/view/AKR20261229166800003",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 국토교통부 과장급 전보 (18:23 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최기만",
+   "org": "전북특별자치도",
+   "title": "공공기관이전추진단장",
+   "layer": "현직-실무",
+   "issue": "공공기관 이전 추진",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229109700055",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 전북특별자치도 과장급 전보 (14:04 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박정남",
+   "org": "전북특별자치도",
+   "title": "자연재난과장",
+   "layer": "현직-실무",
+   "issue": "자연재난 대응",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229109700055",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 전북특별자치도 과장급 전보 (14:04 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이현옥",
+   "org": "전북특별자치도",
+   "title": "특별사법경찰과장",
+   "layer": "현직-실무",
+   "issue": "특별사법경찰",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229109700055",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "동명이인(고용노동부 노동정책실장)과 병합 금지; 2026-12-29 연합뉴스 [인사] 전북특별자치도 과장급 전보 (14:04 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임성익",
+   "org": "전북특별자치도",
+   "title": "세정과장",
+   "layer": "현직-실무",
+   "issue": "지방세정",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229109700055",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 전북특별자치도 과장급 전보 (14:04 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김갑수",
+   "org": "전북특별자치도",
+   "title": "회계과장",
+   "layer": "현직-실무",
+   "issue": "회계",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229109700055",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 전북특별자치도 과장급 전보 (14:04 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박순임",
+   "org": "전북특별자치도",
+   "title": "K문화산업과장",
+   "layer": "현직-실무",
+   "issue": "K문화산업",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229109700055",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "2026-12-29 연합뉴스 [인사] 전북특별자치도 과장급 전보 (14:04 송고)",
+   "from_file": "2026-12-29-2354swarm-govkol-rows.csv"
   }
  ]
 }
