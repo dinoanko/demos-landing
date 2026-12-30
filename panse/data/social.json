@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30 17:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 17:54 KST 델타 +20건 병합(4775→4795), 언급간선 +4, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-30 18:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 18:54 KST 델타 +20건 병합(4795→4815), 언급간선 +9, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 654,
+   "collected": 663,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2965,
+   "collected": 2973,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1041,
+   "collected": 1044,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -177,9 +177,9 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 330,
+   "posts": 331,
    "platforms": {
-    "instagram": 158,
+    "instagram": 159,
     "threads": 93,
     "facebook": 74,
     "youtube": 5
@@ -188,14 +188,14 @@
     "neutral": 45,
     "concern": 10,
     "against": 1,
-    "우려": 36,
+    "우려": 37,
     "해설": 223,
     "반대": 2,
     "찬성": 12,
     "중립": 1
    },
-   "likes_known": 43882,
-   "comments_known": 3233,
+   "likes_known": 45882,
+   "comments_known": 3753,
    "top": [
     {
      "id": "soc-0008",
@@ -87069,6 +87069,343 @@
    "mentions": [],
    "checked": "2026-12-30",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-001",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "웃자그램",
+   "date": "2026-07-27",
+   "title": "AI 생성 성착취물 처벌 법안 카드뉴스",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2000,
+   "comments": 520,
+   "url": "https://www.instagram.com/p/DbTLHudHVOs/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-002",
+   "issue": "가맹사업/공정거래",
+   "platform": "instagram",
+   "author": "김용선",
+   "date": "2026-12-25",
+   "title": "등록 점주단체 협상권 신설 해설 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhW3X5wDugf/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-003",
+   "issue": "중대재해",
+   "platform": "threads",
+   "author": "김은섭",
+   "date": "2026-12-09",
+   "title": "건설사고 사망 3건과 전국 현장 특별점검",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@ehs_sub/post/DgtE9esE2BW",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-004",
+   "issue": "노동/최저임금",
+   "platform": "threads",
+   "author": "곰자",
+   "date": "2026-12-30",
+   "title": "최저임금 380원 인상 자영업자 비용 우려",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@sigup.gomja/post/DhkXF4SjtY7",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-005",
+   "issue": "반도체 산업정책",
+   "platform": "threads",
+   "author": "허프포스트코리아",
+   "date": "2026-12-23",
+   "title": "삼성전자·SK하이닉스 중국 공장 예외 전망 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@huffpostkorea/post/DhSGMm-gDwj",
+   "mentions": [
+    "삼성전자",
+    "SK하이닉스"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-006",
+   "issue": "가맹사업/공정거래",
+   "platform": "instagram",
+   "author": "1min__issue_kr",
+   "date": "2026-12-30",
+   "title": "점주단체 등록제 1분 이슈 카드뉴스",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhjNea3RGmB/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-007",
+   "issue": "중대재해",
+   "platform": "threads",
+   "author": "허프포스트코리아",
+   "date": "2026-12-14",
+   "title": "DL이앤씨 현장 안전 노조 대응 요구 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.threads.com/@huffpostkorea/post/Dg7G39_mECC",
+   "mentions": [
+    "DL이앤씨"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-008",
+   "issue": "노동/최저임금",
+   "platform": "threads",
+   "author": "하루노트 | 꿀팁·영상 모음",
+   "date": "2026-12-07",
+   "title": "내년 최저임금 10,700원 인상 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.threads.com/@lmc8710/post/Dgomq9MFMhn",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-009",
+   "issue": "반도체 산업정책",
+   "platform": "instagram",
+   "author": "상계동 국회의의원 김성환",
+   "date": "2026-12-18",
+   "title": "용인 반도체 클러스터 공동협약식",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 17,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhFNPl7k_se/",
+   "mentions": [
+    "김성환"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-010",
+   "issue": "가맹사업/공정거래",
+   "platform": "threads",
+   "author": "스마트 라이프 | 생활정보 한눈에",
+   "date": "2026-12-30",
+   "title": "등록 가맹점주단체 협의권 오해 정정",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@echochip2025/post/Dhj_d9uIIAH",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-011",
+   "issue": "중대재해",
+   "platform": "threads",
+   "author": "인사이트",
+   "date": "2026-12-27",
+   "title": "GS건설 현장 안전사고 보도 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 9,
+   "comments": null,
+   "url": "https://www.threads.com/@insight.co.kr/post/Dhbtua3H1RK",
+   "mentions": [
+    "GS건설"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-012",
+   "issue": "노동/최저임금",
+   "platform": "threads",
+   "author": "한국정경신문 박준수 기자",
+   "date": "2026-12-27",
+   "title": "최저임금 10,700원 기업 인건비 부담 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@junspark1985/post/Dhb3PNgmaB6",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-013",
+   "issue": "반도체 산업정책",
+   "platform": "facebook",
+   "author": "한국경제TV",
+   "date": "2026-12-23",
+   "title": "미국 반도체 대중국 수출통제 법안 통과 브리핑",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.facebook.com/HKWOWTV/posts/pfbid02WhUkZgtDrymr7sjZUTrJ9Q9oc9EUCGGbkWm1T3NHZJbJmBTgfSSGDdg4e5dbttMbl",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-014",
+   "issue": "가맹사업/공정거래",
+   "platform": "instagram",
+   "author": "김해경",
+   "date": "2026-12-14",
+   "title": "2026년 상생협력 우수 가맹본부 선정·시상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dg7E4wESUYn/",
+   "mentions": [
+    "한국공정거래조정원"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-015",
+   "issue": "노동/최저임금",
+   "platform": "instagram",
+   "author": "레스토케어",
+   "date": "2026-12-12",
+   "title": "2027년 인건비 상승 사업주 경고 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dg0qD__N6PR/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-016",
+   "issue": "반도체 산업정책",
+   "platform": "facebook",
+   "author": "시사저널e.",
+   "date": "2026-12-03",
+   "title": "AI 반도체 수출 절반 초과 Q&A 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.facebook.com/sisajournal.e/posts/pfbid0AqdXiVbsntHLKxU5WXFPxC2HCMH8e93PDW2z5wpuo7qf256QLPfKY1fqr1h8PiZXl",
+   "mentions": [
+    "산업통상부"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-017",
+   "issue": "노동/최저임금",
+   "platform": "instagram",
+   "author": "전이사",
+   "date": "2026-11-19",
+   "title": "2027년 최저임금 인상 영향 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Df6Yy7EO8be/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-018",
+   "issue": "반도체 산업정책",
+   "platform": "instagram",
+   "author": "산업통상부(산업부)",
+   "date": "2026-11-13",
+   "title": "수출코리아 반도체편 홍보 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 220,
+   "comments": 10,
+   "url": "https://www.instagram.com/reel/DfrQFUWhvsL/",
+   "mentions": [
+    "산업통상부"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-019",
+   "issue": "노동/최저임금",
+   "platform": "facebook",
+   "author": "구교현",
+   "date": "2026-12-22",
+   "title": "라이더유니온 배달플랫폼 요구 성명",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 30,
+   "comments": null,
+   "url": "https://www.facebook.com/gugyohyeon.2025/posts/pfbid09mHJaQzyqowLrKxKjAWyGhKCvghBKgjCJK8TVZA1xZUHXYYWRdEy86Fu2vi2VQhel",
+   "mentions": [
+    "라이더유니온"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-020",
+   "issue": "반도체 산업정책",
+   "platform": "threads",
+   "author": "은호레터",
+   "date": "2026-12-06",
+   "title": "BIS 규정 이후 중국 AI GPU 전망 노트 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 7,
+   "comments": 1,
+   "url": "https://www.threads.com/@eunho.letter/post/Dgmqx8zE8Du",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -120443,14 +120780,95 @@
    "platform": "facebook",
    "date": "2026-12-10",
    "url": "https://www.facebook.com/motirnews/posts/pfbid01PwosEN2aRxfZVsZCFXA9XwXFAgqSzqz7DGuqbxQNjdHC5qYbMJMn4Ay6J8Wey4Nl"
+  },
+  {
+   "from_": "허프포스트코리아",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "반도체 산업정책",
+   "platform": "threads",
+   "date": "2026-12-23",
+   "url": "https://www.threads.com/@huffpostkorea/post/DhSGMm-gDwj"
+  },
+  {
+   "from_": "허프포스트코리아",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체 산업정책",
+   "platform": "threads",
+   "date": "2026-12-23",
+   "url": "https://www.threads.com/@huffpostkorea/post/DhSGMm-gDwj"
+  },
+  {
+   "from_": "허프포스트코리아",
+   "to": "DL이앤씨",
+   "rel": "mentions",
+   "issue": "중대재해",
+   "platform": "threads",
+   "date": "2026-12-14",
+   "url": "https://www.threads.com/@huffpostkorea/post/Dg7G39_mECC"
+  },
+  {
+   "from_": "상계동 국회의의원 김성환",
+   "to": "김성환",
+   "rel": "mentions",
+   "issue": "반도체 산업정책",
+   "platform": "instagram",
+   "date": "2026-12-18",
+   "url": "https://www.instagram.com/p/DhFNPl7k_se/"
+  },
+  {
+   "from_": "인사이트",
+   "to": "GS건설",
+   "rel": "mentions",
+   "issue": "중대재해",
+   "platform": "threads",
+   "date": "2026-12-27",
+   "url": "https://www.threads.com/@insight.co.kr/post/Dhbtua3H1RK"
+  },
+  {
+   "from_": "김해경",
+   "to": "한국공정거래조정원",
+   "rel": "mentions",
+   "issue": "가맹사업/공정거래",
+   "platform": "instagram",
+   "date": "2026-12-14",
+   "url": "https://www.instagram.com/p/Dg7E4wESUYn/"
+  },
+  {
+   "from_": "시사저널e.",
+   "to": "산업통상부",
+   "rel": "mentions",
+   "issue": "반도체 산업정책",
+   "platform": "facebook",
+   "date": "2026-12-03",
+   "url": "https://www.facebook.com/sisajournal.e/posts/pfbid0AqdXiVbsntHLKxU5WXFPxC2HCMH8e93PDW2z5wpuo7qf256QLPfKY1fqr1h8PiZXl"
+  },
+  {
+   "from_": "산업통상부(산업부)",
+   "to": "산업통상부",
+   "rel": "mentions",
+   "issue": "반도체 산업정책",
+   "platform": "instagram",
+   "date": "2026-11-13",
+   "url": "https://www.instagram.com/reel/DfrQFUWhvsL/"
+  },
+  {
+   "from_": "구교현",
+   "to": "라이더유니온",
+   "rel": "mentions",
+   "issue": "노동/최저임금",
+   "platform": "facebook",
+   "date": "2026-12-22",
+   "url": "https://www.facebook.com/gugyohyeon.2025/posts/pfbid09mHJaQzyqowLrKxKjAWyGhKCvghBKgjCJK8TVZA1xZUHXYYWRdEy86Fu2vi2VQhel"
   }
  ],
  "totals": {
-  "posts": 4795,
+  "posts": 4815,
   "channels": 12,
   "collecting": 4,
-  "edges": 3708,
-  "generatedAt": "2026-12-30 17:54 KST",
-  "last_delta_note": "2026-12-30 17:54 KST {'instagram': 11, 'threads': 6, 'facebook': 3} 신규 20건(중대재해5·AI 기본법4·가맹사업/공정거래4·반도체4·노동/최저임금3), 언급간선 +4, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3717,
+  "generatedAt": "2026-12-30 18:54 KST",
+  "last_delta_note": "2026-12-30 18:54 KST {'instagram': 8, 'threads': 9, 'facebook': 3} 신규 20건(노동/최저임금6·반도체6·가맹사업/공정거래4·중대재해3·AI 기본법1), 언급간선 +9, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
