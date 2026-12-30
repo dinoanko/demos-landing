@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30 14:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 14:54 KST 델타 +20건 병합(4715→4735), 언급간선 +5, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-30 15:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 15:54 KST 델타 +20건 병합(4735→4755), 언급간선 +12, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 638,
+   "collected": 641,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2936,
+   "collected": 2944,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1026,
+   "collected": 1035,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,11 +102,11 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 301,
+   "posts": 302,
    "platforms": {
     "facebook": 73,
     "instagram": 181,
-    "threads": 38,
+    "threads": 39,
     "youtube": 9
    },
    "stance": {
@@ -114,14 +114,14 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 126,
+    "해설": 127,
     "우려": 73,
     "반대": 8,
     "찬성": 14,
     "중립": 1
    },
-   "likes_known": 39770,
-   "comments_known": 4044,
+   "likes_known": 39783,
+   "comments_known": 4046,
    "top": [
     {
      "id": "soc-2914",
@@ -177,11 +177,11 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 321,
+   "posts": 325,
    "platforms": {
-    "instagram": 155,
+    "instagram": 158,
     "threads": 90,
-    "facebook": 71,
+    "facebook": 72,
     "youtube": 5
    },
    "stance": {
@@ -189,13 +189,13 @@
     "concern": 10,
     "against": 1,
     "우려": 35,
-    "해설": 215,
+    "해설": 219,
     "반대": 2,
     "찬성": 12,
     "중립": 1
    },
-   "likes_known": 43449,
-   "comments_known": 2919,
+   "likes_known": 43859,
+   "comments_known": 3232,
    "top": [
     {
      "id": "soc-0008",
@@ -392,11 +392,11 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 211,
+   "posts": 213,
    "platforms": {
-    "instagram": 143,
+    "instagram": 144,
     "facebook": 45,
-    "threads": 22,
+    "threads": 23,
     "youtube": 1
    },
    "stance": {
@@ -404,12 +404,12 @@
     "concern": 21,
     "찬성": 6,
     "해설": 87,
-    "우려": 74,
+    "우려": 76,
     "중립": 4,
     "반대": 1
    },
-   "likes_known": 128274,
-   "comments_known": 10490,
+   "likes_known": 149274,
+   "comments_known": 11260,
    "top": [
     {
      "id": "soc-0026",
@@ -3783,9 +3783,9 @@
   },
   {
    "issue": "반도체·산업정책",
-   "posts": 74,
+   "posts": 79,
    "platforms": {
-    "facebook": 34,
+    "facebook": 39,
     "instagram": 28,
     "threads": 12
    },
@@ -3794,14 +3794,14 @@
     "neutral": 21,
     "concern": 5,
     "찬성": 8,
-    "해설": 15,
-    "우려": 8,
+    "해설": 18,
+    "우려": 10,
     "support": 1,
     "중립": 9,
     "반대": 5
    },
-   "likes_known": 29509,
-   "comments_known": 4747,
+   "likes_known": 29955,
+   "comments_known": 4863,
    "top": [
     {
      "id": "soc-1454-038",
@@ -86056,6 +86056,349 @@
    "mentions": [],
    "checked": "2026-12-30",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-001",
+   "issue": "AI 기본법",
+   "platform": "facebook",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-11-19",
+   "title": "AI 서비스 사업자 가상 일러스트 표시 의무 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/korea.ai.law/posts/pfbid0oQGKBLg1ZR6cTgjUvTg4RMXBWTYbaBLf5J91VZjGDdfz3oHTtqkkEUkBTUV32gZHl",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-002",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "누온스 | nuounce",
+   "date": "2025-11-19",
+   "title": "AI 도구 확산과 AI 기본법 규제 이정표 소개",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 29,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DROHLh2EpfQ/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-003",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "비기 AI | 시간 아껴주는 AI 활용법",
+   "date": "2026-01-24",
+   "title": "AI 기본법 투명성 의무 초보자 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 310,
+   "comments": 310,
+   "url": "https://www.instagram.com/p/DT25uOak5p9/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-004",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "한국개발연구원, KDI",
+   "date": "2025-02-19",
+   "title": "AI는 축복인가 재난인가 KDI 연구 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 71,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DGPEEeTzck-/",
+   "mentions": [
+    "한국개발연구원"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-005",
+   "issue": "노동·최저임금",
+   "platform": "facebook",
+   "author": "소상공인연합회",
+   "date": "2026-12-10",
+   "title": "최저임금 관련 소상공인연합회 입장 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11,
+   "comments": 3,
+   "url": "https://www.facebook.com/koreafme/posts/pfbid0ZTTzt4EbvdGmHCmuFogtiaCzEX8EDqeCUBYHtoREA7Zo4QJZDi7kcUxTm4bgJZ2Cl",
+   "mentions": [
+    "소상공인연합회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-006",
+   "issue": "노동·최저임금",
+   "platform": "instagram",
+   "author": "김기현",
+   "date": "2026-12-09",
+   "title": "최저임금 업종별 차등 적용 정책토론 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 18,
+   "comments": 5,
+   "url": "https://www.instagram.com/reel/DgtyTmsuWad/",
+   "mentions": [
+    "김기현"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-007",
+   "issue": "노동·최저임금",
+   "platform": "instagram",
+   "author": "감동을 드립니다♥",
+   "date": "2026-12-09",
+   "title": "최저임금 차등 적용 논쟁 풍자 카드뉴스",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 130,
+   "comments": 140,
+   "url": "https://www.instagram.com/p/DgtvMCple_d/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-008",
+   "issue": "노동·최저임금",
+   "platform": "facebook",
+   "author": "Tae Kyu Kim",
+   "date": "2026-12-08",
+   "title": "국회 최저임금 업종별 차등 적용 정책포럼 현장",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 300,
+   "comments": 27,
+   "url": "https://www.facebook.com/taekyu.kim.146/posts/pfbid02eaByMxEJYrcrhUzZKyxskqjgLdehzks4WHR61QHJMWdx8ux7QpbqKnFuBP1EMSTQl",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-009",
+   "issue": "노동·최저임금",
+   "platform": "instagram",
+   "author": "녹색당",
+   "date": "2026-06-17",
+   "title": "최저임금 업종별 차등 적용 반대 그래픽",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 20,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DZrPfzbPejk/",
+   "mentions": [
+    "녹색당"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-010",
+   "issue": "노동·최저임금",
+   "platform": "instagram",
+   "author": "김기현",
+   "date": "2026-12-06",
+   "title": "최저임금 업종별 차등 적용 공개포럼 홍보",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DgmTRx0uHAl/",
+   "mentions": [
+    "김기현"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-011",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "양향자",
+   "date": "2026-04-04",
+   "title": "반도체 용수 법으로 푼다는 보도 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 170,
+   "comments": 44,
+   "url": "https://www.facebook.com/bestwest1967/posts/pfbid02WnpHXd7kou5W9SP33TDWmKB8MYcNnFWZwJH81hf8gr7pajW156ui8rmY7hX7oGFrl",
+   "mentions": [
+    "양향자",
+    "추미애"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-012",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "산업통상부",
+   "date": "2026-10-16",
+   "title": "반도체 단지 전력설비 비용 부담 원칙 설명",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 17,
+   "comments": null,
+   "url": "https://www.facebook.com/motirnews/posts/pfbid02o4odZE1LFyJbrgThK7APjLhjvUcn9bd9iCdPf238sxFqnyocRuVkfVUBZwMCMNMzl",
+   "mentions": [
+    "산업통상부"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-013",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "기후에너지환경부",
+   "date": "2026-10-14",
+   "title": "기업 전력망 부담 보도에 대한 정부 설명",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 17,
+   "comments": null,
+   "url": "https://www.facebook.com/mceekorea/posts/pfbid02YNxvowo3J8ytvpWaXjNZaT4cHxSJUesJqqi39XQwZRqEzFVLBnURuMHCKmeC5aX3l",
+   "mentions": [
+    "기후에너지환경부"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-014",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "안철수",
+   "date": "2026-12-02",
+   "title": "용인·평택 반도체 전력·용수 조달 어려움 보도 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 200,
+   "comments": 22,
+   "url": "https://www.facebook.com/ahncs111/posts/pfbid0sTWa9D72jxa4uCp4P5k5jx1NPRLUzjv8ark8c3bGR5xXcYZVFs9SeowhjUdtAvzDl",
+   "mentions": [
+    "안철수"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-015",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "정의당",
+   "date": "2026-11-30",
+   "title": "반도체 전력·용수 대책 불투명 비판 그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 42,
+   "comments": 50,
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid02DzfVXEignj14RK5bxaConNLNZGv2dUzWTvPdzqZLvctDZgK3MJ8r3V2qB7V9YXMDl",
+   "mentions": [
+    "정의당"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-016",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "포커스 | FOCUS",
+   "date": "2026-12-07",
+   "title": "정부24 개인정보 유출 배상 안내 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 21000,
+   "comments": 770,
+   "url": "https://www.instagram.com/reel/DgoeDJFTn9H/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-017",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "author": "기록의 이면",
+   "date": "2026-12-10",
+   "title": "개인정보 유출 과징금 솜방망이·배상 팩트체크",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@girok_imyeon/post/DgwFtXgE6Pg",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-018",
+   "issue": "노동/중대재해",
+   "platform": "threads",
+   "author": "임채원 노무사 | 산재·임금체불·부당해고",
+   "date": "2026-12-27",
+   "title": "배달라이더 산재보험 적용 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 13,
+   "comments": 2,
+   "url": "https://www.threads.com/@no1_nomusa/post/DhcCM85D-Uu",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-019",
+   "issue": "가맹사업·공정거래",
+   "platform": "facebook",
+   "author": "대한민국 공정거래위원회",
+   "date": "2026-12-30",
+   "title": "가맹점주 가이드·본사 협의 의무 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 15,
+   "comments": null,
+   "url": "https://www.facebook.com/kftcnews/posts/pfbid02h3bMRhYoedSdK3PhQ18Ci7ayFPDWb2ESM42eztxyrJKsXh6poNPPSoHQaz9NBPKFl",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-020",
+   "issue": "가맹사업·공정거래",
+   "platform": "threads",
+   "author": "뉴스들",
+   "date": "2026-12-29",
+   "title": "개정 가맹사업법 점주단체 등록·협의 시행 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@news.dll/post/DhhkKt6kj5V",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -119178,14 +119521,122 @@
    "platform": "instagram",
    "date": "2026-12-30",
    "url": "https://www.instagram.com/p/Dhjg5uJIBMC/"
+  },
+  {
+   "from_": "한국개발연구원, KDI",
+   "to": "한국개발연구원",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2025-02-19",
+   "url": "https://www.instagram.com/p/DGPEEeTzck-/"
+  },
+  {
+   "from_": "소상공인연합회",
+   "to": "소상공인연합회",
+   "rel": "mentions",
+   "issue": "노동·최저임금",
+   "platform": "facebook",
+   "date": "2026-12-10",
+   "url": "https://www.facebook.com/koreafme/posts/pfbid0ZTTzt4EbvdGmHCmuFogtiaCzEX8EDqeCUBYHtoREA7Zo4QJZDi7kcUxTm4bgJZ2Cl"
+  },
+  {
+   "from_": "김기현",
+   "to": "김기현",
+   "rel": "mentions",
+   "issue": "노동·최저임금",
+   "platform": "instagram",
+   "date": "2026-12-09",
+   "url": "https://www.instagram.com/reel/DgtyTmsuWad/"
+  },
+  {
+   "from_": "녹색당",
+   "to": "녹색당",
+   "rel": "mentions",
+   "issue": "노동·최저임금",
+   "platform": "instagram",
+   "date": "2026-06-17",
+   "url": "https://www.instagram.com/p/DZrPfzbPejk/"
+  },
+  {
+   "from_": "김기현",
+   "to": "김기현",
+   "rel": "mentions",
+   "issue": "노동·최저임금",
+   "platform": "instagram",
+   "date": "2026-12-06",
+   "url": "https://www.instagram.com/p/DgmTRx0uHAl/"
+  },
+  {
+   "from_": "양향자",
+   "to": "양향자",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-04-04",
+   "url": "https://www.facebook.com/bestwest1967/posts/pfbid02WnpHXd7kou5W9SP33TDWmKB8MYcNnFWZwJH81hf8gr7pajW156ui8rmY7hX7oGFrl"
+  },
+  {
+   "from_": "양향자",
+   "to": "추미애",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-04-04",
+   "url": "https://www.facebook.com/bestwest1967/posts/pfbid02WnpHXd7kou5W9SP33TDWmKB8MYcNnFWZwJH81hf8gr7pajW156ui8rmY7hX7oGFrl"
+  },
+  {
+   "from_": "산업통상부",
+   "to": "산업통상부",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-10-16",
+   "url": "https://www.facebook.com/motirnews/posts/pfbid02o4odZE1LFyJbrgThK7APjLhjvUcn9bd9iCdPf238sxFqnyocRuVkfVUBZwMCMNMzl"
+  },
+  {
+   "from_": "기후에너지환경부",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-10-14",
+   "url": "https://www.facebook.com/mceekorea/posts/pfbid02YNxvowo3J8ytvpWaXjNZaT4cHxSJUesJqqi39XQwZRqEzFVLBnURuMHCKmeC5aX3l"
+  },
+  {
+   "from_": "안철수",
+   "to": "안철수",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-12-02",
+   "url": "https://www.facebook.com/ahncs111/posts/pfbid0sTWa9D72jxa4uCp4P5k5jx1NPRLUzjv8ark8c3bGR5xXcYZVFs9SeowhjUdtAvzDl"
+  },
+  {
+   "from_": "정의당",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-11-30",
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid02DzfVXEignj14RK5bxaConNLNZGv2dUzWTvPdzqZLvctDZgK3MJ8r3V2qB7V9YXMDl"
+  },
+  {
+   "from_": "대한민국 공정거래위원회",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "가맹사업·공정거래",
+   "platform": "facebook",
+   "date": "2026-12-30",
+   "url": "https://www.facebook.com/kftcnews/posts/pfbid02h3bMRhYoedSdK3PhQ18Ci7ayFPDWb2ESM42eztxyrJKsXh6poNPPSoHQaz9NBPKFl"
   }
  ],
  "totals": {
-  "posts": 4735,
+  "posts": 4755,
   "channels": 12,
   "collecting": 4,
-  "edges": 3680,
-  "generatedAt": "2026-12-30 14:54 KST",
-  "last_delta_note": "2026-12-30 14:54 KST {'threads': 3, 'instagram': 10, 'facebook': 7} 신규 20건(AI 기본법5·노동·최저임금5·반도체·산업정책4·개인정보3·배달앱 수수료2·노동/중대재해1), 언급간선 +5, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3692,
+  "generatedAt": "2026-12-30 15:54 KST",
+  "last_delta_note": "2026-12-30 15:54 KST {'facebook': 9, 'instagram': 8, 'threads': 3} 신규 20건(노동·최저임금6·반도체·산업정책5·AI 기본법4·개인정보2·가맹사업·공정거래2·노동/중대재해1), 언급간선 +12, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
