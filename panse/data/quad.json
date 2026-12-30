@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30 16:54 KST",
+ "generatedAt": "2026-12-30 17:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1765,6 +1765,13 @@
   "hosts": 3,
   "edge_candidate_rows": 24,
   "date_empty": 4,
+  "live_edges_delta": 0
+ },
+ "hostCensus1754_1230": {
+  "note": "상세 대기+웹사이트 3곳(rank1325 아프리카미래재단 africaff.org, 1330 고령군관광협의회 grta.co.kr 공지127·주요활동251 분모 확보 1페이지씩 확인, 1338 하나를위한음악재단 music4one.org) 확인 8행/부분 16행, 게시판 분모 미확인2(공식 호스트 페치 실패, 전수 아님), 간선 후보 24행 후보층 본간선 합산 금지. source_date 빈칸 11/24. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 24,
+  "date_empty": 11,
   "live_edges_delta": 0
  }
 }
