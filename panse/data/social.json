@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30 22:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 22:54 KST 델타 +20건 병합(4875→4895), 언급간선 +9, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-30 23:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 23:54 KST 델타 +20건 병합(4895→4915), 언급간선 +9, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 687,
+   "collected": 689,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3019,
+   "collected": 3036,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1054,
+   "collected": 1055,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -3784,25 +3784,25 @@
   },
   {
    "issue": "반도체·산업정책",
-   "posts": 98,
+   "posts": 105,
    "platforms": {
-    "facebook": 41,
-    "instagram": 41,
+    "facebook": 42,
+    "instagram": 47,
     "threads": 16
    },
    "stance": {
     "for": 2,
     "neutral": 21,
     "concern": 5,
-    "찬성": 9,
-    "해설": 31,
-    "우려": 15,
+    "찬성": 10,
+    "해설": 36,
+    "우려": 16,
     "support": 1,
     "중립": 9,
     "반대": 5
    },
-   "likes_known": 33323,
-   "comments_known": 5451,
+   "likes_known": 47041,
+   "comments_known": 6545,
    "top": [
     {
      "id": "soc-1454-038",
@@ -5108,22 +5108,22 @@
   },
   {
    "issue": "개인정보",
-   "posts": 17,
+   "posts": 25,
    "platforms": {
     "youtube": 6,
-    "instagram": 7,
-    "threads": 2,
+    "instagram": 14,
+    "threads": 3,
     "facebook": 2
    },
    "stance": {
     "concern": 5,
     "neutral": 1,
-    "우려": 9,
+    "우려": 10,
     "반대": 1,
-    "해설": 1
+    "해설": 8
    },
-   "likes_known": 7228,
-   "comments_known": 666,
+   "likes_known": 7330,
+   "comments_known": 674,
    "top": [
     {
      "id": "soc-d0254-0007",
@@ -88770,6 +88770,342 @@
    "mentions": [],
    "checked": "2026-12-30",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-001",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "김준석",
+   "date": "2026-12-30",
+   "title": "개정 노동조합법 고용노동부 지침·대법원 판례 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dhi_namG2T6/",
+   "mentions": [
+    "고용노동부",
+    "대법원"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-002",
+   "issue": "스테이블코인·디지털자산기본법",
+   "platform": "threads",
+   "author": "기니핑",
+   "date": "2026-12-28",
+   "title": "디지털자산기본법 이용자 보호 우선 논의 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 7,
+   "comments": 2,
+   "url": "https://www.threads.com/@x_eun.j/post/DhfLtS4kiCZ",
+   "mentions": [
+    "이데일리"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-003",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "author": "요즘핫플 | 요즘 핫한 인스타 핫플 큐레이션",
+   "date": "2026-09-10",
+   "title": "개인정보 유출 매출 10% 과징금 규제 시행 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 60,
+   "comments": 5,
+   "url": "https://www.instagram.com/p/DdHGWcmkndu/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-004",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "author": "루트 | 정보보안전문가",
+   "date": "2026-09-11",
+   "title": "개정 개인정보보호법 시행 규제 브리핑",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DdJo3UdkoMr/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-005",
+   "issue": "개인정보",
+   "platform": "threads",
+   "author": "뉴시스",
+   "date": "2026-02-12",
+   "title": "개인정보보호법 개정안 국회 본회의 통과",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.threads.com/@new_s_is/post/DUp6mwIkh9H",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-006",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "author": "한국기업보험센터 KCIC | 기업보험",
+   "date": "2026-10-16",
+   "title": "개정 개인정보보호법 시행 기업보험 인사이트",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DeiLXzQk68Q/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-007",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "author": "송경희",
+   "date": "2026-09-12",
+   "title": "개인정보 보호법 개정 주요내용 시행 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 6,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DdKYGqtTyhm/",
+   "mentions": [
+    "개인정보보호위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-008",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "author": "보리콩",
+   "date": "2026-12-19",
+   "title": "개인정보 보호 규제 안내 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhHWhLgiis2/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-009",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "author": "더마진 | 경제•경영 매거진",
+   "date": "2026-09-11",
+   "title": "개인정보보호법 시행 보안 안내 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DdJF7nlyki5/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-010",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "author": "몽캉",
+   "date": "2026-12-18",
+   "title": "개인정보 보호 강화 촉구 정치 그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 24,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DhEXHHQJpoO/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-011",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "힢헙 Hiphub",
+   "date": "2026-07-10",
+   "title": "반도체 클러스터 개발 부지 항공사진 뉴스",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3700,
+   "comments": 370,
+   "url": "https://www.instagram.com/p/Dam0gCijMPC/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-012",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "Soo-Young Park",
+   "date": "2026-01-29",
+   "title": "스트롱 K-칩스법 본회의 통과 홍보",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 150,
+   "comments": 12,
+   "url": "https://www.facebook.com/sooyoung.park.165/posts/pfbid0B72QLid6J8LfLrtzWYceZZheHNAdNFaomNEfR2Xk8FKXA2n7TgEYVPkt1NuCQVqhl",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-013",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "안철수",
+   "date": "2025-02-07",
+   "title": "반도체 특별법 논의에 대한 견해 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 230,
+   "comments": 11,
+   "url": "https://www.instagram.com/reel/DFw41HANFZO/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-014",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "김소희",
+   "date": "2026-10-27",
+   "title": "반도체 52시간 특례 시행규칙 개정 사설 인용",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 52,
+   "comments": null,
+   "url": "https://www.instagram.com/p/De_X-3zoO7l/",
+   "mentions": [
+    "동아일보"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-015",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "자유의날개",
+   "date": "2025-11-25",
+   "title": "반도체 특별법 국회 청문회 장면 뉴스 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 9100,
+   "comments": 670,
+   "url": "https://www.instagram.com/p/DReWTxxk-P2/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-016",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "내시십분",
+   "date": "2025-12-11",
+   "title": "주52시간 예외 뺀 반도체특별법 법사위 통과 기사",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 430,
+   "comments": 17,
+   "url": "https://www.instagram.com/p/DSHybISj6OK/",
+   "mentions": [
+    "국회 법제사법위원회",
+    "조선비즈"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-017",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "중앙일보 joongangilbo",
+   "date": "2026-10-24",
+   "title": "규제개혁위원회 반도체 근로시간 예외 논의",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 56,
+   "comments": 14,
+   "url": "https://www.instagram.com/reel/De26IaCjZhD/",
+   "mentions": [
+    "규제개혁위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-018",
+   "issue": "최저임금·주휴수당",
+   "platform": "instagram",
+   "author": "소상공인연합회",
+   "date": "2026-06-05",
+   "title": "범소상공인 결의대회 고용정책 변화 요구",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DZMtKvbkbEi/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-019",
+   "issue": "최저임금·주휴수당",
+   "platform": "instagram",
+   "author": "팩터 매거진",
+   "date": "2026-12-16",
+   "title": "2027년 최저임금 10,700원 소상공인 인건비 가이드",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 220,
+   "comments": 16,
+   "url": "https://www.instagram.com/p/DhAT5_ij6y8/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-020",
+   "issue": "최저임금·주휴수당",
+   "platform": "instagram",
+   "author": "선화동횟집 선화동숙성회 선화동이자카야 선화동숙성횟집 숙성회136",
+   "date": "2026-12-13",
+   "title": "최저임금 적용 범위 재논의 사장님 뉴스 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dg4Tvbekeyq/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -122639,14 +122975,95 @@
    "platform": "threads",
    "date": "2026-12-17",
    "url": "https://www.threads.com/@inve_insight/post/DhBJdYdGFvP"
+  },
+  {
+   "from_": "김준석",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/p/Dhi_namG2T6/"
+  },
+  {
+   "from_": "김준석",
+   "to": "대법원",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/p/Dhi_namG2T6/"
+  },
+  {
+   "from_": "기니핑",
+   "to": "이데일리",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법",
+   "platform": "threads",
+   "date": "2026-12-28",
+   "url": "https://www.threads.com/@x_eun.j/post/DhfLtS4kiCZ"
+  },
+  {
+   "from_": "뉴시스",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "threads",
+   "date": "2026-02-12",
+   "url": "https://www.threads.com/@new_s_is/post/DUp6mwIkh9H"
+  },
+  {
+   "from_": "송경희",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "date": "2026-09-12",
+   "url": "https://www.instagram.com/p/DdKYGqtTyhm/"
+  },
+  {
+   "from_": "김소희",
+   "to": "동아일보",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "date": "2026-10-27",
+   "url": "https://www.instagram.com/p/De_X-3zoO7l/"
+  },
+  {
+   "from_": "내시십분",
+   "to": "국회 법제사법위원회",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "date": "2025-12-11",
+   "url": "https://www.instagram.com/p/DSHybISj6OK/"
+  },
+  {
+   "from_": "내시십분",
+   "to": "조선비즈",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "date": "2025-12-11",
+   "url": "https://www.instagram.com/p/DSHybISj6OK/"
+  },
+  {
+   "from_": "중앙일보 joongangilbo",
+   "to": "규제개혁위원회",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "date": "2026-10-24",
+   "url": "https://www.instagram.com/reel/De26IaCjZhD/"
   }
  ],
  "totals": {
-  "posts": 4895,
+  "posts": 4915,
   "channels": 12,
   "collecting": 4,
-  "edges": 3763,
-  "generatedAt": "2026-12-30 22:54 KST",
-  "last_delta_note": "2026-12-30 22:54 KST {'instagram': 14, 'threads': 5, 'facebook': 1} 신규 20건(최저임금·주휴수당7·반도체·산업정책6·개인정보/정보보호2·스테이블코인2·배달앱 수수료1·AI 기본법1·노란봉투법1), 언급간선 +9, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3772,
+  "generatedAt": "2026-12-30 23:54 KST",
+  "last_delta_note": "2026-12-30 23:54 KST {'instagram': 17, 'threads': 2, 'facebook': 1} 신규 20건(개인정보8·반도체·산업정책7·최저임금·주휴수당3·노란봉투법1·스테이블코인1), 언급간선 +9, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
