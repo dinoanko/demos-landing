@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30 15:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 15:54 KST 델타 +20건 병합(4735→4755), 언급간선 +12, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-30 16:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 16:54 KST 델타 +20건 병합(4755→4775), 언급간선 +12, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 641,
+   "collected": 648,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2944,
+   "collected": 2954,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1035,
+   "collected": 1038,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -177,10 +177,10 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 325,
+   "posts": 326,
    "platforms": {
     "instagram": 158,
-    "threads": 90,
+    "threads": 91,
     "facebook": 72,
     "youtube": 5
    },
@@ -189,7 +189,7 @@
     "concern": 10,
     "against": 1,
     "우려": 35,
-    "해설": 219,
+    "해설": 220,
     "반대": 2,
     "찬성": 12,
     "중립": 1
@@ -86399,6 +86399,348 @@
    "mentions": [],
    "checked": "2026-12-30",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-001",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "별냥 | AI · 데스크템 · 생활 꿀템",
+   "date": "2026-12-29",
+   "title": "고영향 AI 사업자 의무 축소 제안 소식",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@byeol_nyang/post/Dhgts3mj9hr",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-002",
+   "issue": "가맹사업/공정거래",
+   "platform": "instagram",
+   "author": "법무법인 상원 프랜차이즈 | 가맹변호사",
+   "date": "2026-11-29",
+   "title": "가맹본부 필수품목 지정 법적 기준 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgTi4MbMQpv/",
+   "mentions": [
+    "법무법인 상원"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-003",
+   "issue": "가맹사업/공정거래",
+   "platform": "instagram",
+   "author": "프랜차이즈 컨설팅, 본사구축 | 마시톡TV",
+   "date": "2026-12-28",
+   "title": "12월 31일 시행 가맹사업법 개정 협의 의무 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhVm_XBPkyN/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-004",
+   "issue": "가맹사업/공정거래",
+   "platform": "instagram",
+   "author": "대한민국 공정거래위원회(공정위)",
+   "date": "2026-12-30",
+   "title": "가맹점주를 위한 안내서 공식 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhjUgksE7iN/",
+   "mentions": [
+    "대한민국 공정거래위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-005",
+   "issue": "가맹사업/공정거래",
+   "platform": "threads",
+   "author": "공정거래전문 전민재 변호사",
+   "date": "2026-12-28",
+   "title": "가맹사업자단체 등록제도 시행 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.threads.com/@minjaelaw_83/post/DhfBMIsmFMo",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-006",
+   "issue": "가맹사업/공정거래",
+   "platform": "facebook",
+   "author": "Regolith.kr",
+   "date": "2026-12-12",
+   "title": "가맹점주 단체 등록 기준 변경안 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.facebook.com/reel/1819421735784724/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-007",
+   "issue": "가맹사업/공정거래",
+   "platform": "threads",
+   "author": "김재경",
+   "date": "2026-12-24",
+   "title": "가맹사업법 개정 시행 앞두고 본부 혼선 지적",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.threads.com/@withujk21/post/DhUEAcFo1YP",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-008",
+   "issue": "가맹사업/공정거래",
+   "platform": "instagram",
+   "author": "사장님의 지식창고",
+   "date": "2026-12-17",
+   "title": "12월 31일 시행 개정 가맹사업법 브리핑",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhB_prMiB-R/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-009",
+   "issue": "중대재해",
+   "platform": "instagram",
+   "author": "손솔",
+   "date": "2026-10-06",
+   "title": "중대재해처벌법 상임위 질의 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 44,
+   "comments": 67,
+   "url": "https://www.instagram.com/reel/DeJiRJ_zaWD/",
+   "mentions": [
+    "손솔"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-010",
+   "issue": "중대재해",
+   "platform": "instagram",
+   "author": "한솔",
+   "date": "2026-12-26",
+   "title": "산업안전보건법 유해기계 안전검사 의무 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhYy-izBJJi/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-011",
+   "issue": "중대재해",
+   "platform": "instagram",
+   "author": "길대리의 환경안전",
+   "date": "2026-12-24",
+   "title": "2027년 산업안전 제도 변경 달력 요약",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 6,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhT2TkzIzax/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-012",
+   "issue": "중대재해",
+   "platform": "threads",
+   "author": "베리은서",
+   "date": "2026-12-01",
+   "title": "건강검진 과태료 근거 산업안전보건법 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@berry_eunseo/post/DgZVIzpDytO",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-013",
+   "issue": "중대재해",
+   "platform": "instagram",
+   "author": "안전용사 | 현장 안전 꿀팁",
+   "date": "2026-12-17",
+   "title": "2027년 위험성평가 의무와 과태료 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhCsfqaywIb/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-014",
+   "issue": "중대재해",
+   "platform": "threads",
+   "author": "한솔",
+   "date": "2026-12-25",
+   "title": "산업안전보건 문서 보존 의무 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@insurance_police_kr/post/DhX7yd3ErXD",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-015",
+   "issue": "중대재해",
+   "platform": "threads",
+   "author": "광주 사업자혜택 연구소",
+   "date": "2026-12-28",
+   "title": "위험성평가 의무 애니메이션 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@gwangju.biz/post/DhebekHkXxR",
+   "mentions": [
+    "광주 사업자혜택 연구소"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-016",
+   "issue": "노동/최저임금",
+   "platform": "instagram",
+   "author": "힢헙 Hiphub",
+   "date": "2026-06-10",
+   "title": "최저임금위원회 회의 뉴스 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1700,
+   "comments": 650,
+   "url": "https://www.instagram.com/p/DZaK_uGGISp/",
+   "mentions": [
+    "최저임금위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-017",
+   "issue": "노동/최저임금",
+   "platform": "facebook",
+   "author": "박정훈",
+   "date": "2026-06-11",
+   "title": "도급노동자 최저임금 별도 적용 부결 성명",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 15,
+   "comments": null,
+   "url": "https://www.facebook.com/bagjeonghun.961629/posts/pfbid0h38wMJ1EkN2cjeYgJwGcVA6CCJotxwa96tdxLF9bKdZZNUb6cPMtRmJpdtv1mSb3l",
+   "mentions": [
+    "민주노총 공공운수노조"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-018",
+   "issue": "노동/최저임금",
+   "platform": "instagram",
+   "author": "공공연대노동조합",
+   "date": "2026-07-07",
+   "title": "2027년 최저임금 맞추기 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DaetkKhTaNX/",
+   "mentions": [
+    "공공연대노동조합"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-019",
+   "issue": "반도체 산업정책",
+   "platform": "facebook",
+   "author": "이준석",
+   "date": "2026-01-05",
+   "title": "삼성전자·SK하이닉스 반도체 줄다리기 풍자 이미지",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3200,
+   "comments": 490,
+   "url": "https://www.facebook.com/junseokandylee/posts/pfbid02cwg15a9qqcFnfNt2JTdhgLN7MVCRBRc9g4x5hJn25r2mypbNeWTuBhrEDuQrXb9l",
+   "mentions": [
+    "이준석",
+    "삼성전자",
+    "SK하이닉스"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-020",
+   "issue": "반도체 산업정책",
+   "platform": "threads",
+   "author": "인사이트",
+   "date": "2026-02-26",
+   "title": "SK하이닉스 용인 반도체 클러스터 21조 원 추가 투자",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8,
+   "comments": null,
+   "url": "https://www.threads.com/@insight.co.kr/post/DVNCVudk85m",
+   "mentions": [
+    "SK하이닉스"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -119629,14 +119971,122 @@
    "platform": "facebook",
    "date": "2026-12-30",
    "url": "https://www.facebook.com/kftcnews/posts/pfbid02h3bMRhYoedSdK3PhQ18Ci7ayFPDWb2ESM42eztxyrJKsXh6poNPPSoHQaz9NBPKFl"
+  },
+  {
+   "from_": "법무법인 상원 프랜차이즈 | 가맹변호사",
+   "to": "법무법인 상원",
+   "rel": "mentions",
+   "issue": "가맹사업/공정거래",
+   "platform": "instagram",
+   "date": "2026-11-29",
+   "url": "https://www.instagram.com/reel/DgTi4MbMQpv/"
+  },
+  {
+   "from_": "대한민국 공정거래위원회(공정위)",
+   "to": "대한민국 공정거래위원회",
+   "rel": "mentions",
+   "issue": "가맹사업/공정거래",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/p/DhjUgksE7iN/"
+  },
+  {
+   "from_": "공정거래전문 전민재 변호사",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "가맹사업/공정거래",
+   "platform": "threads",
+   "date": "2026-12-28",
+   "url": "https://www.threads.com/@minjaelaw_83/post/DhfBMIsmFMo"
+  },
+  {
+   "from_": "손솔",
+   "to": "손솔",
+   "rel": "mentions",
+   "issue": "중대재해",
+   "platform": "instagram",
+   "date": "2026-10-06",
+   "url": "https://www.instagram.com/reel/DeJiRJ_zaWD/"
+  },
+  {
+   "from_": "광주 사업자혜택 연구소",
+   "to": "광주 사업자혜택 연구소",
+   "rel": "mentions",
+   "issue": "중대재해",
+   "platform": "threads",
+   "date": "2026-12-28",
+   "url": "https://www.threads.com/@gwangju.biz/post/DhebekHkXxR"
+  },
+  {
+   "from_": "힢헙 Hiphub",
+   "to": "최저임금위원회",
+   "rel": "mentions",
+   "issue": "노동/최저임금",
+   "platform": "instagram",
+   "date": "2026-06-10",
+   "url": "https://www.instagram.com/p/DZaK_uGGISp/"
+  },
+  {
+   "from_": "박정훈",
+   "to": "민주노총 공공운수노조",
+   "rel": "mentions",
+   "issue": "노동/최저임금",
+   "platform": "facebook",
+   "date": "2026-06-11",
+   "url": "https://www.facebook.com/bagjeonghun.961629/posts/pfbid0h38wMJ1EkN2cjeYgJwGcVA6CCJotxwa96tdxLF9bKdZZNUb6cPMtRmJpdtv1mSb3l"
+  },
+  {
+   "from_": "공공연대노동조합",
+   "to": "공공연대노동조합",
+   "rel": "mentions",
+   "issue": "노동/최저임금",
+   "platform": "instagram",
+   "date": "2026-07-07",
+   "url": "https://www.instagram.com/p/DaetkKhTaNX/"
+  },
+  {
+   "from_": "이준석",
+   "to": "이준석",
+   "rel": "mentions",
+   "issue": "반도체 산업정책",
+   "platform": "facebook",
+   "date": "2026-01-05",
+   "url": "https://www.facebook.com/junseokandylee/posts/pfbid02cwg15a9qqcFnfNt2JTdhgLN7MVCRBRc9g4x5hJn25r2mypbNeWTuBhrEDuQrXb9l"
+  },
+  {
+   "from_": "이준석",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "반도체 산업정책",
+   "platform": "facebook",
+   "date": "2026-01-05",
+   "url": "https://www.facebook.com/junseokandylee/posts/pfbid02cwg15a9qqcFnfNt2JTdhgLN7MVCRBRc9g4x5hJn25r2mypbNeWTuBhrEDuQrXb9l"
+  },
+  {
+   "from_": "이준석",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체 산업정책",
+   "platform": "facebook",
+   "date": "2026-01-05",
+   "url": "https://www.facebook.com/junseokandylee/posts/pfbid02cwg15a9qqcFnfNt2JTdhgLN7MVCRBRc9g4x5hJn25r2mypbNeWTuBhrEDuQrXb9l"
+  },
+  {
+   "from_": "인사이트",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체 산업정책",
+   "platform": "threads",
+   "date": "2026-02-26",
+   "url": "https://www.threads.com/@insight.co.kr/post/DVNCVudk85m"
   }
  ],
  "totals": {
-  "posts": 4755,
+  "posts": 4775,
   "channels": 12,
   "collecting": 4,
-  "edges": 3692,
-  "generatedAt": "2026-12-30 15:54 KST",
-  "last_delta_note": "2026-12-30 15:54 KST {'facebook': 9, 'instagram': 8, 'threads': 3} 신규 20건(노동·최저임금6·반도체·산업정책5·AI 기본법4·개인정보2·가맹사업·공정거래2·노동/중대재해1), 언급간선 +12, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3704,
+  "generatedAt": "2026-12-30 16:54 KST",
+  "last_delta_note": "2026-12-30 16:54 KST {'threads': 7, 'instagram': 10, 'facebook': 3} 신규 20건(가맹사업/공정거래7·중대재해7·노동/최저임금3·반도체2·AI 기본법1), 언급간선 +12, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
