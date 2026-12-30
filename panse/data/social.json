@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30 18:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 18:54 KST 델타 +20건 병합(4795→4815), 언급간선 +9, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-30 19:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 19:54 KST 델타 +20건 병합(4815→4835), 언급간선 +18, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 663,
+   "collected": 666,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2973,
+   "collected": 2986,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1044,
+   "collected": 1048,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -177,9 +177,9 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 331,
+   "posts": 332,
    "platforms": {
-    "instagram": 159,
+    "instagram": 160,
     "threads": 93,
     "facebook": 74,
     "youtube": 5
@@ -189,12 +189,12 @@
     "concern": 10,
     "against": 1,
     "우려": 37,
-    "해설": 223,
+    "해설": 224,
     "반대": 2,
     "찬성": 12,
     "중립": 1
    },
-   "likes_known": 45882,
+   "likes_known": 45886,
    "comments_known": 3753,
    "top": [
     {
@@ -316,21 +316,21 @@
   },
   {
    "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-   "posts": 129,
+   "posts": 130,
    "platforms": {
     "facebook": 36,
-    "instagram": 65,
+    "instagram": 66,
     "threads": 25,
     "youtube": 3
    },
    "stance": {
     "해설": 106,
-    "우려": 11,
+    "우려": 12,
     "찬성": 7,
     "반대": 5
    },
-   "likes_known": 29584,
-   "comments_known": 2702,
+   "likes_known": 29595,
+   "comments_known": 2703,
    "top": [
     {
      "id": "soc-1102",
@@ -392,11 +392,11 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 213,
+   "posts": 217,
    "platforms": {
-    "instagram": 144,
+    "instagram": 147,
     "facebook": 45,
-    "threads": 23,
+    "threads": 24,
     "youtube": 1
    },
    "stance": {
@@ -404,12 +404,12 @@
     "concern": 21,
     "찬성": 6,
     "해설": 87,
-    "우려": 76,
+    "우려": 80,
     "중립": 4,
     "반대": 1
    },
-   "likes_known": 149274,
-   "comments_known": 11260,
+   "likes_known": 151171,
+   "comments_known": 11478,
    "top": [
     {
      "id": "soc-0026",
@@ -549,22 +549,22 @@
   },
   {
    "issue": "게임 확률형 규제(신규 후보)",
-   "posts": 65,
+   "posts": 68,
    "platforms": {
-    "instagram": 42,
-    "threads": 15,
+    "instagram": 44,
+    "threads": 16,
     "facebook": 8
    },
    "stance": {
     "concern": 10,
     "neutral": 12,
     "찬성": 2,
-    "해설": 22,
-    "우려": 14,
+    "해설": 24,
+    "우려": 15,
     "explain": 5
    },
-   "likes_known": 4578,
-   "comments_known": 296,
+   "likes_known": 5344,
+   "comments_known": 313,
    "top": [
     {
      "id": "soc-1333",
@@ -1886,9 +1886,9 @@
   },
   {
    "issue": "프랜차이즈·가맹사업(신규 후보)",
-   "posts": 44,
+   "posts": 45,
    "platforms": {
-    "instagram": 27,
+    "instagram": 28,
     "facebook": 5,
     "threads": 12
    },
@@ -1896,7 +1896,7 @@
     "concern": 13,
     "neutral": 6,
     "for": 1,
-    "해설": 18,
+    "해설": 19,
     "찬성": 3,
     "우려": 3
    },
@@ -2621,23 +2621,23 @@
   },
   {
    "issue": "재건축·재개발 규제(신규 후보)",
-   "posts": 63,
+   "posts": 66,
    "platforms": {
-    "instagram": 39,
+    "instagram": 41,
     "facebook": 6,
-    "threads": 18
+    "threads": 19
    },
    "stance": {
     "for": 4,
     "neutral": 18,
     "concern": 2,
     "찬성": 6,
-    "우려": 2,
-    "해설": 23,
+    "우려": 3,
+    "해설": 25,
     "support": 7,
     "oppose": 1
    },
-   "likes_known": 30036,
+   "likes_known": 30038,
    "comments_known": 3919,
    "top": [
     {
@@ -3566,23 +3566,24 @@
   },
   {
    "issue": "최저임금·주휴수당(신규 후보)",
-   "posts": 42,
+   "posts": 46,
    "platforms": {
-    "instagram": 21,
+    "instagram": 23,
     "threads": 10,
-    "youtube": 11
+    "youtube": 11,
+    "facebook": 2
    },
    "stance": {
     "concern": 6,
     "neutral": 14,
-    "우려": 4,
+    "우려": 6,
     "반대": 1,
-    "해설": 7,
+    "해설": 9,
     "explain": 9,
     "oppose": 1
    },
-   "likes_known": 37919,
-   "comments_known": 4812,
+   "likes_known": 38210,
+   "comments_known": 4851,
    "top": [
     {
      "id": "soc-1811",
@@ -3783,25 +3784,25 @@
   },
   {
    "issue": "반도체·산업정책",
-   "posts": 79,
+   "posts": 82,
    "platforms": {
-    "facebook": 39,
-    "instagram": 28,
+    "facebook": 41,
+    "instagram": 29,
     "threads": 12
    },
    "stance": {
     "for": 2,
     "neutral": 21,
     "concern": 5,
-    "찬성": 8,
-    "해설": 18,
-    "우려": 10,
+    "찬성": 9,
+    "해설": 19,
+    "우려": 11,
     "support": 1,
     "중립": 9,
     "반대": 5
    },
-   "likes_known": 29955,
-   "comments_known": 4863,
+   "likes_known": 30244,
+   "comments_known": 5141,
    "top": [
     {
      "id": "soc-1454-038",
@@ -87406,6 +87407,357 @@
    "mentions": [],
    "checked": "2026-12-30",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-001",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "김두영",
+   "date": "2026-05-27",
+   "title": "AI 워터마크 의무 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DYzufUHGJmg/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-002",
+   "issue": "프랜차이즈·가맹사업(신규 후보)",
+   "platform": "instagram",
+   "author": "하찮개미",
+   "date": "2026-12-30",
+   "title": "가맹점주 단체협의권 신설 뉴스 요약",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dhjv8Qbnw7E/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-003",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "author": "오렌지 변호사 오정환",
+   "date": "2025-12-01",
+   "title": "쿠팡 개인정보 유출 집단소송 추진 공지",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1100,
+   "comments": 160,
+   "url": "https://www.threads.com/@jho_lawyer/post/DRtSCcekpwz",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-004",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "정구승",
+   "date": "2025-12-26",
+   "title": "법무법인 일로 쿠팡 단체소송 신청자 수 공지",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 730,
+   "comments": 54,
+   "url": "https://www.instagram.com/p/DSuZzjCk6xF/",
+   "mentions": [
+    "쿠팡",
+    "법무법인 일로"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-005",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "이인영",
+   "date": "2025-12-02",
+   "title": "쿠팡 개인정보 유출 비판 성명",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 59,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DRwDCc2kUuL/",
+   "mentions": [
+    "이인영",
+    "쿠팡"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-006",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "법무법인 더 에이치 황해",
+   "date": "2025-12-10",
+   "title": "쿠팡 개인정보 유출 규모 정정 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 8,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DSE6tOSifY_/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-007",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "김태년",
+   "date": "2026-01-29",
+   "title": "반도체특별법 통과 의원실 그래픽",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 110,
+   "comments": 14,
+   "url": "https://www.facebook.com/ktn.official/posts/pfbid02wwrzN2jfzBP5phEepV3vPgNFwFDKW8K7m1nCZHJcwqFENdnYjL1XySxZ1G99EM6bl",
+   "mentions": [
+    "김태년",
+    "더불어민주당"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-008",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "양향자",
+   "date": "2026-01-29",
+   "title": "반도체특별법 통과 환영과 52시간 예외 아쉬움",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 140,
+   "comments": 250,
+   "url": "https://www.facebook.com/bestwest1967/posts/pfbid035HqDCJKyTFrtzX9VN8JJCAPW28AD4NGhCEAhtsjdhYgDsS7KPguKgutmqTu72fVLl",
+   "mentions": [
+    "양향자",
+    "국민의힘"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-009",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "대한민국 국회",
+   "date": "2026-02-10",
+   "title": "반도체산업 경쟁력 강화 특별법 브리핑 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 39,
+   "comments": 14,
+   "url": "https://www.instagram.com/reel/DUkP3M3ikv2/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-010",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "facebook",
+   "author": "하헌기",
+   "date": "2025-05-24",
+   "title": "최저임금위원회 결정과 정부 역할 정책교환",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 250,
+   "comments": 39,
+   "url": "https://www.facebook.com/gjsrlgk/posts/pfbid0aZFf97nzt6cPfXrr81CyTqQzXubXVUV2U3MqRsHE65NgqMntG5ivoGUdPqp4CMn7l",
+   "mentions": [
+    "최저임금위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-011",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "facebook",
+   "author": "박준",
+   "date": "2026-06-11",
+   "title": "민주노총 공공운수노조 최저임금 성명 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 36,
+   "comments": null,
+   "url": "https://www.facebook.com/bagjun.929508/posts/pfbid02dSYaiyZY8ZaHXE3PVCffw8ZwrGyHxaQKcVB1PbZeTkia6WuvR3Xvqoh5C2ypQ1vdl",
+   "mentions": [
+    "민주노총 공공운수노조"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-012",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "author": "인권운동네트워크 바람",
+   "date": "2026-07-16",
+   "title": "최저임금위원회 최저 결정 비판 성명",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Da16RvIzyT-/",
+   "mentions": [
+    "최저임금위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-013",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "author": "시대신문",
+   "date": "2026-07-15",
+   "title": "최저임금위원회 적용금액 표결 화면",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DayvDlvk5J4/",
+   "mentions": [
+    "최저임금위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-014",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "예언카드",
+   "date": "2026-10-04",
+   "title": "달러 스테이블코인 시대 원화 보호 분석",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 11,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DeDFQVkCW8E/",
+   "mentions": [
+    "한국은행",
+    "IMF"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-015",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "에토스행정사사무소",
+   "date": "2026-12-30",
+   "title": "게임산업법 확률형 아이템 공시 집행 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhkH0Y3JuN9/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-016",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "threads",
+   "author": "판읽기",
+   "date": "2026-12-08",
+   "title": "게임업계 규제개선 7대 과제 회의 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 6,
+   "comments": 1,
+   "url": "https://www.threads.com/@games_platforms/post/Dgrfm_aCU-0",
+   "mentions": [
+    "한국게임산업협회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-017",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "author": "카이저랩",
+   "date": "2026-12-10",
+   "title": "재초환 폐지 청원 5만명 상임위 회부 소식",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.threads.com/@kalab_first/post/Dgw_xWADc0m",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-018",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "장정민",
+   "date": "2026-12-19",
+   "title": "재건축 초과이익환수제 폐지 촉구 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhHYkixB5Ol/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-019",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "참좋은 부동산 최시내",
+   "date": "2026-12-10",
+   "title": "재초환 폐지 국회청원 5만명 돌파 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dgv6tbsBk4E/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-020",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "로야이스튜디오",
+   "date": "2026-12-28",
+   "title": "등급분류 없는 게임 출시 법적 위험 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 760,
+   "comments": 16,
+   "url": "https://www.instagram.com/reel/DhfTD8DKQZD/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -120861,14 +121213,176 @@
    "platform": "facebook",
    "date": "2026-12-22",
    "url": "https://www.facebook.com/gugyohyeon.2025/posts/pfbid09mHJaQzyqowLrKxKjAWyGhKCvghBKgjCJK8TVZA1xZUHXYYWRdEy86Fu2vi2VQhel"
+  },
+  {
+   "from_": "오렌지 변호사 오정환",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "date": "2025-12-01",
+   "url": "https://www.threads.com/@jho_lawyer/post/DRtSCcekpwz"
+  },
+  {
+   "from_": "정구승",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-12-26",
+   "url": "https://www.instagram.com/p/DSuZzjCk6xF/"
+  },
+  {
+   "from_": "정구승",
+   "to": "법무법인 일로",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-12-26",
+   "url": "https://www.instagram.com/p/DSuZzjCk6xF/"
+  },
+  {
+   "from_": "이인영",
+   "to": "이인영",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-12-02",
+   "url": "https://www.instagram.com/p/DRwDCc2kUuL/"
+  },
+  {
+   "from_": "이인영",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-12-02",
+   "url": "https://www.instagram.com/p/DRwDCc2kUuL/"
+  },
+  {
+   "from_": "법무법인 더 에이치 황해",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-12-10",
+   "url": "https://www.instagram.com/p/DSE6tOSifY_/"
+  },
+  {
+   "from_": "김태년",
+   "to": "김태년",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-01-29",
+   "url": "https://www.facebook.com/ktn.official/posts/pfbid02wwrzN2jfzBP5phEepV3vPgNFwFDKW8K7m1nCZHJcwqFENdnYjL1XySxZ1G99EM6bl"
+  },
+  {
+   "from_": "김태년",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-01-29",
+   "url": "https://www.facebook.com/ktn.official/posts/pfbid02wwrzN2jfzBP5phEepV3vPgNFwFDKW8K7m1nCZHJcwqFENdnYjL1XySxZ1G99EM6bl"
+  },
+  {
+   "from_": "양향자",
+   "to": "양향자",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-01-29",
+   "url": "https://www.facebook.com/bestwest1967/posts/pfbid035HqDCJKyTFrtzX9VN8JJCAPW28AD4NGhCEAhtsjdhYgDsS7KPguKgutmqTu72fVLl"
+  },
+  {
+   "from_": "양향자",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-01-29",
+   "url": "https://www.facebook.com/bestwest1967/posts/pfbid035HqDCJKyTFrtzX9VN8JJCAPW28AD4NGhCEAhtsjdhYgDsS7KPguKgutmqTu72fVLl"
+  },
+  {
+   "from_": "대한민국 국회",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "date": "2026-02-10",
+   "url": "https://www.instagram.com/reel/DUkP3M3ikv2/"
+  },
+  {
+   "from_": "하헌기",
+   "to": "최저임금위원회",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "facebook",
+   "date": "2025-05-24",
+   "url": "https://www.facebook.com/gjsrlgk/posts/pfbid0aZFf97nzt6cPfXrr81CyTqQzXubXVUV2U3MqRsHE65NgqMntG5ivoGUdPqp4CMn7l"
+  },
+  {
+   "from_": "박준",
+   "to": "민주노총 공공운수노조",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-06-11",
+   "url": "https://www.facebook.com/bagjun.929508/posts/pfbid02dSYaiyZY8ZaHXE3PVCffw8ZwrGyHxaQKcVB1PbZeTkia6WuvR3Xvqoh5C2ypQ1vdl"
+  },
+  {
+   "from_": "인권운동네트워크 바람",
+   "to": "최저임금위원회",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-16",
+   "url": "https://www.instagram.com/p/Da16RvIzyT-/"
+  },
+  {
+   "from_": "시대신문",
+   "to": "최저임금위원회",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-15",
+   "url": "https://www.instagram.com/p/DayvDlvk5J4/"
+  },
+  {
+   "from_": "예언카드",
+   "to": "한국은행",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-04",
+   "url": "https://www.instagram.com/p/DeDFQVkCW8E/"
+  },
+  {
+   "from_": "예언카드",
+   "to": "IMF",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-04",
+   "url": "https://www.instagram.com/p/DeDFQVkCW8E/"
+  },
+  {
+   "from_": "판읽기",
+   "to": "한국게임산업협회",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@games_platforms/post/Dgrfm_aCU-0"
   }
  ],
  "totals": {
-  "posts": 4815,
+  "posts": 4835,
   "channels": 12,
   "collecting": 4,
-  "edges": 3717,
-  "generatedAt": "2026-12-30 18:54 KST",
-  "last_delta_note": "2026-12-30 18:54 KST {'instagram': 8, 'threads': 9, 'facebook': 3} 신규 20건(노동/최저임금6·반도체6·가맹사업/공정거래4·중대재해3·AI 기본법1), 언급간선 +9, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3735,
+  "generatedAt": "2026-12-30 19:54 KST",
+  "last_delta_note": "2026-12-30 19:54 KST {'instagram': 13, 'threads': 3, 'facebook': 4} 신규 20건(개인정보/정보보호4·최저임금·주휴수당4·반도체·산업정책3·게임 확률형3·재건축·재개발3·AI 기본법1·프랜차이즈1·스테이블코인1), 언급간선 +18, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
