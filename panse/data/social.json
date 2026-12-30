@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30 12:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 12:54 KST 델타 +20건 병합(4675→4695), 언급간선 +5, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-30 13:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 13:54 KST 델타 +20건 병합(4695→4715), 언급간선 +14, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 633,
+   "collected": 635,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2917,
+   "collected": 2926,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1010,
+   "collected": 1019,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -85379,6 +85379,354 @@
    "mentions": [],
    "checked": "2026-12-30",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-001",
+   "issue": "탄소중립·배출권",
+   "platform": "facebook",
+   "author": "박홍근",
+   "date": "2026-12-29",
+   "title": "배출권할당위원회 제7기 민간위원 위촉식",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 190,
+   "comments": 21,
+   "url": "https://www.facebook.com/maumgil/posts/pfbid0NNfd1GVmNTC2W2ZYgDLBn6rcdFKVUi15s9Xmcng5BwVk83dMxEbkWzvr8hopnF8kl",
+   "mentions": [
+    "배출권할당위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-002",
+   "issue": "탄소중립·배출권",
+   "platform": "instagram",
+   "author": "기획예산처",
+   "date": "2026-12-28",
+   "title": "배출권 가격 급변 방지 한국형 시장안정화제도 전면 시행 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 20,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DhfHgh3h10f/",
+   "mentions": [
+    "기획예산처"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-003",
+   "issue": "탄소중립·배출권",
+   "platform": "instagram",
+   "author": "Certified EIA Assessor",
+   "date": "2026-12-29",
+   "title": "한국형 시장안정화제도 1월 전면 시행 정부 브리핑 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dhf4jbimZOF/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-004",
+   "issue": "탄소중립·배출권",
+   "platform": "instagram",
+   "author": "후시파트너스",
+   "date": "2026-12-10",
+   "title": "제4차 계획기간 K-MSR(시장안정화제도) 운영안 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dgv3u0VP_dK/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-005",
+   "issue": "노동·최저임금",
+   "platform": "instagram",
+   "author": "중앙일보 joongangilbo",
+   "date": "2026-06-16",
+   "title": "최저임금위원회 회의 앞둔 뉴스 일러스트",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 100,
+   "comments": 56,
+   "url": "https://www.instagram.com/p/DZor3P8k7Qa/",
+   "mentions": [
+    "최저임금위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-006",
+   "issue": "노동·최저임금",
+   "platform": "facebook",
+   "author": "전호일",
+   "date": "2026-07-15",
+   "title": "2027년 최저임금 관련 성명(2026.7.14)",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 22,
+   "comments": 1,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid04YD6W1ry58Zdy7EKnyRBrcEa5n1ATJpq9KK1sEvHs9q2KAhLJ8R2KGUUEn2RWcb1l&id=100001027177948",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-007",
+   "issue": "노동·최저임금",
+   "platform": "facebook",
+   "author": "김주환",
+   "date": "2026-07-15",
+   "title": "또다시 최저 결정을 한 최저임금위원회 비판 성명",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 48,
+   "comments": 3,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02DXU5itfzujnMKDpKdsXLprmt1ofhkwgao1BtQaPmGSU1Rxx9wd3ySn8hHoEXeYgwl&id=100028984110555",
+   "mentions": [
+    "최저임금위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-008",
+   "issue": "노동·최저임금",
+   "platform": "facebook",
+   "author": "한국경제신문",
+   "date": "2026-05-26",
+   "title": "최저임금위원회 제2차 전원회의·2027년 최저임금 심의 본격화 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 22,
+   "comments": 23,
+   "url": "https://www.facebook.com/hankyungmedia/posts/pfbid0oik2dg4idco8NjYg8vSqYaBYBWgaKnW7UAtZSah6ZYs4UVtiYdiDrGK2mfvCyp8Ml",
+   "mentions": [
+    "최저임금위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-009",
+   "issue": "건강보험·의료개혁",
+   "platform": "instagram",
+   "author": "정은경",
+   "date": "2026-10-28",
+   "title": "지역의료와 기본진료 지원 강화 보건복지부 그래픽",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 54,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DfCXsEzE-Us/",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-010",
+   "issue": "건강보험·의료개혁",
+   "platform": "facebook",
+   "author": "대한민국 보건복지부",
+   "date": "2026-11-03",
+   "title": "2027년부터 달라지는 건강보험 제도 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 49,
+   "comments": 1,
+   "url": "https://www.facebook.com/mohwpr/posts/pfbid04CyY4xyrHk7FYa1ekeRbM2aWgGYc93g9ZpL7Jv74M8HUVRUBXbd3g5VoS9BVve7El",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-011",
+   "issue": "건강보험·의료개혁",
+   "platform": "facebook",
+   "author": "국민건강보험",
+   "date": "2026-12-07",
+   "title": "2027.1.1 시행 외래진료 관련 건강보험 정책 변경 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 42,
+   "comments": 1,
+   "url": "https://www.facebook.com/nhis.korea/posts/pfbid037vgYkhRhwWnhBkYmjLzxKW3JWkxeKTvEH4YPMMZKn2bDPs1HXD6CJoDU31SerTj9l",
+   "mentions": [
+    "국민건강보험"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-012",
+   "issue": "건강보험·의료개혁",
+   "platform": "instagram",
+   "author": "지금핫플 | 국내외 핫플 | 최신뉴스 | 꿀팁",
+   "date": "2026-07-26",
+   "title": "건강보험료 상·하한 개편안 해설 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 230,
+   "comments": 43,
+   "url": "https://www.instagram.com/p/DbPYq4pktLS/",
+   "mentions": [
+    "국민건강보험"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-013",
+   "issue": "재건축·재개발",
+   "platform": "facebook",
+   "author": "국토교통부",
+   "date": "2026-11-05",
+   "title": "서울 장위9구역 재개발 현장점검(11.4)",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 33,
+   "comments": 11,
+   "url": "https://www.facebook.com/landkorea/posts/pfbid0yyUKo5zjF5mM1sAzEKEsY9Qa6a62Tgb6iJSQfaZtdGk1HjWjXdZfp6ixYQcjdqtgl",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-014",
+   "issue": "재건축·재개발",
+   "platform": "facebook",
+   "author": "오세훈",
+   "date": "2026-10-18",
+   "title": "서울 주택공급 정책 20년 평가·반성 백서 소개",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1300,
+   "comments": 86,
+   "url": "https://www.facebook.com/ohsehoon4u/posts/pfbid0kLTAq3pVELaCWDVtLd8LY6ZBQEM5ePVS85Tay6tJve855ExZh7Rs1Q18MMzwVqAXl",
+   "mentions": [
+    "오세훈"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-015",
+   "issue": "재건축·재개발",
+   "platform": "instagram",
+   "author": "청카이브",
+   "date": "2026-11-06",
+   "title": "대통령 장위동 방문·장위9구역 공공재개발 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 150,
+   "comments": 16,
+   "url": "https://www.instagram.com/p/DfZb1puj4Kp/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-016",
+   "issue": "AI규제",
+   "platform": "instagram",
+   "author": "정의당",
+   "date": "2026-01-23",
+   "title": "인공지능 기본법 관련 정의당 그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 38,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DT1x_WJEgxa/",
+   "mentions": [
+    "정의당"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-017",
+   "issue": "AI규제",
+   "platform": "threads",
+   "author": "김소희",
+   "date": "2026-07-19",
+   "title": "AI 활용 허용 개인정보보호법 개정 반대 국회청원 공유",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 2,
+   "comments": 1,
+   "url": "https://www.threads.com/@dorajinamoul/post/Da-Mg8JlCNj",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-018",
+   "issue": "AI규제",
+   "platform": "threads",
+   "author": "정지훈",
+   "date": "2026-07-18",
+   "title": "개인정보보호법 개정 반대 등 국회청원 2건 동의 요청",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 7,
+   "comments": null,
+   "url": "https://www.threads.com/@fiend20750/post/Da7xQ76khCn",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-019",
+   "issue": "플랫폼규제",
+   "platform": "facebook",
+   "author": "이상휘",
+   "date": "2026-11-06",
+   "title": "배달플랫폼 입법 세미나·김민전 의원 주최",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 110,
+   "comments": 14,
+   "url": "https://www.facebook.com/shonlee63/posts/pfbid0cnCkP6LdMNkXYnPTMbBnkPGipyvDsQzB2jqNaU1tpMxswaNbWPtDXmhiJWpoAiLTl",
+   "mentions": [
+    "김민전"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-020",
+   "issue": "플랫폼규제",
+   "platform": "instagram",
+   "author": "테넌트뉴스",
+   "date": "2026-11-07",
+   "title": "배달플랫폼 입법 정책포럼·김민전 의원 발언",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfZ4i-QGh-e/",
+   "mentions": [
+    "김민전"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -118330,14 +118678,140 @@
    "platform": "instagram",
    "date": "2025-06-24",
    "url": "https://www.instagram.com/p/DLSKMGzvYeZ/"
+  },
+  {
+   "from_": "박홍근",
+   "to": "배출권할당위원회",
+   "rel": "mentions",
+   "issue": "탄소중립·배출권",
+   "platform": "facebook",
+   "date": "2026-12-29",
+   "url": "https://www.facebook.com/maumgil/posts/pfbid0NNfd1GVmNTC2W2ZYgDLBn6rcdFKVUi15s9Xmcng5BwVk83dMxEbkWzvr8hopnF8kl"
+  },
+  {
+   "from_": "기획예산처",
+   "to": "기획예산처",
+   "rel": "mentions",
+   "issue": "탄소중립·배출권",
+   "platform": "instagram",
+   "date": "2026-12-28",
+   "url": "https://www.instagram.com/p/DhfHgh3h10f/"
+  },
+  {
+   "from_": "중앙일보 joongangilbo",
+   "to": "최저임금위원회",
+   "rel": "mentions",
+   "issue": "노동·최저임금",
+   "platform": "instagram",
+   "date": "2026-06-16",
+   "url": "https://www.instagram.com/p/DZor3P8k7Qa/"
+  },
+  {
+   "from_": "김주환",
+   "to": "최저임금위원회",
+   "rel": "mentions",
+   "issue": "노동·최저임금",
+   "platform": "facebook",
+   "date": "2026-07-15",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02DXU5itfzujnMKDpKdsXLprmt1ofhkwgao1BtQaPmGSU1Rxx9wd3ySn8hHoEXeYgwl&id=100028984110555"
+  },
+  {
+   "from_": "한국경제신문",
+   "to": "최저임금위원회",
+   "rel": "mentions",
+   "issue": "노동·최저임금",
+   "platform": "facebook",
+   "date": "2026-05-26",
+   "url": "https://www.facebook.com/hankyungmedia/posts/pfbid0oik2dg4idco8NjYg8vSqYaBYBWgaKnW7UAtZSah6ZYs4UVtiYdiDrGK2mfvCyp8Ml"
+  },
+  {
+   "from_": "정은경",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "건강보험·의료개혁",
+   "platform": "instagram",
+   "date": "2026-10-28",
+   "url": "https://www.instagram.com/p/DfCXsEzE-Us/"
+  },
+  {
+   "from_": "대한민국 보건복지부",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "건강보험·의료개혁",
+   "platform": "facebook",
+   "date": "2026-11-03",
+   "url": "https://www.facebook.com/mohwpr/posts/pfbid04CyY4xyrHk7FYa1ekeRbM2aWgGYc93g9ZpL7Jv74M8HUVRUBXbd3g5VoS9BVve7El"
+  },
+  {
+   "from_": "국민건강보험",
+   "to": "국민건강보험",
+   "rel": "mentions",
+   "issue": "건강보험·의료개혁",
+   "platform": "facebook",
+   "date": "2026-12-07",
+   "url": "https://www.facebook.com/nhis.korea/posts/pfbid037vgYkhRhwWnhBkYmjLzxKW3JWkxeKTvEH4YPMMZKn2bDPs1HXD6CJoDU31SerTj9l"
+  },
+  {
+   "from_": "지금핫플 | 국내외 핫플 | 최신뉴스 | 꿀팁",
+   "to": "국민건강보험",
+   "rel": "mentions",
+   "issue": "건강보험·의료개혁",
+   "platform": "instagram",
+   "date": "2026-07-26",
+   "url": "https://www.instagram.com/p/DbPYq4pktLS/"
+  },
+  {
+   "from_": "국토교통부",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "재건축·재개발",
+   "platform": "facebook",
+   "date": "2026-11-05",
+   "url": "https://www.facebook.com/landkorea/posts/pfbid0yyUKo5zjF5mM1sAzEKEsY9Qa6a62Tgb6iJSQfaZtdGk1HjWjXdZfp6ixYQcjdqtgl"
+  },
+  {
+   "from_": "오세훈",
+   "to": "오세훈",
+   "rel": "mentions",
+   "issue": "재건축·재개발",
+   "platform": "facebook",
+   "date": "2026-10-18",
+   "url": "https://www.facebook.com/ohsehoon4u/posts/pfbid0kLTAq3pVELaCWDVtLd8LY6ZBQEM5ePVS85Tay6tJve855ExZh7Rs1Q18MMzwVqAXl"
+  },
+  {
+   "from_": "정의당",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "AI규제",
+   "platform": "instagram",
+   "date": "2026-01-23",
+   "url": "https://www.instagram.com/p/DT1x_WJEgxa/"
+  },
+  {
+   "from_": "이상휘",
+   "to": "김민전",
+   "rel": "mentions",
+   "issue": "플랫폼규제",
+   "platform": "facebook",
+   "date": "2026-11-06",
+   "url": "https://www.facebook.com/shonlee63/posts/pfbid0cnCkP6LdMNkXYnPTMbBnkPGipyvDsQzB2jqNaU1tpMxswaNbWPtDXmhiJWpoAiLTl"
+  },
+  {
+   "from_": "테넌트뉴스",
+   "to": "김민전",
+   "rel": "mentions",
+   "issue": "플랫폼규제",
+   "platform": "instagram",
+   "date": "2026-11-07",
+   "url": "https://www.instagram.com/p/DfZ4i-QGh-e/"
   }
  ],
  "totals": {
-  "posts": 4695,
+  "posts": 4715,
   "channels": 12,
   "collecting": 4,
-  "edges": 3661,
-  "generatedAt": "2026-12-30 12:54 KST",
-  "last_delta_note": "2026-12-30 12:54 KST {'instagram': 17, 'threads': 2, 'facebook': 1} 신규 20건(탄소중립·배출권7·노동/최저임금5·건강보험·의료개혁5·재건축·재개발 규제1·AI 규제1·플랫폼 규제1), 언급간선 +5, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3675,
+  "generatedAt": "2026-12-30 13:54 KST",
+  "last_delta_note": "2026-12-30 13:54 KST {'facebook': 9, 'instagram': 9, 'threads': 2} 신규 20건(탄소중립·배출권4·노동·최저임금4·건강보험·의료개혁4·재건축·재개발3·AI규제3·플랫폼규제2), 언급간선 +14, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
