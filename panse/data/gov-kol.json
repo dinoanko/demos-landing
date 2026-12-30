@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-30 20:54 KST",
-  "total_rows": 3131,
+  "generatedAt": "2026-12-30 21:54 KST",
+  "total_rows": 3151,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 2236,
+   "현직-실무": 2256,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 2768,
-  "current_total": 2771
+  "current_with_source": 2788,
+  "current_total": 2791
  },
  "people": [
   {
@@ -37750,6 +37750,246 @@
    "contact": "",
    "note": "2026-12-30 뉴시스 [인사]청주시; 4급 전보; 대구시 잔여 마감 후 같은 날 기사 미적재 4급 앞 순서 채택; 원문 대조 완료",
    "from_file": "2026-12-30-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박찬규",
+   "org": "청주시",
+   "title": "환경관리본부장",
+   "layer": "현직-실무",
+   "issue": "환경관리",
+   "source_url": "https://mobile.newsis.com/view/NISX20261230_0003929897",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]청주시; 4급 전보; 잔여 큐 채택",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안용혁",
+   "org": "청주시",
+   "title": "도서관평생학습본부장",
+   "layer": "현직-실무",
+   "issue": "도서관·평생학습",
+   "source_url": "https://mobile.newsis.com/view/NISX20261230_0003929897",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]청주시; 4급 전보; 잔여 큐 채택",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김성란",
+   "org": "청주시",
+   "title": "청원구청장",
+   "layer": "현직-실무",
+   "issue": "청원구 행정",
+   "source_url": "https://mobile.newsis.com/view/NISX20261230_0003929897",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]청주시; 4급 전보; 잔여 큐 채택",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "남석화",
+   "org": "청주시",
+   "title": "청주시의회 파견",
+   "layer": "현직-실무",
+   "issue": "의회 파견",
+   "source_url": "https://mobile.newsis.com/view/NISX20261230_0003929897",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]청주시; 4급 전보(청주시의회 파견); 잔여 큐 채택",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "양재숙",
+   "org": "청주시",
+   "title": "상당보건소장",
+   "layer": "현직-실무",
+   "issue": "보건",
+   "source_url": "https://mobile.newsis.com/view/NISX20261230_0003929897",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]청주시; 4급 임용(일반임기제); 잔여 큐 채택",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김경희",
+   "org": "청주시",
+   "title": "서원보건소장",
+   "layer": "현직-실무",
+   "issue": "보건",
+   "source_url": "https://mobile.newsis.com/view/NISX20261230_0003929897",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]청주시; 4급 임용(일반임기제); 잔여 큐 채택",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박광희",
+   "org": "광명시",
+   "title": "교통국장",
+   "layer": "현직-실무",
+   "issue": "교통",
+   "source_url": "https://mobile.newsis.com/view/NISX20261230_0003930251",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]광명시; 4급 전보",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "강원식",
+   "org": "광명시",
+   "title": "행정안전국장",
+   "layer": "현직-실무",
+   "issue": "행정안전",
+   "source_url": "https://mobile.newsis.com/view/NISX20261230_0003930251",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]광명시; 4급 승진",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이길주",
+   "org": "광명시",
+   "title": "균형발전국장",
+   "layer": "현직-실무",
+   "issue": "균형발전",
+   "source_url": "https://mobile.newsis.com/view/NISX20261230_0003930251",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]광명시; 4급 승진",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "손기철",
+   "org": "괴산군",
+   "title": "농업환경국장",
+   "layer": "현직-실무",
+   "issue": "농업환경",
+   "source_url": "https://mobile.newsis.com/view/NISX20261230_0003930289",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]괴산군; 4급 승진",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "장병란",
+   "org": "괴산군",
+   "title": "행정복지국장",
+   "layer": "현직-실무",
+   "issue": "행정복지",
+   "source_url": "https://mobile.newsis.com/view/NISX20261230_0003930289",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]괴산군; 4급 승진",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이남주",
+   "org": "괴산군",
+   "title": "기획문화국장",
+   "layer": "현직-실무",
+   "issue": "기획문화",
+   "source_url": "https://mobile.newsis.com/view/NISX20261230_0003930289",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]괴산군; 4급 전보",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조태승",
+   "org": "괴산군",
+   "title": "안전경제국장",
+   "layer": "현직-실무",
+   "issue": "안전경제",
+   "source_url": "https://mobile.newsis.com/view/NISX20261230_0003930289",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]괴산군; 4급 전보",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정태환",
+   "org": "영천시",
+   "title": "미래성장국장",
+   "layer": "현직-실무",
+   "issue": "미래성장",
+   "source_url": "https://tk.newdaily.co.kr/site/data/html/2026/12/30/2026123050401.html",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴데일리 [인사]영천시; 4급 승진",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이현덕",
+   "org": "영천시",
+   "title": "도시건설국장",
+   "layer": "현직-실무",
+   "issue": "도시건설",
+   "source_url": "https://tk.newdaily.co.kr/site/data/html/2026/12/30/2026123050401.html",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴데일리 [인사]영천시; 4급 승진",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박상은",
+   "org": "영천시",
+   "title": "농업기술센터소장",
+   "layer": "현직-실무",
+   "issue": "농업기술",
+   "source_url": "https://tk.newdaily.co.kr/site/data/html/2026/12/30/2026123050401.html",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴데일리 [인사]영천시; 직위승진(국장급)",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "신숙경",
+   "org": "영천시",
+   "title": "보건소장",
+   "layer": "현직-실무",
+   "issue": "보건",
+   "source_url": "https://tk.newdaily.co.kr/site/data/html/2026/12/30/2026123050401.html",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴데일리 [인사]영천시; 개방형직위 신규임용(국장급)",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정유찬",
+   "org": "영천시",
+   "title": "농축산환경국장",
+   "layer": "현직-실무",
+   "issue": "농축산환경",
+   "source_url": "https://tk.newdaily.co.kr/site/data/html/2026/12/30/2026123050401.html",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴데일리 [인사]영천시; 국장 전보",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조분태",
+   "org": "영천시",
+   "title": "행정지원국장",
+   "layer": "현직-실무",
+   "issue": "행정지원",
+   "source_url": "https://tk.newdaily.co.kr/site/data/html/2026/12/30/2026123050401.html",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴데일리 [인사]영천시; 국장 전보",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "천미경",
+   "org": "제천시",
+   "title": "보건소장",
+   "layer": "현직-실무",
+   "issue": "보건",
+   "source_url": "https://mobile.newsis.com/view/NISX20261230_0003930077",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]제천시; 4급 승진",
+   "from_file": "2026-12-30-2154swarm-govkol-rows.csv"
   }
  ]
 }
