@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 02:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 02:54 KST 델타 +20건 병합(4955→4975), 언급간선 +10, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 03:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 03:54 KST 델타 +20건 병합(4975→4995), 언급간선 +9, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 691,
+   "collected": 692,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3092,
+   "collected": 3109,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1057,
+   "collected": 1059,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -5350,19 +5350,19 @@
   },
   {
    "issue": "플랫폼 규제",
-   "posts": 13,
+   "posts": 14,
    "platforms": {
     "threads": 2,
     "facebook": 3,
-    "instagram": 8
+    "instagram": 9
    },
    "stance": {
     "우려": 2,
     "반대": 1,
-    "해설": 10
+    "해설": 11
    },
-   "likes_known": 4279,
-   "comments_known": 191,
+   "likes_known": 5779,
+   "comments_known": 561,
    "top": [
     {
      "id": "delta-0454-020",
@@ -90124,6 +90124,344 @@
    "mentions": [],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-001",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "author": "대한민국 정부",
+   "date": "2026-12-29",
+   "title": "2027 인구정책 국민연금 관련 정부 안내 이미지",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 120,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DhhyELchfaR/",
+   "mentions": [
+    "대한민국 정부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-002",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "author": "말이애오",
+   "date": "2026-12-10",
+   "title": "국민연금 관련 연단 발언 사진 게시물",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 160,
+   "comments": 110,
+   "url": "https://www.instagram.com/p/DgwIpSuvmpf/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-003",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "author": "청년스피릿",
+   "date": "2025-06-29",
+   "title": "배달노동자 사진 게시물",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1500,
+   "comments": 370,
+   "url": "https://www.instagram.com/p/DLduUMth31G/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-004",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "자유대한민국",
+   "date": "2026-03-10",
+   "title": "노란봉투법 시행 첫날 SBS 뉴스 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1400,
+   "comments": 170,
+   "url": "https://www.instagram.com/reel/DVtR7dnE-5J/",
+   "mentions": [
+    "SBS"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-005",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "내시십분",
+   "date": "2025-08-27",
+   "title": "노란봉투법 브리핑 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1700,
+   "comments": 73,
+   "url": "https://www.instagram.com/reel/DN2OGJm3pbL/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-006",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "한국의목소리",
+   "date": "2025-08-20",
+   "title": "노란봉투법 비판 미리보기 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1400,
+   "comments": 92,
+   "url": "https://www.instagram.com/reel/DNj-gbiTncF/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-007",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "니니하우스",
+   "date": "2025-08-25",
+   "title": "노란봉투법 관련 일상 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 880,
+   "comments": 95,
+   "url": "https://www.instagram.com/reel/DNxoF5sZuGe/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-008",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "표현의자유",
+   "date": "2026-04-21",
+   "title": "노동 시위 현장 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2600,
+   "comments": 170,
+   "url": "https://www.instagram.com/reel/DXYnAbxEjzE/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-009",
+   "issue": "AI 규제",
+   "platform": "instagram",
+   "author": "Limitless | 리미트리스",
+   "date": "2025-12-18",
+   "title": "AI 일러스트 게시물",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1000,
+   "comments": 9,
+   "url": "https://www.instagram.com/p/DSZqWIgEWIE/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-010",
+   "issue": "AI 규제",
+   "platform": "instagram",
+   "author": "자기객관화",
+   "date": "2025-12-30",
+   "title": "국회 본회의장 사진 게시물",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 110,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DS4clybk6yv/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-011",
+   "issue": "AI 규제",
+   "platform": "threads",
+   "author": "윤희정",
+   "date": "2026-12-09",
+   "title": "AI 정책 권고 발표 사진 게시물",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 26,
+   "comments": 3,
+   "url": "https://www.threads.com/@yunhuijeong.560895/post/DgtAubTE6Ob",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-012",
+   "issue": "AI 규제",
+   "platform": "instagram",
+   "author": "lensmag 렌즈매거진",
+   "date": "2025-12-15",
+   "title": "국회 본회의장 사진 게시물",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2100,
+   "comments": 250,
+   "url": "https://www.instagram.com/p/DSRfkE7j7PU/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-013",
+   "issue": "AI 규제",
+   "platform": "instagram",
+   "author": "한국법제연구원",
+   "date": "2025-06-24",
+   "title": "AI 관련 영상보고서 홍보 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 15,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DLQ_OWxTpke/",
+   "mentions": [
+    "한국법제연구원"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-014",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "신한은행",
+   "date": "2025-07-11",
+   "title": "6.27 부동산 대책 요약 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 730,
+   "comments": 900,
+   "url": "https://www.instagram.com/p/DL9cMIATaNM/",
+   "mentions": [
+    "신한은행"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-015",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "대한민국 정부",
+   "date": "2025-10-15",
+   "title": "부동산 정책 정부 안내 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 240,
+   "comments": 19,
+   "url": "https://www.instagram.com/p/DP0jYulkn51/",
+   "mentions": [
+    "대한민국 정부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-016",
+   "issue": "부동산 규제",
+   "platform": "facebook",
+   "author": "오세훈",
+   "date": "2026-07-22",
+   "title": "부동산 기사 스크린샷 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1400,
+   "comments": 140,
+   "url": "https://www.facebook.com/ohsehoon4you/posts/pfbid0D1JPzWPThNtKaFjbGWbUcLVCKET7JHgLdk7Nsxe2Gzdn9HdyRXaFWnAob1xifjFHl",
+   "mentions": [
+    "연합뉴스"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-017",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "경린이의 경제공부 | 경제툰",
+   "date": "2026-08-02",
+   "title": "부동산 집값 잡기 애니메이션 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 13000,
+   "comments": 550,
+   "url": "https://www.instagram.com/reel/Dbh8qC4PdBK/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-018",
+   "issue": "부동산 규제",
+   "platform": "facebook",
+   "author": "이준석",
+   "date": "2026-07-20",
+   "title": "부동산 정책 비판 텍스트 게시물",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1100,
+   "comments": 91,
+   "url": "https://www.facebook.com/junseokandylee/posts/pfbid02SvBvor8gFmLVkYpLECFPLJT7PgHjbZuXKdbRHm1K6sYfRo1S7uNzRc6VY1pGW46cl",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-019",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "박상우 | 우리의 부동산",
+   "date": "2026-07-11",
+   "title": "주택담보대출 규제 변화 해설 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1300,
+   "comments": 160,
+   "url": "https://www.instagram.com/p/DaoPvhwE_rZ/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-020",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2026-07-21",
+   "title": "분당 아파트 매각 논란 뉴스 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2500,
+   "comments": 1000,
+   "url": "https://www.instagram.com/reel/DbC-7-OE_kg/",
+   "mentions": [
+    "JTBC"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -124353,14 +124691,95 @@
    "platform": "instagram",
    "date": "2025-04-04",
    "url": "https://www.instagram.com/p/DIBHcHMycmW/"
+  },
+  {
+   "from_": "대한민국 정부",
+   "to": "대한민국 정부",
+   "rel": "mentions",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "date": "2026-12-29",
+   "url": "https://www.instagram.com/p/DhhyELchfaR/"
+  },
+  {
+   "from_": "자유대한민국",
+   "to": "SBS",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "date": "2026-03-10",
+   "url": "https://www.instagram.com/reel/DVtR7dnE-5J/"
+  },
+  {
+   "from_": "자기객관화",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "AI 규제",
+   "platform": "instagram",
+   "date": "2025-12-30",
+   "url": "https://www.instagram.com/p/DS4clybk6yv/"
+  },
+  {
+   "from_": "lensmag 렌즈매거진",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "AI 규제",
+   "platform": "instagram",
+   "date": "2025-12-15",
+   "url": "https://www.instagram.com/p/DSRfkE7j7PU/"
+  },
+  {
+   "from_": "한국법제연구원",
+   "to": "한국법제연구원",
+   "rel": "mentions",
+   "issue": "AI 규제",
+   "platform": "instagram",
+   "date": "2025-06-24",
+   "url": "https://www.instagram.com/p/DLQ_OWxTpke/"
+  },
+  {
+   "from_": "신한은행",
+   "to": "신한은행",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "date": "2025-07-11",
+   "url": "https://www.instagram.com/p/DL9cMIATaNM/"
+  },
+  {
+   "from_": "대한민국 정부",
+   "to": "대한민국 정부",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "date": "2025-10-15",
+   "url": "https://www.instagram.com/p/DP0jYulkn51/"
+  },
+  {
+   "from_": "오세훈",
+   "to": "연합뉴스",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "facebook",
+   "date": "2026-07-22",
+   "url": "https://www.facebook.com/ohsehoon4you/posts/pfbid0D1JPzWPThNtKaFjbGWbUcLVCKET7JHgLdk7Nsxe2Gzdn9HdyRXaFWnAob1xifjFHl"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "JTBC",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "date": "2026-07-21",
+   "url": "https://www.instagram.com/reel/DbC-7-OE_kg/"
   }
  ],
  "totals": {
-  "posts": 4975,
+  "posts": 4995,
   "channels": 12,
   "collecting": 4,
-  "edges": 3803,
-  "generatedAt": "2026-12-31 02:54 KST",
-  "last_delta_note": "2026-12-31 02:54 KST {'instagram': 19, 'threads': 1} 신규 20건(전세사기특별법5·최저임금5·국민연금개혁6·플랫폼규제4), 언급간선 +10, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3812,
+  "generatedAt": "2026-12-31 03:54 KST",
+  "last_delta_note": "2026-12-31 03:54 KST {'instagram': 17, 'threads': 1, 'facebook': 2} 신규 20건(부동산규제7·노란봉투법5·AI규제5·국민연금개혁2·플랫폼규제1), 언급간선 +9, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
