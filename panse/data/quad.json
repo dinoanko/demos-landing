@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31 00:54 KST",
+ "generatedAt": "2026-12-31 01:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1821,6 +1821,13 @@
   "hosts": 3,
   "edge_candidate_rows": 21,
   "date_empty": 5,
+  "live_edges_delta": 0
+ },
+ "hostCensus0154_1231": {
+  "note": "주소확보 층 rank3543 한지나라공예문화협회 hanjiworld.org + rank3553 대구행복한미래재단 dg-hf.org + rank3743 한국자유총연맹대구광역시지부 koreaff.or.kr. 확인 13행/부분 8행, 게시판 분모 미추출(전수 아님), 간선 후보 21행 후보층 본간선 합산 금지. source_date 빈칸 12/21. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 21,
+  "date_empty": 12,
   "live_edges_delta": 0
  }
 }
