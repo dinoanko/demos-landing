@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 05:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 05:54 KST 델타 +20건 병합(5015→5035), 언급간선 +17, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 06:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 06:54 KST 델타 +20건 병합(5035→5055), 언급간선 +19, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 693,
+   "collected": 695,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3141,
+   "collected": 3156,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1064,
+   "collected": 1067,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -392,10 +392,10 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 225,
+   "posts": 227,
    "platforms": {
-    "instagram": 150,
-    "facebook": 46,
+    "instagram": 151,
+    "facebook": 47,
     "threads": 28,
     "youtube": 1
    },
@@ -403,13 +403,13 @@
     "neutral": 18,
     "concern": 21,
     "찬성": 6,
-    "해설": 94,
+    "해설": 96,
     "우려": 81,
     "중립": 4,
     "반대": 1
    },
-   "likes_known": 152043,
-   "comments_known": 11610,
+   "likes_known": 152150,
+   "comments_known": 11613,
    "top": [
     {
      "id": "soc-0026",
@@ -624,9 +624,9 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 156,
+   "posts": 157,
    "platforms": {
-    "instagram": 91,
+    "instagram": 92,
     "facebook": 41,
     "threads": 21,
     "youtube": 3
@@ -637,14 +637,14 @@
     "concern": 9,
     "against": 6,
     "반대": 5,
-    "해설": 65,
+    "해설": 66,
     "찬성": 24,
     "explain": 5,
     "우려": 22,
     "중립": 3
    },
-   "likes_known": 31479,
-   "comments_known": 2534,
+   "likes_known": 33379,
+   "comments_known": 2754,
    "top": [
     {
      "id": "soc-2054-022",
@@ -3784,25 +3784,25 @@
   },
   {
    "issue": "반도체·산업정책",
-   "posts": 109,
+   "posts": 113,
    "platforms": {
-    "facebook": 43,
-    "instagram": 50,
+    "facebook": 44,
+    "instagram": 53,
     "threads": 16
    },
    "stance": {
     "for": 2,
     "neutral": 21,
     "concern": 5,
-    "찬성": 10,
-    "해설": 36,
-    "우려": 20,
+    "찬성": 11,
+    "해설": 37,
+    "우려": 22,
     "support": 1,
     "중립": 9,
     "반대": 5
    },
-   "likes_known": 48256,
-   "comments_known": 6569,
+   "likes_known": 48343,
+   "comments_known": 6576,
    "top": [
     {
      "id": "soc-1454-038",
@@ -91152,6 +91152,360 @@
    "mentions": [],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-001",
+   "issue": "의료개혁·의대증원",
+   "platform": "instagram",
+   "author": "대한의사협회",
+   "date": "2025-05-09",
+   "title": "대한의사협회 회장 공식 입장 발표 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 11,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DJagUXNPV7M/",
+   "mentions": [
+    "대한의사협회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-002",
+   "issue": "의료개혁·의대증원",
+   "platform": "threads",
+   "author": "김대철",
+   "date": "2026-01-28",
+   "title": "의대증원 담론 변화 비판 글",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 190,
+   "comments": 12,
+   "url": "https://www.threads.com/@freehand07/post/DUC8J67kwlm",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-003",
+   "issue": "의료개혁·의대증원",
+   "platform": "instagram",
+   "author": "의협신문 뉴스",
+   "date": "2025-12-02",
+   "title": "대한의사협회 비상대책위원회 대변인 브리핑 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 65,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DRvgdRzjuB-/",
+   "mentions": [
+    "대한의사협회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-004",
+   "issue": "의료개혁·의대증원",
+   "platform": "instagram",
+   "author": "대한민국 보건복지부(복지부)",
+   "date": "2025-01-15",
+   "title": "교육부 장관 대국민 담화 영상 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 89,
+   "comments": 10,
+   "url": "https://www.instagram.com/reel/DE1cw2az1AF/",
+   "mentions": [
+    "보건복지부",
+    "교육부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-005",
+   "issue": "의료개혁·의대증원",
+   "platform": "instagram",
+   "author": "서미화",
+   "date": "2026-02-10",
+   "title": "전남국립의대 추진 성과 홍보 영상",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 170,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DUkVzTADQHB/",
+   "mentions": [
+    "서미화"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-006",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "산업통상부(산업부)",
+   "date": "2025-03-11",
+   "title": "반도체 연구개발 근로시간 개선 간담회 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 34,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DHDMRMevGH_/",
+   "mentions": [
+    "산업통상부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-007",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "정보공장",
+   "date": "2026-06-24",
+   "title": "광주전남·용인 반도체 클러스터 과제 분석 카드뉴스",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DZ9rgxSDzJ-/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-008",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "알파경제",
+   "date": "2026-02-12",
+   "title": "용인 반도체 클러스터 전력공급 한계 보도 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DUpoCQKD-4k/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-009",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "layer 레이어",
+   "date": "2026-07-08",
+   "title": "방송미디어통신위원회 플랫폼 지정 관련 게시물",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1900,
+   "comments": 220,
+   "url": "https://www.instagram.com/p/Dahjne8kY0r/",
+   "mentions": [
+    "방송미디어통신위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-010",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "author": "염태영",
+   "date": "2026-01-19",
+   "title": "라이더유니온 감사패 전달 행사 게시물",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 80,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DTr4G8BErdw/",
+   "mentions": [
+    "염태영"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-011",
+   "issue": "딥페이크 규제",
+   "platform": "instagram",
+   "author": "김종철 방송미디어통신위원회 위원장",
+   "date": "2026-06-25",
+   "title": "AI 딥페이크 탐지·분석모델 현장 활용 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 16,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DaAPdLZS_Fz/",
+   "mentions": [
+    "방송미디어통신위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-012",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "author": "대한민국 개인정보보호위원회",
+   "date": "2026-06-22",
+   "title": "쿠팡 개인정보 유출 집단분쟁조정 추가 신청 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 7,
+   "comments": 1,
+   "url": "https://www.facebook.com/pipc.go.kr/posts/pfbid0Jw1RB15ecNHGiAfLxrKg4fvo4XR6q5xKNUy1UazC6sQWbxyXV6aLgQ8ehkZJKBu1l",
+   "mentions": [
+    "개인정보보호위원회",
+    "쿠팡"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-013",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "이해민",
+   "date": "2026-07-28",
+   "title": "국회 개인정보 관련 회의 게시물",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 100,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DbVTAQzmpEa/",
+   "mentions": [
+    "이해민"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-014",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "김성원",
+   "date": "2026-11-23",
+   "title": "반도체 미래 로드맵·인프라 전략 정책세미나 게시물",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 51,
+   "comments": 7,
+   "url": "https://www.facebook.com/kimsw910/posts/pfbid0cknwyxTXxZKoKewvkJ3rsfongu4L6fWJAbWHZ1o6RLEkQQ4Gg7hXWwHDPo4WLL3Xl",
+   "mentions": [
+    "김성원",
+    "주호영",
+    "국민의힘"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-015",
+   "issue": "상법개정·주주권",
+   "platform": "facebook",
+   "author": "오기형",
+   "date": "2026-09-10",
+   "title": "2차 상법 개정 시행과 이사회 개편 안내 글",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 63,
+   "comments": 1,
+   "url": "https://www.facebook.com/OH.GiHyoung/posts/pfbid0ifVTAxUr6uFxBT4pH9rU3SakpqW1J1XUm43fiNmabHATEafKtVNLbEgx73CyaNTJl",
+   "mentions": [
+    "오기형"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-016",
+   "issue": "상법개정·주주권",
+   "platform": "instagram",
+   "author": "한민수",
+   "date": "2025-08-25",
+   "title": "상법 일부개정법률안 표결 현장 게시물",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 150,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DNwl8e55Ith/",
+   "mentions": [
+    "한민수"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-017",
+   "issue": "상법개정·주주권",
+   "platform": "instagram",
+   "author": "동아일보",
+   "date": "2025-08-28",
+   "title": "기업 지배구조 상법 개정 2탄 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DN4r0D6iML-/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-018",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "author": "성동구청 공식 인스타그램",
+   "date": "2025-04-25",
+   "title": "성동 땡겨요 공공배달앱 안내 카드뉴스",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 49,
+   "comments": 5,
+   "url": "https://www.instagram.com/p/DI2kRUcSAeH/",
+   "mentions": [
+    "성동구청"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-019",
+   "issue": "딥페이크 규제",
+   "platform": "instagram",
+   "author": "제18기 법무부 저스티스 서포터스 [법익인간]",
+   "date": "2025-05-31",
+   "title": "딥페이크 범죄 예방 인터뷰 카드뉴스",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 45,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DKUKNN1hPp2/",
+   "mentions": [
+    "법무부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-020",
+   "issue": "상법개정·주주권",
+   "platform": "threads",
+   "author": "라운드메이트",
+   "date": "2026-12-24",
+   "title": "집중투표제·감사위원 분리선출 의무화 해설 글",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@roundmate78/post/DhUB8oHoyQY",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -125705,14 +126059,185 @@
    "platform": "instagram",
    "date": "2025-02-24",
    "url": "https://www.instagram.com/reel/DGcW7-wtP-P/"
+  },
+  {
+   "from_": "대한의사협회",
+   "to": "대한의사협회",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원",
+   "platform": "instagram",
+   "date": "2025-05-09",
+   "url": "https://www.instagram.com/reel/DJagUXNPV7M/"
+  },
+  {
+   "from_": "의협신문 뉴스",
+   "to": "대한의사협회",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원",
+   "platform": "instagram",
+   "date": "2025-12-02",
+   "url": "https://www.instagram.com/reel/DRvgdRzjuB-/"
+  },
+  {
+   "from_": "대한민국 보건복지부(복지부)",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원",
+   "platform": "instagram",
+   "date": "2025-01-15",
+   "url": "https://www.instagram.com/reel/DE1cw2az1AF/"
+  },
+  {
+   "from_": "대한민국 보건복지부(복지부)",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원",
+   "platform": "instagram",
+   "date": "2025-01-15",
+   "url": "https://www.instagram.com/reel/DE1cw2az1AF/"
+  },
+  {
+   "from_": "서미화",
+   "to": "서미화",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원",
+   "platform": "instagram",
+   "date": "2026-02-10",
+   "url": "https://www.instagram.com/reel/DUkVzTADQHB/"
+  },
+  {
+   "from_": "산업통상부(산업부)",
+   "to": "산업통상부",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "date": "2025-03-11",
+   "url": "https://www.instagram.com/p/DHDMRMevGH_/"
+  },
+  {
+   "from_": "layer 레이어",
+   "to": "방송미디어통신위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-07-08",
+   "url": "https://www.instagram.com/p/Dahjne8kY0r/"
+  },
+  {
+   "from_": "염태영",
+   "to": "염태영",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "date": "2026-01-19",
+   "url": "https://www.instagram.com/p/DTr4G8BErdw/"
+  },
+  {
+   "from_": "김종철 방송미디어통신위원회 위원장",
+   "to": "방송미디어통신위원회",
+   "rel": "mentions",
+   "issue": "딥페이크 규제",
+   "platform": "instagram",
+   "date": "2026-06-25",
+   "url": "https://www.instagram.com/p/DaAPdLZS_Fz/"
+  },
+  {
+   "from_": "대한민국 개인정보보호위원회",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "date": "2026-06-22",
+   "url": "https://www.facebook.com/pipc.go.kr/posts/pfbid0Jw1RB15ecNHGiAfLxrKg4fvo4XR6q5xKNUy1UazC6sQWbxyXV6aLgQ8ehkZJKBu1l"
+  },
+  {
+   "from_": "대한민국 개인정보보호위원회",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "date": "2026-06-22",
+   "url": "https://www.facebook.com/pipc.go.kr/posts/pfbid0Jw1RB15ecNHGiAfLxrKg4fvo4XR6q5xKNUy1UazC6sQWbxyXV6aLgQ8ehkZJKBu1l"
+  },
+  {
+   "from_": "이해민",
+   "to": "이해민",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-07-28",
+   "url": "https://www.instagram.com/p/DbVTAQzmpEa/"
+  },
+  {
+   "from_": "김성원",
+   "to": "김성원",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-11-23",
+   "url": "https://www.facebook.com/kimsw910/posts/pfbid0cknwyxTXxZKoKewvkJ3rsfongu4L6fWJAbWHZ1o6RLEkQQ4Gg7hXWwHDPo4WLL3Xl"
+  },
+  {
+   "from_": "김성원",
+   "to": "주호영",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-11-23",
+   "url": "https://www.facebook.com/kimsw910/posts/pfbid0cknwyxTXxZKoKewvkJ3rsfongu4L6fWJAbWHZ1o6RLEkQQ4Gg7hXWwHDPo4WLL3Xl"
+  },
+  {
+   "from_": "김성원",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-11-23",
+   "url": "https://www.facebook.com/kimsw910/posts/pfbid0cknwyxTXxZKoKewvkJ3rsfongu4L6fWJAbWHZ1o6RLEkQQ4Gg7hXWwHDPo4WLL3Xl"
+  },
+  {
+   "from_": "오기형",
+   "to": "오기형",
+   "rel": "mentions",
+   "issue": "상법개정·주주권",
+   "platform": "facebook",
+   "date": "2026-09-10",
+   "url": "https://www.facebook.com/OH.GiHyoung/posts/pfbid0ifVTAxUr6uFxBT4pH9rU3SakpqW1J1XUm43fiNmabHATEafKtVNLbEgx73CyaNTJl"
+  },
+  {
+   "from_": "한민수",
+   "to": "한민수",
+   "rel": "mentions",
+   "issue": "상법개정·주주권",
+   "platform": "instagram",
+   "date": "2025-08-25",
+   "url": "https://www.instagram.com/p/DNwl8e55Ith/"
+  },
+  {
+   "from_": "성동구청 공식 인스타그램",
+   "to": "성동구청",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "date": "2025-04-25",
+   "url": "https://www.instagram.com/p/DI2kRUcSAeH/"
+  },
+  {
+   "from_": "제18기 법무부 저스티스 서포터스 [법익인간]",
+   "to": "법무부",
+   "rel": "mentions",
+   "issue": "딥페이크 규제",
+   "platform": "instagram",
+   "date": "2025-05-31",
+   "url": "https://www.instagram.com/p/DKUKNN1hPp2/"
   }
  ],
  "totals": {
-  "posts": 5035,
+  "posts": 5055,
   "channels": 12,
   "collecting": 4,
-  "edges": 3839,
-  "generatedAt": "2026-12-31 05:54 KST",
-  "last_delta_note": "2026-12-31 05:54 KST {'instagram': 17, 'youtube': 2, 'facebook': 1} 신규 20건(의료개혁4·반도체4·상법3·플랫폼2·배달앱2·딥페이크2·기타3), 언급간선 +17, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3858,
+  "generatedAt": "2026-12-31 06:54 KST",
+  "last_delta_note": "2026-12-31 06:54 KST {'instagram': 15, 'threads': 2, 'facebook': 3} 신규 20건(의료개혁5·반도체4·상법4·배달앱2·딥페이크2·개인정보2·플랫폼1), 언급간선 +19, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
