@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30 09:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 09:54 KST 델타 +20건 병합(4615→4635), 언급간선 +19, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-30 10:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 10:54 KST 델타 +20건 병합(4635→4655), 언급간선 +10, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 622,
+   "collected": 629,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2880,
+   "collected": 2887,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 998,
+   "collected": 1004,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,10 +102,10 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 291,
+   "posts": 293,
    "platforms": {
-    "facebook": 71,
-    "instagram": 175,
+    "facebook": 72,
+    "instagram": 176,
     "threads": 36,
     "youtube": 9
    },
@@ -114,14 +114,14 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 117,
+    "해설": 118,
     "우려": 73,
     "반대": 8,
-    "찬성": 13,
+    "찬성": 14,
     "중립": 1
    },
-   "likes_known": 38470,
-   "comments_known": 3994,
+   "likes_known": 38673,
+   "comments_known": 4008,
    "top": [
     {
      "id": "soc-2914",
@@ -392,9 +392,9 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 207,
+   "posts": 208,
    "platforms": {
-    "instagram": 141,
+    "instagram": 142,
     "facebook": 43,
     "threads": 22,
     "youtube": 1
@@ -404,12 +404,12 @@
     "concern": 21,
     "찬성": 6,
     "해설": 86,
-    "우려": 71,
+    "우려": 72,
     "중립": 4,
     "반대": 1
    },
-   "likes_known": 128184,
-   "comments_known": 10486,
+   "likes_known": 128274,
+   "comments_known": 10490,
    "top": [
     {
      "id": "soc-0026",
@@ -1521,24 +1521,24 @@
   },
   {
    "issue": "딥페이크 규제(신규 후보)",
-   "posts": 54,
+   "posts": 55,
    "platforms": {
     "instagram": 44,
-    "threads": 6,
+    "threads": 7,
     "facebook": 4
    },
    "stance": {
     "concern": 6,
     "neutral": 8,
     "해설": 20,
-    "우려": 5,
+    "우려": 6,
     "찬성": 3,
     "explain": 2,
     "for": 7,
     "중립": 3
    },
    "likes_known": 19017,
-   "comments_known": 1062,
+   "comments_known": 1064,
    "top": [
     {
      "id": "soc-1179",
@@ -1737,24 +1737,24 @@
   },
   {
    "issue": "연금개혁(신규 후보)",
-   "posts": 64,
+   "posts": 68,
    "platforms": {
     "instagram": 52,
-    "facebook": 6,
+    "facebook": 10,
     "threads": 6
    },
    "stance": {
     "concern": 4,
     "neutral": 14,
-    "해설": 28,
+    "해설": 32,
     "우려": 9,
     "support": 5,
     "oppose": 1,
     "찬성": 2,
     "반대": 1
    },
-   "likes_known": 63549,
-   "comments_known": 6054,
+   "likes_known": 63579,
+   "comments_known": 6056,
    "top": [
     {
      "id": "soc-1754-079",
@@ -2621,11 +2621,11 @@
   },
   {
    "issue": "재건축·재개발 규제(신규 후보)",
-   "posts": 59,
+   "posts": 63,
    "platforms": {
     "instagram": 39,
     "facebook": 6,
-    "threads": 14
+    "threads": 18
    },
    "stance": {
     "for": 4,
@@ -2633,7 +2633,7 @@
     "concern": 2,
     "찬성": 6,
     "우려": 2,
-    "해설": 19,
+    "해설": 23,
     "support": 7,
     "oppose": 1
    },
@@ -3783,25 +3783,25 @@
   },
   {
    "issue": "반도체·산업정책",
-   "posts": 60,
+   "posts": 66,
    "platforms": {
-    "facebook": 30,
-    "instagram": 21,
-    "threads": 9
+    "facebook": 31,
+    "instagram": 24,
+    "threads": 11
    },
    "stance": {
     "for": 2,
     "neutral": 21,
     "concern": 5,
-    "찬성": 7,
-    "해설": 8,
-    "우려": 5,
+    "찬성": 8,
+    "해설": 11,
+    "우려": 7,
     "support": 1,
     "중립": 9,
     "반대": 2
    },
-   "likes_known": 28103,
-   "comments_known": 4635,
+   "likes_known": 28858,
+   "comments_known": 4670,
    "top": [
     {
      "id": "soc-1454-038",
@@ -4012,10 +4012,10 @@
   },
   {
    "issue": "상속세·세제개편(신규 후보)",
-   "posts": 40,
+   "posts": 41,
    "platforms": {
     "threads": 11,
-    "instagram": 16,
+    "instagram": 17,
     "facebook": 13
    },
    "stance": {
@@ -4024,11 +4024,11 @@
     "against": 1,
     "찬성": 3,
     "해설": 7,
-    "우려": 1,
+    "우려": 2,
     "support": 1
    },
-   "likes_known": 15018,
-   "comments_known": 1825,
+   "likes_known": 15218,
+   "comments_known": 1871,
    "top": [
     {
      "id": "soc-1691",
@@ -4608,9 +4608,9 @@
   },
   {
    "issue": "AI 저작권(신규 후보)",
-   "posts": 40,
+   "posts": 41,
    "platforms": {
-    "instagram": 29,
+    "instagram": 30,
     "facebook": 6,
     "threads": 5
    },
@@ -4620,12 +4620,12 @@
     "for": 1,
     "찬성": 2,
     "해설": 6,
-    "우려": 1,
+    "우려": 2,
     "반대": 2,
     "oppose": 4
    },
-   "likes_known": 150842,
-   "comments_known": 4568,
+   "likes_known": 151942,
+   "comments_known": 4624,
    "top": [
     {
      "id": "soc-0627",
@@ -84372,6 +84372,345 @@
    "mentions": [],
    "checked": "2026-12-30",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-001",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "김경진 변호사",
+   "date": "2026-05-14",
+   "title": "소규모 카페·음식점 중대재해처벌법 적용 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 160,
+   "comments": 10,
+   "url": "https://www.instagram.com/reel/DYTwL37Buaf/",
+   "mentions": [
+    "법무법인 초원"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-002",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "정의당",
+   "date": "2026-10-02",
+   "title": "산업안전보건법 개정안 통과 환영",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 43,
+   "comments": 4,
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid02p1sDwRTUcdcVHDCS4cbSvhsuZqqfrmgxsukaLZGuV5CBz1C7cibjHfYzmarpSdyQl",
+   "mentions": [
+    "정의당"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-003",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "고동진",
+   "date": "2025-12-10",
+   "title": "청년과 산업 미래 열 반도체특별법 기사 공유",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 230,
+   "comments": 9,
+   "url": "https://www.facebook.com/dj.koh7163/posts/pfbid0C7fruYv4qDUR4m8CyBtHXaE76iN8vrKoGWkofQHoJcHdpTkN4LCm3mTr8Ykq9usdl",
+   "mentions": [
+    "이투데이"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-004",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "나경원",
+   "date": "2026-09-15",
+   "title": "한국 반도체산업 대계획·지역균형발전 정책토론회",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 390,
+   "comments": 15,
+   "url": "https://www.instagram.com/p/DdS_t1lyU1L/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-005",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "박영선",
+   "date": "2026-10-28",
+   "title": "옥스퍼드 반도체 컨퍼런스 자본배분 패널",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 40,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DfANTnSDzXK/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-006",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "기획재정부(기재부) | 경제",
+   "date": "2025-03-07",
+   "title": "첨단전략산업기금 조성 발표",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 95,
+   "comments": 10,
+   "url": "https://www.instagram.com/p/DG4YX8yzw7R/",
+   "mentions": [
+    "기획재정부"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-007",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "서울핫플여기 서울맛집 서울여행 서울핫플 서울카페",
+   "date": "2026-09-11",
+   "title": "개인정보보호 AI 뉴스 그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 90,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DdIQP6CCH_h/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-008",
+   "issue": "상속세·세제개편(신규 후보)",
+   "platform": "instagram",
+   "author": "flow | 플로우",
+   "date": "2026-03-24",
+   "title": "대형 베이커리카페 가업상속공제 검토 인포그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 200,
+   "comments": 46,
+   "url": "https://www.instagram.com/p/DWQmLQ7Ez6n/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-009",
+   "issue": "AI 저작권(신규 후보)",
+   "platform": "instagram",
+   "author": "끼맹",
+   "date": "2025-06-17",
+   "title": "출판사 AI 홍보이미지 무단 사용 경험 웹툰",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1100,
+   "comments": 56,
+   "url": "https://www.instagram.com/p/DLAA5O9z-el/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-010",
+   "issue": "반도체·산업정책",
+   "platform": "threads",
+   "author": "레굴화가",
+   "date": "2026-12-21",
+   "title": "미 상원 대중 첨단반도체 수출통제 강화 법안 통과 보도 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@gbanggggggg/post/DhMjS2GD6Gt",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-011",
+   "issue": "반도체·산업정책",
+   "platform": "threads",
+   "author": "허프포스트코리아",
+   "date": "2026-12-22",
+   "title": "미 하원 대중 반도체 장비 수출통제 법안 통과 보도 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@huffpostkorea/post/DhOrUpCmdW0",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-012",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "threads",
+   "author": "jhnsepapa",
+   "date": "2026-12-02",
+   "title": "딥페이크 피해, 플랫폼 책임은 어디까지인가 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": 2,
+   "url": "https://www.threads.com/@jhnsepapa/post/DgbQTAwGu9H",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-013",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "author": "국민연금공단",
+   "date": "2026-12-10",
+   "title": "NPS 팩트체크 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 12,
+   "comments": null,
+   "url": "https://www.facebook.com/proNPS/posts/pfbid0UVG5fDVMxS1H841LTcYThM7YH66a7VbHohp5CJPPX3WzB736qLLAv7K6d3VQMaBjl",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-014",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "author": "JongHoon Lee",
+   "date": "2026-12-13",
+   "title": "내년 국민연금 보험료율 9.5%에서 10% 인상 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 13,
+   "comments": 2,
+   "url": "https://www.facebook.com/dicacross/posts/pfbid0ywxtCLGgRefsnjdiGDMU4J4nFvs2KHknqMCBkWYMkwufYJ9qZiJanNN5epoWDWYil",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-015",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "author": "현대캐피탈",
+   "date": "2026-12-07",
+   "title": "2027년 국민연금 보험료 인상 해설 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": null,
+   "url": "https://www.facebook.com/hyundaicapital/posts/pfbid02gMpwbdzihTuyuDtXVkEfUaGpt272QzDgEKEQ2A96gf6wim6gw7hqN2GYz8ghCMz1l",
+   "mentions": [
+    "현대캐피탈",
+    "국민연금공단"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-016",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "author": "데일리쿠키-Daily cookie",
+   "date": "2026-11-10",
+   "title": "월급 300만 원 기준 국민연금 보험료 인상률 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/991406010131589/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-017",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "author": "대구밸런스",
+   "date": "2026-12-02",
+   "title": "대구 재건축·재개발 조합원 대상 11월 규제 변경 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@goood_balance/post/DgaQn12kp5-",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-018",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "author": "자양동신사 / 한강롯데부동산",
+   "date": "2026-11-28",
+   "title": "도시정비법 개정안 국토위 심사 내용 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@gimyeonga2780/post/DgRSXa9EtGz",
+   "mentions": [
+    "국회 국토교통위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-019",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "author": "가다형 | 건설사 | 부동산 | 건물 디벨로퍼",
+   "date": "2026-12-11",
+   "title": "서울 소규모 건축물 용적률 한시 완화 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@nogada_lyfe/post/DgzQQl2EWBD",
+   "mentions": [
+    "서울특별시"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-020",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "author": "haeru.of",
+   "date": "2026-12-04",
+   "title": "서울 일조사선 완화 조례 해설 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@haeru.of/post/Dghf6W1kmKh",
+   "mentions": [
+    "서울특별시"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -117098,14 +117437,104 @@
    "platform": "facebook",
    "date": "2025-12-22",
    "url": "https://www.facebook.com/reel/2343167516201215/"
+  },
+  {
+   "from_": "김경진 변호사",
+   "to": "법무법인 초원",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-05-14",
+   "url": "https://www.instagram.com/reel/DYTwL37Buaf/"
+  },
+  {
+   "from_": "정의당",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "date": "2026-10-02",
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid02p1sDwRTUcdcVHDCS4cbSvhsuZqqfrmgxsukaLZGuV5CBz1C7cibjHfYzmarpSdyQl"
+  },
+  {
+   "from_": "고동진",
+   "to": "이투데이",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2025-12-10",
+   "url": "https://www.facebook.com/dj.koh7163/posts/pfbid0C7fruYv4qDUR4m8CyBtHXaE76iN8vrKoGWkofQHoJcHdpTkN4LCm3mTr8Ykq9usdl"
+  },
+  {
+   "from_": "기획재정부(기재부) | 경제",
+   "to": "기획재정부",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "date": "2025-03-07",
+   "url": "https://www.instagram.com/p/DG4YX8yzw7R/"
+  },
+  {
+   "from_": "국민연금공단",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-10",
+   "url": "https://www.facebook.com/proNPS/posts/pfbid0UVG5fDVMxS1H841LTcYThM7YH66a7VbHohp5CJPPX3WzB736qLLAv7K6d3VQMaBjl"
+  },
+  {
+   "from_": "현대캐피탈",
+   "to": "현대캐피탈",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-07",
+   "url": "https://www.facebook.com/hyundaicapital/posts/pfbid02gMpwbdzihTuyuDtXVkEfUaGpt272QzDgEKEQ2A96gf6wim6gw7hqN2GYz8ghCMz1l"
+  },
+  {
+   "from_": "현대캐피탈",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-07",
+   "url": "https://www.facebook.com/hyundaicapital/posts/pfbid02gMpwbdzihTuyuDtXVkEfUaGpt272QzDgEKEQ2A96gf6wim6gw7hqN2GYz8ghCMz1l"
+  },
+  {
+   "from_": "자양동신사 / 한강롯데부동산",
+   "to": "국회 국토교통위원회",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-11-28",
+   "url": "https://www.threads.com/@gimyeonga2780/post/DgRSXa9EtGz"
+  },
+  {
+   "from_": "가다형 | 건설사 | 부동산 | 건물 디벨로퍼",
+   "to": "서울특별시",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-11",
+   "url": "https://www.threads.com/@nogada_lyfe/post/DgzQQl2EWBD"
+  },
+  {
+   "from_": "haeru.of",
+   "to": "서울특별시",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-04",
+   "url": "https://www.threads.com/@haeru.of/post/Dghf6W1kmKh"
   }
  ],
  "totals": {
-  "posts": 4635,
+  "posts": 4655,
   "channels": 12,
   "collecting": 4,
-  "edges": 3636,
-  "generatedAt": "2026-12-30 09:54 KST",
-  "last_delta_note": "2026-12-30 09:54 KST {'facebook': 6, 'instagram': 10, 'threads': 4} 신규 20건(개인정보/정보보호5·재건축재개발5·딥페이크4·망사용료3·연금개혁3), 언급간선 +19, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3646,
+  "generatedAt": "2026-12-30 10:54 KST",
+  "last_delta_note": "2026-12-30 10:54 KST {'instagram': 7, 'facebook': 6, 'threads': 7} 신규 20건(반도체산업정책6·연금개혁4·재건축재개발4·노동중대재해2·기타4), 언급간선 +10, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
