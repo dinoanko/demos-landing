@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30 21:54 KST",
+ "generatedAt": "2026-12-30 22:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1800,6 +1800,13 @@
   "hosts": 3,
   "edge_candidate_rows": 20,
   "date_empty": 6,
+  "live_edges_delta": 0
+ },
+ "hostCensus2254_1230": {
+  "note": "주소확보 층 rank3234 한국평생교육연합회 klda.or.kr + rank3254 광주광역시 캣맘 협의회 gjcatmom.com + rank3258 광주광역시경제진흥상생일자리재단 gjep.or.kr. 확인 5행/부분 15행, 게시판 분모 미확인·부분확인(전수 아님), 간선 후보 20행 후보층 본간선 합산 금지. source_date 빈칸 8/20. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 20,
+  "date_empty": 8,
   "live_edges_delta": 0
  }
 }
