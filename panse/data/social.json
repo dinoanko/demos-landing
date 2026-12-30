@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30 19:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 19:54 KST 델타 +20건 병합(4815→4835), 언급간선 +18, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-30 20:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 20:54 KST 델타 +20건 병합(4835→4855), 언급간선 +7, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 666,
+   "collected": 669,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2986,
+   "collected": 3003,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -177,9 +177,9 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 332,
+   "posts": 333,
    "platforms": {
-    "instagram": 160,
+    "instagram": 161,
     "threads": 93,
     "facebook": 74,
     "youtube": 5
@@ -189,13 +189,13 @@
     "concern": 10,
     "against": 1,
     "우려": 37,
-    "해설": 224,
+    "해설": 225,
     "반대": 2,
     "찬성": 12,
     "중립": 1
    },
-   "likes_known": 45886,
-   "comments_known": 3753,
+   "likes_known": 45903,
+   "comments_known": 3754,
    "top": [
     {
      "id": "soc-0008",
@@ -316,15 +316,15 @@
   },
   {
    "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-   "posts": 130,
+   "posts": 131,
    "platforms": {
     "facebook": 36,
-    "instagram": 66,
+    "instagram": 67,
     "threads": 25,
     "youtube": 3
    },
    "stance": {
-    "해설": 106,
+    "해설": 107,
     "우려": 12,
     "찬성": 7,
     "반대": 5
@@ -392,24 +392,24 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 217,
+   "posts": 219,
    "platforms": {
-    "instagram": 147,
+    "instagram": 148,
     "facebook": 45,
-    "threads": 24,
+    "threads": 25,
     "youtube": 1
    },
    "stance": {
     "neutral": 18,
     "concern": 21,
     "찬성": 6,
-    "해설": 87,
-    "우려": 80,
+    "해설": 88,
+    "우려": 81,
     "중립": 4,
     "반대": 1
    },
-   "likes_known": 151171,
-   "comments_known": 11478,
+   "likes_known": 151951,
+   "comments_known": 11608,
    "top": [
     {
      "id": "soc-0026",
@@ -3566,24 +3566,24 @@
   },
   {
    "issue": "최저임금·주휴수당(신규 후보)",
-   "posts": 46,
+   "posts": 51,
    "platforms": {
-    "instagram": 23,
-    "threads": 10,
+    "instagram": 27,
+    "threads": 11,
     "youtube": 11,
     "facebook": 2
    },
    "stance": {
     "concern": 6,
     "neutral": 14,
-    "우려": 6,
+    "우려": 9,
     "반대": 1,
-    "해설": 9,
+    "해설": 11,
     "explain": 9,
     "oppose": 1
    },
-   "likes_known": 38210,
-   "comments_known": 4851,
+   "likes_known": 40405,
+   "comments_known": 5412,
    "top": [
     {
      "id": "soc-1811",
@@ -3784,25 +3784,25 @@
   },
   {
    "issue": "반도체·산업정책",
-   "posts": 82,
+   "posts": 89,
    "platforms": {
     "facebook": 41,
-    "instagram": 29,
-    "threads": 12
+    "instagram": 35,
+    "threads": 13
    },
    "stance": {
     "for": 2,
     "neutral": 21,
     "concern": 5,
     "찬성": 9,
-    "해설": 19,
-    "우려": 11,
+    "해설": 24,
+    "우려": 13,
     "support": 1,
     "중립": 9,
     "반대": 5
    },
-   "likes_known": 30244,
-   "comments_known": 5141,
+   "likes_known": 33158,
+   "comments_known": 5432,
    "top": [
     {
      "id": "soc-1454-038",
@@ -87758,6 +87758,339 @@
    "mentions": [],
    "checked": "2026-12-30",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-001",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "이건우",
+   "date": "2025-12-05",
+   "title": "쿠팡 개인정보 유출 집단소송 참여 모집 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DR3zrITknoM/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-002",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "티맥스소프트",
+   "date": "2026-01-20",
+   "title": "AI 기본법 전면 시행 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 17,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DTtow3ECvDu/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-003",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "국내외 사회 트렌드 | 노뮤트 No Mute",
+   "date": "2026-05-15",
+   "title": "삼성·SK하이닉스 반도체 공장 정치 풍자 만화",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 430,
+   "comments": 120,
+   "url": "https://www.instagram.com/p/DYW192HTFGS/",
+   "mentions": [
+    "삼성",
+    "SK하이닉스"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-004",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "박보큐",
+   "date": "2026-11-03",
+   "title": "HBM 반도체 구조 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 170,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DfRbqgQyzP3/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-005",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "미국주식 불스토리 (BULLSTORY)",
+   "date": "2026-01-29",
+   "title": "반도체특별법 국회 통과 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 510,
+   "comments": 10,
+   "url": "https://www.instagram.com/p/DUFpf3tklPX/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-006",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "moneysudal",
+   "date": "2026-07-17",
+   "title": "미국의 한국 반도체 기업 초과이익 공유 요구 보도 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 22,
+   "comments": 11,
+   "url": "https://www.instagram.com/p/Da4VDvtzIHs/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-007",
+   "issue": "반도체·산업정책",
+   "platform": "threads",
+   "author": "판교불패 | 올웨더투자법",
+   "date": "2026-12-28",
+   "title": "칩 수출 법안 거부권 예측시장 차트 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 12,
+   "comments": 1,
+   "url": "https://www.threads.com/@pangyobulpae/post/DhetyM2H-So",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-008",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "author": "소상공인연합회",
+   "date": "2026-06-23",
+   "title": "최저임금 관련 소상공인연합회 그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DZ6NWx7DzgI/",
+   "mentions": [
+    "소상공인연합회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-009",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "threads",
+   "author": "오마이살림",
+   "date": "2026-07-20",
+   "title": "2027년 최저임금 10,700원 확정 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": 1,
+   "url": "https://www.threads.com/@ohmy_salim/post/DbAacJ8jwIs",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-010",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "author": "프로오프너 | 자영업·경제·투자",
+   "date": "2026-12-26",
+   "title": "2027년 소상공인 받는 돈·내는 돈 한 장 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhaWiDIk4vk/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-011",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "author": "오렌지 변호사 | 오정환",
+   "date": "2025-12-01",
+   "title": "쿠팡 개인정보 유출 집단소송 공지(1인당 10만원 청구)",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 780,
+   "comments": 130,
+   "url": "https://www.threads.com/@jho_lawyer/post/DRuImkNkrWF",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-012",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "스브스뉴스",
+   "date": "2026-07-09",
+   "title": "반도체 관련 악수 장면 뉴스 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 470,
+   "comments": 38,
+   "url": "https://www.instagram.com/p/DakU4_VlOM3/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-013",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "maga_today | 마가투데이_미국주식",
+   "date": "2026-07-25",
+   "title": "삼성 반도체 속보 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1300,
+   "comments": 110,
+   "url": "https://www.instagram.com/p/DbNGxmdTY3u/",
+   "mentions": [
+    "삼성"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-014",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "author": "생활꿀통",
+   "date": "2026-06-10",
+   "title": "내년 시급 10,307원 최저임금 논쟁 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1300,
+   "comments": 390,
+   "url": "https://www.instagram.com/p/DZY0lnJjyc-/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-015",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "author": "행동탐험가 | 이재영",
+   "date": "2026-12-09",
+   "title": "2027년 최저임금 인상이 편의점주에 미치는 영향",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 890,
+   "comments": 170,
+   "url": "https://www.instagram.com/reel/DgtpDJdzGh9/",
+   "mentions": [
+    "CU"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-016",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "instagram",
+   "author": "이용우 인천 서해구(을) 국회의원",
+   "date": "2025-08-25",
+   "title": "노란봉투법 국회 본회의 통과, 대립 아닌 대화촉진법",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 34,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DNxYnb8RAD7/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-017",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "instagram",
+   "author": "이성윤",
+   "date": "2025-08-24",
+   "title": "노동조합법 일부개정법률안 표결 현장",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 110,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DNuIXqp3rZE/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-018",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "author": "크래미김밥•우동집",
+   "date": "2026-11-04",
+   "title": "배달앱 수수료 15% 상한제 정책 논쟁 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 16,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfTOqWOiJuE/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-019",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "author": "왜난리임 | 1분 이슈 정리",
+   "date": "2026-12-30",
+   "title": "배달 플랫폼 수수료 상한 법안 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhjWc_Cx0aP/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-020",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "코주부 : 코인주식부동산",
+   "date": "2026-12-30",
+   "title": "원화 스테이블코인 뉴스 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhjldiOF0Ry/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -121375,14 +121708,77 @@
    "platform": "threads",
    "date": "2026-12-08",
    "url": "https://www.threads.com/@games_platforms/post/Dgrfm_aCU-0"
+  },
+  {
+   "from_": "이건우",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2025-12-05",
+   "url": "https://www.instagram.com/p/DR3zrITknoM/"
+  },
+  {
+   "from_": "국내외 사회 트렌드 | 노뮤트 No Mute",
+   "to": "삼성",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "date": "2026-05-15",
+   "url": "https://www.instagram.com/p/DYW192HTFGS/"
+  },
+  {
+   "from_": "국내외 사회 트렌드 | 노뮤트 No Mute",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "date": "2026-05-15",
+   "url": "https://www.instagram.com/p/DYW192HTFGS/"
+  },
+  {
+   "from_": "소상공인연합회",
+   "to": "소상공인연합회",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-06-23",
+   "url": "https://www.instagram.com/p/DZ6NWx7DzgI/"
+  },
+  {
+   "from_": "오렌지 변호사 | 오정환",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "date": "2025-12-01",
+   "url": "https://www.threads.com/@jho_lawyer/post/DRuImkNkrWF"
+  },
+  {
+   "from_": "maga_today | 마가투데이_미국주식",
+   "to": "삼성",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "date": "2026-07-25",
+   "url": "https://www.instagram.com/p/DbNGxmdTY3u/"
+  },
+  {
+   "from_": "행동탐험가 | 이재영",
+   "to": "CU",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-09",
+   "url": "https://www.instagram.com/reel/DgtpDJdzGh9/"
   }
  ],
  "totals": {
-  "posts": 4835,
+  "posts": 4855,
   "channels": 12,
   "collecting": 4,
-  "edges": 3735,
-  "generatedAt": "2026-12-30 19:54 KST",
-  "last_delta_note": "2026-12-30 19:54 KST {'instagram': 13, 'threads': 3, 'facebook': 4} 신규 20건(개인정보/정보보호4·최저임금·주휴수당4·반도체·산업정책3·게임 확률형3·재건축·재개발3·AI 기본법1·프랜차이즈1·스테이블코인1), 언급간선 +18, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3742,
+  "generatedAt": "2026-12-30 20:54 KST",
+  "last_delta_note": "2026-12-30 20:54 KST {'instagram': 17, 'threads': 3} 신규 20건(반도체·산업정책7·최저임금·주휴수당5·개인정보/정보보호2·노란봉투법2·배달앱 수수료2·AI 기본법1·스테이블코인1), 언급간선 +7, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
