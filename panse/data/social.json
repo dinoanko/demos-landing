@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30 10:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 10:54 KST 델타 +20건 병합(4635→4655), 언급간선 +10, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-30 11:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 11:54 KST 델타 +20건 병합(4655→4675), 언급간선 +10, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 629,
+   "collected": 631,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2887,
+   "collected": 2900,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1004,
+   "collected": 1009,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,11 +102,11 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 293,
+   "posts": 300,
    "platforms": {
-    "facebook": 72,
-    "instagram": 176,
-    "threads": 36,
+    "facebook": 73,
+    "instagram": 180,
+    "threads": 38,
     "youtube": 9
    },
    "stance": {
@@ -114,14 +114,14 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 118,
+    "해설": 125,
     "우려": 73,
     "반대": 8,
     "찬성": 14,
     "중립": 1
    },
-   "likes_known": 38673,
-   "comments_known": 4008,
+   "likes_known": 39770,
+   "comments_known": 4044,
    "top": [
     {
      "id": "soc-2914",
@@ -3783,10 +3783,10 @@
   },
   {
    "issue": "반도체·산업정책",
-   "posts": 66,
+   "posts": 70,
    "platforms": {
-    "facebook": 31,
-    "instagram": 24,
+    "facebook": 33,
+    "instagram": 26,
     "threads": 11
    },
    "stance": {
@@ -3794,14 +3794,14 @@
     "neutral": 21,
     "concern": 5,
     "찬성": 8,
-    "해설": 11,
+    "해설": 12,
     "우려": 7,
     "support": 1,
     "중립": 9,
-    "반대": 2
+    "반대": 5
    },
-   "likes_known": 28858,
-   "comments_known": 4670,
+   "likes_known": 29346,
+   "comments_known": 4730,
    "top": [
     {
      "id": "soc-1454-038",
@@ -84711,6 +84711,344 @@
    ],
    "checked": "2026-12-30",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-001",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "정진욱",
+   "date": "2026-06-25",
+   "title": "반도체특별법 시행령안 입법예고 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 120,
+   "comments": 23,
+   "url": "https://www.facebook.com/chungchinook/posts/pfbid0Apfi9deyXxekMdnCPZWZK2NTwJZChFFtiWtxBuisgx2EbU514DMEKfYpAfyux474l",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-002",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "김동연",
+   "date": "2026-06-09",
+   "title": "반도체특별법 시행령 수도권 배제 조항 반대",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 300,
+   "comments": 35,
+   "url": "https://www.facebook.com/DY.AfterYou/posts/pfbid02PpyFqMieMu6kbLRMmNTkAJpcXbGTrRhc8udmo6PxaPtfZG3bjxMBw5pANR7X4KNBl",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-003",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "민선8기 오산시장 이권재",
+   "date": "2026-05-29",
+   "title": "시행령 한 줄로 오산 반도체 일자리 사라진다 반대",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 58,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DY64avgGkfv/",
+   "mentions": [
+    "오산시"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-004",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "국민연금공단",
+   "date": "2025-03-28",
+   "title": "연금개혁으로 달라지는 국민연금 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 120,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/DHuG9DoqarU/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-005",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "나경원",
+   "date": "2025-04-22",
+   "title": "청년 연금 분리 보장 논의",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 4000,
+   "comments": 1200,
+   "url": "https://www.instagram.com/reel/DIusZ4HTOZL/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-006",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "안철수",
+   "date": "2025-04-13",
+   "title": "국민연금 납부 거부 청년 반응 우려",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1800,
+   "comments": 26,
+   "url": "https://www.instagram.com/reel/DIYRi-DpJik/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-007",
+   "issue": "연금개혁",
+   "platform": "facebook",
+   "author": "한국경제신문",
+   "date": "2026-10-20",
+   "title": "국무회의 국민연금 개혁 질의",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1400,
+   "comments": 860,
+   "url": "https://www.facebook.com/reel/1503499588230037/",
+   "mentions": [
+    "이재명",
+    "정은경"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-008",
+   "issue": "노동/중대재해",
+   "platform": "threads",
+   "author": "리얼머니뉴스",
+   "date": "2026-07-07",
+   "title": "최저임금 5차 수정안 노동계·경영계 속보",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 13,
+   "comments": 1,
+   "url": "https://www.threads.com/@real.moneynews/post/Dae7iSViZR3",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-009",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "scrollpin",
+   "date": "2026-01-20",
+   "title": "2026년 달라지는 근로기준법 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 880,
+   "comments": 18,
+   "url": "https://www.instagram.com/p/DTu784PkziS/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-010",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "김준석",
+   "date": "2026-12-13",
+   "title": "2027년 노동법 변경 12가지 예고",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 29,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/Dg4nzKjDpVz/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-011",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "대한민국 고용노동부",
+   "date": "2026-03-17",
+   "title": "근로기준법 국회 본회의 의결 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 78,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DV-oaX-jLYG/",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-012",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "스브스뉴스",
+   "date": "2026-04-10",
+   "title": "포괄임금제 폐지 추진 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 96,
+   "comments": 13,
+   "url": "https://www.facebook.com/reel/935867902559179/",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-013",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "HANSTORY",
+   "date": "2026-12-01",
+   "title": "12월 시행 근로기준법 변경 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DgZ_m7ei0tP/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-014",
+   "issue": "노동/중대재해",
+   "platform": "threads",
+   "author": "오늘의법",
+   "date": "2026-11-30",
+   "title": "11월 27일 발의 노동 관련 법안 소개",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.threads.com/@oneul_law/post/DgWsUueo1G5",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-015",
+   "issue": "AI 규제",
+   "platform": "instagram",
+   "author": "산업통상부(산업부)",
+   "date": "2026-02-11",
+   "title": "AI 반도체 핵심기업 성장전략 간담회",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 42,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/DUnGQA2j6z8/",
+   "mentions": [
+    "산업통상부"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-016",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "매일경제 공식 계정",
+   "date": "2026-12-15",
+   "title": "국민연금 개혁안 보도 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 17,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/Dg8ugXNo8fq/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-017",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "신민석",
+   "date": "2026-06-10",
+   "title": "수도권 반도체 사수 주장",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DZZBStqx_Tj/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-018",
+   "issue": "재건축·재개발 규제",
+   "platform": "instagram",
+   "author": "MODELH 모델에이치 | 라이프•인테리어•건설 부동산",
+   "date": "2026-11-22",
+   "title": "재건축초과이익환수제 오해와 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 510,
+   "comments": 130,
+   "url": "https://www.instagram.com/p/DgCVilQkUt1/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-019",
+   "issue": "재건축·재개발 규제",
+   "platform": "instagram",
+   "author": "티비조선",
+   "date": "2026-12-17",
+   "title": "재건축 초과이익 환수법 반대 집회 보도",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 690,
+   "comments": 140,
+   "url": "https://www.instagram.com/reel/DhCik43jwHQ/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-020",
+   "issue": "재건축·재개발 규제",
+   "platform": "facebook",
+   "author": "정의당",
+   "date": "2026-11-27",
+   "title": "국토교통부 재초환 시행 의지 환영",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 58,
+   "comments": 31,
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid02vt3wSG7dtN7CaK3Ymdm9VEfjtTXaH3VsMt63aottvKmzUqtpL1q9MK7JryCb1BwGl",
+   "mentions": [
+    "국토교통부",
+    "정의당"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -117527,14 +117865,104 @@
    "platform": "threads",
    "date": "2026-12-04",
    "url": "https://www.threads.com/@haeru.of/post/Dghf6W1kmKh"
+  },
+  {
+   "from_": "민선8기 오산시장 이권재",
+   "to": "오산시",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "date": "2026-05-29",
+   "url": "https://www.instagram.com/p/DY64avgGkfv/"
+  },
+  {
+   "from_": "국민연금공단",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2025-03-28",
+   "url": "https://www.instagram.com/p/DHuG9DoqarU/"
+  },
+  {
+   "from_": "한국경제신문",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "facebook",
+   "date": "2026-10-20",
+   "url": "https://www.facebook.com/reel/1503499588230037/"
+  },
+  {
+   "from_": "한국경제신문",
+   "to": "정은경",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "facebook",
+   "date": "2026-10-20",
+   "url": "https://www.facebook.com/reel/1503499588230037/"
+  },
+  {
+   "from_": "대한민국 고용노동부",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-03-17",
+   "url": "https://www.instagram.com/p/DV-oaX-jLYG/"
+  },
+  {
+   "from_": "스브스뉴스",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "date": "2026-04-10",
+   "url": "https://www.facebook.com/reel/935867902559179/"
+  },
+  {
+   "from_": "산업통상부(산업부)",
+   "to": "산업통상부",
+   "rel": "mentions",
+   "issue": "AI 규제",
+   "platform": "instagram",
+   "date": "2026-02-11",
+   "url": "https://www.instagram.com/p/DUnGQA2j6z8/"
+  },
+  {
+   "from_": "매일경제 공식 계정",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2026-12-15",
+   "url": "https://www.instagram.com/p/Dg8ugXNo8fq/"
+  },
+  {
+   "from_": "정의당",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제",
+   "platform": "facebook",
+   "date": "2026-11-27",
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid02vt3wSG7dtN7CaK3Ymdm9VEfjtTXaH3VsMt63aottvKmzUqtpL1q9MK7JryCb1BwGl"
+  },
+  {
+   "from_": "정의당",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제",
+   "platform": "facebook",
+   "date": "2026-11-27",
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid02vt3wSG7dtN7CaK3Ymdm9VEfjtTXaH3VsMt63aottvKmzUqtpL1q9MK7JryCb1BwGl"
   }
  ],
  "totals": {
-  "posts": 4655,
+  "posts": 4675,
   "channels": 12,
   "collecting": 4,
-  "edges": 3646,
-  "generatedAt": "2026-12-30 10:54 KST",
-  "last_delta_note": "2026-12-30 10:54 KST {'instagram': 7, 'facebook': 6, 'threads': 7} 신규 20건(반도체산업정책6·연금개혁4·재건축재개발4·노동중대재해2·기타4), 언급간선 +10, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3656,
+  "generatedAt": "2026-12-30 11:54 KST",
+  "last_delta_note": "2026-12-30 11:54 KST {'facebook': 5, 'instagram': 13, 'threads': 2} 신규 20건(노동중대재해7·연금개혁5·반도체산업정책4·재건축재개발3·AI규제1), 언급간선 +10, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
