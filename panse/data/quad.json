@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30 12:54 KST",
+ "generatedAt": "2026-12-30 13:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1737,6 +1737,13 @@
   "hosts": 3,
   "edge_candidate_rows": 30,
   "date_empty": 8,
+  "live_edges_delta": 0
+ },
+ "hostCensus1354_1230": {
+  "note": "상세 대기+웹사이트 3곳(rank1216 한국산업안전심리상담협회 kisca.or.kr 공홈403, 1217 한국크레인협회 cranes.or.kr 공홈403, 1219 재단법인춘천인형극제 cocobau.com 루트404) 확인 14행/부분 16행, 게시판 분모 미확인2·부분1(전수 아님), 간선 후보 30행 후보층 본간선 합산 금지. source_date 빈칸 14/30 전부 source_no_date. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 30,
+  "date_empty": 14,
   "live_edges_delta": 0
  }
 }
