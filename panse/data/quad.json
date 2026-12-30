@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30 09:54 KST",
+ "generatedAt": "2026-12-30 10:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1716,6 +1716,13 @@
   "hosts": 3,
   "edge_candidate_rows": 30,
   "date_empty": 7,
+  "live_edges_delta": 0
+ },
+ "hostCensus1054_1230": {
+  "note": "상세 대기+웹사이트 3곳(rank1050 한국기초조형학회 basic.or.kr, 1188 한국국제미술교육학회 kosea-artedu.or.kr, 1189 한국문학과종교학회 liteligion.kr 공홈 IP차단 KCI 대체) 확인 12행/부분 18행, 게시판 분모 부분1·미확인2(전수 아님), 간선 후보 30행 후보층 본간선 합산 금지. source_date 빈칸 15/30 전부 source_no_date. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 30,
+  "date_empty": 15,
   "live_edges_delta": 0
  }
 }
