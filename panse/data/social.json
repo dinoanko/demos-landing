@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 00:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 00:54 KST 델타 +20건 병합(4915→4935), 언급간선 +6, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 01:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 01:54 KST 델타 +20건 병합(4935→4955), 언급간선 +15, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3055,
+   "collected": 3073,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1055,
+   "collected": 1057,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -5350,19 +5350,19 @@
   },
   {
    "issue": "플랫폼 규제",
-   "posts": 6,
+   "posts": 9,
    "platforms": {
     "threads": 1,
     "facebook": 3,
-    "instagram": 2
+    "instagram": 5
    },
    "stance": {
     "우려": 2,
     "반대": 1,
-    "해설": 3
+    "해설": 6
    },
-   "likes_known": 2947,
-   "comments_known": 133,
+   "likes_known": 4267,
+   "comments_known": 188,
    "top": [
     {
      "id": "delta-0454-020",
@@ -89437,6 +89437,354 @@
    "mentions": [],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-001",
+   "issue": "전세사기 특별법",
+   "platform": "facebook",
+   "author": "이재명",
+   "date": "2026-10-06",
+   "title": "전세사기 피해자 신속 회복 시행령 개정 결정 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3900,
+   "comments": 740,
+   "url": "https://www.facebook.com/jaemyunglee/posts/pfbid02mGstLRQR6EaPEPW6YCEiZXp3JDPxQA3m5n3STio2527Fb4y9PJxCrfK8wFjhvCN9l",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-002",
+   "issue": "전세사기 특별법",
+   "platform": "instagram",
+   "author": "안산시",
+   "date": "2026-04-06",
+   "title": "전세 피해 예방 등기부 확인 안내 포스터",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 41,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DWxc1C8jmkB/",
+   "mentions": [
+    "안산시"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-003",
+   "issue": "전세사기 특별법",
+   "platform": "instagram",
+   "author": "경기도",
+   "date": "2026-09-16",
+   "title": "2026년 하반기 전세사기 피해자 주거 긴급지원 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 70,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DdVjpF8E8fa/",
+   "mentions": [
+    "경기도"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-004",
+   "issue": "전세사기 특별법",
+   "platform": "instagram",
+   "author": "고방 | 청년주택 청년혜택 자취꿀정보",
+   "date": "2026-11-20",
+   "title": "전세사기 피해자 최소보장제도 가이드 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 16,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/Df9mvlwDrM_/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-005",
+   "issue": "전세사기 특별법",
+   "platform": "facebook",
+   "author": "광양시",
+   "date": "2026-11-19",
+   "title": "전세사기 피해자 최소보장제도 시행 안내 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": null,
+   "url": "https://www.facebook.com/gwangyang/posts/pfbid02fdmje7VWbqYsxi6tYWw4kUaPzr1NGeN2krkCD7KxBnMg4JrB8SVZyKyisNpTFbtul",
+   "mentions": [
+    "광양시"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-006",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "author": "박수영",
+   "date": "2026-06-25",
+   "title": "자영업자 경제 상황과 최저임금 부담 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 130,
+   "comments": 7,
+   "url": "https://www.instagram.com/reel/DaALoTIRVwN/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-007",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "author": "고동진",
+   "date": "2025-12-16",
+   "title": "최저임금 관련 기자회견 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 47,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DSUiNwwkdOS/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-008",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "author": "올바른 자금 연구소 임원규컨설턴트 | 중소기업 소상공인 컨설팅(절세, 회계, 자금조달)",
+   "date": "2026-08-12",
+   "title": "2027년 최저임금 확정 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Db7k6tUTvTI/",
+   "mentions": [
+    "올바른 자금 연구소"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-009",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "author": "진주인터넷뉴스",
+   "date": "2026-07-20",
+   "title": "내년 최저임금 10,700원 결정 안내 이미지",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DbAcASzmaD6/",
+   "mentions": [
+    "최저임금위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-010",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "author": "사장브리핑 Bossbrief",
+   "date": "2026-08-26",
+   "title": "최저임금 10,700원 확정 소상공인 이슈 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DcfQROHpDtb/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-011",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "author": "소상공인연합회",
+   "date": "2026-07-16",
+   "title": "최저임금 관련 소상공인연합회 안내 이미지",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/Da176g1kRpO/",
+   "mentions": [
+    "소상공인연합회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-012",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "author": "김태규",
+   "date": "2026-12-08",
+   "title": "업종별 최저임금 차등 적용 정책포럼 기록 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3100,
+   "comments": 72,
+   "url": "https://www.instagram.com/p/DgsF3gPGE2s/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-013",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "author": "Upinmagazine 유핀매거진",
+   "date": "2025-12-29",
+   "title": "국민연금 보험료율 인상 안내 이미지",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 380,
+   "comments": 140,
+   "url": "https://www.instagram.com/p/DS2KsD_kzha/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-014",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "author": "펀스타그램❤️",
+   "date": "2025-02-19",
+   "title": "국민연금 개혁안 보험료율 인상 해설 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 520,
+   "comments": 34,
+   "url": "https://www.instagram.com/p/DGPjODOhRtI/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-015",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "author": "파이낸셜뉴스",
+   "date": "2025-03-20",
+   "title": "국민연금 보험료율 인상 뉴스 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 7,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DHaY7HCts0l/",
+   "mentions": [
+    "파이낸셜뉴스",
+    "국민연금공단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-016",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2025-01-31",
+   "title": "국민연금 보험료 인상 보도 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 120,
+   "comments": 9,
+   "url": "https://www.instagram.com/p/DFet8vfP3Eq/",
+   "mentions": [
+    "인사이트",
+    "국민연금공단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-017",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "author": "돈의 시선 /생활경제.재태크",
+   "date": "2026-12-12",
+   "title": "국민연금 보험료율 변화 교육용 해설 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 6,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/Dg1ExjPky_K/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-018",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "author": "자유의날개",
+   "date": "2025-12-26",
+   "title": "쿠팡 관련 뉴스형 그래픽 게시물",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1300,
+   "comments": 55,
+   "url": "https://www.instagram.com/p/DStq8Pkk4AB/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-019",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "author": "대한민국 방송미디어통신위원회(방미통위)",
+   "date": "2026-07-05",
+   "title": "방송미디어통신위원회 온라인 환경 제도 안내 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DaYAx3hz-lL/",
+   "mentions": [
+    "방송미디어통신위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-020",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "author": "대한민국 방송미디어통신위원회(방미통위)",
+   "date": "2026-05-08",
+   "title": "방송미디어통신위원회 제도 안내 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DYEXPfagQP7/",
+   "mentions": [
+    "방송미디어통신위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -123441,14 +123789,149 @@
    "platform": "instagram",
    "date": "2025-11-26",
    "url": "https://www.instagram.com/p/DRgqTTUgYPN/"
+  },
+  {
+   "from_": "안산시",
+   "to": "안산시",
+   "rel": "mentions",
+   "issue": "전세사기 특별법",
+   "platform": "instagram",
+   "date": "2026-04-06",
+   "url": "https://www.instagram.com/p/DWxc1C8jmkB/"
+  },
+  {
+   "from_": "경기도",
+   "to": "경기도",
+   "rel": "mentions",
+   "issue": "전세사기 특별법",
+   "platform": "instagram",
+   "date": "2026-09-16",
+   "url": "https://www.instagram.com/p/DdVjpF8E8fa/"
+  },
+  {
+   "from_": "광양시",
+   "to": "광양시",
+   "rel": "mentions",
+   "issue": "전세사기 특별법",
+   "platform": "facebook",
+   "date": "2026-11-19",
+   "url": "https://www.facebook.com/gwangyang/posts/pfbid02fdmje7VWbqYsxi6tYWw4kUaPzr1NGeN2krkCD7KxBnMg4JrB8SVZyKyisNpTFbtul"
+  },
+  {
+   "from_": "올바른 자금 연구소 임원규컨설턴트 | 중소기업 소상공인 컨설팅(절세, 회계, 자금조달)",
+   "to": "올바른 자금 연구소",
+   "rel": "mentions",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "date": "2026-08-12",
+   "url": "https://www.instagram.com/reel/Db7k6tUTvTI/"
+  },
+  {
+   "from_": "진주인터넷뉴스",
+   "to": "최저임금위원회",
+   "rel": "mentions",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "date": "2026-07-20",
+   "url": "https://www.instagram.com/p/DbAcASzmaD6/"
+  },
+  {
+   "from_": "소상공인연합회",
+   "to": "소상공인연합회",
+   "rel": "mentions",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "date": "2026-07-16",
+   "url": "https://www.instagram.com/p/Da176g1kRpO/"
+  },
+  {
+   "from_": "Upinmagazine 유핀매거진",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "date": "2025-12-29",
+   "url": "https://www.instagram.com/p/DS2KsD_kzha/"
+  },
+  {
+   "from_": "펀스타그램❤️",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "date": "2025-02-19",
+   "url": "https://www.instagram.com/p/DGPjODOhRtI/"
+  },
+  {
+   "from_": "파이낸셜뉴스",
+   "to": "파이낸셜뉴스",
+   "rel": "mentions",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "date": "2025-03-20",
+   "url": "https://www.instagram.com/p/DHaY7HCts0l/"
+  },
+  {
+   "from_": "파이낸셜뉴스",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "date": "2025-03-20",
+   "url": "https://www.instagram.com/p/DHaY7HCts0l/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "인사이트",
+   "rel": "mentions",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "date": "2025-01-31",
+   "url": "https://www.instagram.com/p/DFet8vfP3Eq/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "date": "2025-01-31",
+   "url": "https://www.instagram.com/p/DFet8vfP3Eq/"
+  },
+  {
+   "from_": "자유의날개",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "date": "2025-12-26",
+   "url": "https://www.instagram.com/p/DStq8Pkk4AB/"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회(방미통위)",
+   "to": "방송미디어통신위원회",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-07-05",
+   "url": "https://www.instagram.com/p/DaYAx3hz-lL/"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회(방미통위)",
+   "to": "방송미디어통신위원회",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-05-08",
+   "url": "https://www.instagram.com/p/DYEXPfagQP7/"
   }
  ],
  "totals": {
-  "posts": 4935,
+  "posts": 4955,
   "channels": 12,
   "collecting": 4,
-  "edges": 3778,
-  "generatedAt": "2026-12-31 00:54 KST",
-  "last_delta_note": "2026-12-31 00:54 KST {'instagram': 19, 'threads': 1} 신규 20건(가계부채·대출규제6·단통법폐지5·중대재해처벌법4·탄소중립·에너지3·AI기본법1·상속세1), 언급간선 +6, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3793,
+  "generatedAt": "2026-12-31 01:54 KST",
+  "last_delta_note": "2026-12-31 01:54 KST {'facebook': 2, 'instagram': 18} 신규 20건(최저임금7·전세사기특별법5·국민연금개혁5·플랫폼규제3), 언급간선 +15, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
