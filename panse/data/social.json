@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 03:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 03:54 KST 델타 +20건 병합(4975→4995), 언급간선 +9, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 04:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 04:54 KST 델타 +20건 병합(4995→5015), 언급간선 +10, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 692,
+   "collected": 693,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3109,
+   "collected": 3124,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1059,
+   "collected": 1063,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -90462,6 +90462,345 @@
    ],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-001",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "오세훈 서울특별시장",
+   "date": "2026-07-22",
+   "title": "부동산 정책 관련 뉴스 기사 스크린샷 게시물",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11000,
+   "comments": 490,
+   "url": "https://www.instagram.com/p/DbE3LHRk-4g/",
+   "mentions": [
+    "연합뉴스"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-002",
+   "issue": "최저임금",
+   "platform": "facebook",
+   "author": "뉴스인피플",
+   "date": "2026-06-19",
+   "title": "최저임금 정책 회의·기자회견 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 250,
+   "comments": 170,
+   "url": "https://www.facebook.com/reel/27576349508663470/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-003",
+   "issue": "최저임금",
+   "platform": "threads",
+   "author": "Insight_bts",
+   "date": "2026-06-18",
+   "title": "내년 최저임금 업종별 차등적용 부결 소식",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 26,
+   "comments": 4,
+   "url": "https://www.threads.com/@insight_bts/post/DZuhg-UE2in",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-004",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "author": "전국여성노동조합",
+   "date": "2026-07-15",
+   "title": "최저임금 관련 성명 그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 8,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DazWnytn9xS/",
+   "mentions": [
+    "전국여성노동조합"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-005",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "이재명",
+   "date": "2026-07-23",
+   "title": "부동산정책 국민 대토론회 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 14000,
+   "comments": 1100,
+   "url": "https://www.instagram.com/reel/DbILQcAC7JX/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-006",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "신한은행",
+   "date": "2025-09-11",
+   "title": "9·7 부동산 대책 요약 카드뉴스",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 410,
+   "comments": 410,
+   "url": "https://www.instagram.com/p/DOdKVmBk0o4/",
+   "mentions": [
+    "신한은행"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-007",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "팩트룸",
+   "date": "2025-08-20",
+   "title": "노란봉투법 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 760,
+   "comments": 95,
+   "url": "https://www.instagram.com/reel/DNj_IpBTPtX/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-008",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "정의당",
+   "date": "2026-04-21",
+   "title": "고용노동부 위법행위 조사 촉구 성명",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 41,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DXYxLyECTxO/",
+   "mentions": [
+    "정의당",
+    "고용노동부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-009",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "author": "한국대학총학생회공동포럼",
+   "date": "2025-03-24",
+   "title": "국민연금 구조개혁 대학생 설문 홍보",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 410,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DHkwU0EBqlq/",
+   "mentions": [
+    "한국대학총학생회공동포럼"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-010",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "author": "just._.pi",
+   "date": "2026-12-26",
+   "title": "국민연금 보험료율 변경 안내 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhZ7oXbuVc2/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-011",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "author": "요즘알림",
+   "date": "2026-11-05",
+   "title": "2026 국민연금 변경사항 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DfV_mCGpwYG/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-012",
+   "issue": "국민연금 개혁",
+   "platform": "facebook",
+   "author": "국민연금공단",
+   "date": "2025-12-04",
+   "title": "2026 국민연금 소득대체율 조정 안내 카드뉴스",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 26,
+   "comments": null,
+   "url": "https://www.facebook.com/proNPS/posts/pfbid0DQS4GBgrD48cya3ciYE1ztjMhQSTqCQVbHG7D8v2xDQybbCuBTioeqZ2Uhpp9avql",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-013",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "이지택스 - 세무회계혜안",
+   "date": "2026-03-12",
+   "title": "부동산 세제 비교 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 170,
+   "comments": 9,
+   "url": "https://www.instagram.com/reel/DVx1zz9kiku/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-014",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "돈토리 | 재테크툰 • 내집마련",
+   "date": "2026-02-13",
+   "title": "다주택자 양도세 중과 유예 종료 안내 카드뉴스",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 590,
+   "comments": 2100,
+   "url": "https://www.instagram.com/p/DUsyZ0TkoWQ/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-015",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "세무사 한은진",
+   "date": "2026-03-13",
+   "title": "다주택자 양도세 중과 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 65,
+   "comments": 3,
+   "url": "https://www.instagram.com/reel/DV0mJV6k0HD/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-016",
+   "issue": "부동산 규제",
+   "platform": "facebook",
+   "author": "염태영",
+   "date": "2026-01-26",
+   "title": "다주택자 양도세 중과 유예 종료 환영 입장",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 160,
+   "comments": 22,
+   "url": "https://www.facebook.com/suwon.mayor/posts/pfbid0JU5thJqqXb9DTbfcQ3cF4Zwy8SUriPQLzPDP8UpD469PzLkJcSj8PsCKYVvDdWcel",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-017",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "빌딩앤리치 | 부동산 컨설팅",
+   "date": "2026-01-28",
+   "title": "양도세 정책 변경 해설 카드뉴스",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 46,
+   "comments": 23,
+   "url": "https://www.instagram.com/p/DUCZhZED9Gm/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-018",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "KTV 국민방송",
+   "date": "2026-01-26",
+   "title": "다주택자 양도소득세 중과 유예 종료 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 400,
+   "comments": 35,
+   "url": "https://www.instagram.com/reel/DT9a9jvEZKu/",
+   "mentions": [
+    "KTV 국민방송"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-019",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "법제처",
+   "date": "2026-05-18",
+   "title": "상가건물임대차보호법 시행 안내 카드뉴스",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 48,
+   "comments": 7,
+   "url": "https://www.instagram.com/p/DYdquepFNd1/",
+   "mentions": [
+    "법제처"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-020",
+   "issue": "부동산 규제",
+   "platform": "facebook",
+   "author": "국토교통부",
+   "date": "2026-09-15",
+   "title": "분양가상한제 기본형건축비 정기고시 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 32,
+   "comments": 4,
+   "url": "https://www.facebook.com/landkorea/posts/pfbid02c1Hc87U3bETUKV6GonHq7NvbmFRBdErebwW9Xc9DjAuDBRTxHoN4iwfcCwEfANPdl",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -124772,14 +125111,104 @@
    "platform": "instagram",
    "date": "2026-07-21",
    "url": "https://www.instagram.com/reel/DbC-7-OE_kg/"
+  },
+  {
+   "from_": "오세훈 서울특별시장",
+   "to": "연합뉴스",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "date": "2026-07-22",
+   "url": "https://www.instagram.com/p/DbE3LHRk-4g/"
+  },
+  {
+   "from_": "전국여성노동조합",
+   "to": "전국여성노동조합",
+   "rel": "mentions",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "date": "2026-07-15",
+   "url": "https://www.instagram.com/p/DazWnytn9xS/"
+  },
+  {
+   "from_": "신한은행",
+   "to": "신한은행",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "date": "2025-09-11",
+   "url": "https://www.instagram.com/p/DOdKVmBk0o4/"
+  },
+  {
+   "from_": "정의당",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "date": "2026-04-21",
+   "url": "https://www.instagram.com/p/DXYxLyECTxO/"
+  },
+  {
+   "from_": "정의당",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "date": "2026-04-21",
+   "url": "https://www.instagram.com/p/DXYxLyECTxO/"
+  },
+  {
+   "from_": "한국대학총학생회공동포럼",
+   "to": "한국대학총학생회공동포럼",
+   "rel": "mentions",
+   "issue": "국민연금 개혁",
+   "platform": "instagram",
+   "date": "2025-03-24",
+   "url": "https://www.instagram.com/p/DHkwU0EBqlq/"
+  },
+  {
+   "from_": "국민연금공단",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "국민연금 개혁",
+   "platform": "facebook",
+   "date": "2025-12-04",
+   "url": "https://www.facebook.com/proNPS/posts/pfbid0DQS4GBgrD48cya3ciYE1ztjMhQSTqCQVbHG7D8v2xDQybbCuBTioeqZ2Uhpp9avql"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "KTV 국민방송",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "date": "2026-01-26",
+   "url": "https://www.instagram.com/reel/DT9a9jvEZKu/"
+  },
+  {
+   "from_": "법제처",
+   "to": "법제처",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "date": "2026-05-18",
+   "url": "https://www.instagram.com/p/DYdquepFNd1/"
+  },
+  {
+   "from_": "국토교통부",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "facebook",
+   "date": "2026-09-15",
+   "url": "https://www.facebook.com/landkorea/posts/pfbid02c1Hc87U3bETUKV6GonHq7NvbmFRBdErebwW9Xc9DjAuDBRTxHoN4iwfcCwEfANPdl"
   }
  ],
  "totals": {
-  "posts": 4995,
+  "posts": 5015,
   "channels": 12,
   "collecting": 4,
-  "edges": 3812,
-  "generatedAt": "2026-12-31 03:54 KST",
-  "last_delta_note": "2026-12-31 03:54 KST {'instagram': 17, 'threads': 1, 'facebook': 2} 신규 20건(부동산규제7·노란봉투법5·AI규제5·국민연금개혁2·플랫폼규제1), 언급간선 +9, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3822,
+  "generatedAt": "2026-12-31 04:54 KST",
+  "last_delta_note": "2026-12-31 04:54 KST {'instagram': 15, 'facebook': 4, 'threads': 1} 신규 20건(부동산규제11·국민연금개혁4·최저임금3·노란봉투법2), 언급간선 +10, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
