@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30 08:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 08:54 KST 델타 +20건 병합(4595→4615), 언급간선 +21, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-30 09:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-30 09:54 KST 델타 +20건 병합(4615→4635), 언급간선 +19, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 618,
+   "collected": 622,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 2870,
+   "collected": 2880,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 992,
+   "collected": 998,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -392,10 +392,10 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 202,
+   "posts": 207,
    "platforms": {
-    "instagram": 139,
-    "facebook": 40,
+    "instagram": 141,
+    "facebook": 43,
     "threads": 22,
     "youtube": 1
    },
@@ -403,12 +403,12 @@
     "neutral": 18,
     "concern": 21,
     "찬성": 6,
-    "해설": 82,
-    "우려": 70,
+    "해설": 86,
+    "우려": 71,
     "중립": 4,
     "반대": 1
    },
-   "likes_known": 128144,
+   "likes_known": 128184,
    "comments_known": 10486,
    "top": [
     {
@@ -84018,6 +84018,360 @@
    ],
    "checked": "2026-12-30",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-001",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "author": "대한민국 개인정보보호위원회",
+   "date": "2026-09-22",
+   "title": "개정 개인정보보호법 9월 11일 시행 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/4609246972686788/",
+   "mentions": [
+    "개인정보보호위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-002",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "개인정보보호위원회",
+   "date": "2026-05-21",
+   "title": "데이터 프라이버시 집행체계 개편 소개",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 9,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DYlem4akc3x/",
+   "mentions": [
+    "개인정보보호위원회"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-003",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "author": "이희성",
+   "date": "2026-07-17",
+   "title": "2026 개정 개인정보보호법, 은폐가 곧 과징금",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 13,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid035DxbU79WJ6idaFh6tnprnhkYQgV9XiSbmd1ebgysjd8A11i7dVqX3KGTRb3LoZ5Rl&id=100023954688959",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-004",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "author": "이병기",
+   "date": "2026-03-12",
+   "title": "개인정보 보호법 강화, 9월부터 제재 수위 대폭 강화",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 13,
+   "comments": null,
+   "url": "https://www.facebook.com/leebksj5309/posts/pfbid0Vv9D56uBxaEf3f39ytCBVs4wjPGhv2EAKEPNbDWB6WVNLvaxiq4qanc6hnw91rMul",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-005",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "시큐어링크",
+   "date": "2026-12-29",
+   "title": "개인정보보호법 준수, 제품 도입 넘어 실제 운영·로그 증거",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhgyitmT5yS/",
+   "mentions": [
+    "시큐어링크"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-006",
+   "issue": "망사용료·네트워크",
+   "platform": "facebook",
+   "author": "이해민",
+   "date": "2025-10-15",
+   "title": "2025 국정감사 질의: 망사용료·디지털 규제",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 120,
+   "comments": 3,
+   "url": "https://www.facebook.com/ok.haimin/posts/pfbid0jqQMJqyjoYwbsVyjthJLTrEQE2B8cxMY9XicXdJ4TJeiAUZrxxMvh7mu4iVcR2Vhl",
+   "mentions": [
+    "이해민",
+    "조국혁신당"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-007",
+   "issue": "망사용료·네트워크",
+   "platform": "threads",
+   "author": "박비트",
+   "date": "2026-12-27",
+   "title": "망사용료 논란 3라운드 시작 개인 분석",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@bit_omg/post/DhdLWiCI31F",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-008",
+   "issue": "망사용료·네트워크",
+   "platform": "instagram",
+   "author": "한민수",
+   "date": "2025-10-14",
+   "title": "넷플릭스코리아 사업 관행 상임위 질의",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 250,
+   "comments": 9,
+   "url": "https://www.instagram.com/p/DPyv9X1EkSa/",
+   "mentions": [
+    "한민수",
+    "넷플릭스"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-009",
+   "issue": "딥페이크 규제",
+   "platform": "instagram",
+   "author": "인사이트아이",
+   "date": "2026-10-04",
+   "title": "텔레그램 딥페이크 성범죄 채팅방 고발",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2200,
+   "comments": 230,
+   "url": "https://www.instagram.com/reel/DeDbrH5yLZu/",
+   "mentions": [
+    "텔레그램"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-010",
+   "issue": "딥페이크 규제",
+   "platform": "instagram",
+   "author": "대한민국 인사혁신처(인사처)",
+   "date": "2025-09-18",
+   "title": "공무원 디지털성범죄 징계기준 강화 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 94,
+   "comments": 7,
+   "url": "https://www.instagram.com/p/DOvPvuKlYPv/",
+   "mentions": [
+    "인사혁신처"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-011",
+   "issue": "딥페이크 규제",
+   "platform": "threads",
+   "author": "뉴로이어 법률사무소",
+   "date": "2026-04-02",
+   "title": "딥페이크 성범죄 피의자 61.8% 10대, 제작부터 중범죄 경고",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 31,
+   "comments": 3,
+   "url": "https://www.threads.com/@new__lawyer__/post/DWn8nJYEq3j",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-012",
+   "issue": "딥페이크 규제",
+   "platform": "threads",
+   "author": "이돈호 변호사",
+   "date": "2026-04-22",
+   "title": "딥페이크 디지털성범죄 피해자 법률대리 성명",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 53,
+   "comments": 2,
+   "url": "https://www.threads.com/@lawyer_dono/post/DXbsWn3kS5A",
+   "mentions": [
+    "이돈호"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-013",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "newsource 뉴소스 매거진",
+   "date": "2025-10-31",
+   "title": "2026년 실수령액 감소, 연금보험료 인상 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1300,
+   "comments": 110,
+   "url": "https://www.instagram.com/p/DQdAFh7AX9v/",
+   "mentions": [
+    "국민연금"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-014",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "하놀",
+   "date": "2026-12-07",
+   "title": "2027년 1월 국민연금 보험료율 인상 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/Dgo8ihKGx3f/",
+   "mentions": [
+    "국민연금"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-015",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "김미애",
+   "date": "2025-02-21",
+   "title": "연금개혁 관련 상임위 회의 주재",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 150,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/DGU2E2zPgny/",
+   "mentions": [
+    "김미애"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-016",
+   "issue": "재건축·재개발 규제",
+   "platform": "facebook",
+   "author": "오세훈 Oh Se-Hoon",
+   "date": "2026-07-16",
+   "title": "재건축·재개발 현장 주민 간담회",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 3000,
+   "comments": 340,
+   "url": "https://www.facebook.com/ohsehoon4you/posts/pfbid02Mk3QZtyP1ayVMuZJrUWZAyXUFNXPBUmUoxv1WQ9n3Pzx13y8rgM8ay3EM7fpp9k3l",
+   "mentions": [
+    "오세훈",
+    "서울시"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-017",
+   "issue": "재건축·재개발 규제",
+   "platform": "threads",
+   "author": "부자해커 김영록｜부동산",
+   "date": "2026-04-03",
+   "title": "삼환도봉아파트 재건축 용적률 완화 서울시 첫 승인",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11,
+   "comments": 8,
+   "url": "https://www.threads.com/@bujahacker/post/DWpUNfdkx4Y",
+   "mentions": [
+    "서울시"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-018",
+   "issue": "재건축·재개발 규제",
+   "platform": "instagram",
+   "author": "오세훈 서울특별시장",
+   "date": "2025-09-25",
+   "title": "재건축 현장 방문·주민 간담회",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 430,
+   "comments": 25,
+   "url": "https://www.instagram.com/p/DPBZl0rk80I/",
+   "mentions": [
+    "오세훈"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-019",
+   "issue": "재건축·재개발 규제",
+   "platform": "facebook",
+   "author": "동아일보",
+   "date": "2025-12-22",
+   "title": "이재명 정부 부동산·재건축 규제 정책 1분 브리핑",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 13,
+   "comments": 35,
+   "url": "https://www.facebook.com/reel/2343167516201215/",
+   "mentions": [
+    "동아일보",
+    "이재명"
+   ],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-020",
+   "issue": "재건축·재개발 규제",
+   "platform": "instagram",
+   "author": "서울인의 쉬운 부동산 | 아파트·청약",
+   "date": "2026-12-10",
+   "title": "서울 주택정책·재건축 동향 모닝브리프",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dgv4UVzjxOR/",
+   "mentions": [],
+   "checked": "2026-12-30",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -116573,14 +116927,185 @@
    "platform": "instagram",
    "date": "2026-08-24",
    "url": "https://www.instagram.com/p/DcaPi8vB-uz/"
+  },
+  {
+   "from_": "대한민국 개인정보보호위원회",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "date": "2026-09-22",
+   "url": "https://www.facebook.com/reel/4609246972686788/"
+  },
+  {
+   "from_": "개인정보보호위원회",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-05-21",
+   "url": "https://www.instagram.com/p/DYlem4akc3x/"
+  },
+  {
+   "from_": "시큐어링크",
+   "to": "시큐어링크",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-12-29",
+   "url": "https://www.instagram.com/reel/DhgyitmT5yS/"
+  },
+  {
+   "from_": "이해민",
+   "to": "이해민",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크",
+   "platform": "facebook",
+   "date": "2025-10-15",
+   "url": "https://www.facebook.com/ok.haimin/posts/pfbid0jqQMJqyjoYwbsVyjthJLTrEQE2B8cxMY9XicXdJ4TJeiAUZrxxMvh7mu4iVcR2Vhl"
+  },
+  {
+   "from_": "이해민",
+   "to": "조국혁신당",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크",
+   "platform": "facebook",
+   "date": "2025-10-15",
+   "url": "https://www.facebook.com/ok.haimin/posts/pfbid0jqQMJqyjoYwbsVyjthJLTrEQE2B8cxMY9XicXdJ4TJeiAUZrxxMvh7mu4iVcR2Vhl"
+  },
+  {
+   "from_": "한민수",
+   "to": "한민수",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크",
+   "platform": "instagram",
+   "date": "2025-10-14",
+   "url": "https://www.instagram.com/p/DPyv9X1EkSa/"
+  },
+  {
+   "from_": "한민수",
+   "to": "넷플릭스",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크",
+   "platform": "instagram",
+   "date": "2025-10-14",
+   "url": "https://www.instagram.com/p/DPyv9X1EkSa/"
+  },
+  {
+   "from_": "인사이트아이",
+   "to": "텔레그램",
+   "rel": "mentions",
+   "issue": "딥페이크 규제",
+   "platform": "instagram",
+   "date": "2026-10-04",
+   "url": "https://www.instagram.com/reel/DeDbrH5yLZu/"
+  },
+  {
+   "from_": "대한민국 인사혁신처(인사처)",
+   "to": "인사혁신처",
+   "rel": "mentions",
+   "issue": "딥페이크 규제",
+   "platform": "instagram",
+   "date": "2025-09-18",
+   "url": "https://www.instagram.com/p/DOvPvuKlYPv/"
+  },
+  {
+   "from_": "이돈호 변호사",
+   "to": "이돈호",
+   "rel": "mentions",
+   "issue": "딥페이크 규제",
+   "platform": "threads",
+   "date": "2026-04-22",
+   "url": "https://www.threads.com/@lawyer_dono/post/DXbsWn3kS5A"
+  },
+  {
+   "from_": "newsource 뉴소스 매거진",
+   "to": "국민연금",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2025-10-31",
+   "url": "https://www.instagram.com/p/DQdAFh7AX9v/"
+  },
+  {
+   "from_": "하놀",
+   "to": "국민연금",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2026-12-07",
+   "url": "https://www.instagram.com/p/Dgo8ihKGx3f/"
+  },
+  {
+   "from_": "김미애",
+   "to": "김미애",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2025-02-21",
+   "url": "https://www.instagram.com/p/DGU2E2zPgny/"
+  },
+  {
+   "from_": "오세훈 Oh Se-Hoon",
+   "to": "오세훈",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제",
+   "platform": "facebook",
+   "date": "2026-07-16",
+   "url": "https://www.facebook.com/ohsehoon4you/posts/pfbid02Mk3QZtyP1ayVMuZJrUWZAyXUFNXPBUmUoxv1WQ9n3Pzx13y8rgM8ay3EM7fpp9k3l"
+  },
+  {
+   "from_": "오세훈 Oh Se-Hoon",
+   "to": "서울시",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제",
+   "platform": "facebook",
+   "date": "2026-07-16",
+   "url": "https://www.facebook.com/ohsehoon4you/posts/pfbid02Mk3QZtyP1ayVMuZJrUWZAyXUFNXPBUmUoxv1WQ9n3Pzx13y8rgM8ay3EM7fpp9k3l"
+  },
+  {
+   "from_": "부자해커 김영록｜부동산",
+   "to": "서울시",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제",
+   "platform": "threads",
+   "date": "2026-04-03",
+   "url": "https://www.threads.com/@bujahacker/post/DWpUNfdkx4Y"
+  },
+  {
+   "from_": "오세훈 서울특별시장",
+   "to": "오세훈",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제",
+   "platform": "instagram",
+   "date": "2025-09-25",
+   "url": "https://www.instagram.com/p/DPBZl0rk80I/"
+  },
+  {
+   "from_": "동아일보",
+   "to": "동아일보",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제",
+   "platform": "facebook",
+   "date": "2025-12-22",
+   "url": "https://www.facebook.com/reel/2343167516201215/"
+  },
+  {
+   "from_": "동아일보",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제",
+   "platform": "facebook",
+   "date": "2025-12-22",
+   "url": "https://www.facebook.com/reel/2343167516201215/"
   }
  ],
  "totals": {
-  "posts": 4615,
+  "posts": 4635,
   "channels": 12,
   "collecting": 4,
-  "edges": 3617,
-  "generatedAt": "2026-12-30 08:54 KST",
-  "last_delta_note": "2026-12-30 08:54 KST {'instagram': 16, 'threads': 3, 'facebook': 1} 신규 20건(AI 기본법·온라인플랫폼/플랫폼 규제·배달앱 수수료·노란봉투법·노동조합법 각 5), 언급간선 +21, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3636,
+  "generatedAt": "2026-12-30 09:54 KST",
+  "last_delta_note": "2026-12-30 09:54 KST {'facebook': 6, 'instagram': 10, 'threads': 4} 신규 20건(개인정보/정보보호5·재건축재개발5·딥페이크4·망사용료3·연금개혁3), 언급간선 +19, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
