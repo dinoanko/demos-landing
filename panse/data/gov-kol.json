@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-31 04:54 KST",
-  "total_rows": 3291,
+  "generatedAt": "2026-12-31 05:54 KST",
+  "total_rows": 3311,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 2396,
+   "현직-실무": 2416,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -69,7 +69,7 @@
    ],
    [
     "충청남도",
-    44
+    47
    ],
    [
     "고용노동부",
@@ -134,15 +134,15 @@
     48
    ],
    [
+    "충청남도",
+    47
+   ],
+   [
     "교육부",
     46
    ],
    [
     "보건복지부",
-    44
-   ],
-   [
-    "충청남도",
     44
    ],
    [
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 2928,
-  "current_total": 2931
+  "current_with_source": 2948,
+  "current_total": 2951
  },
  "people": [
   {
@@ -39670,6 +39670,246 @@
    "contact": "",
    "note": "2026-12-30 연합뉴스 [인사] 청주시 16:04; 4급 승진; 기존 명단 청주시 문화예술과 조남호와 동일인 추정(직위 변경); 부족분 채택; 원문 대조 완료",
    "from_file": "2026-12-31-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "염창동",
+   "org": "청주시",
+   "title": "기획행정실장",
+   "layer": "현직-실무",
+   "issue": "기획행정",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230139400064",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 연합뉴스 [인사] 청주시 16:04; 3급 승진; 잔여 큐 채택; 기존 재정경제국장 행과 동일인 직위 변경; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "안남인",
+   "org": "청주시",
+   "title": "오창읍장",
+   "layer": "현직-실무",
+   "issue": "오창읍 행정",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230139400064",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 연합뉴스 [인사] 청주시 16:04; 4급 승진; 잔여 큐 채택; 기존 축산과 표기 행과 동일인 직위 변경; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김옥선",
+   "org": "청주시",
+   "title": "지방자치인재개발원 파견",
+   "layer": "현직-실무",
+   "issue": "교육 파견",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230139400064",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 연합뉴스 [인사] 청주시 16:04; 4급 승진; 잔여 큐 채택; 기존 여성가족과 표기 행과 동일인 직위 변경; 충남도 교육파견 김옥선과 동명 별개 인물 병합 금지; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이민수",
+   "org": "청주시",
+   "title": "지방자치인재개발원 파견",
+   "layer": "현직-실무",
+   "issue": "교육 파견",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230139400064",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 연합뉴스 [인사] 청주시 16:04; 4급 승진; 잔여 큐 채택; 기존 공원관리과 표기 행과 동일인 직위 변경; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정윤호",
+   "org": "구미시",
+   "title": "기획조정실장",
+   "layer": "현직-실무",
+   "issue": "기획조정",
+   "source_url": "https://www.newsis.com/view/NISX20261230_0003930174",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]경북 구미시 18:20; 4급 승진; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박영희",
+   "org": "구미시",
+   "title": "맑은물사업소장",
+   "layer": "현직-실무",
+   "issue": "맑은물사업",
+   "source_url": "https://www.newsis.com/view/NISX20261230_0003930174",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]경북 구미시 18:20; 4급 승진; 건강보험심사평가원 박영희와 동명 별개 인물 병합 금지; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김은영",
+   "org": "구미시",
+   "title": "첨단산업국장",
+   "layer": "현직-실무",
+   "issue": "첨단산업",
+   "source_url": "https://www.newsis.com/view/NISX20261230_0003930174",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]경북 구미시 18:20; 4급 전보; 충청북도 교통철도과장 김은영과 동명 별개 인물 병합 금지; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박경복",
+   "org": "구미시",
+   "title": "미래돌봄국장",
+   "layer": "현직-실무",
+   "issue": "미래돌봄",
+   "source_url": "https://www.newsis.com/view/NISX20261230_0003930174",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 뉴시스 [인사]경북 구미시 18:20; 4급 전보; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조모연",
+   "org": "서천군",
+   "title": "부군수",
+   "layer": "현직-실무",
+   "issue": "군정 총괄",
+   "source_url": "http://catn.co.kr/View.aspx?No=4380838",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 시사종합뉴스 [인사] 충남 서천군 21:13; 3급 전입(2027-01-01일자); 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "구승완",
+   "org": "서천군",
+   "title": "기본사회국장",
+   "layer": "현직-실무",
+   "issue": "기본사회",
+   "source_url": "http://catn.co.kr/View.aspx?No=4380838",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 시사종합뉴스 [인사] 충남 서천군 21:13; 4급 전보(2027-01-01일자); 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김은이",
+   "org": "서천군",
+   "title": "행정혁신국장",
+   "layer": "현직-실무",
+   "issue": "행정혁신",
+   "source_url": "http://catn.co.kr/View.aspx?No=4380838",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 시사종합뉴스 [인사] 충남 서천군 21:13; 4급 전보(2027-01-01일자); 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "한무협",
+   "org": "서천군",
+   "title": "미래성장국장",
+   "layer": "현직-실무",
+   "issue": "미래성장",
+   "source_url": "http://catn.co.kr/View.aspx?No=4380838",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 시사종합뉴스 [인사] 충남 서천군 21:13; 4급 전보(2027-01-01일자); 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김명원",
+   "org": "서천군",
+   "title": "안전환경국장",
+   "layer": "현직-실무",
+   "issue": "안전환경",
+   "source_url": "http://catn.co.kr/View.aspx?No=4380838",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 시사종합뉴스 [인사] 충남 서천군 21:13; 4급 승진(2027-01-01일자); 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조일교",
+   "org": "천안시",
+   "title": "부시장",
+   "layer": "현직-실무",
+   "issue": "시정 총괄",
+   "source_url": "https://www.tournews21.com/news/articleView.html?idxno=151358",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 투어코리아 충남도 4급 이상 78명 인사 04:07; 2급 승진 부단체장; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임지열",
+   "org": "공주시",
+   "title": "부시장",
+   "layer": "현직-실무",
+   "issue": "시정 총괄",
+   "source_url": "https://www.tournews21.com/news/articleView.html?idxno=151358",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 투어코리아 충남도 4급 이상 78명 인사 04:07; 3급 부단체장; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임민식",
+   "org": "보령시",
+   "title": "부시장",
+   "layer": "현직-실무",
+   "issue": "시정 총괄",
+   "source_url": "https://www.tournews21.com/news/articleView.html?idxno=151358",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 투어코리아 충남도 4급 이상 78명 인사 04:07; 3급 부단체장; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김영식",
+   "org": "예산군",
+   "title": "부군수",
+   "layer": "현직-실무",
+   "issue": "군정 총괄",
+   "source_url": "https://www.tournews21.com/news/articleView.html?idxno=151358",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 투어코리아 충남도 4급 이상 78명 인사 04:07; 3급 부단체장; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이상모",
+   "org": "충청남도",
+   "title": "경제통상국장",
+   "layer": "현직-실무",
+   "issue": "경제통상",
+   "source_url": "https://www.tournews21.com/news/articleView.html?idxno=151358",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 투어코리아 충남도 4급 이상 78명 인사 04:07; 3급 승진; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김창태",
+   "org": "충청남도",
+   "title": "문화체육관광국장",
+   "layer": "현직-실무",
+   "issue": "문화체육관광",
+   "source_url": "https://www.tournews21.com/news/articleView.html?idxno=151358",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 투어코리아 충남도 4급 이상 78명 인사 04:07; 3급 승진; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임성범",
+   "org": "충청남도",
+   "title": "기후환경산림국장",
+   "layer": "현직-실무",
+   "issue": "기후환경산림",
+   "source_url": "https://www.tournews21.com/news/articleView.html?idxno=151358",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-30 투어코리아 충남도 4급 이상 78명 인사 04:07; 3급 승진; 원문 대조 완료",
+   "from_file": "2026-12-31-0554swarm-govkol-rows.csv"
   }
  ]
 }
