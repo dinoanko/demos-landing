@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 01:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 01:54 KST 델타 +20건 병합(5415→5435), 언급간선 +37, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 02:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 02:54 KST 델타 +20건 병합(5435→5455), 언급간선 +45, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 772,
+   "collected": 776,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3385,
+   "collected": 3396,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1140,
+   "collected": 1145,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -6028,13 +6028,13 @@
   },
   {
    "issue": "노란봉투법",
-   "posts": 10,
+   "posts": 11,
    "platforms": {
-    "instagram": 9,
+    "instagram": 10,
     "facebook": 1
    },
    "stance": {
-    "해설": 7,
+    "해설": 8,
     "우려": 2,
     "찬성": 1
    },
@@ -7223,6 +7223,217 @@
    },
    "likes_known": 1494,
    "comments_known": 92,
+   "top": []
+  },
+  {
+   "issue": "건보공단 특사경법",
+   "posts": 4,
+   "platforms": {
+    "instagram": 1,
+    "facebook": 2,
+    "threads": 1
+   },
+   "stance": {
+    "반대": 3,
+    "해설": 1
+   },
+   "likes_known": 394,
+   "comments_known": 10,
+   "top": []
+  },
+  {
+   "issue": "의료법 개정",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "반대": 1
+   },
+   "likes_known": 12,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "의대 정원",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "우려": 1
+   },
+   "likes_known": 50,
+   "comments_known": 4,
+   "top": []
+  },
+  {
+   "issue": "간호법",
+   "posts": 1,
+   "platforms": {
+    "threads": 1
+   },
+   "stance": {
+    "반대": 1
+   },
+   "likes_known": 0,
+   "comments_known": 5,
+   "top": []
+  },
+  {
+   "issue": "탄소세",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "환경성 표시·광고 지침",
+   "posts": 1,
+   "platforms": {
+    "threads": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "플라스틱 규제",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "찬성": 1
+   },
+   "likes_known": 28,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "부동산 세제 개편",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 17,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "세법 개정",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "반대": 1
+   },
+   "likes_known": 640,
+   "comments_known": 20,
+   "top": []
+  },
+  {
+   "issue": "사교육 규제",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 2400,
+   "comments_known": 560,
+   "top": []
+  },
+  {
+   "issue": "고교학점제",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "우려": 1
+   },
+   "likes_known": 3500,
+   "comments_known": 150,
+   "top": []
+  },
+  {
+   "issue": "선행교육 규제법",
+   "posts": 1,
+   "platforms": {
+    "threads": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 100,
+   "comments_known": 9,
+   "top": []
+  },
+  {
+   "issue": "근로감독 확대",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "찬성": 1
+   },
+   "likes_known": 54,
+   "comments_known": 16,
+   "top": []
+  },
+  {
+   "issue": "새벽배송 규제",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "반대": 1
+   },
+   "likes_known": 420,
+   "comments_known": 44,
+   "top": []
+  },
+  {
+   "issue": "근로기준법 휴게시간",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 67,
+   "comments_known": 2,
+   "top": []
+  },
+  {
+   "issue": "근로기준법 개정",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 250,
+   "comments_known": 2,
    "top": []
   }
  ],
@@ -99985,6 +100196,391 @@
    ],
    "checked": "2027-01-01",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-001",
+   "issue": "건보공단 특사경법",
+   "platform": "instagram",
+   "author": "대한의사협회",
+   "date": "2026-12-17",
+   "title": "건보공단 특사경법 반대 의료계 캠페인 영상",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 14,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhCutYjBplJ/",
+   "mentions": [
+    "대한의사협회",
+    "국민건강보험공단",
+    "건보공단 특사경법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-002",
+   "issue": "의료법 개정",
+   "platform": "instagram",
+   "author": "의협신문 뉴스",
+   "date": "2026-12-09",
+   "title": "배상책임보험 미가입 의료기관 처벌 의료법 개정 서두름 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 12,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dgt7270uYRq/",
+   "mentions": [
+    "의협신문",
+    "의료법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-003",
+   "issue": "의대 정원",
+   "platform": "facebook",
+   "author": "이현우",
+   "date": "2026-12-30",
+   "title": "의료인력 부족 인정하나 정원 정책 과학적 논의 부족 우려",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 50,
+   "comments": 4,
+   "url": "https://www.facebook.com/ihyeon.u.100054/posts/pfbid03akSceEzEr4skW92QCsCoqmzynHccwSJ4Rhd6qsXTaU7gxVU7sKZXikPhuEo7wiFl",
+   "mentions": [
+    "의대 정원",
+    "지역 필수의료"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-004",
+   "issue": "건보공단 특사경법",
+   "platform": "facebook",
+   "author": "박정하",
+   "date": "2026-12-24",
+   "title": "대한의사협회 농성장 방문",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 380,
+   "comments": 10,
+   "url": "https://www.facebook.com/newwonju/posts/pfbid0npRrXezGaz24HyapapQbwhmE8uVVFQszqtAujpU5bNXigAGupQfLW2jWWQjJ76FSl",
+   "mentions": [
+    "박정하",
+    "대한의사협회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-005",
+   "issue": "건보공단 특사경법",
+   "platform": "threads",
+   "author": "서정인",
+   "date": "2026-12-20",
+   "title": "의사단체 건보공단 특사경법 폐지 요구·대규모 투쟁 경고 기사 공유",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@michelleseo78/post/DhK6jxMHTQe",
+   "mentions": [
+    "대한의사협회",
+    "국민건강보험공단"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-006",
+   "issue": "간호법",
+   "platform": "threads",
+   "author": "financial_planner0",
+   "date": "2026-12-28",
+   "title": "간호법 폐기 팻말 시위 YTN 썸네일 공유",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": null,
+   "comments": 5,
+   "url": "https://www.threads.com/@financial_planner0/post/DhdpTn-GuqE",
+   "mentions": [
+    "간호법",
+    "YTN"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-007",
+   "issue": "탄소세",
+   "platform": "instagram",
+   "author": "한국ESG경영인증원",
+   "date": "2026-12-30",
+   "title": "탄소세 개념 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DhkGzp4BNh6/",
+   "mentions": [
+    "한국ESG경영인증원",
+    "탄소세"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-008",
+   "issue": "환경성 표시·광고 지침",
+   "platform": "threads",
+   "author": "호수뉴스",
+   "date": "2026-12-01",
+   "title": "기후에너지환경부·공정위 환경성 표시광고 지침 발표",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@hosunews/post/DgXtpb6Dx08",
+   "mentions": [
+    "기후에너지환경부",
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-009",
+   "issue": "플라스틱 규제",
+   "platform": "instagram",
+   "author": "그린피스 서울사무소",
+   "date": "2026-12-30",
+   "title": "롯데마트 플라스틱 제로 캠페인 시위",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 28,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhjbBG4oZgN/",
+   "mentions": [
+    "그린피스",
+    "롯데마트",
+    "플라스틱"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-010",
+   "issue": "부동산 세제 개편",
+   "platform": "instagram",
+   "author": "집맵 | 내집마련 부동산 재테크",
+   "date": "2026-12-03",
+   "title": "12월 2일 국회 통과 부동산 세제 개편 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 17,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgeTS0Tmp9-/",
+   "mentions": [
+    "국회",
+    "부동산 세제 개편"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-011",
+   "issue": "세법 개정",
+   "platform": "instagram",
+   "author": "이준석",
+   "date": "2026-11-24",
+   "title": "이재명 정부 세법 개정안 비판 국회 발언",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 640,
+   "comments": 20,
+   "url": "https://www.instagram.com/reel/DgHcy58zX9P/",
+   "mentions": [
+    "이준석",
+    "이재명 정부",
+    "세법 개정"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-012",
+   "issue": "사교육 규제",
+   "platform": "instagram",
+   "author": "암행어사",
+   "date": "2026-10-28",
+   "title": "민주당 사교육 규제 추진 정책 메시지",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2400,
+   "comments": 560,
+   "url": "https://www.instagram.com/p/DfCgacjFCDV/",
+   "mentions": [
+    "더불어민주당",
+    "사교육 규제"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-013",
+   "issue": "고교학점제",
+   "platform": "instagram",
+   "author": "신박템 리뷰하기",
+   "date": "2026-10-11",
+   "title": "KBS 고교학점제 시행 2년 보도 모음",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3500,
+   "comments": 150,
+   "url": "https://www.instagram.com/p/DeWEnCmEjjj/",
+   "mentions": [
+    "KBS",
+    "고교학점제"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-014",
+   "issue": "선행교육 규제법",
+   "platform": "threads",
+   "author": "online education",
+   "date": "2026-10-27",
+   "title": "공교육 정상화·선행교육 규제 특별법 개정안 표제 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 100,
+   "comments": 9,
+   "url": "https://www.threads.com/@online_eng_edu/post/De-nZJOEpb2",
+   "mentions": [
+    "선행교육 규제법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-015",
+   "issue": "근로감독 확대",
+   "platform": "facebook",
+   "author": "정의당",
+   "date": "2026-12-04",
+   "title": "근로감독 확대 인건비 국비 전액 부담 촉구",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 54,
+   "comments": 16,
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid0317Lfps643TS73tmfnWdDR4M4d6sDexCkXiR8qaKot7sXNqXjqXKwz5cgtxTpVqHul",
+   "mentions": [
+    "정의당",
+    "근로감독"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-016",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "기술사 한입 (Tech Bite)",
+   "date": "2026-12-31",
+   "title": "개정 노동조합법 노란봉투법 핵심 3가지 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dhlmwx1tSeG/",
+   "mentions": [
+    "노동조합법",
+    "노란봉투법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-017",
+   "issue": "새벽배송 규제",
+   "platform": "facebook",
+   "author": "황교안 Hwang Kyo-ahn",
+   "date": "2026-12-22",
+   "title": "새벽배송 규제 근거 의문, 기사 본인들도 반대 지적",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 420,
+   "comments": 44,
+   "url": "https://www.facebook.com/promisehwang/posts/pfbid02omMpJfoSc5NEZsULVVUjzm2cg93i3Xzown2EjaS7snYmHzMo95Z3dQcys3ArgN8Zl",
+   "mentions": [
+    "황교안",
+    "새벽배송 규제",
+    "이재명 정부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-018",
+   "issue": "근로기준법 휴게시간",
+   "platform": "instagram",
+   "author": "KTV 국민방송",
+   "date": "2026-12-26",
+   "title": "4시간 근무 휴게시간 노동법 개정 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 67,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DhZOsPKhpcJ/",
+   "mentions": [
+    "KTV 국민방송",
+    "근로기준법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-019",
+   "issue": "근로기준법 개정",
+   "platform": "instagram",
+   "author": "한국일보",
+   "date": "2026-12-09",
+   "title": "개정 근로기준법 시행 관련 보도 카드",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 250,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DguNQGqsPWH/",
+   "mentions": [
+    "한국일보",
+    "근로기준법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0254swarm-020",
+   "issue": "건보공단 특사경법",
+   "platform": "facebook",
+   "author": "의협신문",
+   "date": "2026-12-14",
+   "title": "김택우 회장 국회 기자회견 특사경법 철회 요구",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/kmadoctorsnews/posts/pfbid02Kfiqk7FT5TBpN1fUZXCUzVU46bXFKXiAtR3soUP7CMW7oH7NbcntoAgeAqzToXjEl",
+   "mentions": [
+    "의협신문",
+    "김택우",
+    "국회",
+    "건보공단 특사경법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -137607,14 +138203,419 @@
    "platform": "instagram",
    "date": "2026-12-05",
    "url": "https://www.instagram.com/p/DgjP0iZBI4L/"
+  },
+  {
+   "from_": "대한의사협회",
+   "to": "대한의사협회",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/reel/DhCutYjBplJ/"
+  },
+  {
+   "from_": "대한의사협회",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/reel/DhCutYjBplJ/"
+  },
+  {
+   "from_": "대한의사협회",
+   "to": "건보공단 특사경법",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/reel/DhCutYjBplJ/"
+  },
+  {
+   "from_": "의협신문 뉴스",
+   "to": "의협신문",
+   "rel": "mentions",
+   "issue": "의료법 개정",
+   "platform": "instagram",
+   "date": "2026-12-09",
+   "url": "https://www.instagram.com/p/Dgt7270uYRq/"
+  },
+  {
+   "from_": "의협신문 뉴스",
+   "to": "의료법",
+   "rel": "mentions",
+   "issue": "의료법 개정",
+   "platform": "instagram",
+   "date": "2026-12-09",
+   "url": "https://www.instagram.com/p/Dgt7270uYRq/"
+  },
+  {
+   "from_": "이현우",
+   "to": "의대 정원",
+   "rel": "mentions",
+   "issue": "의대 정원",
+   "platform": "facebook",
+   "date": "2026-12-30",
+   "url": "https://www.facebook.com/ihyeon.u.100054/posts/pfbid03akSceEzEr4skW92QCsCoqmzynHccwSJ4Rhd6qsXTaU7gxVU7sKZXikPhuEo7wiFl"
+  },
+  {
+   "from_": "이현우",
+   "to": "지역 필수의료",
+   "rel": "mentions",
+   "issue": "의대 정원",
+   "platform": "facebook",
+   "date": "2026-12-30",
+   "url": "https://www.facebook.com/ihyeon.u.100054/posts/pfbid03akSceEzEr4skW92QCsCoqmzynHccwSJ4Rhd6qsXTaU7gxVU7sKZXikPhuEo7wiFl"
+  },
+  {
+   "from_": "박정하",
+   "to": "박정하",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "facebook",
+   "date": "2026-12-24",
+   "url": "https://www.facebook.com/newwonju/posts/pfbid0npRrXezGaz24HyapapQbwhmE8uVVFQszqtAujpU5bNXigAGupQfLW2jWWQjJ76FSl"
+  },
+  {
+   "from_": "박정하",
+   "to": "대한의사협회",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "facebook",
+   "date": "2026-12-24",
+   "url": "https://www.facebook.com/newwonju/posts/pfbid0npRrXezGaz24HyapapQbwhmE8uVVFQszqtAujpU5bNXigAGupQfLW2jWWQjJ76FSl"
+  },
+  {
+   "from_": "서정인",
+   "to": "대한의사협회",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "threads",
+   "date": "2026-12-20",
+   "url": "https://www.threads.com/@michelleseo78/post/DhK6jxMHTQe"
+  },
+  {
+   "from_": "서정인",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "threads",
+   "date": "2026-12-20",
+   "url": "https://www.threads.com/@michelleseo78/post/DhK6jxMHTQe"
+  },
+  {
+   "from_": "financial_planner0",
+   "to": "간호법",
+   "rel": "mentions",
+   "issue": "간호법",
+   "platform": "threads",
+   "date": "2026-12-28",
+   "url": "https://www.threads.com/@financial_planner0/post/DhdpTn-GuqE"
+  },
+  {
+   "from_": "financial_planner0",
+   "to": "YTN",
+   "rel": "mentions",
+   "issue": "간호법",
+   "platform": "threads",
+   "date": "2026-12-28",
+   "url": "https://www.threads.com/@financial_planner0/post/DhdpTn-GuqE"
+  },
+  {
+   "from_": "한국ESG경영인증원",
+   "to": "한국ESG경영인증원",
+   "rel": "mentions",
+   "issue": "탄소세",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/reel/DhkGzp4BNh6/"
+  },
+  {
+   "from_": "한국ESG경영인증원",
+   "to": "탄소세",
+   "rel": "mentions",
+   "issue": "탄소세",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/reel/DhkGzp4BNh6/"
+  },
+  {
+   "from_": "호수뉴스",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "환경성 표시·광고 지침",
+   "platform": "threads",
+   "date": "2026-12-01",
+   "url": "https://www.threads.com/@hosunews/post/DgXtpb6Dx08"
+  },
+  {
+   "from_": "호수뉴스",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "환경성 표시·광고 지침",
+   "platform": "threads",
+   "date": "2026-12-01",
+   "url": "https://www.threads.com/@hosunews/post/DgXtpb6Dx08"
+  },
+  {
+   "from_": "그린피스 서울사무소",
+   "to": "그린피스",
+   "rel": "mentions",
+   "issue": "플라스틱 규제",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/p/DhjbBG4oZgN/"
+  },
+  {
+   "from_": "그린피스 서울사무소",
+   "to": "롯데마트",
+   "rel": "mentions",
+   "issue": "플라스틱 규제",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/p/DhjbBG4oZgN/"
+  },
+  {
+   "from_": "그린피스 서울사무소",
+   "to": "플라스틱",
+   "rel": "mentions",
+   "issue": "플라스틱 규제",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/p/DhjbBG4oZgN/"
+  },
+  {
+   "from_": "집맵 | 내집마련 부동산 재테크",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "부동산 세제 개편",
+   "platform": "instagram",
+   "date": "2026-12-03",
+   "url": "https://www.instagram.com/p/DgeTS0Tmp9-/"
+  },
+  {
+   "from_": "집맵 | 내집마련 부동산 재테크",
+   "to": "부동산 세제 개편",
+   "rel": "mentions",
+   "issue": "부동산 세제 개편",
+   "platform": "instagram",
+   "date": "2026-12-03",
+   "url": "https://www.instagram.com/p/DgeTS0Tmp9-/"
+  },
+  {
+   "from_": "이준석",
+   "to": "이준석",
+   "rel": "mentions",
+   "issue": "세법 개정",
+   "platform": "instagram",
+   "date": "2026-11-24",
+   "url": "https://www.instagram.com/reel/DgHcy58zX9P/"
+  },
+  {
+   "from_": "이준석",
+   "to": "이재명 정부",
+   "rel": "mentions",
+   "issue": "세법 개정",
+   "platform": "instagram",
+   "date": "2026-11-24",
+   "url": "https://www.instagram.com/reel/DgHcy58zX9P/"
+  },
+  {
+   "from_": "이준석",
+   "to": "세법 개정",
+   "rel": "mentions",
+   "issue": "세법 개정",
+   "platform": "instagram",
+   "date": "2026-11-24",
+   "url": "https://www.instagram.com/reel/DgHcy58zX9P/"
+  },
+  {
+   "from_": "암행어사",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "사교육 규제",
+   "platform": "instagram",
+   "date": "2026-10-28",
+   "url": "https://www.instagram.com/p/DfCgacjFCDV/"
+  },
+  {
+   "from_": "암행어사",
+   "to": "사교육 규제",
+   "rel": "mentions",
+   "issue": "사교육 규제",
+   "platform": "instagram",
+   "date": "2026-10-28",
+   "url": "https://www.instagram.com/p/DfCgacjFCDV/"
+  },
+  {
+   "from_": "신박템 리뷰하기",
+   "to": "KBS",
+   "rel": "mentions",
+   "issue": "고교학점제",
+   "platform": "instagram",
+   "date": "2026-10-11",
+   "url": "https://www.instagram.com/p/DeWEnCmEjjj/"
+  },
+  {
+   "from_": "신박템 리뷰하기",
+   "to": "고교학점제",
+   "rel": "mentions",
+   "issue": "고교학점제",
+   "platform": "instagram",
+   "date": "2026-10-11",
+   "url": "https://www.instagram.com/p/DeWEnCmEjjj/"
+  },
+  {
+   "from_": "online education",
+   "to": "선행교육 규제법",
+   "rel": "mentions",
+   "issue": "선행교육 규제법",
+   "platform": "threads",
+   "date": "2026-10-27",
+   "url": "https://www.threads.com/@online_eng_edu/post/De-nZJOEpb2"
+  },
+  {
+   "from_": "정의당",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "근로감독 확대",
+   "platform": "facebook",
+   "date": "2026-12-04",
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid0317Lfps643TS73tmfnWdDR4M4d6sDexCkXiR8qaKot7sXNqXjqXKwz5cgtxTpVqHul"
+  },
+  {
+   "from_": "정의당",
+   "to": "근로감독",
+   "rel": "mentions",
+   "issue": "근로감독 확대",
+   "platform": "facebook",
+   "date": "2026-12-04",
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid0317Lfps643TS73tmfnWdDR4M4d6sDexCkXiR8qaKot7sXNqXjqXKwz5cgtxTpVqHul"
+  },
+  {
+   "from_": "기술사 한입 (Tech Bite)",
+   "to": "노동조합법",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "date": "2026-12-31",
+   "url": "https://www.instagram.com/reel/Dhlmwx1tSeG/"
+  },
+  {
+   "from_": "기술사 한입 (Tech Bite)",
+   "to": "노란봉투법",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "date": "2026-12-31",
+   "url": "https://www.instagram.com/reel/Dhlmwx1tSeG/"
+  },
+  {
+   "from_": "황교안 Hwang Kyo-ahn",
+   "to": "황교안",
+   "rel": "mentions",
+   "issue": "새벽배송 규제",
+   "platform": "facebook",
+   "date": "2026-12-22",
+   "url": "https://www.facebook.com/promisehwang/posts/pfbid02omMpJfoSc5NEZsULVVUjzm2cg93i3Xzown2EjaS7snYmHzMo95Z3dQcys3ArgN8Zl"
+  },
+  {
+   "from_": "황교안 Hwang Kyo-ahn",
+   "to": "새벽배송 규제",
+   "rel": "mentions",
+   "issue": "새벽배송 규제",
+   "platform": "facebook",
+   "date": "2026-12-22",
+   "url": "https://www.facebook.com/promisehwang/posts/pfbid02omMpJfoSc5NEZsULVVUjzm2cg93i3Xzown2EjaS7snYmHzMo95Z3dQcys3ArgN8Zl"
+  },
+  {
+   "from_": "황교안 Hwang Kyo-ahn",
+   "to": "이재명 정부",
+   "rel": "mentions",
+   "issue": "새벽배송 규제",
+   "platform": "facebook",
+   "date": "2026-12-22",
+   "url": "https://www.facebook.com/promisehwang/posts/pfbid02omMpJfoSc5NEZsULVVUjzm2cg93i3Xzown2EjaS7snYmHzMo95Z3dQcys3ArgN8Zl"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "KTV 국민방송",
+   "rel": "mentions",
+   "issue": "근로기준법 휴게시간",
+   "platform": "instagram",
+   "date": "2026-12-26",
+   "url": "https://www.instagram.com/reel/DhZOsPKhpcJ/"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "근로기준법",
+   "rel": "mentions",
+   "issue": "근로기준법 휴게시간",
+   "platform": "instagram",
+   "date": "2026-12-26",
+   "url": "https://www.instagram.com/reel/DhZOsPKhpcJ/"
+  },
+  {
+   "from_": "한국일보",
+   "to": "한국일보",
+   "rel": "mentions",
+   "issue": "근로기준법 개정",
+   "platform": "instagram",
+   "date": "2026-12-09",
+   "url": "https://www.instagram.com/p/DguNQGqsPWH/"
+  },
+  {
+   "from_": "한국일보",
+   "to": "근로기준법",
+   "rel": "mentions",
+   "issue": "근로기준법 개정",
+   "platform": "instagram",
+   "date": "2026-12-09",
+   "url": "https://www.instagram.com/p/DguNQGqsPWH/"
+  },
+  {
+   "from_": "의협신문",
+   "to": "의협신문",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "facebook",
+   "date": "2026-12-14",
+   "url": "https://www.facebook.com/kmadoctorsnews/posts/pfbid02Kfiqk7FT5TBpN1fUZXCUzVU46bXFKXiAtR3soUP7CMW7oH7NbcntoAgeAqzToXjEl"
+  },
+  {
+   "from_": "의협신문",
+   "to": "김택우",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "facebook",
+   "date": "2026-12-14",
+   "url": "https://www.facebook.com/kmadoctorsnews/posts/pfbid02Kfiqk7FT5TBpN1fUZXCUzVU46bXFKXiAtR3soUP7CMW7oH7NbcntoAgeAqzToXjEl"
+  },
+  {
+   "from_": "의협신문",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "facebook",
+   "date": "2026-12-14",
+   "url": "https://www.facebook.com/kmadoctorsnews/posts/pfbid02Kfiqk7FT5TBpN1fUZXCUzVU46bXFKXiAtR3soUP7CMW7oH7NbcntoAgeAqzToXjEl"
+  },
+  {
+   "from_": "의협신문",
+   "to": "건보공단 특사경법",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "facebook",
+   "date": "2026-12-14",
+   "url": "https://www.facebook.com/kmadoctorsnews/posts/pfbid02Kfiqk7FT5TBpN1fUZXCUzVU46bXFKXiAtR3soUP7CMW7oH7NbcntoAgeAqzToXjEl"
   }
  ],
  "totals": {
-  "posts": 5435,
+  "posts": 5455,
   "channels": 12,
   "collecting": 4,
-  "edges": 4180,
-  "generatedAt": "2027-01-01 01:54 KST",
-  "last_delta_note": "2027-01-01 01:54 KST {'facebook': 3, 'instagram': 13, 'threads': 4} 신규 20건, 언급간선 +37, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4225,
+  "generatedAt": "2027-01-01 02:54 KST",
+  "last_delta_note": "2027-01-01 02:54 KST {'instagram': 11, 'facebook': 5, 'threads': 4} 신규 20건, 언급간선 +45, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
