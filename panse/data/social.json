@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 07:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 07:54 KST 델타 +20건 병합(5535→5555), 언급간선 +15, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 08:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 08:54 KST 델타 +20건 병합(5555→5575), 언급간선 +13, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 794,
+   "collected": 795,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3446,
+   "collected": 3461,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1177,
+   "collected": 1181,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -1598,21 +1598,21 @@
   },
   {
    "issue": "드론·UAM 규제(신규 후보)",
-   "posts": 45,
+   "posts": 46,
    "platforms": {
     "instagram": 34,
-    "facebook": 8,
+    "facebook": 9,
     "threads": 3
    },
    "stance": {
     "neutral": 9,
     "concern": 5,
-    "해설": 19,
+    "해설": 20,
     "우려": 3,
     "explain": 8,
     "for": 1
    },
-   "likes_known": 1842,
+   "likes_known": 1852,
    "comments_known": 65,
    "top": [
     {
@@ -1671,21 +1671,21 @@
   },
   {
    "issue": "담배·전자담배 규제(신규 후보)",
-   "posts": 45,
+   "posts": 48,
    "platforms": {
-    "instagram": 42,
+    "instagram": 44,
     "threads": 2,
-    "facebook": 1
+    "facebook": 2
    },
    "stance": {
     "neutral": 22,
     "concern": 2,
-    "해설": 10,
+    "해설": 13,
     "우려": 1,
     "explain": 10
    },
-   "likes_known": 36580,
-   "comments_known": 2084,
+   "likes_known": 36741,
+   "comments_known": 2092,
    "top": [
     {
      "id": "soc-0726",
@@ -2186,21 +2186,21 @@
   },
   {
    "issue": "학교폭력·학폭(신규 후보)",
-   "posts": 44,
+   "posts": 45,
    "platforms": {
-    "instagram": 33,
+    "instagram": 34,
     "facebook": 7,
     "threads": 4
    },
    "stance": {
-    "해설": 23,
+    "해설": 24,
     "우려": 7,
     "찬성": 3,
     "concern": 2,
     "explain": 9
    },
-   "likes_known": 61761,
-   "comments_known": 1688,
+   "likes_known": 61961,
+   "comments_known": 1697,
    "top": [
     {
      "id": "soc-1539",
@@ -2257,14 +2257,14 @@
   },
   {
    "issue": "스토킹·교제폭력(신규 후보)",
-   "posts": 44,
+   "posts": 45,
    "platforms": {
-    "facebook": 11,
+    "facebook": 12,
     "threads": 6,
     "instagram": 27
    },
    "stance": {
-    "해설": 17,
+    "해설": 18,
     "찬성": 8,
     "우려": 8,
     "explain": 10,
@@ -2554,10 +2554,10 @@
   },
   {
    "issue": "저출생·육아휴직(신규 후보)",
-   "posts": 43,
+   "posts": 45,
    "platforms": {
     "facebook": 4,
-    "instagram": 38,
+    "instagram": 40,
     "threads": 1
    },
    "stance": {
@@ -2565,13 +2565,13 @@
     "neutral": 18,
     "concern": 2,
     "찬성": 2,
-    "해설": 8,
+    "해설": 10,
     "우려": 1,
     "oppose": 1,
     "support": 8
    },
-   "likes_known": 20617,
-   "comments_known": 63960,
+   "likes_known": 20877,
+   "comments_known": 63965,
    "top": [
     {
      "id": "soc-0644",
@@ -3267,10 +3267,10 @@
   },
   {
    "issue": "동물복지·반려동물 정책(신규 후보)",
-   "posts": 41,
+   "posts": 46,
    "platforms": {
     "facebook": 2,
-    "instagram": 27,
+    "instagram": 32,
     "threads": 1,
     "youtube": 11
    },
@@ -3278,14 +3278,14 @@
     "neutral": 15,
     "for": 2,
     "concern": 8,
-    "찬성": 5,
-    "해설": 4,
-    "우려": 2,
+    "찬성": 6,
+    "해설": 7,
+    "우려": 3,
     "explain": 3,
     "support": 2
    },
-   "likes_known": 20856,
-   "comments_known": 1136,
+   "likes_known": 23363,
+   "comments_known": 1153,
    "top": [
     {
      "id": "soc-1770",
@@ -3640,9 +3640,9 @@
   },
   {
    "issue": "화물 안전운임제(신규 후보)",
-   "posts": 41,
+   "posts": 42,
    "platforms": {
-    "instagram": 18,
+    "instagram": 19,
     "threads": 2,
     "facebook": 10,
     "youtube": 11
@@ -3651,7 +3651,7 @@
     "for": 8,
     "concern": 5,
     "neutral": 12,
-    "해설": 8,
+    "해설": 9,
     "우려": 2,
     "찬성": 1,
     "explain": 2,
@@ -4818,19 +4818,19 @@
   },
   {
    "issue": "공유숙박·민박 규제(신규 후보)",
-   "posts": 40,
+   "posts": 42,
    "platforms": {
-    "instagram": 33,
+    "instagram": 35,
     "threads": 7
    },
    "stance": {
     "neutral": 16,
     "concern": 2,
-    "해설": 13,
-    "우려": 8,
+    "해설": 14,
+    "우려": 9,
     "찬성": 1
    },
-   "likes_known": 9695,
+   "likes_known": 9704,
    "comments_known": 355,
    "top": [
     {
@@ -7611,19 +7611,20 @@
   },
   {
    "issue": "도서정가제",
-   "posts": 8,
+   "posts": 12,
    "platforms": {
-    "facebook": 1,
-    "threads": 3,
-    "instagram": 4
+    "facebook": 2,
+    "threads": 4,
+    "instagram": 6
    },
    "stance": {
     "찬성": 1,
-    "해설": 6,
-    "반대": 1
+    "해설": 8,
+    "반대": 2,
+    "우려": 1
    },
-   "likes_known": 204,
-   "comments_known": 18,
+   "likes_known": 227,
+   "comments_known": 19,
    "top": []
   },
   {
@@ -102740,6 +102741,350 @@
    ],
    "checked": "2027-01-01",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-001",
+   "issue": "화물 안전운임제(신규 후보)",
+   "platform": "instagram",
+   "author": "TRUCKER CLUB 트러커클럽",
+   "date": "2026-12-10",
+   "title": "2027 안전운임 확정 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgwFScVCiUj/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-002",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "탭플러 매거진",
+   "date": "2025-09-01",
+   "title": "에어비앤비, 10월부터 미신고 숙소 전면 퇴출",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 9,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DODd7wOj8cA/",
+   "mentions": [
+    "에어비앤비"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-003",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "알고보니",
+   "date": "2026-11-03",
+   "title": "불법 에어비앤비형 숙소 실태 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfRpW7zlNDI/",
+   "mentions": [
+    "에어비앤비"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-004",
+   "issue": "도서정가제",
+   "platform": "instagram",
+   "author": "더 도파민",
+   "date": "2026-11-17",
+   "title": "도서정가제 논란과 출판사 재고 문제",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 20,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/Df1c8-ho87M/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-005",
+   "issue": "도서정가제",
+   "platform": "threads",
+   "author": "veto Goebbels",
+   "date": "2026-12-30",
+   "title": "도서정가제 반시장 비판 글",
+   "stance": "against",
+   "stance_ko": "반대",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@vetogoebbels/post/DhiYDeXIMAq",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-006",
+   "issue": "도서정가제",
+   "platform": "facebook",
+   "author": "김경도",
+   "date": "2026-04-29",
+   "title": "2026 도서정가제 개선 방향 공개토론회 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.facebook.com/groups/comblishing/permalink/1367881012030825/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-007",
+   "issue": "도서정가제",
+   "platform": "instagram",
+   "author": "돈의 구조",
+   "date": "2026-11-25",
+   "title": "도서정가제와 신간 할인 상한 설명",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgJhBYfFPbQ/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-008",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 보건복지부(복지부)",
+   "date": "2026-10-29",
+   "title": "보건복지부·식약처 담배 관련 공중보건 발표",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 43,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfEafUUE3E4/",
+   "mentions": [
+    "보건복지부",
+    "식품의약품안전처"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-009",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "스브스뉴스",
+   "date": "2026-05-31",
+   "title": "액상형 전자담배 담배 규제 확대 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 68,
+   "comments": 3,
+   "url": "https://www.facebook.com/reel/1474943607438608/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-010",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "KTV 국민방송",
+   "date": "2026-12-23",
+   "title": "담배 건강경고 강화 시행 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 50,
+   "comments": 5,
+   "url": "https://www.instagram.com/reel/DhSNR6uxF9q/",
+   "mentions": [
+    "KTV 국민방송"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-011",
+   "issue": "드론·UAM 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "임승한",
+   "date": "2026-12-24",
+   "title": "비가시권 드론 운용 규제 프레임워크 분석",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.facebook.com/shlim.respiration/posts/pfbid02wnNrbLP77z5tZAFPrV1WRmeWLiYZn8S5Wf7EeRxRh4zGYrxm3BskKsZwj41iGa3Tl",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-012",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "동물자유연대",
+   "date": "2026-03-10",
+   "title": "입양을 가장한 동물판매 국회 기자회견",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 610,
+   "comments": 9,
+   "url": "https://www.instagram.com/p/DVsZXmJmL6E/",
+   "mentions": [
+    "동물자유연대"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-013",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "(사)동물복지문제연구소 어웨어",
+   "date": "2026-09-03",
+   "title": "동물보호법 개정안 통과 환영",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 92,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DczihsMh56N/",
+   "mentions": [
+    "동물복지문제연구소 어웨어"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-014",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "김동훈",
+   "date": "2026-12-29",
+   "title": "2027 동물보호법 개정 1분 설명",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhiLl87xj3q/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-015",
+   "issue": "저출생·육아휴직(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 고용노동부",
+   "date": "2025-05-29",
+   "title": "고용보험법 시행령 개정과 육아휴직 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 130,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DKOwNYgyCOd/",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-016",
+   "issue": "저출생·육아휴직(신규 후보)",
+   "platform": "instagram",
+   "author": "KTV 국민방송",
+   "date": "2026-09-27",
+   "title": "배우자 출산휴가·육아지원 확대 설명",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 130,
+   "comments": 5,
+   "url": "https://www.instagram.com/reel/DdyBgkxhO7U/",
+   "mentions": [
+    "KTV 국민방송"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-017",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 교육부",
+   "date": "2026-10-22",
+   "title": "야차룰 학교폭력 경고 캠페인",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 200,
+   "comments": 9,
+   "url": "https://www.instagram.com/p/Dex4nsAHbKw/",
+   "mentions": [
+    "교육부",
+    "경찰청"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-018",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "facebook",
+   "author": "최현",
+   "date": "2026-11-25",
+   "title": "경기도 스토킹·교제폭력 피해자 공동대응 협약",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/groups/1535534873425484/permalink/4347335618912048/",
+   "mentions": [
+    "경기도"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-019",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "20대 뭐 하지?",
+   "date": "2025-05-14",
+   "title": "반려동물 정책 변경 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1800,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/DJoSsEDJ06E/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0854swarm-020",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "author": "가평군 동물보호센터",
+   "date": "2026-11-05",
+   "title": "동물보호법 개정 시행 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfV9tD7MCp1/",
+   "mentions": [
+    "농림축산식품부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -141622,14 +141967,131 @@
    "platform": "instagram",
    "date": "2026-08-26",
    "url": "https://www.instagram.com/p/Dce6RfCgdkd/"
+  },
+  {
+   "from_": "탭플러 매거진",
+   "to": "에어비앤비",
+   "rel": "mentions",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-09-01",
+   "url": "https://www.instagram.com/p/DODd7wOj8cA/"
+  },
+  {
+   "from_": "알고보니",
+   "to": "에어비앤비",
+   "rel": "mentions",
+   "issue": "공유숙박·민박 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-03",
+   "url": "https://www.instagram.com/p/DfRpW7zlNDI/"
+  },
+  {
+   "from_": "대한민국 보건복지부(복지부)",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-29",
+   "url": "https://www.instagram.com/p/DfEafUUE3E4/"
+  },
+  {
+   "from_": "대한민국 보건복지부(복지부)",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-29",
+   "url": "https://www.instagram.com/p/DfEafUUE3E4/"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "KTV 국민방송",
+   "rel": "mentions",
+   "issue": "담배·전자담배 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-23",
+   "url": "https://www.instagram.com/reel/DhSNR6uxF9q/"
+  },
+  {
+   "from_": "동물자유연대",
+   "to": "동물자유연대",
+   "rel": "mentions",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-10",
+   "url": "https://www.instagram.com/p/DVsZXmJmL6E/"
+  },
+  {
+   "from_": "(사)동물복지문제연구소 어웨어",
+   "to": "동물복지문제연구소 어웨어",
+   "rel": "mentions",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-03",
+   "url": "https://www.instagram.com/p/DczihsMh56N/"
+  },
+  {
+   "from_": "대한민국 고용노동부",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "저출생·육아휴직(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-05-29",
+   "url": "https://www.instagram.com/p/DKOwNYgyCOd/"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "KTV 국민방송",
+   "rel": "mentions",
+   "issue": "저출생·육아휴직(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-09-27",
+   "url": "https://www.instagram.com/reel/DdyBgkxhO7U/"
+  },
+  {
+   "from_": "대한민국 교육부",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-22",
+   "url": "https://www.instagram.com/p/Dex4nsAHbKw/"
+  },
+  {
+   "from_": "대한민국 교육부",
+   "to": "경찰청",
+   "rel": "mentions",
+   "issue": "학교폭력·학폭(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-22",
+   "url": "https://www.instagram.com/p/Dex4nsAHbKw/"
+  },
+  {
+   "from_": "최현",
+   "to": "경기도",
+   "rel": "mentions",
+   "issue": "스토킹·교제폭력(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-25",
+   "url": "https://www.facebook.com/groups/1535534873425484/permalink/4347335618912048/"
+  },
+  {
+   "from_": "가평군 동물보호센터",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "동물복지·반려동물 정책(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-05",
+   "url": "https://www.instagram.com/p/DfV9tD7MCp1/"
   }
  ],
  "totals": {
-  "posts": 5555,
+  "posts": 5575,
   "channels": 12,
   "collecting": 4,
-  "edges": 4320,
-  "generatedAt": "2027-01-01 07:54 KST",
-  "last_delta_note": "2027-01-01 07:54 KST {'instagram': 12, 'facebook': 6, 'threads': 2} 신규 20건, 언급간선 +15, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4333,
+  "generatedAt": "2027-01-01 08:54 KST",
+  "last_delta_note": "2027-01-01 08:54 KST {'instagram': 15, 'threads': 1, 'facebook': 4} 신규 20건, 언급간선 +13, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
