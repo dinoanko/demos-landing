@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 21:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 21:54 KST 델타 +20건 병합(5335→5355), 언급간선 +20, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 22:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 22:54 KST 델타 +20건 병합(5355→5375), 언급간선 +25, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 757,
+   "collected": 762,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3336,
+   "collected": 3344,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1124,
+   "collected": 1131,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -177,10 +177,10 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 352,
+   "posts": 353,
    "platforms": {
     "instagram": 171,
-    "threads": 98,
+    "threads": 99,
     "facebook": 78,
     "youtube": 5
    },
@@ -189,7 +189,7 @@
     "concern": 10,
     "against": 1,
     "우려": 39,
-    "해설": 242,
+    "해설": 243,
     "반대": 2,
     "찬성": 12,
     "중립": 1
@@ -246,21 +246,21 @@
   },
   {
    "issue": "가계대출·DSR 규제(신규 후보)",
-   "posts": 110,
+   "posts": 113,
    "platforms": {
-    "instagram": 87,
-    "threads": 17,
+    "instagram": 88,
+    "threads": 19,
     "facebook": 6
    },
    "stance": {
     "neutral": 20,
     "concern": 8,
-    "우려": 17,
-    "해설": 57,
+    "우려": 18,
+    "해설": 59,
     "explain": 8
    },
-   "likes_known": 21292,
-   "comments_known": 7784,
+   "likes_known": 21368,
+   "comments_known": 7787,
    "top": [
     {
      "id": "soc-2044",
@@ -316,15 +316,15 @@
   },
   {
    "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-   "posts": 138,
+   "posts": 139,
    "platforms": {
     "facebook": 36,
-    "instagram": 70,
+    "instagram": 71,
     "threads": 29,
     "youtube": 3
    },
    "stance": {
-    "해설": 113,
+    "해설": 114,
     "우려": 13,
     "찬성": 7,
     "반대": 5
@@ -624,10 +624,10 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 169,
+   "posts": 170,
    "platforms": {
     "instagram": 101,
-    "facebook": 44,
+    "facebook": 45,
     "threads": 21,
     "youtube": 3
    },
@@ -637,14 +637,14 @@
     "concern": 9,
     "against": 6,
     "반대": 6,
-    "해설": 74,
+    "해설": 75,
     "찬성": 27,
     "explain": 5,
     "우려": 22,
     "중립": 3
    },
-   "likes_known": 35035,
-   "comments_known": 2848,
+   "likes_known": 35058,
+   "comments_known": 2851,
    "top": [
     {
      "id": "soc-2054-022",
@@ -780,22 +780,23 @@
   },
   {
    "issue": "농어업·직불금(신규 후보)",
-   "posts": 57,
+   "posts": 59,
    "platforms": {
     "instagram": 41,
-    "facebook": 15,
+    "facebook": 17,
     "threads": 1
    },
    "stance": {
     "neutral": 12,
     "concern": 5,
-    "해설": 25,
+    "해설": 26,
     "찬성": 3,
     "우려": 2,
-    "explain": 10
+    "explain": 10,
+    "반대": 1
    },
-   "likes_known": 1890,
-   "comments_known": 106,
+   "likes_known": 2011,
+   "comments_known": 127,
    "top": [
     {
      "id": "soc-0825",
@@ -997,9 +998,9 @@
   },
   {
    "issue": "선거제도·정치개혁(신규 후보)",
-   "posts": 50,
+   "posts": 51,
    "platforms": {
-    "facebook": 26,
+    "facebook": 27,
     "instagram": 19,
     "threads": 5
    },
@@ -1008,12 +1009,12 @@
     "neutral": 5,
     "concern": 6,
     "against": 1,
-    "찬성": 13,
+    "찬성": 14,
     "해설": 13,
     "우려": 5,
     "반대": 2
    },
-   "likes_known": 32815,
+   "likes_known": 32849,
    "comments_known": 1446,
    "top": [
     {
@@ -1075,23 +1076,23 @@
   },
   {
    "issue": "망사용료·네트워크(신규 후보)",
-   "posts": 48,
+   "posts": 51,
    "platforms": {
-    "instagram": 29,
+    "instagram": 30,
     "threads": 7,
-    "facebook": 12
+    "facebook": 14
    },
    "stance": {
     "concern": 2,
     "neutral": 1,
     "for": 1,
-    "해설": 20,
-    "우려": 13,
+    "해설": 21,
+    "우려": 15,
     "찬성": 1,
     "explain": 10
    },
-   "likes_known": 11031,
-   "comments_known": 373,
+   "likes_known": 11047,
+   "comments_known": 376,
    "top": [
     {
      "id": "soc-1587",
@@ -1221,15 +1222,15 @@
   },
   {
    "issue": "건강보험·약가 규제(신규 후보)",
-   "posts": 54,
+   "posts": 56,
    "platforms": {
-    "instagram": 28,
+    "instagram": 30,
     "facebook": 13,
     "threads": 13
    },
    "stance": {
     "우려": 16,
-    "해설": 18,
+    "해설": 20,
     "반대": 8,
     "explain": 6,
     "concern": 2,
@@ -1237,7 +1238,7 @@
     "for": 2,
     "찬성": 1
    },
-   "likes_known": 12071,
+   "likes_known": 12077,
    "comments_known": 2306,
    "top": [
     {
@@ -1370,24 +1371,24 @@
   },
   {
    "issue": "사교육·대학입시 개편(신규 후보)",
-   "posts": 46,
+   "posts": 49,
    "platforms": {
-    "instagram": 29,
-    "facebook": 5,
-    "threads": 12
+    "instagram": 30,
+    "facebook": 6,
+    "threads": 13
    },
    "stance": {
-    "해설": 17,
+    "해설": 18,
     "우려": 8,
     "반대": 2,
-    "찬성": 1,
+    "찬성": 3,
     "neutral": 11,
     "oppose": 1,
     "concern": 5,
     "for": 1
    },
-   "likes_known": 46585,
-   "comments_known": 12601,
+   "likes_known": 46670,
+   "comments_known": 12615,
    "top": [
     {
      "id": "soc-1035",
@@ -1737,16 +1738,16 @@
   },
   {
    "issue": "연금개혁(신규 후보)",
-   "posts": 70,
+   "posts": 72,
    "platforms": {
-    "instagram": 53,
+    "instagram": 54,
     "facebook": 10,
-    "threads": 7
+    "threads": 8
    },
    "stance": {
     "concern": 4,
     "neutral": 14,
-    "해설": 32,
+    "해설": 34,
     "우려": 10,
     "support": 5,
     "oppose": 1,
@@ -3784,10 +3785,10 @@
   },
   {
    "issue": "반도체·산업정책",
-   "posts": 115,
+   "posts": 116,
    "platforms": {
     "facebook": 46,
-    "instagram": 53,
+    "instagram": 54,
     "threads": 16
    },
    "stance": {
@@ -3795,13 +3796,13 @@
     "neutral": 21,
     "concern": 5,
     "찬성": 11,
-    "해설": 39,
+    "해설": 40,
     "우려": 22,
     "support": 1,
     "중립": 9,
     "반대": 5
    },
-   "likes_known": 48380,
+   "likes_known": 48382,
    "comments_known": 6581,
    "top": [
     {
@@ -98273,6 +98274,371 @@
    "mentions": [],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-001",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-12-31",
+   "title": "고영향 AI란 무엇인가: AI 기본법 제2조 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@korea.ai.law/post/Dhmu6T2CUBh",
+   "mentions": [
+    "AI 기본법",
+    "고영향 AI"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-002",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "threads",
+   "author": "Jay Song",
+   "date": "2026-12-28",
+   "title": "DSR 산정 시 은행 인정소득 방식 변경안 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@pivotal0104/post/Dher0_8Dn1P",
+   "mentions": [
+    "DSR",
+    "은행"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-003",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "threads",
+   "author": "밸루스 | 부동산·경제·투자",
+   "date": "2026-12-18",
+   "title": "2027년 수도권 주택시장 전망: 입주 감소와 대출 축소",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@valus.insight/post/DhFcY0CiY4x",
+   "mentions": [
+    "수도권 주택시장"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-004",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "한민수",
+   "date": "2026-10-08",
+   "title": "정무위 국정감사 금융위원장 질의",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 76,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DeO_tVZiRIZ/",
+   "mentions": [
+    "한민수",
+    "금융위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-005",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "author": "대한민국 중소벤처기업부",
+   "date": "2026-09-11",
+   "title": "온라인 플랫폼 별점 제도 상생 토론회",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 23,
+   "comments": 3,
+   "url": "https://www.facebook.com/mss1357/posts/pfbid02JVznAu4tuDyxSk3grBRBqbSpnqLmt2TAMet2wztRqYGMKAgdfkeTijqBpBntGxbLl",
+   "mentions": [
+    "중소벤처기업부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-006",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "시사저널e",
+   "date": "2026-11-25",
+   "title": "Q&A로 보는 디지털자산법: 스테이블코인 은행 과반 발행",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgJbX7sk0RO/",
+   "mentions": [
+    "금융위원회",
+    "스테이블코인"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-007",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "박소장의돈주머니",
+   "date": "2026-12-30",
+   "title": "2027년 국민연금 보험료율 9.5%에서 10%로 인상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhjsM6ahzpF/",
+   "mentions": [
+    "국민연금"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-008",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "threads",
+   "author": "whyissue magazine 와이슈매거진🇰🇷",
+   "date": "2026-12-30",
+   "title": "2027년 1월 1일 국민연금 보험료율 10.0% 인상 예고",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@whyissue_magazine/post/DhkpNJ1k1S_",
+   "mentions": [
+    "국민연금"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-009",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "권용진",
+   "date": "2026-03-26",
+   "title": "복제약 가격 16% 인하 2036년까지 단계적 추진 보도 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 6,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DWWRlY6DwHy/",
+   "mentions": [
+    "연합뉴스"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-010",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "비광도기",
+   "date": "2026-10-16",
+   "title": "2026년 하반기 약가 변경 해설 카드뉴스",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dei5_4nCdSx/",
+   "mentions": [
+    "건강보험"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-011",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "threads",
+   "author": "학원박사 대구학원인테리어",
+   "date": "2026-04-13",
+   "title": "대구동부교육지원청 불법 학원 특별점검 한 달 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.threads.com/@designmentor2008/post/DXEqCB7Ca66",
+   "mentions": [
+    "대구동부교육지원청"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-012",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 교육부",
+   "date": "2026-09-22",
+   "title": "미취학 아동 학원 입학시험 전면 금지 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 26,
+   "comments": 6,
+   "url": "https://www.facebook.com/ourmoekr/posts/pfbid0252Uwrqx44BA6hLufy4tVNAaWiBycg67maCrUFotu3W8t7EberfUr5uPF5Wv68ADhl",
+   "mentions": [
+    "교육부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-013",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 교육부",
+   "date": "2026-07-16",
+   "title": "불법 사교육 근절 학원 신고포상금 10배 인상 공고",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 58,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/Da2LmU5HfJA/",
+   "mentions": [
+    "교육부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-014",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "facebook",
+   "author": "대한민국 농림축산식품부",
+   "date": "2026-12-29",
+   "title": "2027년 동물복지 축산 직불제 시범사업 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 40,
+   "comments": 5,
+   "url": "https://www.facebook.com/mafrakorea/posts/pfbid02XEHEsC7g4WToBEVdf9ZDsDomcn2VaXZB3QsPui1MgwsaYq36uBXzo8EDne72RmQal",
+   "mentions": [
+    "농림축산식품부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-015",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "facebook",
+   "author": "정의당",
+   "date": "2026-11-20",
+   "title": "전국농민대회: 농민 희생을 성장이라 부르지 마라",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 81,
+   "comments": 16,
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid035HfnS2UNnGb4a8Hxd1RAKdPbYZsmGqw4kHYTtxWMvUQb6YmceZh56uqnD7kzHpbbl",
+   "mentions": [
+    "정의당"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-016",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "author": "디에스경제연구소",
+   "date": "2026-08-04",
+   "title": "반도체 특별법 시행령 11일부터 시행 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dbmv8XcD9iA/",
+   "mentions": [
+    "반도체특별법"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-017",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "facebook",
+   "author": "송성영",
+   "date": "2026-02-05",
+   "title": "선거제도·정치개혁 촉구 경기지역 기자회견",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 34,
+   "comments": null,
+   "url": "https://www.facebook.com/songseong.yeong.350040/posts/pfbid0bHq3uDqH3bBxZ73PKdHS9amWqLQV7DXxgAZqRrvXQAdwhEaidBb2CVo2swdvRWsil",
+   "mentions": [
+    "경기도의회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-018",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "author": "Jong Hyuk Choi",
+   "date": "2026-11-01",
+   "title": "망사용료법 문제점 지적 과거 게시물 스크린샷 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": 3,
+   "url": "https://www.facebook.com/groups/381575502767732/permalink/2215709126021018/",
+   "mentions": [
+    "망사용료법"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-019",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "author": "대한민국 방송미디어통신위원회(방미통위)",
+   "date": "2025-02-12",
+   "title": "정보통신망법 시행령 개정안 의결 안내 카드뉴스",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 16,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DF9ZbHlydCK/",
+   "mentions": [
+    "방송미디어통신위원회",
+    "정보통신망법"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2254swarm-020",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "author": "Jong Hyuk Choi",
+   "date": "2026-11-01",
+   "title": "망사용료법 문제점 게시물 스크린샷 재공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/groups/372120807414294/permalink/1775157640443930/",
+   "mentions": [
+    "망사용료법"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -134761,14 +135127,239 @@
    "platform": "instagram",
    "date": "2026-12-17",
    "url": "https://www.instagram.com/p/DhCWwsdDkyY/"
+  },
+  {
+   "from_": "대한민국 AI 기본법",
+   "to": "AI 기본법",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "date": "2026-12-31",
+   "url": "https://www.threads.com/@korea.ai.law/post/Dhmu6T2CUBh"
+  },
+  {
+   "from_": "대한민국 AI 기본법",
+   "to": "고영향 AI",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "date": "2026-12-31",
+   "url": "https://www.threads.com/@korea.ai.law/post/Dhmu6T2CUBh"
+  },
+  {
+   "from_": "Jay Song",
+   "to": "DSR",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-28",
+   "url": "https://www.threads.com/@pivotal0104/post/Dher0_8Dn1P"
+  },
+  {
+   "from_": "Jay Song",
+   "to": "은행",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-28",
+   "url": "https://www.threads.com/@pivotal0104/post/Dher0_8Dn1P"
+  },
+  {
+   "from_": "밸루스 | 부동산·경제·투자",
+   "to": "수도권 주택시장",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-18",
+   "url": "https://www.threads.com/@valus.insight/post/DhFcY0CiY4x"
+  },
+  {
+   "from_": "한민수",
+   "to": "한민수",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-08",
+   "url": "https://www.instagram.com/reel/DeO_tVZiRIZ/"
+  },
+  {
+   "from_": "한민수",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-08",
+   "url": "https://www.instagram.com/reel/DeO_tVZiRIZ/"
+  },
+  {
+   "from_": "대한민국 중소벤처기업부",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-09-11",
+   "url": "https://www.facebook.com/mss1357/posts/pfbid02JVznAu4tuDyxSk3grBRBqbSpnqLmt2TAMet2wztRqYGMKAgdfkeTijqBpBntGxbLl"
+  },
+  {
+   "from_": "시사저널e",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-25",
+   "url": "https://www.instagram.com/p/DgJbX7sk0RO/"
+  },
+  {
+   "from_": "시사저널e",
+   "to": "스테이블코인",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-11-25",
+   "url": "https://www.instagram.com/p/DgJbX7sk0RO/"
+  },
+  {
+   "from_": "박소장의돈주머니",
+   "to": "국민연금",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/reel/DhjsM6ahzpF/"
+  },
+  {
+   "from_": "whyissue magazine 와이슈매거진🇰🇷",
+   "to": "국민연금",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-30",
+   "url": "https://www.threads.com/@whyissue_magazine/post/DhkpNJ1k1S_"
+  },
+  {
+   "from_": "권용진",
+   "to": "연합뉴스",
+   "rel": "mentions",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-03-26",
+   "url": "https://www.instagram.com/p/DWWRlY6DwHy/"
+  },
+  {
+   "from_": "비광도기",
+   "to": "건강보험",
+   "rel": "mentions",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-10-16",
+   "url": "https://www.instagram.com/p/Dei5_4nCdSx/"
+  },
+  {
+   "from_": "학원박사 대구학원인테리어",
+   "to": "대구동부교육지원청",
+   "rel": "mentions",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "threads",
+   "date": "2026-04-13",
+   "url": "https://www.threads.com/@designmentor2008/post/DXEqCB7Ca66"
+  },
+  {
+   "from_": "대한민국 교육부",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-09-22",
+   "url": "https://www.facebook.com/ourmoekr/posts/pfbid0252Uwrqx44BA6hLufy4tVNAaWiBycg67maCrUFotu3W8t7EberfUr5uPF5Wv68ADhl"
+  },
+  {
+   "from_": "대한민국 교육부",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "사교육·대학입시 개편(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-07-16",
+   "url": "https://www.instagram.com/p/Da2LmU5HfJA/"
+  },
+  {
+   "from_": "대한민국 농림축산식품부",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-29",
+   "url": "https://www.facebook.com/mafrakorea/posts/pfbid02XEHEsC7g4WToBEVdf9ZDsDomcn2VaXZB3QsPui1MgwsaYq36uBXzo8EDne72RmQal"
+  },
+  {
+   "from_": "정의당",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "농어업·직불금(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-20",
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid035HfnS2UNnGb4a8Hxd1RAKdPbYZsmGqw4kHYTtxWMvUQb6YmceZh56uqnD7kzHpbbl"
+  },
+  {
+   "from_": "디에스경제연구소",
+   "to": "반도체특별법",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "instagram",
+   "date": "2026-08-04",
+   "url": "https://www.instagram.com/p/Dbmv8XcD9iA/"
+  },
+  {
+   "from_": "송성영",
+   "to": "경기도의회",
+   "rel": "mentions",
+   "issue": "선거제도·정치개혁(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-02-05",
+   "url": "https://www.facebook.com/songseong.yeong.350040/posts/pfbid0bHq3uDqH3bBxZ73PKdHS9amWqLQV7DXxgAZqRrvXQAdwhEaidBb2CVo2swdvRWsil"
+  },
+  {
+   "from_": "Jong Hyuk Choi",
+   "to": "망사용료법",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-01",
+   "url": "https://www.facebook.com/groups/381575502767732/permalink/2215709126021018/"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회(방미통위)",
+   "to": "방송미디어통신위원회",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-02-12",
+   "url": "https://www.instagram.com/p/DF9ZbHlydCK/"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회(방미통위)",
+   "to": "정보통신망법",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "instagram",
+   "date": "2025-02-12",
+   "url": "https://www.instagram.com/p/DF9ZbHlydCK/"
+  },
+  {
+   "from_": "Jong Hyuk Choi",
+   "to": "망사용료법",
+   "rel": "mentions",
+   "issue": "망사용료·네트워크(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-11-01",
+   "url": "https://www.facebook.com/groups/372120807414294/permalink/1775157640443930/"
   }
  ],
  "totals": {
-  "posts": 5355,
+  "posts": 5375,
   "channels": 12,
   "collecting": 4,
-  "edges": 4054,
-  "generatedAt": "2026-12-31 21:54 KST",
-  "last_delta_note": "2026-12-31 21:54 KST {'instagram': 14, 'facebook': 5, 'threads': 1} 신규 20건, 언급간선 +20, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4079,
+  "generatedAt": "2026-12-31 22:54 KST",
+  "last_delta_note": "2026-12-31 22:54 KST {'threads': 5, 'instagram': 8, 'facebook': 7} 신규 20건, 언급간선 +25, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
