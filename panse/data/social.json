@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 18:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 18:54 KST 델타 +20건 병합(5275→5295), 언급간선 +14, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 19:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 19:54 KST 델타 +20건 병합(5295→5315), 언급간선 +10, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 745,
+   "collected": 751,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3300,
+   "collected": 3310,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1112,
+   "collected": 1116,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -6665,18 +6665,19 @@
   },
   {
    "issue": "상속세",
-   "posts": 5,
+   "posts": 19,
    "platforms": {
-    "instagram": 2,
-    "threads": 3
+    "instagram": 8,
+    "threads": 9,
+    "facebook": 2
    },
    "stance": {
-    "반대": 1,
-    "해설": 3,
-    "우려": 1
+    "반대": 2,
+    "해설": 13,
+    "우려": 4
    },
-   "likes_known": 1037,
-   "comments_known": 62,
+   "likes_known": 11946,
+   "comments_known": 1026,
    "top": []
   },
   {
@@ -6844,37 +6845,37 @@
   },
   {
    "issue": "반도체특별법",
-   "posts": 5,
+   "posts": 6,
    "platforms": {
-    "facebook": 3,
+    "facebook": 4,
     "instagram": 2
    },
    "stance": {
     "우려": 2,
-    "반대": 1,
+    "반대": 2,
     "해설": 1,
     "찬성": 1
    },
-   "likes_known": 1026,
-   "comments_known": 47,
+   "likes_known": 1121,
+   "comments_known": 54,
    "top": []
   },
   {
    "issue": "의대증원·의료개혁",
-   "posts": 7,
+   "posts": 12,
    "platforms": {
-    "facebook": 2,
-    "instagram": 3,
+    "facebook": 3,
+    "instagram": 7,
     "threads": 2
    },
    "stance": {
-    "찬성": 2,
+    "찬성": 4,
     "우려": 1,
-    "해설": 2,
+    "해설": 5,
     "반대": 2
    },
-   "likes_known": 3504,
-   "comments_known": 346,
+   "likes_known": 9202,
+   "comments_known": 754,
    "top": []
   }
  ],
@@ -97128,6 +97129,345 @@
    ],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-001",
+   "issue": "상속세",
+   "platform": "threads",
+   "author": "이종헌 회계사",
+   "date": "2026-04-06",
+   "title": "제조기업 상속세 60억 사례와 가업상속 부담",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 25,
+   "comments": 1,
+   "url": "https://www.threads.com/@refined.cpa.tax/post/DWxfjcdFJYB",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-002",
+   "issue": "상속세",
+   "platform": "instagram",
+   "author": "YTN",
+   "date": "2026-01-26",
+   "title": "대형 베이커리카페 가업상속공제 논란 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 180,
+   "comments": 26,
+   "url": "https://www.instagram.com/p/DT9LTOflyof/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-003",
+   "issue": "상속세",
+   "platform": "instagram",
+   "author": "모든 컨설팅",
+   "date": "2026-09-01",
+   "title": "가업상속공제 무엇이 바뀌나 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 20,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dcur_ZiphKJ/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-004",
+   "issue": "상속세",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2026-01-26",
+   "title": "베이커리카페 토지 상속세 300억에서 0원 논란",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 140,
+   "comments": 10,
+   "url": "https://www.instagram.com/p/DT9osrukrsC/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-005",
+   "issue": "상속세",
+   "platform": "facebook",
+   "author": "박수영",
+   "date": "2026-11-20",
+   "title": "가업상속공제 대상 업종 선정 기준 비판",
+   "stance": "against",
+   "stance_ko": "반대",
+   "likes": 34,
+   "comments": 3,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0cpcYdnTUtchxH8mj1CETopzNpcdAk1ipXPs5UA2JYScyFdZN6f9vKLQUYnTxHzCtl&id=100087742596788",
+   "mentions": [
+    "박수영"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-006",
+   "issue": "상속세",
+   "platform": "threads",
+   "author": "재개발·토지보상 어시스트",
+   "date": "2026-03-29",
+   "title": "가업상속공제 활용한 토지 상속 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 13,
+   "comments": 10,
+   "url": "https://www.threads.com/@assistkkh/post/DWcvhCKD9aH",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-007",
+   "issue": "상속세",
+   "platform": "threads",
+   "author": "정하림",
+   "date": "2026-12-15",
+   "title": "2027년 가업상속공제 대폭 변경 경고 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.threads.com/@ehankyung/post/Dg9XV8HzuD8",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-008",
+   "issue": "상속세",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2026-04-07",
+   "title": "이재명 대통령 가업승계 세제 점검 국무회의 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 480,
+   "comments": 60,
+   "url": "https://www.instagram.com/reel/DW0kBftAQrM/",
+   "mentions": [
+    "이재명"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-009",
+   "issue": "상속세",
+   "platform": "instagram",
+   "author": "경린이의 경제공부 | 경제툰",
+   "date": "2025-10-09",
+   "title": "상속세 찬반 논란 애니메이션 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10000,
+   "comments": 850,
+   "url": "https://www.instagram.com/reel/DPlIYEuj8OJ/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-010",
+   "issue": "상속세",
+   "platform": "instagram",
+   "author": "cpa_lawyer",
+   "date": "2026-08-18",
+   "title": "2026년 가업승계 세제 개편안 비교 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DcLMAw6mhbt/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-011",
+   "issue": "상속세",
+   "platform": "facebook",
+   "author": "한화생명",
+   "date": "2026-10-23",
+   "title": "가업승계 증여세 특례 한도와 요건 변경 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 9,
+   "comments": null,
+   "url": "https://www.facebook.com/HanwhaLife/posts/pfbid0mEsn4DD7ZjMEiE71rKcftEXHtNLdoUPYB3JAaAv2tiEQmZj6r119AD2qVAJw7N86l",
+   "mentions": [
+    "한화생명"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-012",
+   "issue": "의대증원·의료개혁",
+   "platform": "instagram",
+   "author": "자유와혁신",
+   "date": "2026-02-14",
+   "title": "정부 의대정원 관련 발표 기자회견 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 5100,
+   "comments": 350,
+   "url": "https://www.instagram.com/p/DUufpqWDzkj/",
+   "mentions": [
+    "대한민국정부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-013",
+   "issue": "의대증원·의료개혁",
+   "platform": "instagram",
+   "author": "YTN",
+   "date": "2026-02-11",
+   "title": "의대정원 발표와 의료현장 보도 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 65,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DUmuWU-E7J1/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-014",
+   "issue": "의대증원·의료개혁",
+   "platform": "instagram",
+   "author": "박지원",
+   "date": "2026-02-11",
+   "title": "내년 의대정원 증원 발표 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 300,
+   "comments": 20,
+   "url": "https://www.instagram.com/p/DUmurTcD5CG/",
+   "mentions": [
+    "박지원"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-015",
+   "issue": "의대증원·의료개혁",
+   "platform": "instagram",
+   "author": "임미애",
+   "date": "2026-11-04",
+   "title": "국립의대 신설 성과 발표 캐러셀",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 140,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/DfTz426Gao2/",
+   "mentions": [
+    "임미애"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-016",
+   "issue": "반도체특별법",
+   "platform": "facebook",
+   "author": "윤상현",
+   "date": "2026-10-24",
+   "title": "반도체 주52시간 예외와 정부 개혁 약속 비판",
+   "stance": "against",
+   "stance_ko": "반대",
+   "likes": 95,
+   "comments": 7,
+   "url": "https://www.facebook.com/yoonsanghyun1962/posts/pfbid0Kped1dgXM1vtFUccENQrNuaF2S8X2sbUsSa4eB92SPgcvwytKDXAx7BcLN8Z2GcDl",
+   "mentions": [
+    "윤상현"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-017",
+   "issue": "상속세",
+   "platform": "threads",
+   "author": "고운쌤 ｜정책자금 • 사업자보험 • 절세",
+   "date": "2026-12-24",
+   "title": "2027년 7월 가업승계 기준 변경 경고",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.threads.com/@go.un_official/post/DhT2ay9kwxh",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-018",
+   "issue": "상속세",
+   "platform": "threads",
+   "author": "이우용 회계사 | 택토남",
+   "date": "2026-12-03",
+   "title": "가업승계 세제 개편안 본회의 통과와 부대의견 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": 3,
+   "url": "https://www.threads.com/@taxalphago/post/DgfPIRYo9Gq",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-019",
+   "issue": "의대증원·의료개혁",
+   "platform": "facebook",
+   "author": "주철현",
+   "date": "2026-07-30",
+   "title": "동부권 의대와 대학병원 설립 촉구 기자회견",
+   "stance": "for",
+   "stance_ko": "찬성",
+   "likes": 93,
+   "comments": 28,
+   "url": "https://www.facebook.com/yeosuJCH/posts/pfbid02X9PZZgUbFvBVMPD87FixjDG5taus6saBfzGh82RHpjCmg1apFmaqKYMu7CNxNYtLl",
+   "mentions": [
+    "주철현",
+    "국회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1954swarm-020",
+   "issue": "상속세",
+   "platform": "threads",
+   "author": "이종헌 회계사",
+   "date": "2026-04-20",
+   "title": "가업승계 납부유예 제도에 대한 오해 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@refined.cpa.tax/post/DXVcK8oGIyF",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -133292,14 +133632,104 @@
    "platform": "threads",
    "date": "2026-04-06",
    "url": "https://www.threads.com/@news1korea/post/DWxuUEYEZjv"
+  },
+  {
+   "from_": "박수영",
+   "to": "박수영",
+   "rel": "mentions",
+   "issue": "상속세",
+   "platform": "facebook",
+   "date": "2026-11-20",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0cpcYdnTUtchxH8mj1CETopzNpcdAk1ipXPs5UA2JYScyFdZN6f9vKLQUYnTxHzCtl&id=100087742596788"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "상속세",
+   "platform": "instagram",
+   "date": "2026-04-07",
+   "url": "https://www.instagram.com/reel/DW0kBftAQrM/"
+  },
+  {
+   "from_": "한화생명",
+   "to": "한화생명",
+   "rel": "mentions",
+   "issue": "상속세",
+   "platform": "facebook",
+   "date": "2026-10-23",
+   "url": "https://www.facebook.com/HanwhaLife/posts/pfbid0mEsn4DD7ZjMEiE71rKcftEXHtNLdoUPYB3JAaAv2tiEQmZj6r119AD2qVAJw7N86l"
+  },
+  {
+   "from_": "자유와혁신",
+   "to": "대한민국정부",
+   "rel": "mentions",
+   "issue": "의대증원·의료개혁",
+   "platform": "instagram",
+   "date": "2026-02-14",
+   "url": "https://www.instagram.com/p/DUufpqWDzkj/"
+  },
+  {
+   "from_": "박지원",
+   "to": "박지원",
+   "rel": "mentions",
+   "issue": "의대증원·의료개혁",
+   "platform": "instagram",
+   "date": "2026-02-11",
+   "url": "https://www.instagram.com/p/DUmurTcD5CG/"
+  },
+  {
+   "from_": "임미애",
+   "to": "임미애",
+   "rel": "mentions",
+   "issue": "의대증원·의료개혁",
+   "platform": "instagram",
+   "date": "2026-11-04",
+   "url": "https://www.instagram.com/p/DfTz426Gao2/"
+  },
+  {
+   "from_": "윤상현",
+   "to": "윤상현",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "facebook",
+   "date": "2026-10-24",
+   "url": "https://www.facebook.com/yoonsanghyun1962/posts/pfbid0Kped1dgXM1vtFUccENQrNuaF2S8X2sbUsSa4eB92SPgcvwytKDXAx7BcLN8Z2GcDl"
+  },
+  {
+   "from_": "이우용 회계사 | 택토남",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "상속세",
+   "platform": "threads",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@taxalphago/post/DgfPIRYo9Gq"
+  },
+  {
+   "from_": "주철현",
+   "to": "주철현",
+   "rel": "mentions",
+   "issue": "의대증원·의료개혁",
+   "platform": "facebook",
+   "date": "2026-07-30",
+   "url": "https://www.facebook.com/yeosuJCH/posts/pfbid02X9PZZgUbFvBVMPD87FixjDG5taus6saBfzGh82RHpjCmg1apFmaqKYMu7CNxNYtLl"
+  },
+  {
+   "from_": "주철현",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "의대증원·의료개혁",
+   "platform": "facebook",
+   "date": "2026-07-30",
+   "url": "https://www.facebook.com/yeosuJCH/posts/pfbid02X9PZZgUbFvBVMPD87FixjDG5taus6saBfzGh82RHpjCmg1apFmaqKYMu7CNxNYtLl"
   }
  ],
  "totals": {
-  "posts": 5295,
+  "posts": 5315,
   "channels": 12,
   "collecting": 4,
-  "edges": 4018,
-  "generatedAt": "2026-12-31 18:54 KST",
-  "last_delta_note": "2026-12-31 18:54 KST {'facebook': 3, 'instagram': 11, 'threads': 6} 신규 20건, 언급간선 +14, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4028,
+  "generatedAt": "2026-12-31 19:54 KST",
+  "last_delta_note": "2026-12-31 19:54 KST {'threads': 6, 'instagram': 10, 'facebook': 4} 신규 20건, 언급간선 +10, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
