@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 04:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 04:54 KST 델타 +20건 병합(5475→5495), 언급간선 +7, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 05:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 05:54 KST 델타 +20건 병합(5495→5515), 언급간선 +11, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 781,
+   "collected": 789,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3416,
+   "collected": 3422,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1160,
+   "collected": 1166,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -5033,17 +5033,17 @@
   },
   {
    "issue": "스테이블코인",
-   "posts": 49,
+   "posts": 53,
    "platforms": {
     "youtube": 6,
-    "threads": 15,
-    "instagram": 20,
+    "threads": 18,
+    "instagram": 21,
     "facebook": 8
    },
    "stance": {
     "neutral": 4,
     "concern": 2,
-    "해설": 31,
+    "해설": 35,
     "우려": 9,
     "반대": 2,
     "찬성": 1
@@ -6028,20 +6028,20 @@
   },
   {
    "issue": "노란봉투법",
-   "posts": 16,
+   "posts": 24,
    "platforms": {
-    "instagram": 11,
-    "facebook": 4,
-    "threads": 1
+    "instagram": 13,
+    "facebook": 7,
+    "threads": 4
    },
    "stance": {
-    "해설": 8,
-    "우려": 2,
-    "찬성": 2,
+    "해설": 13,
+    "우려": 4,
+    "찬성": 3,
     "반대": 4
    },
-   "likes_known": 11960,
-   "comments_known": 960,
+   "likes_known": 12043,
+   "comments_known": 972,
    "top": []
   },
   {
@@ -6090,14 +6090,17 @@
   },
   {
    "issue": "중대재해처벌법",
-   "posts": 4,
+   "posts": 9,
    "platforms": {
-    "instagram": 4
+    "instagram": 7,
+    "threads": 1,
+    "facebook": 1
    },
    "stance": {
-    "해설": 4
+    "해설": 6,
+    "우려": 3
    },
-   "likes_known": 9,
+   "likes_known": 11,
    "comments_known": 0,
    "top": []
   },
@@ -7579,14 +7582,15 @@
   },
   {
    "issue": "디지털자산기본법",
-   "posts": 1,
+   "posts": 4,
    "platforms": {
-    "facebook": 1
+    "facebook": 3,
+    "threads": 1
    },
    "stance": {
-    "해설": 1
+    "해설": 4
    },
-   "likes_known": 4,
+   "likes_known": 15,
    "comments_known": 1,
    "top": []
   },
@@ -101488,6 +101492,346 @@
    "mentions": [],
    "checked": "2027-01-01",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-001",
+   "issue": "노란봉투법",
+   "platform": "facebook",
+   "author": "Jae-min Jung",
+   "date": "2026-12-12",
+   "title": "한화오션 하청노동자 연대집회 사진 게시",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 62,
+   "comments": 8,
+   "url": "https://www.facebook.com/breadandroses99/posts/pfbid02Ncdnxp8YJB8YTNTgJGoqYMXQ5CTJR5TbV9DzXuNBwhtQCMpK7wtRzgHWcAYqLPGbl",
+   "mentions": [
+    "한화오션",
+    "정의당"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-002",
+   "issue": "노란봉투법",
+   "platform": "facebook",
+   "author": "공공연대노동조합",
+   "date": "2026-12-18",
+   "title": "한국도로교통공단 울산지부 개정 노조법 후 첫 단체협약 KBS울산 보도 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 6,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/1736746641405722/",
+   "mentions": [
+    "한국도로교통공단",
+    "공공연대노동조합"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-003",
+   "issue": "노란봉투법",
+   "platform": "threads",
+   "author": "Neo Peter Kim",
+   "date": "2026-12-27",
+   "title": "공공기관 지방이전의 장애물이 노란봉투법이라는 분석 인용",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 7,
+   "comments": 1,
+   "url": "https://www.threads.com/@neo_strange_dr_quantum/post/DhbZd-tD10V",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-004",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "호아노믹스 | 월급쟁이 부동산·절세",
+   "date": "2026-12-28",
+   "title": "직장 뉴스 에피소드에서 노동 관련 소식 전달",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DheMblOBsBB/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-005",
+   "issue": "노란봉투법",
+   "platform": "threads",
+   "author": "글렌",
+   "date": "2026-12-29",
+   "title": "공공기관 지방이전 시 통근버스·이사비도 교섭대상인지 인포그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 8,
+   "comments": 3,
+   "url": "https://www.threads.com/@ahnyoungmin/post/Dhge9AHHwcq",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-006",
+   "issue": "노란봉투법",
+   "platform": "threads",
+   "author": "토픽뷰",
+   "date": "2026-12-31",
+   "title": "노란봉투법 인포그래픽 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@topicview100/post/DhmcznjGqMr",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-007",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "김준석",
+   "date": "2026-12-31",
+   "title": "노란봉투법 20년 역사를 다룬 애니메이션 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhlleNhMVR0/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-008",
+   "issue": "노란봉투법",
+   "platform": "facebook",
+   "author": "노블HR",
+   "date": "2026-12-23",
+   "title": "HR 담당자 대상 개정 노동조합법 브리핑 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/noblehrkr/posts/pfbid0dbxGn6PwdNHyaLR6T3tuVjrjRojWZnvN9Sg6WCBp6LgyTVtavSjpEvaeTG1fGThzl",
+   "mentions": [
+    "노블HR"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-009",
+   "issue": "중대재해처벌법",
+   "platform": "threads",
+   "author": "김연웅",
+   "date": "2026-12-28",
+   "title": "대표이사 삼중 위험 인포그래픽과 기업보험 안내",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@kyw7consultant/post/Dhego1uH5kG",
+   "mentions": [
+    "삼성생명"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-010",
+   "issue": "중대재해처벌법",
+   "platform": "facebook",
+   "author": "한국기업보험센터 KCIC",
+   "date": "2026-12-10",
+   "title": "중대재해처벌법 관련 건설현장 일러스트 게시",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/kcic.co.kr/posts/pfbid0rFjGt4E3umyrxTbv1uTPSeQJeMEePnUam5GwMBxbTWhxkTngE6Xo51KTyKkNTpmtl",
+   "mentions": [
+    "한국기업보험센터"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-011",
+   "issue": "중대재해처벌법",
+   "platform": "instagram",
+   "author": "정희석 GFC | 제주·서울 단체보험 테일러",
+   "date": "2026-12-21",
+   "title": "중대재해처벌법 경고 공익광고형 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhMtKSZNFY7/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-012",
+   "issue": "중대재해처벌법",
+   "platform": "instagram",
+   "author": "김연웅",
+   "date": "2026-12-31",
+   "title": "부산지방법원 2026-12-09 판결 분석 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhmPeYLoMRk/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-013",
+   "issue": "중대재해처벌법",
+   "platform": "instagram",
+   "author": "김연웅",
+   "date": "2026-12-30",
+   "title": "중대재해·단체보험 OX 퀴즈 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dhj26usIEGj/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-014",
+   "issue": "디지털자산기본법",
+   "platform": "threads",
+   "author": "Alphaware",
+   "date": "2026-12-29",
+   "title": "2027년 1월부터 금융회사 블록체인 송금·결제 특례 테스트 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@alphaware_xyz/post/DhhYj6biScd",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-015",
+   "issue": "디지털자산기본법",
+   "platform": "facebook",
+   "author": "송창영",
+   "date": "2026-11-24",
+   "title": "금융위원회 디지털자산산업 혁신·이용자보호법 입법추진 보도자료 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0QhQqwJmvWxjpqTVS9xZpBL9SNvJ6296dpjvbUH1kbMK2jfvWHRhYJevDJxk6ZPfEl&id=100001421923020",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-016",
+   "issue": "디지털자산기본법",
+   "platform": "facebook",
+   "author": "경인방송",
+   "date": "2026-11-25",
+   "title": "금융위원회 가상자산위원회 회의 영상 클립",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/1634961704790220/",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-017",
+   "issue": "스테이블코인",
+   "platform": "threads",
+   "author": "호수뉴스",
+   "date": "2026-12-29",
+   "title": "금융위원회 금융기관 대상 블록체인 시범서비스 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@hosunews/post/DhhRem0j6Di",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-018",
+   "issue": "스테이블코인",
+   "platform": "instagram",
+   "author": "좋은 시선 | 뉴스 해설",
+   "date": "2026-11-25",
+   "title": "원화 스테이블코인 법안 해설 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgKdvrkGETL/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-019",
+   "issue": "스테이블코인",
+   "platform": "threads",
+   "author": "Digital Today 디지털투데이",
+   "date": "2026-12-30",
+   "title": "미국 Clarity Act 상원 표결과 스테이블코인법 시행 일정 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@digitaltoday.co.kr/post/Dhixy95E_6O",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0554swarm-020",
+   "issue": "스테이블코인",
+   "platform": "threads",
+   "author": "finshift__",
+   "date": "2026-12-28",
+   "title": "미국 OCC GENIUS Act 최종규칙과 지급 스테이블코인 준비금 요건 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@finshift__/post/DhejWd5Ea7f",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -140019,14 +140363,113 @@
    "platform": "facebook",
    "date": "2026-11-15",
    "url": "https://www.facebook.com/eunsu.jang.7/posts/pfbid0JbEnGudqYBLja1tZ6vfMGVKXX4pTFqQsbC3EhrxwVk1DcR8XNNMT4t7jgPGKFQ3il"
+  },
+  {
+   "from_": "Jae-min Jung",
+   "to": "한화오션",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "facebook",
+   "date": "2026-12-12",
+   "url": "https://www.facebook.com/breadandroses99/posts/pfbid02Ncdnxp8YJB8YTNTgJGoqYMXQ5CTJR5TbV9DzXuNBwhtQCMpK7wtRzgHWcAYqLPGbl"
+  },
+  {
+   "from_": "Jae-min Jung",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "facebook",
+   "date": "2026-12-12",
+   "url": "https://www.facebook.com/breadandroses99/posts/pfbid02Ncdnxp8YJB8YTNTgJGoqYMXQ5CTJR5TbV9DzXuNBwhtQCMpK7wtRzgHWcAYqLPGbl"
+  },
+  {
+   "from_": "공공연대노동조합",
+   "to": "한국도로교통공단",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "facebook",
+   "date": "2026-12-18",
+   "url": "https://www.facebook.com/reel/1736746641405722/"
+  },
+  {
+   "from_": "공공연대노동조합",
+   "to": "공공연대노동조합",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "facebook",
+   "date": "2026-12-18",
+   "url": "https://www.facebook.com/reel/1736746641405722/"
+  },
+  {
+   "from_": "노블HR",
+   "to": "노블HR",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "facebook",
+   "date": "2026-12-23",
+   "url": "https://www.facebook.com/noblehrkr/posts/pfbid0dbxGn6PwdNHyaLR6T3tuVjrjRojWZnvN9Sg6WCBp6LgyTVtavSjpEvaeTG1fGThzl"
+  },
+  {
+   "from_": "김연웅",
+   "to": "삼성생명",
+   "rel": "mentions",
+   "issue": "중대재해처벌법",
+   "platform": "threads",
+   "date": "2026-12-28",
+   "url": "https://www.threads.com/@kyw7consultant/post/Dhego1uH5kG"
+  },
+  {
+   "from_": "한국기업보험센터 KCIC",
+   "to": "한국기업보험센터",
+   "rel": "mentions",
+   "issue": "중대재해처벌법",
+   "platform": "facebook",
+   "date": "2026-12-10",
+   "url": "https://www.facebook.com/kcic.co.kr/posts/pfbid0rFjGt4E3umyrxTbv1uTPSeQJeMEePnUam5GwMBxbTWhxkTngE6Xo51KTyKkNTpmtl"
+  },
+  {
+   "from_": "Alphaware",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "디지털자산기본법",
+   "platform": "threads",
+   "date": "2026-12-29",
+   "url": "https://www.threads.com/@alphaware_xyz/post/DhhYj6biScd"
+  },
+  {
+   "from_": "송창영",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "디지털자산기본법",
+   "platform": "facebook",
+   "date": "2026-11-24",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0QhQqwJmvWxjpqTVS9xZpBL9SNvJ6296dpjvbUH1kbMK2jfvWHRhYJevDJxk6ZPfEl&id=100001421923020"
+  },
+  {
+   "from_": "경인방송",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "디지털자산기본법",
+   "platform": "facebook",
+   "date": "2026-11-25",
+   "url": "https://www.facebook.com/reel/1634961704790220/"
+  },
+  {
+   "from_": "호수뉴스",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "스테이블코인",
+   "platform": "threads",
+   "date": "2026-12-29",
+   "url": "https://www.threads.com/@hosunews/post/DhhRem0j6Di"
   }
  ],
  "totals": {
-  "posts": 5495,
+  "posts": 5515,
   "channels": 12,
   "collecting": 4,
-  "edges": 4281,
-  "generatedAt": "2027-01-01 04:54 KST",
-  "last_delta_note": "2027-01-01 04:54 KST {'facebook': 7, 'instagram': 9, 'threads': 4} 신규 20건, 언급간선 +7, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4292,
+  "generatedAt": "2027-01-01 05:54 KST",
+  "last_delta_note": "2027-01-01 05:54 KST {'facebook': 6, 'threads': 8, 'instagram': 6} 신규 20건, 언급간선 +11, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
