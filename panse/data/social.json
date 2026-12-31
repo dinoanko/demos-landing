@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 14:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 14:54 KST 델타 +20건 병합(5195→5215), 언급간선 +16, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 15:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 15:54 KST 델타 +20건 병합(5215→5235), 언급간선 +10, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 722,
+   "collected": 726,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3265,
+   "collected": 3278,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1091,
+   "collected": 1094,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,10 +102,10 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 308,
+   "posts": 310,
    "platforms": {
-    "facebook": 74,
-    "instagram": 184,
+    "facebook": 75,
+    "instagram": 185,
     "threads": 41,
     "youtube": 9
    },
@@ -114,7 +114,7 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 131,
+    "해설": 133,
     "우려": 75,
     "반대": 8,
     "찬성": 14,
@@ -177,11 +177,11 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 342,
+   "posts": 348,
    "platforms": {
-    "instagram": 165,
-    "threads": 96,
-    "facebook": 76,
+    "instagram": 168,
+    "threads": 98,
+    "facebook": 77,
     "youtube": 5
    },
    "stance": {
@@ -189,12 +189,12 @@
     "concern": 10,
     "against": 1,
     "우려": 38,
-    "해설": 233,
+    "해설": 239,
     "반대": 2,
     "찬성": 12,
     "중립": 1
    },
-   "likes_known": 45974,
+   "likes_known": 45976,
    "comments_known": 3761,
    "top": [
     {
@@ -392,9 +392,9 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 231,
+   "posts": 234,
    "platforms": {
-    "instagram": 153,
+    "instagram": 156,
     "facebook": 47,
     "threads": 30,
     "youtube": 1
@@ -403,13 +403,13 @@
     "neutral": 18,
     "concern": 21,
     "찬성": 6,
-    "해설": 97,
-    "우려": 84,
+    "해설": 98,
+    "우려": 86,
     "중립": 4,
     "반대": 1
    },
-   "likes_known": 154840,
-   "comments_known": 11674,
+   "likes_known": 157061,
+   "comments_known": 22677,
    "top": [
     {
      "id": "soc-0026",
@@ -624,10 +624,10 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 161,
+   "posts": 164,
    "platforms": {
-    "instagram": 96,
-    "facebook": 41,
+    "instagram": 98,
+    "facebook": 42,
     "threads": 21,
     "youtube": 3
    },
@@ -637,14 +637,14 @@
     "concern": 9,
     "against": 6,
     "반대": 5,
-    "해설": 69,
+    "해설": 72,
     "찬성": 25,
     "explain": 5,
     "우려": 22,
     "중립": 3
    },
-   "likes_known": 33447,
-   "comments_known": 2756,
+   "likes_known": 34684,
+   "comments_known": 2770,
    "top": [
     {
      "id": "soc-2054-022",
@@ -6182,18 +6182,19 @@
   },
   {
    "issue": "부동산 규제",
-   "posts": 18,
+   "posts": 22,
    "platforms": {
-    "instagram": 14,
-    "facebook": 4
+    "instagram": 17,
+    "facebook": 4,
+    "threads": 1
    },
    "stance": {
-    "해설": 16,
+    "해설": 20,
     "우려": 1,
     "찬성": 1
    },
-   "likes_known": 47191,
-   "comments_known": 7063,
+   "likes_known": 47330,
+   "comments_known": 7139,
    "top": []
   },
   {
@@ -6764,6 +6765,20 @@
    },
    "likes_known": 28,
    "comments_known": 6,
+   "top": []
+  },
+  {
+   "issue": "노동·중대재해",
+   "posts": 2,
+   "platforms": {
+    "instagram": 1,
+    "threads": 1
+   },
+   "stance": {
+    "우려": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
    "top": []
   }
  ],
@@ -95642,6 +95657,344 @@
    "mentions": [],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-007",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "김연웅",
+   "date": "2026-12-23",
+   "title": "대구지법 중대재해 판결(12월 17일) 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/gim.yeon.ung.27873/posts/pfbid0uA2gBN9ToDtnAHADMVCox7otMWAoJtJqqAqW8HJvt8GGHXhmMLnq5Z2PntDjiZiUl",
+   "mentions": [
+    "대구지방법원"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-010",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "정희석 GFC | 제주·서울 단체보험 테일러",
+   "date": "2026-12-31",
+   "title": "고양 건설현장 하청 근로자 추락 판결 재연",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dhl4Q12tOkp/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-011",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "대한민국 공정거래위원회(공정위)",
+   "date": "2026-12-21",
+   "title": "공정위 집행 성과 — 국무회의 보고 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 22,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhMrJlSyuf-/",
+   "mentions": [
+    "공정거래위원회",
+    "이재명"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-012",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "코리아 아카이브 | Korea Archive",
+   "date": "2026-12-30",
+   "title": "화장품 할인 뻥튀기 적발, 달바 등 15.8억 과징금",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1200,
+   "comments": 12,
+   "url": "https://www.instagram.com/p/Dhj9yLRjfmv/",
+   "mentions": [
+    "공정거래위원회",
+    "달바"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-013",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "author": "대한민국 공정거래위원회",
+   "date": "2026-12-30",
+   "title": "담합 자진신고 시 과징금 감면 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 15,
+   "comments": 2,
+   "url": "https://www.facebook.com/kftcnews/posts/pfbid0h1r6Cv1g4xt6nXj8YH64NNnYWk74D1EvKDYdCpSPtpkZDno5kEEERCRH8AoBQ7Gvl",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-017",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "윤주",
+   "date": "2026-12-08",
+   "title": "정부24 개인정보 유출, 보상 최대 300만 원 안내",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2200,
+   "comments": 11000,
+   "url": "https://www.instagram.com/p/DgrL4VTBggh/",
+   "mentions": [
+    "정부24"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-019",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "개인정보보호위원회",
+   "date": "2026-12-04",
+   "title": "개인정보위 2027년도 예산 확정 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 21,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/Dggh3yImleb/",
+   "mentions": [
+    "개인정보보호위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-020",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "토리의 경제 이야기",
+   "date": "2026-12-30",
+   "title": "페이코 개인정보 유출 경과 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhjiQ2Ih7v7/",
+   "mentions": [
+    "페이코"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-b01",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-12-05",
+   "title": "AI 기본법 시행일 Q&A 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.threads.com/@korea.ai.law/post/DgjXzIKgoNt",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-b02",
+   "issue": "AI 기본법",
+   "platform": "facebook",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-12-05",
+   "title": "AI 법 생활 판정소: AI 기본법 시행일 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/korea.ai.law/posts/pfbid0WEVhUSejgPMBdnkvxw45gwtx8ypvEhtQxeYiRtHmhm1oX728PH962FZSLo2szQgNl",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-b03",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "TECH MAGAZINE",
+   "date": "2026-12-30",
+   "title": "AI 기본법 8장 캐러셀 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhkTMHUIEZ2/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-b04",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-12-05",
+   "title": "AI 법 생활 판정소: 조항별 시행일 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgjXvj3AX6i/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-b05",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "Founder",
+   "date": "2026-12-31",
+   "title": "12월 18일 공개 AI 기본법 개정안 1분 요약",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@olkivlabs/post/DhmNeMpDAbd",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-b06",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "Seoul Stack | AI & startups from Korea",
+   "date": "2026-12-19",
+   "title": "AI 기본법 개정안 해설: 병원·은행·고용주 대상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhIY6mrk54F/",
+   "mentions": [
+    "과학기술정보통신부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-b07",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "이동영(하루한보) | 부동산•사업자금 전문",
+   "date": "2026-12-14",
+   "title": "2027년 1월 1일 대출조건·DSR 산정 변경 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 60,
+   "comments": 32,
+   "url": "https://www.instagram.com/reel/Dg7PkTIh1Fw/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-b08",
+   "issue": "부동산 규제",
+   "platform": "threads",
+   "author": "오춘식 | 1:1 부동산 컨설턴트",
+   "date": "2026-12-12",
+   "title": "내년 주택대출 규제 강화 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 29,
+   "comments": 3,
+   "url": "https://www.threads.com/@ohchunshik/post/Dg02YR3kjzh",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-b09",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "돈켓팅 | 재테크 • 자기개발 • 신혼부부",
+   "date": "2026-12-27",
+   "title": "2027년 1월 1일 주택대출 주요 변경 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 31,
+   "comments": 37,
+   "url": "https://www.instagram.com/reel/Dhb-FGnzlNa/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-b10",
+   "issue": "부동산 규제",
+   "platform": "instagram",
+   "author": "티비조선",
+   "date": "2026-12-09",
+   "title": "강남 주택대출 규제 속 매도자 대출 트렌드 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 19,
+   "comments": 4,
+   "url": "https://www.instagram.com/reel/Dgt3oZdAH0u/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-b11",
+   "issue": "노동·중대재해",
+   "platform": "instagram",
+   "author": "대한산업보건협회 인천센터",
+   "date": "2026-12-30",
+   "title": "중대재해 사고백서: 구조적 환경이 근본 원인",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhjUgYVIWmB/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1554swarm-b12",
+   "issue": "노동·중대재해",
+   "platform": "threads",
+   "author": "Whalecsp",
+   "date": "2026-12-31",
+   "title": "울산 아파트 신축현장 사망사고·기소 안전 경보",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@goreasesang/post/DhmDJdZGwqF",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -131347,14 +131700,104 @@
    "platform": "instagram",
    "date": "2026-12-31",
    "url": "https://www.instagram.com/reel/DhmNicYu-2t/"
+  },
+  {
+   "from_": "김연웅",
+   "to": "대구지방법원",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "date": "2026-12-23",
+   "url": "https://www.facebook.com/gim.yeon.ung.27873/posts/pfbid0uA2gBN9ToDtnAHADMVCox7otMWAoJtJqqAqW8HJvt8GGHXhmMLnq5Z2PntDjiZiUl"
+  },
+  {
+   "from_": "대한민국 공정거래위원회(공정위)",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-21",
+   "url": "https://www.instagram.com/reel/DhMrJlSyuf-/"
+  },
+  {
+   "from_": "대한민국 공정거래위원회(공정위)",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-21",
+   "url": "https://www.instagram.com/reel/DhMrJlSyuf-/"
+  },
+  {
+   "from_": "코리아 아카이브 | Korea Archive",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/p/Dhj9yLRjfmv/"
+  },
+  {
+   "from_": "코리아 아카이브 | Korea Archive",
+   "to": "달바",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/p/Dhj9yLRjfmv/"
+  },
+  {
+   "from_": "대한민국 공정거래위원회",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-12-30",
+   "url": "https://www.facebook.com/kftcnews/posts/pfbid0h1r6Cv1g4xt6nXj8YH64NNnYWk74D1EvKDYdCpSPtpkZDno5kEEERCRH8AoBQ7Gvl"
+  },
+  {
+   "from_": "윤주",
+   "to": "정부24",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-12-08",
+   "url": "https://www.instagram.com/p/DgrL4VTBggh/"
+  },
+  {
+   "from_": "개인정보보호위원회",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-12-04",
+   "url": "https://www.instagram.com/p/Dggh3yImleb/"
+  },
+  {
+   "from_": "토리의 경제 이야기",
+   "to": "페이코",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/reel/DhjiQ2Ih7v7/"
+  },
+  {
+   "from_": "Seoul Stack | AI & startups from Korea",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2026-12-19",
+   "url": "https://www.instagram.com/p/DhIY6mrk54F/"
   }
  ],
  "totals": {
-  "posts": 5215,
+  "posts": 5235,
   "channels": 12,
   "collecting": 4,
-  "edges": 3967,
-  "generatedAt": "2026-12-31 14:54 KST",
-  "last_delta_note": "2026-12-31 14:54 KST {'threads': 6, 'facebook': 5, 'instagram': 9} 신규 20건(쟁점 10종 각 2건), 언급간선 +16, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3977,
+  "generatedAt": "2026-12-31 15:54 KST",
+  "last_delta_note": "2026-12-31 15:54 KST {'facebook': 3, 'instagram': 13, 'threads': 4} 신규 20건, 언급간선 +10, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
