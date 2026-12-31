@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2027-01-01 03:54 KST",
-  "total_rows": 3751,
+  "generatedAt": "2027-01-01 04:54 KST",
+  "total_rows": 3771,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 2856,
+   "현직-실무": 2876,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -40,6 +40,10 @@
     60
    ],
    [
+    "교육부",
+    59
+   ],
+   [
     "국토교통부",
     58
    ],
@@ -52,12 +56,8 @@
     54
    ],
    [
-    "교육부",
-    53
-   ],
-   [
     "공정거래위원회",
-    52
+    53
    ],
    [
     "보건복지부",
@@ -118,6 +118,10 @@
     64
    ],
    [
+    "교육부",
+    58
+   ],
+   [
     "충청남도",
     57
    ],
@@ -132,10 +136,6 @@
    [
     "국립공원공단",
     54
-   ],
-   [
-    "교육부",
-    52
    ],
    [
     "보건복지부",
@@ -155,7 +155,7 @@
    ],
    [
     "공정거래위원회",
-    41
+    42
    ],
    [
     "한국도로공사",
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 3388,
-  "current_total": 3391
+  "current_with_source": 3408,
+  "current_total": 3411
  },
  "people": [
   {
@@ -45190,6 +45190,246 @@
    "contact": "",
    "note": "국장급 인사 기사(2026-12-31자 발령)",
    "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "오정화",
+   "org": "공정거래위원회",
+   "title": "서울지방공정거래사무소 제조하도급과장",
+   "layer": "현직-실무",
+   "issue": "제조 하도급",
+   "source_url": "https://www.mk.co.kr/news/society/12247171",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 승진",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김주영",
+   "org": "교육부",
+   "title": "인공지능교육진흥담당관",
+   "layer": "현직-실무",
+   "issue": "인공지능 교육",
+   "source_url": "https://mobile.newsis.com/view/NISX20261229_0003928328",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "서기관 인사",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김성렬",
+   "org": "농촌진흥청",
+   "title": "기술협력국 수출농업기술과장",
+   "layer": "현직-실무",
+   "issue": "수출농업기술",
+   "source_url": "https://mobile.newsis.com/view/NISX20261231_0003930933",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 직위승진",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최소영",
+   "org": "농촌진흥청",
+   "title": "농촌지원국 농촌지원정책과장",
+   "layer": "현직-실무",
+   "issue": "농촌지원 정책",
+   "source_url": "https://mobile.newsis.com/view/NISX20261231_0003930933",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "한상현",
+   "org": "농촌진흥청",
+   "title": "기술협력국 국제기술협력과장",
+   "layer": "현직-실무",
+   "issue": "국제기술협력",
+   "source_url": "https://mobile.newsis.com/view/NISX20261231_0003930933",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최원수",
+   "org": "국세청",
+   "title": "감찰담당관",
+   "layer": "현직-실무",
+   "issue": "감찰",
+   "source_url": "https://www.mk.co.kr/news/society/12247171",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김성회",
+   "org": "교육부",
+   "title": "교육데이터담당관",
+   "layer": "현직-실무",
+   "issue": "교육데이터",
+   "source_url": "https://mobile.newsis.com/view/NISX20261229_0003928328",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "서기관 인사",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최원석",
+   "org": "교육부",
+   "title": "청년정책총괄과장",
+   "layer": "현직-실무",
+   "issue": "청년정책 총괄",
+   "source_url": "https://mobile.newsis.com/view/NISX20261229_0003928328",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "서기관 인사",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이지현",
+   "org": "교육부",
+   "title": "첨단인재양성과장",
+   "layer": "현직-실무",
+   "issue": "첨단인재 양성",
+   "source_url": "https://mobile.newsis.com/view/NISX20261229_0003928328",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "서기관 인사",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "허영기",
+   "org": "교육부",
+   "title": "대학장학지원과장",
+   "layer": "현직-실무",
+   "issue": "대학장학 지원",
+   "source_url": "https://mobile.newsis.com/view/NISX20261229_0003928328",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "서기관 인사",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "황영",
+   "org": "농촌진흥청",
+   "title": "국립식량과학원 식품자원개발부 품질관리평가과장",
+   "layer": "현직-실무",
+   "issue": "품질관리 평가",
+   "source_url": "https://mobile.newsis.com/view/NISX20261231_0003930933",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 직위승진",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "손인창",
+   "org": "농촌진흥청",
+   "title": "국립원예특작과학원 원예작물부 배연구센터장",
+   "layer": "현직-실무",
+   "issue": "배 연구",
+   "source_url": "https://mobile.newsis.com/view/NISX20261231_0003930933",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 직위승진",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "오미화",
+   "org": "농촌진흥청",
+   "title": "국립축산과학원 축산생명환경부 축산푸드테크과장",
+   "layer": "현직-실무",
+   "issue": "축산푸드테크",
+   "source_url": "https://mobile.newsis.com/view/NISX20261231_0003930933",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 직위승진",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최현창",
+   "org": "국세청",
+   "title": "중부세무서장",
+   "layer": "현직-실무",
+   "issue": "세무 행정",
+   "source_url": "https://www.mk.co.kr/news/society/12247171",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김유신",
+   "org": "국세청",
+   "title": "서대문세무서장",
+   "layer": "현직-실무",
+   "issue": "세무 행정",
+   "source_url": "https://www.mk.co.kr/news/society/12247171",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "허양원",
+   "org": "국세청",
+   "title": "은평세무서장",
+   "layer": "현직-실무",
+   "issue": "세무 행정",
+   "source_url": "https://www.mk.co.kr/news/society/12247171",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임정일",
+   "org": "국세청",
+   "title": "마포세무서장",
+   "layer": "현직-실무",
+   "issue": "세무 행정",
+   "source_url": "https://www.mk.co.kr/news/society/12247171",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김태훈",
+   "org": "국세청",
+   "title": "강서세무서장",
+   "layer": "현직-실무",
+   "issue": "세무 행정",
+   "source_url": "https://www.mk.co.kr/news/society/12247171",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "유성석",
+   "org": "교육부",
+   "title": "디지털교육기반담당관",
+   "layer": "현직-실무",
+   "issue": "디지털교육 기반",
+   "source_url": "https://mobile.newsis.com/view/NISX20261229_0003928328",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "과학기술서기관 인사",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이동진",
+   "org": "법제처",
+   "title": "법제정책국 법제정책총괄과 서기관",
+   "layer": "현직-실무",
+   "issue": "법제정책 총괄",
+   "source_url": "https://www.mk.co.kr/news/society/12247171",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "서기관 전보",
+   "from_file": "2027-01-01-0454swarm-govkol-rows.csv"
   }
  ]
 }
