@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01 03:54 KST",
+ "generatedAt": "2027-01-01 04:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2012,6 +2012,14 @@
   "hosts_attempted": 3,
   "edge_candidate_rows": 15,
   "date_empty": 5,
+  "live_edges_delta": 0
+ },
+ "hostCensus0454_0101": {
+  "note": "주소확보 층 3곳 시도 전부 제목 대조 성공: rank5807 한국환경교육협회 keea1981.or.kr·5913 서울특별시청소년시설협회 youthcenter.co.kr(2026-10-19 크롤본 한계)·5948 스마트제조혁신협회 smiba.or.kr(실명 상대 없음 0행), 후보 간선 15행(5807 6·5913 9·5948 0, 날짜 빈칸 0) 심층부분 이동. 게시판 분모 미확인(전수 아님). 여섯 쌍 본간선 Δ 전부 0, 후보층 합산 금지.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "edge_candidate_rows": 15,
+  "date_empty": 0,
   "live_edges_delta": 0
  }
 }
