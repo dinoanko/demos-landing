@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31 18:57 KST",
+ "generatedAt": "2026-12-31 19:58 KST",
  "orgsTotal": 13247,
  "websiteHeld": 4452,
  "status": {
@@ -7,9 +7,9 @@
   "대기": 8753,
   "채널부분-재순회대기": 163,
   "배정": 53,
-  "심층부분-재순회대기": 437,
+  "심층부분-재순회대기": 440,
   "채널조사완료-심층대기": 2,
-  "주소확보-순회대기": 3748
+  "주소확보-순회대기": 3745
  },
  "addressConfirmedNew": 197,
  "channelsConfirmedPassed": 753,
@@ -4094,6 +4094,55 @@
    "채널조사완료-심층대기": 2,
    "대기": 8753,
    "주소확보-순회대기": 3748
+  },
+  "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
+ },
+ "sync1955": {
+  "queue_status_synced": 0,
+  "unmatched_orgs": 0,
+  "ledger_status": {
+   "완료": 91,
+   "심층부분-재순회대기": 437,
+   "채널부분-재순회대기": 163,
+   "배정": 53,
+   "채널조사완료-심층대기": 2,
+   "대기": 8753,
+   "주소확보-순회대기": 3748
+  },
+  "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
+ },
+ "swarm1954_1231": {
+  "org_hosts": 3,
+  "org_candidate_rows": 21,
+  "org_date_empty": 6,
+  "social_delta": 20,
+  "social_total": 5315,
+  "social_dup_rejected": 59,
+  "govkol_delta": 20,
+  "govkol_total": 3591,
+  "approval_pending": 0,
+  "new_hosts": 3,
+  "six_pair_delta": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "note": "주소확보 층 rank5086·5087·5088 확인 0/부분 21(게시판 분모 미확인, 전수 아님) 완료 91 유지, 주소확보 3748->3745·심층부분 437->440(분모 13,247). 다음 주소확보 비JAMS rank5091부터. 정부KOL 20행 신규(대전광역시 10·경기도 10, 발령일 2027-01-01 note 병기). 소셜 +20 언급간선 +10, 중복 후보 59건 반려."
+ },
+ "sync1958": {
+  "queue_status_synced": 3,
+  "unmatched_orgs": 0,
+  "ledger_status": {
+   "완료": 91,
+   "심층부분-재순회대기": 440,
+   "채널부분-재순회대기": 163,
+   "배정": 53,
+   "채널조사완료-심층대기": 2,
+   "대기": 8753,
+   "주소확보-순회대기": 3745
   },
   "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
  }
