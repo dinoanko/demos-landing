@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 22:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 22:54 KST 델타 +20건 병합(5355→5375), 언급간선 +25, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 23:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 23:54 KST 델타 +20건 병합(5375→5395), 언급간선 +37, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 762,
+   "collected": 764,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3344,
+   "collected": 3358,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1131,
+   "collected": 1135,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -5109,22 +5109,22 @@
   },
   {
    "issue": "개인정보",
-   "posts": 28,
+   "posts": 31,
    "platforms": {
     "youtube": 6,
-    "instagram": 15,
+    "instagram": 18,
     "threads": 3,
     "facebook": 4
    },
    "stance": {
     "concern": 5,
     "neutral": 1,
-    "우려": 12,
+    "우려": 14,
     "반대": 1,
-    "해설": 9
+    "해설": 10
    },
-   "likes_known": 7332,
-   "comments_known": 674,
+   "likes_known": 11153,
+   "comments_known": 1255,
    "top": [
     {
      "id": "soc-d0254-0007",
@@ -6998,6 +6998,64 @@
    },
    "likes_known": 450,
    "comments_known": 40,
+   "top": []
+  },
+  {
+   "issue": "가계대출·DSR",
+   "posts": 1,
+   "platforms": {
+    "threads": 1
+   },
+   "stance": {
+    "우려": 1
+   },
+   "likes_known": 620,
+   "comments_known": 42,
+   "top": []
+  },
+  {
+   "issue": "건강보험·약가",
+   "posts": 7,
+   "platforms": {
+    "facebook": 3,
+    "instagram": 4
+   },
+   "stance": {
+    "우려": 3,
+    "해설": 3,
+    "찬성": 1
+   },
+   "likes_known": 115,
+   "comments_known": 10,
+   "top": []
+  },
+  {
+   "issue": "노동·산안",
+   "posts": 4,
+   "platforms": {
+    "instagram": 4
+   },
+   "stance": {
+    "해설": 4
+   },
+   "likes_known": 116,
+   "comments_known": 3,
+   "top": []
+  },
+  {
+   "issue": "온라인플랫폼",
+   "posts": 5,
+   "platforms": {
+    "instagram": 3,
+    "threads": 1,
+    "facebook": 1
+   },
+   "stance": {
+    "우려": 4,
+    "해설": 1
+   },
+   "likes_known": 2130,
+   "comments_known": 293,
    "top": []
   }
  ],
@@ -98639,6 +98697,383 @@
    ],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-001",
+   "issue": "가계대출·DSR",
+   "platform": "threads",
+   "author": "제네시스박",
+   "date": "2026-07-20",
+   "title": "대출규제 우회 가능성에 대한 우려",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 620,
+   "comments": 42,
+   "url": "https://www.threads.com/@genesis.park421/post/DbAKjrnkcEP",
+   "mentions": [
+    "대출규제",
+    "주택담보대출"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-002",
+   "issue": "건강보험·약가",
+   "platform": "facebook",
+   "author": "신동욱",
+   "date": "2025-12-25",
+   "title": "복지부 약가제도 개편 강행 기사 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 85,
+   "comments": 10,
+   "url": "https://www.facebook.com/dwshin.md/posts/pfbid0gkyW8XwhBvDENMPr68u3DnsJPnTx9MSHg6T4aFvqhSVdkkbvuDWxoY7sVBBKZmXfl",
+   "mentions": [
+    "보건복지부",
+    "약가제도"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-003",
+   "issue": "건강보험·약가",
+   "platform": "instagram",
+   "author": "doo",
+   "date": "2026-05-23",
+   "title": "정은경 장관 약가정책 풍자 일러스트",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DYqh84HvkdI/",
+   "mentions": [
+    "보건복지부",
+    "약가제도"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-004",
+   "issue": "건강보험·약가",
+   "platform": "instagram",
+   "author": "안상호",
+   "date": "2026-02-06",
+   "title": "2026년 보험의약품정책 세미나 참석 기록",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DUawIQaiao6/",
+   "mentions": [
+    "보험의약품정책",
+    "한국선천성심장병환우회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-005",
+   "issue": "건강보험·약가",
+   "platform": "instagram",
+   "author": "약사공론",
+   "date": "2026-01-19",
+   "title": "최수진 의원 정부에 약가정책 제언",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 6,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DTrwh81CB_j/",
+   "mentions": [
+    "최수진",
+    "약가제도"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-006",
+   "issue": "건강보험·약가",
+   "platform": "facebook",
+   "author": "Jung Hoon Byun",
+   "date": "2026-01-23",
+   "title": "약가제도 개편 정책토론회 포스터",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 6,
+   "comments": null,
+   "url": "https://www.facebook.com/junghoon.byun/posts/pfbid0nq4vHwD6FgvTaJAUy7ytyzuiH3Sg4XdUUHj13SPtugnGb8AtUjZMPoyAmyZfGVnrl",
+   "mentions": [
+    "약가제도",
+    "국회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-007",
+   "issue": "건강보험·약가",
+   "platform": "instagram",
+   "author": "히트뉴스",
+   "date": "2026-12-04",
+   "title": "약가 관련 뉴스 그래픽 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DghcqJeqLjr/",
+   "mentions": [
+    "히트뉴스",
+    "약가제도"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-008",
+   "issue": "건강보험·약가",
+   "platform": "facebook",
+   "author": "건약",
+   "date": "2026-04-28",
+   "title": "건강보험 약가 투명성 정보공개 청구",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.facebook.com/pharmacists.korean/posts/pfbid02oDg1dRuB9oizDuxVVTJLZRdNahDaCB6BFeCgzBZbAXPfxJyHSLCC47xkQvp8HSBpl",
+   "mentions": [
+    "건약",
+    "국민건강보험"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-009",
+   "issue": "노동·산안",
+   "platform": "instagram",
+   "author": "안전해부도",
+   "date": "2026-12-13",
+   "title": "산업안전보건법 제38조 한 페이지 요약",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 14,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/Dg33SZkjPoT/",
+   "mentions": [
+    "산업안전보건법"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-010",
+   "issue": "노동·산안",
+   "platform": "instagram",
+   "author": "최은영 변호사",
+   "date": "2026-11-06",
+   "title": "중대재해처벌법 소규모 사업장 적용과 대응 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 90,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DfY2JsEz8t_/",
+   "mentions": [
+    "중대재해처벌법"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-011",
+   "issue": "노동·산안",
+   "platform": "instagram",
+   "author": "한국법무보호복지공단 서울지부 대학생위원회",
+   "date": "2025-12-04",
+   "title": "중대재해처벌법 해설 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DR0t03tEiUP/",
+   "mentions": [
+    "중대재해처벌법",
+    "한국법무보호복지공단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-012",
+   "issue": "노동·산안",
+   "platform": "instagram",
+   "author": "중대재해처벌법·산재 사장님 책임 리포트",
+   "date": "2026-04-10",
+   "title": "중대재해처벌법과 산업안전보건법 브리핑",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DW7nACEmGyb/",
+   "mentions": [
+    "중대재해처벌법",
+    "산업안전보건법"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-013",
+   "issue": "온라인플랫폼",
+   "platform": "instagram",
+   "author": "집수니즈",
+   "date": "2025-04-17",
+   "title": "배달시장 역사와 수수료 비판 인포그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 20,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DIhvf9Tzjsm/",
+   "mentions": [
+    "배달의민족",
+    "배달앱 수수료"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-014",
+   "issue": "온라인플랫폼",
+   "platform": "instagram",
+   "author": "이정문",
+   "date": "2025-01-13",
+   "title": "배달앱 생태계와 수수료 정책토론회 포스터",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DEwRMm2hcX7/",
+   "mentions": [
+    "배달앱 수수료",
+    "국회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-015",
+   "issue": "온라인플랫폼",
+   "platform": "threads",
+   "author": "pppp.",
+   "date": "2026-12-30",
+   "title": "배달앱 수수료·광고비가 매출로 잡히는 구조 불만",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@pppp.works/post/DhkToiZGKbF",
+   "mentions": [
+    "배달앱 수수료"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-016",
+   "issue": "온라인플랫폼",
+   "platform": "facebook",
+   "author": "Moon Inchai",
+   "date": "2026-10-07",
+   "title": "소상공인 플랫폼 수수료 부담 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/1132791539170812/",
+   "mentions": [
+    "플랫폼 수수료",
+    "소상공인"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-017",
+   "issue": "온라인플랫폼",
+   "platform": "instagram",
+   "author": "이강일",
+   "date": "2026-10-16",
+   "title": "국정감사 쿠팡이츠·배민 질의 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2100,
+   "comments": 290,
+   "url": "https://www.instagram.com/reel/DejKXaKR7VO/",
+   "mentions": [
+    "이강일",
+    "쿠팡이츠"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-018",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "author": "개인정보보호위원회",
+   "date": "2026-09-22",
+   "title": "개인정보보호법 주요 개정 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 21,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DdlFh-4K6O1/",
+   "mentions": [
+    "개인정보보호위원회",
+    "개인정보보호법"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-019",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "author": "데패뉴",
+   "date": "2026-02-06",
+   "title": "카카오페이·알리페이 개인정보 관련 뉴스 요약",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 2400,
+   "comments": 100,
+   "url": "https://www.instagram.com/p/DUaEDLik-64/",
+   "mentions": [
+    "카카오페이",
+    "알리페이"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2354swarm-020",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "author": "자유의날개",
+   "date": "2025-12-02",
+   "title": "쿠팡 개인정보 유출 뉴스 그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1400,
+   "comments": 480,
+   "url": "https://www.instagram.com/p/DRvlXK3E5k7/",
+   "mentions": [
+    "쿠팡",
+    "개인정보 유출"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -135352,14 +135787,347 @@
    "platform": "facebook",
    "date": "2026-11-01",
    "url": "https://www.facebook.com/groups/372120807414294/permalink/1775157640443930/"
+  },
+  {
+   "from_": "제네시스박",
+   "to": "대출규제",
+   "rel": "mentions",
+   "issue": "가계대출·DSR",
+   "platform": "threads",
+   "date": "2026-07-20",
+   "url": "https://www.threads.com/@genesis.park421/post/DbAKjrnkcEP"
+  },
+  {
+   "from_": "제네시스박",
+   "to": "주택담보대출",
+   "rel": "mentions",
+   "issue": "가계대출·DSR",
+   "platform": "threads",
+   "date": "2026-07-20",
+   "url": "https://www.threads.com/@genesis.park421/post/DbAKjrnkcEP"
+  },
+  {
+   "from_": "신동욱",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "건강보험·약가",
+   "platform": "facebook",
+   "date": "2025-12-25",
+   "url": "https://www.facebook.com/dwshin.md/posts/pfbid0gkyW8XwhBvDENMPr68u3DnsJPnTx9MSHg6T4aFvqhSVdkkbvuDWxoY7sVBBKZmXfl"
+  },
+  {
+   "from_": "신동욱",
+   "to": "약가제도",
+   "rel": "mentions",
+   "issue": "건강보험·약가",
+   "platform": "facebook",
+   "date": "2025-12-25",
+   "url": "https://www.facebook.com/dwshin.md/posts/pfbid0gkyW8XwhBvDENMPr68u3DnsJPnTx9MSHg6T4aFvqhSVdkkbvuDWxoY7sVBBKZmXfl"
+  },
+  {
+   "from_": "doo",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "건강보험·약가",
+   "platform": "instagram",
+   "date": "2026-05-23",
+   "url": "https://www.instagram.com/p/DYqh84HvkdI/"
+  },
+  {
+   "from_": "doo",
+   "to": "약가제도",
+   "rel": "mentions",
+   "issue": "건강보험·약가",
+   "platform": "instagram",
+   "date": "2026-05-23",
+   "url": "https://www.instagram.com/p/DYqh84HvkdI/"
+  },
+  {
+   "from_": "안상호",
+   "to": "보험의약품정책",
+   "rel": "mentions",
+   "issue": "건강보험·약가",
+   "platform": "instagram",
+   "date": "2026-02-06",
+   "url": "https://www.instagram.com/p/DUawIQaiao6/"
+  },
+  {
+   "from_": "안상호",
+   "to": "한국선천성심장병환우회",
+   "rel": "mentions",
+   "issue": "건강보험·약가",
+   "platform": "instagram",
+   "date": "2026-02-06",
+   "url": "https://www.instagram.com/p/DUawIQaiao6/"
+  },
+  {
+   "from_": "약사공론",
+   "to": "최수진",
+   "rel": "mentions",
+   "issue": "건강보험·약가",
+   "platform": "instagram",
+   "date": "2026-01-19",
+   "url": "https://www.instagram.com/reel/DTrwh81CB_j/"
+  },
+  {
+   "from_": "약사공론",
+   "to": "약가제도",
+   "rel": "mentions",
+   "issue": "건강보험·약가",
+   "platform": "instagram",
+   "date": "2026-01-19",
+   "url": "https://www.instagram.com/reel/DTrwh81CB_j/"
+  },
+  {
+   "from_": "Jung Hoon Byun",
+   "to": "약가제도",
+   "rel": "mentions",
+   "issue": "건강보험·약가",
+   "platform": "facebook",
+   "date": "2026-01-23",
+   "url": "https://www.facebook.com/junghoon.byun/posts/pfbid0nq4vHwD6FgvTaJAUy7ytyzuiH3Sg4XdUUHj13SPtugnGb8AtUjZMPoyAmyZfGVnrl"
+  },
+  {
+   "from_": "Jung Hoon Byun",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "건강보험·약가",
+   "platform": "facebook",
+   "date": "2026-01-23",
+   "url": "https://www.facebook.com/junghoon.byun/posts/pfbid0nq4vHwD6FgvTaJAUy7ytyzuiH3Sg4XdUUHj13SPtugnGb8AtUjZMPoyAmyZfGVnrl"
+  },
+  {
+   "from_": "히트뉴스",
+   "to": "히트뉴스",
+   "rel": "mentions",
+   "issue": "건강보험·약가",
+   "platform": "instagram",
+   "date": "2026-12-04",
+   "url": "https://www.instagram.com/p/DghcqJeqLjr/"
+  },
+  {
+   "from_": "히트뉴스",
+   "to": "약가제도",
+   "rel": "mentions",
+   "issue": "건강보험·약가",
+   "platform": "instagram",
+   "date": "2026-12-04",
+   "url": "https://www.instagram.com/p/DghcqJeqLjr/"
+  },
+  {
+   "from_": "건약",
+   "to": "건약",
+   "rel": "mentions",
+   "issue": "건강보험·약가",
+   "platform": "facebook",
+   "date": "2026-04-28",
+   "url": "https://www.facebook.com/pharmacists.korean/posts/pfbid02oDg1dRuB9oizDuxVVTJLZRdNahDaCB6BFeCgzBZbAXPfxJyHSLCC47xkQvp8HSBpl"
+  },
+  {
+   "from_": "건약",
+   "to": "국민건강보험",
+   "rel": "mentions",
+   "issue": "건강보험·약가",
+   "platform": "facebook",
+   "date": "2026-04-28",
+   "url": "https://www.facebook.com/pharmacists.korean/posts/pfbid02oDg1dRuB9oizDuxVVTJLZRdNahDaCB6BFeCgzBZbAXPfxJyHSLCC47xkQvp8HSBpl"
+  },
+  {
+   "from_": "안전해부도",
+   "to": "산업안전보건법",
+   "rel": "mentions",
+   "issue": "노동·산안",
+   "platform": "instagram",
+   "date": "2026-12-13",
+   "url": "https://www.instagram.com/p/Dg33SZkjPoT/"
+  },
+  {
+   "from_": "최은영 변호사",
+   "to": "중대재해처벌법",
+   "rel": "mentions",
+   "issue": "노동·산안",
+   "platform": "instagram",
+   "date": "2026-11-06",
+   "url": "https://www.instagram.com/p/DfY2JsEz8t_/"
+  },
+  {
+   "from_": "한국법무보호복지공단 서울지부 대학생위원회",
+   "to": "중대재해처벌법",
+   "rel": "mentions",
+   "issue": "노동·산안",
+   "platform": "instagram",
+   "date": "2025-12-04",
+   "url": "https://www.instagram.com/p/DR0t03tEiUP/"
+  },
+  {
+   "from_": "한국법무보호복지공단 서울지부 대학생위원회",
+   "to": "한국법무보호복지공단",
+   "rel": "mentions",
+   "issue": "노동·산안",
+   "platform": "instagram",
+   "date": "2025-12-04",
+   "url": "https://www.instagram.com/p/DR0t03tEiUP/"
+  },
+  {
+   "from_": "중대재해처벌법·산재 사장님 책임 리포트",
+   "to": "중대재해처벌법",
+   "rel": "mentions",
+   "issue": "노동·산안",
+   "platform": "instagram",
+   "date": "2026-04-10",
+   "url": "https://www.instagram.com/p/DW7nACEmGyb/"
+  },
+  {
+   "from_": "중대재해처벌법·산재 사장님 책임 리포트",
+   "to": "산업안전보건법",
+   "rel": "mentions",
+   "issue": "노동·산안",
+   "platform": "instagram",
+   "date": "2026-04-10",
+   "url": "https://www.instagram.com/p/DW7nACEmGyb/"
+  },
+  {
+   "from_": "집수니즈",
+   "to": "배달의민족",
+   "rel": "mentions",
+   "issue": "온라인플랫폼",
+   "platform": "instagram",
+   "date": "2025-04-17",
+   "url": "https://www.instagram.com/p/DIhvf9Tzjsm/"
+  },
+  {
+   "from_": "집수니즈",
+   "to": "배달앱 수수료",
+   "rel": "mentions",
+   "issue": "온라인플랫폼",
+   "platform": "instagram",
+   "date": "2025-04-17",
+   "url": "https://www.instagram.com/p/DIhvf9Tzjsm/"
+  },
+  {
+   "from_": "이정문",
+   "to": "배달앱 수수료",
+   "rel": "mentions",
+   "issue": "온라인플랫폼",
+   "platform": "instagram",
+   "date": "2025-01-13",
+   "url": "https://www.instagram.com/p/DEwRMm2hcX7/"
+  },
+  {
+   "from_": "이정문",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼",
+   "platform": "instagram",
+   "date": "2025-01-13",
+   "url": "https://www.instagram.com/p/DEwRMm2hcX7/"
+  },
+  {
+   "from_": "pppp.",
+   "to": "배달앱 수수료",
+   "rel": "mentions",
+   "issue": "온라인플랫폼",
+   "platform": "threads",
+   "date": "2026-12-30",
+   "url": "https://www.threads.com/@pppp.works/post/DhkToiZGKbF"
+  },
+  {
+   "from_": "Moon Inchai",
+   "to": "플랫폼 수수료",
+   "rel": "mentions",
+   "issue": "온라인플랫폼",
+   "platform": "facebook",
+   "date": "2026-10-07",
+   "url": "https://www.facebook.com/reel/1132791539170812/"
+  },
+  {
+   "from_": "Moon Inchai",
+   "to": "소상공인",
+   "rel": "mentions",
+   "issue": "온라인플랫폼",
+   "platform": "facebook",
+   "date": "2026-10-07",
+   "url": "https://www.facebook.com/reel/1132791539170812/"
+  },
+  {
+   "from_": "이강일",
+   "to": "이강일",
+   "rel": "mentions",
+   "issue": "온라인플랫폼",
+   "platform": "instagram",
+   "date": "2026-10-16",
+   "url": "https://www.instagram.com/reel/DejKXaKR7VO/"
+  },
+  {
+   "from_": "이강일",
+   "to": "쿠팡이츠",
+   "rel": "mentions",
+   "issue": "온라인플랫폼",
+   "platform": "instagram",
+   "date": "2026-10-16",
+   "url": "https://www.instagram.com/reel/DejKXaKR7VO/"
+  },
+  {
+   "from_": "개인정보보호위원회",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "date": "2026-09-22",
+   "url": "https://www.instagram.com/reel/DdlFh-4K6O1/"
+  },
+  {
+   "from_": "개인정보보호위원회",
+   "to": "개인정보보호법",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "date": "2026-09-22",
+   "url": "https://www.instagram.com/reel/DdlFh-4K6O1/"
+  },
+  {
+   "from_": "데패뉴",
+   "to": "카카오페이",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "date": "2026-02-06",
+   "url": "https://www.instagram.com/p/DUaEDLik-64/"
+  },
+  {
+   "from_": "데패뉴",
+   "to": "알리페이",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "date": "2026-02-06",
+   "url": "https://www.instagram.com/p/DUaEDLik-64/"
+  },
+  {
+   "from_": "자유의날개",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "date": "2025-12-02",
+   "url": "https://www.instagram.com/p/DRvlXK3E5k7/"
+  },
+  {
+   "from_": "자유의날개",
+   "to": "개인정보 유출",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "date": "2025-12-02",
+   "url": "https://www.instagram.com/p/DRvlXK3E5k7/"
   }
  ],
  "totals": {
-  "posts": 5375,
+  "posts": 5395,
   "channels": 12,
   "collecting": 4,
-  "edges": 4079,
-  "generatedAt": "2026-12-31 22:54 KST",
-  "last_delta_note": "2026-12-31 22:54 KST {'threads': 5, 'instagram': 8, 'facebook': 7} 신규 20건, 언급간선 +25, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4116,
+  "generatedAt": "2026-12-31 23:54 KST",
+  "last_delta_note": "2026-12-31 23:54 KST {'threads': 2, 'facebook': 4, 'instagram': 14} 신규 20건, 언급간선 +37, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
