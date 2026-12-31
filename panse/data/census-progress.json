@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31 18:55 KST",
+ "generatedAt": "2026-12-31 18:57 KST",
  "orgsTotal": 13247,
  "websiteHeld": 4452,
  "status": {
@@ -7,9 +7,9 @@
   "대기": 8753,
   "채널부분-재순회대기": 163,
   "배정": 53,
-  "심층부분-재순회대기": 434,
+  "심층부분-재순회대기": 437,
   "채널조사완료-심층대기": 2,
-  "주소확보-순회대기": 3751
+  "주소확보-순회대기": 3748
  },
  "addressConfirmedNew": 197,
  "channelsConfirmedPassed": 753,
@@ -4059,6 +4059,41 @@
    "채널조사완료-심층대기": 2,
    "대기": 8753,
    "주소확보-순회대기": 3751
+  },
+  "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
+ },
+ "swarm1854_1231": {
+  "org_hosts": 3,
+  "org_candidate_rows": 21,
+  "org_date_empty": 8,
+  "social_delta": 20,
+  "social_total": 5295,
+  "social_dup_rejected": 53,
+  "govkol_delta": 20,
+  "govkol_total": 3571,
+  "approval_pending": 0,
+  "new_hosts": 3,
+  "six_pair_delta": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "note": "주소확보 층 rank5079·5082·5083 확인 0/부분 21(게시판 분모 미확인, 전수 아님) 완료 91 유지, 주소확보 3751->3748·심층부분 434->437(분모 13,247). 다음 주소확보 비JAMS rank5086부터. 정부KOL 20행 신규(부산광역시 10·서울특별시 5·순천시 5). 소셜 +20 언급간선 +14, 중복 후보 53건 반려."
+ },
+ "sync1857": {
+  "queue_status_synced": 3,
+  "unmatched_orgs": 0,
+  "ledger_status": {
+   "완료": 91,
+   "심층부분-재순회대기": 437,
+   "채널부분-재순회대기": 163,
+   "배정": 53,
+   "채널조사완료-심층대기": 2,
+   "대기": 8753,
+   "주소확보-순회대기": 3748
   },
   "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
  }
