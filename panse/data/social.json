@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 10:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 10:54 KST 델타 +20건 병합(5115→5135), 언급간선 +10, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 11:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 11:54 KST 델타 +20건 병합(5135→5155), 언급간선 +4, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3214,
+   "collected": 3231,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1076,
+   "collected": 1079,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -6543,6 +6543,141 @@
    },
    "likes_known": 1000,
    "comments_known": 340,
+   "top": []
+  },
+  {
+   "issue": "쿠팡 개인정보·과징금",
+   "posts": 2,
+   "platforms": {
+    "facebook": 2
+   },
+   "stance": {
+    "우려": 2
+   },
+   "likes_known": 53,
+   "comments_known": 15,
+   "top": []
+  },
+  {
+   "issue": "고령운전자 면허",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 3,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "반려동물",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "우려": 2
+   },
+   "likes_known": 11900,
+   "comments_known": 1080,
+   "top": []
+  },
+  {
+   "issue": "가상자산",
+   "posts": 2,
+   "platforms": {
+    "facebook": 1,
+    "instagram": 1
+   },
+   "stance": {
+    "찬성": 1,
+    "반대": 1
+   },
+   "likes_known": 1550,
+   "comments_known": 63,
+   "top": []
+  },
+  {
+   "issue": "의대정원",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 8030,
+   "comments_known": 870,
+   "top": []
+  },
+  {
+   "issue": "주4.5일제",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 41400,
+   "comments_known": 1770,
+   "top": []
+  },
+  {
+   "issue": "금연구역",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "우려": 1,
+    "해설": 1
+   },
+   "likes_known": 111,
+   "comments_known": 13,
+   "top": []
+  },
+  {
+   "issue": "전세사기",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "우려": 1,
+    "해설": 1
+   },
+   "likes_known": 30700,
+   "comments_known": 4000,
+   "top": []
+  },
+  {
+   "issue": "상속세",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "반대": 1,
+    "해설": 1
+   },
+   "likes_known": 620,
+   "comments_known": 53,
+   "top": []
+  },
+  {
+   "issue": "스토킹·딥페이크",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "우려": 2
+   },
+   "likes_known": 1,
+   "comments_known": 0,
    "top": []
   }
  ],
@@ -94057,6 +94192,334 @@
    "mentions": [],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-001",
+   "issue": "쿠팡 개인정보·과징금",
+   "platform": "facebook",
+   "author": "Youngwan Maeng",
+   "date": "2025-12-20",
+   "title": "쿠팡 개인정보 유출 단체소송 신청 확인 메일 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 12,
+   "comments": null,
+   "url": "https://www.facebook.com/youngwan.maeng/posts/pfbid0ZuT4ipi3vYnVEeTvDKwSiTQJcAUXGuNxGXeRrpu6kvXSX5AjNCe9LyydMvQnjATul",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-002",
+   "issue": "쿠팡 개인정보·과징금",
+   "platform": "facebook",
+   "author": "Jinjoo Kim",
+   "date": "2025-12-02",
+   "title": "쿠팡 회원 탈퇴 설문 화면 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 41,
+   "comments": 15,
+   "url": "https://www.facebook.com/jinjoo.kim.7549/posts/pfbid0hyk2kdNYwCXYUbrn9gnvcEXSy4iD3gVcL56BSHmfYvqagTEQsXGQx4Xst7zGLgcTl",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-003",
+   "issue": "고령운전자 면허",
+   "platform": "instagram",
+   "author": "복지읽기",
+   "date": "2026-12-13",
+   "title": "2025년 자료 고령운전자 면허 관련 다시 읽기",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dg34ulNqnHb/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-004",
+   "issue": "고령운전자 면허",
+   "platform": "instagram",
+   "author": "실구네 정보전달",
+   "date": "2026-11-14",
+   "title": "운전면허 반납 지원금 최대 30만원 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/Dft7KIUHEcH/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-005",
+   "issue": "반려동물",
+   "platform": "instagram",
+   "author": "정성호",
+   "date": "2026-04-13",
+   "title": "반려동물 유기·학대 문제 그래픽 게시",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 8300,
+   "comments": 420,
+   "url": "https://www.instagram.com/p/DXDhdBTE8AF/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-006",
+   "issue": "반려동물",
+   "platform": "instagram",
+   "author": "댕쪽이 연구소",
+   "date": "2026-08-28",
+   "title": "소형견을 다리로 들고 걷는 학대 의심 장면 지적",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3600,
+   "comments": 660,
+   "url": "https://www.instagram.com/p/Dcke1B0zaEt/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-007",
+   "issue": "가상자산",
+   "platform": "facebook",
+   "author": "ByoungDug Min",
+   "date": "2026-09-22",
+   "title": "디지털자산기본법 통과 후 과세해야 한다는 주장",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 150,
+   "comments": 30,
+   "url": "https://www.facebook.com/anyangmin/posts/pfbid0pDX5zkaa4KiNHMRoV96DD9bdTFBEMrk9nq49D9vEk8CnvxqMzmJK4AgCxZWk38bil",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-008",
+   "issue": "가상자산",
+   "platform": "instagram",
+   "author": "한동훈",
+   "date": "2026-09-19",
+   "title": "가상자산 과세 추진 비판 성명 공유",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 1400,
+   "comments": 33,
+   "url": "https://www.instagram.com/p/Ddcv0SAvHxy/",
+   "mentions": [
+    "한동훈"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-009",
+   "issue": "의대정원",
+   "platform": "instagram",
+   "author": "청년스피릿",
+   "date": "2026-02-11",
+   "title": "의대정원 관련 발언 카드 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8000,
+   "comments": 870,
+   "url": "https://www.instagram.com/p/DUmCTiNEtXH/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-010",
+   "issue": "의대정원",
+   "platform": "instagram",
+   "author": "스퀘어이슈",
+   "date": "2026-02-11",
+   "title": "의과대학 입구 사진과 정원 소식 카드",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 30,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DUl-6Ebk2RT/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-011",
+   "issue": "주4.5일제",
+   "platform": "instagram",
+   "author": "트립고잉 tripgoing",
+   "date": "2025-06-19",
+   "title": "주 4.5일제 관련 직장인 일상 카드",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 40000,
+   "comments": 1300,
+   "url": "https://www.instagram.com/p/DLEnM6-xNk_/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-012",
+   "issue": "주4.5일제",
+   "platform": "instagram",
+   "author": "생활꿀통",
+   "date": "2026-12-07",
+   "title": "주 4.5일제 도입 소식 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1400,
+   "comments": 470,
+   "url": "https://www.instagram.com/p/Dgn_BVNk0-v/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-013",
+   "issue": "금연구역",
+   "platform": "instagram",
+   "author": "IAM MAGAZINE | 아이엠 매거진",
+   "date": "2026-06-24",
+   "title": "길거리 흡연·금연구역 현장 사진 게시",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 110,
+   "comments": 13,
+   "url": "https://www.instagram.com/p/DZ9psS5x3Hc/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-014",
+   "issue": "금연구역",
+   "platform": "instagram",
+   "author": "강서다이슈 | 서울 강서구 로컬 매거진",
+   "date": "2026-12-10",
+   "title": "마곡역 일대 금연구역 지정·과태료 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgwhqZ0lLCN/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-015",
+   "issue": "전세사기",
+   "platform": "instagram",
+   "author": "유머패밀리 yellow",
+   "date": "2026-07-20",
+   "title": "인천 미추홀구 전세사기 피해자 이야기 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 28000,
+   "comments": 2200,
+   "url": "https://www.instagram.com/p/DbAfMWtFCW8/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-016",
+   "issue": "전세사기",
+   "platform": "instagram",
+   "author": "부산 부동산 이슈, 분석의 모든것! \"규동산\"",
+   "date": "2026-05-06",
+   "title": "전세사기 관련 발언 카드 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2700,
+   "comments": 1800,
+   "url": "https://www.instagram.com/p/DX_l_G6EgMv/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-017",
+   "issue": "상속세",
+   "platform": "instagram",
+   "author": "박수영",
+   "date": "2026-07-03",
+   "title": "현행 상속세 제도가 재정 재난이라는 주장 영상",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 200,
+   "comments": 6,
+   "url": "https://www.instagram.com/reel/DaUy1VoRi73/",
+   "mentions": [
+    "박수영"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-018",
+   "issue": "상속세",
+   "platform": "instagram",
+   "author": "자주맘_문주은",
+   "date": "2025-02-27",
+   "title": "상속세 개편 정보 오버레이 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 420,
+   "comments": 47,
+   "url": "https://www.instagram.com/reel/DGjnRSCTjFx/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-019",
+   "issue": "스토킹·딥페이크",
+   "platform": "instagram",
+   "author": "법무법인 굿플랜 대전분사무소 | 김정범 변호사",
+   "date": "2026-12-28",
+   "title": "딥페이크 음란물 처벌 경고 법률 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dhe-6cgClOk/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-020",
+   "issue": "스토킹·딥페이크",
+   "platform": "instagram",
+   "author": "법무법인청율로",
+   "date": "2026-12-29",
+   "title": "단톡방 합성 사진 보기만 해도 3년 이하 징역 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhhmXyJBrKN/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -129339,14 +129802,50 @@
    "platform": "instagram",
    "date": "2025-02-18",
    "url": "https://www.instagram.com/p/DGNAzexN6ho/"
+  },
+  {
+   "from_": "Youngwan Maeng",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보·과징금",
+   "platform": "facebook",
+   "date": "2025-12-20",
+   "url": "https://www.facebook.com/youngwan.maeng/posts/pfbid0ZuT4ipi3vYnVEeTvDKwSiTQJcAUXGuNxGXeRrpu6kvXSX5AjNCe9LyydMvQnjATul"
+  },
+  {
+   "from_": "Jinjoo Kim",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보·과징금",
+   "platform": "facebook",
+   "date": "2025-12-02",
+   "url": "https://www.facebook.com/jinjoo.kim.7549/posts/pfbid0hyk2kdNYwCXYUbrn9gnvcEXSy4iD3gVcL56BSHmfYvqagTEQsXGQx4Xst7zGLgcTl"
+  },
+  {
+   "from_": "한동훈",
+   "to": "한동훈",
+   "rel": "mentions",
+   "issue": "가상자산",
+   "platform": "instagram",
+   "date": "2026-09-19",
+   "url": "https://www.instagram.com/p/Ddcv0SAvHxy/"
+  },
+  {
+   "from_": "박수영",
+   "to": "박수영",
+   "rel": "mentions",
+   "issue": "상속세",
+   "platform": "instagram",
+   "date": "2026-07-03",
+   "url": "https://www.instagram.com/reel/DaUy1VoRi73/"
   }
  ],
  "totals": {
-  "posts": 5135,
+  "posts": 5155,
   "channels": 12,
   "collecting": 4,
-  "edges": 3920,
-  "generatedAt": "2026-12-31 10:54 KST",
-  "last_delta_note": "2026-12-31 10:54 KST {'instagram': 15, 'facebook': 2, 'threads': 3} 신규 20건(쿠팡3·고령운전자3·반려동물3·가상자산2·의대정원2·주4.5일제2·금연구역2·전세사기1·상속세1·스토킹딥페이크1), 언급간선 +10, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3924,
+  "generatedAt": "2026-12-31 11:54 KST",
+  "last_delta_note": "2026-12-31 11:54 KST {'facebook': 3, 'instagram': 17} 신규 20건(쟁점 10종 각 2건), 언급간선 +4, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
