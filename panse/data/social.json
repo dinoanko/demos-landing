@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 09:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 09:54 KST 델타 +20건 병합(5095→5115), 언급간선 +15, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 10:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 10:54 KST 델타 +20건 병합(5115→5135), 언급간선 +10, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 705,
+   "collected": 708,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3199,
+   "collected": 3214,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1074,
+   "collected": 1076,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -5383,6 +5383,1167 @@
      "source": "social.search 공개검색"
     }
    ]
+  },
+  {
+   "issue": "DSR",
+   "posts": 8,
+   "platforms": {
+    "instagram": 4,
+    "threads": 4
+   },
+   "stance": {
+    "해설": 6,
+    "우려": 2
+   },
+   "likes_known": 290,
+   "comments_known": 284,
+   "top": []
+  },
+  {
+   "issue": "지역화폐",
+   "posts": 11,
+   "platforms": {
+    "facebook": 2,
+    "threads": 3,
+    "instagram": 6
+   },
+   "stance": {
+    "찬성": 2,
+    "해설": 7,
+    "반대": 2
+   },
+   "likes_known": 4313,
+   "comments_known": 542,
+   "top": []
+  },
+  {
+   "issue": "장애인 이동권",
+   "posts": 17,
+   "platforms": {
+    "instagram": 9,
+    "facebook": 6,
+    "threads": 2
+   },
+   "stance": {
+    "찬성": 10,
+    "우려": 3,
+    "반대": 1,
+    "해설": 3
+   },
+   "likes_known": 35036,
+   "comments_known": 903,
+   "top": []
+  },
+  {
+   "issue": "배달앱 수수료",
+   "posts": 108,
+   "platforms": {
+    "instagram": 80,
+    "threads": 19,
+    "facebook": 9
+   },
+   "stance": {
+    "우려": 39,
+    "해설": 56,
+    "찬성": 8,
+    "중립": 1,
+    "반대": 4
+   },
+   "likes_known": 12980,
+   "comments_known": 1581,
+   "top": []
+  },
+  {
+   "issue": "지역화폐·민생지원금",
+   "posts": 15,
+   "platforms": {
+    "threads": 8,
+    "facebook": 2,
+    "instagram": 5
+   },
+   "stance": {
+    "반대": 1,
+    "해설": 11,
+    "찬성": 1,
+    "우려": 1,
+    "중립": 1
+   },
+   "likes_known": 1191,
+   "comments_known": 157,
+   "top": []
+  },
+  {
+   "issue": "장애인 이동권·복지",
+   "posts": 20,
+   "platforms": {
+    "facebook": 11,
+    "instagram": 6,
+    "threads": 3
+   },
+   "stance": {
+    "우려": 6,
+    "해설": 7,
+    "찬성": 7
+   },
+   "likes_known": 1192,
+   "comments_known": 68,
+   "top": []
+  },
+  {
+   "issue": "딥페이크 규제",
+   "posts": 20,
+   "platforms": {
+    "threads": 6,
+    "instagram": 11,
+    "facebook": 3
+   },
+   "stance": {
+    "우려": 8,
+    "해설": 8,
+    "찬성": 3,
+    "중립": 1
+   },
+   "likes_known": 5482,
+   "comments_known": 256,
+   "top": []
+  },
+  {
+   "issue": "가계대출·DSR 규제",
+   "posts": 15,
+   "platforms": {
+    "instagram": 8,
+    "threads": 6,
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 12,
+    "반대": 1,
+    "우려": 2
+   },
+   "likes_known": 1843,
+   "comments_known": 2641,
+   "top": []
+  },
+  {
+   "issue": "게임 확률형 규제",
+   "posts": 11,
+   "platforms": {
+    "instagram": 5,
+    "facebook": 3,
+    "threads": 3
+   },
+   "stance": {
+    "해설": 8,
+    "우려": 2,
+    "중립": 1
+   },
+   "likes_known": 147,
+   "comments_known": 8,
+   "top": []
+  },
+  {
+   "issue": "반도체 수출통제(신규 후보)",
+   "posts": 5,
+   "platforms": {
+    "threads": 2,
+    "instagram": 2,
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 3,
+    "우려": 2
+   },
+   "likes_known": 843,
+   "comments_known": 86,
+   "top": []
+  },
+  {
+   "issue": "대형마트 의무휴업(신규 후보)",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 3,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "비대면진료(신규 후보)",
+   "posts": 5,
+   "platforms": {
+    "instagram": 3,
+    "facebook": 1,
+    "threads": 1
+   },
+   "stance": {
+    "찬성": 2,
+    "우려": 2,
+    "해설": 1
+   },
+   "likes_known": 250,
+   "comments_known": 30,
+   "top": []
+  },
+  {
+   "issue": "쿠팡 개인정보",
+   "posts": 43,
+   "platforms": {
+    "instagram": 37,
+    "facebook": 4,
+    "threads": 2
+   },
+   "stance": {
+    "해설": 24,
+    "우려": 15,
+    "반대": 4
+   },
+   "likes_known": 93613,
+   "comments_known": 13814,
+   "top": []
+  },
+  {
+   "issue": "플랫폼/노동",
+   "posts": 47,
+   "platforms": {
+    "facebook": 12,
+    "instagram": 30,
+    "threads": 5
+   },
+   "stance": {
+    "찬성": 6,
+    "해설": 19,
+    "우려": 21,
+    "반대": 1
+   },
+   "likes_known": 5184,
+   "comments_known": 1045,
+   "top": []
+  },
+  {
+   "issue": "농산물",
+   "posts": 5,
+   "platforms": {
+    "facebook": 3,
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 4,
+    "찬성": 1
+   },
+   "likes_known": 267,
+   "comments_known": 23,
+   "top": []
+  },
+  {
+   "issue": "스테이블코인·디지털자산기본법",
+   "posts": 3,
+   "platforms": {
+    "instagram": 2,
+    "threads": 1
+   },
+   "stance": {
+    "해설": 2,
+    "우려": 1
+   },
+   "likes_known": 8,
+   "comments_known": 2,
+   "top": []
+  },
+  {
+   "issue": "농산물 가격안정",
+   "posts": 33,
+   "platforms": {
+    "instagram": 20,
+    "facebook": 13
+   },
+   "stance": {
+    "해설": 26,
+    "우려": 4,
+    "찬성": 3
+   },
+   "likes_known": 6500,
+   "comments_known": 672,
+   "top": []
+  },
+  {
+   "issue": "스테이블코인/디지털자산기본법",
+   "posts": 27,
+   "platforms": {
+    "facebook": 7,
+    "threads": 5,
+    "instagram": 15
+   },
+   "stance": {
+    "우려": 5,
+    "반대": 2,
+    "해설": 19,
+    "찬성": 1
+   },
+   "likes_known": 808,
+   "comments_known": 27,
+   "top": []
+  },
+  {
+   "issue": "상속세·세제개편",
+   "posts": 20,
+   "platforms": {
+    "instagram": 17,
+    "threads": 3
+   },
+   "stance": {
+    "중립": 6,
+    "해설": 10,
+    "우려": 1,
+    "찬성": 1,
+    "반대": 2
+   },
+   "likes_known": 13470,
+   "comments_known": 682,
+   "top": []
+  },
+  {
+   "issue": "부동산·종부세",
+   "posts": 20,
+   "platforms": {
+    "threads": 6,
+    "instagram": 8,
+    "facebook": 6
+   },
+   "stance": {
+    "해설": 7,
+    "우려": 7,
+    "중립": 3,
+    "반대": 2,
+    "찬성": 1
+   },
+   "likes_known": 6662,
+   "comments_known": 680,
+   "top": []
+  },
+  {
+   "issue": "AI 저작권",
+   "posts": 20,
+   "platforms": {
+    "instagram": 14,
+    "facebook": 4,
+    "threads": 2
+   },
+   "stance": {
+    "우려": 12,
+    "중립": 4,
+    "해설": 4
+   },
+   "likes_known": 66571,
+   "comments_known": 2178,
+   "top": []
+  },
+  {
+   "issue": "노란봉투법·노동조합법",
+   "posts": 75,
+   "platforms": {
+    "facebook": 14,
+    "instagram": 49,
+    "threads": 12
+   },
+   "stance": {
+    "해설": 51,
+    "찬성": 7,
+    "우려": 11,
+    "반대": 6
+   },
+   "likes_known": 38238,
+   "comments_known": 2371,
+   "top": []
+  },
+  {
+   "issue": "온라인플랫폼·플랫폼 규제",
+   "posts": 45,
+   "platforms": {
+    "instagram": 25,
+    "threads": 11,
+    "facebook": 9
+   },
+   "stance": {
+    "우려": 16,
+    "해설": 21,
+    "찬성": 8
+   },
+   "likes_known": 25285,
+   "comments_known": 1837,
+   "top": []
+  },
+  {
+   "issue": "노란봉투법/노동조합법",
+   "posts": 5,
+   "platforms": {
+    "threads": 1,
+    "instagram": 4
+   },
+   "stance": {
+    "반대": 1,
+    "찬성": 1,
+    "우려": 3
+   },
+   "likes_known": 417,
+   "comments_known": 70,
+   "top": []
+  },
+  {
+   "issue": "망사용료·네트워크",
+   "posts": 3,
+   "platforms": {
+    "facebook": 1,
+    "threads": 1,
+    "instagram": 1
+   },
+   "stance": {
+    "우려": 3
+   },
+   "likes_known": 370,
+   "comments_known": 13,
+   "top": []
+  },
+  {
+   "issue": "연금개혁",
+   "posts": 8,
+   "platforms": {
+    "instagram": 7,
+    "facebook": 1
+   },
+   "stance": {
+    "우려": 2,
+    "해설": 5,
+    "찬성": 1
+   },
+   "likes_known": 8798,
+   "comments_known": 2214,
+   "top": []
+  },
+  {
+   "issue": "재건축·재개발 규제",
+   "posts": 9,
+   "platforms": {
+    "facebook": 3,
+    "threads": 1,
+    "instagram": 5
+   },
+   "stance": {
+    "찬성": 3,
+    "해설": 4,
+    "반대": 2
+   },
+   "likes_known": 16717,
+   "comments_known": 1099,
+   "top": []
+  },
+  {
+   "issue": "AI 규제",
+   "posts": 7,
+   "platforms": {
+    "instagram": 6,
+    "threads": 1
+   },
+   "stance": {
+    "해설": 7
+   },
+   "likes_known": 3843,
+   "comments_known": 355,
+   "top": []
+  },
+  {
+   "issue": "노동/최저임금",
+   "posts": 17,
+   "platforms": {
+    "threads": 4,
+    "facebook": 3,
+    "instagram": 10
+   },
+   "stance": {
+    "우려": 6,
+    "해설": 9,
+    "반대": 1,
+    "찬성": 1
+   },
+   "likes_known": 5694,
+   "comments_known": 2614,
+   "top": []
+  },
+  {
+   "issue": "건강보험·의료개혁",
+   "posts": 9,
+   "platforms": {
+    "instagram": 7,
+    "facebook": 2
+   },
+   "stance": {
+    "해설": 5,
+    "우려": 3,
+    "찬성": 1
+   },
+   "likes_known": 17335,
+   "comments_known": 3719,
+   "top": []
+  },
+  {
+   "issue": "탄소중립·배출권",
+   "posts": 11,
+   "platforms": {
+    "instagram": 9,
+    "threads": 1,
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 11
+   },
+   "likes_known": 292,
+   "comments_known": 28,
+   "top": []
+  },
+  {
+   "issue": "노동·최저임금",
+   "posts": 15,
+   "platforms": {
+    "instagram": 8,
+    "facebook": 7
+   },
+   "stance": {
+    "해설": 10,
+    "우려": 2,
+    "반대": 2,
+    "찬성": 1
+   },
+   "likes_known": 688,
+   "comments_known": 262,
+   "top": []
+  },
+  {
+   "issue": "재건축·재개발",
+   "posts": 3,
+   "platforms": {
+    "facebook": 2,
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 2,
+    "우려": 1
+   },
+   "likes_known": 1483,
+   "comments_known": 113,
+   "top": []
+  },
+  {
+   "issue": "AI규제",
+   "posts": 3,
+   "platforms": {
+    "instagram": 1,
+    "threads": 2
+   },
+   "stance": {
+    "우려": 1,
+    "반대": 2
+   },
+   "likes_known": 47,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "플랫폼규제",
+   "posts": 2,
+   "platforms": {
+    "facebook": 1,
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 115,
+   "comments_known": 14,
+   "top": []
+  },
+  {
+   "issue": "가맹사업·공정거래",
+   "posts": 2,
+   "platforms": {
+    "facebook": 1,
+    "threads": 1
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 15,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "가맹사업/공정거래",
+   "posts": 15,
+   "platforms": {
+    "instagram": 10,
+    "threads": 4,
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 13,
+    "우려": 2
+   },
+   "likes_known": 26,
+   "comments_known": 2,
+   "top": []
+  },
+  {
+   "issue": "중대재해",
+   "posts": 15,
+   "platforms": {
+    "instagram": 9,
+    "threads": 6
+   },
+   "stance": {
+    "우려": 5,
+    "해설": 10
+   },
+   "likes_known": 127,
+   "comments_known": 73,
+   "top": []
+  },
+  {
+   "issue": "반도체 산업정책",
+   "posts": 12,
+   "platforms": {
+    "facebook": 4,
+    "threads": 6,
+    "instagram": 2
+   },
+   "stance": {
+    "우려": 2,
+    "해설": 10
+   },
+   "likes_known": 3477,
+   "comments_known": 505,
+   "top": []
+  },
+  {
+   "issue": "노란봉투법",
+   "posts": 8,
+   "platforms": {
+    "instagram": 8
+   },
+   "stance": {
+    "해설": 7,
+    "우려": 1
+   },
+   "likes_known": 8781,
+   "comments_known": 695,
+   "top": []
+  },
+  {
+   "issue": "최저임금·주휴수당",
+   "posts": 3,
+   "platforms": {
+    "instagram": 3
+   },
+   "stance": {
+    "우려": 1,
+    "해설": 2
+   },
+   "likes_known": 223,
+   "comments_known": 16,
+   "top": []
+  },
+  {
+   "issue": "AI기본법",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 100,
+   "comments_known": 14,
+   "top": []
+  },
+  {
+   "issue": "상속세 개편",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 51,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "중대재해처벌법",
+   "posts": 4,
+   "platforms": {
+    "instagram": 4
+   },
+   "stance": {
+    "해설": 4
+   },
+   "likes_known": 9,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "가계부채·대출규제",
+   "posts": 6,
+   "platforms": {
+    "instagram": 5,
+    "threads": 1
+   },
+   "stance": {
+    "해설": 6
+   },
+   "likes_known": 211,
+   "comments_known": 16,
+   "top": []
+  },
+  {
+   "issue": "탄소중립·에너지",
+   "posts": 3,
+   "platforms": {
+    "instagram": 3
+   },
+   "stance": {
+    "해설": 3
+   },
+   "likes_known": 939,
+   "comments_known": 133,
+   "top": []
+  },
+  {
+   "issue": "단통법 폐지",
+   "posts": 5,
+   "platforms": {
+    "instagram": 5
+   },
+   "stance": {
+    "해설": 5
+   },
+   "likes_known": 3820,
+   "comments_known": 58,
+   "top": []
+  },
+  {
+   "issue": "전세사기 특별법",
+   "posts": 13,
+   "platforms": {
+    "facebook": 2,
+    "instagram": 10,
+    "threads": 1
+   },
+   "stance": {
+    "해설": 11,
+    "우려": 1,
+    "찬성": 1
+   },
+   "likes_known": 4955,
+   "comments_known": 1144,
+   "top": []
+  },
+  {
+   "issue": "최저임금",
+   "posts": 15,
+   "platforms": {
+    "instagram": 13,
+    "facebook": 1,
+    "threads": 1
+   },
+   "stance": {
+    "해설": 14,
+    "우려": 1
+   },
+   "likes_known": 57160,
+   "comments_known": 3182,
+   "top": []
+  },
+  {
+   "issue": "국민연금 개혁",
+   "posts": 17,
+   "platforms": {
+    "instagram": 16,
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 17
+   },
+   "likes_known": 38664,
+   "comments_known": 3396,
+   "top": []
+  },
+  {
+   "issue": "부동산 규제",
+   "posts": 18,
+   "platforms": {
+    "instagram": 14,
+    "facebook": 4
+   },
+   "stance": {
+    "해설": 16,
+    "우려": 1,
+    "찬성": 1
+   },
+   "likes_known": 47191,
+   "comments_known": 7063,
+   "top": []
+  },
+  {
+   "issue": "상법개정·주주권",
+   "posts": 7,
+   "platforms": {
+    "instagram": 5,
+    "facebook": 1,
+    "threads": 1
+   },
+   "stance": {
+    "해설": 5,
+    "찬성": 2
+   },
+   "likes_known": 225,
+   "comments_known": 6,
+   "top": []
+  },
+  {
+   "issue": "의료개혁·의대증원",
+   "posts": 9,
+   "platforms": {
+    "instagram": 8,
+    "threads": 1
+   },
+   "stance": {
+    "우려": 4,
+    "찬성": 3,
+    "해설": 2
+   },
+   "likes_known": 1430,
+   "comments_known": 67,
+   "top": []
+  },
+  {
+   "issue": "비대면진료",
+   "posts": 12,
+   "platforms": {
+    "instagram": 5,
+    "facebook": 4,
+    "threads": 3
+   },
+   "stance": {
+    "해설": 9,
+    "우려": 2,
+    "반대": 1
+   },
+   "likes_known": 373,
+   "comments_known": 34,
+   "top": []
+  },
+  {
+   "issue": "양곡법·쌀값",
+   "posts": 8,
+   "platforms": {
+    "facebook": 2,
+    "instagram": 6
+   },
+   "stance": {
+    "찬성": 1,
+    "해설": 7
+   },
+   "likes_known": 298,
+   "comments_known": 29,
+   "top": []
+  },
+  {
+   "issue": "공유숙박·민박 규제",
+   "posts": 3,
+   "platforms": {
+    "instagram": 2,
+    "threads": 1
+   },
+   "stance": {
+    "우려": 2,
+    "해설": 1
+   },
+   "likes_known": 1,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "주4.5일제·근로시간",
+   "posts": 3,
+   "platforms": {
+    "instagram": 3
+   },
+   "stance": {
+    "해설": 3
+   },
+   "likes_known": 28120,
+   "comments_known": 2413,
+   "top": []
+  },
+  {
+   "issue": "디지털자산·스테이블코인 규제",
+   "posts": 1,
+   "platforms": {
+    "threads": 1
+   },
+   "stance": {
+    "우려": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "상속세·세법 개편",
+   "posts": 1,
+   "platforms": {
+    "threads": 1
+   },
+   "stance": {
+    "우려": 1
+   },
+   "likes_known": 4,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "반려동물 의료비·동물병원 규제",
+   "posts": 3,
+   "platforms": {
+    "facebook": 1,
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 3
+   },
+   "likes_known": 28,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "전기차 보조금·자동차 규제",
+   "posts": 3,
+   "platforms": {
+    "instagram": 3
+   },
+   "stance": {
+    "우려": 1,
+    "해설": 2
+   },
+   "likes_known": 10,
+   "comments_known": 12,
+   "top": []
+  },
+  {
+   "issue": "전동킥보드·개인형 이동장치 규제",
+   "posts": 8,
+   "platforms": {
+    "instagram": 8
+   },
+   "stance": {
+    "해설": 5,
+    "찬성": 1,
+    "우려": 2
+   },
+   "likes_known": 16040,
+   "comments_known": 710,
+   "top": []
+  },
+  {
+   "issue": "일회용컵·플라스틱 규제",
+   "posts": 3,
+   "platforms": {
+    "instagram": 2,
+    "threads": 1
+   },
+   "stance": {
+    "해설": 2,
+    "반대": 1
+   },
+   "likes_known": 2918,
+   "comments_known": 430,
+   "top": []
+  },
+  {
+   "issue": "단통법 폐지·단말기 유통 규제",
+   "posts": 3,
+   "platforms": {
+    "instagram": 3
+   },
+   "stance": {
+    "해설": 3
+   },
+   "likes_known": 2114,
+   "comments_known": 92,
+   "top": []
+  },
+  {
+   "issue": "항공 마일리지·기업결합 규제",
+   "posts": 4,
+   "platforms": {
+    "instagram": 3,
+    "threads": 1
+   },
+   "stance": {
+    "우려": 1,
+    "해설": 3
+   },
+   "likes_known": 2144,
+   "comments_known": 131,
+   "top": []
+  },
+  {
+   "issue": "학원 심야교습·사교육 규제",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "반대": 2
+   },
+   "likes_known": 39,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "쿠팡 개인정보 유출·과징금 규제",
+   "posts": 3,
+   "platforms": {
+    "instagram": 3
+   },
+   "stance": {
+    "해설": 3
+   },
+   "likes_known": 4360,
+   "comments_known": 561,
+   "top": []
+  },
+  {
+   "issue": "가상자산·디지털자산 규제",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 1,
+    "찬성": 1
+   },
+   "likes_known": 5000,
+   "comments_known": 450,
+   "top": []
+  },
+  {
+   "issue": "전세사기 특별법·임대차 규제",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 130,
+   "comments_known": 3,
+   "top": []
+  },
+  {
+   "issue": "의대 정원·의료개혁 규제",
+   "posts": 2,
+   "platforms": {
+    "facebook": 1,
+    "instagram": 1
+   },
+   "stance": {
+    "반대": 1,
+    "해설": 1
+   },
+   "likes_known": 1234,
+   "comments_known": 30,
+   "top": []
+  },
+  {
+   "issue": "주4.5일제·근로시간 규제",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 81,
+   "comments_known": 4,
+   "top": []
+  },
+  {
+   "issue": "상속세·세제 개편 규제",
+   "posts": 1,
+   "platforms": {
+    "threads": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "고령운전자 면허 규제",
+   "posts": 3,
+   "platforms": {
+    "facebook": 1,
+    "threads": 2
+   },
+   "stance": {
+    "해설": 3
+   },
+   "likes_known": 10,
+   "comments_known": 3,
+   "top": []
+  },
+  {
+   "issue": "반려동물·동물보호 규제",
+   "posts": 3,
+   "platforms": {
+    "instagram": 3
+   },
+   "stance": {
+    "해설": 3
+   },
+   "likes_known": 5233,
+   "comments_known": 62,
+   "top": []
+  },
+  {
+   "issue": "금연구역·담배 규제",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 1420,
+   "comments_known": 59,
+   "top": []
+  },
+  {
+   "issue": "스토킹·딥페이크 처벌 규제",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 1000,
+   "comments_known": 340,
+   "top": []
   }
  ],
  "posts": [
@@ -92557,6 +93718,345 @@
    ],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-001",
+   "issue": "쿠팡 개인정보 유출·과징금 규제",
+   "platform": "instagram",
+   "author": "국내외 사회 트렌드 | 노뮤트 No Mute",
+   "date": "2026-06-11",
+   "title": "쿠팡 6246억 과징금 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 270,
+   "comments": 57,
+   "url": "https://www.instagram.com/p/DZcF8max_M1/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-002",
+   "issue": "쿠팡 개인정보 유출·과징금 규제",
+   "platform": "instagram",
+   "author": "바이트 | 한입으로 떠먹는 경제 이야기",
+   "date": "2025-12-18",
+   "title": "국회 청문회 이준석 쿠팡 질의",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3800,
+   "comments": 450,
+   "url": "https://www.instagram.com/reel/DSZmQeNESod/",
+   "mentions": [
+    "쿠팡",
+    "이준석"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-003",
+   "issue": "가상자산·디지털자산 규제",
+   "platform": "instagram",
+   "author": "지금핫플 | 국내외 핫플 | 최신뉴스 | 꿀팁",
+   "date": "2026-08-15",
+   "title": "가상자산 과세 유예 법안 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3500,
+   "comments": 320,
+   "url": "https://www.instagram.com/p/DcEKEWQkqja/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-004",
+   "issue": "쿠팡 개인정보 유출·과징금 규제",
+   "platform": "instagram",
+   "author": "맨즈나우 MEN’S NOW",
+   "date": "2025-12-02",
+   "title": "쿠팡 개인정보 유출 관련 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 290,
+   "comments": 54,
+   "url": "https://www.instagram.com/p/DRvsOD7AX3v/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-005",
+   "issue": "가상자산·디지털자산 규제",
+   "platform": "instagram",
+   "author": "예붕이",
+   "date": "2026-08-10",
+   "title": "정성국 의원 가상자산 과세 유예 촉구",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 1500,
+   "comments": 130,
+   "url": "https://www.instagram.com/p/Db1-5dZx55M/",
+   "mentions": [
+    "정성국"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-006",
+   "issue": "전세사기 특별법·임대차 규제",
+   "platform": "instagram",
+   "author": "국토교통부(국토부)",
+   "date": "2026-11-23",
+   "title": "안심전세 전세사기 피해 사례 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 130,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DgE2JKEEYuc/",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-007",
+   "issue": "의대 정원·의료개혁 규제",
+   "platform": "facebook",
+   "author": "Namkug Kim",
+   "date": "2025-03-18",
+   "title": "대한의학한림원 의대증원 철회 성명 공유",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 34,
+   "comments": null,
+   "url": "https://www.facebook.com/namkug.kim/posts/pfbid0xTYw7QqeK4LaBLZr39puyoUdJT9WsJz29iU4D4CetvzYCcjNpVcxZT5Cz7HtrK8xl",
+   "mentions": [
+    "대한의학한림원"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-008",
+   "issue": "의대 정원·의료개혁 규제",
+   "platform": "instagram",
+   "author": "헤이뉴스 Hey.News.JTBC",
+   "date": "2026-02-10",
+   "title": "의대 정원 관련 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1200,
+   "comments": 30,
+   "url": "https://www.instagram.com/p/DUkir9sk-Nk/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-009",
+   "issue": "주4.5일제·근로시간 규제",
+   "platform": "instagram",
+   "author": "대한민국 고용노동부",
+   "date": "2026-12-10",
+   "title": "근로기준법 제54조 개정 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 68,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DgwhyAfPovC/",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-010",
+   "issue": "주4.5일제·근로시간 규제",
+   "platform": "instagram",
+   "author": "하놀",
+   "date": "2026-12-20",
+   "title": "정부 노동정책 논의 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 13,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DhK4qKjHWzE/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-011",
+   "issue": "상속세·세제 개편 규제",
+   "platform": "threads",
+   "author": "이종헌 회계사",
+   "date": "2026-07-18",
+   "title": "상속세 유산취득세 개편 중단 소식",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@refined.cpa.tax/post/Da7rTD2oMG0",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-012",
+   "issue": "고령운전자 면허 규제",
+   "platform": "facebook",
+   "author": "이경민",
+   "date": "2026-12-15",
+   "title": "75세 이상 운전면허 갱신 인지검사 절차 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": 2,
+   "url": "https://www.facebook.com/als8089/posts/pfbid0fFWTpK2qPwQDZYvFFECb7eogsA62ziszkVSGu5jBA1pFBfg4jqoYSnJNwGTe4zYCl",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-013",
+   "issue": "고령운전자 면허 규제",
+   "platform": "threads",
+   "author": "triple0220",
+   "date": "2026-12-20",
+   "title": "서울 고령운전자 면허 자진반납 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@triple0220/post/DhJHl4GFAZY",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-014",
+   "issue": "고령운전자 면허 규제",
+   "platform": "threads",
+   "author": "모두다행정사",
+   "date": "2026-12-30",
+   "title": "고령자 면허 반납 후 재취득 가능 여부",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@moduda_hang/post/DhkLI49AWZC",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-015",
+   "issue": "반려동물·동물보호 규제",
+   "platform": "instagram",
+   "author": "eyesmag 아이즈매거진",
+   "date": "2026-01-20",
+   "title": "반려동물 제도 확대 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2700,
+   "comments": 17,
+   "url": "https://www.instagram.com/p/DTuSTsciZMT/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-016",
+   "issue": "반려동물·동물보호 규제",
+   "platform": "instagram",
+   "author": "진성준",
+   "date": "2025-12-11",
+   "title": "반려동물 등록제 활성화 토론회",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 33,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DSID8iwj1lB/",
+   "mentions": [
+    "진성준"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-017",
+   "issue": "반려동물·동물보호 규제",
+   "platform": "instagram",
+   "author": "펫집 PETZIP",
+   "date": "2025-05-13",
+   "title": "2025년 반려동물법 변경 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2500,
+   "comments": 45,
+   "url": "https://www.instagram.com/p/DJkrn4tz9uu/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-018",
+   "issue": "금연구역·담배 규제",
+   "platform": "instagram",
+   "author": "안산시",
+   "date": "2025-02-18",
+   "title": "지하철역 주변 금연구역 확대 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 120,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/DGNAzexN6ho/",
+   "mentions": [
+    "안산시"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-019",
+   "issue": "금연구역·담배 규제",
+   "platform": "instagram",
+   "author": "금연길라잡이 | 금연캠페인",
+   "date": "2026-10-16",
+   "title": "전자담배도 담배인지 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1300,
+   "comments": 51,
+   "url": "https://www.instagram.com/p/DeiaP93I_Eq/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-020",
+   "issue": "스토킹·딥페이크 처벌 규제",
+   "platform": "instagram",
+   "author": "이도경제 IDO",
+   "date": "2026-07-29",
+   "title": "AI 생성 성착취물 처벌 법안 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1000,
+   "comments": 340,
+   "url": "https://www.instagram.com/p/DbW2I5FHbCo/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -127749,14 +129249,104 @@
    "platform": "instagram",
    "date": "2025-12-09",
    "url": "https://www.instagram.com/p/DSCKe39kxFQ/"
+  },
+  {
+   "from_": "국내외 사회 트렌드 | 노뮤트 No Mute",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보 유출·과징금 규제",
+   "platform": "instagram",
+   "date": "2026-06-11",
+   "url": "https://www.instagram.com/p/DZcF8max_M1/"
+  },
+  {
+   "from_": "바이트 | 한입으로 떠먹는 경제 이야기",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보 유출·과징금 규제",
+   "platform": "instagram",
+   "date": "2025-12-18",
+   "url": "https://www.instagram.com/reel/DSZmQeNESod/"
+  },
+  {
+   "from_": "바이트 | 한입으로 떠먹는 경제 이야기",
+   "to": "이준석",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보 유출·과징금 규제",
+   "platform": "instagram",
+   "date": "2025-12-18",
+   "url": "https://www.instagram.com/reel/DSZmQeNESod/"
+  },
+  {
+   "from_": "맨즈나우 MEN’S NOW",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "쿠팡 개인정보 유출·과징금 규제",
+   "platform": "instagram",
+   "date": "2025-12-02",
+   "url": "https://www.instagram.com/p/DRvsOD7AX3v/"
+  },
+  {
+   "from_": "예붕이",
+   "to": "정성국",
+   "rel": "mentions",
+   "issue": "가상자산·디지털자산 규제",
+   "platform": "instagram",
+   "date": "2026-08-10",
+   "url": "https://www.instagram.com/p/Db1-5dZx55M/"
+  },
+  {
+   "from_": "국토교통부(국토부)",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "전세사기 특별법·임대차 규제",
+   "platform": "instagram",
+   "date": "2026-11-23",
+   "url": "https://www.instagram.com/p/DgE2JKEEYuc/"
+  },
+  {
+   "from_": "Namkug Kim",
+   "to": "대한의학한림원",
+   "rel": "mentions",
+   "issue": "의대 정원·의료개혁 규제",
+   "platform": "facebook",
+   "date": "2025-03-18",
+   "url": "https://www.facebook.com/namkug.kim/posts/pfbid0xTYw7QqeK4LaBLZr39puyoUdJT9WsJz29iU4D4CetvzYCcjNpVcxZT5Cz7HtrK8xl"
+  },
+  {
+   "from_": "대한민국 고용노동부",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "주4.5일제·근로시간 규제",
+   "platform": "instagram",
+   "date": "2026-12-10",
+   "url": "https://www.instagram.com/p/DgwhyAfPovC/"
+  },
+  {
+   "from_": "진성준",
+   "to": "진성준",
+   "rel": "mentions",
+   "issue": "반려동물·동물보호 규제",
+   "platform": "instagram",
+   "date": "2025-12-11",
+   "url": "https://www.instagram.com/p/DSID8iwj1lB/"
+  },
+  {
+   "from_": "안산시",
+   "to": "안산시",
+   "rel": "mentions",
+   "issue": "금연구역·담배 규제",
+   "platform": "instagram",
+   "date": "2025-02-18",
+   "url": "https://www.instagram.com/p/DGNAzexN6ho/"
   }
  ],
  "totals": {
-  "posts": 5115,
+  "posts": 5135,
   "channels": 12,
   "collecting": 4,
-  "edges": 3910,
-  "generatedAt": "2026-12-31 09:54 KST",
-  "last_delta_note": "2026-12-31 09:54 KST {'instagram': 18, 'threads': 2} 신규 20건(전동킥보드8·항공마일리지4·일회용컵3·단통법3·학원심야교습2), 언급간선 +15, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3920,
+  "generatedAt": "2026-12-31 10:54 KST",
+  "last_delta_note": "2026-12-31 10:54 KST {'instagram': 15, 'facebook': 2, 'threads': 3} 신규 20건(쿠팡3·고령운전자3·반려동물3·가상자산2·의대정원2·주4.5일제2·금연구역2·전세사기1·상속세1·스토킹딥페이크1), 언급간선 +10, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
