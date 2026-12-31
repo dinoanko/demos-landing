@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 16:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 16:54 KST 델타 +20건 병합(5235→5235), 언급간선 +9, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 17:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 17:54 KST 델타 +20건 병합(5255→5275), 언급간선 +18, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 730,
+   "collected": 739,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3287,
+   "collected": 3289,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1100,
+   "collected": 1109,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -5808,15 +5808,16 @@
   },
   {
    "issue": "연금개혁",
-   "posts": 12,
+   "posts": 16,
    "platforms": {
     "instagram": 11,
-    "facebook": 1
+    "facebook": 5
    },
    "stance": {
-    "우려": 3,
-    "해설": 8,
-    "찬성": 1
+    "우려": 4,
+    "해설": 10,
+    "찬성": 1,
+    "반대": 1
    },
    "likes_known": 8798,
    "comments_known": 2214,
@@ -6070,12 +6071,14 @@
   },
   {
    "issue": "상속세 개편",
-   "posts": 1,
+   "posts": 4,
    "platforms": {
-    "instagram": 1
+    "instagram": 1,
+    "threads": 3
    },
    "stance": {
-    "해설": 1
+    "해설": 3,
+    "우려": 1
    },
    "likes_known": 51,
    "comments_known": 1,
@@ -6136,16 +6139,16 @@
   },
   {
    "issue": "전세사기 특별법",
-   "posts": 13,
+   "posts": 18,
    "platforms": {
     "facebook": 2,
     "instagram": 10,
-    "threads": 1
+    "threads": 6
    },
    "stance": {
-    "해설": 11,
-    "우려": 1,
-    "찬성": 1
+    "해설": 14,
+    "우려": 2,
+    "찬성": 2
    },
    "likes_known": 4955,
    "comments_known": 1144,
@@ -6279,12 +6282,14 @@
   },
   {
    "issue": "주4.5일제·근로시간",
-   "posts": 3,
+   "posts": 6,
    "platforms": {
-    "instagram": 3
+    "instagram": 4,
+    "facebook": 2
    },
    "stance": {
-    "해설": 3
+    "해설": 3,
+    "찬성": 3
    },
    "likes_known": 28120,
    "comments_known": 2413,
@@ -6811,6 +6816,49 @@
    "stance": {
     "해설": 4,
     "우려": 4
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "가상자산 과세",
+   "posts": 3,
+   "platforms": {
+    "facebook": 1,
+    "instagram": 1,
+    "threads": 1
+   },
+   "stance": {
+    "찬성": 1,
+    "반대": 1,
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "반도체특별법",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "우려": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "의대증원·의료개혁",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "찬성": 1
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -96367,6 +96415,360 @@
    "mentions": [],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-001",
+   "issue": "상속세 개편",
+   "platform": "threads",
+   "author": "JaeWan Moon",
+   "date": "2026-03-19",
+   "title": "상속·증여세 개정 해설 프로그램 홍보",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@jaewanmoon/post/DWDQugOkbLG",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-002",
+   "issue": "전세사기 특별법",
+   "platform": "threads",
+   "author": "생활랩",
+   "date": "2026-12-06",
+   "title": "전세사기 피해자 인정과 보증금 3분의 1 지원 오해 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@livinglab00/post/DgmxMj8I68q",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-003",
+   "issue": "상속세 개편",
+   "platform": "threads",
+   "author": "이종헌 회계사",
+   "date": "2026-03-10",
+   "title": "유산취득세 전환 논의 중단 신호 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@refined.cpa.tax/post/DVrwYmyk0M2",
+   "mentions": [
+    "정부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-004",
+   "issue": "상속세 개편",
+   "platform": "threads",
+   "author": "이환공",
+   "date": "2026-12-15",
+   "title": "상속세 개정 국회 통과 세금뉴스 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@hwankonglee/post/Dg-GLuKkyDX",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-005",
+   "issue": "연금개혁",
+   "platform": "facebook",
+   "author": "군사돋보기",
+   "date": "2026-12-13",
+   "title": "국민연금공단 앞 시위 현장 사진",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/militarystudioice/posts/pfbid0SYn1ysx6mrNrdJj8Bx4kdpzxpcERSgjcXjpUqLaK1q2ci4QVcwLLD53WGSDDCewzl",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-006",
+   "issue": "연금개혁",
+   "platform": "facebook",
+   "author": "유권덕",
+   "date": "2025-03-20",
+   "title": "국민연금 보험료율 9%에서 13% 인상안 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/yugwondeog/posts/pfbid0aPB2rGtKTygp3J8FTTBmvXg96eZu2Bq6nxKRyMPVWhCPrqdDZ49qUGi7Qe5ZYZAWl",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-007",
+   "issue": "연금개혁",
+   "platform": "facebook",
+   "author": "Purpleup.humor",
+   "date": "2026-12-03",
+   "title": "국민연금 개혁안 보험료율 9%→13% 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02aYNCzTJig8zSUMsMb4iADug4AtVM5QuBPv5UKkojUNGWo3j6Sma75u2vwKMqumPwl&id=61579941688100",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-008",
+   "issue": "연금개혁",
+   "platform": "facebook",
+   "author": "정명훈",
+   "date": "2026-11-15",
+   "title": "국민연금 보험료 인상 급여 공제 설명 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/1146063247930430/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-009",
+   "issue": "전세사기 특별법",
+   "platform": "threads",
+   "author": "핫정보체크",
+   "date": "2026-12-14",
+   "title": "전세사기 피해자 최소보장제도 시행 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@hot_information_check/post/Dg6IfHykWkf",
+   "mentions": [
+    "정부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-010",
+   "issue": "전세사기 특별법",
+   "platform": "threads",
+   "author": "느아",
+   "date": "2026-01-23",
+   "title": "전세사기 피해 경험과 국토부 대응 비판",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@hl___2022/post/DT2H4-CEQkz",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-011",
+   "issue": "전세사기 특별법",
+   "platform": "threads",
+   "author": "dadaegu.com",
+   "date": "2026-12-27",
+   "title": "LH 매입주택 거주 전세사기 피해자 정책 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@dadaegu.magagine/post/DhcV_hmFCRI",
+   "mentions": [
+    "LH"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-012",
+   "issue": "전세사기 특별법",
+   "platform": "threads",
+   "author": "윤종오",
+   "date": "2026-04-16",
+   "title": "전세사기특별법 개정안 국토교통위원회 전체회의 의결 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@yoonjongo/post/DXLxqacAC_l",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-013",
+   "issue": "주4.5일제·근로시간",
+   "platform": "instagram",
+   "author": "김영훈",
+   "date": "2026-12-03",
+   "title": "실노동시간 단축 로드맵 성과공유회",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgfAsbHkxje/",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-014",
+   "issue": "주4.5일제·근로시간",
+   "platform": "facebook",
+   "author": "안광옥",
+   "date": "2026-10-28",
+   "title": "임금 삭감 없는 주4.5일제 가능하다는 주장 공유",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02qMiXLfLnp2zEJfp788eEjqkihifCYvvcT27e1cdYN2WboUmSZCWTmNs86dFK5Kgl&id=100004012009676",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-015",
+   "issue": "주4.5일제·근로시간",
+   "platform": "facebook",
+   "author": "Hwayoung Yim",
+   "date": "2026-03-04",
+   "title": "경기도일자리재단 4.5일제 사업 홍보 포스터",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/HwaYoung.Yim/posts/pfbid0wckZqnZGxFN2BH8SZYHpZJfdaf6UjmM8U3EoTgdah7XL1Hwaoow1rMrxhHyHwAK5l",
+   "mentions": [
+    "경기도일자리재단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-016",
+   "issue": "가상자산 과세",
+   "platform": "facebook",
+   "author": "Dh Han",
+   "date": "2026-10-25",
+   "title": "가상자산 과세 연기 결정 긍정 평가",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/dh.han.3/posts/pfbid0ryKAVJpaiqAp16B8ZFCwNQzb6YB8KQiHNNpw7PdMqmpixBBRTFP8XfVK3e146W68l",
+   "mentions": [
+    "청와대"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-017",
+   "issue": "가상자산 과세",
+   "platform": "instagram",
+   "author": "조국",
+   "date": "2026-11-04",
+   "title": "가상자산 과세 유예 등 더불어민주당 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfT6H7dgTYm/",
+   "mentions": [
+    "더불어민주당"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-018",
+   "issue": "가상자산 과세",
+   "platform": "threads",
+   "author": "규니 | 금융문맹 탈출하기 평범한 신혼부부의 재테크",
+   "date": "2026-12-01",
+   "title": "가상자산 소득과세 유예 개정안 비교 문서 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@kyun_invest/post/DgYu9kznwD3",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-019",
+   "issue": "반도체특별법",
+   "platform": "facebook",
+   "author": "이봉렬",
+   "date": "2026-11-03",
+   "title": "삼성·SK 반도체 연구소 계획 관련 기사 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/solneum/posts/pfbid0pwhU89jDRRkMLy3in8U8Wt447s4X42GzVL5kFguyGamYyrv9YZypap2aqutGyeBKl",
+   "mentions": [
+    "삼성",
+    "SK"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1754swarm-020",
+   "issue": "의대증원·의료개혁",
+   "platform": "facebook",
+   "author": "뉴스인피플",
+   "date": "2026-07-19",
+   "title": "정부 의료개혁 정책브리핑 KTV 영상 공유",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/28199339162991630/",
+   "mentions": [
+    "KTV",
+    "정부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -132243,14 +132645,176 @@
    "platform": "instagram",
    "date": "2026-12-14",
    "url": "https://www.instagram.com/p/Dg6AlfsEbjs/"
+  },
+  {
+   "from_": "이종헌 회계사",
+   "to": "정부",
+   "rel": "mentions",
+   "issue": "상속세 개편",
+   "platform": "threads",
+   "date": "2026-03-10",
+   "url": "https://www.threads.com/@refined.cpa.tax/post/DVrwYmyk0M2"
+  },
+  {
+   "from_": "이환공",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "상속세 개편",
+   "platform": "threads",
+   "date": "2026-12-15",
+   "url": "https://www.threads.com/@hwankonglee/post/Dg-GLuKkyDX"
+  },
+  {
+   "from_": "군사돋보기",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "facebook",
+   "date": "2026-12-13",
+   "url": "https://www.facebook.com/militarystudioice/posts/pfbid0SYn1ysx6mrNrdJj8Bx4kdpzxpcERSgjcXjpUqLaK1q2ci4QVcwLLD53WGSDDCewzl"
+  },
+  {
+   "from_": "유권덕",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "facebook",
+   "date": "2025-03-20",
+   "url": "https://www.facebook.com/yugwondeog/posts/pfbid0aPB2rGtKTygp3J8FTTBmvXg96eZu2Bq6nxKRyMPVWhCPrqdDZ49qUGi7Qe5ZYZAWl"
+  },
+  {
+   "from_": "Purpleup.humor",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "facebook",
+   "date": "2026-12-03",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02aYNCzTJig8zSUMsMb4iADug4AtVM5QuBPv5UKkojUNGWo3j6Sma75u2vwKMqumPwl&id=61579941688100"
+  },
+  {
+   "from_": "정명훈",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "facebook",
+   "date": "2026-11-15",
+   "url": "https://www.facebook.com/reel/1146063247930430/"
+  },
+  {
+   "from_": "핫정보체크",
+   "to": "정부",
+   "rel": "mentions",
+   "issue": "전세사기 특별법",
+   "platform": "threads",
+   "date": "2026-12-14",
+   "url": "https://www.threads.com/@hot_information_check/post/Dg6IfHykWkf"
+  },
+  {
+   "from_": "느아",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "전세사기 특별법",
+   "platform": "threads",
+   "date": "2026-01-23",
+   "url": "https://www.threads.com/@hl___2022/post/DT2H4-CEQkz"
+  },
+  {
+   "from_": "dadaegu.com",
+   "to": "LH",
+   "rel": "mentions",
+   "issue": "전세사기 특별법",
+   "platform": "threads",
+   "date": "2026-12-27",
+   "url": "https://www.threads.com/@dadaegu.magagine/post/DhcV_hmFCRI"
+  },
+  {
+   "from_": "윤종오",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "전세사기 특별법",
+   "platform": "threads",
+   "date": "2026-04-16",
+   "url": "https://www.threads.com/@yoonjongo/post/DXLxqacAC_l"
+  },
+  {
+   "from_": "김영훈",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "주4.5일제·근로시간",
+   "platform": "instagram",
+   "date": "2026-12-03",
+   "url": "https://www.instagram.com/p/DgfAsbHkxje/"
+  },
+  {
+   "from_": "Hwayoung Yim",
+   "to": "경기도일자리재단",
+   "rel": "mentions",
+   "issue": "주4.5일제·근로시간",
+   "platform": "facebook",
+   "date": "2026-03-04",
+   "url": "https://www.facebook.com/HwaYoung.Yim/posts/pfbid0wckZqnZGxFN2BH8SZYHpZJfdaf6UjmM8U3EoTgdah7XL1Hwaoow1rMrxhHyHwAK5l"
+  },
+  {
+   "from_": "Dh Han",
+   "to": "청와대",
+   "rel": "mentions",
+   "issue": "가상자산 과세",
+   "platform": "facebook",
+   "date": "2026-10-25",
+   "url": "https://www.facebook.com/dh.han.3/posts/pfbid0ryKAVJpaiqAp16B8ZFCwNQzb6YB8KQiHNNpw7PdMqmpixBBRTFP8XfVK3e146W68l"
+  },
+  {
+   "from_": "조국",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "가상자산 과세",
+   "platform": "instagram",
+   "date": "2026-11-04",
+   "url": "https://www.instagram.com/p/DfT6H7dgTYm/"
+  },
+  {
+   "from_": "이봉렬",
+   "to": "삼성",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "facebook",
+   "date": "2026-11-03",
+   "url": "https://www.facebook.com/solneum/posts/pfbid0pwhU89jDRRkMLy3in8U8Wt447s4X42GzVL5kFguyGamYyrv9YZypap2aqutGyeBKl"
+  },
+  {
+   "from_": "이봉렬",
+   "to": "SK",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "facebook",
+   "date": "2026-11-03",
+   "url": "https://www.facebook.com/solneum/posts/pfbid0pwhU89jDRRkMLy3in8U8Wt447s4X42GzVL5kFguyGamYyrv9YZypap2aqutGyeBKl"
+  },
+  {
+   "from_": "뉴스인피플",
+   "to": "KTV",
+   "rel": "mentions",
+   "issue": "의대증원·의료개혁",
+   "platform": "facebook",
+   "date": "2026-07-19",
+   "url": "https://www.facebook.com/reel/28199339162991630/"
+  },
+  {
+   "from_": "뉴스인피플",
+   "to": "정부",
+   "rel": "mentions",
+   "issue": "의대증원·의료개혁",
+   "platform": "facebook",
+   "date": "2026-07-19",
+   "url": "https://www.facebook.com/reel/28199339162991630/"
   }
  ],
  "totals": {
-  "posts": 5255,
+  "posts": 5275,
   "channels": 12,
   "collecting": 4,
-  "edges": 3986,
-  "generatedAt": "2026-12-31 16:54 KST",
-  "last_delta_note": "2026-12-31 16:54 KST {'facebook': 6, 'instagram': 9, 'threads': 4, 'youtube': 1} 신규 20건, 언급간선 +9, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4004,
+  "generatedAt": "2026-12-31 17:54 KST",
+  "last_delta_note": "2026-12-31 17:54 KST {'threads': 9, 'facebook': 9, 'instagram': 2} 신규 20건, 언급간선 +18, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
