@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2027-01-01 00:54 KST",
-  "total_rows": 3691,
+  "generatedAt": "2027-01-01 01:54 KST",
+  "total_rows": 3711,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 2796,
+   "현직-실무": 2816,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -40,6 +40,10 @@
     60
    ],
    [
+    "국토교통부",
+    57
+   ],
+   [
     "충청남도",
     57
    ],
@@ -48,24 +52,20 @@
     54
    ],
    [
-    "국토교통부",
-    53
+    "공정거래위원회",
+    51
    ],
    [
     "교육부",
     51
    ],
    [
-    "공정거래위원회",
-    50
+    "보건복지부",
+    51
    ],
    [
     "전북특별자치도",
     49
-   ],
-   [
-    "보건복지부",
-    48
    ],
    [
     "세종특별자치시",
@@ -77,7 +77,7 @@
    ],
    [
     "고용노동부",
-    42
+    45
    ],
    [
     "문화체육관광부",
@@ -126,6 +126,10 @@
     56
    ],
    [
+    "국토교통부",
+    54
+   ],
+   [
     "국립공원공단",
     54
    ],
@@ -134,28 +138,24 @@
     50
    ],
    [
-    "국토교통부",
-    50
-   ],
-   [
     "전북특별자치도",
     49
+   ],
+   [
+    "보건복지부",
+    48
    ],
    [
     "세종특별자치시",
     48
    ],
    [
-    "보건복지부",
-    45
-   ],
-   [
     "고용노동부",
-    40
+    43
    ],
    [
     "공정거래위원회",
-    39
+    40
    ],
    [
     "한국도로공사",
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 3328,
-  "current_total": 3331
+  "current_with_source": 3348,
+  "current_total": 3351
  },
  "people": [
   {
@@ -44470,6 +44470,246 @@
    "contact": "",
    "note": "교육부 서기관 전보",
    "from_file": "2027-01-01-0054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정재훈",
+   "org": "중소벤처기업부",
+   "title": "옴부즈만지원단장",
+   "layer": "현직-실무",
+   "issue": "중소기업 옴부즈만 지원",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231030300030?section=people/all",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보, 2026-12-31일자",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임호순",
+   "org": "중소벤처기업부",
+   "title": "신성장기업지원과장",
+   "layer": "현직-실무",
+   "issue": "신성장기업 지원",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231030300030?section=people/all",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보, 2026-12-31일자",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "예우영",
+   "org": "중소벤처기업부",
+   "title": "생산성혁신정책과장",
+   "layer": "현직-실무",
+   "issue": "중소기업 생산성혁신 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231030300030?section=people/all",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보, 2026-12-31일자",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박재완",
+   "org": "중소벤처기업부",
+   "title": "중소기업탄소중립촉진과장",
+   "layer": "현직-실무",
+   "issue": "중소기업 탄소중립 촉진",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231030300030?section=people/all",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보, 2026-12-31일자",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김영혜",
+   "org": "국토교통부",
+   "title": "감사담당관",
+   "layer": "현직-실무",
+   "issue": "국토교통부 감사",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231117200003",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급(부이사관) 승진",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "허경민",
+   "org": "국토교통부",
+   "title": "재정담당관",
+   "layer": "현직-실무",
+   "issue": "국토교통부 재정",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231117200003",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급(부이사관) 승진",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임월시",
+   "org": "국토교통부",
+   "title": "도시정책과장",
+   "layer": "현직-실무",
+   "issue": "도시정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231117200003",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급(부이사관) 승진",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김성호",
+   "org": "국토교통부",
+   "title": "건축정책관",
+   "layer": "현직-실무",
+   "issue": "건축정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231117200003",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "국장급 전보",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "여성희",
+   "org": "국가유산청",
+   "title": "근현대유산과장",
+   "layer": "현직-실무",
+   "issue": "근현대유산 정책",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "오택근",
+   "org": "국가유산청",
+   "title": "명승전통조경과장",
+   "layer": "현직-실무",
+   "issue": "명승·전통조경",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤병철",
+   "org": "보건복지부",
+   "title": "장애인정책과장",
+   "layer": "현직-실무",
+   "issue": "장애인정책",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "성재경",
+   "org": "보건복지부",
+   "title": "정신건강정책과장",
+   "layer": "현직-실무",
+   "issue": "정신건강정책",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최승현",
+   "org": "보건복지부",
+   "title": "사회서비스사업과장",
+   "layer": "현직-실무",
+   "issue": "사회서비스사업",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "노희찬",
+   "org": "고용노동부",
+   "title": "의정부지청장",
+   "layer": "현직-실무",
+   "issue": "의정부 지역 고용노동 행정",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최종수",
+   "org": "고용노동부",
+   "title": "성남지청장",
+   "layer": "현직-실무",
+   "issue": "성남 지역 고용노동 행정",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김주택",
+   "org": "고용노동부",
+   "title": "안양지청장",
+   "layer": "현직-실무",
+   "issue": "안양 지역 고용노동 행정",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김태종",
+   "org": "공정거래위원회",
+   "title": "정보화담당관",
+   "layer": "현직-실무",
+   "issue": "공정위 정보화",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "오정화",
+   "org": "서울지방공정거래사무소",
+   "title": "제조하도급과장",
+   "layer": "현직-실무",
+   "issue": "제조 하도급 거래 공정화",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 승진",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤근식",
+   "org": "서울대병원",
+   "title": "행정처장",
+   "layer": "현직-실무",
+   "issue": "병원 행정",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "행정처장 발령",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "심원희",
+   "org": "서울대병원",
+   "title": "간호본부장",
+   "layer": "현직-실무",
+   "issue": "간호 행정",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "간호본부장 발령",
+   "from_file": "2027-01-01-0154swarm-govkol-rows.csv"
   }
  ]
 }
