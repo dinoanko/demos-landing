@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 19:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 19:54 KST 델타 +20건 병합(5295→5315), 언급간선 +10, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 20:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 20:54 KST 델타 +20건 병합(5315→5335), 언급간선 +6, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 751,
+   "collected": 756,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3310,
+   "collected": 3322,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1116,
+   "collected": 1119,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -6072,16 +6072,16 @@
   },
   {
    "issue": "상속세 개편",
-   "posts": 4,
+   "posts": 6,
    "platforms": {
-    "instagram": 1,
+    "instagram": 3,
     "threads": 3
    },
    "stance": {
-    "해설": 3,
+    "해설": 5,
     "우려": 1
    },
-   "likes_known": 51,
+   "likes_known": 821,
    "comments_known": 1,
    "top": []
   },
@@ -6157,18 +6157,18 @@
   },
   {
    "issue": "최저임금",
-   "posts": 15,
+   "posts": 17,
    "platforms": {
     "instagram": 13,
     "facebook": 1,
-    "threads": 1
+    "threads": 3
    },
    "stance": {
     "해설": 14,
-    "우려": 1
+    "우려": 3
    },
-   "likes_known": 57160,
-   "comments_known": 3182,
+   "likes_known": 57614,
+   "comments_known": 3220,
    "top": []
   },
   {
@@ -6876,6 +6876,127 @@
    },
    "likes_known": 9202,
    "comments_known": 754,
+   "top": []
+  },
+  {
+   "issue": "건설안전특별법",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 54,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "가상자산·스테이블코인",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 2,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "상법 개정",
+   "posts": 2,
+   "platforms": {
+    "threads": 1,
+    "instagram": 1
+   },
+   "stance": {
+    "반대": 1,
+    "해설": 1
+   },
+   "likes_known": 16,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "비대면진료 제도화",
+   "posts": 4,
+   "platforms": {
+    "instagram": 2,
+    "threads": 2
+   },
+   "stance": {
+    "해설": 4
+   },
+   "likes_known": 54,
+   "comments_known": 5,
+   "top": []
+  },
+  {
+   "issue": "가맹사업법",
+   "posts": 4,
+   "platforms": {
+    "instagram": 3,
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 4
+   },
+   "likes_known": 82,
+   "comments_known": 7,
+   "top": []
+  },
+  {
+   "issue": "안전운임제",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "찬성": 1
+   },
+   "likes_known": 19,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "방송법",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "찬성": 1
+   },
+   "likes_known": 160,
+   "comments_known": 9,
+   "top": []
+  },
+  {
+   "issue": "방송·미디어 규제",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "우려": 1
+   },
+   "likes_known": 1100,
+   "comments_known": 17,
+   "top": []
+  },
+  {
+   "issue": "언론법",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "반대": 1
+   },
+   "likes_known": 450,
+   "comments_known": 40,
    "top": []
   }
  ],
@@ -97468,6 +97589,338 @@
    "mentions": [],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-001",
+   "issue": "상속세 개편",
+   "platform": "instagram",
+   "author": "윤나겸 세무사 | 상속·증여·법인 절세",
+   "date": "2025-11-28",
+   "title": "30년 만의 상속세 개편·2028년 유산취득세 전환 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 770,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DRmCbBSAfmj/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-002",
+   "issue": "상속세 개편",
+   "platform": "instagram",
+   "author": "min9_247",
+   "date": "2026-10-12",
+   "title": "상속세 최고세율 50%→40% 추진 개편안 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DeYU7vMjrXK/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-003",
+   "issue": "건설안전특별법",
+   "platform": "instagram",
+   "author": "건설 빅데이터 플랫폼, 산업의역군",
+   "date": "2025-08-06",
+   "title": "건설안전특별법 해설 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 54,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DNAN5Q2Sgkc/",
+   "mentions": [
+    "산업의역군"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-004",
+   "issue": "가상자산·스테이블코인",
+   "platform": "facebook",
+   "author": "Chung Ji-Yeal",
+   "date": "2026-05-11",
+   "title": "스테이블코인 제도권 편입: 미국과 한국의 규제 가속화",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.facebook.com/chung.jiyeal/posts/pfbid02SXtfaA2DvdZPXGgM6y6BDXixXj7ohF2cJm5h3BibZxRZvThD9mHNayJNNuAayEQnl",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-005",
+   "issue": "상법 개정",
+   "platform": "threads",
+   "author": "원영섭",
+   "date": "2026-05-21",
+   "title": "상법 개정 이사 충실의무 확대 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 16,
+   "comments": null,
+   "url": "https://www.threads.com/@yswonzip/post/DYlpPHSCea2",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-006",
+   "issue": "상법 개정",
+   "platform": "instagram",
+   "author": "lex_note_",
+   "date": "2026-12-11",
+   "title": "실무 개정 브리핑: 이사의 충실의무, 회사 및 주주를 위하여",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgynkOojxAC/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-007",
+   "issue": "비대면진료 제도화",
+   "platform": "instagram",
+   "author": "사회.생활뉴스 | 생활 이슈 카드뉴스",
+   "date": "2026-12-08",
+   "title": "12월 24일 비대면진료 법제화 시행 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgreTAmlkXg/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-008",
+   "issue": "비대면진료 제도화",
+   "platform": "threads",
+   "author": "오기훈",
+   "date": "2026-12-22",
+   "title": "비대면진료 정식 시행 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.threads.com/@com.denis79/post/DhPw9jipF5h",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-009",
+   "issue": "비대면진료 제도화",
+   "platform": "instagram",
+   "author": "KTV 국민방송",
+   "date": "2026-12-29",
+   "title": "비대면진료 시범사업 개정 규칙 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 53,
+   "comments": 4,
+   "url": "https://www.instagram.com/reel/Dhg8H5ZxT1F/",
+   "mentions": [
+    "KTV 국민방송"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-010",
+   "issue": "비대면진료 제도화",
+   "platform": "threads",
+   "author": "김병기",
+   "date": "2026-12-17",
+   "title": "12월 24일 비대면진료 정식 제도화·대면진료 원칙 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@jfp_top8leader/post/DhCEKriE9Ks",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-011",
+   "issue": "가맹사업법",
+   "platform": "instagram",
+   "author": "대한민국 공정거래위원회(공정위)",
+   "date": "2026-09-17",
+   "title": "가맹점주 협상력 강화 협의 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 74,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DdYBQLCyQMv/",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-012",
+   "issue": "가맹사업법",
+   "platform": "instagram",
+   "author": "공정거래전문 전민재 변호사",
+   "date": "2026-12-31",
+   "title": "가맹사업법 개정 차이 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dhl-qyBtI3D/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-013",
+   "issue": "가맹사업법",
+   "platform": "instagram",
+   "author": "우람씨앤디 · 대검 문부장",
+   "date": "2026-12-27",
+   "title": "12월 31일 시행 가맹사업법 개정·할인행사 비용 부담 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8,
+   "comments": 5,
+   "url": "https://www.instagram.com/reel/Dhb_-pJPBIh/",
+   "mentions": [
+    "우람씨앤디"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-014",
+   "issue": "가맹사업법",
+   "platform": "facebook",
+   "author": "이슈한방",
+   "date": "2026-12-31",
+   "title": "가맹사업 신규 규제 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/2251026042470695/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-015",
+   "issue": "최저임금",
+   "platform": "threads",
+   "author": "오브제컬렉션",
+   "date": "2026-12-29",
+   "title": "최저임금 인상과 임대료 압박 속 자영업자 고충",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 420,
+   "comments": 35,
+   "url": "https://www.threads.com/@dogcare0615/post/DhgqVefk3Ls",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-016",
+   "issue": "최저임금",
+   "platform": "threads",
+   "author": "미소천사 세무사 | 세무회계 화진 김상철",
+   "date": "2026-12-12",
+   "title": "2027년 최저임금 인상 시 직원 1인당 연 115만 원 추가 부담",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 34,
+   "comments": 3,
+   "url": "https://www.threads.com/@hjtax_chuaryy/post/Dg2S-8WmgM2",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-017",
+   "issue": "안전운임제",
+   "platform": "facebook",
+   "author": "최준식",
+   "date": "2026-11-18",
+   "title": "일몰 없는 안전운임제 쟁취 공약",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 19,
+   "comments": null,
+   "url": "https://www.facebook.com/gasnojowin/posts/pfbid02C26WZKGdTFt5cGqu4yjDMHYj2mak19rik5rcJHPCWJ65r2NuTBBoPTnfEsLqgcGXl",
+   "mentions": [
+    "화물연대"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-018",
+   "issue": "방송법",
+   "platform": "instagram",
+   "author": "이재정",
+   "date": "2025-08-05",
+   "title": "공영방송을 국민께 돌려드리는 방송법 본회의 통과",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 160,
+   "comments": 9,
+   "url": "https://www.instagram.com/p/DM-B3npvrkt/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-019",
+   "issue": "방송·미디어 규제",
+   "platform": "instagram",
+   "author": "최혁진",
+   "date": "2026-12-17",
+   "title": "YTN 운영비·방송발전기금 비판",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1100,
+   "comments": 17,
+   "url": "https://www.instagram.com/p/DhCpUm6Mi3T/",
+   "mentions": [
+    "YTN"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2054swarm-020",
+   "issue": "언론법",
+   "platform": "instagram",
+   "author": "1분 뉴스",
+   "date": "2026-12-12",
+   "title": "언론4법 개정 강제 추진 반대 비판 모음",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 450,
+   "comments": 40,
+   "url": "https://www.instagram.com/p/Dg10oftk1Sc/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -133722,14 +134175,68 @@
    "platform": "facebook",
    "date": "2026-07-30",
    "url": "https://www.facebook.com/yeosuJCH/posts/pfbid02X9PZZgUbFvBVMPD87FixjDG5taus6saBfzGh82RHpjCmg1apFmaqKYMu7CNxNYtLl"
+  },
+  {
+   "from_": "건설 빅데이터 플랫폼, 산업의역군",
+   "to": "산업의역군",
+   "rel": "mentions",
+   "issue": "건설안전특별법",
+   "platform": "instagram",
+   "date": "2025-08-06",
+   "url": "https://www.instagram.com/p/DNAN5Q2Sgkc/"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "KTV 국민방송",
+   "rel": "mentions",
+   "issue": "비대면진료 제도화",
+   "platform": "instagram",
+   "date": "2026-12-29",
+   "url": "https://www.instagram.com/reel/Dhg8H5ZxT1F/"
+  },
+  {
+   "from_": "대한민국 공정거래위원회(공정위)",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "instagram",
+   "date": "2026-09-17",
+   "url": "https://www.instagram.com/reel/DdYBQLCyQMv/"
+  },
+  {
+   "from_": "우람씨앤디 · 대검 문부장",
+   "to": "우람씨앤디",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "instagram",
+   "date": "2026-12-27",
+   "url": "https://www.instagram.com/reel/Dhb_-pJPBIh/"
+  },
+  {
+   "from_": "최준식",
+   "to": "화물연대",
+   "rel": "mentions",
+   "issue": "안전운임제",
+   "platform": "facebook",
+   "date": "2026-11-18",
+   "url": "https://www.facebook.com/gasnojowin/posts/pfbid02C26WZKGdTFt5cGqu4yjDMHYj2mak19rik5rcJHPCWJ65r2NuTBBoPTnfEsLqgcGXl"
+  },
+  {
+   "from_": "최혁진",
+   "to": "YTN",
+   "rel": "mentions",
+   "issue": "방송·미디어 규제",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/p/DhCpUm6Mi3T/"
   }
  ],
  "totals": {
-  "posts": 5315,
+  "posts": 5335,
   "channels": 12,
   "collecting": 4,
-  "edges": 4028,
-  "generatedAt": "2026-12-31 19:54 KST",
-  "last_delta_note": "2026-12-31 19:54 KST {'threads': 6, 'instagram': 10, 'facebook': 4} 신규 20건, 언급간선 +10, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4034,
+  "generatedAt": "2026-12-31 20:54 KST",
+  "last_delta_note": "2026-12-31 20:54 KST {'instagram': 12, 'facebook': 3, 'threads': 5} 신규 20건, 언급간선 +6, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
