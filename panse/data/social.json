@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 03:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 03:54 KST 델타 +20건 병합(5455→5475), 언급간선 +49, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 04:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 04:54 KST 델타 +20건 병합(5475→5495), 언급간선 +7, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 777,
+   "collected": 781,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3407,
+   "collected": 3416,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1153,
+   "collected": 1160,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -6028,18 +6028,20 @@
   },
   {
    "issue": "노란봉투법",
-   "posts": 11,
+   "posts": 16,
    "platforms": {
-    "instagram": 10,
-    "facebook": 1
+    "instagram": 11,
+    "facebook": 4,
+    "threads": 1
    },
    "stance": {
     "해설": 8,
     "우려": 2,
-    "찬성": 1
+    "찬성": 2,
+    "반대": 4
    },
-   "likes_known": 10281,
-   "comments_known": 731,
+   "likes_known": 11960,
+   "comments_known": 960,
    "top": []
   },
   {
@@ -6923,16 +6925,19 @@
   },
   {
    "issue": "비대면진료 제도화",
-   "posts": 4,
+   "posts": 9,
    "platforms": {
-    "instagram": 2,
-    "threads": 2
+    "instagram": 5,
+    "threads": 2,
+    "facebook": 2
    },
    "stance": {
-    "해설": 4
+    "해설": 7,
+    "반대": 1,
+    "찬성": 1
    },
-   "likes_known": 54,
-   "comments_known": 5,
+   "likes_known": 74,
+   "comments_known": 9,
    "top": []
   },
   {
@@ -7570,6 +7575,49 @@
    },
    "likes_known": 4,
    "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "디지털자산기본법",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 4,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "개인정보 유출·해킹 은폐",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "우려": 1
+   },
+   "likes_known": 16,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "도서정가제",
+   "posts": 8,
+   "platforms": {
+    "facebook": 1,
+    "threads": 3,
+    "instagram": 4
+   },
+   "stance": {
+    "찬성": 1,
+    "해설": 6,
+    "반대": 1
+   },
+   "likes_known": 204,
+   "comments_known": 18,
    "top": []
   }
  ],
@@ -101106,6 +101154,340 @@
    ],
    "checked": "2027-01-01",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-001",
+   "issue": "디지털자산기본법",
+   "platform": "facebook",
+   "author": "Hyoung-Goo Kang",
+   "date": "2026-11-25",
+   "title": "디지털자산산업 혁신·이용자보호법안 원문 분석",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": 1,
+   "url": "https://www.facebook.com/hyoung.kang/posts/pfbid0kAD23KMZzCjFLvT6UMoy1XpeCfGrcZULi21Ej8pBbXAu5dqc1xBUxWNpggNThKhtl",
+   "mentions": [
+    "유동수"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-002",
+   "issue": "노란봉투법",
+   "platform": "facebook",
+   "author": "장동혁",
+   "date": "2026-07-22",
+   "title": "노란봉투법 쟁의범위 확대·기업투자 위축 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 1600,
+   "comments": 220,
+   "url": "https://www.facebook.com/dhjang6971/posts/pfbid02cAUv2tr9Z6CbtmbjT2Cab7gphiYYsT65SeGFRQbkTb7FvXEwpihLXHdcGqBnY9MNl",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-003",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "이용우 인천 서해구(을) 국회의원",
+   "date": "2026-10-14",
+   "title": "기업 다 망한다는 노란봉투법 주장 반박",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 26,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/Ded9Uj9i99g/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-004",
+   "issue": "노란봉투법",
+   "platform": "facebook",
+   "author": "윤상현",
+   "date": "2026-08-30",
+   "title": "노란봉투법 쟁의범위를 행정지침으로 정하는 방식 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 52,
+   "comments": 7,
+   "url": "https://www.facebook.com/yoonsanghyun1962/posts/pfbid02Ya1o3zooqnPuL7zpTFFib4bR4M4KpGf3Gq7MuGxonrSu52YtDQ9f8QKfYwa7Ynjml",
+   "mentions": [
+    "이재명"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-005",
+   "issue": "노란봉투법",
+   "platform": "facebook",
+   "author": "최태양",
+   "date": "2026-10-13",
+   "title": "노란봉투법으로 기업이익 나눠갖는 구조 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02qMpa58iResoQpBpQHd1cRL6kzvLFDcCswi8bDg3Y33LCzyjoZ53xz5Z78cFnx9zbl&id=100093260227064",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-006",
+   "issue": "노란봉투법",
+   "platform": "threads",
+   "author": "scecys99",
+   "date": "2026-12-27",
+   "title": "노란봉투법 등 정책이 기업 위축 부른다는 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.threads.com/@scecys99/post/DhbN8iKIyFX",
+   "mentions": [
+    "삼성전자"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-007",
+   "issue": "개인정보 유출·해킹 은폐",
+   "platform": "instagram",
+   "author": "픽뉴스 | 대한민국 뉴스 & 이슈",
+   "date": "2026-07-30",
+   "title": "KT 해킹 은폐 의혹 보도 그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 16,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DbZj4GzhUQ2/",
+   "mentions": [
+    "KT"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-008",
+   "issue": "비대면진료 제도화",
+   "platform": "facebook",
+   "author": "온쉼표저널",
+   "date": "2026-10-18",
+   "title": "12월 24일 시행 비대면진료 새 기준 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/onswimpyojournal/posts/pfbid0Zsa824Pz83srnqa4vctyV4LPNiHQGc9yCtgVGLHSvq1CTFWH4CuTeyfQJrboqJ7yl",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-009",
+   "issue": "비대면진료 제도화",
+   "platform": "facebook",
+   "author": "대한의사협회",
+   "date": "2026-12-21",
+   "title": "비대면진료 하위법령 최종안에 대한 의협 입장",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 5,
+   "comments": 2,
+   "url": "https://www.facebook.com/KMAsns/posts/pfbid02XNo2wQwzEoadskZ1QZ4e4UKHxmGJKeaBxaKdZfT1WceCUo12gvun2TvLSCgaB4Zfl",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-010",
+   "issue": "비대면진료 제도화",
+   "platform": "instagram",
+   "author": "middebate",
+   "date": "2026-12-18",
+   "title": "비대면진료 규제 더 풀어야 하나 찬반 토론",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhFFTBrnvH0/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-011",
+   "issue": "비대면진료 제도화",
+   "platform": "instagram",
+   "author": "사단법인 한국희귀·난치성질환연합회",
+   "date": "2026-12-10",
+   "title": "비대면진료 제도화 촉구 캠페인",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 15,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/Dgwis2MlJFJ/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-012",
+   "issue": "비대면진료 제도화",
+   "platform": "instagram",
+   "author": "이진현",
+   "date": "2026-10-19",
+   "title": "초진 비대면진료 허용 등 새 규제 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dep3UblkgPK/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-013",
+   "issue": "도서정가제",
+   "platform": "facebook",
+   "author": "Eun-su Jang",
+   "date": "2026-11-15",
+   "title": "독일 도서정가제 연구로 본 고정가격 효과",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 39,
+   "comments": null,
+   "url": "https://www.facebook.com/eunsu.jang.7/posts/pfbid0JbEnGudqYBLja1tZ6vfMGVKXX4pTFqQsbC3EhrxwVk1DcR8XNNMT4t7jgPGKFQ3il",
+   "mentions": [
+    "중앙일보"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-014",
+   "issue": "도서정가제",
+   "platform": "threads",
+   "author": "재이북",
+   "date": "2026-04-19",
+   "title": "도서정가제 이전 출판·독서 경험 회고",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 31,
+   "comments": 5,
+   "url": "https://www.threads.com/@threejbook/post/DXTRZ5NkVdp",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-015",
+   "issue": "도서정가제",
+   "platform": "instagram",
+   "author": "편집자 이보통 | 출판사 인스타툰 | 책 리뷰",
+   "date": "2026-11-23",
+   "title": "도서정가제 찬반 당신은 어느 쪽 만화 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 49,
+   "comments": 7,
+   "url": "https://www.instagram.com/p/DgFaMuQkgEx/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-016",
+   "issue": "도서정가제",
+   "platform": "instagram",
+   "author": "딸깍정보",
+   "date": "2026-11-16",
+   "title": "도서정가제 논란과 미판매 도서 문제 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfzaefTDVMw/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-017",
+   "issue": "도서정가제",
+   "platform": "threads",
+   "author": "정점",
+   "date": "2026-03-19",
+   "title": "도서정가제에 막힌 저렴한 교재 제공 경험",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 76,
+   "comments": 5,
+   "url": "https://www.threads.com/@jeongjeom26/post/DWEPlt1lC7f",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-018",
+   "issue": "도서정가제",
+   "platform": "instagram",
+   "author": "30초 뉴스 돋보기",
+   "date": "2026-10-13",
+   "title": "책 할인율이 최대 10%인 이유 도서정가제 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DebzDw8J755/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-019",
+   "issue": "도서정가제",
+   "platform": "threads",
+   "author": "손다니엘",
+   "date": "2026-03-20",
+   "title": "사서가 설명하는 도서정가제 정의와 구조",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 9,
+   "comments": 1,
+   "url": "https://www.threads.com/@librarian_seoul/post/DWG2PBnEl5r",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0454swarm-020",
+   "issue": "도서정가제",
+   "platform": "instagram",
+   "author": "이준호",
+   "date": "2026-12-31",
+   "title": "안 팔린 책이 쌓여도 대폭 할인 못 하는 이유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhmZvJcOyFe/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -139574,14 +139956,77 @@
    "platform": "threads",
    "date": "2026-12-18",
    "url": "https://www.threads.com/@sangju_0326/post/DhEnkdOkVyu"
+  },
+  {
+   "from_": "Hyoung-Goo Kang",
+   "to": "유동수",
+   "rel": "mentions",
+   "issue": "디지털자산기본법",
+   "platform": "facebook",
+   "date": "2026-11-25",
+   "url": "https://www.facebook.com/hyoung.kang/posts/pfbid0kAD23KMZzCjFLvT6UMoy1XpeCfGrcZULi21Ej8pBbXAu5dqc1xBUxWNpggNThKhtl"
+  },
+  {
+   "from_": "이용우 인천 서해구(을) 국회의원",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "date": "2026-10-14",
+   "url": "https://www.instagram.com/reel/Ded9Uj9i99g/"
+  },
+  {
+   "from_": "윤상현",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "facebook",
+   "date": "2026-08-30",
+   "url": "https://www.facebook.com/yoonsanghyun1962/posts/pfbid02Ya1o3zooqnPuL7zpTFFib4bR4M4KpGf3Gq7MuGxonrSu52YtDQ9f8QKfYwa7Ynjml"
+  },
+  {
+   "from_": "scecys99",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "threads",
+   "date": "2026-12-27",
+   "url": "https://www.threads.com/@scecys99/post/DhbN8iKIyFX"
+  },
+  {
+   "from_": "픽뉴스 | 대한민국 뉴스 & 이슈",
+   "to": "KT",
+   "rel": "mentions",
+   "issue": "개인정보 유출·해킹 은폐",
+   "platform": "instagram",
+   "date": "2026-07-30",
+   "url": "https://www.instagram.com/p/DbZj4GzhUQ2/"
+  },
+  {
+   "from_": "대한의사협회",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "비대면진료 제도화",
+   "platform": "facebook",
+   "date": "2026-12-21",
+   "url": "https://www.facebook.com/KMAsns/posts/pfbid02XNo2wQwzEoadskZ1QZ4e4UKHxmGJKeaBxaKdZfT1WceCUo12gvun2TvLSCgaB4Zfl"
+  },
+  {
+   "from_": "Eun-su Jang",
+   "to": "중앙일보",
+   "rel": "mentions",
+   "issue": "도서정가제",
+   "platform": "facebook",
+   "date": "2026-11-15",
+   "url": "https://www.facebook.com/eunsu.jang.7/posts/pfbid0JbEnGudqYBLja1tZ6vfMGVKXX4pTFqQsbC3EhrxwVk1DcR8XNNMT4t7jgPGKFQ3il"
   }
  ],
  "totals": {
-  "posts": 5475,
+  "posts": 5495,
   "channels": 12,
   "collecting": 4,
-  "edges": 4274,
-  "generatedAt": "2027-01-01 03:54 KST",
-  "last_delta_note": "2027-01-01 03:54 KST {'instagram': 11, 'facebook': 8, 'threads': 1} 신규 20건, 언급간선 +49, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4281,
+  "generatedAt": "2027-01-01 04:54 KST",
+  "last_delta_note": "2027-01-01 04:54 KST {'facebook': 7, 'instagram': 9, 'threads': 4} 신규 20건, 언급간선 +7, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
