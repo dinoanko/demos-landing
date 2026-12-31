@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 13:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 13:54 KST 델타 +20건 병합(5175→5195), 언급간선 +13, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 14:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 14:54 KST 델타 +20건 병합(5195→5215), 언급간선 +16, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 716,
+   "collected": 722,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3256,
+   "collected": 3265,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1086,
+   "collected": 1091,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,11 +102,11 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 306,
+   "posts": 308,
    "platforms": {
     "facebook": 74,
     "instagram": 184,
-    "threads": 39,
+    "threads": 41,
     "youtube": 9
    },
    "stance": {
@@ -114,14 +114,14 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 130,
-    "우려": 74,
+    "해설": 131,
+    "우려": 75,
     "반대": 8,
     "찬성": 14,
     "중립": 1
    },
-   "likes_known": 39851,
-   "comments_known": 4048,
+   "likes_known": 39855,
+   "comments_known": 4049,
    "top": [
     {
      "id": "soc-2914",
@@ -177,25 +177,25 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 340,
+   "posts": 342,
    "platforms": {
     "instagram": 165,
-    "threads": 95,
-    "facebook": 75,
+    "threads": 96,
+    "facebook": 76,
     "youtube": 5
    },
    "stance": {
     "neutral": 45,
     "concern": 10,
     "against": 1,
-    "우려": 37,
-    "해설": 232,
+    "우려": 38,
+    "해설": 233,
     "반대": 2,
     "찬성": 12,
     "중립": 1
    },
-   "likes_known": 45930,
-   "comments_known": 3760,
+   "likes_known": 45974,
+   "comments_known": 3761,
    "top": [
     {
      "id": "soc-0008",
@@ -392,9 +392,9 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 229,
+   "posts": 231,
    "platforms": {
-    "instagram": 151,
+    "instagram": 153,
     "facebook": 47,
     "threads": 30,
     "youtube": 1
@@ -403,12 +403,12 @@
     "neutral": 18,
     "concern": 21,
     "찬성": 6,
-    "해설": 96,
-    "우려": 83,
+    "해설": 97,
+    "우려": 84,
     "중립": 4,
     "반대": 1
    },
-   "likes_known": 153850,
+   "likes_known": 154840,
    "comments_known": 11674,
    "top": [
     {
@@ -624,9 +624,9 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 159,
+   "posts": 161,
    "platforms": {
-    "instagram": 94,
+    "instagram": 96,
     "facebook": 41,
     "threads": 21,
     "youtube": 3
@@ -637,14 +637,14 @@
     "concern": 9,
     "against": 6,
     "반대": 5,
-    "해설": 68,
-    "찬성": 24,
+    "해설": 69,
+    "찬성": 25,
     "explain": 5,
     "우려": 22,
     "중립": 3
    },
-   "likes_known": 33385,
-   "comments_known": 2755,
+   "likes_known": 33447,
+   "comments_known": 2756,
    "top": [
     {
      "id": "soc-2054-022",
@@ -3784,9 +3784,9 @@
   },
   {
    "issue": "반도체·산업정책",
-   "posts": 113,
+   "posts": 115,
    "platforms": {
-    "facebook": 44,
+    "facebook": 46,
     "instagram": 53,
     "threads": 16
    },
@@ -3795,14 +3795,14 @@
     "neutral": 21,
     "concern": 5,
     "찬성": 11,
-    "해설": 37,
+    "해설": 39,
     "우려": 22,
     "support": 1,
     "중립": 9,
     "반대": 5
    },
-   "likes_known": 48343,
-   "comments_known": 6576,
+   "likes_known": 48380,
+   "comments_known": 6581,
    "top": [
     {
      "id": "soc-1454-038",
@@ -5436,21 +5436,21 @@
   },
   {
    "issue": "배달앱 수수료",
-   "posts": 108,
+   "posts": 110,
    "platforms": {
-    "instagram": 80,
-    "threads": 19,
+    "instagram": 81,
+    "threads": 20,
     "facebook": 9
    },
    "stance": {
-    "우려": 39,
-    "해설": 56,
+    "우려": 40,
+    "해설": 57,
     "찬성": 8,
     "중립": 1,
     "반대": 4
    },
-   "likes_known": 12980,
-   "comments_known": 1581,
+   "likes_known": 12981,
+   "comments_known": 1582,
    "top": []
   },
   {
@@ -5526,18 +5526,18 @@
   },
   {
    "issue": "게임 확률형 규제",
-   "posts": 11,
+   "posts": 13,
    "platforms": {
-    "instagram": 5,
+    "instagram": 6,
     "facebook": 3,
-    "threads": 3
+    "threads": 4
    },
    "stance": {
-    "해설": 8,
-    "우려": 2,
+    "해설": 9,
+    "우려": 3,
     "중립": 1
    },
-   "likes_known": 147,
+   "likes_known": 148,
    "comments_known": 8,
    "top": []
   },
@@ -5742,19 +5742,19 @@
   },
   {
    "issue": "노란봉투법·노동조합법",
-   "posts": 75,
+   "posts": 77,
    "platforms": {
-    "facebook": 14,
-    "instagram": 49,
+    "facebook": 15,
+    "instagram": 50,
     "threads": 12
    },
    "stance": {
-    "해설": 51,
-    "찬성": 7,
+    "해설": 52,
+    "찬성": 8,
     "우려": 11,
     "반대": 6
    },
-   "likes_known": 38238,
+   "likes_known": 38239,
    "comments_known": 2371,
    "top": []
   },
@@ -5808,14 +5808,14 @@
   },
   {
    "issue": "연금개혁",
-   "posts": 8,
+   "posts": 10,
    "platforms": {
-    "instagram": 7,
+    "instagram": 9,
     "facebook": 1
    },
    "stance": {
     "우려": 2,
-    "해설": 5,
+    "해설": 7,
     "찬성": 1
    },
    "likes_known": 8798,
@@ -6040,15 +6040,17 @@
   },
   {
    "issue": "최저임금·주휴수당",
-   "posts": 3,
+   "posts": 5,
    "platforms": {
-    "instagram": 3
+    "instagram": 3,
+    "threads": 1,
+    "facebook": 1
    },
    "stance": {
     "우려": 1,
-    "해설": 2
+    "해설": 4
    },
-   "likes_known": 223,
+   "likes_known": 224,
    "comments_known": 16,
    "top": []
   },
@@ -95293,6 +95295,353 @@
    "mentions": [],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-001",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-12-30",
+   "title": "AI 서비스 사업자 결과 표시 의무 5문5답 (AI 기본법 제2·31조)",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@korea.ai.law/post/Dhket3YiUiP",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-002",
+   "issue": "AI 기본법",
+   "platform": "facebook",
+   "author": "Sun Min Kim",
+   "date": "2026-12-28",
+   "title": "AI 기본법 개정안 기자회견 — AI 임금 삭감 고지 문제 제기",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 44,
+   "comments": 1,
+   "url": "https://www.facebook.com/reel/1838929230729642/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-003",
+   "issue": "노동/중대재해",
+   "platform": "threads",
+   "author": "김연웅",
+   "date": "2026-12-31",
+   "title": "중대재해처벌법 2026년 대법원 판결 동향 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@kyw7consultant/post/DhmDlUpn_pm",
+   "mentions": [
+    "대법원"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-004",
+   "issue": "노동/중대재해",
+   "platform": "threads",
+   "author": "고영준",
+   "date": "2026-12-06",
+   "title": "산재 사망 3건 연속 집행유예 판결 비판",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 4,
+   "comments": 1,
+   "url": "https://www.threads.com/@kyjseoulilbo/post/DgltQJgAIWK",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-005",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "365실시간예능",
+   "date": "2026-12-30",
+   "title": "RISS 해킹으로 대학원생 개인정보 유출 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 980,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhjkmZEE9Ug/",
+   "mentions": [
+    "RISS"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-006",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "송경희",
+   "date": "2026-12-22",
+   "title": "개인정보위 위원장·CPO 정책소통 간담회 (유출 대응)",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhQBsASgeMm/",
+   "mentions": [
+    "개인정보보호위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-007",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "세상모양",
+   "date": "2026-12-31",
+   "title": "공정위, 네이버-두나무 기업결합 금지 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhmHLi5GUxG/",
+   "mentions": [
+    "공정거래위원회",
+    "네이버",
+    "두나무"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-008",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "윤건영",
+   "date": "2026-12-27",
+   "title": "알고리즘 책임, 플랫폼 기업 책임론 (MBC 100분토론)",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 62,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DhcBfJVTug1/",
+   "mentions": [
+    "윤건영",
+    "MBC"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-009",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "대한민국 금융위원회",
+   "date": "2026-12-30",
+   "title": "2026 국민성장펀드 34.7조 원 첨단전략산업 공급 (반도체 등)",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11,
+   "comments": 3,
+   "url": "https://www.facebook.com/fsckorea/posts/pfbid02iFAEGoKF2AcBm64SrmNrMyvPJdhjCyZheqJe9HKnFZNcQbH12tywQjDcdxftmbK1l",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-010",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "author": "대한민국 중소벤처기업부",
+   "date": "2026-12-16",
+   "title": "중기부 장관 반도체 현장 방문·지역 중소기업 성장 간담회",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 26,
+   "comments": 2,
+   "url": "https://www.facebook.com/mss1357/posts/pfbid0deF7mhmWFDFXnDmgikJkkS9w4JyTjYX7iXHQcmYt7WhNjMVDNsJbX9eqfZBXWvmil",
+   "mentions": [
+    "중소벤처기업부",
+    "전남대학교"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-011",
+   "issue": "배달앱 수수료",
+   "platform": "instagram",
+   "author": "헬스 위키",
+   "date": "2026-12-30",
+   "title": "치킨 2만 원 중 배달앱 비용 5,740원(28.7%) 구조 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dhjq9eYMlDD/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-012",
+   "issue": "배달앱 수수료",
+   "platform": "threads",
+   "author": "whitemom",
+   "date": "2026-12-17",
+   "title": "배달앱 수수료 15% 상한 법안 연내 처리 무산 전망",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.threads.com/@whitemom111/post/DhBaV5-DBbd",
+   "mentions": [
+    "국회",
+    "정무위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-013",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "instagram",
+   "author": "에쓰의 경제연구실",
+   "date": "2026-12-28",
+   "title": "노란봉투법 시행 반년 성과와 한국은행 노조 분쟁 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhevuKVgUiy/",
+   "mentions": [
+    "한국은행"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-014",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "facebook",
+   "author": "법률신문사",
+   "date": "2026-12-30",
+   "title": "'진짜사장 나와라' 시위 — 노란봉투법 첫 1심 판결 예고",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.facebook.com/lawtimes.kr/posts/pfbid034mLC5UR8Ptf8bEKruc3tbLioSrk8XSiwznxcLuLnakmHoFwRDNYYjDZLFoy2AFGNl",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-015",
+   "issue": "게임 확률형 규제",
+   "platform": "threads",
+   "author": "카네발",
+   "date": "2026-12-31",
+   "title": "강화 확률 조작 의혹 방지용 개인 성적표 기능 공개",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@kaneval_games/post/DhmWe14o9G6",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-016",
+   "issue": "게임 확률형 규제",
+   "platform": "instagram",
+   "author": "윤덕여의 경제B면 | 생활경제·국제경제",
+   "date": "2026-12-29",
+   "title": "메이플스토리 확률 0% 사건 경과 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhheCevlmdt/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-017",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "돈독한 형제들 | 경제 · AI · 트렌드 매거진",
+   "date": "2026-12-31",
+   "title": "2027년 국민연금 보험료율 9.5%→10% 인상 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhmRT-lkqrB/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-018",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "정치한입",
+   "date": "2026-12-31",
+   "title": "국민연금 보험료율 10% 인상 시 월급 공제액 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhmNicYu-2t/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-019",
+   "issue": "최저임금·주휴수당",
+   "platform": "threads",
+   "author": "청년창업연구소 | 정부지원금 • 창업지원금 • 지원사업",
+   "date": "2026-12-31",
+   "title": "2027년 최저임금 10,700원 시행, 소상공인 숫자 변화 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@start_youthceo/post/Dhl0Y3dAZM1",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1454swarm-020",
+   "issue": "최저임금·주휴수당",
+   "platform": "facebook",
+   "author": "한동훈",
+   "date": "2026-12-30",
+   "title": "주휴수당 폐지·기본급 통합(209시간→174시간) 제안 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.facebook.com/handonghun.722824/posts/pfbid0Lxyg6ubSndEvkXuzWb6hjDXEyGKbHtyuexP3mBxtGEQ73U6oEWGxTuRrWkedfpz2l",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -130854,14 +131203,158 @@
    "platform": "facebook",
    "date": "2026-12-30",
    "url": "https://www.facebook.com/reel/1889310585491882/"
+  },
+  {
+   "from_": "김연웅",
+   "to": "대법원",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "threads",
+   "date": "2026-12-31",
+   "url": "https://www.threads.com/@kyw7consultant/post/DhmDlUpn_pm"
+  },
+  {
+   "from_": "365실시간예능",
+   "to": "RISS",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/p/DhjkmZEE9Ug/"
+  },
+  {
+   "from_": "송경희",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhQBsASgeMm/"
+  },
+  {
+   "from_": "세상모양",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-31",
+   "url": "https://www.instagram.com/p/DhmHLi5GUxG/"
+  },
+  {
+   "from_": "세상모양",
+   "to": "네이버",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-31",
+   "url": "https://www.instagram.com/p/DhmHLi5GUxG/"
+  },
+  {
+   "from_": "세상모양",
+   "to": "두나무",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-31",
+   "url": "https://www.instagram.com/p/DhmHLi5GUxG/"
+  },
+  {
+   "from_": "윤건영",
+   "to": "윤건영",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-27",
+   "url": "https://www.instagram.com/reel/DhcBfJVTug1/"
+  },
+  {
+   "from_": "윤건영",
+   "to": "MBC",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-27",
+   "url": "https://www.instagram.com/reel/DhcBfJVTug1/"
+  },
+  {
+   "from_": "대한민국 금융위원회",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-12-30",
+   "url": "https://www.facebook.com/fsckorea/posts/pfbid02iFAEGoKF2AcBm64SrmNrMyvPJdhjCyZheqJe9HKnFZNcQbH12tywQjDcdxftmbK1l"
+  },
+  {
+   "from_": "대한민국 중소벤처기업부",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-12-16",
+   "url": "https://www.facebook.com/mss1357/posts/pfbid0deF7mhmWFDFXnDmgikJkkS9w4JyTjYX7iXHQcmYt7WhNjMVDNsJbX9eqfZBXWvmil"
+  },
+  {
+   "from_": "대한민국 중소벤처기업부",
+   "to": "전남대학교",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "facebook",
+   "date": "2026-12-16",
+   "url": "https://www.facebook.com/mss1357/posts/pfbid0deF7mhmWFDFXnDmgikJkkS9w4JyTjYX7iXHQcmYt7WhNjMVDNsJbX9eqfZBXWvmil"
+  },
+  {
+   "from_": "whitemom",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "threads",
+   "date": "2026-12-17",
+   "url": "https://www.threads.com/@whitemom111/post/DhBaV5-DBbd"
+  },
+  {
+   "from_": "whitemom",
+   "to": "정무위원회",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "threads",
+   "date": "2026-12-17",
+   "url": "https://www.threads.com/@whitemom111/post/DhBaV5-DBbd"
+  },
+  {
+   "from_": "에쓰의 경제연구실",
+   "to": "한국은행",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "instagram",
+   "date": "2026-12-28",
+   "url": "https://www.instagram.com/p/DhevuKVgUiy/"
+  },
+  {
+   "from_": "돈독한 형제들 | 경제 · AI · 트렌드 매거진",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2026-12-31",
+   "url": "https://www.instagram.com/p/DhmRT-lkqrB/"
+  },
+  {
+   "from_": "정치한입",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2026-12-31",
+   "url": "https://www.instagram.com/reel/DhmNicYu-2t/"
   }
  ],
  "totals": {
-  "posts": 5195,
+  "posts": 5215,
   "channels": 12,
   "collecting": 4,
-  "edges": 3951,
-  "generatedAt": "2026-12-31 13:54 KST",
-  "last_delta_note": "2026-12-31 13:54 KST {'instagram': 11, 'threads': 3, 'facebook': 6} 신규 20건(쟁점 10종 각 2건), 언급간선 +13, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3967,
+  "generatedAt": "2026-12-31 14:54 KST",
+  "last_delta_note": "2026-12-31 14:54 KST {'threads': 6, 'facebook': 5, 'instagram': 9} 신규 20건(쟁점 10종 각 2건), 언급간선 +16, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
