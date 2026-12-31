@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2027-01-01 02:54 KST",
-  "total_rows": 3731,
+  "generatedAt": "2027-01-01 03:54 KST",
+  "total_rows": 3751,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 2836,
+   "현직-실무": 2856,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -24,12 +24,12 @@
     70
    ],
    [
-    "대구시",
-    65
+    "행정안전부",
+    66
    ],
    [
-    "행정안전부",
-    64
+    "대구시",
+    65
    ],
    [
     "경상남도",
@@ -52,16 +52,20 @@
     54
    ],
    [
+    "교육부",
+    53
+   ],
+   [
+    "공정거래위원회",
+    52
+   ],
+   [
     "보건복지부",
     52
    ],
    [
-    "공정거래위원회",
-    51
-   ],
-   [
-    "교육부",
-    51
+    "고용노동부",
+    50
    ],
    [
     "전북특별자치도",
@@ -74,10 +78,6 @@
    [
     "대통령비서실",
     47
-   ],
-   [
-    "고용노동부",
-    45
    ],
    [
     "문화체육관광부",
@@ -110,12 +110,12 @@
     65
    ],
    [
-    "경상남도",
+    "행정안전부",
     64
    ],
    [
-    "행정안전부",
-    62
+    "경상남도",
+    64
    ],
    [
     "충청남도",
@@ -135,7 +135,7 @@
    ],
    [
     "교육부",
-    50
+    52
    ],
    [
     "보건복지부",
@@ -146,16 +146,16 @@
     49
    ],
    [
+    "고용노동부",
+    48
+   ],
+   [
     "세종특별자치시",
     48
    ],
    [
-    "고용노동부",
-    43
-   ],
-   [
     "공정거래위원회",
-    40
+    41
    ],
    [
     "한국도로공사",
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 3368,
-  "current_total": 3371
+  "current_with_source": 3388,
+  "current_total": 3391
  },
  "people": [
   {
@@ -44950,6 +44950,246 @@
    "contact": "",
    "note": "뉴스투데이 2026-12-31 오늘의 인사 전보 기사에서 확인",
    "from_file": "2027-01-01-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최영호",
+   "org": "국가유산청",
+   "title": "국립문화유산연구원 행정운영과장",
+   "layer": "현직-실무",
+   "issue": "문화유산 연구 행정운영",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231036400005",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2027-01-01자 과장급 전보 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김창기",
+   "org": "새만금개발청",
+   "title": "기획조정관실 기획재정담당관",
+   "layer": "현직-실무",
+   "issue": "새만금 개발 기획·재정",
+   "source_url": "https://www.etnews.com/20261230000132",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30자 과장급 전보 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김현주",
+   "org": "새만금개발청",
+   "title": "개발전략국 계획총괄과장",
+   "layer": "현직-실무",
+   "issue": "새만금 개발계획 총괄",
+   "source_url": "https://www.etnews.com/20261230000132",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "2026-12-30자 과장급 전보 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이희준",
+   "org": "행정안전부",
+   "title": "지방자치인재개발원장",
+   "layer": "현직-실무",
+   "issue": "지방자치 인재개발·교육",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231158100530",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "실장급 전보 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이형우",
+   "org": "행정안전부",
+   "title": "비상대비정책국장",
+   "layer": "현직-실무",
+   "issue": "비상대비 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231158100530",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "국장급 임용 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "강성국",
+   "org": "중소벤처기업부",
+   "title": "서울지방중소벤처기업청 지역정책과장",
+   "layer": "현직-실무",
+   "issue": "서울 지역 중소기업 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231030300030?section=people/all",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-31자 과장급 전보 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "백진욱",
+   "org": "중소벤처기업부",
+   "title": "부산지방중소벤처기업청 지역정책과장",
+   "layer": "현직-실무",
+   "issue": "부산 지역 중소기업 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231030300030?section=people/all",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-31자 과장급 전보 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "장상만",
+   "org": "중소벤처기업부",
+   "title": "경기지방중소벤처기업청 지역정책과장",
+   "layer": "현직-실무",
+   "issue": "경기 지역 중소기업 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231030300030?section=people/all",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026-12-31자 과장급 전보 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "전대환",
+   "org": "고용노동부",
+   "title": "원주지청장",
+   "layer": "현직-실무",
+   "issue": "원주 지역 고용노동 행정",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231087200530",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정상희",
+   "org": "고용노동부",
+   "title": "울산지청장",
+   "layer": "현직-실무",
+   "issue": "울산 지역 고용노동 행정",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231087200530",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "천춘희",
+   "org": "고용노동부",
+   "title": "광주고용센터소장",
+   "layer": "현직-실무",
+   "issue": "광주 고용서비스",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231087200530",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이점석",
+   "org": "고용노동부",
+   "title": "익산지청장",
+   "layer": "현직-실무",
+   "issue": "익산 지역 고용노동 행정",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231087200530",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김진하",
+   "org": "고용노동부",
+   "title": "청주지청장",
+   "layer": "현직-실무",
+   "issue": "청주 지역 고용노동 행정",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231087200530",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보 인사 기사; 2027-01-01 부임 보도",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "장혜림",
+   "org": "공정거래위원회",
+   "title": "OECD대한민국정책센터 파견",
+   "layer": "현직-실무",
+   "issue": "OECD 경쟁정책 협력",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231100100002",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(파견) 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최우혁",
+   "org": "산업통상부",
+   "title": "산업자원안보실장",
+   "layer": "현직-실무",
+   "issue": "산업·자원안보 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231164900003?section=people/all",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "실장급 승진 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이윤섭",
+   "org": "산업통상부",
+   "title": "철강세라믹과장",
+   "layer": "현직-실무",
+   "issue": "철강·세라믹 산업 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231164900003?section=people/all",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 승진 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정홍곤",
+   "org": "산업통상부",
+   "title": "기후경제통상과장",
+   "layer": "현직-실무",
+   "issue": "기후·경제 통상 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231164900003?section=people/all",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 승진 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "공미숙",
+   "org": "지식재산처",
+   "title": "국제지식재산연수원장",
+   "layer": "현직-실무",
+   "issue": "지식재산 교육·연수",
+   "source_url": "https://www.ajunews.com/view/20261231135837716",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "고위공무원 전보(국가데이터처 인사교류) 인사 기사",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김도완",
+   "org": "교육부",
+   "title": "인공지능인재기획관",
+   "layer": "현직-실무",
+   "issue": "인공지능 인재 정책 기획",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229171700530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "국장급 인사 기사(2026-12-31자 발령)",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "장미란",
+   "org": "교육부",
+   "title": "청년지역인재지원관",
+   "layer": "현직-실무",
+   "issue": "청년·지역 인재 지원",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261229171700530",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "국장급 인사 기사(2026-12-31자 발령)",
+   "from_file": "2027-01-01-0354swarm-govkol-rows.csv"
   }
  ]
 }
