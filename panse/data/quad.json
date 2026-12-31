@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31 18:54 KST",
+ "generatedAt": "2026-12-31 19:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1945,6 +1945,13 @@
   "hosts": 3,
   "edge_candidate_rows": 21,
   "date_empty": 8,
+  "live_edges_delta": 0
+ },
+ "hostCensus1954_1231": {
+  "note": "주소확보 층 rank5086 세계음식문화연구원 wfcc.or.kr(직접읽기 성공) + rank5087 세계평화청년학생연합 yspkorea.org(성공 부분, 활동 색인 보완) + rank5088 세계화교육문화재단 globaleducation.or.kr(성공 부분 정체, 최신 2018-11-07, 색인 보완). 확인 0행/부분 21행, 게시판 분모 미확인(전수 아님), 간선 후보 21행 후보층 본간선 합산 금지. source_date 빈칸 6/21(source_no_date). 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "edge_candidate_rows": 21,
+  "date_empty": 6,
   "live_edges_delta": 0
  }
 }
