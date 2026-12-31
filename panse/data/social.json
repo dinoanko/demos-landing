@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 11:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 11:54 KST 델타 +20건 병합(5135→5155), 언급간선 +4, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 12:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 12:54 KST 델타 +20건 병합(5155→5175), 언급간선 +14, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 708,
+   "collected": 713,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3231,
+   "collected": 3245,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1079,
+   "collected": 1080,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,10 +102,10 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 302,
+   "posts": 304,
    "platforms": {
     "facebook": 73,
-    "instagram": 181,
+    "instagram": 183,
     "threads": 39,
     "youtube": 9
    },
@@ -114,8 +114,8 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 127,
-    "우려": 73,
+    "해설": 128,
+    "우려": 74,
     "반대": 8,
     "찬성": 14,
     "중립": 1
@@ -177,9 +177,9 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 336,
+   "posts": 338,
    "platforms": {
-    "instagram": 162,
+    "instagram": 164,
     "threads": 94,
     "facebook": 75,
     "youtube": 5
@@ -189,13 +189,13 @@
     "concern": 10,
     "against": 1,
     "우려": 37,
-    "해설": 228,
+    "해설": 230,
     "반대": 2,
     "찬성": 12,
     "중립": 1
    },
-   "likes_known": 45928,
-   "comments_known": 3759,
+   "likes_known": 45930,
+   "comments_known": 3760,
    "top": [
     {
      "id": "soc-0008",
@@ -246,17 +246,17 @@
   },
   {
    "issue": "가계대출·DSR 규제(신규 후보)",
-   "posts": 108,
+   "posts": 110,
    "platforms": {
-    "instagram": 85,
+    "instagram": 87,
     "threads": 17,
     "facebook": 6
    },
    "stance": {
     "neutral": 20,
     "concern": 8,
-    "우려": 16,
-    "해설": 56,
+    "우려": 17,
+    "해설": 57,
     "explain": 8
    },
    "likes_known": 21292,
@@ -316,15 +316,15 @@
   },
   {
    "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-   "posts": 136,
+   "posts": 138,
    "platforms": {
     "facebook": 36,
-    "instagram": 69,
-    "threads": 28,
+    "instagram": 70,
+    "threads": 29,
     "youtube": 3
    },
    "stance": {
-    "해설": 111,
+    "해설": 113,
     "우려": 13,
     "찬성": 7,
     "반대": 5
@@ -392,11 +392,11 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 227,
+   "posts": 229,
    "platforms": {
     "instagram": 151,
     "facebook": 47,
-    "threads": 28,
+    "threads": 30,
     "youtube": 1
    },
    "stance": {
@@ -404,12 +404,12 @@
     "concern": 21,
     "찬성": 6,
     "해설": 96,
-    "우려": 81,
+    "우려": 83,
     "중립": 4,
     "반대": 1
    },
-   "likes_known": 152150,
-   "comments_known": 11613,
+   "likes_known": 153850,
+   "comments_known": 11674,
    "top": [
     {
      "id": "soc-0026",
@@ -468,25 +468,25 @@
   },
   {
    "issue": "배달앱 수수료(신규 후보)",
-   "posts": 91,
+   "posts": 93,
    "platforms": {
-    "instagram": 66,
+    "instagram": 67,
     "facebook": 9,
-    "threads": 11,
+    "threads": 12,
     "youtube": 5
    },
    "stance": {
     "neutral": 14,
     "for": 5,
     "concern": 9,
-    "우려": 22,
+    "우려": 23,
     "찬성": 4,
-    "해설": 32,
+    "해설": 33,
     "support": 3,
     "oppose": 1,
     "반대": 1
    },
-   "likes_known": 7076,
+   "likes_known": 7276,
    "comments_known": 1604,
    "top": [
     {
@@ -549,21 +549,21 @@
   },
   {
    "issue": "게임 확률형 규제(신규 후보)",
-   "posts": 68,
+   "posts": 70,
    "platforms": {
-    "instagram": 44,
+    "instagram": 45,
     "threads": 16,
-    "facebook": 8
+    "facebook": 9
    },
    "stance": {
     "concern": 10,
     "neutral": 12,
     "찬성": 2,
-    "해설": 24,
+    "해설": 26,
     "우려": 15,
     "explain": 5
    },
-   "likes_known": 5344,
+   "likes_known": 5352,
    "comments_known": 313,
    "top": [
     {
@@ -624,9 +624,9 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 157,
+   "posts": 159,
    "platforms": {
-    "instagram": 92,
+    "instagram": 94,
     "facebook": 41,
     "threads": 21,
     "youtube": 3
@@ -637,14 +637,14 @@
     "concern": 9,
     "against": 6,
     "반대": 5,
-    "해설": 66,
+    "해설": 68,
     "찬성": 24,
     "explain": 5,
     "우려": 22,
     "중립": 3
    },
-   "likes_known": 33379,
-   "comments_known": 2754,
+   "likes_known": 33385,
+   "comments_known": 2755,
    "top": [
     {
      "id": "soc-2054-022",
@@ -1737,24 +1737,24 @@
   },
   {
    "issue": "연금개혁(신규 후보)",
-   "posts": 68,
+   "posts": 70,
    "platforms": {
-    "instagram": 52,
+    "instagram": 53,
     "facebook": 10,
-    "threads": 6
+    "threads": 7
    },
    "stance": {
     "concern": 4,
     "neutral": 14,
     "해설": 32,
-    "우려": 9,
+    "우려": 10,
     "support": 5,
     "oppose": 1,
     "찬성": 2,
-    "반대": 1
+    "반대": 2
    },
-   "likes_known": 63579,
-   "comments_known": 6056,
+   "likes_known": 63666,
+   "comments_known": 6067,
    "top": [
     {
      "id": "soc-1754-079",
@@ -1956,14 +1956,14 @@
   },
   {
    "issue": "노란봉투법·노동조합법(신규 후보)",
-   "posts": 59,
+   "posts": 61,
    "platforms": {
-    "instagram": 38,
+    "instagram": 40,
     "threads": 5,
     "facebook": 16
    },
    "stance": {
-    "해설": 23,
+    "해설": 25,
     "찬성": 6,
     "반대": 18,
     "우려": 1,
@@ -1972,7 +1972,7 @@
     "against": 3,
     "concern": 3
    },
-   "likes_known": 100143,
+   "likes_known": 100146,
    "comments_known": 6891,
    "top": [
     {
@@ -94520,6 +94520,351 @@
    "mentions": [],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-001",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "AI 뉴스룸 | 1분 브리핑",
+   "date": "2026-12-31",
+   "title": "AI 생성 영상 표시 관련 AI 기본법 개정안 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DhlzCx1ki91/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-002",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "혼자천만 | 퍼스널 Ai 자동화",
+   "date": "2026-12-29",
+   "title": "AI 기본법 고지 의무와 최대 3천만원 과태료 유예 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dhhpb_LGEk_/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-003",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "안전한 오늘👷🏻",
+   "date": "2026-12-30",
+   "title": "포스코이앤씨 신안산선 산업안전 실패 조사 요약",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhkYS4Ok0k-/",
+   "mentions": [
+    "포스코이앤씨"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-004",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "김은섭",
+   "date": "2026-12-31",
+   "title": "중대재해처벌법 시행 5년 요약",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhlwJoPtazY/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-005",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "author": "장투하는 최준규",
+   "date": "2026-12-30",
+   "title": "온라인 주민번호 1323만개 유출·티빙 과태료 기사 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1700,
+   "comments": 61,
+   "url": "https://www.threads.com/@stockvest_02/post/DhkoJlToKFb",
+   "mentions": [
+    "티빙"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-006",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "author": "극민감 개복치 피부파일러 김충담 | 피부 삼청교육대",
+   "date": "2026-12-31",
+   "title": "노란우산 개인정보 추가 유출 통지 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@chungdam_skinfiler/post/DhmKdp6pUxu",
+   "mentions": [
+    "중소기업중앙회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-007",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "배달보도국 | 배민·쿠팡이츠 라이더 현장 속보",
+   "date": "2026-12-29",
+   "title": "공정위 쿠팡·배민 규제 조치 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 6,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/Dhh02I0BE4U/",
+   "mentions": [
+    "공정거래위원회",
+    "쿠팡",
+    "배달의민족"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-008",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "뉴스투데이",
+   "date": "2026-12-31",
+   "title": "2026년 공정위 제재 강화 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhlhwnfGU4y/",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-009",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "author": "Alphaware",
+   "date": "2026-12-29",
+   "title": "가상자산시장 유동성공급자(LP) 제도 도입 계획 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@alphaware_xyz/post/DhhUD16CX9O",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-010",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "author": "TWOIMO",
+   "date": "2026-12-28",
+   "title": "금융위 코인 상장심사 등 가상자산 규제 개정 계획 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhfPVOLDr3Q/",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-011",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "한페이지 | 종이접기",
+   "date": "2026-12-30",
+   "title": "DSR 대출 산정 규칙 개정안 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dhjm2kvjnpo/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-012",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "집알라미 | 청약·부동산·경제 알림",
+   "date": "2026-12-30",
+   "title": "스트레스 DSR 3.0%p로 대출한도 축소 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhkgQMPAXtR/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-013",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "instagram",
+   "author": "BEAU VIEW",
+   "date": "2026-12-15",
+   "title": "배달앱 수수료 규제 추진 현황 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 200,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dg9C6rmks8c/",
+   "mentions": [
+    "쿠팡이츠"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-014",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "threads",
+   "author": "02x28",
+   "date": "2026-12-31",
+   "title": "배민·쿠팡이츠 1인분 배달비 지원 2027년 연장 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@02x28v/post/DhmMe48G9C8",
+   "mentions": [
+    "배달의민족",
+    "쿠팡이츠"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-015",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "facebook",
+   "author": "지금이슈ni",
+   "date": "2026-12-30",
+   "title": "확률형 아이템 규제 관련 업무보고 장면 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/1212529877796949/",
+   "mentions": [
+    "게임물관리위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-016",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "instagram",
+   "author": "ㄹㅇ이가?",
+   "date": "2026-12-28",
+   "title": "1% 뽑기 100번 확률 오해 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhejnAmh30e/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-017",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "author": "연금개혁청년행동",
+   "date": "2026-12-30",
+   "title": "받지도 못할 연금 보험료 인상 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 57,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dhka_2tzS5e/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-018",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "threads",
+   "author": "윤태검",
+   "date": "2026-12-30",
+   "title": "국민연금 보험료율 인상 개혁에 대한 의문 제기",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 30,
+   "comments": 11,
+   "url": "https://www.threads.com/@the_taegeom/post/DhkPUNPmLEO",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-019",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "김준석",
+   "date": "2026-12-29",
+   "title": "개정 노동조합법(노란봉투법) 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dhga5rHo-sW/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-020",
+   "issue": "노란봉투법·노동조합법(신규 후보)",
+   "platform": "instagram",
+   "author": "오늘의 인사노무",
+   "date": "2026-12-30",
+   "title": "원청 불복 소송 32건·집행정지 기준 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dhjba9-BTki/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -129838,14 +130183,140 @@
    "platform": "instagram",
    "date": "2026-07-03",
    "url": "https://www.instagram.com/reel/DaUy1VoRi73/"
+  },
+  {
+   "from_": "안전한 오늘👷🏻",
+   "to": "포스코이앤씨",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/p/DhkYS4Ok0k-/"
+  },
+  {
+   "from_": "장투하는 최준규",
+   "to": "티빙",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "date": "2026-12-30",
+   "url": "https://www.threads.com/@stockvest_02/post/DhkoJlToKFb"
+  },
+  {
+   "from_": "극민감 개복치 피부파일러 김충담 | 피부 삼청교육대",
+   "to": "중소기업중앙회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "threads",
+   "date": "2026-12-31",
+   "url": "https://www.threads.com/@chungdam_skinfiler/post/DhmKdp6pUxu"
+  },
+  {
+   "from_": "배달보도국 | 배민·쿠팡이츠 라이더 현장 속보",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-29",
+   "url": "https://www.instagram.com/reel/Dhh02I0BE4U/"
+  },
+  {
+   "from_": "배달보도국 | 배민·쿠팡이츠 라이더 현장 속보",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-29",
+   "url": "https://www.instagram.com/reel/Dhh02I0BE4U/"
+  },
+  {
+   "from_": "배달보도국 | 배민·쿠팡이츠 라이더 현장 속보",
+   "to": "배달의민족",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-29",
+   "url": "https://www.instagram.com/reel/Dhh02I0BE4U/"
+  },
+  {
+   "from_": "뉴스투데이",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-31",
+   "url": "https://www.instagram.com/p/DhlhwnfGU4y/"
+  },
+  {
+   "from_": "Alphaware",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-29",
+   "url": "https://www.threads.com/@alphaware_xyz/post/DhhUD16CX9O"
+  },
+  {
+   "from_": "TWOIMO",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-28",
+   "url": "https://www.instagram.com/p/DhfPVOLDr3Q/"
+  },
+  {
+   "from_": "BEAU VIEW",
+   "to": "쿠팡이츠",
+   "rel": "mentions",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-15",
+   "url": "https://www.instagram.com/p/Dg9C6rmks8c/"
+  },
+  {
+   "from_": "02x28",
+   "to": "배달의민족",
+   "rel": "mentions",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-31",
+   "url": "https://www.threads.com/@02x28v/post/DhmMe48G9C8"
+  },
+  {
+   "from_": "02x28",
+   "to": "쿠팡이츠",
+   "rel": "mentions",
+   "issue": "배달앱 수수료(신규 후보)",
+   "platform": "threads",
+   "date": "2026-12-31",
+   "url": "https://www.threads.com/@02x28v/post/DhmMe48G9C8"
+  },
+  {
+   "from_": "지금이슈ni",
+   "to": "게임물관리위원회",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "facebook",
+   "date": "2026-12-30",
+   "url": "https://www.facebook.com/reel/1212529877796949/"
+  },
+  {
+   "from_": "연금개혁청년행동",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/p/Dhka_2tzS5e/"
   }
  ],
  "totals": {
-  "posts": 5155,
+  "posts": 5175,
   "channels": 12,
   "collecting": 4,
-  "edges": 3924,
-  "generatedAt": "2026-12-31 11:54 KST",
-  "last_delta_note": "2026-12-31 11:54 KST {'facebook': 3, 'instagram': 17} 신규 20건(쟁점 10종 각 2건), 언급간선 +4, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3938,
+  "generatedAt": "2026-12-31 12:54 KST",
+  "last_delta_note": "2026-12-31 12:54 KST {'instagram': 14, 'threads': 5, 'facebook': 1} 신규 20건(쟁점 10종 각 2건), 언급간선 +14, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
