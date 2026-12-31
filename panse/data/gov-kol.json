@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2027-01-01 05:54 KST",
-  "total_rows": 3791,
+  "generatedAt": "2027-01-01 06:54 KST",
+  "total_rows": 3811,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 2896,
+   "현직-실무": 2916,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -25,7 +25,7 @@
    ],
    [
     "행정안전부",
-    66
+    68
    ],
    [
     "대구시",
@@ -36,16 +36,16 @@
     64
    ],
    [
-    "한국무역보험공사",
-    60
-   ],
-   [
     "교육부",
-    59
+    61
    ],
    [
     "국토교통부",
-    58
+    61
+   ],
+   [
+    "한국무역보험공사",
+    60
    ],
    [
     "충청남도",
@@ -56,16 +56,16 @@
     54
    ],
    [
+    "고용노동부",
+    53
+   ],
+   [
     "공정거래위원회",
     53
    ],
    [
     "보건복지부",
     52
-   ],
-   [
-    "고용노동부",
-    50
    ],
    [
     "전북특별자치도",
@@ -80,15 +80,15 @@
     47
    ],
    [
+    "문화체육관광부",
+    42
+   ],
+   [
     "농림축산식품부",
     41
    ],
    [
-    "문화체육관광부",
-    41
-   ],
-   [
-    "한국도로공사",
+    "국세청",
     40
    ]
   ],
@@ -106,12 +106,12 @@
     67
    ],
    [
-    "대구시",
-    65
+    "행정안전부",
+    66
    ],
    [
-    "행정안전부",
-    64
+    "대구시",
+    65
    ],
    [
     "경상남도",
@@ -119,6 +119,10 @@
    ],
    [
     "교육부",
+    60
+   ],
+   [
+    "국토교통부",
     58
    ],
    [
@@ -130,12 +134,12 @@
     56
    ],
    [
-    "국토교통부",
-    55
-   ],
-   [
     "국립공원공단",
     54
+   ],
+   [
+    "고용노동부",
+    51
    ],
    [
     "보건복지부",
@@ -146,10 +150,6 @@
     49
    ],
    [
-    "고용노동부",
-    48
-   ],
-   [
     "세종특별자치시",
     48
    ],
@@ -158,25 +158,25 @@
     42
    ],
    [
+    "국세청",
+    39
+   ],
+   [
     "농림축산식품부",
+    39
+   ],
+   [
+    "문화체육관광부",
     39
    ],
    [
     "한국도로공사",
     39
-   ],
-   [
-    "대통령비서실",
-    38
-   ],
-   [
-    "문화체육관광부",
-    38
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 3428,
-  "current_total": 3431
+  "current_with_source": 3448,
+  "current_total": 3451
  },
  "people": [
   {
@@ -45670,6 +45670,246 @@
    "contact": "",
    "note": "인사교류 파견 서기관(12월31일자), 방미통위에서 파견",
    "from_file": "2027-01-01-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "신호철",
+   "org": "고용노동부",
+   "title": "국제협력담당관",
+   "layer": "현직-실무",
+   "issue": "노동 국제협력",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261213028600530",
+   "date": "2026-12-13",
+   "contact": "",
+   "note": "과장급 전보 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이강연",
+   "org": "고용노동부",
+   "title": "노동감독협력과장",
+   "layer": "현직-실무",
+   "issue": "노동감독 협력",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261213028600530",
+   "date": "2026-12-13",
+   "contact": "",
+   "note": "과장급 전보 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "오은경",
+   "org": "고용노동부",
+   "title": "공무직위원회 기획단 정책기획과장",
+   "layer": "현직-실무",
+   "issue": "공무직 정책기획",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261213028600530",
+   "date": "2026-12-13",
+   "contact": "",
+   "note": "과장급 파견 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김상민",
+   "org": "국토교통부",
+   "title": "녹색건축과장",
+   "layer": "현직-실무",
+   "issue": "녹색건축 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261217044600003",
+   "date": "2026-12-17",
+   "contact": "",
+   "note": "과장급 전보 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김리숙",
+   "org": "국토교통부",
+   "title": "성평등정책담당관",
+   "layer": "현직-실무",
+   "issue": "성평등 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261217044600003",
+   "date": "2026-12-17",
+   "contact": "",
+   "note": "과장급 전보 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "유삼술",
+   "org": "국토교통부",
+   "title": "자동차정책과장",
+   "layer": "현직-실무",
+   "issue": "자동차 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261217044600003",
+   "date": "2026-12-17",
+   "contact": "",
+   "note": "과장급 전보 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정상수",
+   "org": "국세청",
+   "title": "원천세과장",
+   "layer": "현직-실무",
+   "issue": "원천세 행정",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231114200002",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026년 하반기 과장급 전보 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이임동",
+   "org": "국세청",
+   "title": "부동산납세과장",
+   "layer": "현직-실무",
+   "issue": "부동산 납세 행정",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231114200002",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026년 하반기 과장급 전보 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김광민",
+   "org": "국세청",
+   "title": "자본거래관리과장",
+   "layer": "현직-실무",
+   "issue": "자본거래 관리",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231114200002",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026년 하반기 과장급 전보 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김태수",
+   "org": "국세청",
+   "title": "장려세제과장",
+   "layer": "현직-실무",
+   "issue": "장려세제 행정",
+   "source_url": "https://www.yna.co.kr/view/AKR20261231114200002",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "2026년 하반기 과장급 전보 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정종윤",
+   "org": "산업통상부",
+   "title": "산업재난담당관",
+   "layer": "현직-실무",
+   "issue": "산업재난 대응",
+   "source_url": "https://www.yna.co.kr/view/AKR20261211168500003",
+   "date": "2026-12-11",
+   "contact": "",
+   "note": "과장급 승진 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "노진영",
+   "org": "교육부",
+   "title": "평생직업교육지원관",
+   "layer": "현직-실무",
+   "issue": "평생·직업교육 정책",
+   "source_url": "https://www.dt.co.kr/article/12103099",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "인사종합 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이난영",
+   "org": "교육부",
+   "title": "국제교육정책국장",
+   "layer": "현직-실무",
+   "issue": "국제교육 정책",
+   "source_url": "https://www.dt.co.kr/article/12103099",
+   "date": "2026-12-29",
+   "contact": "",
+   "note": "인사종합 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "변영태",
+   "org": "행정안전부",
+   "title": "법사조직과장",
+   "layer": "현직-실무",
+   "issue": "정부조직·법제",
+   "source_url": "https://www.dt.co.kr/article/12101061",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "과장급 전보 인사종합 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "서은주",
+   "org": "행정안전부",
+   "title": "지방세정책과장",
+   "layer": "현직-실무",
+   "issue": "지방세 정책",
+   "source_url": "https://www.dt.co.kr/article/12101061",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "과장급 전보 인사종합 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박진석",
+   "org": "문화체육관광부",
+   "title": "장관실 장관비서실장",
+   "layer": "현직-실무",
+   "issue": "장관실 운영",
+   "source_url": "https://www.dt.co.kr/article/12101061",
+   "date": "2026-12-16",
+   "contact": "",
+   "note": "과장급 전보 인사종합 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최연수",
+   "org": "관세청",
+   "title": "통관국장",
+   "layer": "현직-실무",
+   "issue": "통관 행정",
+   "source_url": "https://m.joseilbo.com/news/view.htm?newsid=582894",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "고위공무원 나급 전보(2026-12-31일자) 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "손성수",
+   "org": "관세청",
+   "title": "조사국장",
+   "layer": "현직-실무",
+   "issue": "관세 조사",
+   "source_url": "https://m.joseilbo.com/news/view.htm?newsid=582894",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "고위공무원 나급 전보(2026-12-31일자) 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김용진",
+   "org": "산림청",
+   "title": "산불방지과장",
+   "layer": "현직-실무",
+   "issue": "산불 방지 정책",
+   "source_url": "https://mobile.newsis.com/view/NISX20261231_0003931672",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "장병영",
+   "org": "산림청",
+   "title": "대변인",
+   "layer": "현직-실무",
+   "issue": "산림청 대변인",
+   "source_url": "https://mobile.newsis.com/view/NISX20261231_0003931672",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보 인사 보도",
+   "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
   }
  ]
 }
