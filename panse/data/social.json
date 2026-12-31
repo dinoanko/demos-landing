@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 17:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 17:54 KST 델타 +20건 병합(5255→5275), 언급간선 +18, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 18:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 18:54 KST 델타 +20건 병합(5275→5295), 언급간선 +14, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 739,
+   "collected": 745,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3289,
+   "collected": 3300,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1109,
+   "collected": 1112,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -5808,19 +5808,19 @@
   },
   {
    "issue": "연금개혁",
-   "posts": 16,
+   "posts": 17,
    "platforms": {
-    "instagram": 11,
+    "instagram": 12,
     "facebook": 5
    },
    "stance": {
     "우려": 4,
-    "해설": 10,
+    "해설": 11,
     "찬성": 1,
     "반대": 1
    },
-   "likes_known": 8798,
-   "comments_known": 2214,
+   "likes_known": 8898,
+   "comments_known": 2219,
    "top": []
   },
   {
@@ -6027,17 +6027,18 @@
   },
   {
    "issue": "노란봉투법",
-   "posts": 9,
+   "posts": 10,
    "platforms": {
-    "instagram": 8,
+    "instagram": 9,
     "facebook": 1
    },
    "stance": {
     "해설": 7,
-    "우려": 2
+    "우려": 2,
+    "찬성": 1
    },
-   "likes_known": 8781,
-   "comments_known": 695,
+   "likes_known": 10281,
+   "comments_known": 731,
    "top": []
   },
   {
@@ -6664,16 +6665,18 @@
   },
   {
    "issue": "상속세",
-   "posts": 2,
+   "posts": 5,
    "platforms": {
-    "instagram": 2
+    "instagram": 2,
+    "threads": 3
    },
    "stance": {
     "반대": 1,
-    "해설": 1
+    "해설": 3,
+    "우려": 1
    },
-   "likes_known": 620,
-   "comments_known": 53,
+   "likes_known": 1037,
+   "comments_known": 62,
    "top": []
   },
   {
@@ -6823,45 +6826,55 @@
   },
   {
    "issue": "가상자산 과세",
-   "posts": 3,
+   "posts": 8,
    "platforms": {
     "facebook": 1,
-    "instagram": 1,
-    "threads": 1
+    "instagram": 5,
+    "threads": 2
    },
    "stance": {
-    "찬성": 1,
-    "반대": 1,
-    "해설": 1
+    "찬성": 2,
+    "반대": 2,
+    "해설": 2,
+    "우려": 2
    },
-   "likes_known": 0,
-   "comments_known": 0,
+   "likes_known": 3780,
+   "comments_known": 494,
    "top": []
   },
   {
    "issue": "반도체특별법",
-   "posts": 1,
+   "posts": 5,
    "platforms": {
-    "facebook": 1
+    "facebook": 3,
+    "instagram": 2
    },
    "stance": {
-    "우려": 1
+    "우려": 2,
+    "반대": 1,
+    "해설": 1,
+    "찬성": 1
    },
-   "likes_known": 0,
-   "comments_known": 0,
+   "likes_known": 1026,
+   "comments_known": 47,
    "top": []
   },
   {
    "issue": "의대증원·의료개혁",
-   "posts": 1,
+   "posts": 7,
    "platforms": {
-    "facebook": 1
+    "facebook": 2,
+    "instagram": 3,
+    "threads": 2
    },
    "stance": {
-    "찬성": 1
+    "찬성": 2,
+    "우려": 1,
+    "해설": 2,
+    "반대": 2
    },
-   "likes_known": 0,
-   "comments_known": 0,
+   "likes_known": 3504,
+   "comments_known": 346,
    "top": []
   }
  ],
@@ -96769,6 +96782,352 @@
    ],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-001",
+   "issue": "반도체특별법",
+   "platform": "facebook",
+   "author": "정의당",
+   "date": "2025-11-21",
+   "title": "반도체특별법 긴급 항의 그래픽",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 20,
+   "comments": 1,
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid0CwzbBAqDCFZeR2nmDte5vEqMwJ7EYCSW98uJnmRsZiyBNp6xdDTbRNT5zkL4odAKl",
+   "mentions": [
+    "정의당"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-002",
+   "issue": "반도체특별법",
+   "platform": "instagram",
+   "author": "미국주식 불스토리 (BULLSTORY)",
+   "date": "2026-01-29",
+   "title": "반도체특별법 본회의 통과 속보 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 790,
+   "comments": 31,
+   "url": "https://www.instagram.com/p/DUFim5AkmH5/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-003",
+   "issue": "가상자산 과세",
+   "platform": "instagram",
+   "author": "보수인사이트",
+   "date": "2026-08-01",
+   "title": "가상자산 과세 관련 비트코인 그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1400,
+   "comments": 260,
+   "url": "https://www.instagram.com/p/Dbf_3WJuXOa/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-004",
+   "issue": "가상자산 과세",
+   "platform": "instagram",
+   "author": "더불어민주당",
+   "date": "2026-11-04",
+   "title": "가상자산 과세 유예 정치 인포그래픽",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 380,
+   "comments": 180,
+   "url": "https://www.instagram.com/p/DfTaKRtj4-U/",
+   "mentions": [
+    "더불어민주당"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-005",
+   "issue": "가상자산 과세",
+   "platform": "instagram",
+   "author": "한동훈",
+   "date": "2026-09-16",
+   "title": "가상자산 과세 유예 주장 글 공유",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 2000,
+   "comments": 53,
+   "url": "https://www.instagram.com/p/DdVD4gWvAR5/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-006",
+   "issue": "의대증원·의료개혁",
+   "platform": "facebook",
+   "author": "김경태",
+   "date": "2026-11-12",
+   "title": "의대 정원 확대와 교육 지원 명목화 지적",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 110,
+   "comments": 13,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0uSw91kjLA9WYk4aX6HXRS3zZmwYtigFaFr8vUiwY4JtTiNjMswHXFSvemVP1RkUpl&id=100001650911343",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-007",
+   "issue": "의대증원·의료개혁",
+   "platform": "instagram",
+   "author": "자유의날개",
+   "date": "2026-01-02",
+   "title": "의과대학 정원 뉴스 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1900,
+   "comments": 300,
+   "url": "https://www.instagram.com/p/DTAkjHAE_ZZ/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-008",
+   "issue": "의대증원·의료개혁",
+   "platform": "threads",
+   "author": "인베인간",
+   "date": "2026-02-03",
+   "title": "의대 정원 확대 정책 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 85,
+   "comments": 3,
+   "url": "https://www.threads.com/@inveingan/post/DUS-OovEkv4",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-009",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "용혜인",
+   "date": "2025-08-25",
+   "title": "노란봉투법 본회의 표결 화면",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 1500,
+   "comments": 36,
+   "url": "https://www.instagram.com/p/DNwxbOXZGXj/",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-010",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "국민연금공단",
+   "date": "2025-12-19",
+   "title": "2026년 국민연금 개혁 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 100,
+   "comments": 5,
+   "url": "https://www.instagram.com/p/DSbCb78D6-2/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-011",
+   "issue": "반도체특별법",
+   "platform": "instagram",
+   "author": "뉴스레터 점선면",
+   "date": "2026-10-26",
+   "title": "반도체 초광역특구법 논란 캐러셀",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 120,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/De8MmVUk7Sh/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-012",
+   "issue": "반도체특별법",
+   "platform": "facebook",
+   "author": "한창민",
+   "date": "2025-12-05",
+   "title": "주52시간 예외 빠진 반도체특별법 기사 공유",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 96,
+   "comments": 7,
+   "url": "https://www.facebook.com/han.changmin.7/posts/pfbid02t57EYwVVQHH7ABMQxp5tHvSY5LFTBJoxc7mNLuG3htYs34F1eP8Dog6fZZUxuK3el",
+   "mentions": [
+    "매일노동뉴스"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-013",
+   "issue": "가상자산 과세",
+   "platform": "instagram",
+   "author": "투데이즈",
+   "date": "2026-09-20",
+   "title": "가상자산 과세 전 거래소 유인책·신고 시스템 필요",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DdfORSLkjof/",
+   "mentions": [
+    "국회예산정책처"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-014",
+   "issue": "가상자산 과세",
+   "platform": "threads",
+   "author": "스티븐™ w/머니챌린자",
+   "date": "2026-04-30",
+   "title": "국세청 가상자산 22% 과세 발표 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@ch.fichallenger/post/DXvba45Ezjp",
+   "mentions": [
+    "국세청",
+    "업비트",
+    "빗썸"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-015",
+   "issue": "의대증원·의료개혁",
+   "platform": "instagram",
+   "author": "정은경",
+   "date": "2025-12-02",
+   "title": "지역의사 양성 법적 기반 발표",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 1400,
+   "comments": 29,
+   "url": "https://www.instagram.com/reel/DRwvhUGEj8w/",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-016",
+   "issue": "의대증원·의료개혁",
+   "platform": "threads",
+   "author": "Ben쌤 • 공부 전략 공부 습관 컨설팅",
+   "date": "2026-03-12",
+   "title": "지역의사양성법 시행 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": 1,
+   "url": "https://www.threads.com/@withbenclass/post/DVyMsrmFKOn",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-017",
+   "issue": "의대증원·의료개혁",
+   "platform": "instagram",
+   "author": "김승용",
+   "date": "2026-02-12",
+   "title": "지역의사제 정책 비판 영상",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 7,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DUn0WwREt2u/",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-018",
+   "issue": "상속세",
+   "platform": "threads",
+   "author": "정오세무회계",
+   "date": "2026-04-06",
+   "title": "국세청 대형 베이커리카페 가업상속공제 점검",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 400,
+   "comments": 9,
+   "url": "https://www.threads.com/@noontax/post/DWys5Y_kgMX",
+   "mentions": [
+    "국세청"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-019",
+   "issue": "상속세",
+   "platform": "threads",
+   "author": "김현정 변호사",
+   "date": "2026-04-06",
+   "title": "주차장 가업상속공제 발언 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 14,
+   "comments": null,
+   "url": "https://www.threads.com/@hyunjoungkim_law/post/DWyhtT_Cbkb",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1854swarm-020",
+   "issue": "상속세",
+   "platform": "threads",
+   "author": "뉴스1(news1)",
+   "date": "2026-04-06",
+   "title": "꼼수 상속 막는다 가업상속공제 제외 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.threads.com/@news1korea/post/DWxuUEYEZjv",
+   "mentions": [
+    "뉴스1"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -132807,14 +133166,140 @@
    "platform": "facebook",
    "date": "2026-07-19",
    "url": "https://www.facebook.com/reel/28199339162991630/"
+  },
+  {
+   "from_": "정의당",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "facebook",
+   "date": "2025-11-21",
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid0CwzbBAqDCFZeR2nmDte5vEqMwJ7EYCSW98uJnmRsZiyBNp6xdDTbRNT5zkL4odAKl"
+  },
+  {
+   "from_": "미국주식 불스토리 (BULLSTORY)",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "instagram",
+   "date": "2026-01-29",
+   "url": "https://www.instagram.com/p/DUFim5AkmH5/"
+  },
+  {
+   "from_": "더불어민주당",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "가상자산 과세",
+   "platform": "instagram",
+   "date": "2026-11-04",
+   "url": "https://www.instagram.com/p/DfTaKRtj4-U/"
+  },
+  {
+   "from_": "용혜인",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "date": "2025-08-25",
+   "url": "https://www.instagram.com/p/DNwxbOXZGXj/"
+  },
+  {
+   "from_": "국민연금공단",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2025-12-19",
+   "url": "https://www.instagram.com/p/DSbCb78D6-2/"
+  },
+  {
+   "from_": "한창민",
+   "to": "매일노동뉴스",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "facebook",
+   "date": "2025-12-05",
+   "url": "https://www.facebook.com/han.changmin.7/posts/pfbid02t57EYwVVQHH7ABMQxp5tHvSY5LFTBJoxc7mNLuG3htYs34F1eP8Dog6fZZUxuK3el"
+  },
+  {
+   "from_": "투데이즈",
+   "to": "국회예산정책처",
+   "rel": "mentions",
+   "issue": "가상자산 과세",
+   "platform": "instagram",
+   "date": "2026-09-20",
+   "url": "https://www.instagram.com/p/DdfORSLkjof/"
+  },
+  {
+   "from_": "스티븐™ w/머니챌린자",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "가상자산 과세",
+   "platform": "threads",
+   "date": "2026-04-30",
+   "url": "https://www.threads.com/@ch.fichallenger/post/DXvba45Ezjp"
+  },
+  {
+   "from_": "스티븐™ w/머니챌린자",
+   "to": "업비트",
+   "rel": "mentions",
+   "issue": "가상자산 과세",
+   "platform": "threads",
+   "date": "2026-04-30",
+   "url": "https://www.threads.com/@ch.fichallenger/post/DXvba45Ezjp"
+  },
+  {
+   "from_": "스티븐™ w/머니챌린자",
+   "to": "빗썸",
+   "rel": "mentions",
+   "issue": "가상자산 과세",
+   "platform": "threads",
+   "date": "2026-04-30",
+   "url": "https://www.threads.com/@ch.fichallenger/post/DXvba45Ezjp"
+  },
+  {
+   "from_": "정은경",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "의대증원·의료개혁",
+   "platform": "instagram",
+   "date": "2025-12-02",
+   "url": "https://www.instagram.com/reel/DRwvhUGEj8w/"
+  },
+  {
+   "from_": "김승용",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "의대증원·의료개혁",
+   "platform": "instagram",
+   "date": "2026-02-12",
+   "url": "https://www.instagram.com/reel/DUn0WwREt2u/"
+  },
+  {
+   "from_": "정오세무회계",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "상속세",
+   "platform": "threads",
+   "date": "2026-04-06",
+   "url": "https://www.threads.com/@noontax/post/DWys5Y_kgMX"
+  },
+  {
+   "from_": "뉴스1(news1)",
+   "to": "뉴스1",
+   "rel": "mentions",
+   "issue": "상속세",
+   "platform": "threads",
+   "date": "2026-04-06",
+   "url": "https://www.threads.com/@news1korea/post/DWxuUEYEZjv"
   }
  ],
  "totals": {
-  "posts": 5275,
+  "posts": 5295,
   "channels": 12,
   "collecting": 4,
-  "edges": 4004,
-  "generatedAt": "2026-12-31 17:54 KST",
-  "last_delta_note": "2026-12-31 17:54 KST {'threads': 9, 'facebook': 9, 'instagram': 2} 신규 20건, 언급간선 +18, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4018,
+  "generatedAt": "2026-12-31 18:54 KST",
+  "last_delta_note": "2026-12-31 18:54 KST {'facebook': 3, 'instagram': 11, 'threads': 6} 신규 20건, 언급간선 +14, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
