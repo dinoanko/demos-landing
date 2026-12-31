@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2027-01-01 06:54 KST",
-  "total_rows": 3811,
+  "generatedAt": "2027-01-01 07:54 KST",
+  "total_rows": 3831,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 2916,
+   "현직-실무": 2936,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -32,15 +32,15 @@
     65
    ],
    [
+    "국토교통부",
+    64
+   ],
+   [
     "경상남도",
     64
    ],
    [
     "교육부",
-    61
-   ],
-   [
-    "국토교통부",
     61
    ],
    [
@@ -81,7 +81,7 @@
    ],
    [
     "문화체육관광부",
-    42
+    47
    ],
    [
     "농림축산식품부",
@@ -118,12 +118,12 @@
     64
    ],
    [
-    "교육부",
-    60
+    "국토교통부",
+    61
    ],
    [
-    "국토교통부",
-    58
+    "교육부",
+    60
    ],
    [
     "충청남도",
@@ -154,6 +154,10 @@
     48
    ],
    [
+    "문화체육관광부",
+    44
+   ],
+   [
     "공정거래위원회",
     42
    ],
@@ -166,17 +170,13 @@
     39
    ],
    [
-    "문화체육관광부",
-    39
-   ],
-   [
     "한국도로공사",
     39
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 3448,
-  "current_total": 3451
+  "current_with_source": 3468,
+  "current_total": 3471
  },
  "people": [
   {
@@ -45910,6 +45910,246 @@
    "contact": "",
    "note": "과장급 전보 인사 보도",
    "from_file": "2027-01-01-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박용민",
+   "org": "산업통상부",
+   "title": "국가기술표준원 표준정책과장",
+   "layer": "현직-실무",
+   "issue": "표준 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261211168500003",
+   "date": "2026-12-11",
+   "contact": "",
+   "note": "과장급 전보 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "배진석",
+   "org": "산업통상부",
+   "title": "국가기술표준원 제품안전정책과장",
+   "layer": "현직-실무",
+   "issue": "제품안전 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261211168500003",
+   "date": "2026-12-11",
+   "contact": "",
+   "note": "과장급 전보 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김정기",
+   "org": "산업통상부",
+   "title": "국가기술표준원 시험인증정책과장",
+   "layer": "현직-실무",
+   "issue": "시험인증 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261211168500003",
+   "date": "2026-12-11",
+   "contact": "",
+   "note": "과장급 전보 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김선아",
+   "org": "문화체육관광부",
+   "title": "문화미디어산업실 문화산업정책과장",
+   "layer": "현직-실무",
+   "issue": "문화산업 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261202027700005",
+   "date": "2026-12-02",
+   "contact": "",
+   "note": "국·과장급 전보 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김명진",
+   "org": "문화체육관광부",
+   "title": "문화미디어산업실 출판인쇄독서진흥과장",
+   "layer": "현직-실무",
+   "issue": "출판·인쇄·독서 진흥",
+   "source_url": "https://www.yna.co.kr/view/AKR20261202027700005",
+   "date": "2026-12-02",
+   "contact": "",
+   "note": "국·과장급 전보 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이규석",
+   "org": "문화체육관광부",
+   "title": "국민소통실 여론과장",
+   "layer": "현직-실무",
+   "issue": "여론·국민소통",
+   "source_url": "https://www.yna.co.kr/view/AKR20261202027700005",
+   "date": "2026-12-02",
+   "contact": "",
+   "note": "국·과장급 전보 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김명호",
+   "org": "문화체육관광부",
+   "title": "국민소통실 해외미디어협력과장",
+   "layer": "현직-실무",
+   "issue": "해외미디어 협력",
+   "source_url": "https://www.yna.co.kr/view/AKR20261202027700005",
+   "date": "2026-12-02",
+   "contact": "",
+   "note": "국·과장급 전보 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이명환",
+   "org": "문화체육관광부",
+   "title": "관광정책실 국민관광진흥과장",
+   "layer": "현직-실무",
+   "issue": "국민관광 진흥",
+   "source_url": "https://www.yna.co.kr/view/AKR20261202027700005",
+   "date": "2026-12-02",
+   "contact": "",
+   "note": "국·과장급 전보 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "좌명한",
+   "org": "국토교통부",
+   "title": "주택공급 통합지원센터 주택인허가지원과장",
+   "layer": "현직-실무",
+   "issue": "주택 인허가 지원",
+   "source_url": "https://www.yna.co.kr/view/AKR20261210173900003",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "과장급 전보 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박상민",
+   "org": "국토교통부",
+   "title": "국토정보정책과장",
+   "layer": "현직-실무",
+   "issue": "국토정보 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261210173900003",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "과장급 전보 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이상미",
+   "org": "국토교통부",
+   "title": "국토교통인재개발원 교육과장",
+   "layer": "현직-실무",
+   "issue": "국토교통 인재 교육",
+   "source_url": "https://www.yna.co.kr/view/AKR20261210173900003",
+   "date": "2026-12-10",
+   "contact": "",
+   "note": "과장급 전보 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김재용",
+   "org": "과학기술정보통신부",
+   "title": "혁신행정담당관",
+   "layer": "현직-실무",
+   "issue": "혁신행정",
+   "source_url": "http://m.inews24.com/v/2035743",
+   "date": "2026-12-09",
+   "contact": "",
+   "note": "과장급 전보 인사 보도(아이뉴스24)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김영혁",
+   "org": "산림청",
+   "title": "산림복지교육과장",
+   "layer": "현직-실무",
+   "issue": "산림복지·교육",
+   "source_url": "https://www.yna.co.kr/view/AKR20261220039500063",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "과장급 전보 인사 보도(연합뉴스) 12월21일자",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이준산",
+   "org": "산림청",
+   "title": "산림재난총괄과장",
+   "layer": "현직-실무",
+   "issue": "산림재난 총괄",
+   "source_url": "https://www.yna.co.kr/view/AKR20261220039500063",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "과장급 전보 인사 보도(연합뉴스) 12월21일자",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "전덕하",
+   "org": "산림청",
+   "title": "기획재정담당관",
+   "layer": "현직-실무",
+   "issue": "기획재정",
+   "source_url": "https://www.yna.co.kr/view/AKR20261220039500063",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "과장급 전보 인사 보도(연합뉴스) 12월21일자",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최서희",
+   "org": "산림청",
+   "title": "산림정책과장",
+   "layer": "현직-실무",
+   "issue": "산림 정책",
+   "source_url": "https://www.yna.co.kr/view/AKR20261220039500063",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "과장급 전보 인사 보도(연합뉴스) 12월21일자",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이민경",
+   "org": "질병관리청",
+   "title": "기획조정관실 국제협력담당관",
+   "layer": "현직-실무",
+   "issue": "국제협력",
+   "source_url": "https://www.yna.co.kr/view/AKR20261203172200530",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "과장급 승진 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤혜선",
+   "org": "질병관리청",
+   "title": "진단분석국 고위험병원체분석과장",
+   "layer": "현직-실무",
+   "issue": "고위험병원체 분석",
+   "source_url": "https://www.yna.co.kr/view/AKR20261203172200530",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "과장급 전보 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이지은",
+   "org": "질병관리청",
+   "title": "진단분석국 신종병원체분석과장",
+   "layer": "현직-실무",
+   "issue": "신종병원체 분석",
+   "source_url": "https://www.yna.co.kr/view/AKR20261203172200530",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "과장급 전보 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
+  },
+  {
+   "name": "오재욱",
+   "org": "질병관리청",
+   "title": "경남권질병대응센터 국립부산검역소장",
+   "layer": "현직-실무",
+   "issue": "부산 검역",
+   "source_url": "https://www.yna.co.kr/view/AKR20261203172200530",
+   "date": "2026-12-03",
+   "contact": "",
+   "note": "과장급 전보 인사 보도(연합뉴스)",
+   "from_file": "2027-01-01-0754swarm-govkol-rows.csv"
   }
  ]
 }
