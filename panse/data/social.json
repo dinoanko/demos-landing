@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 02:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 02:54 KST 델타 +20건 병합(5435→5455), 언급간선 +45, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 03:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 03:54 KST 델타 +20건 병합(5455→5475), 언급간선 +49, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 776,
+   "collected": 777,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3396,
+   "collected": 3407,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1145,
+   "collected": 1153,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -5809,19 +5809,19 @@
   },
   {
    "issue": "연금개혁",
-   "posts": 17,
+   "posts": 20,
    "platforms": {
-    "instagram": 12,
+    "instagram": 15,
     "facebook": 5
    },
    "stance": {
     "우려": 4,
-    "해설": 11,
-    "찬성": 1,
-    "반대": 1
+    "해설": 12,
+    "찬성": 2,
+    "반대": 2
    },
-   "likes_known": 8898,
-   "comments_known": 2219,
+   "likes_known": 12358,
+   "comments_known": 2285,
    "top": []
   },
   {
@@ -6158,17 +6158,18 @@
   },
   {
    "issue": "최저임금",
-   "posts": 17,
+   "posts": 18,
    "platforms": {
-    "instagram": 13,
+    "instagram": 14,
     "facebook": 1,
     "threads": 3
    },
    "stance": {
     "해설": 14,
-    "우려": 3
+    "우려": 3,
+    "반대": 1
    },
-   "likes_known": 57614,
+   "likes_known": 57620,
    "comments_known": 3220,
    "top": []
   },
@@ -6907,17 +6908,17 @@
   },
   {
    "issue": "상법 개정",
-   "posts": 2,
+   "posts": 3,
    "platforms": {
     "threads": 1,
-    "instagram": 1
+    "instagram": 2
    },
    "stance": {
-    "반대": 1,
+    "반대": 2,
     "해설": 1
    },
-   "likes_known": 16,
-   "comments_known": 0,
+   "likes_known": 3216,
+   "comments_known": 210,
    "top": []
   },
   {
@@ -7434,6 +7435,141 @@
    },
    "likes_known": 250,
    "comments_known": 2,
+   "top": []
+  },
+  {
+   "issue": "상법 개정 거부권",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 110,
+   "comments_known": 4,
+   "top": []
+  },
+  {
+   "issue": "상법 개정안",
+   "posts": 2,
+   "platforms": {
+    "instagram": 1,
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 35,
+   "comments_known": 8,
+   "top": []
+  },
+  {
+   "issue": "부동산 대출 규제",
+   "posts": 4,
+   "platforms": {
+    "instagram": 3,
+    "facebook": 1
+   },
+   "stance": {
+    "반대": 3,
+    "해설": 1
+   },
+   "likes_known": 52210,
+   "comments_known": 1367,
+   "top": []
+  },
+  {
+   "issue": "청년 주택대출 정책",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "반대": 1
+   },
+   "likes_known": 340,
+   "comments_known": 25,
+   "top": []
+  },
+  {
+   "issue": "정년연장 법안",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "반대": 1
+   },
+   "likes_known": 16,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "최저임금 차등적용",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 25,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "대형마트 의무휴업",
+   "posts": 2,
+   "platforms": {
+    "facebook": 1,
+    "instagram": 1
+   },
+   "stance": {
+    "반대": 1,
+    "해설": 1
+   },
+   "likes_known": 690,
+   "comments_known": 285,
+   "top": []
+  },
+  {
+   "issue": "여객자동차운수사업법 개정",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "찬성": 1
+   },
+   "likes_known": 110,
+   "comments_known": 12,
+   "top": []
+  },
+  {
+   "issue": "불법 택시 영업 규제",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "우려": 1
+   },
+   "likes_known": 26,
+   "comments_known": 22,
+   "top": []
+  },
+  {
+   "issue": "배달플랫폼 규제 법안",
+   "posts": 1,
+   "platforms": {
+    "threads": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 4,
+   "comments_known": 0,
    "top": []
   }
  ],
@@ -100581,6 +100717,395 @@
    ],
    "checked": "2027-01-01",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-001",
+   "issue": "상법 개정 거부권",
+   "platform": "instagram",
+   "author": "이인영",
+   "date": "2025-04-01",
+   "title": "한덕수 권한대행 상법 개정안 거부권 행사 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 110,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DH4oYUzBK_G/",
+   "mentions": [
+    "상법",
+    "한덕수"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-002",
+   "issue": "상법 개정",
+   "platform": "instagram",
+   "author": "표현의자유",
+   "date": "2025-08-24",
+   "title": "상법 개정안 노란봉투법보다 심각하다며 반대 경고 영상",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 3200,
+   "comments": 210,
+   "url": "https://www.instagram.com/reel/DNus5cxZHll/",
+   "mentions": [
+    "상법 개정",
+    "노란봉투법",
+    "이재명 정부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-003",
+   "issue": "상법 개정안",
+   "platform": "instagram",
+   "author": "연세대학교 법학연구회",
+   "date": "2025-04-08",
+   "title": "상법 개정안 법적 쟁점 검토 세미나 자료",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 25,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DILJPZsvVtz/",
+   "mentions": [
+    "상법 개정안",
+    "연세대학교 법학연구회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-004",
+   "issue": "상법 개정안",
+   "platform": "facebook",
+   "author": "John Park",
+   "date": "2025-07-03",
+   "title": "상법 개정안 주요 내용 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": 8,
+   "url": "https://www.facebook.com/john.park.56510/posts/pfbid02mxqXhFNDCpydxCU9iAdYFvY4A1MJd4934R9HSWttA1Y7eVi6CGHkkXm8tDQ36Kgil",
+   "mentions": [
+    "상법 개정안"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-005",
+   "issue": "부동산 대출 규제",
+   "platform": "instagram",
+   "author": "김은혜",
+   "date": "2026-08-13",
+   "title": "이재명 정부 부동산 대출 규제 비판 상임위 발언",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 48000,
+   "comments": 900,
+   "url": "https://www.instagram.com/reel/Db-Q-0zhjEg/",
+   "mentions": [
+    "김은혜",
+    "부동산 대출 규제",
+    "이재명 정부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-006",
+   "issue": "부동산 대출 규제",
+   "platform": "instagram",
+   "author": "김미애",
+   "date": "2026-12-07",
+   "title": "돈 없으면 거주 자유 없나 대출 규제 문제 제기",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 110,
+   "comments": 7,
+   "url": "https://www.instagram.com/reel/DgpbphXByfP/",
+   "mentions": [
+    "김미애",
+    "부동산 대출 규제"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-007",
+   "issue": "부동산 대출 규제",
+   "platform": "facebook",
+   "author": "나경원",
+   "date": "2026-07-20",
+   "title": "대통령 본인 거래와 대출 규제 허점 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 2000,
+   "comments": 250,
+   "url": "https://www.facebook.com/nakw1963/posts/pfbid0Y1pa5ofixV66oBzT84DLbtTwGfetNNRFgZy6Kt9zDVVrGKehbzspiRfGoNy6kXNl",
+   "mentions": [
+    "나경원",
+    "부동산 대출 규제",
+    "이재명"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-008",
+   "issue": "부동산 대출 규제",
+   "platform": "instagram",
+   "author": "월급쟁이부자들",
+   "date": "2025-06-28",
+   "title": "이재명 정부 첫 부동산 대책 대출 변화 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2100,
+   "comments": 210,
+   "url": "https://www.instagram.com/p/DLbfCdWzLy0/",
+   "mentions": [
+    "이재명 정부",
+    "부동산 대책",
+    "대출 규제"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-009",
+   "issue": "청년 주택대출 정책",
+   "platform": "facebook",
+   "author": "나경원",
+   "date": "2026-08-14",
+   "title": "청년미래홈대출과 아파트 주담대 한도 규제 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 340,
+   "comments": 25,
+   "url": "https://www.facebook.com/nakw1963/posts/pfbid026JrvWdABi8dhhS5MAyCzS2qwrgncBem2AwyoYojrVr4dudLnN2z6CLGZXD5fUUkyl",
+   "mentions": [
+    "나경원",
+    "청년미래홈대출",
+    "주택담보대출"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-010",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "김미애",
+   "date": "2025-10-31",
+   "title": "이재명 정부 연금개혁안 청년 의지 부족 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 220,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DQd9QJngajx/",
+   "mentions": [
+    "김미애",
+    "연금개혁",
+    "이재명 정부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-011",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "중앙일보",
+   "date": "2025-03-21",
+   "title": "국민연금 개혁 논쟁 보도 카드뉴스",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 440,
+   "comments": 49,
+   "url": "https://www.instagram.com/p/DHcg2rKN-7o/",
+   "mentions": [
+    "중앙일보",
+    "국민연금",
+    "연금개혁"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-012",
+   "issue": "정년연장 법안",
+   "platform": "facebook",
+   "author": "공희준",
+   "date": "2026-11-30",
+   "title": "법정 정년연장 법안 반대 선언",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 16,
+   "comments": 1,
+   "url": "https://www.facebook.com/kongheejoon/posts/pfbid034Zr8v2DsAwCQcLtQy3wqBXF5n62VM6wuz4zRjuSLU9KkRsj9meETJ1p5Y9SvhRLgl",
+   "mentions": [
+    "정년연장"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-013",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "박주민",
+   "date": "2025-01-26",
+   "title": "구조개혁 핑계로 연금개혁 무산 시도 중단 촉구",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 2800,
+   "comments": 17,
+   "url": "https://www.instagram.com/p/DFR6G--p1_E/",
+   "mentions": [
+    "박주민",
+    "연금개혁"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-014",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "author": "세종시소상공인연합회",
+   "date": "2026-07-28",
+   "title": "2027년 적용 최저임금안 이의제기서 제출",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 6,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DbUZo2mGOMR/",
+   "mentions": [
+    "소상공인연합회",
+    "세종시소상공인연합회",
+    "최저임금"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-015",
+   "issue": "최저임금 차등적용",
+   "platform": "facebook",
+   "author": "전호일",
+   "date": "2026-06-18",
+   "title": "최저임금 차등 적용 부결 성명",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 25,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0VupEMjGy1n5iMd5Ykw8sA9JAtMyC2h16sd2BDqppkqNwQAbsiGgBfNPPpapUL7Hkl&id=100001027177948",
+   "mentions": [
+    "최저임금",
+    "최저임금위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-016",
+   "issue": "대형마트 의무휴업",
+   "platform": "facebook",
+   "author": "이상규",
+   "date": "2026-03-14",
+   "title": "서울 대형마트 주말 의무휴업 규제 폐지 3단계 계획",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 200,
+   "comments": 35,
+   "url": "https://www.facebook.com/sklee76/posts/pfbid02WJVgFxqFGm9Umc4E6XUVXUGbmXFZ5Hd2PqtWrqV4aKCNGqsCjwKtryPARhcsXrxLl",
+   "mentions": [
+    "대형마트 의무휴업",
+    "서울특별시"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-017",
+   "issue": "대형마트 의무휴업",
+   "platform": "instagram",
+   "author": "매일경제 공식 계정",
+   "date": "2025-06-09",
+   "title": "대형마트 의무휴업 관련 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 490,
+   "comments": 250,
+   "url": "https://www.instagram.com/p/DKrLrPVRe4u/",
+   "mentions": [
+    "매일경제",
+    "대형마트 의무휴업",
+    "롯데마트"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-018",
+   "issue": "여객자동차운수사업법 개정",
+   "platform": "facebook",
+   "author": "안태준",
+   "date": "2026-05-08",
+   "title": "안태준 의원 발의 여객자동차운수사업법 일부개정안 홍보",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 110,
+   "comments": 12,
+   "url": "https://www.facebook.com/antagt/posts/pfbid02A4rBWbE1VZXifEdP5CoqxVMhh8xrHRp2yrkwRwzaz8v7MmLiA5EDdPsSVx3zsgfkl",
+   "mentions": [
+    "안태준",
+    "더불어민주당",
+    "여객자동차운수사업법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-019",
+   "issue": "불법 택시 영업 규제",
+   "platform": "facebook",
+   "author": "조선일보",
+   "date": "2025-12-31",
+   "title": "중국 플랫폼 불법 택시 영업 확산 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 26,
+   "comments": 22,
+   "url": "https://www.facebook.com/chosun/posts/pfbid02KKKgeFwWQP6bZZYXUxr8penyrmKdY4LprshMZvfqEbkxYUnAb6VRXmS2yBTav8DZl",
+   "mentions": [
+    "조선일보",
+    "불법 택시 영업"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0354swarm-020",
+   "issue": "배달플랫폼 규제 법안",
+   "platform": "threads",
+   "author": "알파고플러스",
+   "date": "2026-12-18",
+   "title": "배달플랫폼 우선배차 등 국회 법안 2건 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.threads.com/@sangju_0326/post/DhEnkdOkVyu",
+   "mentions": [
+    "배달의민족",
+    "쿠팡이츠",
+    "배달플랫폼 규제"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -138608,14 +139133,455 @@
    "platform": "facebook",
    "date": "2026-12-14",
    "url": "https://www.facebook.com/kmadoctorsnews/posts/pfbid02Kfiqk7FT5TBpN1fUZXCUzVU46bXFKXiAtR3soUP7CMW7oH7NbcntoAgeAqzToXjEl"
+  },
+  {
+   "from_": "이인영",
+   "to": "상법",
+   "rel": "mentions",
+   "issue": "상법 개정 거부권",
+   "platform": "instagram",
+   "date": "2025-04-01",
+   "url": "https://www.instagram.com/p/DH4oYUzBK_G/"
+  },
+  {
+   "from_": "이인영",
+   "to": "한덕수",
+   "rel": "mentions",
+   "issue": "상법 개정 거부권",
+   "platform": "instagram",
+   "date": "2025-04-01",
+   "url": "https://www.instagram.com/p/DH4oYUzBK_G/"
+  },
+  {
+   "from_": "표현의자유",
+   "to": "상법 개정",
+   "rel": "mentions",
+   "issue": "상법 개정",
+   "platform": "instagram",
+   "date": "2025-08-24",
+   "url": "https://www.instagram.com/reel/DNus5cxZHll/"
+  },
+  {
+   "from_": "표현의자유",
+   "to": "노란봉투법",
+   "rel": "mentions",
+   "issue": "상법 개정",
+   "platform": "instagram",
+   "date": "2025-08-24",
+   "url": "https://www.instagram.com/reel/DNus5cxZHll/"
+  },
+  {
+   "from_": "표현의자유",
+   "to": "이재명 정부",
+   "rel": "mentions",
+   "issue": "상법 개정",
+   "platform": "instagram",
+   "date": "2025-08-24",
+   "url": "https://www.instagram.com/reel/DNus5cxZHll/"
+  },
+  {
+   "from_": "연세대학교 법학연구회",
+   "to": "상법 개정안",
+   "rel": "mentions",
+   "issue": "상법 개정안",
+   "platform": "instagram",
+   "date": "2025-04-08",
+   "url": "https://www.instagram.com/p/DILJPZsvVtz/"
+  },
+  {
+   "from_": "연세대학교 법학연구회",
+   "to": "연세대학교 법학연구회",
+   "rel": "mentions",
+   "issue": "상법 개정안",
+   "platform": "instagram",
+   "date": "2025-04-08",
+   "url": "https://www.instagram.com/p/DILJPZsvVtz/"
+  },
+  {
+   "from_": "John Park",
+   "to": "상법 개정안",
+   "rel": "mentions",
+   "issue": "상법 개정안",
+   "platform": "facebook",
+   "date": "2025-07-03",
+   "url": "https://www.facebook.com/john.park.56510/posts/pfbid02mxqXhFNDCpydxCU9iAdYFvY4A1MJd4934R9HSWttA1Y7eVi6CGHkkXm8tDQ36Kgil"
+  },
+  {
+   "from_": "김은혜",
+   "to": "김은혜",
+   "rel": "mentions",
+   "issue": "부동산 대출 규제",
+   "platform": "instagram",
+   "date": "2026-08-13",
+   "url": "https://www.instagram.com/reel/Db-Q-0zhjEg/"
+  },
+  {
+   "from_": "김은혜",
+   "to": "부동산 대출 규제",
+   "rel": "mentions",
+   "issue": "부동산 대출 규제",
+   "platform": "instagram",
+   "date": "2026-08-13",
+   "url": "https://www.instagram.com/reel/Db-Q-0zhjEg/"
+  },
+  {
+   "from_": "김은혜",
+   "to": "이재명 정부",
+   "rel": "mentions",
+   "issue": "부동산 대출 규제",
+   "platform": "instagram",
+   "date": "2026-08-13",
+   "url": "https://www.instagram.com/reel/Db-Q-0zhjEg/"
+  },
+  {
+   "from_": "김미애",
+   "to": "김미애",
+   "rel": "mentions",
+   "issue": "부동산 대출 규제",
+   "platform": "instagram",
+   "date": "2026-12-07",
+   "url": "https://www.instagram.com/reel/DgpbphXByfP/"
+  },
+  {
+   "from_": "김미애",
+   "to": "부동산 대출 규제",
+   "rel": "mentions",
+   "issue": "부동산 대출 규제",
+   "platform": "instagram",
+   "date": "2026-12-07",
+   "url": "https://www.instagram.com/reel/DgpbphXByfP/"
+  },
+  {
+   "from_": "나경원",
+   "to": "나경원",
+   "rel": "mentions",
+   "issue": "부동산 대출 규제",
+   "platform": "facebook",
+   "date": "2026-07-20",
+   "url": "https://www.facebook.com/nakw1963/posts/pfbid0Y1pa5ofixV66oBzT84DLbtTwGfetNNRFgZy6Kt9zDVVrGKehbzspiRfGoNy6kXNl"
+  },
+  {
+   "from_": "나경원",
+   "to": "부동산 대출 규제",
+   "rel": "mentions",
+   "issue": "부동산 대출 규제",
+   "platform": "facebook",
+   "date": "2026-07-20",
+   "url": "https://www.facebook.com/nakw1963/posts/pfbid0Y1pa5ofixV66oBzT84DLbtTwGfetNNRFgZy6Kt9zDVVrGKehbzspiRfGoNy6kXNl"
+  },
+  {
+   "from_": "나경원",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "부동산 대출 규제",
+   "platform": "facebook",
+   "date": "2026-07-20",
+   "url": "https://www.facebook.com/nakw1963/posts/pfbid0Y1pa5ofixV66oBzT84DLbtTwGfetNNRFgZy6Kt9zDVVrGKehbzspiRfGoNy6kXNl"
+  },
+  {
+   "from_": "월급쟁이부자들",
+   "to": "이재명 정부",
+   "rel": "mentions",
+   "issue": "부동산 대출 규제",
+   "platform": "instagram",
+   "date": "2025-06-28",
+   "url": "https://www.instagram.com/p/DLbfCdWzLy0/"
+  },
+  {
+   "from_": "월급쟁이부자들",
+   "to": "부동산 대책",
+   "rel": "mentions",
+   "issue": "부동산 대출 규제",
+   "platform": "instagram",
+   "date": "2025-06-28",
+   "url": "https://www.instagram.com/p/DLbfCdWzLy0/"
+  },
+  {
+   "from_": "월급쟁이부자들",
+   "to": "대출 규제",
+   "rel": "mentions",
+   "issue": "부동산 대출 규제",
+   "platform": "instagram",
+   "date": "2025-06-28",
+   "url": "https://www.instagram.com/p/DLbfCdWzLy0/"
+  },
+  {
+   "from_": "나경원",
+   "to": "나경원",
+   "rel": "mentions",
+   "issue": "청년 주택대출 정책",
+   "platform": "facebook",
+   "date": "2026-08-14",
+   "url": "https://www.facebook.com/nakw1963/posts/pfbid026JrvWdABi8dhhS5MAyCzS2qwrgncBem2AwyoYojrVr4dudLnN2z6CLGZXD5fUUkyl"
+  },
+  {
+   "from_": "나경원",
+   "to": "청년미래홈대출",
+   "rel": "mentions",
+   "issue": "청년 주택대출 정책",
+   "platform": "facebook",
+   "date": "2026-08-14",
+   "url": "https://www.facebook.com/nakw1963/posts/pfbid026JrvWdABi8dhhS5MAyCzS2qwrgncBem2AwyoYojrVr4dudLnN2z6CLGZXD5fUUkyl"
+  },
+  {
+   "from_": "나경원",
+   "to": "주택담보대출",
+   "rel": "mentions",
+   "issue": "청년 주택대출 정책",
+   "platform": "facebook",
+   "date": "2026-08-14",
+   "url": "https://www.facebook.com/nakw1963/posts/pfbid026JrvWdABi8dhhS5MAyCzS2qwrgncBem2AwyoYojrVr4dudLnN2z6CLGZXD5fUUkyl"
+  },
+  {
+   "from_": "김미애",
+   "to": "김미애",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2025-10-31",
+   "url": "https://www.instagram.com/reel/DQd9QJngajx/"
+  },
+  {
+   "from_": "김미애",
+   "to": "연금개혁",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2025-10-31",
+   "url": "https://www.instagram.com/reel/DQd9QJngajx/"
+  },
+  {
+   "from_": "김미애",
+   "to": "이재명 정부",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2025-10-31",
+   "url": "https://www.instagram.com/reel/DQd9QJngajx/"
+  },
+  {
+   "from_": "중앙일보",
+   "to": "중앙일보",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2025-03-21",
+   "url": "https://www.instagram.com/p/DHcg2rKN-7o/"
+  },
+  {
+   "from_": "중앙일보",
+   "to": "국민연금",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2025-03-21",
+   "url": "https://www.instagram.com/p/DHcg2rKN-7o/"
+  },
+  {
+   "from_": "중앙일보",
+   "to": "연금개혁",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2025-03-21",
+   "url": "https://www.instagram.com/p/DHcg2rKN-7o/"
+  },
+  {
+   "from_": "공희준",
+   "to": "정년연장",
+   "rel": "mentions",
+   "issue": "정년연장 법안",
+   "platform": "facebook",
+   "date": "2026-11-30",
+   "url": "https://www.facebook.com/kongheejoon/posts/pfbid034Zr8v2DsAwCQcLtQy3wqBXF5n62VM6wuz4zRjuSLU9KkRsj9meETJ1p5Y9SvhRLgl"
+  },
+  {
+   "from_": "박주민",
+   "to": "박주민",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2025-01-26",
+   "url": "https://www.instagram.com/p/DFR6G--p1_E/"
+  },
+  {
+   "from_": "박주민",
+   "to": "연금개혁",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2025-01-26",
+   "url": "https://www.instagram.com/p/DFR6G--p1_E/"
+  },
+  {
+   "from_": "세종시소상공인연합회",
+   "to": "소상공인연합회",
+   "rel": "mentions",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "date": "2026-07-28",
+   "url": "https://www.instagram.com/p/DbUZo2mGOMR/"
+  },
+  {
+   "from_": "세종시소상공인연합회",
+   "to": "세종시소상공인연합회",
+   "rel": "mentions",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "date": "2026-07-28",
+   "url": "https://www.instagram.com/p/DbUZo2mGOMR/"
+  },
+  {
+   "from_": "세종시소상공인연합회",
+   "to": "최저임금",
+   "rel": "mentions",
+   "issue": "최저임금",
+   "platform": "instagram",
+   "date": "2026-07-28",
+   "url": "https://www.instagram.com/p/DbUZo2mGOMR/"
+  },
+  {
+   "from_": "전호일",
+   "to": "최저임금",
+   "rel": "mentions",
+   "issue": "최저임금 차등적용",
+   "platform": "facebook",
+   "date": "2026-06-18",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0VupEMjGy1n5iMd5Ykw8sA9JAtMyC2h16sd2BDqppkqNwQAbsiGgBfNPPpapUL7Hkl&id=100001027177948"
+  },
+  {
+   "from_": "전호일",
+   "to": "최저임금위원회",
+   "rel": "mentions",
+   "issue": "최저임금 차등적용",
+   "platform": "facebook",
+   "date": "2026-06-18",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0VupEMjGy1n5iMd5Ykw8sA9JAtMyC2h16sd2BDqppkqNwQAbsiGgBfNPPpapUL7Hkl&id=100001027177948"
+  },
+  {
+   "from_": "이상규",
+   "to": "대형마트 의무휴업",
+   "rel": "mentions",
+   "issue": "대형마트 의무휴업",
+   "platform": "facebook",
+   "date": "2026-03-14",
+   "url": "https://www.facebook.com/sklee76/posts/pfbid02WJVgFxqFGm9Umc4E6XUVXUGbmXFZ5Hd2PqtWrqV4aKCNGqsCjwKtryPARhcsXrxLl"
+  },
+  {
+   "from_": "이상규",
+   "to": "서울특별시",
+   "rel": "mentions",
+   "issue": "대형마트 의무휴업",
+   "platform": "facebook",
+   "date": "2026-03-14",
+   "url": "https://www.facebook.com/sklee76/posts/pfbid02WJVgFxqFGm9Umc4E6XUVXUGbmXFZ5Hd2PqtWrqV4aKCNGqsCjwKtryPARhcsXrxLl"
+  },
+  {
+   "from_": "매일경제 공식 계정",
+   "to": "매일경제",
+   "rel": "mentions",
+   "issue": "대형마트 의무휴업",
+   "platform": "instagram",
+   "date": "2025-06-09",
+   "url": "https://www.instagram.com/p/DKrLrPVRe4u/"
+  },
+  {
+   "from_": "매일경제 공식 계정",
+   "to": "대형마트 의무휴업",
+   "rel": "mentions",
+   "issue": "대형마트 의무휴업",
+   "platform": "instagram",
+   "date": "2025-06-09",
+   "url": "https://www.instagram.com/p/DKrLrPVRe4u/"
+  },
+  {
+   "from_": "매일경제 공식 계정",
+   "to": "롯데마트",
+   "rel": "mentions",
+   "issue": "대형마트 의무휴업",
+   "platform": "instagram",
+   "date": "2025-06-09",
+   "url": "https://www.instagram.com/p/DKrLrPVRe4u/"
+  },
+  {
+   "from_": "안태준",
+   "to": "안태준",
+   "rel": "mentions",
+   "issue": "여객자동차운수사업법 개정",
+   "platform": "facebook",
+   "date": "2026-05-08",
+   "url": "https://www.facebook.com/antagt/posts/pfbid02A4rBWbE1VZXifEdP5CoqxVMhh8xrHRp2yrkwRwzaz8v7MmLiA5EDdPsSVx3zsgfkl"
+  },
+  {
+   "from_": "안태준",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "여객자동차운수사업법 개정",
+   "platform": "facebook",
+   "date": "2026-05-08",
+   "url": "https://www.facebook.com/antagt/posts/pfbid02A4rBWbE1VZXifEdP5CoqxVMhh8xrHRp2yrkwRwzaz8v7MmLiA5EDdPsSVx3zsgfkl"
+  },
+  {
+   "from_": "안태준",
+   "to": "여객자동차운수사업법",
+   "rel": "mentions",
+   "issue": "여객자동차운수사업법 개정",
+   "platform": "facebook",
+   "date": "2026-05-08",
+   "url": "https://www.facebook.com/antagt/posts/pfbid02A4rBWbE1VZXifEdP5CoqxVMhh8xrHRp2yrkwRwzaz8v7MmLiA5EDdPsSVx3zsgfkl"
+  },
+  {
+   "from_": "조선일보",
+   "to": "조선일보",
+   "rel": "mentions",
+   "issue": "불법 택시 영업 규제",
+   "platform": "facebook",
+   "date": "2025-12-31",
+   "url": "https://www.facebook.com/chosun/posts/pfbid02KKKgeFwWQP6bZZYXUxr8penyrmKdY4LprshMZvfqEbkxYUnAb6VRXmS2yBTav8DZl"
+  },
+  {
+   "from_": "조선일보",
+   "to": "불법 택시 영업",
+   "rel": "mentions",
+   "issue": "불법 택시 영업 규제",
+   "platform": "facebook",
+   "date": "2025-12-31",
+   "url": "https://www.facebook.com/chosun/posts/pfbid02KKKgeFwWQP6bZZYXUxr8penyrmKdY4LprshMZvfqEbkxYUnAb6VRXmS2yBTav8DZl"
+  },
+  {
+   "from_": "알파고플러스",
+   "to": "배달의민족",
+   "rel": "mentions",
+   "issue": "배달플랫폼 규제 법안",
+   "platform": "threads",
+   "date": "2026-12-18",
+   "url": "https://www.threads.com/@sangju_0326/post/DhEnkdOkVyu"
+  },
+  {
+   "from_": "알파고플러스",
+   "to": "쿠팡이츠",
+   "rel": "mentions",
+   "issue": "배달플랫폼 규제 법안",
+   "platform": "threads",
+   "date": "2026-12-18",
+   "url": "https://www.threads.com/@sangju_0326/post/DhEnkdOkVyu"
+  },
+  {
+   "from_": "알파고플러스",
+   "to": "배달플랫폼 규제",
+   "rel": "mentions",
+   "issue": "배달플랫폼 규제 법안",
+   "platform": "threads",
+   "date": "2026-12-18",
+   "url": "https://www.threads.com/@sangju_0326/post/DhEnkdOkVyu"
   }
  ],
  "totals": {
-  "posts": 5455,
+  "posts": 5475,
   "channels": 12,
   "collecting": 4,
-  "edges": 4225,
-  "generatedAt": "2027-01-01 02:54 KST",
-  "last_delta_note": "2027-01-01 02:54 KST {'instagram': 11, 'facebook': 5, 'threads': 4} 신규 20건, 언급간선 +45, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4274,
+  "generatedAt": "2027-01-01 03:54 KST",
+  "last_delta_note": "2027-01-01 03:54 KST {'instagram': 11, 'facebook': 8, 'threads': 1} 신규 20건, 언급간선 +49, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
