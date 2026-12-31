@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 05:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 05:54 KST 델타 +20건 병합(5495→5515), 언급간선 +11, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 06:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 06:54 KST 델타 +20건 병합(5515→5535), 언급간선 +13, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 789,
+   "collected": 792,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3422,
+   "collected": 3434,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1166,
+   "collected": 1171,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -5351,16 +5351,16 @@
   },
   {
    "issue": "플랫폼 규제",
-   "posts": 16,
+   "posts": 17,
    "platforms": {
     "threads": 2,
     "facebook": 4,
-    "instagram": 10
+    "instagram": 11
    },
    "stance": {
     "우려": 3,
     "반대": 1,
-    "해설": 12
+    "해설": 13
    },
    "likes_known": 5980,
    "comments_known": 601,
@@ -6028,9 +6028,9 @@
   },
   {
    "issue": "노란봉투법",
-   "posts": 24,
+   "posts": 25,
    "platforms": {
-    "instagram": 13,
+    "instagram": 14,
     "facebook": 7,
     "threads": 4
    },
@@ -6038,10 +6038,10 @@
     "해설": 13,
     "우려": 4,
     "찬성": 3,
-    "반대": 4
+    "반대": 5
    },
-   "likes_known": 12043,
-   "comments_known": 972,
+   "likes_known": 13043,
+   "comments_known": 994,
    "top": []
   },
   {
@@ -6075,17 +6075,18 @@
   },
   {
    "issue": "상속세 개편",
-   "posts": 6,
+   "posts": 10,
    "platforms": {
-    "instagram": 3,
-    "threads": 3
+    "instagram": 5,
+    "threads": 4,
+    "facebook": 1
    },
    "stance": {
-    "해설": 5,
-    "우려": 1
+    "해설": 7,
+    "우려": 3
    },
-   "likes_known": 821,
-   "comments_known": 1,
+   "likes_known": 10121,
+   "comments_known": 322,
    "top": []
   },
   {
@@ -6146,19 +6147,19 @@
   },
   {
    "issue": "전세사기 특별법",
-   "posts": 18,
+   "posts": 21,
    "platforms": {
-    "facebook": 2,
-    "instagram": 10,
-    "threads": 6
+    "facebook": 3,
+    "instagram": 11,
+    "threads": 7
    },
    "stance": {
-    "해설": 14,
-    "우려": 2,
+    "해설": 16,
+    "우려": 3,
     "찬성": 2
    },
-   "likes_known": 4955,
-   "comments_known": 1144,
+   "likes_known": 5012,
+   "comments_known": 1147,
    "top": []
   },
   {
@@ -6913,14 +6914,15 @@
   },
   {
    "issue": "상법 개정",
-   "posts": 3,
+   "posts": 4,
    "platforms": {
     "threads": 1,
-    "instagram": 2
+    "instagram": 2,
+    "facebook": 1
    },
    "stance": {
     "반대": 2,
-    "해설": 1
+    "해설": 2
    },
    "likes_known": 3216,
    "comments_known": 210,
@@ -7622,6 +7624,64 @@
    },
    "likes_known": 204,
    "comments_known": 18,
+   "top": []
+  },
+  {
+   "issue": "반도체 특별법",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "우려": 1,
+    "해설": 1
+   },
+   "likes_known": 210,
+   "comments_known": 21,
+   "top": []
+  },
+  {
+   "issue": "정보통신망법 개정",
+   "posts": 4,
+   "platforms": {
+    "instagram": 3,
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 3,
+    "반대": 1
+   },
+   "likes_known": 1330,
+   "comments_known": 229,
+   "top": []
+  },
+  {
+   "issue": "디지털자산 기본법",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "기초연금 차등지급",
+   "posts": 3,
+   "platforms": {
+    "facebook": 1,
+    "threads": 1,
+    "instagram": 1
+   },
+   "stance": {
+    "반대": 1,
+    "해설": 2
+   },
+   "likes_known": 134,
+   "comments_known": 37,
    "top": []
   }
  ],
@@ -101832,6 +101892,347 @@
    "mentions": [],
    "checked": "2027-01-01",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-001",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "김태규",
+   "date": "2026-07-13",
+   "title": "국민의힘 김태규 노란봉투법 폐지 홍보 그래픽",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 1000,
+   "comments": 22,
+   "url": "https://www.instagram.com/p/Dauhl5tmT4y/",
+   "mentions": [
+    "김태규",
+    "국민의힘"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-002",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "author": "iissuuee",
+   "date": "2026-12-30",
+   "title": "공정위 네이버-두나무 합병 전면금지 결정 보도 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhkSBnKIku4/",
+   "mentions": [
+    "공정거래위원회",
+    "네이버",
+    "두나무",
+    "업비트"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-003",
+   "issue": "상법 개정",
+   "platform": "facebook",
+   "author": "CPA TOOL",
+   "date": "2026-12-16",
+   "title": "자사주 공시 두 유형 차이 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/2234052184132726/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-004",
+   "issue": "반도체 특별법",
+   "platform": "instagram",
+   "author": "모든연구소",
+   "date": "2026-12-29",
+   "title": "반도체 주52시간 예외 16번째 논의도 결론 없음 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhhHLFcR6LZ/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-005",
+   "issue": "반도체 특별법",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2026-12-09",
+   "title": "삼성 반도체 관련 인사이트 뉴스 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 210,
+   "comments": 21,
+   "url": "https://www.instagram.com/p/Dgt4de8pEtr/",
+   "mentions": [
+    "삼성"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-006",
+   "issue": "상속세 개편",
+   "platform": "instagram",
+   "author": "김태규",
+   "date": "2026-12-28",
+   "title": "아버지가 물려준 회사 왜 그만두고 싶을까, 상속·승계 부담 발언",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 9300,
+   "comments": 320,
+   "url": "https://www.instagram.com/reel/DhebesctleH/",
+   "mentions": [
+    "김태규"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-007",
+   "issue": "상속세 개편",
+   "platform": "facebook",
+   "author": "필요한 정보만 절세·금융·계산기",
+   "date": "2026-12-29",
+   "title": "2027 증여세·상속세 면제한도·세율 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.facebook.com/jun2314/posts/pfbid0PGyfw7NiDdgVgnhrQhg4gpZaSb8Ljc4W23E95GQGXqajCBr5VzUwcEtN3qdCghTkl",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-008",
+   "issue": "상속세 개편",
+   "platform": "threads",
+   "author": "꿀별",
+   "date": "2026-12-28",
+   "title": "2028년부터 저PBR 상장사 최대주주 주식 상속세 신규 규정 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@ggulbyeol1021/post/DhfVA5Okvas",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-009",
+   "issue": "상속세 개편",
+   "platform": "instagram",
+   "author": "뉴스100",
+   "date": "2026-11-25",
+   "title": "서울 아파트 상속 시 상속세 부담 사례 분석 카드뉴스",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgI79kzGyZy/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-010",
+   "issue": "정보통신망법 개정",
+   "platform": "instagram",
+   "author": "원성만",
+   "date": "2026-12-23",
+   "title": "정보통신망법 개정과 향후 전망 정보 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhSt4bxDuRD/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-011",
+   "issue": "정보통신망법 개정",
+   "platform": "instagram",
+   "author": "하오마루",
+   "date": "2026-12-16",
+   "title": "2026년 7월 7일 시행 정보통신망법 개정안 주요 변경사항 비교표",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dg_Yj-jIX3b/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-012",
+   "issue": "정보통신망법 개정",
+   "platform": "facebook",
+   "author": "황교안",
+   "date": "2026-07-08",
+   "title": "민주당 정보통신망법 개정 강행 비판 성명",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 400,
+   "comments": 19,
+   "url": "https://www.facebook.com/promisehwang/posts/pfbid0ZKjkoTAtBUQSj7AssxddZQmF3xcJ8GvQNUNhEgbwQRLWqiKXpxY8rNRhM6KAHnzhl",
+   "mentions": [
+    "황교안",
+    "더불어민주당"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-013",
+   "issue": "정보통신망법 개정",
+   "platform": "instagram",
+   "author": "정진권 변호사",
+   "date": "2026-07-06",
+   "title": "입틀막법으로 불리는 개정 정보통신망법 7월 7일 시행 요약",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 930,
+   "comments": 210,
+   "url": "https://www.instagram.com/p/Dac3tr-Epjw/",
+   "mentions": [
+    "정진권"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-014",
+   "issue": "디지털자산 기본법",
+   "platform": "instagram",
+   "author": "매일 카드뉴스",
+   "date": "2026-12-05",
+   "title": "디지털자산 기본법 핵심, 거래소 지분 상한 등 카드뉴스",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgkQSx3gW5N/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-015",
+   "issue": "기초연금 차등지급",
+   "platform": "facebook",
+   "author": "정의당",
+   "date": "2026-12-09",
+   "title": "기초연금 차등 지급 졸속 입법 중단 요구 그래픽",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 66,
+   "comments": 36,
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid023chjHif3rFezkLWGkjSfWScUt8evVCZHQLLEEbCZmkZAjWuqc9geFjhQ6kwyGLSjl",
+   "mentions": [
+    "정의당"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-016",
+   "issue": "기초연금 차등지급",
+   "platform": "threads",
+   "author": "하루의 조각들",
+   "date": "2026-12-23",
+   "title": "기초연금 하위 30% 인상 법안 안내 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@haru_jogakdeul/post/DhSlA_TgPk6",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-017",
+   "issue": "전세사기 특별법",
+   "platform": "instagram",
+   "author": "염태영",
+   "date": "2026-11-10",
+   "title": "전세사기 특별법, 국가가 피해보증금 3분의1 보장 신청 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 57,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DfkH91-kprO/",
+   "mentions": [
+    "염태영"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-018",
+   "issue": "전세사기 특별법",
+   "platform": "threads",
+   "author": "이슈캐스터",
+   "date": "2026-12-31",
+   "title": "대구 전세사기 120가구·50억원 규모와 특별법 언급 게시",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@solomonliner/post/DhmMxXdGoDI",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-019",
+   "issue": "기초연금 차등지급",
+   "platform": "instagram",
+   "author": "복지중개사",
+   "date": "2026-12-10",
+   "title": "기초연금 인상돼도 통장 그대로인 이유, 복지위 법안 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 68,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DgwWk9-xvuy/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0654swarm-020",
+   "issue": "전세사기 특별법",
+   "platform": "facebook",
+   "author": "집덕",
+   "date": "2026-12-04",
+   "title": "전세사기 특별법 변경사항 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/1698543522282817/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -140462,14 +140863,131 @@
    "platform": "threads",
    "date": "2026-12-29",
    "url": "https://www.threads.com/@hosunews/post/DhhRem0j6Di"
+  },
+  {
+   "from_": "김태규",
+   "to": "김태규",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "date": "2026-07-13",
+   "url": "https://www.instagram.com/p/Dauhl5tmT4y/"
+  },
+  {
+   "from_": "김태규",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "date": "2026-07-13",
+   "url": "https://www.instagram.com/p/Dauhl5tmT4y/"
+  },
+  {
+   "from_": "iissuuee",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/reel/DhkSBnKIku4/"
+  },
+  {
+   "from_": "iissuuee",
+   "to": "네이버",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/reel/DhkSBnKIku4/"
+  },
+  {
+   "from_": "iissuuee",
+   "to": "두나무",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/reel/DhkSBnKIku4/"
+  },
+  {
+   "from_": "iissuuee",
+   "to": "업비트",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-30",
+   "url": "https://www.instagram.com/reel/DhkSBnKIku4/"
+  },
+  {
+   "from_": "비즈니스 인사이트",
+   "to": "삼성",
+   "rel": "mentions",
+   "issue": "반도체 특별법",
+   "platform": "instagram",
+   "date": "2026-12-09",
+   "url": "https://www.instagram.com/p/Dgt4de8pEtr/"
+  },
+  {
+   "from_": "김태규",
+   "to": "김태규",
+   "rel": "mentions",
+   "issue": "상속세 개편",
+   "platform": "instagram",
+   "date": "2026-12-28",
+   "url": "https://www.instagram.com/reel/DhebesctleH/"
+  },
+  {
+   "from_": "황교안",
+   "to": "황교안",
+   "rel": "mentions",
+   "issue": "정보통신망법 개정",
+   "platform": "facebook",
+   "date": "2026-07-08",
+   "url": "https://www.facebook.com/promisehwang/posts/pfbid0ZKjkoTAtBUQSj7AssxddZQmF3xcJ8GvQNUNhEgbwQRLWqiKXpxY8rNRhM6KAHnzhl"
+  },
+  {
+   "from_": "황교안",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "정보통신망법 개정",
+   "platform": "facebook",
+   "date": "2026-07-08",
+   "url": "https://www.facebook.com/promisehwang/posts/pfbid0ZKjkoTAtBUQSj7AssxddZQmF3xcJ8GvQNUNhEgbwQRLWqiKXpxY8rNRhM6KAHnzhl"
+  },
+  {
+   "from_": "정진권 변호사",
+   "to": "정진권",
+   "rel": "mentions",
+   "issue": "정보통신망법 개정",
+   "platform": "instagram",
+   "date": "2026-07-06",
+   "url": "https://www.instagram.com/p/Dac3tr-Epjw/"
+  },
+  {
+   "from_": "정의당",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "기초연금 차등지급",
+   "platform": "facebook",
+   "date": "2026-12-09",
+   "url": "https://www.facebook.com/justiceKR/posts/pfbid023chjHif3rFezkLWGkjSfWScUt8evVCZHQLLEEbCZmkZAjWuqc9geFjhQ6kwyGLSjl"
+  },
+  {
+   "from_": "염태영",
+   "to": "염태영",
+   "rel": "mentions",
+   "issue": "전세사기 특별법",
+   "platform": "instagram",
+   "date": "2026-11-10",
+   "url": "https://www.instagram.com/p/DfkH91-kprO/"
   }
  ],
  "totals": {
-  "posts": 5515,
+  "posts": 5535,
   "channels": 12,
   "collecting": 4,
-  "edges": 4292,
-  "generatedAt": "2027-01-01 05:54 KST",
-  "last_delta_note": "2027-01-01 05:54 KST {'facebook': 6, 'threads': 8, 'instagram': 6} 신규 20건, 언급간선 +11, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4305,
+  "generatedAt": "2027-01-01 06:54 KST",
+  "last_delta_note": "2027-01-01 06:54 KST {'instagram': 12, 'facebook': 5, 'threads': 3} 신규 20건, 언급간선 +13, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
