@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 23:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 23:54 KST 델타 +20건 병합(5375→5395), 언급간선 +37, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 00:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 00:54 KST 델타 +20건 병합(5395→5415), 언급간선 +27, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 764,
+   "collected": 768,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3358,
+   "collected": 3372,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1135,
+   "collected": 1137,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -7056,6 +7056,141 @@
    },
    "likes_known": 2130,
    "comments_known": 293,
+   "top": []
+  },
+  {
+   "issue": "상속·증여세 공정화",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "찬성": 1
+   },
+   "likes_known": 170,
+   "comments_known": 6,
+   "top": []
+  },
+  {
+   "issue": "재건축초과이익환수제",
+   "posts": 3,
+   "platforms": {
+    "threads": 1,
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 2,
+    "우려": 1
+   },
+   "likes_known": 24,
+   "comments_known": 61,
+   "top": []
+  },
+  {
+   "issue": "주가누르기방지법",
+   "posts": 2,
+   "platforms": {
+    "threads": 2
+   },
+   "stance": {
+    "우려": 1,
+    "해설": 1
+   },
+   "likes_known": 23,
+   "comments_known": 4,
+   "top": []
+  },
+  {
+   "issue": "기업상속공제",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 2,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "개 식용 종식법",
+   "posts": 6,
+   "platforms": {
+    "instagram": 5,
+    "threads": 1
+   },
+   "stance": {
+    "해설": 6
+   },
+   "likes_known": 14231,
+   "comments_known": 1415,
+   "top": []
+  },
+  {
+   "issue": "동물보호법",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 3090,
+   "comments_known": 83,
+   "top": []
+  },
+  {
+   "issue": "개 식용 종식 특별법",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 11000,
+   "comments_known": 1300,
+   "top": []
+  },
+  {
+   "issue": "타다금지법",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 1,
+    "반대": 1
+   },
+   "likes_known": 232,
+   "comments_known": 13,
+   "top": []
+  },
+  {
+   "issue": "닥터나우 방지법",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "우려": 1
+   },
+   "likes_known": 11,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "카카오모빌리티 배차수수료 금지법",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 40,
+   "comments_known": 2,
    "top": []
   }
  ],
@@ -99074,6 +99209,373 @@
    ],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-001",
+   "issue": "상속·증여세 공정화",
+   "platform": "instagram",
+   "author": "이소영 중기부장관/국회의원",
+   "date": "2025-05-09",
+   "title": "상속·증여세 공정화 법안 제안",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 170,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/DJbQMz_Rxtd/",
+   "mentions": [
+    "이소영"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-002",
+   "issue": "재건축초과이익환수제",
+   "platform": "threads",
+   "author": "원페이퍼 부동산",
+   "date": "2026-12-11",
+   "title": "재초환 부담금 해설 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@onepaper___/post/DgycAFHkzA2",
+   "mentions": [
+    "재건축초과이익환수제"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-003",
+   "issue": "주가누르기방지법",
+   "platform": "threads",
+   "author": "청람ㅣ매거진",
+   "date": "2026-12-01",
+   "title": "주가누르기방지법 정부안 후퇴 비판",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 23,
+   "comments": 4,
+   "url": "https://www.threads.com/@blue_st0ne_/post/DgZxPl6EleS",
+   "mentions": [
+    "이소영",
+    "이훈기"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-004",
+   "issue": "주가누르기방지법",
+   "platform": "threads",
+   "author": "뉴스1(news1)",
+   "date": "2026-12-02",
+   "title": "주가누르기방지법 국회 통과 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@news1korea/post/Dgcjw6TEj3k",
+   "mentions": [
+    "국회",
+    "뉴스1"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-005",
+   "issue": "기업상속공제",
+   "platform": "instagram",
+   "author": "도파민픽",
+   "date": "2026-10-12",
+   "title": "기업상속공제 개편 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DeYSIL2EcqR/",
+   "mentions": [
+    "기업상속공제"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-006",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "author": "착한언니복덕방 l 서울 아파트•오피스텔",
+   "date": "2026-11-15",
+   "title": "재초환 제도 해설 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 12,
+   "comments": 7,
+   "url": "https://www.instagram.com/p/Dfwq4F8FMS8/",
+   "mentions": [
+    "재건축초과이익환수제"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-007",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "author": "열정피엠 | 부동산 코디네이터",
+   "date": "2026-12-10",
+   "title": "재건축 매수 재초환 리스크 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 12,
+   "comments": 53,
+   "url": "https://www.instagram.com/reel/Dgw6RM8T2pW/",
+   "mentions": [
+    "재건축초과이익환수제"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-008",
+   "issue": "개 식용 종식법",
+   "platform": "instagram",
+   "author": "무주군청",
+   "date": "2026-08-11",
+   "title": "개 식용 종식 정부 포스터",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 77,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/Db5IxSRxI1d/",
+   "mentions": [
+    "무주군청",
+    "농림축산식품부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-009",
+   "issue": "개 식용 종식법",
+   "platform": "instagram",
+   "author": "lensmag 렌즈매거진",
+   "date": "2026-07-01",
+   "title": "2027년 2월 개 식용 전면 금지 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3500,
+   "comments": 140,
+   "url": "https://www.instagram.com/p/DaQB-GbxFo6/",
+   "mentions": [
+    "개 식용 종식법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-010",
+   "issue": "개 식용 종식법",
+   "platform": "instagram",
+   "author": "데일리365",
+   "date": "2026-07-01",
+   "title": "개 식용 금지 시행 안내 그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8200,
+   "comments": 540,
+   "url": "https://www.instagram.com/p/DaPRt3RAcA9/",
+   "mentions": [
+    "개 식용 종식법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-011",
+   "issue": "개 식용 종식법",
+   "platform": "instagram",
+   "author": "지금핫플 | 국내외 핫플 | 최신뉴스 | 꿀팁",
+   "date": "2026-07-02",
+   "title": "2027년 개 식용 전면 금지 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2400,
+   "comments": 730,
+   "url": "https://www.instagram.com/p/DaSdyMPkuw9/",
+   "mentions": [
+    "개 식용 종식법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-012",
+   "issue": "개 식용 종식법",
+   "platform": "threads",
+   "author": "재린이엄마",
+   "date": "2026-12-10",
+   "title": "개 식용 종식법 시행 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@jaerini_mom/post/DgwebL3lKPg",
+   "mentions": [
+    "개 식용 종식법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-013",
+   "issue": "동물보호법",
+   "platform": "instagram",
+   "author": "D.C_Animal | Animal News | Dog & Cat",
+   "date": "2026-12-22",
+   "title": "2027년 동물보호 제도 강화 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 190,
+   "comments": 5,
+   "url": "https://www.instagram.com/p/DhP2uIimN4Y/",
+   "mentions": [
+    "동물보호법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-014",
+   "issue": "개 식용 종식 특별법",
+   "platform": "instagram",
+   "author": "ARTART | 아트아트",
+   "date": "2026-08-05",
+   "title": "개 식용 종식 특별법 유예기간 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11000,
+   "comments": 1300,
+   "url": "https://www.instagram.com/p/Dbpy_wnkZxX/",
+   "mentions": [
+    "국회",
+    "개 식용 종식 특별법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-015",
+   "issue": "동물보호법",
+   "platform": "instagram",
+   "author": "Secret Seoul",
+   "date": "2026-12-06",
+   "title": "동물보호법 7대 변경 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2900,
+   "comments": 78,
+   "url": "https://www.instagram.com/p/DgloABNkzbQ/",
+   "mentions": [
+    "동물보호법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-016",
+   "issue": "개 식용 종식법",
+   "platform": "instagram",
+   "author": "맘소통",
+   "date": "2026-07-05",
+   "title": "개 사육·도살·유통·판매 전면 금지 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 54,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DaZbQgAxtBC/",
+   "mentions": [
+    "개 식용 종식법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-017",
+   "issue": "타다금지법",
+   "platform": "instagram",
+   "author": "오늘의 판례",
+   "date": "2026-11-04",
+   "title": "타다 서비스 흥망과 규제 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DfTcVTPGZsK/",
+   "mentions": [
+    "타다"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-018",
+   "issue": "타다금지법",
+   "platform": "instagram",
+   "author": "원희룡",
+   "date": "2025-03-26",
+   "title": "타다 금지 민주당 반성 촉구",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 230,
+   "comments": 13,
+   "url": "https://www.instagram.com/reel/DHpPSOQhyv3/",
+   "mentions": [
+    "원희룡",
+    "더불어민주당",
+    "타다"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-019",
+   "issue": "닥터나우 방지법",
+   "platform": "facebook",
+   "author": "이성봉",
+   "date": "2025-12-29",
+   "title": "닥터나우 방지법 논쟁 풍자 만평",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 11,
+   "comments": 1,
+   "url": "https://www.facebook.com/bongbongbase/posts/pfbid02Ao1BGpZ1qztFhSyt5WPXt4v52V1V7h1LKZaRe5ku19LV8zwTYnUL8PpA2gRAENNZl",
+   "mentions": [
+    "닥터나우"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0054swarm-020",
+   "issue": "카카오모빌리티 배차수수료 금지법",
+   "platform": "facebook",
+   "author": "고제열",
+   "date": "2026-02-02",
+   "title": "카카오모빌리티 배차사업 수수료 금지법 통과 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 40,
+   "comments": 2,
+   "url": "https://www.facebook.com/kobagsa/posts/pfbid0zfdmSrYgZw4e8rVv42ye7TKVqdUM2ar5J6sSy4ufz27RhADhSBNwoLWGayQGiL1l",
+   "mentions": [
+    "박용갑",
+    "카카오모빌리티"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -136120,14 +136622,257 @@
    "platform": "instagram",
    "date": "2025-12-02",
    "url": "https://www.instagram.com/p/DRvlXK3E5k7/"
+  },
+  {
+   "from_": "이소영 중기부장관/국회의원",
+   "to": "이소영",
+   "rel": "mentions",
+   "issue": "상속·증여세 공정화",
+   "platform": "instagram",
+   "date": "2025-05-09",
+   "url": "https://www.instagram.com/p/DJbQMz_Rxtd/"
+  },
+  {
+   "from_": "원페이퍼 부동산",
+   "to": "재건축초과이익환수제",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "threads",
+   "date": "2026-12-11",
+   "url": "https://www.threads.com/@onepaper___/post/DgycAFHkzA2"
+  },
+  {
+   "from_": "청람ㅣ매거진",
+   "to": "이소영",
+   "rel": "mentions",
+   "issue": "주가누르기방지법",
+   "platform": "threads",
+   "date": "2026-12-01",
+   "url": "https://www.threads.com/@blue_st0ne_/post/DgZxPl6EleS"
+  },
+  {
+   "from_": "청람ㅣ매거진",
+   "to": "이훈기",
+   "rel": "mentions",
+   "issue": "주가누르기방지법",
+   "platform": "threads",
+   "date": "2026-12-01",
+   "url": "https://www.threads.com/@blue_st0ne_/post/DgZxPl6EleS"
+  },
+  {
+   "from_": "뉴스1(news1)",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "주가누르기방지법",
+   "platform": "threads",
+   "date": "2026-12-02",
+   "url": "https://www.threads.com/@news1korea/post/Dgcjw6TEj3k"
+  },
+  {
+   "from_": "뉴스1(news1)",
+   "to": "뉴스1",
+   "rel": "mentions",
+   "issue": "주가누르기방지법",
+   "platform": "threads",
+   "date": "2026-12-02",
+   "url": "https://www.threads.com/@news1korea/post/Dgcjw6TEj3k"
+  },
+  {
+   "from_": "도파민픽",
+   "to": "기업상속공제",
+   "rel": "mentions",
+   "issue": "기업상속공제",
+   "platform": "instagram",
+   "date": "2026-10-12",
+   "url": "https://www.instagram.com/reel/DeYSIL2EcqR/"
+  },
+  {
+   "from_": "착한언니복덕방 l 서울 아파트•오피스텔",
+   "to": "재건축초과이익환수제",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "date": "2026-11-15",
+   "url": "https://www.instagram.com/p/Dfwq4F8FMS8/"
+  },
+  {
+   "from_": "열정피엠 | 부동산 코디네이터",
+   "to": "재건축초과이익환수제",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "date": "2026-12-10",
+   "url": "https://www.instagram.com/reel/Dgw6RM8T2pW/"
+  },
+  {
+   "from_": "무주군청",
+   "to": "무주군청",
+   "rel": "mentions",
+   "issue": "개 식용 종식법",
+   "platform": "instagram",
+   "date": "2026-08-11",
+   "url": "https://www.instagram.com/p/Db5IxSRxI1d/"
+  },
+  {
+   "from_": "무주군청",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "개 식용 종식법",
+   "platform": "instagram",
+   "date": "2026-08-11",
+   "url": "https://www.instagram.com/p/Db5IxSRxI1d/"
+  },
+  {
+   "from_": "lensmag 렌즈매거진",
+   "to": "개 식용 종식법",
+   "rel": "mentions",
+   "issue": "개 식용 종식법",
+   "platform": "instagram",
+   "date": "2026-07-01",
+   "url": "https://www.instagram.com/p/DaQB-GbxFo6/"
+  },
+  {
+   "from_": "데일리365",
+   "to": "개 식용 종식법",
+   "rel": "mentions",
+   "issue": "개 식용 종식법",
+   "platform": "instagram",
+   "date": "2026-07-01",
+   "url": "https://www.instagram.com/p/DaPRt3RAcA9/"
+  },
+  {
+   "from_": "지금핫플 | 국내외 핫플 | 최신뉴스 | 꿀팁",
+   "to": "개 식용 종식법",
+   "rel": "mentions",
+   "issue": "개 식용 종식법",
+   "platform": "instagram",
+   "date": "2026-07-02",
+   "url": "https://www.instagram.com/p/DaSdyMPkuw9/"
+  },
+  {
+   "from_": "재린이엄마",
+   "to": "개 식용 종식법",
+   "rel": "mentions",
+   "issue": "개 식용 종식법",
+   "platform": "threads",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@jaerini_mom/post/DgwebL3lKPg"
+  },
+  {
+   "from_": "D.C_Animal | Animal News | Dog & Cat",
+   "to": "동물보호법",
+   "rel": "mentions",
+   "issue": "동물보호법",
+   "platform": "instagram",
+   "date": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhP2uIimN4Y/"
+  },
+  {
+   "from_": "ARTART | 아트아트",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "개 식용 종식 특별법",
+   "platform": "instagram",
+   "date": "2026-08-05",
+   "url": "https://www.instagram.com/p/Dbpy_wnkZxX/"
+  },
+  {
+   "from_": "ARTART | 아트아트",
+   "to": "개 식용 종식 특별법",
+   "rel": "mentions",
+   "issue": "개 식용 종식 특별법",
+   "platform": "instagram",
+   "date": "2026-08-05",
+   "url": "https://www.instagram.com/p/Dbpy_wnkZxX/"
+  },
+  {
+   "from_": "Secret Seoul",
+   "to": "동물보호법",
+   "rel": "mentions",
+   "issue": "동물보호법",
+   "platform": "instagram",
+   "date": "2026-12-06",
+   "url": "https://www.instagram.com/p/DgloABNkzbQ/"
+  },
+  {
+   "from_": "맘소통",
+   "to": "개 식용 종식법",
+   "rel": "mentions",
+   "issue": "개 식용 종식법",
+   "platform": "instagram",
+   "date": "2026-07-05",
+   "url": "https://www.instagram.com/p/DaZbQgAxtBC/"
+  },
+  {
+   "from_": "오늘의 판례",
+   "to": "타다",
+   "rel": "mentions",
+   "issue": "타다금지법",
+   "platform": "instagram",
+   "date": "2026-11-04",
+   "url": "https://www.instagram.com/reel/DfTcVTPGZsK/"
+  },
+  {
+   "from_": "원희룡",
+   "to": "원희룡",
+   "rel": "mentions",
+   "issue": "타다금지법",
+   "platform": "instagram",
+   "date": "2025-03-26",
+   "url": "https://www.instagram.com/reel/DHpPSOQhyv3/"
+  },
+  {
+   "from_": "원희룡",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "타다금지법",
+   "platform": "instagram",
+   "date": "2025-03-26",
+   "url": "https://www.instagram.com/reel/DHpPSOQhyv3/"
+  },
+  {
+   "from_": "원희룡",
+   "to": "타다",
+   "rel": "mentions",
+   "issue": "타다금지법",
+   "platform": "instagram",
+   "date": "2025-03-26",
+   "url": "https://www.instagram.com/reel/DHpPSOQhyv3/"
+  },
+  {
+   "from_": "이성봉",
+   "to": "닥터나우",
+   "rel": "mentions",
+   "issue": "닥터나우 방지법",
+   "platform": "facebook",
+   "date": "2025-12-29",
+   "url": "https://www.facebook.com/bongbongbase/posts/pfbid02Ao1BGpZ1qztFhSyt5WPXt4v52V1V7h1LKZaRe5ku19LV8zwTYnUL8PpA2gRAENNZl"
+  },
+  {
+   "from_": "고제열",
+   "to": "박용갑",
+   "rel": "mentions",
+   "issue": "카카오모빌리티 배차수수료 금지법",
+   "platform": "facebook",
+   "date": "2026-02-02",
+   "url": "https://www.facebook.com/kobagsa/posts/pfbid0zfdmSrYgZw4e8rVv42ye7TKVqdUM2ar5J6sSy4ufz27RhADhSBNwoLWGayQGiL1l"
+  },
+  {
+   "from_": "고제열",
+   "to": "카카오모빌리티",
+   "rel": "mentions",
+   "issue": "카카오모빌리티 배차수수료 금지법",
+   "platform": "facebook",
+   "date": "2026-02-02",
+   "url": "https://www.facebook.com/kobagsa/posts/pfbid0zfdmSrYgZw4e8rVv42ye7TKVqdUM2ar5J6sSy4ufz27RhADhSBNwoLWGayQGiL1l"
   }
  ],
  "totals": {
-  "posts": 5395,
+  "posts": 5415,
   "channels": 12,
   "collecting": 4,
-  "edges": 4116,
-  "generatedAt": "2026-12-31 23:54 KST",
-  "last_delta_note": "2026-12-31 23:54 KST {'threads': 2, 'facebook': 4, 'instagram': 14} 신규 20건, 언급간선 +37, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4143,
+  "generatedAt": "2027-01-01 00:54 KST",
+  "last_delta_note": "2027-01-01 00:54 KST {'instagram': 14, 'threads': 4, 'facebook': 2} 신규 20건, 언급간선 +27, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
