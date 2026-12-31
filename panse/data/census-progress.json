@@ -1,15 +1,15 @@
 {
- "generatedAt": "2027-01-01 06:58 KST",
+ "generatedAt": "2027-01-01 07:54 KST",
  "orgsTotal": 13247,
  "websiteHeld": 4452,
  "status": {
   "완료": 91,
-  "대기": 8753,
+  "심층부분-재순회대기": 472,
   "채널부분-재순회대기": 163,
   "배정": 53,
-  "심층부분-재순회대기": 469,
   "채널조사완료-심층대기": 2,
-  "주소확보-순회대기": 3716
+  "대기": 8753,
+  "주소확보-순회대기": 3713
  },
  "addressConfirmedNew": 197,
  "channelsConfirmedPassed": 753,
@@ -4481,5 +4481,27 @@
    "주소확보-순회대기": 3716
   },
   "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
+ },
+ "swarm0754_0101": {
+  "org_hosts": 3,
+  "org_hosts_attempted": 3,
+  "org_candidate_rows": 9,
+  "org_date_empty": 4,
+  "social_delta": 20,
+  "social_total": 5555,
+  "social_dup_rejected": 79,
+  "govkol_delta": 20,
+  "govkol_total": 3831,
+  "approval_pending": 0,
+  "new_hosts": 3,
+  "six_pair_delta": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "note": "주소확보 층 3곳(rank6121 종교자유정책연구원·6164 창의공학교육협회·6173 청소년행복재단) 제목 대조 전부 성공 후보 9행(날짜 빈칸 4), 완료 91 유지 주소확보 3716->3713·심층부분 469->472(분모 13,247). 다음 주소확보 비JAMS rank6194 파라미타청소년연합회부터. 정부KOL 20행 신규(문체부5·산림청4·질병관리청4·산업통상부3·국토교통부3·과기정통부1). 소셜 +20 중복 후보 79건 반려."
  }
 }
