@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 20:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 20:54 KST 델타 +20건 병합(5315→5335), 언급간선 +6, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 21:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 21:54 KST 델타 +20건 병합(5335→5355), 언급간선 +20, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 756,
+   "collected": 757,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3322,
+   "collected": 3336,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1119,
+   "collected": 1124,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -177,9 +177,9 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 349,
+   "posts": 352,
    "platforms": {
-    "instagram": 168,
+    "instagram": 171,
     "threads": 98,
     "facebook": 78,
     "youtube": 5
@@ -188,14 +188,14 @@
     "neutral": 45,
     "concern": 10,
     "against": 1,
-    "우려": 38,
-    "해설": 240,
+    "우려": 39,
+    "해설": 242,
     "반대": 2,
     "찬성": 12,
     "중립": 1
    },
-   "likes_known": 45976,
-   "comments_known": 3761,
+   "likes_known": 46009,
+   "comments_known": 3763,
    "top": [
     {
      "id": "soc-0008",
@@ -392,10 +392,10 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 234,
+   "posts": 240,
    "platforms": {
-    "instagram": 156,
-    "facebook": 47,
+    "instagram": 160,
+    "facebook": 49,
     "threads": 30,
     "youtube": 1
    },
@@ -403,13 +403,13 @@
     "neutral": 18,
     "concern": 21,
     "찬성": 6,
-    "해설": 98,
-    "우려": 86,
+    "해설": 102,
+    "우려": 88,
     "중립": 4,
     "반대": 1
    },
-   "likes_known": 157061,
-   "comments_known": 22677,
+   "likes_known": 157103,
+   "comments_known": 22682,
    "top": [
     {
      "id": "soc-0026",
@@ -624,10 +624,10 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 164,
+   "posts": 169,
    "platforms": {
-    "instagram": 98,
-    "facebook": 42,
+    "instagram": 101,
+    "facebook": 44,
     "threads": 21,
     "youtube": 3
    },
@@ -636,15 +636,15 @@
     "neutral": 7,
     "concern": 9,
     "against": 6,
-    "반대": 5,
-    "해설": 72,
-    "찬성": 25,
+    "반대": 6,
+    "해설": 74,
+    "찬성": 27,
     "explain": 5,
     "우려": 22,
     "중립": 3
    },
-   "likes_known": 34684,
-   "comments_known": 2770,
+   "likes_known": 35035,
+   "comments_known": 2848,
    "top": [
     {
      "id": "soc-2054-022",
@@ -5742,20 +5742,20 @@
   },
   {
    "issue": "노란봉투법·노동조합법",
-   "posts": 77,
+   "posts": 83,
    "platforms": {
-    "facebook": 15,
-    "instagram": 50,
-    "threads": 12
+    "facebook": 16,
+    "instagram": 54,
+    "threads": 13
    },
    "stance": {
-    "해설": 52,
+    "해설": 57,
     "찬성": 8,
     "우려": 11,
-    "반대": 6
+    "반대": 7
    },
-   "likes_known": 38239,
-   "comments_known": 2371,
+   "likes_known": 38302,
+   "comments_known": 2377,
    "top": []
   },
   {
@@ -97921,6 +97921,358 @@
    "mentions": [],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-001",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "모두의연구소 공식",
+   "date": "2025-11-05",
+   "title": "AI 기본법 2026년 시행·과태료 최대 3천만원 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 30,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DQrLSnPjwpg/",
+   "mentions": [
+    "모두의연구소"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-002",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "서진호",
+   "date": "2026-11-12",
+   "title": "AI 기본법 시행·최소 1년 계도기간 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DfoRtAaIxsy/",
+   "mentions": [
+    "과학기술정보통신부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-003",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "알룰노트",
+   "date": "2026-11-30",
+   "title": "AI 기본법 먼저 처벌받는 행위 경고 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgXHAKBE4aY/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-004",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "instagram",
+   "author": "헤이언니 | 실화·미스터리·사건사고",
+   "date": "2025-08-25",
+   "title": "노란봉투법(노동조합법 개정) 쟁점 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DNw_XELZLm3/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-005",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "facebook",
+   "author": "법무법인 로고스",
+   "date": "2026-10-13",
+   "title": "노란봉투법 집행정지 6건 서울행정법원 결정 분석",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/lawlogos/posts/pfbid0o16FhrKrc1jYLXjUCuKR9mqPSVj2JqfNBV7qiYVjbJUTzNJ3B8NUAHqSsLpqcknfl",
+   "mentions": [
+    "법무법인 로고스",
+    "서울행정법원"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-006",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "instagram",
+   "author": "변호샤들",
+   "date": "2025-09-16",
+   "title": "원청도 사용자인가, 노란봉투법이 바꾼 것 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DOp_SEMEunt/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-007",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "threads",
+   "author": "박수영",
+   "date": "2026-04-23",
+   "title": "노란봉투법 참사, 이재명의 입법살인 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 11,
+   "comments": 2,
+   "url": "https://www.threads.com/@_sooyoung_park/post/DXeDFM4EQgd",
+   "mentions": [
+    "박수영",
+    "이재명"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-008",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "instagram",
+   "author": "김미애",
+   "date": "2026-06-18",
+   "title": "노란봉투법 시행 100일 현장 목소리 포럼",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 46,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DZuaDudEcgx/",
+   "mentions": [
+    "김미애"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-009",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "instagram",
+   "author": "Jaewoo Park",
+   "date": "2025-12-29",
+   "title": "개정 노동조합법 노동쟁의 범위 확대·2026-03-10 시행 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DSz9dHGksCW/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-010",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "author": "백선민",
+   "date": "2025-12-16",
+   "title": "개인정보 유출 시 매출 10% 과징금 법안소위 통과 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 13,
+   "comments": null,
+   "url": "https://www.facebook.com/sunmin60/posts/pfbid02EoQMKLGXFnrdBCdguKRv9fTrLjuPGzKGemrnDwC8TyRbKN9ZMpVU1nSxknNdFZYPl",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-011",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "클라우다이크",
+   "date": "2026-10-08",
+   "title": "2026-09-11 시행 개인정보보호법 개정 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 5,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DeOClUBGVfU/",
+   "mentions": [
+    "클라우다이크"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-012",
+   "issue": "개인정보/정보보호",
+   "platform": "facebook",
+   "author": "Ray ChanKeun Park",
+   "date": "2025-12-16",
+   "title": "개인정보 유출 과징금 매출 최대 10% 기사 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 11,
+   "comments": null,
+   "url": "https://www.facebook.com/ray.blueengine/posts/pfbid032RTMHmjxiovB4ZDn2axec2F5CBUqjiAtD4m2rB6Y1bfkqXvTjaGxKzdpw75bvs7gl",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-013",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "법무법인 청출 | 기업법무 | 공정거래 | 형사 | 입찰 | 건설부동산",
+   "date": "2026-11-24",
+   "title": "개인정보 유출 제재 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 9,
+   "comments": 3,
+   "url": "https://www.instagram.com/reel/DgHcAC-xQNs/",
+   "mentions": [
+    "법무법인 청출"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-014",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "송경희",
+   "date": "2026-09-11",
+   "title": "개인정보 보호법 개정 주요내용(2026-09-11 시행) 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DdJTgjAD8FZ/",
+   "mentions": [
+    "개인정보보호위원회",
+    "송경희"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-015",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "author": "현지원 | 대외활동",
+   "date": "2026-11-14",
+   "title": "2026년 9월 시행 개인정보보호 과징금 강화 논란 해설",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfuU7GKmf76/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-016",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "author": "김희정",
+   "date": "2026-01-30",
+   "title": "카카오택시 부당 수수료 금지 여객자동차운수사업법 개정 본회의 통과",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 330,
+   "comments": 77,
+   "url": "https://www.facebook.com/khjkorea1/posts/pfbid0qAWbLuxEjGEuy2t56A9ohsBQ1yJDrh1CrFRXndFMCrSG9xA3mB2L9NyQpMAqA6Al",
+   "mentions": [
+    "김희정",
+    "카카오택시",
+    "국토교통부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-017",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "서울시배달구 | 배달장사 1등 공식파트너",
+   "date": "2026-11-05",
+   "title": "배달앱 수수료 규제·국회·배민 쟁점 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DfWjbj6hN26/",
+   "mentions": [
+    "배민"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-018",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "장지화",
+   "date": "2025-08-16",
+   "title": "배민규제법·온라인 플랫폼 수수료 상한제 서명 캠페인",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 15,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DNaZkjJR8oG/",
+   "mentions": [
+    "진보당",
+    "배민"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-019",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "author": "오늘부터 오터하세요",
+   "date": "2026-12-17",
+   "title": "배민·쿠팡이츠 과징금 6,319억원과 수수료 상한 15% 법안 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhCWwsdDkyY/",
+   "mentions": [
+    "공정거래위원회",
+    "배민",
+    "쿠팡이츠"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-2154swarm-020",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "author": "Taehun Moon",
+   "date": "2026-10-27",
+   "title": "온라인플랫폼법 배달 수수료 상한 반대 캠페인",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 5,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02JKHLUTCAQyuSEUxbzf2ajtKH6ewC5BESJoJbSzyXVL6otiGyyukgpTvHKwpNWxQJl&id=61584462783021",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -134229,14 +134581,194 @@
    "platform": "instagram",
    "date": "2026-12-17",
    "url": "https://www.instagram.com/p/DhCpUm6Mi3T/"
+  },
+  {
+   "from_": "모두의연구소 공식",
+   "to": "모두의연구소",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2025-11-05",
+   "url": "https://www.instagram.com/p/DQrLSnPjwpg/"
+  },
+  {
+   "from_": "서진호",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "date": "2026-11-12",
+   "url": "https://www.instagram.com/p/DfoRtAaIxsy/"
+  },
+  {
+   "from_": "법무법인 로고스",
+   "to": "법무법인 로고스",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "facebook",
+   "date": "2026-10-13",
+   "url": "https://www.facebook.com/lawlogos/posts/pfbid0o16FhrKrc1jYLXjUCuKR9mqPSVj2JqfNBV7qiYVjbJUTzNJ3B8NUAHqSsLpqcknfl"
+  },
+  {
+   "from_": "법무법인 로고스",
+   "to": "서울행정법원",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "facebook",
+   "date": "2026-10-13",
+   "url": "https://www.facebook.com/lawlogos/posts/pfbid0o16FhrKrc1jYLXjUCuKR9mqPSVj2JqfNBV7qiYVjbJUTzNJ3B8NUAHqSsLpqcknfl"
+  },
+  {
+   "from_": "박수영",
+   "to": "박수영",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "threads",
+   "date": "2026-04-23",
+   "url": "https://www.threads.com/@_sooyoung_park/post/DXeDFM4EQgd"
+  },
+  {
+   "from_": "박수영",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "threads",
+   "date": "2026-04-23",
+   "url": "https://www.threads.com/@_sooyoung_park/post/DXeDFM4EQgd"
+  },
+  {
+   "from_": "김미애",
+   "to": "김미애",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "instagram",
+   "date": "2026-06-18",
+   "url": "https://www.instagram.com/p/DZuaDudEcgx/"
+  },
+  {
+   "from_": "클라우다이크",
+   "to": "클라우다이크",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-10-08",
+   "url": "https://www.instagram.com/p/DeOClUBGVfU/"
+  },
+  {
+   "from_": "법무법인 청출 | 기업법무 | 공정거래 | 형사 | 입찰 | 건설부동산",
+   "to": "법무법인 청출",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-11-24",
+   "url": "https://www.instagram.com/reel/DgHcAC-xQNs/"
+  },
+  {
+   "from_": "송경희",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-09-11",
+   "url": "https://www.instagram.com/p/DdJTgjAD8FZ/"
+  },
+  {
+   "from_": "송경희",
+   "to": "송경희",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "instagram",
+   "date": "2026-09-11",
+   "url": "https://www.instagram.com/p/DdJTgjAD8FZ/"
+  },
+  {
+   "from_": "김희정",
+   "to": "김희정",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-01-30",
+   "url": "https://www.facebook.com/khjkorea1/posts/pfbid0qAWbLuxEjGEuy2t56A9ohsBQ1yJDrh1CrFRXndFMCrSG9xA3mB2L9NyQpMAqA6Al"
+  },
+  {
+   "from_": "김희정",
+   "to": "카카오택시",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-01-30",
+   "url": "https://www.facebook.com/khjkorea1/posts/pfbid0qAWbLuxEjGEuy2t56A9ohsBQ1yJDrh1CrFRXndFMCrSG9xA3mB2L9NyQpMAqA6Al"
+  },
+  {
+   "from_": "김희정",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "facebook",
+   "date": "2026-01-30",
+   "url": "https://www.facebook.com/khjkorea1/posts/pfbid0qAWbLuxEjGEuy2t56A9ohsBQ1yJDrh1CrFRXndFMCrSG9xA3mB2L9NyQpMAqA6Al"
+  },
+  {
+   "from_": "서울시배달구 | 배달장사 1등 공식파트너",
+   "to": "배민",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-11-05",
+   "url": "https://www.instagram.com/reel/DfWjbj6hN26/"
+  },
+  {
+   "from_": "장지화",
+   "to": "진보당",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2025-08-16",
+   "url": "https://www.instagram.com/p/DNaZkjJR8oG/"
+  },
+  {
+   "from_": "장지화",
+   "to": "배민",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2025-08-16",
+   "url": "https://www.instagram.com/p/DNaZkjJR8oG/"
+  },
+  {
+   "from_": "오늘부터 오터하세요",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/p/DhCWwsdDkyY/"
+  },
+  {
+   "from_": "오늘부터 오터하세요",
+   "to": "배민",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/p/DhCWwsdDkyY/"
+  },
+  {
+   "from_": "오늘부터 오터하세요",
+   "to": "쿠팡이츠",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-17",
+   "url": "https://www.instagram.com/p/DhCWwsdDkyY/"
   }
  ],
  "totals": {
-  "posts": 5335,
+  "posts": 5355,
   "channels": 12,
   "collecting": 4,
-  "edges": 4034,
-  "generatedAt": "2026-12-31 20:54 KST",
-  "last_delta_note": "2026-12-31 20:54 KST {'instagram': 12, 'facebook': 3, 'threads': 5} 신규 20건, 언급간선 +6, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4054,
+  "generatedAt": "2026-12-31 21:54 KST",
+  "last_delta_note": "2026-12-31 21:54 KST {'instagram': 14, 'facebook': 5, 'threads': 1} 신규 20건, 언급간선 +20, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
