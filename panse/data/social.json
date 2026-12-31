@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 15:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 15:54 KST 델타 +20건 병합(5215→5235), 언급간선 +10, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 16:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 16:54 KST 델타 +20건 병합(5235→5235), 언급간선 +9, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 726,
+   "collected": 730,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3278,
+   "collected": 3287,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1094,
+   "collected": 1100,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 137,
+   "collected": 138,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -177,11 +177,11 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 348,
+   "posts": 349,
    "platforms": {
     "instagram": 168,
     "threads": 98,
-    "facebook": 77,
+    "facebook": 78,
     "youtube": 5
    },
    "stance": {
@@ -189,7 +189,7 @@
     "concern": 10,
     "against": 1,
     "우려": 38,
-    "해설": 239,
+    "해설": 240,
     "반대": 2,
     "찬성": 12,
     "중립": 1
@@ -5108,17 +5108,17 @@
   },
   {
    "issue": "개인정보",
-   "posts": 27,
+   "posts": 28,
    "platforms": {
     "youtube": 6,
     "instagram": 15,
     "threads": 3,
-    "facebook": 3
+    "facebook": 4
    },
    "stance": {
     "concern": 5,
     "neutral": 1,
-    "우려": 11,
+    "우려": 12,
     "반대": 1,
     "해설": 9
    },
@@ -5808,14 +5808,14 @@
   },
   {
    "issue": "연금개혁",
-   "posts": 10,
+   "posts": 12,
    "platforms": {
-    "instagram": 9,
+    "instagram": 11,
     "facebook": 1
    },
    "stance": {
-    "우려": 2,
-    "해설": 7,
+    "우려": 3,
+    "해설": 8,
     "찬성": 1
    },
    "likes_known": 8798,
@@ -6026,13 +6026,14 @@
   },
   {
    "issue": "노란봉투법",
-   "posts": 8,
+   "posts": 9,
    "platforms": {
-    "instagram": 8
+    "instagram": 8,
+    "facebook": 1
    },
    "stance": {
     "해설": 7,
-    "우려": 1
+    "우려": 2
    },
    "likes_known": 8781,
    "comments_known": 695,
@@ -6776,6 +6777,40 @@
    },
    "stance": {
     "우려": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "재건축",
+   "posts": 7,
+   "platforms": {
+    "instagram": 3,
+    "facebook": 2,
+    "threads": 1,
+    "youtube": 1
+   },
+   "stance": {
+    "해설": 2,
+    "우려": 3,
+    "반대": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "스테이블코인/디지털자산법",
+   "posts": 8,
+   "platforms": {
+    "threads": 3,
+    "instagram": 4,
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 4,
+    "우려": 4
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -95995,6 +96030,343 @@
    "mentions": [],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-001",
+   "issue": "AI 기본법",
+   "platform": "facebook",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-12-29",
+   "title": "AI 기본법 교육 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/korea.ai.law/posts/pfbid0SdNXKroYicT4eQFg8Hh3amWCH7rfxk9AucKvcuZ8fPxUySr8ZrbbCgqxdhny1haTl",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-002",
+   "issue": "개인정보",
+   "platform": "facebook",
+   "author": "노컷뉴스",
+   "date": "2026-06-11",
+   "title": "쿠팡 개인정보 유출 3,755만 명 알림",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/nocutnews/posts/pfbid0D2sUZA158aajMWucrMCsnujHGyXAY9beXRNg8WPNNBdeovd1KY5MWT6oMXYPsag9l",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-003",
+   "issue": "노란봉투법",
+   "platform": "facebook",
+   "author": "김성남",
+   "date": "2026-04-23",
+   "title": "노란봉투법 일러스트 게시물",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Gsry9dMtztnxqow954B9yw5LJ8czeq326xZYsQbgtBTaZv73qDuosYKFC3tLfQT3l&id=100005226664413",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-004",
+   "issue": "재건축",
+   "platform": "instagram",
+   "author": "플스포 김동호",
+   "date": "2026-11-12",
+   "title": "재건축 초과이익 환수제 1분 설명",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfogJwLkcjx/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-005",
+   "issue": "재건축",
+   "platform": "facebook",
+   "author": "Joo Sooho",
+   "date": "2026-11-07",
+   "title": "재건축 초과이익 환수로 주택공급 위축 보도 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/sooho.choo.1/posts/pfbid02LKhuCZ4DyKEazLPQVuJCUCw91gEXk5pn4f8XvgS24xQGzLBcJDrfyFXqBgMsHks1l",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-006",
+   "issue": "재건축",
+   "platform": "instagram",
+   "author": "스뉴SNEW",
+   "date": "2026-11-08",
+   "title": "재건축 초과이익 환수제 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dfd-PRNE-6m/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-007",
+   "issue": "재건축",
+   "platform": "facebook",
+   "author": "연합뉴스 TV",
+   "date": "2026-11-17",
+   "title": "오세훈 재건축 초과이익 환수 관련 발언 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/YONHAPNEWSTV/posts/pfbid02RvcUa1zFTqnRSnL5AdFX4eeDuaccNjP8PQS52KDJ51fJrAnvWbefQS6cEAPqyHGSl",
+   "mentions": [
+    "오세훈"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-008",
+   "issue": "재건축",
+   "platform": "instagram",
+   "author": "얼마집",
+   "date": "2026-12-19",
+   "title": "재건축 초과이익 환수 반대 삭발 시위",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhIK_fRG-p2/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-009",
+   "issue": "재건축",
+   "platform": "threads",
+   "author": "stella",
+   "date": "2026-11-30",
+   "title": "재건축 초과이익 환수 부담금 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@mars_stella_/post/DgWFJVAkxmi",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-010",
+   "issue": "재건축",
+   "platform": "youtube",
+   "author": "KBS 뉴스",
+   "date": "2026-12-28",
+   "title": "5조 재초환 부담금 강남권 첫 부과 임박…서울시 재검토 촉구 반발",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=g0kNocAPLd4",
+   "mentions": [
+    "오세훈",
+    "전국재건축정비사업조합연대"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-011",
+   "issue": "스테이블코인/디지털자산법",
+   "platform": "threads",
+   "author": "아저씨",
+   "date": "2026-12-10",
+   "title": "유동수 의원 디지털자산법·거래소 지분제한 소개",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@1984_dong/post/DgxGwwcmuyl",
+   "mentions": [
+    "유동수"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-012",
+   "issue": "스테이블코인/디지털자산법",
+   "platform": "instagram",
+   "author": "김기동",
+   "date": "2026-12-29",
+   "title": "디지털자산기본법안 해설 강의",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhhdeYzJihi/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-013",
+   "issue": "스테이블코인/디지털자산법",
+   "platform": "instagram",
+   "author": "알파경제",
+   "date": "2026-12-04",
+   "title": "유동수 의원 디지털자산기본법 발언 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DghPXNPvxlp/",
+   "mentions": [
+    "유동수"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-014",
+   "issue": "스테이블코인/디지털자산법",
+   "platform": "instagram",
+   "author": "코인덕",
+   "date": "2026-11-29",
+   "title": "박민규 의원 거래소 지분제한 위헌 주장 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgTYqS5GXaZ/",
+   "mentions": [
+    "박민규"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-015",
+   "issue": "스테이블코인/디지털자산법",
+   "platform": "instagram",
+   "author": "차앤권 법률사무소",
+   "date": "2026-12-04",
+   "title": "거래소 지분 20% 제한과 독립적 검토 필요성",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dggn4WTlV8L/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-016",
+   "issue": "스테이블코인/디지털자산법",
+   "platform": "facebook",
+   "author": "대한민국 금융위원회",
+   "date": "2026-11-27",
+   "title": "디지털자산 관련 보도 설명자료",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/fsckorea/posts/pfbid02eHN39Gr6dWqJ3GU5rfwPsCxdRyj3BgDgQc5JLeuPaYKZgWWjJAKR8NLdKTpPbkujl",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-017",
+   "issue": "스테이블코인/디지털자산법",
+   "platform": "threads",
+   "author": "뉴스1",
+   "date": "2026-12-03",
+   "title": "디지털자산법 국회 초기 마찰 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@news1korea/post/DgermN5Easn",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-018",
+   "issue": "스테이블코인/디지털자산법",
+   "platform": "threads",
+   "author": "LEESANGAH",
+   "date": "2026-12-05",
+   "title": "디지털자산법 공청회·거래소 대주주 제한 논의",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@leesangah18/post/DgjdCN8IBBi",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-019",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "생활꿀통",
+   "date": "2026-12-14",
+   "title": "국민연금 보험료 인상 소식",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dg6AlfsEbjs/",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1654swarm-020",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "author": "지금24",
+   "date": "2026-12-04",
+   "title": "2027년 국민연금 달라지는 점 총정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DghK6HJBfBu/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -131790,14 +132162,95 @@
    "platform": "instagram",
    "date": "2026-12-19",
    "url": "https://www.instagram.com/p/DhIY6mrk54F/"
+  },
+  {
+   "from_": "노컷뉴스",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "facebook",
+   "date": "2026-06-11",
+   "url": "https://www.facebook.com/nocutnews/posts/pfbid0D2sUZA158aajMWucrMCsnujHGyXAY9beXRNg8WPNNBdeovd1KY5MWT6oMXYPsag9l"
+  },
+  {
+   "from_": "연합뉴스 TV",
+   "to": "오세훈",
+   "rel": "mentions",
+   "issue": "재건축",
+   "platform": "facebook",
+   "date": "2026-11-17",
+   "url": "https://www.facebook.com/YONHAPNEWSTV/posts/pfbid02RvcUa1zFTqnRSnL5AdFX4eeDuaccNjP8PQS52KDJ51fJrAnvWbefQS6cEAPqyHGSl"
+  },
+  {
+   "from_": "KBS 뉴스",
+   "to": "오세훈",
+   "rel": "mentions",
+   "issue": "재건축",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=g0kNocAPLd4"
+  },
+  {
+   "from_": "KBS 뉴스",
+   "to": "전국재건축정비사업조합연대",
+   "rel": "mentions",
+   "issue": "재건축",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=g0kNocAPLd4"
+  },
+  {
+   "from_": "아저씨",
+   "to": "유동수",
+   "rel": "mentions",
+   "issue": "스테이블코인/디지털자산법",
+   "platform": "threads",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@1984_dong/post/DgxGwwcmuyl"
+  },
+  {
+   "from_": "알파경제",
+   "to": "유동수",
+   "rel": "mentions",
+   "issue": "스테이블코인/디지털자산법",
+   "platform": "instagram",
+   "date": "2026-12-04",
+   "url": "https://www.instagram.com/reel/DghPXNPvxlp/"
+  },
+  {
+   "from_": "코인덕",
+   "to": "박민규",
+   "rel": "mentions",
+   "issue": "스테이블코인/디지털자산법",
+   "platform": "instagram",
+   "date": "2026-11-29",
+   "url": "https://www.instagram.com/p/DgTYqS5GXaZ/"
+  },
+  {
+   "from_": "대한민국 금융위원회",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "스테이블코인/디지털자산법",
+   "platform": "facebook",
+   "date": "2026-11-27",
+   "url": "https://www.facebook.com/fsckorea/posts/pfbid02eHN39Gr6dWqJ3GU5rfwPsCxdRyj3BgDgQc5JLeuPaYKZgWWjJAKR8NLdKTpPbkujl"
+  },
+  {
+   "from_": "생활꿀통",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁",
+   "platform": "instagram",
+   "date": "2026-12-14",
+   "url": "https://www.instagram.com/p/Dg6AlfsEbjs/"
   }
  ],
  "totals": {
-  "posts": 5235,
+  "posts": 5255,
   "channels": 12,
   "collecting": 4,
-  "edges": 3977,
-  "generatedAt": "2026-12-31 15:54 KST",
-  "last_delta_note": "2026-12-31 15:54 KST {'facebook': 3, 'instagram': 13, 'threads': 4} 신규 20건, 언급간선 +10, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3986,
+  "generatedAt": "2026-12-31 16:54 KST",
+  "last_delta_note": "2026-12-31 16:54 KST {'facebook': 6, 'instagram': 9, 'threads': 4, 'youtube': 1} 신규 20건, 언급간선 +9, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
