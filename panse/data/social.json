@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31 12:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 12:54 KST 델타 +20건 병합(5155→5175), 언급간선 +14, 막힘 8채널 유지.",
+ "generatedAt": "2026-12-31 13:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2026-12-31 13:54 KST 델타 +20건 병합(5175→5195), 언급간선 +13, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 713,
+   "collected": 716,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3245,
+   "collected": 3256,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1080,
+   "collected": 1086,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -102,10 +102,10 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 304,
+   "posts": 306,
    "platforms": {
-    "facebook": 73,
-    "instagram": 183,
+    "facebook": 74,
+    "instagram": 184,
     "threads": 39,
     "youtube": 9
    },
@@ -114,14 +114,14 @@
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 128,
+    "해설": 130,
     "우려": 74,
     "반대": 8,
     "찬성": 14,
     "중립": 1
    },
-   "likes_known": 39783,
-   "comments_known": 4046,
+   "likes_known": 39851,
+   "comments_known": 4048,
    "top": [
     {
      "id": "soc-2914",
@@ -177,10 +177,10 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 338,
+   "posts": 340,
    "platforms": {
-    "instagram": 164,
-    "threads": 94,
+    "instagram": 165,
+    "threads": 95,
     "facebook": 75,
     "youtube": 5
    },
@@ -189,7 +189,7 @@
     "concern": 10,
     "against": 1,
     "우려": 37,
-    "해설": 230,
+    "해설": 232,
     "반대": 2,
     "찬성": 12,
     "중립": 1
@@ -5108,21 +5108,21 @@
   },
   {
    "issue": "개인정보",
-   "posts": 25,
+   "posts": 27,
    "platforms": {
     "youtube": 6,
-    "instagram": 14,
+    "instagram": 15,
     "threads": 3,
-    "facebook": 2
+    "facebook": 3
    },
    "stance": {
     "concern": 5,
     "neutral": 1,
-    "우려": 10,
+    "우려": 11,
     "반대": 1,
-    "해설": 8
+    "해설": 9
    },
-   "likes_known": 7330,
+   "likes_known": 7332,
    "comments_known": 674,
    "top": [
     {
@@ -5350,19 +5350,19 @@
   },
   {
    "issue": "플랫폼 규제",
-   "posts": 14,
+   "posts": 16,
    "platforms": {
     "threads": 2,
-    "facebook": 3,
-    "instagram": 9
+    "facebook": 4,
+    "instagram": 10
    },
    "stance": {
-    "우려": 2,
+    "우려": 3,
     "반대": 1,
-    "해설": 11
+    "해설": 12
    },
-   "likes_known": 5779,
-   "comments_known": 561,
+   "likes_known": 5980,
+   "comments_known": 601,
    "top": [
     {
      "id": "delta-0454-020",
@@ -6678,6 +6678,90 @@
    },
    "likes_known": 1,
    "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "금융소비자",
+   "posts": 2,
+   "platforms": {
+    "instagram": 1,
+    "facebook": 1
+   },
+   "stance": {
+    "우려": 1,
+    "해설": 1
+   },
+   "likes_known": 11,
+   "comments_known": 3,
+   "top": []
+  },
+  {
+   "issue": "부동산/주택",
+   "posts": 2,
+   "platforms": {
+    "instagram": 1,
+    "threads": 1
+   },
+   "stance": {
+    "해설": 1,
+    "반대": 1
+   },
+   "likes_known": 148,
+   "comments_known": 10,
+   "top": []
+  },
+  {
+   "issue": "에너지/원전",
+   "posts": 2,
+   "platforms": {
+    "instagram": 1,
+    "threads": 1
+   },
+   "stance": {
+    "반대": 1,
+    "해설": 1
+   },
+   "likes_known": 48,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "의료/건보",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "교육",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 1137,
+   "comments_known": 64,
+   "top": []
+  },
+  {
+   "issue": "환경/탄소",
+   "posts": 2,
+   "platforms": {
+    "facebook": 2
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 28,
+   "comments_known": 6,
    "top": []
   }
  ],
@@ -94865,6 +94949,350 @@
    "mentions": [],
    "checked": "2026-12-31",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-001",
+   "issue": "AI 기본법",
+   "platform": "instagram",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-12-29",
+   "title": "AI 기본법 시행 전 생성한 AI 이미지 게시 가능 여부 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dhh68LDpZZG/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-002",
+   "issue": "AI 기본법",
+   "platform": "threads",
+   "author": "대한민국 AI 기본법",
+   "date": "2026-12-29",
+   "title": "AI 기본법 시행 전 생성 이미지 관련 캐러셀 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@korea.ai.law/post/DhhmXasiaeb",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-003",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "author": "KTV 국민방송",
+   "date": "2026-12-27",
+   "title": "안전신고 포상제 시행 안내 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 68,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DhbzkJoBXkd/",
+   "mentions": [
+    "KTV 국민방송"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-004",
+   "issue": "노동/중대재해",
+   "platform": "facebook",
+   "author": "Youngjin Kim",
+   "date": "2026-12-31",
+   "title": "임금비용 구분지급제 시행 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/1902789004472212/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-005",
+   "issue": "플랫폼 규제",
+   "platform": "facebook",
+   "author": "구태언 변호사의 테크앤로 유튜브",
+   "date": "2026-12-30",
+   "title": "플랫폼 과징금 이중 규제 시대 썸네일",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.facebook.com/teknlaw.youtube/posts/pfbid02eJan4cewwgpUFrcqJo3Wb5zgjDZ1HmAzxPiknHE2odbKadZVCyh5F4qpn25tGeBl",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-006",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "author": "옳은방향 l The Right Way",
+   "date": "2026-12-28",
+   "title": "공정위 쿠팡 조사 관련 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 200,
+   "comments": 40,
+   "url": "https://www.instagram.com/p/Dhfd-N7n4Yr/",
+   "mentions": [
+    "공정거래위원회",
+    "쿠팡"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-007",
+   "issue": "개인정보",
+   "platform": "facebook",
+   "author": "구태언 변호사의 테크앤로 유튜브",
+   "date": "2026-12-30",
+   "title": "개인정보 과징금 10% 요건과 대응",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.facebook.com/teknlaw.youtube/posts/pfbid0tndRVzceEX9ARrJ9fNmL4SgS8UW6quE5fSrJvGjSZ3apoEPMF9owftWrGVaXEqGnl",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-008",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "author": "나도 언젠가 물어볼 질문",
+   "date": "2026-12-10",
+   "title": "쿠팡 개인정보 유출 보상 현황 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DgxXqoKSry6/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-009",
+   "issue": "금융소비자",
+   "platform": "instagram",
+   "author": "보통사람 메이 | 알기 쉬운 시사·정치",
+   "date": "2026-12-30",
+   "title": "2026년 가계대출 정책 변화 분석",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhjWX3hOAu2/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-010",
+   "issue": "금융소비자",
+   "platform": "facebook",
+   "author": "대한민국 금융위원회",
+   "date": "2026-12-30",
+   "title": "금융위원장 공릉동 도깨비시장 현장 방문",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11,
+   "comments": 3,
+   "url": "https://www.facebook.com/fsckorea/posts/pfbid036SkHYFe6Vx1u19DvaS2rvEa2GNLNPnxvKQaTDiUMKETfjVVj1jJEBN6osEA5BbyCl",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-011",
+   "issue": "부동산/주택",
+   "platform": "instagram",
+   "author": "국토교통부(국토부)",
+   "date": "2026-12-29",
+   "title": "민생 3대 프로젝트·공공임대 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 38,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/DhhxAgykWiN/",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-012",
+   "issue": "부동산/주택",
+   "platform": "threads",
+   "author": "푸딩",
+   "date": "2026-12-23",
+   "title": "정부 부동산 정책·주택담보대출 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 110,
+   "comments": 4,
+   "url": "https://www.threads.com/@puding_realestate/post/DhRh530E54M",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-013",
+   "issue": "에너지/원전",
+   "platform": "instagram",
+   "author": "정의당",
+   "date": "2026-12-18",
+   "title": "원전 확대 공론화 반대 성명 그래픽",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 32,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DhFLzAXHGPA/",
+   "mentions": [
+    "정의당"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-014",
+   "issue": "에너지/원전",
+   "platform": "threads",
+   "author": "사선 | 보수 정치 카드뉴스",
+   "date": "2026-12-17",
+   "title": "원전 관련 정치 카드뉴스",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 16,
+   "comments": null,
+   "url": "https://www.threads.com/@4sunhikick/post/DhCGNjfDCbe",
+   "mentions": [
+    "장동혁",
+    "국민의힘"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-015",
+   "issue": "의료/건보",
+   "platform": "instagram",
+   "author": "RR",
+   "date": "2026-12-31",
+   "title": "건강보험 진료비 지불 방식 변경 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhmKU4sPFSd/",
+   "mentions": [
+    "건강보험정책심의위원회"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-016",
+   "issue": "의료/건보",
+   "platform": "instagram",
+   "author": "행복한 일상",
+   "date": "2026-12-31",
+   "title": "2027년 병원비·건강보험 변화 5가지",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dhl-9x_Senx/",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-017",
+   "issue": "교육",
+   "platform": "instagram",
+   "author": "대한민국 교육부",
+   "date": "2026-12-31",
+   "title": "2027년 달라지는 교육정책 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 37,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DhmL7gsnaV3/",
+   "mentions": [
+    "교육부"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-018",
+   "issue": "교육",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2026-12-21",
+   "title": "학교폭력 확인 시 대입 합격 취소 정책 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1100,
+   "comments": 64,
+   "url": "https://www.instagram.com/reel/DhNbb4jDA18/",
+   "mentions": [
+    "JTBC"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-019",
+   "issue": "환경/탄소",
+   "platform": "facebook",
+   "author": "기획예산처",
+   "date": "2026-12-30",
+   "title": "배출권 한국형 시장안정제도 1분 브리핑",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 8,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/1889310585491882/",
+   "mentions": [
+    "기획예산처"
+   ],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-020",
+   "issue": "환경/탄소",
+   "platform": "facebook",
+   "author": "김범수",
+   "date": "2026-12-03",
+   "title": "탄소중립 해외사업 개발 교육 현장",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 20,
+   "comments": 6,
+   "url": "https://www.facebook.com/kbsdj/posts/pfbid029ckaojsyrA4hA6QhQGnS9cevm2F5kyhNew3fD1PoSXxqYYzeoU8H9xRkYgEq1uQsl",
+   "mentions": [],
+   "checked": "2026-12-31",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -130309,14 +130737,131 @@
    "platform": "instagram",
    "date": "2026-12-30",
    "url": "https://www.instagram.com/p/Dhka_2tzS5e/"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "KTV 국민방송",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "instagram",
+   "date": "2026-12-27",
+   "url": "https://www.instagram.com/reel/DhbzkJoBXkd/"
+  },
+  {
+   "from_": "옳은방향 l The Right Way",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-28",
+   "url": "https://www.instagram.com/p/Dhfd-N7n4Yr/"
+  },
+  {
+   "from_": "옳은방향 l The Right Way",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "instagram",
+   "date": "2026-12-28",
+   "url": "https://www.instagram.com/p/Dhfd-N7n4Yr/"
+  },
+  {
+   "from_": "나도 언젠가 물어볼 질문",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보",
+   "platform": "instagram",
+   "date": "2026-12-10",
+   "url": "https://www.instagram.com/reel/DgxXqoKSry6/"
+  },
+  {
+   "from_": "대한민국 금융위원회",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "금융소비자",
+   "platform": "facebook",
+   "date": "2026-12-30",
+   "url": "https://www.facebook.com/fsckorea/posts/pfbid036SkHYFe6Vx1u19DvaS2rvEa2GNLNPnxvKQaTDiUMKETfjVVj1jJEBN6osEA5BbyCl"
+  },
+  {
+   "from_": "국토교통부(국토부)",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "부동산/주택",
+   "platform": "instagram",
+   "date": "2026-12-29",
+   "url": "https://www.instagram.com/p/DhhxAgykWiN/"
+  },
+  {
+   "from_": "정의당",
+   "to": "정의당",
+   "rel": "mentions",
+   "issue": "에너지/원전",
+   "platform": "instagram",
+   "date": "2026-12-18",
+   "url": "https://www.instagram.com/p/DhFLzAXHGPA/"
+  },
+  {
+   "from_": "사선 | 보수 정치 카드뉴스",
+   "to": "장동혁",
+   "rel": "mentions",
+   "issue": "에너지/원전",
+   "platform": "threads",
+   "date": "2026-12-17",
+   "url": "https://www.threads.com/@4sunhikick/post/DhCGNjfDCbe"
+  },
+  {
+   "from_": "사선 | 보수 정치 카드뉴스",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "에너지/원전",
+   "platform": "threads",
+   "date": "2026-12-17",
+   "url": "https://www.threads.com/@4sunhikick/post/DhCGNjfDCbe"
+  },
+  {
+   "from_": "RR",
+   "to": "건강보험정책심의위원회",
+   "rel": "mentions",
+   "issue": "의료/건보",
+   "platform": "instagram",
+   "date": "2026-12-31",
+   "url": "https://www.instagram.com/reel/DhmKU4sPFSd/"
+  },
+  {
+   "from_": "대한민국 교육부",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "교육",
+   "platform": "instagram",
+   "date": "2026-12-31",
+   "url": "https://www.instagram.com/p/DhmL7gsnaV3/"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "JTBC",
+   "rel": "mentions",
+   "issue": "교육",
+   "platform": "instagram",
+   "date": "2026-12-21",
+   "url": "https://www.instagram.com/reel/DhNbb4jDA18/"
+  },
+  {
+   "from_": "기획예산처",
+   "to": "기획예산처",
+   "rel": "mentions",
+   "issue": "환경/탄소",
+   "platform": "facebook",
+   "date": "2026-12-30",
+   "url": "https://www.facebook.com/reel/1889310585491882/"
   }
  ],
  "totals": {
-  "posts": 5175,
+  "posts": 5195,
   "channels": 12,
   "collecting": 4,
-  "edges": 3938,
-  "generatedAt": "2026-12-31 12:54 KST",
-  "last_delta_note": "2026-12-31 12:54 KST {'instagram': 14, 'threads': 5, 'facebook': 1} 신규 20건(쟁점 10종 각 2건), 언급간선 +14, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 3951,
+  "generatedAt": "2026-12-31 13:54 KST",
+  "last_delta_note": "2026-12-31 13:54 KST {'instagram': 11, 'threads': 3, 'facebook': 6} 신규 20건(쟁점 10종 각 2건), 언급간선 +13, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
