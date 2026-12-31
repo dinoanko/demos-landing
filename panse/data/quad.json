@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31 23:54 KST",
+ "generatedAt": "2027-01-01 00:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -1980,6 +1980,14 @@
   "hosts": 3,
   "edge_candidate_rows": 21,
   "date_empty": 14,
+  "live_edges_delta": 0
+ },
+ "hostCensus0054_0101": {
+  "note": "주소확보 층 rank5467 농업농민정책연구소녀름 nongyeon.org + rank5478 대산농촌재단 dsa.or.kr(2곳 대표 페이지 직접읽기 성공 부분), rank5388 국산밀산업협회 koreawheat.or.kr 접속 실패 0행 주소확보 유지. 확인 0행/부분 15행, 게시판 분모 미확인(전수 아님), 간선 후보 15행 후보층 본간선 합산 금지. source_date 빈칸 7/15(source_no_date). 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 2,
+  "hosts_attempted": 3,
+  "edge_candidate_rows": 15,
+  "date_empty": 7,
   "live_edges_delta": 0
  }
 }
