@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 00:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 00:54 KST 델타 +20건 병합(5395→5415), 언급간선 +27, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 01:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 01:54 KST 델타 +20건 병합(5415→5435), 언급간선 +37, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 768,
+   "collected": 772,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3372,
+   "collected": 3385,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1137,
+   "collected": 1140,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -6666,19 +6666,19 @@
   },
   {
    "issue": "상속세",
-   "posts": 19,
+   "posts": 21,
    "platforms": {
     "instagram": 8,
-    "threads": 9,
-    "facebook": 2
+    "threads": 10,
+    "facebook": 3
    },
    "stance": {
-    "반대": 2,
-    "해설": 13,
+    "반대": 3,
+    "해설": 14,
     "우려": 4
    },
-   "likes_known": 11946,
-   "comments_known": 1026,
+   "likes_known": 12327,
+   "comments_known": 1075,
    "top": []
   },
   {
@@ -7073,17 +7073,18 @@
   },
   {
    "issue": "재건축초과이익환수제",
-   "posts": 3,
+   "posts": 13,
    "platforms": {
-    "threads": 1,
-    "instagram": 2
+    "threads": 3,
+    "instagram": 10
    },
    "stance": {
-    "해설": 2,
-    "우려": 1
+    "해설": 10,
+    "우려": 2,
+    "반대": 1
    },
-   "likes_known": 24,
-   "comments_known": 61,
+   "likes_known": 273,
+   "comments_known": 96,
    "top": []
   },
   {
@@ -7191,6 +7192,37 @@
    },
    "likes_known": 40,
    "comments_known": 2,
+   "top": []
+  },
+  {
+   "issue": "상속세·증여세",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "찬성": 1
+   },
+   "likes_known": 110,
+   "comments_known": 7,
+   "top": []
+  },
+  {
+   "issue": "주가누르기 방지법",
+   "posts": 7,
+   "platforms": {
+    "instagram": 5,
+    "facebook": 1,
+    "threads": 1
+   },
+   "stance": {
+    "우려": 2,
+    "해설": 1,
+    "찬성": 3,
+    "반대": 1
+   },
+   "likes_known": 1494,
+   "comments_known": 92,
    "top": []
   }
  ],
@@ -99576,6 +99608,383 @@
    ],
    "checked": "2027-01-01",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-001",
+   "issue": "상속세·증여세",
+   "platform": "facebook",
+   "author": "박수영",
+   "date": "2026-09-08",
+   "title": "부부 간 증여세 폐지 주장",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 110,
+   "comments": 7,
+   "url": "https://www.facebook.com/sooyoung.park.165/posts/pfbid02dgC8esHhRGqXaunCQb47dagLqu9gAB9XruZ9gzmNNr7KXDHUAVE6LVZpNFanTptBl",
+   "mentions": [
+    "박수영",
+    "증여세"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-002",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "author": "IB Tomato",
+   "date": "2026-11-03",
+   "title": "정부 주가누르기 방지법안 우려 인포그래픽",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfQ3J2WGBNA/",
+   "mentions": [
+    "주가누르기 방지법",
+    "정부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-003",
+   "issue": "상속세",
+   "platform": "facebook",
+   "author": "경향신문",
+   "date": "2026-01-05",
+   "title": "상속세 여론조사 결과 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 31,
+   "comments": 19,
+   "url": "https://www.facebook.com/kyunghyangshinmun/posts/pfbid0kc23DxQciYpTJPmpu6XqjitAPsoV3Lo8hiSfvVRp3yjGVZgKeU8aBQtTqjtYsmwGl",
+   "mentions": [
+    "경향신문",
+    "상속세"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-004",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "author": "신은욱",
+   "date": "2026-11-10",
+   "title": "국회 공청회 주가누르기 방지법 상속세 계산 비교",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DfjKm43ibXp/",
+   "mentions": [
+    "주가누르기 방지법",
+    "상속세",
+    "국회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-005",
+   "issue": "상속세",
+   "platform": "threads",
+   "author": "fallinlovwith",
+   "date": "2026-12-28",
+   "title": "상속세 부당·폐지 비판",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 350,
+   "comments": 30,
+   "url": "https://www.threads.com/@fallinlovwith/post/DheXSLjnzRg",
+   "mentions": [
+    "상속세"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-006",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "author": "MODELH 모델에이치",
+   "date": "2026-10-19",
+   "title": "재초환 제도 해설 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 220,
+   "comments": 29,
+   "url": "https://www.instagram.com/p/DeqHgCGkkph/",
+   "mentions": [
+    "재건축초과이익환수제"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-007",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "author": "돈이 보이는 뉴스",
+   "date": "2026-11-26",
+   "title": "재건축초과이익환수제 해설 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgM1UqUEzHu/",
+   "mentions": [
+    "재건축초과이익환수제",
+    "반포센트레빌아스테리움"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-008",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "author": "라일리zip",
+   "date": "2026-11-14",
+   "title": "재초환 20년 뉴스 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 4,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dfual5xkmGe/",
+   "mentions": [
+    "재건축초과이익환수제"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-009",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "author": "도와줘세무사",
+   "date": "2026-10-25",
+   "title": "반포 재초환 부담금 가격차 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/De5llZKvkgd/",
+   "mentions": [
+    "재건축초과이익환수제",
+    "반포"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-010",
+   "issue": "재건축초과이익환수제",
+   "platform": "threads",
+   "author": "제이든",
+   "date": "2026-12-07",
+   "title": "재초환 폐지 주장과 헌법소원 회고",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 14,
+   "comments": 5,
+   "url": "https://www.threads.com/@jayden.research/post/Dgo6QhdoGWU",
+   "mentions": [
+    "재건축초과이익환수제",
+    "한남연립"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-011",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "author": "부천 중동 공인중개사",
+   "date": "2026-11-25",
+   "title": "재초환 부담금 50% 오해 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DgJ-aZpToRU/",
+   "mentions": [
+    "재건축초과이익환수제"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-012",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "author": "Asset_1page",
+   "date": "2026-10-25",
+   "title": "재초환 20년 역사 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.instagram.com/p/De6qBLoJ5TY/",
+   "mentions": [
+    "재건축초과이익환수제"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-013",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "author": "김정우",
+   "date": "2026-04-22",
+   "title": "재초환 블랙코메디 신문 칼럼 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 7,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DXaMK6Dkq2_/",
+   "mentions": [
+    "재건축초과이익환수제",
+    "김정우"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-014",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "author": "코주부 : 코인주식부동산",
+   "date": "2026-11-20",
+   "title": "20년 재초환 폐지 법안 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Df89nQRu1_0/",
+   "mentions": [
+    "재건축초과이익환수제"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-015",
+   "issue": "재건축초과이익환수제",
+   "platform": "threads",
+   "author": "GangnamGypsa",
+   "date": "2026-12-30",
+   "title": "반포센트레빌아스테리움 재초환 첫 부과 사례",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@gangnamgypsa/post/DhkstwqGEyc",
+   "mentions": [
+    "재건축초과이익환수제",
+    "반포센트레빌아스테리움"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-016",
+   "issue": "주가누르기 방지법",
+   "platform": "facebook",
+   "author": "이소영",
+   "date": "2026-12-07",
+   "title": "주가누르기 방지법 본회의 통과 소회",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 730,
+   "comments": 56,
+   "url": "https://www.facebook.com/imsoyoung.kr/posts/pfbid0Jc8Axg5iWt2cq5XmeGHe39vrkYxahfsT3QLJ75mg2FyvtyRhNeH7QKRcSWWP2L53l",
+   "mentions": [
+    "이소영",
+    "주가누르기 방지법",
+    "국회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-017",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "author": "이훈기",
+   "date": "2026-12-02",
+   "title": "주가누르기 방지법 국회 본회의 통과 속보",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 360,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DgckQevzqYm/",
+   "mentions": [
+    "이훈기",
+    "주가누르기 방지법",
+    "국회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-018",
+   "issue": "주가누르기 방지법",
+   "platform": "threads",
+   "author": "이훈기",
+   "date": "2026-12-06",
+   "title": "대표발의 주가누르기 방지법 통과 발표",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 24,
+   "comments": 1,
+   "url": "https://www.threads.com/@hoongihoongi/post/DgmGzJCD0xn",
+   "mentions": [
+    "이훈기",
+    "주가누르기 방지법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-019",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "author": "이준석",
+   "date": "2026-08-07",
+   "title": "주가누르기 방지법 이준석 vs 이재명 정부안 토론 클립",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 370,
+   "comments": 32,
+   "url": "https://www.instagram.com/reel/DbuS3abTe2t/",
+   "mentions": [
+    "이준석",
+    "이재명",
+    "주가누르기 방지법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0154swarm-020",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "author": "이건우",
+   "date": "2026-12-05",
+   "title": "주가누르기 방지법 비판 게시물 공유",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgjP0iZBI4L/",
+   "mentions": [
+    "주가누르기 방지법"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -136865,14 +137274,347 @@
    "platform": "facebook",
    "date": "2026-02-02",
    "url": "https://www.facebook.com/kobagsa/posts/pfbid0zfdmSrYgZw4e8rVv42ye7TKVqdUM2ar5J6sSy4ufz27RhADhSBNwoLWGayQGiL1l"
+  },
+  {
+   "from_": "박수영",
+   "to": "박수영",
+   "rel": "mentions",
+   "issue": "상속세·증여세",
+   "platform": "facebook",
+   "date": "2026-09-08",
+   "url": "https://www.facebook.com/sooyoung.park.165/posts/pfbid02dgC8esHhRGqXaunCQb47dagLqu9gAB9XruZ9gzmNNr7KXDHUAVE6LVZpNFanTptBl"
+  },
+  {
+   "from_": "박수영",
+   "to": "증여세",
+   "rel": "mentions",
+   "issue": "상속세·증여세",
+   "platform": "facebook",
+   "date": "2026-09-08",
+   "url": "https://www.facebook.com/sooyoung.park.165/posts/pfbid02dgC8esHhRGqXaunCQb47dagLqu9gAB9XruZ9gzmNNr7KXDHUAVE6LVZpNFanTptBl"
+  },
+  {
+   "from_": "IB Tomato",
+   "to": "주가누르기 방지법",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "date": "2026-11-03",
+   "url": "https://www.instagram.com/p/DfQ3J2WGBNA/"
+  },
+  {
+   "from_": "IB Tomato",
+   "to": "정부",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "date": "2026-11-03",
+   "url": "https://www.instagram.com/p/DfQ3J2WGBNA/"
+  },
+  {
+   "from_": "경향신문",
+   "to": "경향신문",
+   "rel": "mentions",
+   "issue": "상속세",
+   "platform": "facebook",
+   "date": "2026-01-05",
+   "url": "https://www.facebook.com/kyunghyangshinmun/posts/pfbid0kc23DxQciYpTJPmpu6XqjitAPsoV3Lo8hiSfvVRp3yjGVZgKeU8aBQtTqjtYsmwGl"
+  },
+  {
+   "from_": "경향신문",
+   "to": "상속세",
+   "rel": "mentions",
+   "issue": "상속세",
+   "platform": "facebook",
+   "date": "2026-01-05",
+   "url": "https://www.facebook.com/kyunghyangshinmun/posts/pfbid0kc23DxQciYpTJPmpu6XqjitAPsoV3Lo8hiSfvVRp3yjGVZgKeU8aBQtTqjtYsmwGl"
+  },
+  {
+   "from_": "신은욱",
+   "to": "주가누르기 방지법",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "date": "2026-11-10",
+   "url": "https://www.instagram.com/p/DfjKm43ibXp/"
+  },
+  {
+   "from_": "신은욱",
+   "to": "상속세",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "date": "2026-11-10",
+   "url": "https://www.instagram.com/p/DfjKm43ibXp/"
+  },
+  {
+   "from_": "신은욱",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "date": "2026-11-10",
+   "url": "https://www.instagram.com/p/DfjKm43ibXp/"
+  },
+  {
+   "from_": "fallinlovwith",
+   "to": "상속세",
+   "rel": "mentions",
+   "issue": "상속세",
+   "platform": "threads",
+   "date": "2026-12-28",
+   "url": "https://www.threads.com/@fallinlovwith/post/DheXSLjnzRg"
+  },
+  {
+   "from_": "MODELH 모델에이치",
+   "to": "재건축초과이익환수제",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "date": "2026-10-19",
+   "url": "https://www.instagram.com/p/DeqHgCGkkph/"
+  },
+  {
+   "from_": "돈이 보이는 뉴스",
+   "to": "재건축초과이익환수제",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "date": "2026-11-26",
+   "url": "https://www.instagram.com/p/DgM1UqUEzHu/"
+  },
+  {
+   "from_": "돈이 보이는 뉴스",
+   "to": "반포센트레빌아스테리움",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "date": "2026-11-26",
+   "url": "https://www.instagram.com/p/DgM1UqUEzHu/"
+  },
+  {
+   "from_": "라일리zip",
+   "to": "재건축초과이익환수제",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "date": "2026-11-14",
+   "url": "https://www.instagram.com/p/Dfual5xkmGe/"
+  },
+  {
+   "from_": "도와줘세무사",
+   "to": "재건축초과이익환수제",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "date": "2026-10-25",
+   "url": "https://www.instagram.com/reel/De5llZKvkgd/"
+  },
+  {
+   "from_": "도와줘세무사",
+   "to": "반포",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "date": "2026-10-25",
+   "url": "https://www.instagram.com/reel/De5llZKvkgd/"
+  },
+  {
+   "from_": "제이든",
+   "to": "재건축초과이익환수제",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "threads",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@jayden.research/post/Dgo6QhdoGWU"
+  },
+  {
+   "from_": "제이든",
+   "to": "한남연립",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "threads",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@jayden.research/post/Dgo6QhdoGWU"
+  },
+  {
+   "from_": "부천 중동 공인중개사",
+   "to": "재건축초과이익환수제",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "date": "2026-11-25",
+   "url": "https://www.instagram.com/reel/DgJ-aZpToRU/"
+  },
+  {
+   "from_": "Asset_1page",
+   "to": "재건축초과이익환수제",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "date": "2026-10-25",
+   "url": "https://www.instagram.com/p/De6qBLoJ5TY/"
+  },
+  {
+   "from_": "김정우",
+   "to": "재건축초과이익환수제",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "date": "2026-04-22",
+   "url": "https://www.instagram.com/p/DXaMK6Dkq2_/"
+  },
+  {
+   "from_": "김정우",
+   "to": "김정우",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "date": "2026-04-22",
+   "url": "https://www.instagram.com/p/DXaMK6Dkq2_/"
+  },
+  {
+   "from_": "코주부 : 코인주식부동산",
+   "to": "재건축초과이익환수제",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "instagram",
+   "date": "2026-11-20",
+   "url": "https://www.instagram.com/reel/Df89nQRu1_0/"
+  },
+  {
+   "from_": "GangnamGypsa",
+   "to": "재건축초과이익환수제",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "threads",
+   "date": "2026-12-30",
+   "url": "https://www.threads.com/@gangnamgypsa/post/DhkstwqGEyc"
+  },
+  {
+   "from_": "GangnamGypsa",
+   "to": "반포센트레빌아스테리움",
+   "rel": "mentions",
+   "issue": "재건축초과이익환수제",
+   "platform": "threads",
+   "date": "2026-12-30",
+   "url": "https://www.threads.com/@gangnamgypsa/post/DhkstwqGEyc"
+  },
+  {
+   "from_": "이소영",
+   "to": "이소영",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "facebook",
+   "date": "2026-12-07",
+   "url": "https://www.facebook.com/imsoyoung.kr/posts/pfbid0Jc8Axg5iWt2cq5XmeGHe39vrkYxahfsT3QLJ75mg2FyvtyRhNeH7QKRcSWWP2L53l"
+  },
+  {
+   "from_": "이소영",
+   "to": "주가누르기 방지법",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "facebook",
+   "date": "2026-12-07",
+   "url": "https://www.facebook.com/imsoyoung.kr/posts/pfbid0Jc8Axg5iWt2cq5XmeGHe39vrkYxahfsT3QLJ75mg2FyvtyRhNeH7QKRcSWWP2L53l"
+  },
+  {
+   "from_": "이소영",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "facebook",
+   "date": "2026-12-07",
+   "url": "https://www.facebook.com/imsoyoung.kr/posts/pfbid0Jc8Axg5iWt2cq5XmeGHe39vrkYxahfsT3QLJ75mg2FyvtyRhNeH7QKRcSWWP2L53l"
+  },
+  {
+   "from_": "이훈기",
+   "to": "이훈기",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "date": "2026-12-02",
+   "url": "https://www.instagram.com/p/DgckQevzqYm/"
+  },
+  {
+   "from_": "이훈기",
+   "to": "주가누르기 방지법",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "date": "2026-12-02",
+   "url": "https://www.instagram.com/p/DgckQevzqYm/"
+  },
+  {
+   "from_": "이훈기",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "date": "2026-12-02",
+   "url": "https://www.instagram.com/p/DgckQevzqYm/"
+  },
+  {
+   "from_": "이훈기",
+   "to": "이훈기",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "threads",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@hoongihoongi/post/DgmGzJCD0xn"
+  },
+  {
+   "from_": "이훈기",
+   "to": "주가누르기 방지법",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "threads",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@hoongihoongi/post/DgmGzJCD0xn"
+  },
+  {
+   "from_": "이준석",
+   "to": "이준석",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "date": "2026-08-07",
+   "url": "https://www.instagram.com/reel/DbuS3abTe2t/"
+  },
+  {
+   "from_": "이준석",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "date": "2026-08-07",
+   "url": "https://www.instagram.com/reel/DbuS3abTe2t/"
+  },
+  {
+   "from_": "이준석",
+   "to": "주가누르기 방지법",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "date": "2026-08-07",
+   "url": "https://www.instagram.com/reel/DbuS3abTe2t/"
+  },
+  {
+   "from_": "이건우",
+   "to": "주가누르기 방지법",
+   "rel": "mentions",
+   "issue": "주가누르기 방지법",
+   "platform": "instagram",
+   "date": "2026-12-05",
+   "url": "https://www.instagram.com/p/DgjP0iZBI4L/"
   }
  ],
  "totals": {
-  "posts": 5415,
+  "posts": 5435,
   "channels": 12,
   "collecting": 4,
-  "edges": 4143,
-  "generatedAt": "2027-01-01 00:54 KST",
-  "last_delta_note": "2027-01-01 00:54 KST {'instagram': 14, 'threads': 4, 'facebook': 2} 신규 20건, 언급간선 +27, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4180,
+  "generatedAt": "2027-01-01 01:54 KST",
+  "last_delta_note": "2027-01-01 01:54 KST {'facebook': 3, 'instagram': 13, 'threads': 4} 신규 20건, 언급간선 +37, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
