@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2026-12-31 19:54 KST",
-  "total_rows": 3591,
+  "generatedAt": "2026-12-31 20:54 KST",
+  "total_rows": 3611,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 2696,
+   "현직-실무": 2716,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -32,16 +32,16 @@
     64
    ],
    [
+    "경상남도",
+    64
+   ],
+   [
     "한국무역보험공사",
     60
    ],
    [
     "충청남도",
     57
-   ],
-   [
-    "경상남도",
-    56
    ],
    [
     "국립공원공단",
@@ -54,6 +54,10 @@
    [
     "공정거래위원회",
     50
+   ],
+   [
+    "전북특별자치도",
+    49
    ],
    [
     "세종특별자치시",
@@ -73,10 +77,6 @@
    ],
    [
     "고용노동부",
-    42
-   ],
-   [
-    "전북특별자치도",
     42
    ],
    [
@@ -110,6 +110,10 @@
     65
    ],
    [
+    "경상남도",
+    64
+   ],
+   [
     "행정안전부",
     62
    ],
@@ -122,16 +126,16 @@
     56
    ],
    [
-    "경상남도",
-    56
-   ],
-   [
     "국립공원공단",
     54
    ],
    [
     "국토교통부",
     50
+   ],
+   [
+    "전북특별자치도",
+    49
    ],
    [
     "세종특별자치시",
@@ -144,10 +148,6 @@
    [
     "보건복지부",
     44
-   ],
-   [
-    "전북특별자치도",
-    42
    ],
    [
     "고용노동부",
@@ -170,13 +170,13 @@
     38
    ],
    [
-    "농림축산식품부",
-    37
+    "경상북도",
+    38
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 3228,
-  "current_total": 3231
+  "current_with_source": 3248,
+  "current_total": 3251
  },
  "people": [
   {
@@ -43270,6 +43270,246 @@
    "contact": "",
    "note": "2027-01-01자 실·국장급 정기인사 예고 승진 대상 직무대리(미래 발령일)",
    "from_file": "2026-12-31-1954swarm-govkol-rows.csv"
+  },
+  {
+   "name": "신현영",
+   "org": "전북특별자치도",
+   "title": "정책기획관",
+   "layer": "현직-실무",
+   "issue": "정책기획·도정 조정",
+   "source_url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=513716",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자(내정); 전 기업유치과장; 2027년 상반기 실·국장급 전보인사 내정",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조광희",
+   "org": "전북특별자치도",
+   "title": "문화체육관광국장",
+   "layer": "현직-실무",
+   "issue": "문화·체육·관광",
+   "source_url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=513716",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자(내정); 전 순창 부군수; 2027년 상반기 실·국장급 전보인사 내정",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "민선식",
+   "org": "전북특별자치도",
+   "title": "체감민생경제실장",
+   "layer": "현직-실무",
+   "issue": "민생경제",
+   "source_url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=513716",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자(내정); 전 농생명축산산업국장; 2027년 상반기 실·국장급 전보인사 내정",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이지형",
+   "org": "전북특별자치도",
+   "title": "농생명축산산업국장",
+   "layer": "현직-실무",
+   "issue": "농생명·축산산업",
+   "source_url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=513716",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자(내정); 전 총무과 교육; 2027년 상반기 실·국장급 전보인사 내정",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "신원식",
+   "org": "전북특별자치도",
+   "title": "AI미래첨단산업국장",
+   "layer": "현직-실무",
+   "issue": "AI·미래첨단산업",
+   "source_url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=513716",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자(내정); 전 인재개발원장; 2027년 상반기 실·국장급 전보인사 내정",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김철태",
+   "org": "전북특별자치도",
+   "title": "에너지국장",
+   "layer": "현직-실무",
+   "issue": "에너지",
+   "source_url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=513716",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자(내정); 전 새만금해양수산국장; 2027년 상반기 실·국장급 전보인사 내정",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이성호",
+   "org": "전북특별자치도",
+   "title": "해양수산국장",
+   "layer": "현직-실무",
+   "issue": "해양수산",
+   "source_url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=513716",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자(내정); 전 남원 부시장; 2027년 상반기 실·국장급 전보인사 내정",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김영삼",
+   "org": "경상남도",
+   "title": "도민안전본부장",
+   "layer": "현직-실무",
+   "issue": "도민안전·재난",
+   "source_url": "https://www.idomin.com/news/articleView.html?idxno=2023286",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자; 전 정책기획관, 2급 이사관 승진; 2027년 상반기 실국장급 정기인사",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "신대호",
+   "org": "경상남도",
+   "title": "균형발전본부장",
+   "layer": "현직-실무",
+   "issue": "균형발전",
+   "source_url": "https://www.idomin.com/news/articleView.html?idxno=2023286",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자; 이사관 전보; 2027년 상반기 실국장급 정기인사",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이삼희",
+   "org": "경상남도",
+   "title": "경제통상국장",
+   "layer": "현직-실무",
+   "issue": "경제·통상",
+   "source_url": "https://www.idomin.com/news/articleView.html?idxno=2023286",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자; 부이사관 전보; 2027년 상반기 실국장급 정기인사",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "우명희",
+   "org": "경상남도",
+   "title": "교육청년국장",
+   "layer": "현직-실무",
+   "issue": "교육·청년",
+   "source_url": "https://www.idomin.com/news/articleView.html?idxno=2023286",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자; 전 인재개발원장 직무대리, 3급 부이사관 승진; 2027년 상반기 실국장급 정기인사",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "송진영",
+   "org": "경상남도",
+   "title": "해양수산국장",
+   "layer": "현직-실무",
+   "issue": "해양수산",
+   "source_url": "https://www.idomin.com/news/articleView.html?idxno=2023286",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자; 부이사관 전보; 2027년 상반기 실국장급 정기인사",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김복곤",
+   "org": "경상남도",
+   "title": "도시주택국장",
+   "layer": "현직-실무",
+   "issue": "도시·주택",
+   "source_url": "https://www.idomin.com/news/articleView.html?idxno=2023286",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자; 전 도시정책과장, 3급 부이사관 승진; 2027년 상반기 실국장급 정기인사",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최진경",
+   "org": "경상남도",
+   "title": "관광개발국장",
+   "layer": "현직-실무",
+   "issue": "관광개발",
+   "source_url": "https://www.idomin.com/news/articleView.html?idxno=2023286",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자; 전 물류공항철도과장, 3급 부이사관 승진; 2027년 상반기 실국장급 정기인사",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박현숙",
+   "org": "경상남도",
+   "title": "복지여성국장",
+   "layer": "현직-실무",
+   "issue": "복지·여성",
+   "source_url": "https://www.idomin.com/news/articleView.html?idxno=2023286",
+   "date": "2026-12-28",
+   "contact": "",
+   "note": "발령일 2027-01-01자; 부이사관 전보; 2027년 상반기 실국장급 정기인사",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김주령",
+   "org": "경상북도",
+   "title": "환동해지역본부장",
+   "layer": "현직-실무",
+   "issue": "환동해지역·지역발전",
+   "source_url": "https://www.yna.co.kr/view/AKR20261221154800053",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "발령일 2027-01-01자; 실·국장 전보(2급); 2027년 상반기 정기인사",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최혁준",
+   "org": "경상북도",
+   "title": "식품한류산업국장",
+   "layer": "현직-실무",
+   "issue": "식품·한류산업",
+   "source_url": "https://www.yna.co.kr/view/AKR20261221154800053",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "발령일 2027-01-01자; 실·국장 전보(3급); 2027년 상반기 정기인사",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정성현",
+   "org": "경상북도",
+   "title": "지방정부전략국장",
+   "layer": "현직-실무",
+   "issue": "지방정부 전략·자치",
+   "source_url": "https://www.yna.co.kr/view/AKR20261221154800053",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "발령일 2027-01-01자; 실·국장 전보(3급); 2027년 상반기 정기인사",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "강병정",
+   "org": "경상북도",
+   "title": "기후환경국장",
+   "layer": "현직-실무",
+   "issue": "기후·환경",
+   "source_url": "https://www.yna.co.kr/view/AKR20261221154800053",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "발령일 2027-01-01자; 3급 승진, 기후환경국장 직무대리에서 전보; 2027년 상반기 정기인사",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "류시갑",
+   "org": "경상북도",
+   "title": "에너지산업국장",
+   "layer": "현직-실무",
+   "issue": "에너지산업",
+   "source_url": "https://www.yna.co.kr/view/AKR20261221154800053",
+   "date": "2026-12-21",
+   "contact": "",
+   "note": "발령일 2027-01-01자; 실·국장 전보(3급); 2027년 상반기 정기인사",
+   "from_file": "2026-12-31-2054swarm-govkol-rows.csv"
   }
  ]
 }
