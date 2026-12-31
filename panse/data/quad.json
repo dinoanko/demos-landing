@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01 06:54 KST",
+ "generatedAt": "2027-01-01 07:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2036,6 +2036,14 @@
   "hosts_attempted": 3,
   "edge_candidate_rows": 10,
   "date_empty": 5,
+  "live_edges_delta": 0
+ },
+ "hostCensus0754_0101": {
+  "note": "주소확보 층 3곳 시도 전부 제목 대조 성공: rank6121 종교자유정책연구원 kirf.or.kr·6164 창의공학교육협회 fest.or.kr·6173 청소년행복재단 withjoy.or.kr, 후보 간선 9행(6121 4·6164 3·6173 2, 날짜 빈칸 4 사유 병기) 심층부분 이동. 게시판 분모 미확인(전수 아님). 여섯 쌍 본간선 Δ 전부 0, 후보층 합산 금지.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "edge_candidate_rows": 9,
+  "date_empty": 4,
   "live_edges_delta": 0
  }
 }
