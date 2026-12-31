@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 06:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 06:54 KST 델타 +20건 병합(5515→5535), 언급간선 +13, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 07:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 07:54 KST 델타 +20건 병합(5535→5555), 언급간선 +15, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 792,
+   "collected": 794,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3434,
+   "collected": 3446,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1171,
+   "collected": 1177,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -6028,20 +6028,20 @@
   },
   {
    "issue": "노란봉투법",
-   "posts": 25,
+   "posts": 27,
    "platforms": {
-    "instagram": 14,
+    "instagram": 16,
     "facebook": 7,
     "threads": 4
    },
    "stance": {
-    "해설": 13,
+    "해설": 15,
     "우려": 4,
     "찬성": 3,
     "반대": 5
    },
-   "likes_known": 13043,
-   "comments_known": 994,
+   "likes_known": 17553,
+   "comments_known": 1784,
    "top": []
   },
   {
@@ -6914,18 +6914,18 @@
   },
   {
    "issue": "상법 개정",
-   "posts": 4,
+   "posts": 6,
    "platforms": {
     "threads": 1,
-    "instagram": 2,
+    "instagram": 4,
     "facebook": 1
    },
    "stance": {
     "반대": 2,
-    "해설": 2
+    "해설": 4
    },
-   "likes_known": 3216,
-   "comments_known": 210,
+   "likes_known": 3302,
+   "comments_known": 211,
    "top": []
   },
   {
@@ -7682,6 +7682,165 @@
    },
    "likes_known": 134,
    "comments_known": 37,
+   "top": []
+  },
+  {
+   "issue": "상법 개정·자본시장법",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 1,
+   "comments_known": 3,
+   "top": []
+  },
+  {
+   "issue": "공정거래·사익편취 규제",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "찬성": 1
+   },
+   "likes_known": 46,
+   "comments_known": 4,
+   "top": []
+  },
+  {
+   "issue": "공정거래",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 29,
+   "comments_known": 3,
+   "top": []
+  },
+  {
+   "issue": "공정거래법 개정",
+   "posts": 3,
+   "platforms": {
+    "threads": 2,
+    "instagram": 1
+   },
+   "stance": {
+    "반대": 2,
+    "찬성": 1
+   },
+   "likes_known": 20,
+   "comments_known": 3,
+   "top": []
+  },
+  {
+   "issue": "공정거래·대기업집단",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 21,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "공정거래법 시행령",
+   "posts": 2,
+   "platforms": {
+    "instagram": 1,
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 2,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "중소기업 단결권·공정거래법",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "찬성": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "공정거래·대기업집단 내부거래",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "공정거래법·하도급법 개정",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 127,
+   "comments_known": 9,
+   "top": []
+  },
+  {
+   "issue": "공정거래·대기업집단 지정",
+   "posts": 1,
+   "platforms": {
+    "instagram": 1
+   },
+   "stance": {
+    "우려": 1
+   },
+   "likes_known": 20,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "대규모유통업법 개정",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "찬성": 1
+   },
+   "likes_known": 12,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "공정거래·기업집단 동일인",
+   "posts": 1,
+   "platforms": {
+    "facebook": 1
+   },
+   "stance": {
+    "우려": 1
+   },
+   "likes_known": 3,
+   "comments_known": 0,
    "top": []
   }
  ],
@@ -102233,6 +102392,354 @@
    "mentions": [],
    "checked": "2027-01-01",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-001",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "eyesmag 아이즈매거진",
+   "date": "2025-08-24",
+   "title": "노란봉투법 국회 본회의 현장 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 3800,
+   "comments": 600,
+   "url": "https://www.instagram.com/p/DNuQVd9UrfW/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-002",
+   "issue": "노란봉투법",
+   "platform": "instagram",
+   "author": "[1분지식 - 일지] 매거진",
+   "date": "2025-08-25",
+   "title": "노란봉투법 노동쟁의 현장 캐러셀 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 710,
+   "comments": 190,
+   "url": "https://www.instagram.com/p/DNxOMkL0oiG/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-003",
+   "issue": "상법 개정",
+   "platform": "instagram",
+   "author": "강훈식",
+   "date": "2025-03-13",
+   "title": "상법 개정안 본회의 의결 화면 게시",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 76,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DHIMtjtvtMG/",
+   "mentions": [
+    "강훈식"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-004",
+   "issue": "상법 개정",
+   "platform": "instagram",
+   "author": "주식 투자 재테크 허브경제TV",
+   "date": "2025-07-04",
+   "title": "개정 상법 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DLrmXFLSkNW/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-005",
+   "issue": "상법 개정·자본시장법",
+   "platform": "instagram",
+   "author": "강기웅",
+   "date": "2026-09-16",
+   "title": "자본시장법 개정안과 상법 주주보호 비교 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DdV8HoKkhTF/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-006",
+   "issue": "공정거래·사익편취 규제",
+   "platform": "facebook",
+   "author": "Hong Bae Park",
+   "date": "2026-12-17",
+   "title": "자사주에 가려진 대기업 일감 몰아주기, 박홍배 사익편취 규제 강화 추진 기사 공유",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 46,
+   "comments": 4,
+   "url": "https://www.facebook.com/hongbae.park.1/posts/pfbid0JjSuhYc2UDW3Pi5wQUhn2TPLBLWLS4pXSpcYxLjGWku8NktnkJK6uGDb1ndBEmdSl",
+   "mentions": [
+    "박홍배"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-007",
+   "issue": "공정거래",
+   "platform": "instagram",
+   "author": "대한민국 공정거래위원회(공정위)",
+   "date": "2026-11-06",
+   "title": "공정위 가격·원가 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 29,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DfYzjSPATMt/",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-008",
+   "issue": "공정거래법 개정",
+   "platform": "threads",
+   "author": "보리콩",
+   "date": "2026-12-28",
+   "title": "박홍배 의원 공정거래법 개정안 반대 인포그래픽",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 19,
+   "comments": 2,
+   "url": "https://www.threads.com/@upa_cong_/post/DheKUMjmYrw",
+   "mentions": [
+    "박홍배"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-009",
+   "issue": "공정거래법 개정",
+   "platform": "instagram",
+   "author": "보리콩",
+   "date": "2026-12-28",
+   "title": "정상 거래까지 공정위 조사 리스크, 과잉 입법 반대 그래픽",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DheAeE0o8ix/",
+   "mentions": [
+    "박홍배",
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-010",
+   "issue": "공정거래·대기업집단",
+   "platform": "instagram",
+   "author": "대한민국 공정거래위원회(공정위)",
+   "date": "2025-12-24",
+   "title": "공정위 2026 업무보고 대기업집단 규율과 혁신 인센티브",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 21,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DSoG89jAcP7/",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-011",
+   "issue": "공정거래법 시행령",
+   "platform": "instagram",
+   "author": "김해경",
+   "date": "2026-12-09",
+   "title": "공정거래법 시행령 개정안 입법예고 공고 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgtkRn-ytXF/",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-012",
+   "issue": "중소기업 단결권·공정거래법",
+   "platform": "facebook",
+   "author": "정치언박싱",
+   "date": "2026-12-23",
+   "title": "중소기업 단결권 추진, 힘의 균형 발언 영상",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/1478778564379378/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-013",
+   "issue": "공정거래·대기업집단 내부거래",
+   "platform": "facebook",
+   "author": "창의회계법인",
+   "date": "2026-11-23",
+   "title": "공정위 대기업집단 내부거래 공시 분석 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid07VtLXfkH7SLczLzGunujq6R6tCcwonNTnEkkgHSsT1TqHsAZ5BSYtHhjPDbVWP68l&id=61575612367912",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-014",
+   "issue": "공정거래법·하도급법 개정",
+   "platform": "instagram",
+   "author": "주병기 공정거래위원장",
+   "date": "2026-12-11",
+   "title": "공정거래법·하도급법 개정안 본회의 통과 안내 캐러셀",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 7,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgygeatIK21/",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-015",
+   "issue": "공정거래·대기업집단 지정",
+   "platform": "instagram",
+   "author": "강준현",
+   "date": "2026-10-13",
+   "title": "국정감사 공정위 대기업집단 관리·허위자료 제재 질의",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 20,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/Dea8GkfpK8G/",
+   "mentions": [
+    "강준현",
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-016",
+   "issue": "대규모유통업법 개정",
+   "platform": "facebook",
+   "author": "최기상",
+   "date": "2026-09-17",
+   "title": "최기상 의원 대규모유통업법 개정안 대표발의 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 12,
+   "comments": 1,
+   "url": "https://www.facebook.com/gisang2020/posts/pfbid02boeB4rhPNozzEyK23xkoXKxn1U5Q2HKUUTieRoegMZQ43Wxag5LQDNaQ7xBxdAjGl",
+   "mentions": [
+    "최기상"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-017",
+   "issue": "공정거래법 시행령",
+   "platform": "facebook",
+   "author": "RUA 이슈리포트",
+   "date": "2026-12-30",
+   "title": "개정 공정거래법 시행령 국무회의 통과 해설 영상",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/1679002906424510/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-018",
+   "issue": "공정거래·기업집단 동일인",
+   "platform": "facebook",
+   "author": "서정수",
+   "date": "2025-12-31",
+   "title": "쿠팡 기업집단 동일인 요건과 공정거래법 집행 촉구 글",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 3,
+   "comments": null,
+   "url": "https://www.facebook.com/groups/621945785833357/permalink/1649982939696298/",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-019",
+   "issue": "공정거래법 개정",
+   "platform": "threads",
+   "author": "김광만",
+   "date": "2026-02-13",
+   "title": "담합·독과점 규제 위한 공정거래법 개정 주장 글",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 1,
+   "comments": 1,
+   "url": "https://www.threads.com/@servant3188/post/DUq8E2jD13J",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0754swarm-020",
+   "issue": "공정거래법·하도급법 개정",
+   "platform": "instagram",
+   "author": "대한민국 공정거래위원회(공정위)",
+   "date": "2026-08-26",
+   "title": "공정거래법·하도급법 개정안 국회 통과 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 120,
+   "comments": 9,
+   "url": "https://www.instagram.com/p/Dce6RfCgdkd/",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -140980,14 +141487,149 @@
    "platform": "instagram",
    "date": "2026-11-10",
    "url": "https://www.instagram.com/p/DfkH91-kprO/"
+  },
+  {
+   "from_": "강훈식",
+   "to": "강훈식",
+   "rel": "mentions",
+   "issue": "상법 개정",
+   "platform": "instagram",
+   "date": "2025-03-13",
+   "url": "https://www.instagram.com/p/DHIMtjtvtMG/"
+  },
+  {
+   "from_": "Hong Bae Park",
+   "to": "박홍배",
+   "rel": "mentions",
+   "issue": "공정거래·사익편취 규제",
+   "platform": "facebook",
+   "date": "2026-12-17",
+   "url": "https://www.facebook.com/hongbae.park.1/posts/pfbid0JjSuhYc2UDW3Pi5wQUhn2TPLBLWLS4pXSpcYxLjGWku8NktnkJK6uGDb1ndBEmdSl"
+  },
+  {
+   "from_": "대한민국 공정거래위원회(공정위)",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "공정거래",
+   "platform": "instagram",
+   "date": "2026-11-06",
+   "url": "https://www.instagram.com/p/DfYzjSPATMt/"
+  },
+  {
+   "from_": "보리콩",
+   "to": "박홍배",
+   "rel": "mentions",
+   "issue": "공정거래법 개정",
+   "platform": "threads",
+   "date": "2026-12-28",
+   "url": "https://www.threads.com/@upa_cong_/post/DheKUMjmYrw"
+  },
+  {
+   "from_": "보리콩",
+   "to": "박홍배",
+   "rel": "mentions",
+   "issue": "공정거래법 개정",
+   "platform": "instagram",
+   "date": "2026-12-28",
+   "url": "https://www.instagram.com/reel/DheAeE0o8ix/"
+  },
+  {
+   "from_": "보리콩",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "공정거래법 개정",
+   "platform": "instagram",
+   "date": "2026-12-28",
+   "url": "https://www.instagram.com/reel/DheAeE0o8ix/"
+  },
+  {
+   "from_": "대한민국 공정거래위원회(공정위)",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "공정거래·대기업집단",
+   "platform": "instagram",
+   "date": "2025-12-24",
+   "url": "https://www.instagram.com/p/DSoG89jAcP7/"
+  },
+  {
+   "from_": "김해경",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "공정거래법 시행령",
+   "platform": "instagram",
+   "date": "2026-12-09",
+   "url": "https://www.instagram.com/p/DgtkRn-ytXF/"
+  },
+  {
+   "from_": "창의회계법인",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "공정거래·대기업집단 내부거래",
+   "platform": "facebook",
+   "date": "2026-11-23",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid07VtLXfkH7SLczLzGunujq6R6tCcwonNTnEkkgHSsT1TqHsAZ5BSYtHhjPDbVWP68l&id=61575612367912"
+  },
+  {
+   "from_": "주병기 공정거래위원장",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "공정거래법·하도급법 개정",
+   "platform": "instagram",
+   "date": "2026-12-11",
+   "url": "https://www.instagram.com/p/DgygeatIK21/"
+  },
+  {
+   "from_": "강준현",
+   "to": "강준현",
+   "rel": "mentions",
+   "issue": "공정거래·대기업집단 지정",
+   "platform": "instagram",
+   "date": "2026-10-13",
+   "url": "https://www.instagram.com/reel/Dea8GkfpK8G/"
+  },
+  {
+   "from_": "강준현",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "공정거래·대기업집단 지정",
+   "platform": "instagram",
+   "date": "2026-10-13",
+   "url": "https://www.instagram.com/reel/Dea8GkfpK8G/"
+  },
+  {
+   "from_": "최기상",
+   "to": "최기상",
+   "rel": "mentions",
+   "issue": "대규모유통업법 개정",
+   "platform": "facebook",
+   "date": "2026-09-17",
+   "url": "https://www.facebook.com/gisang2020/posts/pfbid02boeB4rhPNozzEyK23xkoXKxn1U5Q2HKUUTieRoegMZQ43Wxag5LQDNaQ7xBxdAjGl"
+  },
+  {
+   "from_": "서정수",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "공정거래·기업집단 동일인",
+   "platform": "facebook",
+   "date": "2025-12-31",
+   "url": "https://www.facebook.com/groups/621945785833357/permalink/1649982939696298/"
+  },
+  {
+   "from_": "대한민국 공정거래위원회(공정위)",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "공정거래법·하도급법 개정",
+   "platform": "instagram",
+   "date": "2026-08-26",
+   "url": "https://www.instagram.com/p/Dce6RfCgdkd/"
   }
  ],
  "totals": {
-  "posts": 5535,
+  "posts": 5555,
   "channels": 12,
   "collecting": 4,
-  "edges": 4305,
-  "generatedAt": "2027-01-01 06:54 KST",
-  "last_delta_note": "2027-01-01 06:54 KST {'instagram': 12, 'facebook': 5, 'threads': 3} 신규 20건, 언급간선 +13, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4320,
+  "generatedAt": "2027-01-01 07:54 KST",
+  "last_delta_note": "2027-01-01 07:54 KST {'instagram': 12, 'facebook': 6, 'threads': 2} 신규 20건, 언급간선 +15, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
