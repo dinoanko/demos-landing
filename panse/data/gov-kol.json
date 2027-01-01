@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2027-01-02 05:54 KST",
-  "total_rows": 4271,
+  "generatedAt": "2027-01-02 06:54 KST",
+  "total_rows": 4291,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 3376,
+   "현직-실무": 3396,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -26,6 +26,10 @@
    [
     "재정경제부",
     70
+   ],
+   [
+    "경기도",
+    69
    ],
    [
     "행정안전부",
@@ -84,10 +88,6 @@
     49
    ],
    [
-    "경기도",
-    49
-   ],
-   [
     "세종특별자치시",
     48
    ]
@@ -104,6 +104,10 @@
    [
     "기후에너지환경부",
     81
+   ],
+   [
+    "경기도",
+    69
    ],
    [
     "재정경제부",
@@ -162,10 +166,6 @@
     49
    ],
    [
-    "경기도",
-    49
-   ],
-   [
     "세종특별자치시",
     48
    ],
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 3908,
-  "current_total": 3911
+  "current_with_source": 3928,
+  "current_total": 3931
  },
  "people": [
   {
@@ -51430,6 +51430,246 @@
    "contact": "",
    "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
    "from_file": "2027-01-02-0554swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김종천",
+   "org": "경기도",
+   "title": "버스관리과장",
+   "layer": "현직-실무",
+   "issue": "버스관리",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박정남",
+   "org": "경기도",
+   "title": "택시교통과장",
+   "layer": "현직-실무",
+   "issue": "택시교통",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집 | 동명이인 주의: 기존 전북특별자치도 자연재난과장 박정남과 병합 금지, 경기도 택시교통과장으로 별도 표기",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "천성수",
+   "org": "경기도",
+   "title": "건설정책과장",
+   "layer": "현직-실무",
+   "issue": "건설정책",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "한유경",
+   "org": "경기도",
+   "title": "사회연대경제정책과장",
+   "layer": "현직-실무",
+   "issue": "사회연대경제정책",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "강지숙",
+   "org": "경기도",
+   "title": "사회연대공동체과장",
+   "layer": "현직-실무",
+   "issue": "사회연대공동체",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "남궁웅",
+   "org": "경기도",
+   "title": "소상공인과장",
+   "layer": "현직-실무",
+   "issue": "소상공인",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤영길",
+   "org": "경기도",
+   "title": "반도체인프라과장",
+   "layer": "현직-실무",
+   "issue": "반도체인프라",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김평원",
+   "org": "경기도",
+   "title": "투자통상과장",
+   "layer": "현직-실무",
+   "issue": "투자통상",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박근태",
+   "org": "경기도",
+   "title": "산업입지과장",
+   "layer": "현직-실무",
+   "issue": "산업입지",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김수형",
+   "org": "경기도",
+   "title": "역량개발지원과장",
+   "layer": "현직-실무",
+   "issue": "역량개발지원",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "성현숙",
+   "org": "경기도",
+   "title": "운영기획부장",
+   "layer": "현직-실무",
+   "issue": "운영기획",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "기이도",
+   "org": "경기도",
+   "title": "건설본부 관리과장",
+   "layer": "현직-실무",
+   "issue": "건설본부 관리",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정영호",
+   "org": "경기도",
+   "title": "남부자치경찰위원회 남부기획조정과장",
+   "layer": "현직-실무",
+   "issue": "남부자치경찰 기획조정",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김귀옥",
+   "org": "경기도",
+   "title": "감사총괄과장",
+   "layer": "현직-실무",
+   "issue": "감사총괄",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김정래",
+   "org": "경기도",
+   "title": "행정감사과장",
+   "layer": "현직-실무",
+   "issue": "행정감사",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박경서",
+   "org": "경기도",
+   "title": "조사과장",
+   "layer": "현직-실무",
+   "issue": "조사",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "배순형",
+   "org": "경기도",
+   "title": "계약심사과장",
+   "layer": "현직-실무",
+   "issue": "계약심사",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박현진",
+   "org": "경기도",
+   "title": "자연재난과장",
+   "layer": "현직-실무",
+   "issue": "자연재난",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "배명석",
+   "org": "경기도",
+   "title": "정신건강과장",
+   "layer": "현직-실무",
+   "issue": "정신건강",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
+  },
+  {
+   "name": "양춘석",
+   "org": "경기도",
+   "title": "지역정책과장",
+   "layer": "현직-실무",
+   "issue": "지역정책",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 경기도 명단 연속 수집",
+   "from_file": "2027-01-02-0654swarm-govkol-rows.csv"
   }
  ]
 }
