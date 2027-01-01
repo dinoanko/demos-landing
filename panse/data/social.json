@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 10:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 10:54 KST 델타 +20건 병합(5595→5615), 언급간선 +20, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 11:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 11:54 KST 델타 +20건 병합(5615→5635), 언급간선 +27, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 797,
+   "collected": 800,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3491,
+   "collected": 3501,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1189,
+   "collected": 1196,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -6262,17 +6262,17 @@
   },
   {
    "issue": "양곡법·쌀값",
-   "posts": 8,
+   "posts": 11,
    "platforms": {
-    "facebook": 2,
-    "instagram": 6
+    "facebook": 3,
+    "instagram": 8
    },
    "stance": {
-    "찬성": 1,
-    "해설": 7
+    "찬성": 2,
+    "해설": 9
    },
-   "likes_known": 298,
-   "comments_known": 29,
+   "likes_known": 629,
+   "comments_known": 156,
    "top": []
   },
   {
@@ -7854,6 +7854,97 @@
    },
    "likes_known": 3,
    "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "화물 안전운임제",
+   "posts": 3,
+   "platforms": {
+    "facebook": 3
+   },
+   "stance": {
+    "우려": 1,
+    "찬성": 1,
+    "해설": 1
+   },
+   "likes_known": 85,
+   "comments_known": 34,
+   "top": []
+  },
+  {
+   "issue": "자율주행·교통안전",
+   "posts": 3,
+   "platforms": {
+    "instagram": 3
+   },
+   "stance": {
+    "해설": 2,
+    "반대": 1
+   },
+   "likes_known": 13,
+   "comments_known": 4,
+   "top": []
+  },
+  {
+   "issue": "드론·UAM 규제",
+   "posts": 3,
+   "platforms": {
+    "instagram": 1,
+    "facebook": 1,
+    "threads": 1
+   },
+   "stance": {
+    "해설": 2,
+    "찬성": 1
+   },
+   "likes_known": 680,
+   "comments_known": 42,
+   "top": []
+  },
+  {
+   "issue": "수소경제·수소법",
+   "posts": 3,
+   "platforms": {
+    "facebook": 1,
+    "threads": 1,
+    "instagram": 1
+   },
+   "stance": {
+    "찬성": 1,
+    "우려": 1,
+    "해설": 1
+   },
+   "likes_known": 233,
+   "comments_known": 20,
+   "top": []
+  },
+  {
+   "issue": "바이오·신약 규제",
+   "posts": 3,
+   "platforms": {
+    "instagram": 1,
+    "facebook": 1,
+    "threads": 1
+   },
+   "stance": {
+    "찬성": 1,
+    "해설": 2
+   },
+   "likes_known": 67,
+   "comments_known": 3,
+   "top": []
+  },
+  {
+   "issue": "병역·선택적 모병제",
+   "posts": 2,
+   "platforms": {
+    "instagram": 2
+   },
+   "stance": {
+    "해설": 2
+   },
+   "likes_known": 69,
+   "comments_known": 7,
    "top": []
   }
  ],
@@ -103817,6 +103908,371 @@
    ],
    "checked": "2027-01-01",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-001",
+   "issue": "화물 안전운임제",
+   "platform": "facebook",
+   "author": "이완",
+   "date": "2026-04-21",
+   "title": "화물연대 파업 중 사망 애도와 노동행동 안전 우려",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 79,
+   "comments": 34,
+   "url": "https://www.facebook.com/iwan.828647/posts/pfbid0dnr2txJ8otqzyr8rkbcDmCgGHx8DC1A7HyHTWo4isiDLJdiQb61wAEAwi4Uiirrdl",
+   "mentions": [
+    "화물연대"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-002",
+   "issue": "화물 안전운임제",
+   "platform": "facebook",
+   "author": "전호일",
+   "date": "2026-01-09",
+   "title": "3년의 공백을 넘어 2026년 안전운임제 시행 환영 논평",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 6,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0bzg1dnTtR5cscAS9SPmu7Ms2FU2zvie5uik2MnPFNyJbg7ejaRN9akKAdNQxA8v7l&id=100001027177948",
+   "mentions": [
+    "민주노총"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-003",
+   "issue": "화물 안전운임제",
+   "platform": "facebook",
+   "author": "Cheong Son",
+   "date": "2025-06-07",
+   "title": "윤석열이 때린 화물연대 파업은 왜 무죄가 됐나 기사 공유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/cheongja.son.35/posts/pfbid02NcVgFMTkifgi5RSbHEMJXasg6eiLxQGVfs4ntEj1BiMvQ8TT4UJ5pbUTdtY1RAZKl",
+   "mentions": [
+    "화물연대",
+    "윤석열"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-004",
+   "issue": "양곡법·쌀값",
+   "platform": "instagram",
+   "author": "농림축산식품부",
+   "date": "2025-09-11",
+   "title": "정부 출범 100일 양곡·쌀값 정책 발표",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 170,
+   "comments": 120,
+   "url": "https://www.instagram.com/p/DOcuWV7ksMl/",
+   "mentions": [
+    "농림축산식품부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-005",
+   "issue": "양곡법·쌀값",
+   "platform": "instagram",
+   "author": "대한민국 국가데이터처",
+   "date": "2025-10-13",
+   "title": "산지쌀값조사 결과 공표",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 21,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DPvfXthDg6w/",
+   "mentions": [
+    "국가데이터처"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-006",
+   "issue": "양곡법·쌀값",
+   "platform": "facebook",
+   "author": "박웅두",
+   "date": "2025-06-18",
+   "title": "식량주권·쌀값 보호 양곡관리법 개정안 발의 기자회견",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 140,
+   "comments": 6,
+   "url": "https://www.facebook.com/bag.ungdu/posts/pfbid0vxHimbguprkVu2mRZoumigRGYjttzRUaeyER5Ynw2hzVsoNsb8Zy5XokS4QbSPRUl",
+   "mentions": [
+    "조국혁신당",
+    "신장식",
+    "국회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-007",
+   "issue": "자율주행·교통안전",
+   "platform": "instagram",
+   "author": "한국형사법무정책연구원(형정원)",
+   "date": "2025-09-11",
+   "title": "AI가 운전대를 잡을 때 자율주행 입법혁신 세미나 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 10,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DOcVuVkj8ZO/",
+   "mentions": [
+    "한국형사법무정책연구원",
+    "국회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-008",
+   "issue": "자율주행·교통안전",
+   "platform": "instagram",
+   "author": "오늘의법",
+   "date": "2026-12-05",
+   "title": "자율주행 운수단체 승인 확대 법안 발의 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DgjlbC-D7o0/",
+   "mentions": [
+    "한병도",
+    "열린국회정보"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-009",
+   "issue": "자율주행·교통안전",
+   "platform": "instagram",
+   "author": "녹색당 과학기술위원회",
+   "date": "2026-02-20",
+   "title": "자율주행 원본영상 수집 허용은 기본권 후퇴, 보완입법 촉구",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 3,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DU96V2TCShH/",
+   "mentions": [
+    "녹색당"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-010",
+   "issue": "드론·UAM 규제",
+   "platform": "instagram",
+   "author": "강남맛집",
+   "date": "2025-12-23",
+   "title": "서울 드론택시 시범운행 2028년으로 연기 소식",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 450,
+   "comments": 17,
+   "url": "https://www.instagram.com/p/DSl_zVGExx0/",
+   "mentions": [
+    "서울시",
+    "이항"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-011",
+   "issue": "드론·UAM 규제",
+   "platform": "facebook",
+   "author": "오세훈 Oh Se-Hoon",
+   "date": "2026-12-08",
+   "title": "서울 드론 커피배송 현황 소개",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 230,
+   "comments": 25,
+   "url": "https://www.facebook.com/reel/1096296173452887/",
+   "mentions": [
+    "오세훈",
+    "서울시"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-012",
+   "issue": "드론·UAM 규제",
+   "platform": "threads",
+   "author": "임재현",
+   "date": "2026-12-27",
+   "title": "민감시설 주변 드론 비행제한 3개 관할 비교",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@ph.d._jaehyeon_im/post/DhcySzAIGeo",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-013",
+   "issue": "수소경제·수소법",
+   "platform": "facebook",
+   "author": "김성환",
+   "date": "2026-02-12",
+   "title": "이격거리 규제 개선법·신재생에너지 분리법 본회의 통과",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 220,
+   "comments": 20,
+   "url": "https://www.facebook.com/no1nowon/posts/pfbid02Joh97Ax44G6gkBEBfa8pR5DPVBv6AwPNwSTQTPLTXBK6s5Avp2FUXtozsPwnFVRPl",
+   "mentions": [
+    "김성환"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-014",
+   "issue": "수소경제·수소법",
+   "platform": "threads",
+   "author": "갯벌",
+   "date": "2026-01-22",
+   "title": "수소 생산단가와 수요 부재 등 한국 수소산업 구조적 문제 지적",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 11,
+   "comments": null,
+   "url": "https://www.threads.com/@getbol_love_mango/post/DTy2FWEEiiv",
+   "mentions": [
+    "SK E&S",
+    "플러그파워"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-015",
+   "issue": "수소경제·수소법",
+   "platform": "instagram",
+   "author": "화창시스코 | 금속·창호·지붕·방화문",
+   "date": "2026-12-30",
+   "title": "개정 수소법 시행 해설 시리즈",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2,
+   "comments": null,
+   "url": "https://www.instagram.com/reel/DhkyowVgGy2/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-016",
+   "issue": "바이오·신약 규제",
+   "platform": "instagram",
+   "author": "대한민국 보건복지부(복지부)",
+   "date": "2026-06-01",
+   "title": "바이오 메가특구 규제 샌드박스 소개",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 47,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DZCF_gMmN9g/",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-017",
+   "issue": "바이오·신약 규제",
+   "platform": "facebook",
+   "author": "대한민국 식품의약품안전처",
+   "date": "2026-12-04",
+   "title": "AI 의약품 심사 지원시스템 심비 출범 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 20,
+   "comments": 1,
+   "url": "https://www.facebook.com/mfds/posts/pfbid0WNMjboMQgTmyg8oP78aeqEfBVc6sHmPu3ybfWmcx9ob4XzrgQGftwtWXK2CtW58Yl",
+   "mentions": [
+    "식품의약품안전처"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-018",
+   "issue": "바이오·신약 규제",
+   "platform": "threads",
+   "author": "허프포스트코리아",
+   "date": "2026-12-07",
+   "title": "셀트리온 허쥬마 규제승인·상용화 가속 소식",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@huffpostkorea/post/Dgo8YvTGLA4",
+   "mentions": [
+    "셀트리온",
+    "허프포스트코리아"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-019",
+   "issue": "병역·선택적 모병제",
+   "platform": "instagram",
+   "author": "개혁연구원",
+   "date": "2026-08-19",
+   "title": "병역제도 여론조사 결과 발표",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 27,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DcNOSo7TrYq/",
+   "mentions": [
+    "개혁신당"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1154swarm-020",
+   "issue": "병역·선택적 모병제",
+   "platform": "instagram",
+   "author": "REKOR 🇰🇷",
+   "date": "2026-12-21",
+   "title": "민주당·정부 군 개혁 당정협의 소식",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 42,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/DhM4-S5Fh0k/",
+   "mentions": [
+    "더불어민주당"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -143248,14 +143704,257 @@
    "platform": "instagram",
    "date": "2026-06-08",
    "url": "https://www.instagram.com/p/DZT74jDEy3L/"
+  },
+  {
+   "from_": "이완",
+   "to": "화물연대",
+   "rel": "mentions",
+   "issue": "화물 안전운임제",
+   "platform": "facebook",
+   "date": "2026-04-21",
+   "url": "https://www.facebook.com/iwan.828647/posts/pfbid0dnr2txJ8otqzyr8rkbcDmCgGHx8DC1A7HyHTWo4isiDLJdiQb61wAEAwi4Uiirrdl"
+  },
+  {
+   "from_": "전호일",
+   "to": "민주노총",
+   "rel": "mentions",
+   "issue": "화물 안전운임제",
+   "platform": "facebook",
+   "date": "2026-01-09",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0bzg1dnTtR5cscAS9SPmu7Ms2FU2zvie5uik2MnPFNyJbg7ejaRN9akKAdNQxA8v7l&id=100001027177948"
+  },
+  {
+   "from_": "Cheong Son",
+   "to": "화물연대",
+   "rel": "mentions",
+   "issue": "화물 안전운임제",
+   "platform": "facebook",
+   "date": "2025-06-07",
+   "url": "https://www.facebook.com/cheongja.son.35/posts/pfbid02NcVgFMTkifgi5RSbHEMJXasg6eiLxQGVfs4ntEj1BiMvQ8TT4UJ5pbUTdtY1RAZKl"
+  },
+  {
+   "from_": "Cheong Son",
+   "to": "윤석열",
+   "rel": "mentions",
+   "issue": "화물 안전운임제",
+   "platform": "facebook",
+   "date": "2025-06-07",
+   "url": "https://www.facebook.com/cheongja.son.35/posts/pfbid02NcVgFMTkifgi5RSbHEMJXasg6eiLxQGVfs4ntEj1BiMvQ8TT4UJ5pbUTdtY1RAZKl"
+  },
+  {
+   "from_": "농림축산식품부",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값",
+   "platform": "instagram",
+   "date": "2025-09-11",
+   "url": "https://www.instagram.com/p/DOcuWV7ksMl/"
+  },
+  {
+   "from_": "대한민국 국가데이터처",
+   "to": "국가데이터처",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값",
+   "platform": "instagram",
+   "date": "2025-10-13",
+   "url": "https://www.instagram.com/p/DPvfXthDg6w/"
+  },
+  {
+   "from_": "박웅두",
+   "to": "조국혁신당",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값",
+   "platform": "facebook",
+   "date": "2025-06-18",
+   "url": "https://www.facebook.com/bag.ungdu/posts/pfbid0vxHimbguprkVu2mRZoumigRGYjttzRUaeyER5Ynw2hzVsoNsb8Zy5XokS4QbSPRUl"
+  },
+  {
+   "from_": "박웅두",
+   "to": "신장식",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값",
+   "platform": "facebook",
+   "date": "2025-06-18",
+   "url": "https://www.facebook.com/bag.ungdu/posts/pfbid0vxHimbguprkVu2mRZoumigRGYjttzRUaeyER5Ynw2hzVsoNsb8Zy5XokS4QbSPRUl"
+  },
+  {
+   "from_": "박웅두",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "양곡법·쌀값",
+   "platform": "facebook",
+   "date": "2025-06-18",
+   "url": "https://www.facebook.com/bag.ungdu/posts/pfbid0vxHimbguprkVu2mRZoumigRGYjttzRUaeyER5Ynw2hzVsoNsb8Zy5XokS4QbSPRUl"
+  },
+  {
+   "from_": "한국형사법무정책연구원(형정원)",
+   "to": "한국형사법무정책연구원",
+   "rel": "mentions",
+   "issue": "자율주행·교통안전",
+   "platform": "instagram",
+   "date": "2025-09-11",
+   "url": "https://www.instagram.com/p/DOcVuVkj8ZO/"
+  },
+  {
+   "from_": "한국형사법무정책연구원(형정원)",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "자율주행·교통안전",
+   "platform": "instagram",
+   "date": "2025-09-11",
+   "url": "https://www.instagram.com/p/DOcVuVkj8ZO/"
+  },
+  {
+   "from_": "오늘의법",
+   "to": "한병도",
+   "rel": "mentions",
+   "issue": "자율주행·교통안전",
+   "platform": "instagram",
+   "date": "2026-12-05",
+   "url": "https://www.instagram.com/p/DgjlbC-D7o0/"
+  },
+  {
+   "from_": "오늘의법",
+   "to": "열린국회정보",
+   "rel": "mentions",
+   "issue": "자율주행·교통안전",
+   "platform": "instagram",
+   "date": "2026-12-05",
+   "url": "https://www.instagram.com/p/DgjlbC-D7o0/"
+  },
+  {
+   "from_": "녹색당 과학기술위원회",
+   "to": "녹색당",
+   "rel": "mentions",
+   "issue": "자율주행·교통안전",
+   "platform": "instagram",
+   "date": "2026-02-20",
+   "url": "https://www.instagram.com/p/DU96V2TCShH/"
+  },
+  {
+   "from_": "강남맛집",
+   "to": "서울시",
+   "rel": "mentions",
+   "issue": "드론·UAM 규제",
+   "platform": "instagram",
+   "date": "2025-12-23",
+   "url": "https://www.instagram.com/p/DSl_zVGExx0/"
+  },
+  {
+   "from_": "강남맛집",
+   "to": "이항",
+   "rel": "mentions",
+   "issue": "드론·UAM 규제",
+   "platform": "instagram",
+   "date": "2025-12-23",
+   "url": "https://www.instagram.com/p/DSl_zVGExx0/"
+  },
+  {
+   "from_": "오세훈 Oh Se-Hoon",
+   "to": "오세훈",
+   "rel": "mentions",
+   "issue": "드론·UAM 규제",
+   "platform": "facebook",
+   "date": "2026-12-08",
+   "url": "https://www.facebook.com/reel/1096296173452887/"
+  },
+  {
+   "from_": "오세훈 Oh Se-Hoon",
+   "to": "서울시",
+   "rel": "mentions",
+   "issue": "드론·UAM 규제",
+   "platform": "facebook",
+   "date": "2026-12-08",
+   "url": "https://www.facebook.com/reel/1096296173452887/"
+  },
+  {
+   "from_": "김성환",
+   "to": "김성환",
+   "rel": "mentions",
+   "issue": "수소경제·수소법",
+   "platform": "facebook",
+   "date": "2026-02-12",
+   "url": "https://www.facebook.com/no1nowon/posts/pfbid02Joh97Ax44G6gkBEBfa8pR5DPVBv6AwPNwSTQTPLTXBK6s5Avp2FUXtozsPwnFVRPl"
+  },
+  {
+   "from_": "갯벌",
+   "to": "SK E&S",
+   "rel": "mentions",
+   "issue": "수소경제·수소법",
+   "platform": "threads",
+   "date": "2026-01-22",
+   "url": "https://www.threads.com/@getbol_love_mango/post/DTy2FWEEiiv"
+  },
+  {
+   "from_": "갯벌",
+   "to": "플러그파워",
+   "rel": "mentions",
+   "issue": "수소경제·수소법",
+   "platform": "threads",
+   "date": "2026-01-22",
+   "url": "https://www.threads.com/@getbol_love_mango/post/DTy2FWEEiiv"
+  },
+  {
+   "from_": "대한민국 보건복지부(복지부)",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제",
+   "platform": "instagram",
+   "date": "2026-06-01",
+   "url": "https://www.instagram.com/p/DZCF_gMmN9g/"
+  },
+  {
+   "from_": "대한민국 식품의약품안전처",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제",
+   "platform": "facebook",
+   "date": "2026-12-04",
+   "url": "https://www.facebook.com/mfds/posts/pfbid0WNMjboMQgTmyg8oP78aeqEfBVc6sHmPu3ybfWmcx9ob4XzrgQGftwtWXK2CtW58Yl"
+  },
+  {
+   "from_": "허프포스트코리아",
+   "to": "셀트리온",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제",
+   "platform": "threads",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@huffpostkorea/post/Dgo8YvTGLA4"
+  },
+  {
+   "from_": "허프포스트코리아",
+   "to": "허프포스트코리아",
+   "rel": "mentions",
+   "issue": "바이오·신약 규제",
+   "platform": "threads",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@huffpostkorea/post/Dgo8YvTGLA4"
+  },
+  {
+   "from_": "개혁연구원",
+   "to": "개혁신당",
+   "rel": "mentions",
+   "issue": "병역·선택적 모병제",
+   "platform": "instagram",
+   "date": "2026-08-19",
+   "url": "https://www.instagram.com/reel/DcNOSo7TrYq/"
+  },
+  {
+   "from_": "REKOR 🇰🇷",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "병역·선택적 모병제",
+   "platform": "instagram",
+   "date": "2026-12-21",
+   "url": "https://www.instagram.com/p/DhM4-S5Fh0k/"
   }
  ],
  "totals": {
-  "posts": 5615,
+  "posts": 5635,
   "channels": 12,
   "collecting": 4,
-  "edges": 4381,
-  "generatedAt": "2027-01-01 10:54 KST",
-  "last_delta_note": "2027-01-01 10:54 KST {'facebook': 6, 'instagram': 13, 'threads': 1} 신규 20건, 언급간선 +20, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4408,
+  "generatedAt": "2027-01-01 11:54 KST",
+  "last_delta_note": "2027-01-01 11:54 KST {'facebook': 7, 'instagram': 10, 'threads': 3} 신규 20건, 언급간선 +27, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
