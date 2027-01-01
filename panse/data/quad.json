@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01 20:54 KST",
+ "generatedAt": "2027-01-01 21:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2148,6 +2148,15 @@
   "hosts_attempted": 3,
   "edge_candidate_rows": 11,
   "date_empty": 5,
+  "live_edges_delta": 0
+ },
+ "hostCensus2154_0101": {
+  "note": "주소확보 층 3곳 시도: rank8815 한국예총제주도연합회 접속실패, 8827 제주특별자치도장애인총연합회 접속실패, 8878 제주감귤연합회 접속성공. 게시판 분모 3곳 모두 미확인이라 완료로 세지 않음. 후보 24행 date빈칸 4, 승격 게이트 미충족이라 본간선 미반영. 다음 rank8993 재단법인 우민재단. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "hosts_succeeded": 1,
+  "edge_candidate_rows": 24,
+  "date_empty": 4,
   "live_edges_delta": 0
  }
 }
