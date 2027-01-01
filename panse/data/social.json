@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 21:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 21:54 KST 델타 +20건 병합(5815→5835), 언급간선 +51, 수집중 5채널·막힘 7채널(naver_blog collecting_index 정정 반영).",
+ "generatedAt": "2027-01-01 22:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 22:54 KST 델타 +20건 병합(5835→5855), 언급간선 +27, 수집중 5채널·막힘 7채널(naver_blog collecting_index 정정 반영).",
  "channels": [
   {
    "id": "x",
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 313,
+   "collected": 332,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -54,7 +54,7 @@
    "id": "naver_blog",
    "name": "네이버 블로그",
    "status": "collecting_index",
-   "collected": 5,
+   "collected": 6,
    "method": "공개 검색 색인(site:blog.naver.com), 날짜 미확인분 빈칸, 플랫폼 전체량 아님. 네이버 검색 API 키 있으면 전수 확장",
    "lawful": "공개 게시물, RSS·검색 API"
   },
@@ -102,12 +102,12 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 312,
+   "posts": 313,
    "platforms": {
     "facebook": 75,
     "instagram": 185,
     "threads": 41,
-    "youtube": 11
+    "youtube": 12
    },
    "stance": {
     "for": 5,
@@ -118,7 +118,8 @@
     "우려": 76,
     "반대": 8,
     "찬성": 14,
-    "중립": 1
+    "중립": 1,
+    "support": 1
    },
    "likes_known": 39855,
    "comments_known": 4049,
@@ -246,18 +247,19 @@
   },
   {
    "issue": "가계대출·DSR 규제(신규 후보)",
-   "posts": 113,
+   "posts": 120,
    "platforms": {
     "instagram": 88,
     "threads": 19,
-    "facebook": 6
+    "facebook": 6,
+    "youtube": 7
    },
    "stance": {
     "neutral": 20,
-    "concern": 8,
+    "concern": 9,
     "우려": 18,
     "해설": 59,
-    "explain": 8
+    "explain": 14
    },
    "likes_known": 21368,
    "comments_known": 7787,
@@ -316,18 +318,20 @@
   },
   {
    "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-   "posts": 142,
+   "posts": 145,
    "platforms": {
     "facebook": 36,
     "instagram": 71,
     "threads": 29,
-    "youtube": 6
+    "youtube": 9
    },
    "stance": {
     "해설": 116,
     "우려": 14,
     "찬성": 7,
-    "반대": 5
+    "반대": 5,
+    "oppose": 2,
+    "concern": 1
    },
    "likes_known": 29600,
    "comments_known": 2705,
@@ -549,15 +553,15 @@
   },
   {
    "issue": "게임 확률형 규제(신규 후보)",
-   "posts": 73,
+   "posts": 74,
    "platforms": {
     "instagram": 45,
     "threads": 16,
     "facebook": 9,
-    "youtube": 3
+    "youtube": 4
    },
    "stance": {
-    "concern": 10,
+    "concern": 11,
     "neutral": 12,
     "찬성": 2,
     "해설": 27,
@@ -3569,11 +3573,11 @@
   },
   {
    "issue": "최저임금·주휴수당(신규 후보)",
-   "posts": 65,
+   "posts": 70,
    "platforms": {
     "instagram": 31,
     "threads": 14,
-    "youtube": 14,
+    "youtube": 19,
     "facebook": 6
    },
    "stance": {
@@ -3582,7 +3586,7 @@
     "우려": 12,
     "반대": 1,
     "해설": 22,
-    "explain": 9,
+    "explain": 14,
     "oppose": 1
    },
    "likes_known": 41690,
@@ -5444,12 +5448,13 @@
   },
   {
    "issue": "배달앱 수수료",
-   "posts": 124,
+   "posts": 126,
    "platforms": {
     "instagram": 81,
     "threads": 20,
     "facebook": 9,
-    "youtube": 14
+    "youtube": 15,
+    "naver_blog": 1
    },
    "stance": {
     "우려": 48,
@@ -5458,7 +5463,7 @@
     "중립": 1,
     "반대": 4,
     "concern": 1,
-    "explain": 1
+    "explain": 3
    },
    "likes_known": 12981,
    "comments_known": 1582,
@@ -6107,18 +6112,18 @@
   },
   {
    "issue": "중대재해처벌법",
-   "posts": 13,
+   "posts": 14,
    "platforms": {
     "instagram": 7,
     "threads": 1,
     "facebook": 1,
-    "youtube": 4
+    "youtube": 5
    },
    "stance": {
     "해설": 6,
     "우려": 3,
     "neutral": 1,
-    "concern": 1,
+    "concern": 2,
     "explain": 2
    },
    "likes_known": 11,
@@ -108190,6 +108195,351 @@
    ],
    "checked": "2027-01-01",
    "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-001",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "가인지TV",
+   "date": "2026-12-07",
+   "title": "20대만 월급이 줄었다ㅣ장관도 피해 가지 못한 학벌사회ㅣAI로 대체될 직업 순서ㅣ선물은 왜 마음에 안 들까ㅣ20261208(화)ㅣ1192회 가인지",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=FOwXK7CRkCs",
+   "mentions": [
+    "쿠팡"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 25 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-002",
+   "issue": "중대재해처벌법",
+   "platform": "youtube",
+   "author": "KBS",
+   "date": "2026-12-08",
+   "title": "반얀트리 참사 경영진 중형…“경제적 손실 피하려 범행” / KBS 2026.12.08.",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=PCosdxxW2GU",
+   "mentions": [
+    "삼정기업",
+    "삼정이엔씨"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 25 days ago, 제목 날짜 2026-12-08)"
+  },
+  {
+   "id": "delta-2254swarm-003",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-16",
+   "title": "[의정언박싱]  경기도 산재 사망사고 제일 많아... ‘노동안전지킴이’ 필요",
+   "stance": "support",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=OKF2-wQZlb0",
+   "mentions": [
+    "경기도의회",
+    "한영수"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 16 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-004",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "author": "김광민 TV",
+   "date": "2026-12-01",
+   "title": "코인 거래소는 20%, 금융회사는 34%, 국가는 제한 없음… 이게 공정한 규칙입니까 #shorts",
+   "stance": "oppose",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/OlvswSSLGSE",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 31 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-005",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-09",
+   "title": "스테이블코인의 약속은 지켜질까? (ft. 파리대왕)",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=cnIRYjfpA2A",
+   "mentions": [
+    "테더"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 23 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-006",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "author": "Lucent Pulse",
+   "date": "2026-12-02",
+   "title": "🚨 기업은 키웠는데 주인은 정부가 바꾼다? 한국 코인 거래소를 덮친 ‘국가 주도 적대적 M&A’ 논란 - YouTube",
+   "stance": "oppose",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=9qkRNp6sdmg",
+   "mentions": [
+    "업비트",
+    "빗썸",
+    "금융위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 30 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-007",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "1만 2,840원은 최저임금이 아닙니다: 2027년 최저임금 1만 700원과 주휴수당",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=q6NEFIwQ6sw",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 13 hours ago, 2027-01-01 기준)"
+  },
+  {
+   "id": "delta-2254swarm-008",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "2027년 최저임금 시간급 10,700원! 주휴수당·실수령액 1분 정리 #최저임금 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/Kkqq8E3XnHQ",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-009",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "오늘부터 최저시급 10,700원, 월급으로는 223만6,300원 – 작년보다 매달 79,420원 더 #쉬운수학 #생각수학 #최저임금 #최저시급 #월급 #알바 #직장인 #shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/p-VqMEXjIZY",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 13 hours ago, 2027-01-01 기준)"
+  },
+  {
+   "id": "delta-2254swarm-010",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "2027 최저임금 실수령액 — 시급 10,700원, 월 223만 6천 원 통장에 얼마? [2/6] | 월급은 용돈일뿐. #shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/h5L57SMqA9I",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-011",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "월급 300만 원, 한 달에 1만 1,319원 더 — 4대보험·최저임금·외래진료 총정리",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=UuuQCUo2UsE",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 2 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-012",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-13",
+   "title": "내 집 마련 대출 4억, 은행이 3배로 본다",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/9W0p8Dq9Wb4",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 19 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-013",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-26",
+   "title": "15억·25억 대출 캡, 기준은 실거래가 아니라 '대출 신청일 시가' #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/DPS-CcioWUo",
+   "mentions": [
+    "금융위원회",
+    "국토교통부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 6 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-014",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "종부세 14억·양도세 중과 완화…2027 부동산 세제·대출 한눈에",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=RXhLGidamlY",
+   "mentions": [
+    "금융위원회",
+    "주택도시보증공사"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 2 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-015",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-21",
+   "title": "2027 주담대 이렇게 바뀝니다, 이것만 알면 수백만 원 아낍니다!",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=YPASoQTew4o",
+   "mentions": [
+    "금융위원회",
+    "금융감독원"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 11 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-016",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-23",
+   "title": "26년 대출규제 총정리, 27년 대출 변화까지 확인하세요!",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=JVMHHJoyZ3Y",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 9 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-017",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "연봉이 올랐는데 대출이 줄어든다구요? 말이 됩니끼?! #제네시스박",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/7g2mBK2qga0",
+   "mentions": [
+    "금융감독원"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-018",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "[부린이대탈출] 스트레스 DSR이 뭐야? 주담대 한도가 줄어드는 이유 1분 정리! #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/VjmV7XkRps4",
+   "mentions": [
+    "금융위원회",
+    "은행연합회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2254swarm-019",
+   "issue": "배달앱 수수료",
+   "platform": "naver_blog",
+   "author": "아테나 그로스",
+   "date": "2026-12-31",
+   "title": "내일(1/1)부터 달라지는 소상공인 돈 되는 정책 4가지",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/athenagrowth/224538050543",
+   "mentions": [
+    "재정경제부",
+    "중소벤처기업부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-2254swarm-020",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "KBS",
+   "date": "2026-12-24",
+   "title": "카드 뽑다 10대가 10억 빚?…도박 우려 커진 ‘박스깡’ / KBS 2026.12.24.",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=TVsGW6Uca1g",
+   "mentions": [
+    "KBS"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 8 days ago, 제목 날짜 2026-12-24)"
   }
  ],
  "edges": [
@@ -151914,14 +152264,257 @@
    "platform": "youtube",
    "date": "2026-12-28",
    "url": "https://www.youtube.com/watch?v=DPECyMUbujg"
+  },
+  {
+   "from_": "가인지TV",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=FOwXK7CRkCs"
+  },
+  {
+   "from_": "KBS",
+   "to": "삼정기업",
+   "rel": "mentions",
+   "issue": "중대재해처벌법",
+   "platform": "youtube",
+   "date": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=PCosdxxW2GU"
+  },
+  {
+   "from_": "KBS",
+   "to": "삼정이엔씨",
+   "rel": "mentions",
+   "issue": "중대재해처벌법",
+   "platform": "youtube",
+   "date": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=PCosdxxW2GU"
+  },
+  {
+   "from_": "",
+   "to": "경기도의회",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "date": "2026-12-16",
+   "url": "https://www.youtube.com/watch?v=OKF2-wQZlb0"
+  },
+  {
+   "from_": "",
+   "to": "한영수",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "date": "2026-12-16",
+   "url": "https://www.youtube.com/watch?v=OKF2-wQZlb0"
+  },
+  {
+   "from_": "",
+   "to": "테더",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=cnIRYjfpA2A"
+  },
+  {
+   "from_": "Lucent Pulse",
+   "to": "업비트",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-02",
+   "url": "https://www.youtube.com/watch?v=9qkRNp6sdmg"
+  },
+  {
+   "from_": "Lucent Pulse",
+   "to": "빗썸",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-02",
+   "url": "https://www.youtube.com/watch?v=9qkRNp6sdmg"
+  },
+  {
+   "from_": "Lucent Pulse",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-02",
+   "url": "https://www.youtube.com/watch?v=9qkRNp6sdmg"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=q6NEFIwQ6sw"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/Kkqq8E3XnHQ"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/p-VqMEXjIZY"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/h5L57SMqA9I"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=UuuQCUo2UsE"
+  },
+  {
+   "from_": "",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-13",
+   "url": "https://www.youtube.com/shorts/9W0p8Dq9Wb4"
+  },
+  {
+   "from_": "",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/shorts/DPS-CcioWUo"
+  },
+  {
+   "from_": "",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/shorts/DPS-CcioWUo"
+  },
+  {
+   "from_": "",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=RXhLGidamlY"
+  },
+  {
+   "from_": "",
+   "to": "주택도시보증공사",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=RXhLGidamlY"
+  },
+  {
+   "from_": "",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=YPASoQTew4o"
+  },
+  {
+   "from_": "",
+   "to": "금융감독원",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=YPASoQTew4o"
+  },
+  {
+   "from_": "",
+   "to": "금융감독원",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/7g2mBK2qga0"
+  },
+  {
+   "from_": "",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/VjmV7XkRps4"
+  },
+  {
+   "from_": "",
+   "to": "은행연합회",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/VjmV7XkRps4"
+  },
+  {
+   "from_": "아테나 그로스",
+   "to": "재정경제부",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/athenagrowth/224538050543"
+  },
+  {
+   "from_": "아테나 그로스",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/athenagrowth/224538050543"
+  },
+  {
+   "from_": "KBS",
+   "to": "KBS",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=TVsGW6Uca1g"
   }
  ],
  "totals": {
-  "posts": 5835,
+  "posts": 5855,
   "channels": 12,
   "collecting": 5,
-  "edges": 4858,
-  "generatedAt": "2027-01-01 21:54 KST",
-  "last_delta_note": "2027-01-01 21:54 KST {'youtube': 20} 신규 20건, 언급간선 +51, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 4885,
+  "generatedAt": "2027-01-01 22:54 KST",
+  "last_delta_note": "2027-01-01 22:54 KST {'youtube': 19, 'naver_blog': 1} 신규 20건, 언급간선 +27, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
