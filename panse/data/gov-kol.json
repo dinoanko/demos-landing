@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2027-01-02 01:54 KST",
-  "total_rows": 4191,
+  "generatedAt": "2027-01-02 02:54 KST",
+  "total_rows": 4211,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 3296,
+   "현직-실무": 3316,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -33,6 +33,10 @@
    ],
    [
     "대구시",
+    65
+   ],
+   [
+    "국민체육진흥공단",
     65
    ],
    [
@@ -69,10 +73,6 @@
    ],
    [
     "공정거래위원회",
-    53
-   ],
-   [
-    "국민체육진흥공단",
     53
    ],
    [
@@ -118,6 +118,10 @@
     65
    ],
    [
+    "국민체육진흥공단",
+    65
+   ],
+   [
     "경상남도",
     64
    ],
@@ -146,10 +150,6 @@
     54
    ],
    [
-    "국민체육진흥공단",
-    53
-   ],
-   [
     "고용노동부",
     51
    ],
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 3828,
-  "current_total": 3831
+  "current_with_source": 3848,
+  "current_total": 3851
  },
  "people": [
   {
@@ -50470,6 +50470,246 @@
    "contact": "",
    "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
    "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김은영",
+   "org": "국민체육진흥공단",
+   "title": "운영팀장",
+   "layer": "현직-실무",
+   "issue": "운영",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 지난 바퀴 다음 시작점; 기존 충청북도·구미시 김은영과 동명이인, 병합 금지; 발령일 기사 미기재",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조정희",
+   "org": "국민체육진흥공단",
+   "title": "스포츠가치센터팀장",
+   "layer": "현직-실무",
+   "issue": "스포츠가치센터 운영",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 기존 전남광주 북구 조정희와 동명이인, 병합 금지; 발령일 기사 미기재",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이은화",
+   "org": "국민체육진흥공단",
+   "title": "관리팀장",
+   "layer": "현직-실무",
+   "issue": "관리",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "황해주",
+   "org": "국민체육진흥공단",
+   "title": "박물관기획팀장",
+   "layer": "현직-실무",
+   "issue": "박물관 기획",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "선경주",
+   "org": "국민체육진흥공단",
+   "title": "사업지원팀장",
+   "layer": "현직-실무",
+   "issue": "경륜경정 사업 지원",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(경륜경정총괄본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김배진",
+   "org": "국민체육진흥공단",
+   "title": "안전지원팀장",
+   "layer": "현직-실무",
+   "issue": "경륜경정 안전 지원",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(경륜경정총괄본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "변성천",
+   "org": "국민체육진흥공단",
+   "title": "건전화운영팀장",
+   "layer": "현직-실무",
+   "issue": "경륜경정 건전화 운영",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(경륜경정총괄본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "남판우",
+   "org": "국민체육진흥공단",
+   "title": "공정팀장",
+   "layer": "현직-실무",
+   "issue": "경륜경정 공정",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(경륜경정총괄본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김병수",
+   "org": "국민체육진흥공단",
+   "title": "경정심판팀장",
+   "layer": "현직-실무",
+   "issue": "경정 심판",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(경륜경정총괄본부); 기존 한국관광공사 김병수와 동명이인, 병합 금지; 발령일 기사 미기재",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤기돈",
+   "org": "국민체육진흥공단",
+   "title": "정보지원팀장",
+   "layer": "현직-실무",
+   "issue": "경륜경정 정보 지원",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(경륜경정총괄본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "황종욱",
+   "org": "국민체육진흥공단",
+   "title": "발매전산팀장",
+   "layer": "현직-실무",
+   "issue": "경륜경정 발매 전산",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(경륜경정총괄본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "송재중",
+   "org": "국민체육진흥공단",
+   "title": "한국스포츠과학원 행정지원팀장",
+   "layer": "현직-실무",
+   "issue": "한국스포츠과학원 행정 지원",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(한국스포츠과학원); 해당 명단 마지막 행으로 명단 소진; 발령일 기사 미기재",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김지예",
+   "org": "세종문화회관",
+   "title": "인사팀장",
+   "layer": "현직-실무",
+   "issue": "인사",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사, 세종문화회관; 국민체육진흥공단 명단 소진 후 부족분 보충, 같은 기사 순서대로 기존 적재분(국가유산청·보건복지부 과장급) 건너뜀",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이지향",
+   "org": "세종문화회관",
+   "title": "공연제작2팀장 직무대리",
+   "layer": "현직-실무",
+   "issue": "공연 제작",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사, 세종문화회관",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최현진",
+   "org": "세종문화회관",
+   "title": "공연장운영팀장",
+   "layer": "현직-실무",
+   "issue": "공연장 운영",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사, 세종문화회관",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김화영",
+   "org": "세종문화회관",
+   "title": "시민예술팀장",
+   "layer": "현직-실무",
+   "issue": "시민예술",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사, 세종문화회관; 기존 여수광양항만공사 김화영과 동명이인, 병합 금지",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "유보은",
+   "org": "세종문화회관",
+   "title": "교육전시팀장 직무대리",
+   "layer": "현직-실무",
+   "issue": "교육·전시",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사, 세종문화회관",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김옥선",
+   "org": "대전시 소방본부",
+   "title": "소방본부 예방안전과장",
+   "layer": "현직-실무",
+   "issue": "예방안전",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사, 대전시 소방본부 소방정 전보; 법제처 이동진은 기존 법제처 서기관 행과 동일인이라 건너뜀; 기존 청주시·충청남도 김옥선과 동명이인, 병합 금지",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "남득우",
+   "org": "대전시 소방본부",
+   "title": "소방본부 대응조사과장",
+   "layer": "현직-실무",
+   "issue": "대응조사",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사, 대전시 소방본부 소방정 전보",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍석민",
+   "org": "대전시 소방본부",
+   "title": "동부소방서장",
+   "layer": "현직-실무",
+   "issue": "동부소방서 운영",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사, 대전시 소방본부 소방정 전보",
+   "from_file": "2027-01-02-0254swarm-govkol-rows.csv"
   }
  ]
 }
