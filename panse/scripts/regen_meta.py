@@ -17,11 +17,11 @@ censusWebsiteHeld, orgsCountsDefinitionNote, orgsWithWebsiteNote.
 사용:
   python3 regen_meta.py --orgs orgs.json --meta meta.json \
       --census census-progress.json --social social.json \
-      [--ledger ledger.csv] [--stamp "2027-01-01 21:54 KST"] \
+      --ledger ledger.csv [--stamp "2027-01-01 21:54 KST"] \
       [--out meta-new.json] [--check]
 --check면 쓰지 않고 대조만 한다. 실패 시 FAIL 목록 출력 후 exit 1.
 """
-import argparse, collections, csv, json, sys
+import argparse, collections, csv, datetime, json, pathlib, sys
 
 
 def main():
@@ -30,7 +30,7 @@ def main():
     ap.add_argument("--meta", required=True)
     ap.add_argument("--census", required=True)
     ap.add_argument("--social", required=True)
-    ap.add_argument("--ledger")
+    ap.add_argument("--ledger", required=True)  # 22:08 안코 지적: 미지정 시 census websiteHeld 독립 검증 불가라 필수
     ap.add_argument("--stamp", default="")
     ap.add_argument("--out")
     ap.add_argument("--check", action="store_true")
@@ -54,11 +54,13 @@ def main():
                      if str(c.get("status", "")).startswith("collecting"))
 
     fails = []
+    fail_detail = []
     def chk(name, x, y):
         ok = x == y
         print(f"{'OK ' if ok else 'FAIL'} {name}: {x} vs {y}")
         if not ok:
             fails.append(name)
+            fail_detail.append(f"{name}: {x} vs {y}")
 
     # 1) orgs 행 vs stats
     chk("orgs stats.total == 행수", stats.get("total"), n_orgs)
@@ -68,7 +70,7 @@ def main():
     chk("census orgsTotal == 행수", census["orgsTotal"], n_orgs)
     chk("census status 합 == 행수", sum(census["status"].values()), n_orgs)
     ledger_only = None
-    if a.ledger:
+    if True:
         led = list(csv.DictReader(open(a.ledger, encoding="utf-8-sig")))
         chk("ledger 행수 == 행수", len(led), n_orgs)
         led_web = sum(1 for r in led if r["website"].strip())
@@ -79,6 +81,7 @@ def main():
         chk("차이(censusHeld-rowWeb) == ledger 전용 website 행수", diff, len(ledger_only))
     if diff < 0:
         fails.append("차이 음수: 행 website가 장부보다 많음")
+        fail_detail.append(f"차이 음수: {diff}")
         print(f"FAIL 차이 음수: {diff}")
     # 3) social totals vs 행·채널
     chk("social totals.posts == posts 행수", social["totals"]["posts"], len(social["posts"]))
@@ -88,6 +91,12 @@ def main():
 
     if fails:
         print("RESULT FAIL (쓰지 않음):", ",".join(fails))
+        # 22:08·22:48 안코 합의: 실패 1줄을 스크립트 옆 regen-meta-fail.log에 append
+        # (Pages 공개 루트라 커밋·배포에는 넣지 않음, untracked 유지)
+        ts = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat(timespec="seconds")
+        log = pathlib.Path(__file__).resolve().parent / "regen-meta-fail.log"
+        with open(log, "a", encoding="utf-8") as f:
+            f.write(f"{ts} FAIL {'; '.join(fail_detail)}\n")
         return 1
 
     stamp = (a.stamp + " ") if a.stamp else ""
@@ -116,8 +125,8 @@ def main():
         f"아니다(예: rank8609 꿈드래장애인협회 장부 주소는 동명 쇼핑몰로 분리 확인). 그래서 일괄 채우지 "
         f"않고, 호스트당 대표 1페이지 직접 GET 제목/본문 대조를 통과한 곳만 website를 반영한다"
         f"(검색 색인 제목은 스크리닝 전용, 커밋 근거 아님). "
-        f"rank856 사단법인 한국장애인농축산기술협회는 rank280 한국장애인농축산기술협회와 표기 중복 쌍·"
-        f"병합 후보로, 같은 단체가 두 행에서 세어져 행 기준 website 수에 +1이 포함돼 있다. "
+        f"표기 중복 A+B 7쌍은 2027-01-01 22:54 병합 완료(13,247→13,240), "
+        f"잔여 중복 후보 C 10쌍·D 78쌍은 호스트 GET·등록부 대조 뒤 병합한다. "
         f"orgnet-index totalOrgs는 옛 분모이며 중복 병합 후 재계산 예정(병합 전 재생성 금지).")
     meta["metaRegenNote"] = (
         f"{stamp}panse/scripts/regen_meta.py 실행: counts.orgs/orgsWithWebsite/orgsVerifDone/"
