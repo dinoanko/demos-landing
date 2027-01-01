@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 13:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 13:54 KST 델타 +20건 병합(5655→5675), 언급간선 +41, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 14:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 14:54 KST 델타 +20건 병합(5675→5695), 언급간선 +48, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 158,
+   "collected": 177,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -54,7 +54,7 @@
    "id": "naver_blog",
    "name": "네이버 블로그",
    "status": "blocked_index",
-   "collected": 0,
+   "collected": 1,
    "method": "네이버 검색 API 키 필요. 첫 색인 시도 직접 URL 0건",
    "lawful": "공개 게시물, RSS·검색 API"
   },
@@ -5354,16 +5354,18 @@
   },
   {
    "issue": "플랫폼 규제",
-   "posts": 17,
+   "posts": 22,
    "platforms": {
     "threads": 2,
     "facebook": 4,
-    "instagram": 11
+    "instagram": 11,
+    "youtube": 5
    },
    "stance": {
-    "우려": 3,
+    "우려": 4,
     "반대": 1,
-    "해설": 13
+    "해설": 16,
+    "찬성": 1
    },
    "likes_known": 5980,
    "comments_known": 601,
@@ -5747,15 +5749,16 @@
   },
   {
    "issue": "노란봉투법·노동조합법",
-   "posts": 87,
+   "posts": 88,
    "platforms": {
     "facebook": 16,
     "instagram": 54,
     "threads": 13,
-    "youtube": 4
+    "youtube": 4,
+    "naver_blog": 1
    },
    "stance": {
-    "해설": 59,
+    "해설": 60,
     "찬성": 9,
     "우려": 12,
     "반대": 7
@@ -6067,12 +6070,14 @@
   },
   {
    "issue": "AI기본법",
-   "posts": 1,
+   "posts": 7,
    "platforms": {
-    "instagram": 1
+    "instagram": 1,
+    "youtube": 6
    },
    "stance": {
-    "해설": 1
+    "해설": 6,
+    "우려": 1
    },
    "likes_known": 100,
    "comments_known": 14,
@@ -6866,16 +6871,17 @@
   },
   {
    "issue": "반도체특별법",
-   "posts": 6,
+   "posts": 10,
    "platforms": {
     "facebook": 4,
-    "instagram": 2
+    "instagram": 2,
+    "youtube": 4
    },
    "stance": {
-    "우려": 2,
+    "우려": 3,
     "반대": 2,
-    "해설": 1,
-    "찬성": 1
+    "해설": 3,
+    "찬성": 2
    },
    "likes_known": 1121,
    "comments_known": 54,
@@ -6927,15 +6933,16 @@
   },
   {
    "issue": "상법 개정",
-   "posts": 6,
+   "posts": 9,
    "platforms": {
     "threads": 1,
     "instagram": 4,
-    "facebook": 1
+    "facebook": 1,
+    "youtube": 3
    },
    "stance": {
     "반대": 2,
-    "해설": 4
+    "해설": 7
    },
    "likes_known": 3302,
    "comments_known": 211,
@@ -8007,6 +8014,19 @@
    },
    "likes_known": 1050,
    "comments_known": 47,
+   "top": []
+  },
+  {
+   "issue": "AI기본법·개인정보",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
    "top": []
   }
  ],
@@ -105079,6 +105099,390 @@
    "mentions": [],
    "checked": "2027-01-01",
    "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-001",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-13",
+   "title": "AI 기본법 시행 후 금융권이 점검해야 할 핵심 3가지",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/ggsWmr5bD-k",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-002",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-01",
+   "title": "AI 기본법 과태료 계도기간 종료 시점 미정 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/0TwmyZnYfF0",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-003",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-26",
+   "title": "한국 AI 정책과 실정 — 우리는 어디에 서 있는가 (2026 심층 분석)",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=ZG9wbkCxPYM",
+   "mentions": [
+    "국회예산정책처",
+    "과학기술정보통신부",
+    "국가인공지능전략위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-004",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-24",
+   "title": "세계 최초 AI 기본법 한국, 안전 평가 인력이 단 6명?",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/9MGZqJtP8k8",
+   "mentions": [
+    "국회입법조사처"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-005",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "author": "이해민 AI미래기획수석",
+   "date": "2026-12-28",
+   "title": "모두의 AI 관련 이해민 AI미래기획수석 모두발언",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=AWr5zAh9huQ",
+   "mentions": [
+    "이해민",
+    "청와대"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-006",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-14",
+   "title": "AI기본법 개정안 과방위 심사 중 — 사업자 내부통제 3가지 체크포인트",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/CoELGZDJvS0",
+   "mentions": [
+    "조인철",
+    "과학기술정보방송통신위원회",
+    "국회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-007",
+   "issue": "AI기본법·개인정보",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-20",
+   "title": "개인정보 보호법 AI 에이전트 규율 체계 — 특례·가이드라인·기본법 쟁점 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=UGk4R3Z9Iaw",
+   "mentions": [
+    "개인정보보호위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-008",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-02",
+   "title": "반도체 생태계 노동조건 실태조사 국회토론회 — 반도체 특별법 노동특례 우려",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=w3-TIXMHthE",
+   "mentions": [
+    "이용우",
+    "화섬식품노조"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-009",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-23",
+   "title": "광주 공공기관 16곳·반도체 3대 권역, 반도체클러스터 공모 신청",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/IKtynKpUB3c",
+   "mentions": [
+    "산업통상부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-010",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "author": "정진욱TV",
+   "date": "2026-12-11",
+   "title": "반도체 산단 하수재이용시설 국비 지원 반도체특별법 대표발의",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/Ov3BBHS3lVs",
+   "mentions": [
+    "정진욱",
+    "더불어민주당",
+    "산업통상부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-011",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-15",
+   "title": "대한민국 새로운 반도체 지도! 3대 메가 특위 송영길 위원장 특강",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=IVle9qpJCYo",
+   "mentions": [
+    "송영길",
+    "더불어민주당",
+    "SK하이닉스",
+    "삼성전자",
+    "마이크론",
+    "아남반도체",
+    "앰코테크놀로지"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-012",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-06",
+   "title": "전자상거래법 판매자 신원확인·국내대리인 의무 — 플랫폼 대응 핵심 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=goeV_i7c6PI",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-013",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-07",
+   "title": "국내외 음악 플랫폼 기울어진 운동장 지수 발제 — 콘텐츠 플랫폼 시장 정책세미나",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=AJPb_ar4dCc",
+   "mentions": [
+    "민병덕",
+    "한국플랫폼법정책학회",
+    "공정거래위원회",
+    "카카오",
+    "멜론",
+    "유튜브뮤직",
+    "쿠팡",
+    "율촌"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-014",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-14",
+   "title": "플랫폼 위조상품 방지 의무, 상표법에 담긴다",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/fIjVQWz3Mqc",
+   "mentions": [
+    "국회 법제사법위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-015",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "쿠팡이츠·알리 과징금 — 플랫폼법 심사 쟁점 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/jFY0YBBxUiI",
+   "mentions": [
+    "공정거래위원회",
+    "쿠팡",
+    "우아한형제들",
+    "알리익스프레스"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-016",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-17",
+   "title": "온라인플랫폼법 미통과 규탄 자영업자 영상 — 배민·쿠팡 중개수수료",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=2wkrwvPG6Pk",
+   "mentions": [
+    "배달의민족",
+    "쿠팡"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-017",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "naver_blog",
+   "author": "ff-diary",
+   "date": null,
+   "title": "삼성 노조 조합원 84% 반대 호남 반도체 프로젝트, 기업투자도 노란봉투법 교섭 대상일까?",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/ff-diary/224346325184",
+   "mentions": [
+    "삼성전자",
+    "초기업노조 삼성전자 지부",
+    "고용노동부",
+    "대한민국주주운동본부",
+    "SK하이닉스"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:blog.naver.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-018",
+   "issue": "상법 개정",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "검찰청 78년 만에 문 닫았다 — 3차 상법 개정 자사주 소각 언급",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/6hxVNYMvLWc",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-019",
+   "issue": "상법 개정",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-25",
+   "title": "집중투표제·의무공개매수 등 2026 금융용어 정리 — 상법 개정 3부작",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=XvIBYs4yLQM",
+   "mentions": [
+    "연합인포맥스"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1454swarm-020",
+   "issue": "상법 개정",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-04",
+   "title": "자사주 소각 과세 판결 비교 — 2026 상법 1년 내 소각 의무",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=CRDOHQ9zxBY",
+   "mentions": [
+    "춘천지방법원",
+    "수원지방법원",
+    "광주고등법원",
+    "국회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
   }
  ],
  "edges": [
@@ -145356,14 +145760,446 @@
    "platform": "youtube",
    "date": "2026-12-24",
    "url": "https://www.youtube.com/watch?v=-fPEiqF5S9k"
+  },
+  {
+   "from_": "",
+   "to": "국회예산정책처",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/watch?v=ZG9wbkCxPYM"
+  },
+  {
+   "from_": "",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/watch?v=ZG9wbkCxPYM"
+  },
+  {
+   "from_": "",
+   "to": "국가인공지능전략위원회",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/watch?v=ZG9wbkCxPYM"
+  },
+  {
+   "from_": "",
+   "to": "국회입법조사처",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/shorts/9MGZqJtP8k8"
+  },
+  {
+   "from_": "이해민 AI미래기획수석",
+   "to": "이해민",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=AWr5zAh9huQ"
+  },
+  {
+   "from_": "이해민 AI미래기획수석",
+   "to": "청와대",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=AWr5zAh9huQ"
+  },
+  {
+   "from_": "",
+   "to": "조인철",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-14",
+   "url": "https://www.youtube.com/shorts/CoELGZDJvS0"
+  },
+  {
+   "from_": "",
+   "to": "과학기술정보방송통신위원회",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-14",
+   "url": "https://www.youtube.com/shorts/CoELGZDJvS0"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-14",
+   "url": "https://www.youtube.com/shorts/CoELGZDJvS0"
+  },
+  {
+   "from_": "",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "AI기본법·개인정보",
+   "platform": "youtube",
+   "date": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=UGk4R3Z9Iaw"
+  },
+  {
+   "from_": "",
+   "to": "이용우",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-02",
+   "url": "https://www.youtube.com/watch?v=w3-TIXMHthE"
+  },
+  {
+   "from_": "",
+   "to": "화섬식품노조",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-02",
+   "url": "https://www.youtube.com/watch?v=w3-TIXMHthE"
+  },
+  {
+   "from_": "",
+   "to": "산업통상부",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/shorts/IKtynKpUB3c"
+  },
+  {
+   "from_": "정진욱TV",
+   "to": "정진욱",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/shorts/Ov3BBHS3lVs"
+  },
+  {
+   "from_": "정진욱TV",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/shorts/Ov3BBHS3lVs"
+  },
+  {
+   "from_": "정진욱TV",
+   "to": "산업통상부",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/shorts/Ov3BBHS3lVs"
+  },
+  {
+   "from_": "",
+   "to": "송영길",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=IVle9qpJCYo"
+  },
+  {
+   "from_": "",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=IVle9qpJCYo"
+  },
+  {
+   "from_": "",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=IVle9qpJCYo"
+  },
+  {
+   "from_": "",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=IVle9qpJCYo"
+  },
+  {
+   "from_": "",
+   "to": "마이크론",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=IVle9qpJCYo"
+  },
+  {
+   "from_": "",
+   "to": "아남반도체",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=IVle9qpJCYo"
+  },
+  {
+   "from_": "",
+   "to": "앰코테크놀로지",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=IVle9qpJCYo"
+  },
+  {
+   "from_": "",
+   "to": "민병덕",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=AJPb_ar4dCc"
+  },
+  {
+   "from_": "",
+   "to": "한국플랫폼법정책학회",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=AJPb_ar4dCc"
+  },
+  {
+   "from_": "",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=AJPb_ar4dCc"
+  },
+  {
+   "from_": "",
+   "to": "카카오",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=AJPb_ar4dCc"
+  },
+  {
+   "from_": "",
+   "to": "멜론",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=AJPb_ar4dCc"
+  },
+  {
+   "from_": "",
+   "to": "유튜브뮤직",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=AJPb_ar4dCc"
+  },
+  {
+   "from_": "",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=AJPb_ar4dCc"
+  },
+  {
+   "from_": "",
+   "to": "율촌",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=AJPb_ar4dCc"
+  },
+  {
+   "from_": "",
+   "to": "국회 법제사법위원회",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-14",
+   "url": "https://www.youtube.com/shorts/fIjVQWz3Mqc"
+  },
+  {
+   "from_": "",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/jFY0YBBxUiI"
+  },
+  {
+   "from_": "",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/jFY0YBBxUiI"
+  },
+  {
+   "from_": "",
+   "to": "우아한형제들",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/jFY0YBBxUiI"
+  },
+  {
+   "from_": "",
+   "to": "알리익스프레스",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/jFY0YBBxUiI"
+  },
+  {
+   "from_": "",
+   "to": "배달의민족",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=2wkrwvPG6Pk"
+  },
+  {
+   "from_": "",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=2wkrwvPG6Pk"
+  },
+  {
+   "from_": "ff-diary",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/ff-diary/224346325184"
+  },
+  {
+   "from_": "ff-diary",
+   "to": "초기업노조 삼성전자 지부",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/ff-diary/224346325184"
+  },
+  {
+   "from_": "ff-diary",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/ff-diary/224346325184"
+  },
+  {
+   "from_": "ff-diary",
+   "to": "대한민국주주운동본부",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/ff-diary/224346325184"
+  },
+  {
+   "from_": "ff-diary",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/ff-diary/224346325184"
+  },
+  {
+   "from_": "",
+   "to": "연합인포맥스",
+   "rel": "mentions",
+   "issue": "상법 개정",
+   "platform": "youtube",
+   "date": "2026-12-25",
+   "url": "https://www.youtube.com/watch?v=XvIBYs4yLQM"
+  },
+  {
+   "from_": "",
+   "to": "춘천지방법원",
+   "rel": "mentions",
+   "issue": "상법 개정",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=CRDOHQ9zxBY"
+  },
+  {
+   "from_": "",
+   "to": "수원지방법원",
+   "rel": "mentions",
+   "issue": "상법 개정",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=CRDOHQ9zxBY"
+  },
+  {
+   "from_": "",
+   "to": "광주고등법원",
+   "rel": "mentions",
+   "issue": "상법 개정",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=CRDOHQ9zxBY"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "상법 개정",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=CRDOHQ9zxBY"
   }
  ],
  "totals": {
-  "posts": 5675,
+  "posts": 5695,
   "channels": 12,
   "collecting": 4,
-  "edges": 4475,
-  "generatedAt": "2027-01-01 13:54 KST",
-  "last_delta_note": "2027-01-01 13:54 KST {'youtube': 20} 신규 20건, 언급간선 +41, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4523,
+  "generatedAt": "2027-01-01 14:54 KST",
+  "last_delta_note": "2027-01-01 14:54 KST {'youtube': 19, 'naver_blog': 1} 신규 20건, 언급간선 +48, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
