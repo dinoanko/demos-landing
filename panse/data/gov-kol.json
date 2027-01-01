@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2027-01-02 00:54 KST",
-  "total_rows": 4171,
+  "generatedAt": "2027-01-02 01:54 KST",
+  "total_rows": 4191,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 3276,
+   "현직-실무": 3296,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -72,6 +72,10 @@
     53
    ],
    [
+    "국민체육진흥공단",
+    53
+   ],
+   [
     "보건복지부",
     52
    ],
@@ -85,10 +89,6 @@
    ],
    [
     "대통령비서실",
-    47
-   ],
-   [
-    "문화체육관광부",
     47
    ]
   ],
@@ -146,6 +146,10 @@
     54
    ],
    [
+    "국민체육진흥공단",
+    53
+   ],
+   [
     "고용노동부",
     51
    ],
@@ -168,15 +172,11 @@
    [
     "문화체육관광부",
     44
-   ],
-   [
-    "공정거래위원회",
-    42
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 3808,
-  "current_total": 3811
+  "current_with_source": 3828,
+  "current_total": 3831
  },
  "people": [
   {
@@ -50230,6 +50230,246 @@
    "contact": "",
    "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 승진(경륜경정총괄본부); 기존 한국산업인력공단 김규석과 동명이인, 병합 금지; 발령일 기사 미기재",
    "from_file": "2027-01-02-0054swarm-govkol-rows.csv"
+  },
+  {
+   "name": "문태수",
+   "org": "국민체육진흥공단",
+   "title": "온라인발매팀장",
+   "layer": "현직-실무",
+   "issue": "경륜경정 온라인 발매",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 승진(경륜경정총괄본부); 지난 바퀴 다음 시작점; 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김주필",
+   "org": "국민체육진흥공단",
+   "title": "비서팀장",
+   "layer": "현직-실무",
+   "issue": "비서",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "문수미",
+   "org": "국민체육진흥공단",
+   "title": "재난안전팀장",
+   "layer": "현직-실무",
+   "issue": "재난안전",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "장종인",
+   "org": "국민체육진흥공단",
+   "title": "준법윤리팀장",
+   "layer": "현직-실무",
+   "issue": "준법·윤리",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이현호",
+   "org": "국민체육진흥공단",
+   "title": "총무팀장",
+   "layer": "현직-실무",
+   "issue": "총무",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최보윤",
+   "org": "국민체육진흥공단",
+   "title": "인재개발팀장",
+   "layer": "현직-실무",
+   "issue": "인재개발",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정리운",
+   "org": "국민체육진흥공단",
+   "title": "AI전략팀장",
+   "layer": "현직-실무",
+   "issue": "AI 전략",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "우성희",
+   "org": "국민체육진흥공단",
+   "title": "스포츠진흥팀장",
+   "layer": "현직-실무",
+   "issue": "스포츠 진흥",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김여진",
+   "org": "국민체육진흥공단",
+   "title": "스포츠강좌이용권팀장",
+   "layer": "현직-실무",
+   "issue": "스포츠강좌이용권",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김정화",
+   "org": "국민체육진흥공단",
+   "title": "스포츠인재육성팀장",
+   "layer": "현직-실무",
+   "issue": "스포츠 인재 육성",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 기존 국민연금공단 김정화와 동명이인, 병합 금지; 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이승훈",
+   "org": "국민체육진흥공단",
+   "title": "지도자양성팀장",
+   "layer": "현직-실무",
+   "issue": "지도자 양성",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 기존 문화체육관광부 이승훈과 동명이인, 병합 금지; 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김세운",
+   "org": "국민체육진흥공단",
+   "title": "안전관리팀장",
+   "layer": "현직-실무",
+   "issue": "안전관리",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김호영",
+   "org": "국민체육진흥공단",
+   "title": "안전점검팀장",
+   "layer": "현직-실무",
+   "issue": "안전점검",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "신혜정",
+   "org": "국민체육진흥공단",
+   "title": "안전교육팀장",
+   "layer": "현직-실무",
+   "issue": "안전교육",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이명희",
+   "org": "국민체육진흥공단",
+   "title": "스포츠시설팀장",
+   "layer": "현직-실무",
+   "issue": "스포츠시설",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김루미",
+   "org": "국민체육진흥공단",
+   "title": "기금정산팀장",
+   "layer": "현직-실무",
+   "issue": "기금 정산",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍성돈",
+   "org": "국민체육진흥공단",
+   "title": "스포츠기업육성팀장",
+   "layer": "현직-실무",
+   "issue": "스포츠기업 육성",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "류기범",
+   "org": "국민체육진흥공단",
+   "title": "에콜리안영광지사장",
+   "layer": "현직-실무",
+   "issue": "에콜리안 영광지사 운영",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정우식",
+   "org": "국민체육진흥공단",
+   "title": "투표권기획팀장",
+   "layer": "현직-실무",
+   "issue": "투표권 사업 기획",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김정은",
+   "org": "국민체육진흥공단",
+   "title": "불법대응센터팀장",
+   "layer": "현직-실무",
+   "issue": "불법 대응",
+   "source_url": "https://www.yna.co.kr/view/AKR20261230057500007",
+   "date": "2026-12-30",
+   "contact": "",
+   "note": "연합뉴스 2026-12-30 국민체육진흥공단 인사 명단, 팀장 전보(공단본부); 발령일 기사 미기재",
+   "from_file": "2027-01-02-0154swarm-govkol-rows.csv"
   }
  ]
 }
