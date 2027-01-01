@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 20:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 20:54 KST 델타 +20건 병합(5795→5815), 언급간선 +48, 수집중 5채널·막힘 7채널(naver_blog collecting_index 정정 반영).",
+ "generatedAt": "2027-01-01 21:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 21:54 KST 델타 +20건 병합(5815→5835), 언급간선 +51, 수집중 5채널·막힘 7채널(naver_blog collecting_index 정정 반영).",
  "channels": [
   {
    "id": "x",
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 293,
+   "collected": 313,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -5354,19 +5354,20 @@
   },
   {
    "issue": "플랫폼 규제",
-   "posts": 49,
+   "posts": 50,
    "platforms": {
     "threads": 2,
     "facebook": 4,
     "instagram": 11,
-    "youtube": 31,
+    "youtube": 32,
     "naver_blog": 1
    },
    "stance": {
     "우려": 11,
     "반대": 1,
     "해설": 35,
-    "찬성": 2
+    "찬성": 2,
+    "concern": 1
    },
    "likes_known": 5980,
    "comments_known": 601,
@@ -5443,19 +5444,21 @@
   },
   {
    "issue": "배달앱 수수료",
-   "posts": 122,
+   "posts": 124,
    "platforms": {
     "instagram": 81,
     "threads": 20,
     "facebook": 9,
-    "youtube": 12
+    "youtube": 14
    },
    "stance": {
     "우려": 48,
     "해설": 60,
     "찬성": 9,
     "중립": 1,
-    "반대": 4
+    "반대": 4,
+    "concern": 1,
+    "explain": 1
    },
    "likes_known": 12981,
    "comments_known": 1582,
@@ -6104,15 +6107,19 @@
   },
   {
    "issue": "중대재해처벌법",
-   "posts": 9,
+   "posts": 13,
    "platforms": {
     "instagram": 7,
     "threads": 1,
-    "facebook": 1
+    "facebook": 1,
+    "youtube": 4
    },
    "stance": {
     "해설": 6,
-    "우려": 3
+    "우려": 3,
+    "neutral": 1,
+    "concern": 1,
+    "explain": 2
    },
    "likes_known": 11,
    "comments_known": 0,
@@ -6178,16 +6185,18 @@
   },
   {
    "issue": "최저임금",
-   "posts": 18,
+   "posts": 20,
    "platforms": {
     "instagram": 14,
     "facebook": 1,
-    "threads": 3
+    "threads": 3,
+    "youtube": 2
    },
    "stance": {
     "해설": 14,
     "우려": 3,
-    "반대": 1
+    "반대": 1,
+    "explain": 2
    },
    "likes_known": 57620,
    "comments_known": 3220,
@@ -6973,15 +6982,19 @@
   },
   {
    "issue": "가맹사업법",
-   "posts": 6,
+   "posts": 17,
    "platforms": {
     "instagram": 4,
     "facebook": 1,
-    "threads": 1
+    "threads": 1,
+    "youtube": 11
    },
    "stance": {
     "해설": 5,
-    "찬성": 1
+    "찬성": 1,
+    "explain": 7,
+    "neutral": 2,
+    "concern": 2
    },
    "likes_known": 367,
    "comments_known": 17,
@@ -107807,6 +107820,376 @@
    ],
    "checked": "2027-01-01",
    "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2154swarm-001",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-04",
+   "title": "피자 한 판 팔면 남는 돈 2천원",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=OF0BB3ucmvU",
+   "mentions": [
+    "도미노피자",
+    "피자헛",
+    "공정거래위원회",
+    "농림축산식품부",
+    "배달의민족",
+    "쿠팡이츠"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 28 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-002",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-13",
+   "title": "영상 22, 배달 주문의 새로운 변화, #우동쿠 #우리동네쿠폰 #QR오더 #스마트주문 #소상공인 #테이블오더 #배달수수료 #포인트적립 #생활경제 #지역경제 #올포존 #알뜰매니저",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/VwTeT72z0h8",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 19 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-003",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "쿠팡 3년치 흑자 97% 증발 vs 네이버 앱 이용자 +65.4% — 1,000만 원 넣었으면 지금 718만 vs 640만",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/UHspKyzaBC0",
+   "mentions": [
+    "쿠팡",
+    "네이버",
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 2 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-004",
+   "issue": "최저임금",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "2027년 1월 1일부터 최저임금 10,700원·주휴수당 85,600원·월 223만 6,300원 | 2027 최저임금·주휴수당 총정리",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=ZirSjorDoDo",
+   "mentions": [
+    "고용노동부",
+    "최저임금위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 1 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-005",
+   "issue": "최저임금",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "2027년 1월 1일부터 달라지는 생활 법령 10가지 | 최저임금 10,700원·월세 세액공제 1,400만 원",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=cNbeBpKLBYk",
+   "mentions": [
+    "고용노동부",
+    "법제처",
+    "국세청",
+    "법무부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-006",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "author": "창업백신",
+   "date": "2026-12-28",
+   "title": "12월 28일 프랜차이즈·외식 뉴스 | 치킨값 닭값의 3배·외식 성장률 반토막·맘스터치 매각 연기·가맹사업법 개정안·교촌 폐점률 0.6% | 창업백신",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/jyOi6KtlUps",
+   "mentions": [
+    "bhc",
+    "맘스터치",
+    "김용만",
+    "교촌"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-007",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "author": "창업백신",
+   "date": "2026-12-30",
+   "title": "12월 30일 프랜차이즈·외식 뉴스 | 차액가맹금 소송전·치킨 점심 공략·한화 외식 확장·샤부샤부 뷔페·홈파티 특수 | 창업백신",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/OsCYXrLsD0w",
+   "mentions": [
+    "메가MGC커피",
+    "배스킨라빈스",
+    "bhc",
+    "투썸플레이스",
+    "맘스터치"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 2 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-008",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "author": "창업백신",
+   "date": "2026-12-29",
+   "title": "12월 29일 프랜차이즈·외식 뉴스 | 점주 5명 단체협상·메가커피 투썸 추월·사모펀드 인수·성탄 패밀리 특수·2027 외식 트렌드 | 창업백신",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/l59pZCOE4eo",
+   "mentions": [
+    "메가커피",
+    "맘스터치",
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-009",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "골목 상권, 이제 진짜 살아날까?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/P8Tz2gHROUo",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 1 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-010",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-11",
+   "title": "Coffee Franchise Differential Franchise Fee Lawsuits 'At a Standstill'",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=BQdtTrWTLCA",
+   "mentions": [
+    "메가MGC커피",
+    "투썸플레이스",
+    "이디야커피",
+    "던킨",
+    "피자헛코리아"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 21 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-011",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-09",
+   "title": "퇴직금 1억 넣고 치킨집 창업한 46세 점주의 삶.",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=SxmvE8N9m4o",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 23 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-012",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "author": "창업백신",
+   "date": "2026-12-27",
+   "title": "12월 27일 프랜차이즈·외식 뉴스 | 놀부 파산 위기·이삭토스트 71.5%↑·가맹점주 협의권 D-4·치킨 영양표시·연말 외식 양극화 | 창업백신",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/Eec3CPwCkwY",
+   "mentions": [
+    "놀부",
+    "이삭토스트"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 5 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-013",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "author": "SBS",
+   "date": "2026-12-28",
+   "title": "'프랜차이즈, 점주단체와 협상 의무화' 가맹사업법 시행령 개정안 브리핑 / SBS 속보라이브",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=QJGI_Rh3Cvc",
+   "mentions": [
+    "공정거래위원회",
+    "주병기"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-014",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-22",
+   "title": "경남은행 합병 논란 · 창원시정 10대 뉴스 · 약속은 지키라고 있는 것 | 진보당 성산구 오늘의뉴스 12월 23일",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=cEJMu2FEBNQ",
+   "mentions": [
+    "윤종오",
+    "국민의힘",
+    "진보당",
+    "경남은행"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 10 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-015",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-17",
+   "title": "편의점 1+1, 공짜 하나가 지갑을 두 번 여는 이유 #shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/q_xUpTjFSs4",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 15 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-016",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "author": "한국프랜차이즈법률원",
+   "date": "2026-12-29",
+   "title": "프랜차이즈 점주단체 등록제! 2026년 12월 31일 시행!",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/2UcRC8NaBpY",
+   "mentions": [
+    "공정거래위원회",
+    "한국프랜차이즈법률원"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-017",
+   "issue": "중대재해처벌법",
+   "platform": "youtube",
+   "author": "연합뉴스TV",
+   "date": "2026-12-08",
+   "title": "6명 사망 반얀트리 화재…시공사 회장·대표 중형 / 연합뉴스TV (YonhapnewsTV)",
+   "stance": "neutral",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=FLcCf4Cdex4",
+   "mentions": [
+    "삼정기업",
+    "삼정이엔씨"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 24 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-018",
+   "issue": "중대재해처벌법",
+   "platform": "youtube",
+   "author": "KBS",
+   "date": "2026-12-30",
+   "title": "올해도 또 산재…“수사 느리고 처벌 솜방망이” / KBS 2026.12.30.",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=2MJdo-F9hTc",
+   "mentions": [
+    "세아베스틸",
+    "KBS"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 2 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-019",
+   "issue": "중대재해처벌법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "끼임 사고 · 오늘의 산업안전 브리핑 | 이번 주 사고 4건·사망 4명 · 2026.12.31(목)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=TB3VEOXlRvY",
+   "mentions": [
+    "한국산업안전보건공단"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 2 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2154swarm-020",
+   "issue": "중대재해처벌법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "끼임 사고 · 오늘의 산업안전 브리핑 | 이번 주 사고 1건·사망 1명 · 2026.12.29(화)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=DPECyMUbujg",
+   "mentions": [
+    "한국산업안전보건공단"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-01 기준 환산)"
   }
  ],
  "edges": [
@@ -151072,14 +151455,473 @@
    "platform": "youtube",
    "date": "2026-12-17",
    "url": "https://www.youtube.com/watch?v=E8LD6DtyS5E"
+  },
+  {
+   "from_": "",
+   "to": "도미노피자",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=OF0BB3ucmvU"
+  },
+  {
+   "from_": "",
+   "to": "피자헛",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=OF0BB3ucmvU"
+  },
+  {
+   "from_": "",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=OF0BB3ucmvU"
+  },
+  {
+   "from_": "",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=OF0BB3ucmvU"
+  },
+  {
+   "from_": "",
+   "to": "배달의민족",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=OF0BB3ucmvU"
+  },
+  {
+   "from_": "",
+   "to": "쿠팡이츠",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=OF0BB3ucmvU"
+  },
+  {
+   "from_": "",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/UHspKyzaBC0"
+  },
+  {
+   "from_": "",
+   "to": "네이버",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/UHspKyzaBC0"
+  },
+  {
+   "from_": "",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/UHspKyzaBC0"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "최저임금",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=ZirSjorDoDo"
+  },
+  {
+   "from_": "",
+   "to": "최저임금위원회",
+   "rel": "mentions",
+   "issue": "최저임금",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=ZirSjorDoDo"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "최저임금",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=cNbeBpKLBYk"
+  },
+  {
+   "from_": "",
+   "to": "법제처",
+   "rel": "mentions",
+   "issue": "최저임금",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=cNbeBpKLBYk"
+  },
+  {
+   "from_": "",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "최저임금",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=cNbeBpKLBYk"
+  },
+  {
+   "from_": "",
+   "to": "법무부",
+   "rel": "mentions",
+   "issue": "최저임금",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=cNbeBpKLBYk"
+  },
+  {
+   "from_": "창업백신",
+   "to": "bhc",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/jyOi6KtlUps"
+  },
+  {
+   "from_": "창업백신",
+   "to": "맘스터치",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/jyOi6KtlUps"
+  },
+  {
+   "from_": "창업백신",
+   "to": "김용만",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/jyOi6KtlUps"
+  },
+  {
+   "from_": "창업백신",
+   "to": "교촌",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/jyOi6KtlUps"
+  },
+  {
+   "from_": "창업백신",
+   "to": "메가MGC커피",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/OsCYXrLsD0w"
+  },
+  {
+   "from_": "창업백신",
+   "to": "배스킨라빈스",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/OsCYXrLsD0w"
+  },
+  {
+   "from_": "창업백신",
+   "to": "bhc",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/OsCYXrLsD0w"
+  },
+  {
+   "from_": "창업백신",
+   "to": "투썸플레이스",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/OsCYXrLsD0w"
+  },
+  {
+   "from_": "창업백신",
+   "to": "맘스터치",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/OsCYXrLsD0w"
+  },
+  {
+   "from_": "창업백신",
+   "to": "메가커피",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/l59pZCOE4eo"
+  },
+  {
+   "from_": "창업백신",
+   "to": "맘스터치",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/l59pZCOE4eo"
+  },
+  {
+   "from_": "창업백신",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/l59pZCOE4eo"
+  },
+  {
+   "from_": "",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/P8Tz2gHROUo"
+  },
+  {
+   "from_": "",
+   "to": "메가MGC커피",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=BQdtTrWTLCA"
+  },
+  {
+   "from_": "",
+   "to": "투썸플레이스",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=BQdtTrWTLCA"
+  },
+  {
+   "from_": "",
+   "to": "이디야커피",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=BQdtTrWTLCA"
+  },
+  {
+   "from_": "",
+   "to": "던킨",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=BQdtTrWTLCA"
+  },
+  {
+   "from_": "",
+   "to": "피자헛코리아",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=BQdtTrWTLCA"
+  },
+  {
+   "from_": "",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=SxmvE8N9m4o"
+  },
+  {
+   "from_": "창업백신",
+   "to": "놀부",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/shorts/Eec3CPwCkwY"
+  },
+  {
+   "from_": "창업백신",
+   "to": "이삭토스트",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/shorts/Eec3CPwCkwY"
+  },
+  {
+   "from_": "SBS",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=QJGI_Rh3Cvc"
+  },
+  {
+   "from_": "SBS",
+   "to": "주병기",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=QJGI_Rh3Cvc"
+  },
+  {
+   "from_": "",
+   "to": "윤종오",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=cEJMu2FEBNQ"
+  },
+  {
+   "from_": "",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=cEJMu2FEBNQ"
+  },
+  {
+   "from_": "",
+   "to": "진보당",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=cEJMu2FEBNQ"
+  },
+  {
+   "from_": "",
+   "to": "경남은행",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=cEJMu2FEBNQ"
+  },
+  {
+   "from_": "",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/shorts/q_xUpTjFSs4"
+  },
+  {
+   "from_": "한국프랜차이즈법률원",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/2UcRC8NaBpY"
+  },
+  {
+   "from_": "한국프랜차이즈법률원",
+   "to": "한국프랜차이즈법률원",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/2UcRC8NaBpY"
+  },
+  {
+   "from_": "연합뉴스TV",
+   "to": "삼정기업",
+   "rel": "mentions",
+   "issue": "중대재해처벌법",
+   "platform": "youtube",
+   "date": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=FLcCf4Cdex4"
+  },
+  {
+   "from_": "연합뉴스TV",
+   "to": "삼정이엔씨",
+   "rel": "mentions",
+   "issue": "중대재해처벌법",
+   "platform": "youtube",
+   "date": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=FLcCf4Cdex4"
+  },
+  {
+   "from_": "KBS",
+   "to": "세아베스틸",
+   "rel": "mentions",
+   "issue": "중대재해처벌법",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=2MJdo-F9hTc"
+  },
+  {
+   "from_": "KBS",
+   "to": "KBS",
+   "rel": "mentions",
+   "issue": "중대재해처벌법",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=2MJdo-F9hTc"
+  },
+  {
+   "from_": "",
+   "to": "한국산업안전보건공단",
+   "rel": "mentions",
+   "issue": "중대재해처벌법",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=TB3VEOXlRvY"
+  },
+  {
+   "from_": "",
+   "to": "한국산업안전보건공단",
+   "rel": "mentions",
+   "issue": "중대재해처벌법",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=DPECyMUbujg"
   }
  ],
  "totals": {
-  "posts": 5815,
+  "posts": 5835,
   "channels": 12,
   "collecting": 5,
-  "edges": 4807,
-  "generatedAt": "2027-01-01 20:54 KST",
-  "last_delta_note": "2027-01-01 20:54 KST {'youtube': 20} 신규 20건, 언급간선 +48, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 4858,
+  "generatedAt": "2027-01-01 21:54 KST",
+  "last_delta_note": "2027-01-01 21:54 KST {'youtube': 20} 신규 20건, 언급간선 +51, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
