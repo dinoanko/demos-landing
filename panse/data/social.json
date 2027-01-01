@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 09:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 09:54 KST 델타 +20건 병합(5575→5595), 언급간선 +28, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 10:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 10:54 KST 델타 +20건 병합(5595→5615), 언급간선 +20, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 796,
+   "collected": 797,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3478,
+   "collected": 3491,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1183,
+   "collected": 1189,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -6134,15 +6134,16 @@
   },
   {
    "issue": "단통법 폐지",
-   "posts": 5,
+   "posts": 7,
    "platforms": {
-    "instagram": 5
+    "instagram": 7
    },
    "stance": {
-    "해설": 5
+    "해설": 5,
+    "우려": 2
    },
-   "likes_known": 3820,
-   "comments_known": 58,
+   "likes_known": 3887,
+   "comments_known": 60,
    "top": []
   },
   {
@@ -6276,17 +6277,18 @@
   },
   {
    "issue": "공유숙박·민박 규제",
-   "posts": 3,
+   "posts": 4,
    "platforms": {
     "instagram": 2,
-    "threads": 1
+    "threads": 1,
+    "facebook": 1
    },
    "stance": {
-    "우려": 2,
+    "우려": 3,
     "해설": 1
    },
-   "likes_known": 1,
-   "comments_known": 1,
+   "likes_known": 20,
+   "comments_known": 4,
    "top": []
   },
   {
@@ -6379,17 +6381,17 @@
   },
   {
    "issue": "일회용컵·플라스틱 규제",
-   "posts": 3,
+   "posts": 5,
    "platforms": {
-    "instagram": 2,
+    "instagram": 4,
     "threads": 1
    },
    "stance": {
-    "해설": 2,
+    "해설": 4,
     "반대": 1
    },
-   "likes_known": 2918,
-   "comments_known": 430,
+   "likes_known": 3393,
+   "comments_known": 462,
    "top": []
   },
   {
@@ -6490,15 +6492,16 @@
   },
   {
    "issue": "주4.5일제·근로시간 규제",
-   "posts": 2,
+   "posts": 3,
    "platforms": {
-    "instagram": 2
+    "instagram": 3
    },
    "stance": {
-    "해설": 2
+    "해설": 2,
+    "반대": 1
    },
-   "likes_known": 81,
-   "comments_known": 4,
+   "likes_known": 221,
+   "comments_known": 7,
    "top": []
   },
   {
@@ -6544,15 +6547,15 @@
   },
   {
    "issue": "금연구역·담배 규제",
-   "posts": 2,
+   "posts": 3,
    "platforms": {
-    "instagram": 2
+    "instagram": 3
    },
    "stance": {
-    "해설": 2
+    "해설": 3
    },
-   "likes_known": 1420,
-   "comments_known": 59,
+   "likes_known": 1530,
+   "comments_known": 76,
    "top": []
   },
   {
@@ -6952,16 +6955,18 @@
   },
   {
    "issue": "가맹사업법",
-   "posts": 4,
+   "posts": 6,
    "platforms": {
-    "instagram": 3,
-    "facebook": 1
+    "instagram": 4,
+    "facebook": 1,
+    "threads": 1
    },
    "stance": {
-    "해설": 4
+    "해설": 5,
+    "찬성": 1
    },
-   "likes_known": 82,
-   "comments_known": 7,
+   "likes_known": 367,
+   "comments_known": 17,
    "top": []
   },
   {
@@ -7089,18 +7094,20 @@
   },
   {
    "issue": "재건축초과이익환수제",
-   "posts": 13,
+   "posts": 14,
    "platforms": {
     "threads": 3,
-    "instagram": 10
+    "instagram": 10,
+    "facebook": 1
    },
    "stance": {
     "해설": 10,
     "우려": 2,
-    "반대": 1
+    "반대": 1,
+    "찬성": 1
    },
-   "likes_known": 273,
-   "comments_known": 96,
+   "likes_known": 364,
+   "comments_known": 109,
    "top": []
   },
   {
@@ -7243,18 +7250,18 @@
   },
   {
    "issue": "건보공단 특사경법",
-   "posts": 4,
+   "posts": 7,
    "platforms": {
-    "instagram": 1,
+    "instagram": 4,
     "facebook": 2,
     "threads": 1
    },
    "stance": {
-    "반대": 3,
-    "해설": 1
+    "반대": 5,
+    "해설": 2
    },
-   "likes_known": 394,
-   "comments_known": 10,
+   "likes_known": 531,
+   "comments_known": 24,
    "top": []
   },
   {
@@ -7616,20 +7623,20 @@
   },
   {
    "issue": "도서정가제",
-   "posts": 12,
+   "posts": 14,
    "platforms": {
-    "facebook": 2,
+    "facebook": 3,
     "threads": 4,
-    "instagram": 6
+    "instagram": 7
    },
    "stance": {
     "찬성": 1,
-    "해설": 8,
+    "해설": 9,
     "반대": 2,
-    "우려": 1
+    "우려": 2
    },
-   "likes_known": 227,
-   "comments_known": 19,
+   "likes_known": 434,
+   "comments_known": 30,
    "top": []
   },
   {
@@ -7648,17 +7655,17 @@
   },
   {
    "issue": "정보통신망법 개정",
-   "posts": 4,
+   "posts": 6,
    "platforms": {
-    "instagram": 3,
+    "instagram": 5,
     "facebook": 1
    },
    "stance": {
-    "해설": 3,
+    "해설": 5,
     "반대": 1
    },
-   "likes_known": 1330,
-   "comments_known": 229,
+   "likes_known": 2552,
+   "comments_known": 511,
    "top": []
   },
   {
@@ -7676,18 +7683,18 @@
   },
   {
    "issue": "기초연금 차등지급",
-   "posts": 3,
+   "posts": 6,
    "platforms": {
-    "facebook": 1,
+    "facebook": 4,
     "threads": 1,
     "instagram": 1
    },
    "stance": {
-    "반대": 1,
-    "해설": 2
+    "반대": 3,
+    "해설": 3
    },
-   "likes_known": 134,
-   "comments_known": 37,
+   "likes_known": 620,
+   "comments_known": 118,
    "top": []
   },
   {
@@ -103457,6 +103464,359 @@
    ],
    "checked": "2027-01-01",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-001",
+   "issue": "도서정가제",
+   "platform": "facebook",
+   "author": "Eun-su Jang",
+   "date": "2026-11-14",
+   "title": "도서정가제로 재고 할인 못 해 폐기 비용 발생한다는 중앙일보 기사 요약",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 180,
+   "comments": 11,
+   "url": "https://www.facebook.com/eunsu.jang.7/posts/pfbid023ndMCK1ZGE85bGXYaxvb4MVFcx1CUha4Xx9dWcmzFRPEhFyJEcoAYZ2LyqyDUHRyl",
+   "mentions": [
+    "중앙일보"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-002",
+   "issue": "도서정가제",
+   "platform": "instagram",
+   "author": "한국출판문화산업진흥원",
+   "date": "2026-04-27",
+   "title": "도서정가제 미래 공개포럼 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 27,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DXnT05SgdtX/",
+   "mentions": [
+    "한국출판문화산업진흥원"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-003",
+   "issue": "단통법 폐지",
+   "platform": "instagram",
+   "author": "정보공장",
+   "date": "2026-08-03",
+   "title": "단통법 폐지 이후에도 휴대전화 가격이 싸지지 않은 이유 분석",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.instagram.com/p/Dbkd7s-n9X4/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-004",
+   "issue": "공유숙박·민박 규제",
+   "platform": "facebook",
+   "author": "김재원",
+   "date": "2026-10-18",
+   "title": "공유숙박 민원 급증에도 정부 대응 미흡하다는 세계일보 기사 공유",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 19,
+   "comments": 3,
+   "url": "https://www.facebook.com/kimjaewon553/posts/pfbid0QDm7CRGM956WF9hjVuc76x8rcwTrzj6JxuwQ2XKXexoFqmM6Emf6TD2cNzeytnB9l",
+   "mentions": [
+    "세계일보"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-005",
+   "issue": "일회용컵·플라스틱 규제",
+   "platform": "instagram",
+   "author": "비즈니스 인사이트",
+   "date": "2026-06-06",
+   "title": "일회용컵 보증금제를 다회용컵 할인제로 바꾸는 정부안 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 45,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DZO80D8E_3P/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-006",
+   "issue": "일회용컵·플라스틱 규제",
+   "platform": "instagram",
+   "author": "무시거 매거진 l 제주 news",
+   "date": "2026-01-18",
+   "title": "제주 일회용컵 보증금 시범사업 컵 현장",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 430,
+   "comments": 31,
+   "url": "https://www.instagram.com/p/DTotTSTEXWY/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-007",
+   "issue": "기초연금 차등지급",
+   "platform": "facebook",
+   "author": "슬로우뉴스",
+   "date": "2026-12-08",
+   "title": "국회 보건복지위원회, 기초연금 소득수준별 차등지급 법안 통과 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 11,
+   "comments": 3,
+   "url": "https://www.facebook.com/slownewskr/posts/pfbid02Gf6Fivfv4PYsUxRna4wnwjTkt7sTF9H2BYNWfT81j9mrmasbyCsBYYjAhZuUauC1l",
+   "mentions": [
+    "국회 보건복지위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-008",
+   "issue": "기초연금 차등지급",
+   "platform": "facebook",
+   "author": "배수진",
+   "date": "2026-08-31",
+   "title": "김선민 조국혁신당 정책위의장, 기초연금 개편안 비판 성명",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 75,
+   "comments": 2,
+   "url": "https://www.facebook.com/baesujin333/posts/pfbid032cGAPvZnC3rhkBaUMiZC55x3kbxwkzztVr6ja3Vz9MTD4dHnnXWbU9mwF7Yc33dal",
+   "mentions": [
+    "김선민",
+    "조국혁신당",
+    "이재명"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-009",
+   "issue": "건보공단 특사경법",
+   "platform": "instagram",
+   "author": "하놀",
+   "date": "2026-11-18",
+   "title": "국민건강보험공단 특별사법경찰 도입 논쟁 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 49,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/Df3IWtZk0dS/",
+   "mentions": [
+    "국민건강보험공단"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-010",
+   "issue": "건보공단 특사경법",
+   "platform": "instagram",
+   "author": "대한의사협회",
+   "date": "2026-12-04",
+   "title": "대한의사협회, 건보공단 특사경법 반대 국회 앞 1인 릴레이 시위",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 22,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DgglDIuhNOs/",
+   "mentions": [
+    "대한의사협회",
+    "국회",
+    "국민건강보험공단"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-011",
+   "issue": "금연구역·담배 규제",
+   "platform": "instagram",
+   "author": "강서구이 | 서울 강서구 로컬매거진",
+   "date": "2026-12-17",
+   "title": "서울 마곡역 일대 금연구역 지정 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 110,
+   "comments": 17,
+   "url": "https://www.instagram.com/p/DhCKdpFEXRz/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-012",
+   "issue": "재건축초과이익환수제",
+   "platform": "facebook",
+   "author": "김상일",
+   "date": "2026-11-08",
+   "title": "재건축초과이익환수제 폐지 요구 비판",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 91,
+   "comments": 13,
+   "url": "https://www.facebook.com/sang.kim.923622/posts/pfbid0v7Uyy7xGfy2YdrN46Et4quCgCQNKchxiNwok4gSPEufmLKPQgmX49GcpteAeGhB4l",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-013",
+   "issue": "단통법 폐지",
+   "platform": "instagram",
+   "author": "폰스토어",
+   "date": "2025-07-30",
+   "title": "단통법 폐지 후 대리점에서 당했다는 소비자 주의 영상",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 67,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/DMtzuprP51s/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-014",
+   "issue": "기초연금 차등지급",
+   "platform": "facebook",
+   "author": "안철수",
+   "date": "2026-08-28",
+   "title": "기초연금 개편안 폐기 요구 인포그래픽",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 400,
+   "comments": 76,
+   "url": "https://www.facebook.com/ahncs111/posts/pfbid036jm8dKFwTt5HPowLZMVt193QVSm6vLYceMQnZf1aXBZATNfYRWfVEfbFqa7ApTvcl",
+   "mentions": [
+    "안철수",
+    "국민의힘",
+    "이재명"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-015",
+   "issue": "건보공단 특사경법",
+   "platform": "instagram",
+   "author": "청람ㅣ매거진",
+   "date": "2026-12-24",
+   "title": "건보공단 특사경법 반대 국회 앞 시위 보도",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 66,
+   "comments": 8,
+   "url": "https://www.instagram.com/p/DhVRbeemKOz/",
+   "mentions": [
+    "국회",
+    "국민건강보험공단"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-016",
+   "issue": "가맹사업법",
+   "platform": "instagram",
+   "author": "박지원",
+   "date": "2025-12-12",
+   "title": "박지원 의원, 가맹사업법 일부개정안 통과 알림",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 210,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/DSJXsnfgeBa/",
+   "mentions": [
+    "박지원"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-017",
+   "issue": "가맹사업법",
+   "platform": "threads",
+   "author": "행동탐험가 | 이재영",
+   "date": "2025-06-14",
+   "title": "백종원 금지법 발의 소식, 가맹 확장 요건 강화",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 75,
+   "comments": 6,
+   "url": "https://www.threads.com/@action_exploration/post/DK3eQT7vYbN",
+   "mentions": [
+    "백종원"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-018",
+   "issue": "주4.5일제·근로시간 규제",
+   "platform": "instagram",
+   "author": "운동 정치 혼종 오른쪽 영어선생",
+   "date": "2026-12-14",
+   "title": "주4.5일제 도입 비판 의견",
+   "stance": "oppose",
+   "stance_ko": "반대",
+   "likes": 140,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/Dg6SqCfmEPq/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-019",
+   "issue": "정보통신망법 개정",
+   "platform": "instagram",
+   "author": "JTBCNEWS",
+   "date": "2026-07-08",
+   "title": "가짜뉴스 쓰면 벌금 10억? 정보통신망법 44조의5 개정 팩트체크",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1200,
+   "comments": 280,
+   "url": "https://www.instagram.com/reel/Dahgm4vkrNR/",
+   "mentions": [
+    "JTBC"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1054swarm-020",
+   "issue": "정보통신망법 개정",
+   "platform": "instagram",
+   "author": "대한민국 방송미디어통신위원회(방미통위)",
+   "date": "2026-06-08",
+   "title": "방송미디어통신위원회, 7월 7일 허위조작정보 근절 제도 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 22,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/DZT74jDEy3L/",
+   "mentions": [
+    "방송미디어통신위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -142708,14 +143068,194 @@
    "platform": "instagram",
    "date": "2026-10-22",
    "url": "https://www.instagram.com/p/Dey5iuUFDrT/"
+  },
+  {
+   "from_": "Eun-su Jang",
+   "to": "중앙일보",
+   "rel": "mentions",
+   "issue": "도서정가제",
+   "platform": "facebook",
+   "date": "2026-11-14",
+   "url": "https://www.facebook.com/eunsu.jang.7/posts/pfbid023ndMCK1ZGE85bGXYaxvb4MVFcx1CUha4Xx9dWcmzFRPEhFyJEcoAYZ2LyqyDUHRyl"
+  },
+  {
+   "from_": "한국출판문화산업진흥원",
+   "to": "한국출판문화산업진흥원",
+   "rel": "mentions",
+   "issue": "도서정가제",
+   "platform": "instagram",
+   "date": "2026-04-27",
+   "url": "https://www.instagram.com/p/DXnT05SgdtX/"
+  },
+  {
+   "from_": "김재원",
+   "to": "세계일보",
+   "rel": "mentions",
+   "issue": "공유숙박·민박 규제",
+   "platform": "facebook",
+   "date": "2026-10-18",
+   "url": "https://www.facebook.com/kimjaewon553/posts/pfbid0QDm7CRGM956WF9hjVuc76x8rcwTrzj6JxuwQ2XKXexoFqmM6Emf6TD2cNzeytnB9l"
+  },
+  {
+   "from_": "슬로우뉴스",
+   "to": "국회 보건복지위원회",
+   "rel": "mentions",
+   "issue": "기초연금 차등지급",
+   "platform": "facebook",
+   "date": "2026-12-08",
+   "url": "https://www.facebook.com/slownewskr/posts/pfbid02Gf6Fivfv4PYsUxRna4wnwjTkt7sTF9H2BYNWfT81j9mrmasbyCsBYYjAhZuUauC1l"
+  },
+  {
+   "from_": "배수진",
+   "to": "김선민",
+   "rel": "mentions",
+   "issue": "기초연금 차등지급",
+   "platform": "facebook",
+   "date": "2026-08-31",
+   "url": "https://www.facebook.com/baesujin333/posts/pfbid032cGAPvZnC3rhkBaUMiZC55x3kbxwkzztVr6ja3Vz9MTD4dHnnXWbU9mwF7Yc33dal"
+  },
+  {
+   "from_": "배수진",
+   "to": "조국혁신당",
+   "rel": "mentions",
+   "issue": "기초연금 차등지급",
+   "platform": "facebook",
+   "date": "2026-08-31",
+   "url": "https://www.facebook.com/baesujin333/posts/pfbid032cGAPvZnC3rhkBaUMiZC55x3kbxwkzztVr6ja3Vz9MTD4dHnnXWbU9mwF7Yc33dal"
+  },
+  {
+   "from_": "배수진",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "기초연금 차등지급",
+   "platform": "facebook",
+   "date": "2026-08-31",
+   "url": "https://www.facebook.com/baesujin333/posts/pfbid032cGAPvZnC3rhkBaUMiZC55x3kbxwkzztVr6ja3Vz9MTD4dHnnXWbU9mwF7Yc33dal"
+  },
+  {
+   "from_": "하놀",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "instagram",
+   "date": "2026-11-18",
+   "url": "https://www.instagram.com/p/Df3IWtZk0dS/"
+  },
+  {
+   "from_": "대한의사협회",
+   "to": "대한의사협회",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "instagram",
+   "date": "2026-12-04",
+   "url": "https://www.instagram.com/reel/DgglDIuhNOs/"
+  },
+  {
+   "from_": "대한의사협회",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "instagram",
+   "date": "2026-12-04",
+   "url": "https://www.instagram.com/reel/DgglDIuhNOs/"
+  },
+  {
+   "from_": "대한의사협회",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "instagram",
+   "date": "2026-12-04",
+   "url": "https://www.instagram.com/reel/DgglDIuhNOs/"
+  },
+  {
+   "from_": "안철수",
+   "to": "안철수",
+   "rel": "mentions",
+   "issue": "기초연금 차등지급",
+   "platform": "facebook",
+   "date": "2026-08-28",
+   "url": "https://www.facebook.com/ahncs111/posts/pfbid036jm8dKFwTt5HPowLZMVt193QVSm6vLYceMQnZf1aXBZATNfYRWfVEfbFqa7ApTvcl"
+  },
+  {
+   "from_": "안철수",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "기초연금 차등지급",
+   "platform": "facebook",
+   "date": "2026-08-28",
+   "url": "https://www.facebook.com/ahncs111/posts/pfbid036jm8dKFwTt5HPowLZMVt193QVSm6vLYceMQnZf1aXBZATNfYRWfVEfbFqa7ApTvcl"
+  },
+  {
+   "from_": "안철수",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "기초연금 차등지급",
+   "platform": "facebook",
+   "date": "2026-08-28",
+   "url": "https://www.facebook.com/ahncs111/posts/pfbid036jm8dKFwTt5HPowLZMVt193QVSm6vLYceMQnZf1aXBZATNfYRWfVEfbFqa7ApTvcl"
+  },
+  {
+   "from_": "청람ㅣ매거진",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "instagram",
+   "date": "2026-12-24",
+   "url": "https://www.instagram.com/p/DhVRbeemKOz/"
+  },
+  {
+   "from_": "청람ㅣ매거진",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "건보공단 특사경법",
+   "platform": "instagram",
+   "date": "2026-12-24",
+   "url": "https://www.instagram.com/p/DhVRbeemKOz/"
+  },
+  {
+   "from_": "박지원",
+   "to": "박지원",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "instagram",
+   "date": "2025-12-12",
+   "url": "https://www.instagram.com/p/DSJXsnfgeBa/"
+  },
+  {
+   "from_": "행동탐험가 | 이재영",
+   "to": "백종원",
+   "rel": "mentions",
+   "issue": "가맹사업법",
+   "platform": "threads",
+   "date": "2025-06-14",
+   "url": "https://www.threads.com/@action_exploration/post/DK3eQT7vYbN"
+  },
+  {
+   "from_": "JTBCNEWS",
+   "to": "JTBC",
+   "rel": "mentions",
+   "issue": "정보통신망법 개정",
+   "platform": "instagram",
+   "date": "2026-07-08",
+   "url": "https://www.instagram.com/reel/Dahgm4vkrNR/"
+  },
+  {
+   "from_": "대한민국 방송미디어통신위원회(방미통위)",
+   "to": "방송미디어통신위원회",
+   "rel": "mentions",
+   "issue": "정보통신망법 개정",
+   "platform": "instagram",
+   "date": "2026-06-08",
+   "url": "https://www.instagram.com/p/DZT74jDEy3L/"
   }
  ],
  "totals": {
-  "posts": 5595,
+  "posts": 5615,
   "channels": 12,
   "collecting": 4,
-  "edges": 4361,
-  "generatedAt": "2027-01-01 09:54 KST",
-  "last_delta_note": "2027-01-01 09:54 KST {'instagram': 17, 'facebook': 2, 'threads': 1} 신규 20건, 언급간선 +28, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4381,
+  "generatedAt": "2027-01-01 10:54 KST",
+  "last_delta_note": "2027-01-01 10:54 KST {'facebook': 6, 'instagram': 13, 'threads': 1} 신규 20건, 언급간선 +20, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
