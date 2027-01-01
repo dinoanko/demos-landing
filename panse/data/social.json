@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 22:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 22:54 KST 델타 +20건 병합(5835→5855), 언급간선 +27, 수집중 5채널·막힘 7채널(naver_blog collecting_index 정정 반영).",
+ "generatedAt": "2027-01-01 23:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 23:54 KST 델타 +20건 병합(5855→5875), 언급간선 +30, 수집중 5채널·막힘 7채널(naver_blog collecting_index 정정 반영).",
  "channels": [
   {
    "id": "x",
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 332,
+   "collected": 352,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -178,16 +178,16 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 353,
+   "posts": 354,
    "platforms": {
     "instagram": 171,
     "threads": 99,
     "facebook": 78,
-    "youtube": 5
+    "youtube": 6
    },
    "stance": {
     "neutral": 45,
-    "concern": 10,
+    "concern": 11,
     "against": 1,
     "우려": 39,
     "해설": 243,
@@ -629,17 +629,17 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 170,
+   "posts": 172,
    "platforms": {
     "instagram": 101,
     "facebook": 45,
     "threads": 21,
-    "youtube": 3
+    "youtube": 5
    },
    "stance": {
     "for": 10,
     "neutral": 7,
-    "concern": 9,
+    "concern": 11,
     "against": 6,
     "반대": 6,
     "해설": 75,
@@ -1449,18 +1449,19 @@
   },
   {
    "issue": "OTT·온라인동영상 규제(신규 후보)",
-   "posts": 46,
+   "posts": 47,
    "platforms": {
     "facebook": 7,
     "instagram": 35,
-    "threads": 4
+    "threads": 4,
+    "youtube": 1
    },
    "stance": {
     "우려": 7,
     "해설": 22,
     "찬성": 2,
     "반대": 4,
-    "concern": 3,
+    "concern": 4,
     "explain": 7,
     "for": 1
    },
@@ -1527,19 +1528,20 @@
   },
   {
    "issue": "딥페이크 규제(신규 후보)",
-   "posts": 55,
+   "posts": 59,
    "platforms": {
     "instagram": 44,
     "threads": 7,
-    "facebook": 4
+    "facebook": 4,
+    "youtube": 4
    },
    "stance": {
-    "concern": 6,
+    "concern": 7,
     "neutral": 8,
     "해설": 20,
     "우려": 6,
     "찬성": 3,
-    "explain": 2,
+    "explain": 5,
     "for": 7,
     "중립": 3
    },
@@ -1743,12 +1745,12 @@
   },
   {
    "issue": "연금개혁(신규 후보)",
-   "posts": 74,
+   "posts": 78,
    "platforms": {
     "instagram": 54,
     "facebook": 10,
     "threads": 8,
-    "youtube": 2
+    "youtube": 6
    },
    "stance": {
     "concern": 4,
@@ -1756,9 +1758,10 @@
     "해설": 36,
     "우려": 10,
     "support": 5,
-    "oppose": 1,
+    "oppose": 2,
     "찬성": 2,
-    "반대": 2
+    "반대": 2,
+    "explain": 3
    },
    "likes_known": 63666,
    "comments_known": 6067,
@@ -2834,23 +2837,25 @@
   },
   {
    "issue": "의료개혁·의대증원(신규 후보)",
-   "posts": 50,
+   "posts": 55,
    "platforms": {
     "instagram": 31,
     "threads": 11,
-    "facebook": 8
+    "facebook": 8,
+    "youtube": 5
    },
    "stance": {
     "neutral": 11,
     "against": 5,
     "for": 2,
-    "concern": 5,
+    "concern": 8,
     "해설": 10,
     "우려": 3,
     "반대": 2,
     "찬성": 4,
     "support": 3,
-    "oppose": 5
+    "oppose": 5,
+    "explain": 2
    },
    "likes_known": 12621,
    "comments_known": 617,
@@ -3573,11 +3578,11 @@
   },
   {
    "issue": "최저임금·주휴수당(신규 후보)",
-   "posts": 70,
+   "posts": 71,
    "platforms": {
     "instagram": 31,
     "threads": 14,
-    "youtube": 19,
+    "youtube": 20,
     "facebook": 6
    },
    "stance": {
@@ -3586,7 +3591,7 @@
     "우려": 12,
     "반대": 1,
     "해설": 22,
-    "explain": 14,
+    "explain": 15,
     "oppose": 1
    },
    "likes_known": 41690,
@@ -3791,16 +3796,17 @@
   },
   {
    "issue": "반도체·산업정책",
-   "posts": 116,
+   "posts": 117,
    "platforms": {
     "facebook": 46,
     "instagram": 54,
-    "threads": 16
+    "threads": 16,
+    "youtube": 1
    },
    "stance": {
     "for": 2,
     "neutral": 21,
-    "concern": 5,
+    "concern": 6,
     "찬성": 11,
     "해설": 40,
     "우려": 22,
@@ -3941,12 +3947,12 @@
   },
   {
    "issue": "상법개정·주주권(신규 후보)",
-   "posts": 51,
+   "posts": 52,
    "platforms": {
     "instagram": 32,
     "facebook": 10,
     "threads": 6,
-    "youtube": 3
+    "youtube": 4
    },
    "stance": {
     "neutral": 20,
@@ -3956,7 +3962,8 @@
     "반대": 1,
     "찬성": 7,
     "우려": 2,
-    "support": 2
+    "support": 2,
+    "explain": 1
    },
    "likes_known": 12486,
    "comments_known": 729,
@@ -108540,6 +108547,355 @@
    ],
    "checked": "2027-01-01",
    "source": "browser.search 공개 색인 (Last Updated 8 days ago, 제목 날짜 2026-12-24)"
+  },
+  {
+   "id": "delta-2354swarm-001",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-24",
+   "title": "피지컬 AI 기본법 시행됐지만 오작동 책임 규정 없다 #Shorts",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/Dp2gVQkDnkQ",
+   "mentions": [
+    "과학기술정보통신부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 8 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-002",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-21",
+   "title": "[현장] \"자사주 소각·배당 분리과세 룰 확 바뀐다!\" 증시 판 흔들 2027년 경제정책 방향, 이재명·재경부 직구 대담!",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=pY-0YQDspOU",
+   "mentions": [
+    "재정경제부",
+    "이재명"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 11 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-003",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "2027년 1월 1일 오늘부터 바로 적용! 최저임금 10,700원·국민연금 10%·실업급여 70,568원·세금 변경 체크리스트 (30초 정리) #shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/w8cdh5F1wWE",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 14 hours ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-004",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "국민연금 10%, 2027년 내 월급에서 얼마 더 나가고 나는 얼마를 받을까? 국민연금법 원문",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=rUC5G-wSTgg",
+   "mentions": [
+    "국민연금공단",
+    "정은경"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-005",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "월급 300만원, 2027년 1월부터 11,320원 더 빠져요… 건강보험은 동결인데 국민연금·장기요양·고용보험↑",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/bMWw3QmoiXI",
+   "mentions": [
+    "국민건강보험공단",
+    "국민연금공단"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-006",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "국민연금 10%·연 99,840원… 민주당 새해 첫 청구서",
+   "stance": "oppose",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/OupFk2F5RCU",
+   "mentions": [
+    "더불어민주당",
+    "보건복지부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 14 hours ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-007",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "오늘부터 월급 300만 원, 매달 1만 1,320원 더 빠집니다! 2027년 새해부터 바뀌는 돈 5가지 #Shorts #국민연금 #최저임금 #직장인재테크",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/-7YulMqmNUQ",
+   "mentions": [
+    "고용노동부",
+    "국민연금공단"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-008",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-18",
+   "title": "[예고] '민생'은 몇 번째입니까? / ‘기흥 3라인’의 아픈 아이들 | 366회 스트레이트 예고",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=ip-XLga84-8",
+   "mentions": [
+    "삼성전자"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 14 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-009",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "AI 추천이 광고인지 모른다 56.8% — 공정위 보고서 쟁점 #Shorts",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/NWt-x5HKIbQ",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 2 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-010",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-18",
+   "title": "외딴 마피아 섬 살린 반도체 팹. 호남은 안된다고?? + 중국보다 마이크론이 더 위협적인 이유 ㅣ #이봉렬 오마이뉴스 시민기자 #반도체 #마이크론",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=03JjMh7iK8Q",
+   "mentions": [
+    "마이크론",
+    "오마이뉴스"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 14 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-011",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "디지털 성범죄, 어디까지 처벌될까? 불법촬영·허위영상물·그루밍 2026년 최신 법령 총정리 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/p_qR04PNJDE",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-012",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "「2차 피해」도 범죄입니다 — 소문·협박·신상 유포 처벌 수위 총정리",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=zfwX3qWCkU0",
+   "mentions": [
+    "법무부",
+    "대검찰청"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-013",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-26",
+   "title": "딥페이크 다운로드 처벌, 다시 시청하지 않아도 계속범으로 의심받는 이유 | 허위영상물 소지·저장·시청·경찰조사 대응 형사전문변호사 법률상담",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/G4qg8vKqL5w",
+   "mentions": [
+    "법무법인 오현",
+    "대법원"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 6 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-014",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "AI 그림·만화도 똑같이 처벌? 가상 이미지 아동·청소년성착취물 처벌 사건 9 : 0 합헌 (2026년 결정) | 5분 안에 헌법판례 이해하기",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=DKcP2DwSil0",
+   "mentions": [
+    "헌법재판소"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-015",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-23",
+   "title": "내과 전공의 지원율 역대 최저…동네 내과 흔드는 3대 정책 총정리",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/Ii5SDGftJsI",
+   "mentions": [
+    "보건복지부",
+    "소병훈"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 9 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-016",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-11",
+   "title": "이 3가지가 한국 의료를 끝장냈습니다",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=hG6QiWJ9Mak",
+   "mentions": [
+    "국민건강보험공단"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 21 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-017",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-10",
+   "title": "#민티07 조희대 탄핵안 언론 비판 7가지 팩트 반박과 김윤 의원과 짚는 응급실 뺑뺑이 해소부터 비급여·실손 개혁까지! 대한민국 의료 해법 | 2026년 12월 11일(금)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=b5oLj2o79bA",
+   "mentions": [
+    "김윤",
+    "대한의사협회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 22 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-018",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-23",
+   "title": "의료정책연구원 뉴스레터 [11월호]",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=eOyazWtrUGg",
+   "mentions": [
+    "대한의사협회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 9 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-019",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-23",
+   "title": "회복될 기미가 보이지 않는 필수의료를 살릴 수 있는 방법 알려드립니다",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=8JDAhtyrVHg",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 9 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-2354swarm-020",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "넷플릭스 AI 학습에 성우 수백 명 보이콧 · 프로야구 5년 독점 | 미디어 인사이트 12/30",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=-OZ2IYwdvX8",
+   "mentions": [
+    "넷플릭스",
+    "CJ ENM"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-01 기준 환산)"
   }
  ],
  "edges": [
@@ -152507,14 +152863,284 @@
    "platform": "youtube",
    "date": "2026-12-24",
    "url": "https://www.youtube.com/watch?v=TVsGW6Uca1g"
+  },
+  {
+   "from_": "",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/shorts/Dp2gVQkDnkQ"
+  },
+  {
+   "from_": "",
+   "to": "재정경제부",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=pY-0YQDspOU"
+  },
+  {
+   "from_": "",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=pY-0YQDspOU"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/w8cdh5F1wWE"
+  },
+  {
+   "from_": "",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=rUC5G-wSTgg"
+  },
+  {
+   "from_": "",
+   "to": "정은경",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=rUC5G-wSTgg"
+  },
+  {
+   "from_": "",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/bMWw3QmoiXI"
+  },
+  {
+   "from_": "",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/bMWw3QmoiXI"
+  },
+  {
+   "from_": "",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/OupFk2F5RCU"
+  },
+  {
+   "from_": "",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/OupFk2F5RCU"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/-7YulMqmNUQ"
+  },
+  {
+   "from_": "",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/-7YulMqmNUQ"
+  },
+  {
+   "from_": "",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=ip-XLga84-8"
+  },
+  {
+   "from_": "",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/NWt-x5HKIbQ"
+  },
+  {
+   "from_": "",
+   "to": "마이크론",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=03JjMh7iK8Q"
+  },
+  {
+   "from_": "",
+   "to": "오마이뉴스",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=03JjMh7iK8Q"
+  },
+  {
+   "from_": "",
+   "to": "법무부",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=zfwX3qWCkU0"
+  },
+  {
+   "from_": "",
+   "to": "대검찰청",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=zfwX3qWCkU0"
+  },
+  {
+   "from_": "",
+   "to": "법무법인 오현",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/shorts/G4qg8vKqL5w"
+  },
+  {
+   "from_": "",
+   "to": "대법원",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/shorts/G4qg8vKqL5w"
+  },
+  {
+   "from_": "",
+   "to": "헌법재판소",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=DKcP2DwSil0"
+  },
+  {
+   "from_": "",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/shorts/Ii5SDGftJsI"
+  },
+  {
+   "from_": "",
+   "to": "소병훈",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/shorts/Ii5SDGftJsI"
+  },
+  {
+   "from_": "",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=hG6QiWJ9Mak"
+  },
+  {
+   "from_": "",
+   "to": "김윤",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-10",
+   "url": "https://www.youtube.com/watch?v=b5oLj2o79bA"
+  },
+  {
+   "from_": "",
+   "to": "대한의사협회",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-10",
+   "url": "https://www.youtube.com/watch?v=b5oLj2o79bA"
+  },
+  {
+   "from_": "",
+   "to": "대한의사협회",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=eOyazWtrUGg"
+  },
+  {
+   "from_": "",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "의료개혁·의대증원(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=8JDAhtyrVHg"
+  },
+  {
+   "from_": "",
+   "to": "넷플릭스",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=-OZ2IYwdvX8"
+  },
+  {
+   "from_": "",
+   "to": "CJ ENM",
+   "rel": "mentions",
+   "issue": "OTT·온라인동영상 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=-OZ2IYwdvX8"
   }
  ],
  "totals": {
-  "posts": 5855,
+  "posts": 5875,
   "channels": 12,
   "collecting": 5,
-  "edges": 4885,
-  "generatedAt": "2027-01-01 22:54 KST",
-  "last_delta_note": "2027-01-01 22:54 KST {'youtube': 19, 'naver_blog': 1} 신규 20건, 언급간선 +27, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 4915,
+  "generatedAt": "2027-01-01 23:54 KST",
+  "last_delta_note": "2027-01-01 23:54 KST {'youtube': 20} 신규 20건, 언급간선 +30, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
