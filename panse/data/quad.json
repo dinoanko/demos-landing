@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01 12:54 KST",
+ "generatedAt": "2027-01-01 13:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2084,6 +2084,14 @@
   "hosts_attempted": 3,
   "edge_candidate_rows": 8,
   "date_empty": 8,
+  "live_edges_delta": 0
+ },
+ "hostCensus1354_0101": {
+  "note": "주소확보 층 3곳 시도: rank6629 한국음식문화재단 kfcf.co.kr 연결실패·6662 한국자원봉사센터협회 kfvc.or.kr 네트워크오류·6664 한국자원봉사협의회 vkorea.or.kr 403, 제목 대조 미확인 후보 0행, 상태 이동 없음. 게시판 분모 미확인. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "edge_candidate_rows": 0,
+  "date_empty": 0,
   "live_edges_delta": 0
  }
 }
