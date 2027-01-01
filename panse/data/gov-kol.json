@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2027-01-01 21:54 KST",
-  "total_rows": 4111,
+  "generatedAt": "2027-01-01 22:54 KST",
+  "total_rows": 4131,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 3216,
+   "현직-실무": 3236,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -72,6 +72,10 @@
     52
    ],
    [
+    "한국관광공사",
+    49
+   ],
+   [
     "전북특별자치도",
     49
    ],
@@ -86,10 +90,6 @@
    [
     "문화체육관광부",
     47
-   ],
-   [
-    "농림축산식품부",
-    46
    ]
   ],
   "working_by_org_top": [
@@ -158,6 +158,10 @@
     48
    ],
    [
+    "한국관광공사",
+    45
+   ],
+   [
     "농림축산식품부",
     44
    ],
@@ -168,15 +172,11 @@
    [
     "공정거래위원회",
     42
-   ],
-   [
-    "한국도로공사",
-    39
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 3748,
-  "current_total": 3751
+  "current_with_source": 3768,
+  "current_total": 3771
  },
  "people": [
   {
@@ -49510,6 +49510,246 @@
    "contact": "",
    "note": "경향신문 2026-06-30 오늘의 인사 명단; 후속 인사 대조에서 이동 근거 없음, 다음 델타에서 공식 조직도 재대조 필요; 전보 및 보직변경; 2026-12-31 실장·팀장급 전보 명단에 없음",
    "from_file": "2027-01-01-2154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박진호",
+   "org": "한국관광공사",
+   "title": "관광산업전략팀장",
+   "layer": "현직-실무",
+   "issue": "관광산업 전략",
+   "source_url": "https://www.khan.co.kr/article/202606301508001",
+   "date": "2026-06-30",
+   "contact": "",
+   "note": "경향신문 2026-06-30 오늘의 인사 한국관광공사 팀장급 전보·보직변경 명단; 2026-12-31 전보 명단에서 이동 확인 없음, 다음 델타 공식 조직도 재대조 필요; 기존 명단 국무조정실·금융감독원·한국산업안전보건공단 박진호와 동명이인, 병합 금지",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김대원",
+   "org": "한국관광공사",
+   "title": "적극행정지원팀장",
+   "layer": "현직-실무",
+   "issue": "적극행정 지원",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급); 2026-06-30 경영지원팀장에서 전보",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정용안",
+   "org": "한국관광공사",
+   "title": "열린관광콘텐츠팀장",
+   "layer": "현직-실무",
+   "issue": "열린관광 콘텐츠",
+   "source_url": "https://www.khan.co.kr/article/202606301508001",
+   "date": "2026-06-30",
+   "contact": "",
+   "note": "경향신문 2026-06-30 오늘의 인사 한국관광공사 팀장급 전보·보직변경 명단; 2026-12-31 전보 명단에서 이동 확인 없음, 다음 델타 공식 조직도 재대조 필요",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이동석",
+   "org": "한국관광공사",
+   "title": "홍보팀장",
+   "layer": "현직-실무",
+   "issue": "홍보",
+   "source_url": "https://www.khan.co.kr/article/202606301508001",
+   "date": "2026-06-30",
+   "contact": "",
+   "note": "경향신문 2026-06-30 오늘의 인사 한국관광공사 팀장급 전보·보직변경 명단; 2026-12-31 전보 명단에서 이동 확인 없음, 다음 델타 공식 조직도 재대조 필요",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이종화",
+   "org": "한국관광공사",
+   "title": "인사팀장",
+   "layer": "현직-실무",
+   "issue": "인사",
+   "source_url": "https://www.khan.co.kr/article/202606301508001",
+   "date": "2026-06-30",
+   "contact": "",
+   "note": "경향신문 2026-06-30 오늘의 인사 한국관광공사 팀장급 전보·보직변경 명단; 2026-12-31 전보 명단에서 이동 확인 없음, 다음 델타 공식 조직도 재대조 필요",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤영남",
+   "org": "한국관광공사",
+   "title": "컨벤션팀장",
+   "layer": "현직-실무",
+   "issue": "컨벤션·MICE",
+   "source_url": "https://www.khan.co.kr/article/202606301508001",
+   "date": "2026-06-30",
+   "contact": "",
+   "note": "경향신문 2026-06-30 오늘의 인사 한국관광공사 팀장급 전보·보직변경 명단; 2026-12-31 전보 명단에서 이동 확인 없음, 다음 델타 공식 조직도 재대조 필요",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "양난영",
+   "org": "한국관광공사",
+   "title": "해외디지털마케팅팀장",
+   "layer": "현직-실무",
+   "issue": "해외 디지털 마케팅",
+   "source_url": "https://www.khan.co.kr/article/202606301508001",
+   "date": "2026-06-30",
+   "contact": "",
+   "note": "경향신문 2026-06-30 오늘의 인사 한국관광공사 팀장급 전보·보직변경 명단; 2026-12-31 전보 명단에서 이동 확인 없음, 다음 델타 공식 조직도 재대조 필요",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이근희",
+   "org": "한국관광공사",
+   "title": "지역콘텐츠육성팀장",
+   "layer": "현직-실무",
+   "issue": "지역 콘텐츠 육성",
+   "source_url": "https://www.khan.co.kr/article/202606301508001",
+   "date": "2026-06-30",
+   "contact": "",
+   "note": "경향신문 2026-06-30 오늘의 인사 한국관광공사 팀장급 전보·보직변경 명단; 2026-12-31 전보 명단에서 이동 확인 없음, 다음 델타 공식 조직도 재대조 필요",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "전승훈",
+   "org": "한국관광공사",
+   "title": "관광데이터서비스팀장",
+   "layer": "현직-실무",
+   "issue": "관광 데이터 서비스",
+   "source_url": "https://www.khan.co.kr/article/202606301508001",
+   "date": "2026-06-30",
+   "contact": "",
+   "note": "경향신문 2026-06-30 오늘의 인사 한국관광공사 팀장급 전보·보직변경 명단; 2026-12-31 전보 명단에서 이동 확인 없음, 다음 델타 공식 조직도 재대조 필요",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박소영",
+   "org": "한국관광공사",
+   "title": "데이터컨설팅팀장",
+   "layer": "현직-실무",
+   "issue": "관광 데이터 컨설팅",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급); 2026-06-30 관광컨설팅팀장에서 전보",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김병수",
+   "org": "한국관광공사",
+   "title": "자카르타지사장",
+   "layer": "현직-실무",
+   "issue": "인도네시아 방한 마케팅",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급); 2026-06-30 관광AX기획팀 파트장에서 전보",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김한규",
+   "org": "한국관광공사",
+   "title": "한국방문의해추진팀장",
+   "layer": "현직-실무",
+   "issue": "한국방문의해 추진",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급); 2026-06-30 한국방문의해추진준비단 TF 팀장에서 전보",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이경진",
+   "org": "한국관광공사",
+   "title": "알마티지사장",
+   "layer": "현직-실무",
+   "issue": "카자흐스탄 방한 마케팅",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급); 2026-06-30 지역균형관광팀장 2급 승진에서 전보",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "반호철",
+   "org": "한국관광공사",
+   "title": "관광권입국유치팀장",
+   "layer": "현직-실무",
+   "issue": "관광 입국 유치",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김형준",
+   "org": "한국관광공사",
+   "title": "경인지사장",
+   "layer": "현직-실무",
+   "issue": "경기·인천 지역관광",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김지선",
+   "org": "한국관광공사",
+   "title": "관광생활인구팀장",
+   "layer": "현직-실무",
+   "issue": "관광 생활인구",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이동욱",
+   "org": "한국관광공사",
+   "title": "테마콘텐츠팀장",
+   "layer": "현직-실무",
+   "issue": "테마 관광 콘텐츠",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "송은경",
+   "org": "한국관광공사",
+   "title": "숙박·안전팀장",
+   "layer": "현직-실무",
+   "issue": "숙박·관광 안전",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "백만성",
+   "org": "한국관광공사",
+   "title": "서비스개선팀장",
+   "layer": "현직-실무",
+   "issue": "관광 서비스 개선",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이상태",
+   "org": "한국관광공사",
+   "title": "경영지원팀장",
+   "layer": "현직-실무",
+   "issue": "경영지원",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
   }
  ]
 }
