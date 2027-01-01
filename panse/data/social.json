@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 12:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 12:54 KST 델타 +20건 병합(5635→5655), 언급간선 +26, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 13:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 13:54 KST 델타 +20건 병합(5655→5675), 언급간선 +41, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 138,
+   "collected": 158,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -102,20 +102,20 @@
  "issues": [
   {
    "issue": "노동/중대재해",
-   "posts": 310,
+   "posts": 312,
    "platforms": {
     "facebook": 75,
     "instagram": 185,
     "threads": 41,
-    "youtube": 9
+    "youtube": 11
    },
    "stance": {
     "for": 5,
     "against": 7,
     "concern": 18,
     "neutral": 49,
-    "해설": 133,
-    "우려": 75,
+    "해설": 134,
+    "우려": 76,
     "반대": 8,
     "찬성": 14,
     "중립": 1
@@ -316,16 +316,16 @@
   },
   {
    "issue": "스테이블코인·디지털자산기본법(신규 후보)",
-   "posts": 139,
+   "posts": 142,
    "platforms": {
     "facebook": 36,
     "instagram": 71,
     "threads": 29,
-    "youtube": 3
+    "youtube": 6
    },
    "stance": {
-    "해설": 114,
-    "우려": 13,
+    "해설": 116,
+    "우려": 14,
     "찬성": 7,
     "반대": 5
    },
@@ -549,18 +549,19 @@
   },
   {
    "issue": "게임 확률형 규제(신규 후보)",
-   "posts": 70,
+   "posts": 73,
    "platforms": {
     "instagram": 45,
     "threads": 16,
-    "facebook": 9
+    "facebook": 9,
+    "youtube": 3
    },
    "stance": {
     "concern": 10,
     "neutral": 12,
     "찬성": 2,
-    "해설": 26,
-    "우려": 15,
+    "해설": 27,
+    "우려": 17,
     "explain": 5
    },
    "likes_known": 5352,
@@ -1738,16 +1739,17 @@
   },
   {
    "issue": "연금개혁(신규 후보)",
-   "posts": 72,
+   "posts": 74,
    "platforms": {
     "instagram": 54,
     "facebook": 10,
-    "threads": 8
+    "threads": 8,
+    "youtube": 2
    },
    "stance": {
     "concern": 4,
     "neutral": 14,
-    "해설": 34,
+    "해설": 36,
     "우려": 10,
     "support": 5,
     "oppose": 1,
@@ -3567,11 +3569,11 @@
   },
   {
    "issue": "최저임금·주휴수당(신규 후보)",
-   "posts": 62,
+   "posts": 65,
    "platforms": {
     "instagram": 31,
     "threads": 14,
-    "youtube": 11,
+    "youtube": 14,
     "facebook": 6
    },
    "stance": {
@@ -3579,7 +3581,7 @@
     "neutral": 14,
     "우려": 12,
     "반대": 1,
-    "해설": 19,
+    "해설": 22,
     "explain": 9,
     "oppose": 1
    },
@@ -3935,17 +3937,18 @@
   },
   {
    "issue": "상법개정·주주권(신규 후보)",
-   "posts": 48,
+   "posts": 51,
    "platforms": {
     "instagram": 32,
     "facebook": 10,
-    "threads": 6
+    "threads": 6,
+    "youtube": 3
    },
    "stance": {
     "neutral": 20,
     "for": 2,
     "concern": 3,
-    "해설": 11,
+    "해설": 14,
     "반대": 1,
     "찬성": 7,
     "우려": 2,
@@ -5744,16 +5747,17 @@
   },
   {
    "issue": "노란봉투법·노동조합법",
-   "posts": 83,
+   "posts": 87,
    "platforms": {
     "facebook": 16,
     "instagram": 54,
-    "threads": 13
+    "threads": 13,
+    "youtube": 4
    },
    "stance": {
-    "해설": 57,
-    "찬성": 8,
-    "우려": 11,
+    "해설": 59,
+    "찬성": 9,
+    "우려": 12,
     "반대": 7
    },
    "likes_known": 38302,
@@ -104697,6 +104701,384 @@
    ],
    "checked": "2027-01-01",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1354swarm-001",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "youtube",
+   "author": "YTN",
+   "date": "2026-12-24",
+   "title": "지방 이전 공공기관 파업 저울질·교섭대상 여부 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=2kLI5MQ9ihg",
+   "mentions": [
+    "고용노동부",
+    "한국은행"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-002",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-05",
+   "title": "노란봉투법을 지켜주세요 한화오션 거제조선소 하청노동자 고공농성",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=ldUxYeZ6XsM",
+   "mentions": [
+    "한화오션"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-003",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "youtube",
+   "author": "KBS",
+   "date": "2026-12-17",
+   "title": "원청 교섭 희비…협상·소송전 해 넘길 듯",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=qnOKH8Q6Zvs",
+   "mentions": [
+    "현대자동차",
+    "한국도로교통공단"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-004",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "youtube",
+   "author": "국회 정책영상플랫폼",
+   "date": "2026-12-04",
+   "title": "김보경 한화오션 노란봉투법 무력화 중단 촉구 국회 기자회견",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=eP1V6PRCDgQ",
+   "mentions": [
+    "한화오션",
+    "고용노동부",
+    "중앙노동위원회",
+    "김보경",
+    "사회민주당"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-005",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-18",
+   "title": "2026 노동 판결 총결산 TOP 3 (삼성전자, 현대중공업, 롯데쇼핑)",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/gE8BX456kuI",
+   "mentions": [
+    "삼성전자",
+    "HD현대중공업",
+    "롯데쇼핑"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-006",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "author": "전주MBC",
+   "date": "2026-12-30",
+   "title": "수사 지연·솜방망이 판결 반복.. 중처법 5년, 실효성은?",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=7rnyo127UNU",
+   "mentions": [
+    "세아베스틸",
+    "광주지방고용노동청",
+    "전주지방법원"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-007",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "2027년 1월 바뀐 국민연금·기초연금·건강보험료 보험료율 10%",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=Aeb6vgLFx4g&list=PLS3hG0qyUBQg",
+   "mentions": [
+    "국회",
+    "건강보험정책심의위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-008",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "2027년 1월 1일부터 내 월급·세금 최저임금 10,700원·국민연금 10% 총정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=-HQqsPW2TKg",
+   "mentions": [
+    "고용노동부",
+    "보건복지부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-009",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-22",
+   "title": "2027년 1월부터 이렇게 바뀝니다 외래진료 300회·국민연금 10%·복지급여",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=_fZ1c1F8UWY",
+   "mentions": [
+    "보건복지부",
+    "국민연금공단",
+    "국민건강보험공단",
+    "한국주택금융공사"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-010",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-25",
+   "title": "나라가 금지한 뽑기 하나 확률형 규제 역사",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=QvFQYVY8bFE",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-011",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-27",
+   "title": "확률형 게임 아이템보다 악랄하다는 오프라인 포켓몬 카드깡 규제 사각지대",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=wPwrL3Vfllk",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-012",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "KBS",
+   "date": "2026-12-25",
+   "title": "학교까지 그만둔 17살 아들 카드 뽑기 빚 10억 규제 장치 부재",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=v1ilbYuWSv4",
+   "mentions": [
+    "KBS"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-013",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "2027년 최저임금 10,700원 인상률 3.7%·주휴수당·연말정산 간소화",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/9spssVBcevE",
+   "mentions": [
+    "고용노동부",
+    "국세청"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-014",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "알바·직장인 주휴수당 매달 37만 4,500원 챙기세요",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/n4pafXsT0V0",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-015",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-21",
+   "title": "자사주 1년 내 소각 3차 상법 개정과 코스피 6,000 돌파",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/sVzYkPEOWWM",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-016",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-21",
+   "title": "코스피 판도 바꾼 1차 상법 개정 핵심 3가지 주주 충실의무",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/OCILTQONJF4",
+   "mentions": [
+    "국회",
+    "법무법인 화우"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-017",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "youtube",
+   "author": "815머니톡",
+   "date": "2026-12-24",
+   "title": "주주 권리·상법 개정 이후 한국 증시 존리 대표 인터뷰",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=TA7jgsE_TP0",
+   "mentions": [
+    "존리"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-018",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "내 코인도 더 보호받을까 디지털자산기본법 제정안 핵심 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=yOoPr-3bJQU",
+   "mentions": [
+    "네이버",
+    "두나무",
+    "업비트",
+    "빗썸",
+    "김기동"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-019",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-24",
+   "title": "정부 코인 약속 8개 채점 디지털자산기본법·원화 스테이블코인 미이행",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=-fPEiqF5S9k",
+   "mentions": [
+    "카이아",
+    "KB국민은행",
+    "BNK부산은행",
+    "업비트"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-1354swarm-020",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-26",
+   "title": "디지털자산기본법 세계와 비교 중국·두바이 7개 지역 종합 비교",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=vlRnjmDngaM",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 플랫폼 전체량 아님"
   }
  ],
  "edges": [
@@ -144605,14 +144987,383 @@
    "platform": "instagram",
    "date": "2026-08-18",
    "url": "https://www.instagram.com/reel/DcKYkEBCGXe/"
+  },
+  {
+   "from_": "YTN",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=2kLI5MQ9ihg"
+  },
+  {
+   "from_": "YTN",
+   "to": "한국은행",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=2kLI5MQ9ihg"
+  },
+  {
+   "from_": "",
+   "to": "한화오션",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "youtube",
+   "date": "2026-12-05",
+   "url": "https://www.youtube.com/watch?v=ldUxYeZ6XsM"
+  },
+  {
+   "from_": "KBS",
+   "to": "현대자동차",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=qnOKH8Q6Zvs"
+  },
+  {
+   "from_": "KBS",
+   "to": "한국도로교통공단",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=qnOKH8Q6Zvs"
+  },
+  {
+   "from_": "국회 정책영상플랫폼",
+   "to": "한화오션",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=eP1V6PRCDgQ"
+  },
+  {
+   "from_": "국회 정책영상플랫폼",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=eP1V6PRCDgQ"
+  },
+  {
+   "from_": "국회 정책영상플랫폼",
+   "to": "중앙노동위원회",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=eP1V6PRCDgQ"
+  },
+  {
+   "from_": "국회 정책영상플랫폼",
+   "to": "김보경",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=eP1V6PRCDgQ"
+  },
+  {
+   "from_": "국회 정책영상플랫폼",
+   "to": "사회민주당",
+   "rel": "mentions",
+   "issue": "노란봉투법·노동조합법",
+   "platform": "youtube",
+   "date": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=eP1V6PRCDgQ"
+  },
+  {
+   "from_": "",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/shorts/gE8BX456kuI"
+  },
+  {
+   "from_": "",
+   "to": "HD현대중공업",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/shorts/gE8BX456kuI"
+  },
+  {
+   "from_": "",
+   "to": "롯데쇼핑",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/shorts/gE8BX456kuI"
+  },
+  {
+   "from_": "전주MBC",
+   "to": "세아베스틸",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=7rnyo127UNU"
+  },
+  {
+   "from_": "전주MBC",
+   "to": "광주지방고용노동청",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=7rnyo127UNU"
+  },
+  {
+   "from_": "전주MBC",
+   "to": "전주지방법원",
+   "rel": "mentions",
+   "issue": "노동/중대재해",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=7rnyo127UNU"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=Aeb6vgLFx4g&list=PLS3hG0qyUBQg"
+  },
+  {
+   "from_": "",
+   "to": "건강보험정책심의위원회",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=Aeb6vgLFx4g&list=PLS3hG0qyUBQg"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=-HQqsPW2TKg"
+  },
+  {
+   "from_": "",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=-HQqsPW2TKg"
+  },
+  {
+   "from_": "",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=_fZ1c1F8UWY"
+  },
+  {
+   "from_": "",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=_fZ1c1F8UWY"
+  },
+  {
+   "from_": "",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=_fZ1c1F8UWY"
+  },
+  {
+   "from_": "",
+   "to": "한국주택금융공사",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=_fZ1c1F8UWY"
+  },
+  {
+   "from_": "KBS",
+   "to": "KBS",
+   "rel": "mentions",
+   "issue": "게임 확률형 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-25",
+   "url": "https://www.youtube.com/watch?v=v1ilbYuWSv4"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/9spssVBcevE"
+  },
+  {
+   "from_": "",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/9spssVBcevE"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "최저임금·주휴수당(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/n4pafXsT0V0"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/shorts/sVzYkPEOWWM"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/shorts/OCILTQONJF4"
+  },
+  {
+   "from_": "",
+   "to": "법무법인 화우",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/shorts/OCILTQONJF4"
+  },
+  {
+   "from_": "815머니톡",
+   "to": "존리",
+   "rel": "mentions",
+   "issue": "상법개정·주주권(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=TA7jgsE_TP0"
+  },
+  {
+   "from_": "",
+   "to": "네이버",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=yOoPr-3bJQU"
+  },
+  {
+   "from_": "",
+   "to": "두나무",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=yOoPr-3bJQU"
+  },
+  {
+   "from_": "",
+   "to": "업비트",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=yOoPr-3bJQU"
+  },
+  {
+   "from_": "",
+   "to": "빗썸",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=yOoPr-3bJQU"
+  },
+  {
+   "from_": "",
+   "to": "김기동",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=yOoPr-3bJQU"
+  },
+  {
+   "from_": "",
+   "to": "카이아",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=-fPEiqF5S9k"
+  },
+  {
+   "from_": "",
+   "to": "KB국민은행",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=-fPEiqF5S9k"
+  },
+  {
+   "from_": "",
+   "to": "BNK부산은행",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=-fPEiqF5S9k"
+  },
+  {
+   "from_": "",
+   "to": "업비트",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산기본법(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=-fPEiqF5S9k"
   }
  ],
  "totals": {
-  "posts": 5655,
+  "posts": 5675,
   "channels": 12,
   "collecting": 4,
-  "edges": 4434,
-  "generatedAt": "2027-01-01 12:54 KST",
-  "last_delta_note": "2027-01-01 12:54 KST {'facebook': 7, 'instagram': 9, 'threads': 4} 신규 20건, 언급간선 +26, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4475,
+  "generatedAt": "2027-01-01 13:54 KST",
+  "last_delta_note": "2027-01-01 13:54 KST {'youtube': 20} 신규 20건, 언급간선 +41, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
