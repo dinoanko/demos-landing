@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2027-01-01 11:54 KST",
-  "total_rows": 3911,
+  "generatedAt": "2027-01-01 12:54 KST",
+  "total_rows": 3931,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 3016,
+   "현직-실무": 3036,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -12,16 +12,16 @@
   },
   "current_by_org_top": [
    [
+    "국세청",
+    102
+   ],
+   [
     "금융감독원",
     97
    ],
    [
     "기후에너지환경부",
     84
-   ],
-   [
-    "국세청",
-    82
    ],
    [
     "재정경제부",
@@ -94,12 +94,12 @@
   ],
   "working_by_org_top": [
    [
-    "금융감독원",
-    96
+    "국세청",
+    101
    ],
    [
-    "국세청",
-    81
+    "금융감독원",
+    96
    ],
    [
     "기후에너지환경부",
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 3548,
-  "current_total": 3551
+  "current_with_source": 3568,
+  "current_total": 3571
  },
  "people": [
   {
@@ -47110,6 +47110,246 @@
    "contact": "",
    "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
    "from_file": "2027-01-01-1154swarm-govkol-rows.csv"
+  },
+  {
+   "name": "전강식",
+   "org": "국세청",
+   "title": "북대전세무서장",
+   "layer": "현직-실무",
+   "issue": "북대전 지역 세무행정",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "장성우",
+   "org": "국세청",
+   "title": "대덕세무서 개청준비단장",
+   "layer": "현직-실무",
+   "issue": "대덕세무서 개청 준비",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김장년",
+   "org": "국세청",
+   "title": "영동세무서장",
+   "layer": "현직-실무",
+   "issue": "영동 지역 세무행정",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "왕성국",
+   "org": "국세청",
+   "title": "보령세무서장",
+   "layer": "현직-실무",
+   "issue": "보령 지역 세무행정",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박임선",
+   "org": "국세청",
+   "title": "광주지방국세청 징세송무국장",
+   "layer": "현직-실무",
+   "issue": "징세·송무",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김훈",
+   "org": "국세청",
+   "title": "광주지방국세청 조사2국장",
+   "layer": "현직-실무",
+   "issue": "세무조사",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "백계민",
+   "org": "국세청",
+   "title": "광주세무서장",
+   "layer": "현직-실무",
+   "issue": "광주 지역 세무행정",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "장영수",
+   "org": "국세청",
+   "title": "북광주세무서장",
+   "layer": "현직-실무",
+   "issue": "북광주 지역 세무행정",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김성민",
+   "org": "국세청",
+   "title": "전주세무서장",
+   "layer": "현직-실무",
+   "issue": "전주 지역 세무행정",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이화명",
+   "org": "국세청",
+   "title": "남원세무서장",
+   "layer": "현직-실무",
+   "issue": "남원 지역 세무행정",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이병탁",
+   "org": "국세청",
+   "title": "서대구세무서장",
+   "layer": "현직-실무",
+   "issue": "서대구 지역 세무행정",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임종철",
+   "org": "국세청",
+   "title": "남대구세무서장",
+   "layer": "현직-실무",
+   "issue": "남대구 지역 세무행정",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "윤재복",
+   "org": "국세청",
+   "title": "포항세무서장",
+   "layer": "현직-실무",
+   "issue": "포항 지역 세무행정",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이철경",
+   "org": "국세청",
+   "title": "부산지방국세청 감사관",
+   "layer": "현직-실무",
+   "issue": "감사",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박권조",
+   "org": "국세청",
+   "title": "부산지방국세청 징세과장",
+   "layer": "현직-실무",
+   "issue": "징세",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이성일",
+   "org": "국세청",
+   "title": "부산지방국세청 송무과장",
+   "layer": "현직-실무",
+   "issue": "송무",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이석중",
+   "org": "국세청",
+   "title": "부산지방국세청 조사1국 조사3과장",
+   "layer": "현직-실무",
+   "issue": "세무조사",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박창오",
+   "org": "국세청",
+   "title": "서부산세무서장",
+   "layer": "현직-실무",
+   "issue": "서부산 지역 세무행정",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "황순민",
+   "org": "국세청",
+   "title": "부산진세무서장",
+   "layer": "현직-실무",
+   "issue": "부산진 지역 세무행정",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "성병규",
+   "org": "국세청",
+   "title": "해운대세무서장",
+   "layer": "현직-실무",
+   "issue": "해운대 지역 세무행정",
+   "source_url": "https://www.intn.co.kr/news/articleView.html?idxno=3001399",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "과장급 전보(국세신문사 NTN 2026-12-31 보도, 12월 31일자 부임); 연합뉴스 2026-12-31 [인사] 국세청 명단과 대조 일치",
+   "from_file": "2027-01-01-1254swarm-govkol-rows.csv"
   }
  ]
 }
