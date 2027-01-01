@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 23:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 23:54 KST 델타 +20건 병합(5855→5875), 언급간선 +30, 수집중 5채널·막힘 7채널(naver_blog collecting_index 정정 반영).",
+ "generatedAt": "2027-01-02 00:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 00:54 KST 델타 +20건 병합(5875→5895), 언급간선 +35, 수집중 5채널·막힘 7채널(naver_blog collecting_index 정정 반영).",
  "channels": [
   {
    "id": "x",
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 352,
+   "collected": 371,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -54,7 +54,7 @@
    "id": "naver_blog",
    "name": "네이버 블로그",
    "status": "collecting_index",
-   "collected": 6,
+   "collected": 7,
    "method": "공개 검색 색인(site:blog.naver.com), 날짜 미확인분 빈칸, 플랫폼 전체량 아님. 네이버 검색 API 키 있으면 전수 확장",
    "lawful": "공개 게시물, RSS·검색 API"
   },
@@ -247,19 +247,19 @@
   },
   {
    "issue": "가계대출·DSR 규제(신규 후보)",
-   "posts": 120,
+   "posts": 121,
    "platforms": {
     "instagram": 88,
     "threads": 19,
     "facebook": 6,
-    "youtube": 7
+    "youtube": 8
    },
    "stance": {
     "neutral": 20,
     "concern": 9,
     "우려": 18,
     "해설": 59,
-    "explain": 14
+    "explain": 15
    },
    "likes_known": 21368,
    "comments_known": 7787,
@@ -396,21 +396,23 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 240,
+   "posts": 244,
    "platforms": {
     "instagram": 160,
     "facebook": 49,
     "threads": 30,
-    "youtube": 1
+    "youtube": 4,
+    "naver_blog": 1
    },
    "stance": {
     "neutral": 18,
-    "concern": 21,
+    "concern": 23,
     "찬성": 6,
     "해설": 102,
     "우려": 88,
     "중립": 4,
-    "반대": 1
+    "반대": 1,
+    "explain": 2
    },
    "likes_known": 157103,
    "comments_known": 22682,
@@ -1227,21 +1229,23 @@
   },
   {
    "issue": "건강보험·약가 규제(신규 후보)",
-   "posts": 56,
+   "posts": 61,
    "platforms": {
     "instagram": 30,
     "facebook": 13,
-    "threads": 13
+    "threads": 13,
+    "youtube": 5
    },
    "stance": {
     "우려": 16,
     "해설": 20,
     "반대": 8,
-    "explain": 6,
-    "concern": 2,
+    "explain": 9,
+    "concern": 3,
     "against": 1,
     "for": 2,
-    "찬성": 1
+    "찬성": 1,
+    "support": 1
    },
    "likes_known": 12077,
    "comments_known": 2306,
@@ -1528,12 +1532,12 @@
   },
   {
    "issue": "딥페이크 규제(신규 후보)",
-   "posts": 59,
+   "posts": 60,
    "platforms": {
     "instagram": 44,
     "threads": 7,
     "facebook": 4,
-    "youtube": 4
+    "youtube": 5
    },
    "stance": {
     "concern": 7,
@@ -1541,7 +1545,7 @@
     "해설": 20,
     "우려": 6,
     "찬성": 3,
-    "explain": 5,
+    "explain": 6,
     "for": 7,
     "중립": 3
    },
@@ -1745,12 +1749,12 @@
   },
   {
    "issue": "연금개혁(신규 후보)",
-   "posts": 78,
+   "posts": 80,
    "platforms": {
     "instagram": 54,
     "facebook": 10,
     "threads": 8,
-    "youtube": 6
+    "youtube": 8
    },
    "stance": {
     "concern": 4,
@@ -1761,7 +1765,7 @@
     "oppose": 2,
     "찬성": 2,
     "반대": 2,
-    "explain": 3
+    "explain": 5
    },
    "likes_known": 63666,
    "comments_known": 6067,
@@ -2631,21 +2635,23 @@
   },
   {
    "issue": "재건축·재개발 규제(신규 후보)",
-   "posts": 66,
+   "posts": 69,
    "platforms": {
     "instagram": 41,
     "facebook": 6,
-    "threads": 19
+    "threads": 19,
+    "youtube": 3
    },
    "stance": {
     "for": 4,
     "neutral": 18,
-    "concern": 2,
+    "concern": 3,
     "찬성": 6,
     "우려": 3,
     "해설": 25,
     "support": 7,
-    "oppose": 1
+    "oppose": 1,
+    "explain": 2
    },
    "likes_known": 30038,
    "comments_known": 3919,
@@ -3796,23 +3802,24 @@
   },
   {
    "issue": "반도체·산업정책",
-   "posts": 117,
+   "posts": 121,
    "platforms": {
     "facebook": 46,
     "instagram": 54,
     "threads": 16,
-    "youtube": 1
+    "youtube": 5
    },
    "stance": {
     "for": 2,
     "neutral": 21,
-    "concern": 6,
+    "concern": 8,
     "찬성": 11,
     "해설": 40,
     "우려": 22,
     "support": 1,
     "중립": 9,
-    "반대": 5
+    "반대": 5,
+    "explain": 2
    },
    "likes_known": 48382,
    "comments_known": 6581,
@@ -108896,6 +108903,359 @@
    ],
    "checked": "2027-01-01",
    "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-01 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-001",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-10",
+   "title": "[기록의 이면 EP83] ‘개인정보 털려도 과징금 솜방망이·배상 10만 원설’ — 개인정보보호법·개인정보위·EU GDPR 비교 팩트체크",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=583hLIVYk7E",
+   "mentions": [
+    "개인정보보호위원회",
+    "SK텔레콤",
+    "구글",
+    "메타",
+    "카카오"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 23 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-002",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-16",
+   "title": "롯데온 714만명 유출, 매출 10% 과징금 — 계약서 뭐가 바뀌나",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=Na_4LGooW2U",
+   "mentions": [
+    "롯데온"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 17 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-003",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "대기업 금고 말고 AI 챗봇만 이틀 연속 뚫렸다, 내 개인정보는?",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=WXSgg8UlUY4",
+   "mentions": [
+    "이랜드몰"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 2 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-004",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "2027년 서민대출, 1월 1일부터 달라지는 5가지는 12월 31일 전에 확인하세요",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=41Y488muksU",
+   "mentions": [
+    "금융위원회",
+    "서민금융진흥원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 5 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-005",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "딥페이크 저장 처벌, 디지털 포렌식에서 법원이 주목하는 핵심 증거 | 허위영상물 제작·합성·휴대폰 압수수색 대응 형사전문변호사 법률상담",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/0j7Xg0GLPKo",
+   "mentions": [
+    "대법원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 5 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-006",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-17",
+   "title": "2027년 대한민국 4대 전략 영역별 22개 산업 포지셔닝 분석 - Portfolio·Cost·Capital 관점, 영역별 포지셔닝 심층 분석 및 핵심 변수 등",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=ObaZbDL_p1E",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 16 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-007",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-27",
+   "title": "[복지속보] 비대면진료 정식 시행! 같은 병원 월 3회째 전액 본인부담?! 이사·가구변동 시 재신청 안 하면 70만원 소멸! #건강보험 #비대면진료 #에너지바우처",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=j5Pedrz7JoQ",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 6 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-008",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-24",
+   "title": "5%와 100% 사이의 계단을 넓혀 주십시오. 전이성 유방암 HER2 저발현 치료제, 건강보험 급여는 언제 가능한가",
+   "stance": "support",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=H8ytDGq5Sws",
+   "mentions": [
+    "건강보험심사평가원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 9 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-009",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-27",
+   "title": "1월 1일부터 맹장수술 122만→87만 원·제왕절개 0원 | 2027 의료비·건강보험·실손보험 총정리",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=C_TmyczQXio",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 6 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-010",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-02",
+   "title": "‘스시자로’ 막히면 ‘마라자로’?…커지는 오남용 우려, 해법은? / KBS 2026.12.02.",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=fMJ8AHdrEUM",
+   "mentions": [
+    "식품의약품안전처",
+    "관세청"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (제목 표기 2026.12.02, Last Updated 30 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-011",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-16",
+   "title": "박관열 광주시장 “반도체 용수 공급 상생대책 마련…3만 호 AI 스마트 신도시 추진”",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=Fc7FXtZjTgg",
+   "mentions": [
+    "박관열",
+    "용인 반도체 클러스터"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 17 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-012",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "반도체 수출통제법, 트럼프 서명 거부에도 1월 1일 발효…내 반도체 계좌는? | 1분 경제 EP.042",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/OG3fnsKCIWs",
+   "mentions": [
+    "엔비디아"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-013",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-22",
+   "title": "반도체 수출통제 미 하원 331 대 0 통과, 삼성전자 중국 공장은? | 12.22 장전 브리핑",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=0x7fnTXCQcE",
+   "mentions": [
+    "삼성전자",
+    "SK하이닉스"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 11 days ago, 제목 표기 12.22, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-014",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-26",
+   "title": "SOXX 들고 있다면? 크리스마스에 나온 반도체 악재 2개",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=S4iUDB06Z-o",
+   "mentions": [
+    "엔비디아",
+    "SK하이닉스",
+    "삼성전자"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 7 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-015",
+   "issue": "개인정보/정보보호",
+   "platform": "naver_blog",
+   "author": "",
+   "date": "2026-12-23",
+   "title": "아파트관리사무소 소장이 입주자대표회의 회장에게 회의녹음 제공은 공동 관리하는 자료로 개인정보 '제3자 제공' 법위반 아냐",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/duckhee2979/224527441241",
+   "mentions": [
+    "대법원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (게시일 미표기, 본문 인용 법률신문 2026.12.23 기준, Last Crawl 1 day ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-016",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "[새해특집 3부] 2027년 1월 바뀐 국민연금·기초연금·건강보험료 — 보험료율 10%, 출산·군복무 크레딧 확대, 피부양자 탈락 막는 소득·재산 커트라인",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=Aeb6vgLFx4g",
+   "mentions": [
+    "국민연금공단",
+    "보건복지부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-017",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "2027년 1월, 40대 직장인 돈 되는 일정 3가지 — 자동차세 연납 4.58%·연말정산 간소화 1/15·국민연금 10% | 40대 직장인",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/7Kurdw-asQ0",
+   "mentions": [
+    "국민연금공단",
+    "국세청"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 2 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-018",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "1억으로 서울 재개발, 1월 1일부터 달라지는 진짜 이유",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=SZm0gG2Z5B0",
+   "mentions": [
+    "국토교통부",
+    "서울시"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-019",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-22",
+   "title": "재건축 2~3년 단축·용적률 1.3배…'주택공급 3법' 오늘 본회의 | 50초 설명",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/t382klt8JpY",
+   "mentions": [
+    "국토교통부",
+    "더불어민주당",
+    "국민의힘"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 11 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0054swarm-020",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "오늘 12.29 마지막 본회의인데 주택공급 3법 처리 목록에 없음…공공 용적률 1.3배·캠프킴 2,500가구 #Shorts",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/nISre6NSEYw",
+   "mentions": [
+    "더불어민주당",
+    "국민의힘",
+    "서울시"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 제목 표기 12.29, 2027-01-02 기준 환산)"
   }
  ],
  "edges": [
@@ -153133,14 +153493,329 @@
    "platform": "youtube",
    "date": "2026-12-29",
    "url": "https://www.youtube.com/watch?v=-OZ2IYwdvX8"
+  },
+  {
+   "from_": "",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-10",
+   "url": "https://www.youtube.com/watch?v=583hLIVYk7E"
+  },
+  {
+   "from_": "",
+   "to": "SK텔레콤",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-10",
+   "url": "https://www.youtube.com/watch?v=583hLIVYk7E"
+  },
+  {
+   "from_": "",
+   "to": "구글",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-10",
+   "url": "https://www.youtube.com/watch?v=583hLIVYk7E"
+  },
+  {
+   "from_": "",
+   "to": "메타",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-10",
+   "url": "https://www.youtube.com/watch?v=583hLIVYk7E"
+  },
+  {
+   "from_": "",
+   "to": "카카오",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-10",
+   "url": "https://www.youtube.com/watch?v=583hLIVYk7E"
+  },
+  {
+   "from_": "",
+   "to": "롯데온",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-16",
+   "url": "https://www.youtube.com/watch?v=Na_4LGooW2U"
+  },
+  {
+   "from_": "",
+   "to": "이랜드몰",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=WXSgg8UlUY4"
+  },
+  {
+   "from_": "",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=41Y488muksU"
+  },
+  {
+   "from_": "",
+   "to": "서민금융진흥원",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=41Y488muksU"
+  },
+  {
+   "from_": "",
+   "to": "대법원",
+   "rel": "mentions",
+   "issue": "딥페이크 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/0j7Xg0GLPKo"
+  },
+  {
+   "from_": "",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=j5Pedrz7JoQ"
+  },
+  {
+   "from_": "",
+   "to": "건강보험심사평가원",
+   "rel": "mentions",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=H8ytDGq5Sws"
+  },
+  {
+   "from_": "",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-02",
+   "url": "https://www.youtube.com/watch?v=fMJ8AHdrEUM"
+  },
+  {
+   "from_": "",
+   "to": "관세청",
+   "rel": "mentions",
+   "issue": "건강보험·약가 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-02",
+   "url": "https://www.youtube.com/watch?v=fMJ8AHdrEUM"
+  },
+  {
+   "from_": "",
+   "to": "박관열",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-16",
+   "url": "https://www.youtube.com/watch?v=Fc7FXtZjTgg"
+  },
+  {
+   "from_": "",
+   "to": "용인 반도체 클러스터",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-16",
+   "url": "https://www.youtube.com/watch?v=Fc7FXtZjTgg"
+  },
+  {
+   "from_": "",
+   "to": "엔비디아",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/OG3fnsKCIWs"
+  },
+  {
+   "from_": "",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=0x7fnTXCQcE"
+  },
+  {
+   "from_": "",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=0x7fnTXCQcE"
+  },
+  {
+   "from_": "",
+   "to": "엔비디아",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/watch?v=S4iUDB06Z-o"
+  },
+  {
+   "from_": "",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/watch?v=S4iUDB06Z-o"
+  },
+  {
+   "from_": "",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/watch?v=S4iUDB06Z-o"
+  },
+  {
+   "from_": "",
+   "to": "대법원",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "naver_blog",
+   "date": "2026-12-23",
+   "url": "https://blog.naver.com/duckhee2979/224527441241"
+  },
+  {
+   "from_": "",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=Aeb6vgLFx4g"
+  },
+  {
+   "from_": "",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=Aeb6vgLFx4g"
+  },
+  {
+   "from_": "",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/7Kurdw-asQ0"
+  },
+  {
+   "from_": "",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "연금개혁(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/7Kurdw-asQ0"
+  },
+  {
+   "from_": "",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=SZm0gG2Z5B0"
+  },
+  {
+   "from_": "",
+   "to": "서울시",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=SZm0gG2Z5B0"
+  },
+  {
+   "from_": "",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/shorts/t382klt8JpY"
+  },
+  {
+   "from_": "",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/shorts/t382klt8JpY"
+  },
+  {
+   "from_": "",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/shorts/t382klt8JpY"
+  },
+  {
+   "from_": "",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/nISre6NSEYw"
+  },
+  {
+   "from_": "",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/nISre6NSEYw"
+  },
+  {
+   "from_": "",
+   "to": "서울시",
+   "rel": "mentions",
+   "issue": "재건축·재개발 규제(신규 후보)",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/nISre6NSEYw"
   }
  ],
  "totals": {
-  "posts": 5875,
+  "posts": 5895,
   "channels": 12,
   "collecting": 5,
-  "edges": 4915,
-  "generatedAt": "2027-01-01 23:54 KST",
-  "last_delta_note": "2027-01-01 23:54 KST {'youtube': 20} 신규 20건, 언급간선 +30, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 4950,
+  "generatedAt": "2027-01-02 00:54 KST",
+  "last_delta_note": "2027-01-02 00:54 KST {'youtube': 19, 'naver_blog': 1} 신규 20건, 언급간선 +35, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
