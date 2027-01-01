@@ -29,7 +29,7 @@
   "stanceMissing4": 0,
   "shifts": 9,
   "orgs": 13247,
-  "orgsWithWebsite": 4259,
+  "orgsWithWebsite": 4262,
   "orgsTop100": 100,
   "orgsDeep": 1270,
   "orgsVerifDone": 260,
@@ -474,5 +474,5 @@
  ],
  "orgsDenominatorNote": "2026-12-31 15:54 KST 병목 루프: counts.orgs를 병합 후 단체 분모 13,247(census-progress orgsTotal, 14:54)로 정합. meta 나머지 counts는 2026-12-25 스냅샷 값 그대로이며 같은 시점으로 읽으면 안 됨.",
  "orgsCountsDefinitionNote": "2027-01-01 18:54 KST 병목 루프: orgs.json 13,247행, verif 검증 완료 260·부분 검증 1,107·등록부 11,880. 전수 장부 완료 91곳(0.687%)과는 정의가 다름. orgsWithWebsite 4,259(행 기준) vs censusWebsiteHeld 4,452(장부 기준) 차이 193곳은 장부 전용 website 보유분으로 분해 완료, 상세는 orgsWithWebsiteNote.",
- "orgsWithWebsiteNote": "2027-01-01 18:54 KST 병목 루프: 차이 193곳 분해 완료. censusWebsiteHeld 4,452는 전수 장부(ledger.csv 13,247행) website 보유 합계, orgsWithWebsite 4,259는 orgs.json 행 website 합계이며, 차이는 장부에만 website가 있고 orgs.json 행은 빈칸인 193곳(심층부분-재순회대기 141·주소확보-순회대기 50·채널부분-재순회대기 2, 전부 등록부 홈페이지 탐색 단계에서 확보)이다. 장부 주소가 전부 공식 홈페이지로 검증된 것은 아니다(예: rank8609 꿈드래장애인협회 장부 주소는 동명 쇼핑몰로 17:54 스웜이 분리 확인). 그래서 193곳을 orgs.json에 일괄 채우지 않고 두 라벨을 분리 유지한다. 정합 가드 assert-panse-align-1854.py 13개 assert 전부 통과(meta·orgs·census·ledger 분모 13,247 일치, social collecting 채널 상태 계산 일치)."
+ "orgsWithWebsiteNote": "2027-01-01 18:54 KST 병목 루프: 차이 193곳 분해 완료. censusWebsiteHeld 4,452는 전수 장부(ledger.csv 13,247행) website 보유 합계, orgsWithWebsite 4,259는 orgs.json 행 website 합계이며, 차이는 장부에만 website가 있고 orgs.json 행은 빈칸인 193곳(심층부분-재순회대기 141·주소확보-순회대기 50·채널부분-재순회대기 2, 전부 등록부 홈페이지 탐색 단계에서 확보)이다. 장부 주소가 전부 공식 홈페이지로 검증된 것은 아니다(예: rank8609 꿈드래장애인협회 장부 주소는 동명 쇼핑몰로 17:54 스웜이 분리 확인). 그래서 193곳을 orgs.json에 일괄 채우지 않고 두 라벨을 분리 유지한다. 정합 가드 assert-panse-align-1854.py 13개 assert 전부 통과(meta·orgs·census·ledger 분모 13,247 일치, social collecting 채널 상태 계산 일치). 2027-01-01 20:54: 큐 1~3번 제목 대조 통과 3곳 반영으로 orgsWithWebsite 4,262, 차이 190곳."
 }
