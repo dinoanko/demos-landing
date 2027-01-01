@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02 07:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 07:54 KST 델타 +20건 병합(6015→6035), 언급간선 +42, 수집중 5채널·막힘 7채널.",
+ "generatedAt": "2027-01-02 08:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 08:54 KST 델타 +20건 병합(6035→6055), 언급간선 +58, 수집중 5채널·막힘 7채널.",
  "channels": [
   {
    "id": "x",
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 508,
+   "collected": 528,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -180,12 +180,12 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 357,
+   "posts": 358,
    "platforms": {
     "instagram": 171,
     "threads": 99,
     "facebook": 78,
-    "youtube": 9
+    "youtube": 10
    },
    "stance": {
     "neutral": 45,
@@ -196,7 +196,7 @@
     "반대": 2,
     "찬성": 12,
     "중립": 1,
-    "explain": 3
+    "explain": 4
    },
    "likes_known": 46009,
    "comments_known": 3763,
@@ -5544,16 +5544,18 @@
   },
   {
    "issue": "가계대출·DSR 규제",
-   "posts": 15,
+   "posts": 17,
    "platforms": {
     "instagram": 8,
     "threads": 6,
-    "facebook": 1
+    "facebook": 1,
+    "youtube": 2
    },
    "stance": {
     "해설": 12,
     "반대": 1,
-    "우려": 2
+    "우려": 2,
+    "explain": 2
    },
    "likes_known": 1843,
    "comments_known": 2641,
@@ -8280,12 +8282,12 @@
   },
   {
    "issue": "국민연금·복지",
-   "posts": 1,
+   "posts": 2,
    "platforms": {
-    "youtube": 1
+    "youtube": 2
    },
    "stance": {
-    "explain": 1
+    "explain": 2
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -8390,6 +8392,113 @@
    },
    "stance": {
     "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "노동·산업안전",
+   "posts": 2,
+   "platforms": {
+    "youtube": 2
+   },
+   "stance": {
+    "explain": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "개인정보·정보보호",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "게임산업·규제",
+   "posts": 2,
+   "platforms": {
+    "youtube": 2
+   },
+   "stance": {
+    "concern": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "자율주행·안전기준",
+   "posts": 4,
+   "platforms": {
+    "youtube": 4
+   },
+   "stance": {
+    "explain": 2,
+    "concern": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "스테이블코인·디지털자산",
+   "posts": 2,
+   "platforms": {
+    "youtube": 2
+   },
+   "stance": {
+    "explain": 1,
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "지방세·담배소비세",
+   "posts": 2,
+   "platforms": {
+    "youtube": 2
+   },
+   "stance": {
+    "concern": 1,
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "담배·전자담배 규제",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "부동산·토지거래허가",
+   "posts": 2,
+   "platforms": {
+    "youtube": 2
+   },
+   "stance": {
+    "explain": 2
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -112137,6 +112246,384 @@
    ],
    "checked": "2027-01-02",
    "source": "browser.search 공개 색인 (Last Updated 14 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-001",
+   "issue": "노동·산업안전",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-27",
+   "title": "회사가 위험성평가 안 하면 과태료 최대 1,000만 원…사무직만 있는 곳도 대상 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/MIk2NEOnZpA",
+   "mentions": [
+    "고용노동부",
+    "한국산업안전보건공단"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 6 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-002",
+   "issue": "노동·산업안전",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "추락 사고 · 오늘의 산업안전 브리핑 | 2026.12.28(월)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=NR-93Y2BsYY",
+   "mentions": [
+    "행정안전부",
+    "산업안전보건공단"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 5 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-003",
+   "issue": "개인정보·정보보호",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "1323만 건 유출한 회사의 과태료, 한 건에 1원도 안 됩니다",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/xAKcCw3-2uk",
+   "mentions": [
+    "방송미디어통신위원회",
+    "개인정보보호위원회",
+    "티빙"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 23 hours ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-004",
+   "issue": "게임산업·규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-27",
+   "title": "게임이 마약과 같은 취급? 대통령이 꺼낸 4대 중독물질 #이재명 #게임산업 #국무회의",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/TMM3_rxpcf4",
+   "mentions": [
+    "이재명",
+    "이형일"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 6 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-005",
+   "issue": "게임산업·규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-23",
+   "title": "게임을 4대 중독물질이라며 마약 취급… 고부가가치 산업인데 #게임산업 #4대중독 #판교",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=wfuMg5dDRnY",
+   "mentions": [
+    "이재명"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 10 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-006",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-24",
+   "title": "늦었다고 지름길은 없다. 테슬라 FSD 특례, 안전 검증은 어떻게? DCAS 국내 안전기준 국회 토론회",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=b-X_GaI1TTM",
+   "mentions": [
+    "모경종",
+    "황운하",
+    "소비자주권시민회의",
+    "한국자동차기자협회",
+    "테슬라"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 9 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-007",
+   "issue": "가계대출·DSR 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "\"약속 배치\" vs \"대출 씨 말랐다\"…12/29 같은 날 정면 충돌한 대출 규제 공방 | 1분 팩트 #shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/Rh5TfhSBUlU",
+   "mentions": [
+    "장동혁",
+    "국민의힘",
+    "이억원",
+    "금융위원회",
+    "한국은행"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-008",
+   "issue": "가계대출·DSR 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-02",
+   "title": "주담대 6.5% 돌파·예금 4% 시대…내일 '10년 고정금리' TF 첫 회의 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/-VD3jvXNha8",
+   "mentions": [
+    "금융위원회",
+    "주택금융공사"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 31 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-009",
+   "issue": "스테이블코인·디지털자산",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-06",
+   "title": "[달러 코인] 국제결제은행 \"달러 코인이 달러를 키운다\"…업비트 테더 하루 3,385억 #스테이블코인 #리플 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/o87EiglXmYA",
+   "mentions": [
+    "국제결제은행",
+    "업비트",
+    "리플"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 27 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-010",
+   "issue": "스테이블코인·디지털자산",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-07",
+   "title": "대주주 지분 규제에…두나무 공동창업자도 사의 / 연합뉴스TV (YonhapnewsTV)",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=JZkpFmwNT2k",
+   "mentions": [
+    "두나무",
+    "네이버파이낸셜",
+    "업비트",
+    "연합뉴스TV"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 26 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-011",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-21",
+   "title": "시스코 방화벽 만점 결함, 종합대책, 네이버 버드 | ZEROWIZ WEEKLY No.11",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=EXPpgB6ePEE",
+   "mentions": [
+    "시스코",
+    "네이버",
+    "과학기술정보통신부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 12 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-012",
+   "issue": "지방세·담배소비세",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "‘일몰 법안’ 네 탓 공방…연내 처리 못하면 담배 세금 증발 [9시 뉴스] / KBS 2026.12.28.",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=2qi282dFNPE",
+   "mentions": [
+    "국회",
+    "더불어민주당",
+    "국민의힘",
+    "KBS"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-013",
+   "issue": "지방세·담배소비세",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "[현장] 새해 몇 시간 앞 일몰법안 극적 합의..총 5건 처리하기로 / SBS 8뉴스",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=DRgrcFFJtBY",
+   "mentions": [
+    "한병도",
+    "정점식",
+    "더불어민주당",
+    "국민의힘",
+    "SBS"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-014",
+   "issue": "담배·전자담배 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-15",
+   "title": "전자담배 \"똑같이 해롭다\" 10명 중 7명, 남성 515만 명 검진 결과 달랐다",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=tH7MwWAaexo",
+   "mentions": [
+    "국립암센터",
+    "보건복지부",
+    "식품의약품안전처",
+    "국민건강보험공단"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 18 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-015",
+   "issue": "부동산·토지거래허가",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-18",
+   "title": "서울 집값 3주째 내렸는데…토허제 6개월 더 연장한 이유 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/xMIbaZXQzio",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 15 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-016",
+   "issue": "부동산·토지거래허가",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-19",
+   "title": "[속보] 서울 전역·경기 12개 지역 '토지거래 허가구역' 지정 6개월 연장…규제 지역도 계속 유지/2026년 12월 18일(금)/KBS",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=E8rVGGGKC-M",
+   "mentions": [
+    "국토교통부",
+    "KBS"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 14 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-017",
+   "issue": "국민연금·복지",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "2027 국민연금 또 오른다! #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/b74xFxRog9o",
+   "mentions": [
+    "보건복지부",
+    "국민연금공단"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 2 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-018",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "테슬라 FSD 한국 도입 언제? 국회 토론회 3시간을 8분으로 정리 #테슬라FSD #자율주행 #친절한손원장",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=CHWCziQW4bo",
+   "mentions": [
+    "테슬라",
+    "국회",
+    "자동차안전연구원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-019",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "중국산 테슬라 FSD, 2027년 한국은 언제? 달력에 다 적어 봤습니다",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=qkgJVaHtm_g",
+   "mentions": [
+    "테슬라코리아",
+    "국토교통부",
+    "자동차안전연구원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0854swarm-020",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "테슬라 FSD 6,000km 타본 기자…정부 검증 실적은 0건이었다?",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/iGC5vNncPWc",
+   "mentions": [
+    "테슬라코리아",
+    "조재환"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 2 days ago, 2027-01-02 기준 환산)"
   }
  ],
  "edges": [
@@ -159704,14 +160191,536 @@
    "platform": "youtube",
    "date": "2026-12-19",
    "url": "https://www.youtube.com/watch?v=HSDi7M7_CEI"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노동·산업안전",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/shorts/MIk2NEOnZpA"
+  },
+  {
+   "from_": "",
+   "to": "한국산업안전보건공단",
+   "rel": "mentions",
+   "issue": "노동·산업안전",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/shorts/MIk2NEOnZpA"
+  },
+  {
+   "from_": "",
+   "to": "행정안전부",
+   "rel": "mentions",
+   "issue": "노동·산업안전",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=NR-93Y2BsYY"
+  },
+  {
+   "from_": "",
+   "to": "산업안전보건공단",
+   "rel": "mentions",
+   "issue": "노동·산업안전",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=NR-93Y2BsYY"
+  },
+  {
+   "from_": "",
+   "to": "방송미디어통신위원회",
+   "rel": "mentions",
+   "issue": "개인정보·정보보호",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/xAKcCw3-2uk"
+  },
+  {
+   "from_": "",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보·정보보호",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/xAKcCw3-2uk"
+  },
+  {
+   "from_": "",
+   "to": "티빙",
+   "rel": "mentions",
+   "issue": "개인정보·정보보호",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/xAKcCw3-2uk"
+  },
+  {
+   "from_": "",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "게임산업·규제",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/shorts/TMM3_rxpcf4"
+  },
+  {
+   "from_": "",
+   "to": "이형일",
+   "rel": "mentions",
+   "issue": "게임산업·규제",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/shorts/TMM3_rxpcf4"
+  },
+  {
+   "from_": "",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "게임산업·규제",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=wfuMg5dDRnY"
+  },
+  {
+   "from_": "",
+   "to": "모경종",
+   "rel": "mentions",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=b-X_GaI1TTM"
+  },
+  {
+   "from_": "",
+   "to": "황운하",
+   "rel": "mentions",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=b-X_GaI1TTM"
+  },
+  {
+   "from_": "",
+   "to": "소비자주권시민회의",
+   "rel": "mentions",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=b-X_GaI1TTM"
+  },
+  {
+   "from_": "",
+   "to": "한국자동차기자협회",
+   "rel": "mentions",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=b-X_GaI1TTM"
+  },
+  {
+   "from_": "",
+   "to": "테슬라",
+   "rel": "mentions",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "date": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=b-X_GaI1TTM"
+  },
+  {
+   "from_": "",
+   "to": "장동혁",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/Rh5TfhSBUlU"
+  },
+  {
+   "from_": "",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/Rh5TfhSBUlU"
+  },
+  {
+   "from_": "",
+   "to": "이억원",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/Rh5TfhSBUlU"
+  },
+  {
+   "from_": "",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/Rh5TfhSBUlU"
+  },
+  {
+   "from_": "",
+   "to": "한국은행",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/Rh5TfhSBUlU"
+  },
+  {
+   "from_": "",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제",
+   "platform": "youtube",
+   "date": "2026-12-02",
+   "url": "https://www.youtube.com/shorts/-VD3jvXNha8"
+  },
+  {
+   "from_": "",
+   "to": "주택금융공사",
+   "rel": "mentions",
+   "issue": "가계대출·DSR 규제",
+   "platform": "youtube",
+   "date": "2026-12-02",
+   "url": "https://www.youtube.com/shorts/-VD3jvXNha8"
+  },
+  {
+   "from_": "",
+   "to": "국제결제은행",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산",
+   "platform": "youtube",
+   "date": "2026-12-06",
+   "url": "https://www.youtube.com/shorts/o87EiglXmYA"
+  },
+  {
+   "from_": "",
+   "to": "업비트",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산",
+   "platform": "youtube",
+   "date": "2026-12-06",
+   "url": "https://www.youtube.com/shorts/o87EiglXmYA"
+  },
+  {
+   "from_": "",
+   "to": "리플",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산",
+   "platform": "youtube",
+   "date": "2026-12-06",
+   "url": "https://www.youtube.com/shorts/o87EiglXmYA"
+  },
+  {
+   "from_": "",
+   "to": "두나무",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=JZkpFmwNT2k"
+  },
+  {
+   "from_": "",
+   "to": "네이버파이낸셜",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=JZkpFmwNT2k"
+  },
+  {
+   "from_": "",
+   "to": "업비트",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=JZkpFmwNT2k"
+  },
+  {
+   "from_": "",
+   "to": "연합뉴스TV",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=JZkpFmwNT2k"
+  },
+  {
+   "from_": "",
+   "to": "시스코",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=EXPpgB6ePEE"
+  },
+  {
+   "from_": "",
+   "to": "네이버",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=EXPpgB6ePEE"
+  },
+  {
+   "from_": "",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=EXPpgB6ePEE"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "지방세·담배소비세",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=2qi282dFNPE"
+  },
+  {
+   "from_": "",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "지방세·담배소비세",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=2qi282dFNPE"
+  },
+  {
+   "from_": "",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "지방세·담배소비세",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=2qi282dFNPE"
+  },
+  {
+   "from_": "",
+   "to": "KBS",
+   "rel": "mentions",
+   "issue": "지방세·담배소비세",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=2qi282dFNPE"
+  },
+  {
+   "from_": "",
+   "to": "한병도",
+   "rel": "mentions",
+   "issue": "지방세·담배소비세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=DRgrcFFJtBY"
+  },
+  {
+   "from_": "",
+   "to": "정점식",
+   "rel": "mentions",
+   "issue": "지방세·담배소비세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=DRgrcFFJtBY"
+  },
+  {
+   "from_": "",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "지방세·담배소비세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=DRgrcFFJtBY"
+  },
+  {
+   "from_": "",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "지방세·담배소비세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=DRgrcFFJtBY"
+  },
+  {
+   "from_": "",
+   "to": "SBS",
+   "rel": "mentions",
+   "issue": "지방세·담배소비세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=DRgrcFFJtBY"
+  },
+  {
+   "from_": "",
+   "to": "국립암센터",
+   "rel": "mentions",
+   "issue": "담배·전자담배 규제",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=tH7MwWAaexo"
+  },
+  {
+   "from_": "",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "담배·전자담배 규제",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=tH7MwWAaexo"
+  },
+  {
+   "from_": "",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "담배·전자담배 규제",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=tH7MwWAaexo"
+  },
+  {
+   "from_": "",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "담배·전자담배 규제",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=tH7MwWAaexo"
+  },
+  {
+   "from_": "",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "부동산·토지거래허가",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/shorts/xMIbaZXQzio"
+  },
+  {
+   "from_": "",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "부동산·토지거래허가",
+   "platform": "youtube",
+   "date": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=E8rVGGGKC-M"
+  },
+  {
+   "from_": "",
+   "to": "KBS",
+   "rel": "mentions",
+   "issue": "부동산·토지거래허가",
+   "platform": "youtube",
+   "date": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=E8rVGGGKC-M"
+  },
+  {
+   "from_": "",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "국민연금·복지",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/b74xFxRog9o"
+  },
+  {
+   "from_": "",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "국민연금·복지",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/b74xFxRog9o"
+  },
+  {
+   "from_": "",
+   "to": "테슬라",
+   "rel": "mentions",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=CHWCziQW4bo"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=CHWCziQW4bo"
+  },
+  {
+   "from_": "",
+   "to": "자동차안전연구원",
+   "rel": "mentions",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=CHWCziQW4bo"
+  },
+  {
+   "from_": "",
+   "to": "테슬라코리아",
+   "rel": "mentions",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=qkgJVaHtm_g"
+  },
+  {
+   "from_": "",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=qkgJVaHtm_g"
+  },
+  {
+   "from_": "",
+   "to": "자동차안전연구원",
+   "rel": "mentions",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=qkgJVaHtm_g"
+  },
+  {
+   "from_": "",
+   "to": "테슬라코리아",
+   "rel": "mentions",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/iGC5vNncPWc"
+  },
+  {
+   "from_": "",
+   "to": "조재환",
+   "rel": "mentions",
+   "issue": "자율주행·안전기준",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/iGC5vNncPWc"
   }
  ],
  "totals": {
-  "posts": 6035,
+  "posts": 6055,
   "channels": 12,
   "collecting": 5,
-  "edges": 5285,
-  "generatedAt": "2027-01-02 07:54 KST",
-  "last_delta_note": "2027-01-02 07:54 KST {'youtube': 20} 신규 20건, 언급간선 +42, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 5343,
+  "generatedAt": "2027-01-02 08:54 KST",
+  "last_delta_note": "2027-01-02 08:54 KST {'youtube': 20} 신규 20건, 언급간선 +58, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
