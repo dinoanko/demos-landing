@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02 02:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 02:54 KST 델타 +20건 병합(5915→5935), 언급간선 +34, 수집중 5채널·막힘 7채널(naver_blog collecting_index 정정 반영).",
+ "generatedAt": "2027-01-02 03:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 03:54 KST 델타 +20건 병합(5935→5955), 언급간선 +44, 수집중 5채널·막힘 7채널(naver_blog collecting_index 정정 반영).",
  "channels": [
   {
    "id": "x",
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 409,
+   "collected": 428,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -54,7 +54,7 @@
    "id": "naver_blog",
    "name": "네이버 블로그",
    "status": "collecting_index",
-   "collected": 9,
+   "collected": 10,
    "method": "공개 검색 색인(site:blog.naver.com), 날짜 미확인분 빈칸, 플랫폼 전체량 아님. 네이버 검색 API 키 있으면 전수 확장",
    "lawful": "공개 게시물, RSS·검색 API"
   },
@@ -180,12 +180,12 @@
   },
   {
    "issue": "AI 기본법",
-   "posts": 356,
+   "posts": 357,
    "platforms": {
     "instagram": 171,
     "threads": 99,
     "facebook": 78,
-    "youtube": 8
+    "youtube": 9
    },
    "stance": {
     "neutral": 45,
@@ -196,7 +196,7 @@
     "반대": 2,
     "찬성": 12,
     "중립": 1,
-    "explain": 2
+    "explain": 3
    },
    "likes_known": 46009,
    "comments_known": 3763,
@@ -400,23 +400,23 @@
   },
   {
    "issue": "개인정보/정보보호",
-   "posts": 248,
+   "posts": 254,
    "platforms": {
     "instagram": 160,
     "facebook": 49,
     "threads": 30,
-    "youtube": 8,
+    "youtube": 14,
     "naver_blog": 1
    },
    "stance": {
     "neutral": 18,
-    "concern": 24,
+    "concern": 28,
     "찬성": 6,
     "해설": 102,
     "우려": 88,
     "중립": 4,
     "반대": 1,
-    "explain": 5
+    "explain": 7
    },
    "likes_known": 157103,
    "comments_known": 22682,
@@ -635,23 +635,23 @@
   },
   {
    "issue": "온라인플랫폼/플랫폼 규제",
-   "posts": 176,
+   "posts": 178,
    "platforms": {
     "instagram": 101,
     "facebook": 45,
     "threads": 21,
-    "youtube": 8,
-    "naver_blog": 1
+    "youtube": 9,
+    "naver_blog": 2
    },
    "stance": {
     "for": 10,
     "neutral": 7,
-    "concern": 13,
+    "concern": 14,
     "against": 6,
     "반대": 6,
     "해설": 75,
     "찬성": 27,
-    "explain": 7,
+    "explain": 8,
     "우려": 22,
     "중립": 3
    },
@@ -3807,24 +3807,24 @@
   },
   {
    "issue": "반도체·산업정책",
-   "posts": 127,
+   "posts": 134,
    "platforms": {
     "facebook": 46,
     "instagram": 54,
     "threads": 16,
-    "youtube": 11
+    "youtube": 18
    },
    "stance": {
     "for": 2,
     "neutral": 21,
-    "concern": 10,
+    "concern": 13,
     "찬성": 11,
     "해설": 40,
     "우려": 22,
     "support": 2,
     "중립": 9,
     "반대": 5,
-    "explain": 5
+    "explain": 9
    },
    "likes_known": 48382,
    "comments_known": 6581,
@@ -5467,12 +5467,12 @@
   },
   {
    "issue": "배달앱 수수료",
-   "posts": 128,
+   "posts": 132,
    "platforms": {
     "instagram": 81,
     "threads": 20,
     "facebook": 9,
-    "youtube": 17,
+    "youtube": 21,
     "naver_blog": 1
    },
    "stance": {
@@ -5482,7 +5482,7 @@
     "중립": 1,
     "반대": 4,
     "concern": 2,
-    "explain": 4
+    "explain": 8
    },
    "likes_known": 12981,
    "comments_known": 1582,
@@ -109995,6 +109995,369 @@
    ],
    "checked": "2027-01-02",
    "source": "browser.search 공개 색인 (Last Updated 11 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-001",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-26",
+   "title": "트럼프 반도체 통제법 서명 예고! 삼전·하닉 중국 공장 예외 조항과 중국 반격은? #Shorts",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/SBt4JLaTrnM",
+   "mentions": [
+    "삼성전자",
+    "SK하이닉스"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 7 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-002",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "코스피 -2.05% 빠진 날, 안랩 +14.5%·LS에코 +21.8% (12/28) #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/fdSuJNhhjuU",
+   "mentions": [
+    "삼성전자",
+    "SK하이닉스"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 5 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-003",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-23",
+   "title": "미 의회 331대 0, 그런데 트럼프는 \"두고 보자\"…반도체 법안의 정체 #shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/n5O_2ELG4J8",
+   "mentions": [
+    "삼성전자",
+    "SK하이닉스"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 10 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-004",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "12/28 한국장 마감브리핑: 트럼프 서명 안 했는데 반도체는 왜 빠졌나",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/2skAK-VxaGM",
+   "mentions": [
+    "SK하이닉스",
+    "삼성전자"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 5 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-005",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-21",
+   "title": "[예고] '민생'은 몇 번째입니까? / ‘기흥 3라인’의 아픈 아이들 | 366회 스트레이트 예고",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=VSUDjP2h7DU",
+   "mentions": [
+    "삼성전자"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 12 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-006",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-11",
+   "title": "대구시·신한은행(땡겨요 앱) 공공배달앱 운영 협약 체결 #shorts (대구MBC)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/7aMIL3eWY6o",
+   "mentions": [
+    "대구시",
+    "신한은행"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 22 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-007",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-18",
+   "title": "2027년, 소상공인을 위해 달라지는 정책??",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=oEWfdGm42EQ",
+   "mentions": [
+    "중소벤처기업부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 15 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-008",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "건강검진 받으면 최대 10만 원…청년 폐업 땐 2,000만 원, 2027 소상공인 지원 확대 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/pZ4CwZORP-0",
+   "mentions": [
+    "중소벤처기업부",
+    "소상공인시장진흥공단"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-009",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "역대 최대 8조 5,871억 소상공인 지원…25만 원 바우처는 끝난다 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/emwJUvytQRc",
+   "mentions": [
+    "중소벤처기업부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-010",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "보안인증 실효성 묻자 과기정통부 차관 \"항상 또 뒤처지는 측면들이 있습니다\"",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/L8SxVHTNvvA",
+   "mentions": [
+    "과학기술정보통신부",
+    "NHN클라우드",
+    "이정헌"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-011",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-26",
+   "title": "ISMS-P에 강화 인증이 생긴다 | ISMS-P 데일리 뉴스 12호 | 김창중 기술사 #shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/IZTiOYCUT6Q",
+   "mentions": [
+    "과학기술정보통신부",
+    "개인정보보호위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 7 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-012",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "한 달 새 클라우드 4곳 연쇄 해킹… 노린 건 '관리자 열쇠' #Shorts",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/K9cnASwSWFo",
+   "mentions": [
+    "NHN클라우드",
+    "KT클라우드",
+    "네이버클라우드",
+    "카카오클라우드",
+    "과학기술정보통신부",
+    "한국인터넷진흥원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-013",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-17",
+   "title": "정확히 어떻게 검증하는지 안 배웠다. 학생들이 말한 AI·미디어 소양교육, 학교 현장에 어떻게 적용할까 2차 공청회",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=miCpmu_VsJQ",
+   "mentions": [
+    "김문수",
+    "한국교육학술정보원",
+    "서울특별시교육청"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 16 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-014",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "인증 취득에서 끝나지 않는다: 갭 분석·운영 증적·상시 자문을 하나로 묶는 컴플라이언스 청사진 #ISMS_P #vCISO #정보보호관리체계",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=pjQB9LMYU3Y",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-015",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-23",
+   "title": "대기업 해킹, 보름 만에 68건 | ISMS-P 데일리 뉴스 7호 | 김창중 기술사 #shorts",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/qO8l9KqkvZo",
+   "mentions": [
+    "과학기술정보통신부",
+    "한국인터넷진흥원",
+    "황정아"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 10 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-016",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "정부 보안 인증 갱신했는데보안 인증 갱신 당일 해킹 신고…이정헌이 지적한 허점",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=XWAW8Kn8QOg",
+   "mentions": [
+    "이정헌",
+    "NHN클라우드",
+    "쿠팡",
+    "과학기술정보통신부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-017",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-11",
+   "title": "1,000조 용인 반도체 새만금 이전 논란, 1년 후 충격 근황",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/ZTsp0r8mVao",
+   "mentions": [
+    "삼성전자",
+    "SK하이닉스",
+    "산업통상자원부",
+    "국토교통부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 22 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-018",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-13",
+   "title": "섬진강 하류 염해피해, 재첩 서식환경과 물 배분 대책은 무엇인가",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=C7v7Hmajiyw",
+   "mentions": [
+    "서천호"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 20 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-019",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-22",
+   "title": "안성시, 용인 반도체클러스터 방류수 안전관리 대책 발표…“농업용수 미혼합 원칙”",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=MRzQVEHL7-k",
+   "mentions": [
+    "안성시"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 11 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0354swarm-020",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "naver_blog",
+   "author": "objectpicker",
+   "date": null,
+   "title": "2026년 소셜미디어 법정 패소 본격화, 메타·유튜브 평결과 AI 규제 파급력",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/objectpicker/224535939236",
+   "mentions": [
+    "메타",
+    "유튜브"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 날짜 미확인)"
   }
  ],
  "edges": [
@@ -155130,7 +155493,7 @@
    "rel": "mentions",
    "issue": "온라인플랫폼/플랫폼 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/segaero83/224472828208"
   },
   {
@@ -155139,7 +155502,7 @@
    "rel": "mentions",
    "issue": "온라인플랫폼/플랫폼 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/segaero83/224472828208"
   },
   {
@@ -155148,7 +155511,7 @@
    "rel": "mentions",
    "issue": "온라인플랫폼/플랫폼 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/segaero83/224472828208"
   },
   {
@@ -155157,7 +155520,7 @@
    "rel": "mentions",
    "issue": "공정거래·대리점법(신규 후보)",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/junminjae_83/224531692718"
   },
   {
@@ -155166,7 +155529,7 @@
    "rel": "mentions",
    "issue": "공정거래·대리점법(신규 후보)",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/junminjae_83/224531692718"
   },
   {
@@ -155204,14 +155567,410 @@
    "platform": "youtube",
    "date": "2026-12-22",
    "url": "https://www.youtube.com/shorts/e-F6thI9uko"
+  },
+  {
+   "from_": "",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/shorts/SBt4JLaTrnM"
+  },
+  {
+   "from_": "",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/shorts/SBt4JLaTrnM"
+  },
+  {
+   "from_": "",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/fdSuJNhhjuU"
+  },
+  {
+   "from_": "",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/fdSuJNhhjuU"
+  },
+  {
+   "from_": "",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/shorts/n5O_2ELG4J8"
+  },
+  {
+   "from_": "",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/shorts/n5O_2ELG4J8"
+  },
+  {
+   "from_": "",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/2skAK-VxaGM"
+  },
+  {
+   "from_": "",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/2skAK-VxaGM"
+  },
+  {
+   "from_": "",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=VSUDjP2h7DU"
+  },
+  {
+   "from_": "",
+   "to": "대구시",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/shorts/7aMIL3eWY6o"
+  },
+  {
+   "from_": "",
+   "to": "신한은행",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/shorts/7aMIL3eWY6o"
+  },
+  {
+   "from_": "",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=oEWfdGm42EQ"
+  },
+  {
+   "from_": "",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/pZ4CwZORP-0"
+  },
+  {
+   "from_": "",
+   "to": "소상공인시장진흥공단",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/pZ4CwZORP-0"
+  },
+  {
+   "from_": "",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/emwJUvytQRc"
+  },
+  {
+   "from_": "",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/L8SxVHTNvvA"
+  },
+  {
+   "from_": "",
+   "to": "NHN클라우드",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/L8SxVHTNvvA"
+  },
+  {
+   "from_": "",
+   "to": "이정헌",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/L8SxVHTNvvA"
+  },
+  {
+   "from_": "",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/shorts/IZTiOYCUT6Q"
+  },
+  {
+   "from_": "",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/shorts/IZTiOYCUT6Q"
+  },
+  {
+   "from_": "",
+   "to": "NHN클라우드",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/K9cnASwSWFo"
+  },
+  {
+   "from_": "",
+   "to": "KT클라우드",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/K9cnASwSWFo"
+  },
+  {
+   "from_": "",
+   "to": "네이버클라우드",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/K9cnASwSWFo"
+  },
+  {
+   "from_": "",
+   "to": "카카오클라우드",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/K9cnASwSWFo"
+  },
+  {
+   "from_": "",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/K9cnASwSWFo"
+  },
+  {
+   "from_": "",
+   "to": "한국인터넷진흥원",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/K9cnASwSWFo"
+  },
+  {
+   "from_": "",
+   "to": "김문수",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=miCpmu_VsJQ"
+  },
+  {
+   "from_": "",
+   "to": "한국교육학술정보원",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=miCpmu_VsJQ"
+  },
+  {
+   "from_": "",
+   "to": "서울특별시교육청",
+   "rel": "mentions",
+   "issue": "AI 기본법",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=miCpmu_VsJQ"
+  },
+  {
+   "from_": "",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/shorts/qO8l9KqkvZo"
+  },
+  {
+   "from_": "",
+   "to": "한국인터넷진흥원",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/shorts/qO8l9KqkvZo"
+  },
+  {
+   "from_": "",
+   "to": "황정아",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/shorts/qO8l9KqkvZo"
+  },
+  {
+   "from_": "",
+   "to": "이정헌",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=XWAW8Kn8QOg"
+  },
+  {
+   "from_": "",
+   "to": "NHN클라우드",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=XWAW8Kn8QOg"
+  },
+  {
+   "from_": "",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=XWAW8Kn8QOg"
+  },
+  {
+   "from_": "",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "개인정보/정보보호",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=XWAW8Kn8QOg"
+  },
+  {
+   "from_": "",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/shorts/ZTsp0r8mVao"
+  },
+  {
+   "from_": "",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/shorts/ZTsp0r8mVao"
+  },
+  {
+   "from_": "",
+   "to": "산업통상자원부",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/shorts/ZTsp0r8mVao"
+  },
+  {
+   "from_": "",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-11",
+   "url": "https://www.youtube.com/shorts/ZTsp0r8mVao"
+  },
+  {
+   "from_": "",
+   "to": "서천호",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-13",
+   "url": "https://www.youtube.com/watch?v=C7v7Hmajiyw"
+  },
+  {
+   "from_": "",
+   "to": "안성시",
+   "rel": "mentions",
+   "issue": "반도체·산업정책",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=MRzQVEHL7-k"
+  },
+  {
+   "from_": "objectpicker",
+   "to": "메타",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/objectpicker/224535939236"
+  },
+  {
+   "from_": "objectpicker",
+   "to": "유튜브",
+   "rel": "mentions",
+   "issue": "온라인플랫폼/플랫폼 규제",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/objectpicker/224535939236"
   }
  ],
  "totals": {
-  "posts": 5935,
+  "posts": 5955,
   "channels": 12,
   "collecting": 5,
-  "edges": 5023,
-  "generatedAt": "2027-01-02 02:54 KST",
-  "last_delta_note": "2027-01-02 02:54 KST {'youtube': 18, 'naver_blog': 2} 신규 20건, 언급간선 +34, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 5067,
+  "generatedAt": "2027-01-02 03:54 KST",
+  "last_delta_note": "2027-01-02 03:54 KST {'youtube': 19, 'naver_blog': 1} 신규 20건, 언급간선 +44, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
