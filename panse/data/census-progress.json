@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01 14:57 KST",
+ "generatedAt": "2027-01-01 15:58 KST",
  "orgsTotal": 13247,
  "websiteHeld": 4452,
  "status": {
@@ -4727,5 +4727,41 @@
    0
   ],
   "note": "주소확보 3곳 접속성공(rank6737·6881·6967, 후보12 date빈칸3, 승격 없음, 다음 rank6978 한국마늘연합회). 완료91·주소확보3700·심층부분485 유지. 정부KOL +20 국세청 12-31 명단 전원 수집 완료(다음 정필규 국세데이터담당관). 소셜 +20 youtube19·naver_blog1 중복7 반려."
+ },
+ "swarm1554_0101": {
+  "org_hosts": 3,
+  "org_hosts_attempted": 3,
+  "org_candidate_rows": 7,
+  "org_date_empty": 2,
+  "social_delta": 20,
+  "social_total": 5715,
+  "social_dup_rejected": 24,
+  "govkol_delta": 20,
+  "govkol_total": 3991,
+  "approval_pending": 0,
+  "new_hosts": 3,
+  "six_pair_delta": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "note": "주소확보 3곳 접속성공(rank6978·7374·7530, 후보7 date빈칸2, 승격 없음, 다음 rank7544 주식회사 유니디자인경영연구소). 완료91·주소확보3700·심층부분485 유지. 정부KOL +20 국세청 정필규부터(다음 유지민 서울청 조사3국 조사2과장). 소셜 +20 youtube16·naver_blog4 중복24 반려."
+ },
+ "sync1558": {
+  "queue_status_synced": 0,
+  "unmatched_orgs": 0,
+  "ledger_status": {
+   "완료": 91,
+   "심층부분-재순회대기": 485,
+   "채널부분-재순회대기": 163,
+   "배정": 53,
+   "채널조사완료-심층대기": 2,
+   "대기": 8753,
+   "주소확보-순회대기": 3700
+  },
+  "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
  }
 }
