@@ -1,14 +1,14 @@
 {
- "generatedAt": "2027-01-01 15:58 KST",
+ "generatedAt": "2027-01-01 16:54 KST",
  "orgsTotal": 13247,
  "websiteHeld": 4452,
  "status": {
   "완료": 91,
-  "대기": 8753,
+  "심층부분-재순회대기": 485,
   "채널부분-재순회대기": 163,
   "배정": 53,
-  "심층부분-재순회대기": 485,
   "채널조사완료-심층대기": 2,
+  "대기": 8753,
   "주소확보-순회대기": 3700
  },
  "addressConfirmedNew": 197,
@@ -4763,5 +4763,27 @@
    "주소확보-순회대기": 3700
   },
   "note": "장부 드리프트 근본수정: sync_queue_from_ledger.py 도입, 스웜 병합 뒤 실행하면 재발 방지."
+ },
+ "swarm1654_0101": {
+  "org_hosts": 3,
+  "org_hosts_attempted": 3,
+  "org_candidate_rows": 7,
+  "org_date_empty": 2,
+  "social_delta": 20,
+  "social_total": 5735,
+  "social_dup_rejected": 11,
+  "govkol_delta": 20,
+  "govkol_total": 4011,
+  "approval_pending": 0,
+  "new_hosts": 3,
+  "six_pair_delta": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "note": "주소확보 3곳 접속성공(rank7544·7587·7592, 후보7 date빈칸2, 승격 없음, 다음 rank7921 전남신용보증재단). 완료91·주소확보3700·심층부분485 유지. 정부KOL +20 국세청 유지민부터(다음 안경민 중부청 조사3국 조사1과장). 소셜 +20 youtube20 중복11 반려."
  }
 }
