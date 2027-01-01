@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2027-01-01 22:54 KST",
-  "total_rows": 4131,
+  "generatedAt": "2027-01-01 23:54 KST",
+  "total_rows": 4151,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 3236,
+   "현직-실무": 3256,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -44,6 +44,10 @@
     64
    ],
    [
+    "한국관광공사",
+    62
+   ],
+   [
     "교육부",
     61
    ],
@@ -70,10 +74,6 @@
    [
     "보건복지부",
     52
-   ],
-   [
-    "한국관광공사",
-    49
    ],
    [
     "전북특별자치도",
@@ -130,6 +130,10 @@
     60
    ],
    [
+    "한국관광공사",
+    58
+   ],
+   [
     "충청남도",
     57
    ],
@@ -158,10 +162,6 @@
     48
    ],
    [
-    "한국관광공사",
-    45
-   ],
-   [
     "농림축산식품부",
     44
    ],
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 3768,
-  "current_total": 3771
+  "current_with_source": 3788,
+  "current_total": 3791
  },
  "people": [
   {
@@ -49750,6 +49750,246 @@
    "contact": "",
    "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
    "from_file": "2027-01-01-2254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이재형",
+   "org": "한국관광공사",
+   "title": "세종충북지사장",
+   "layer": "현직-실무",
+   "issue": "세종·충북 지역관광",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급); 기존 개인정보보호위원회·평택시 이재형과 동명이인, 병합 금지",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박혜은",
+   "org": "한국관광공사",
+   "title": "기업지원허브팀장",
+   "layer": "현직-실무",
+   "issue": "관광기업 지원 허브",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김수진",
+   "org": "한국관광공사",
+   "title": "브랜드전략팀장",
+   "layer": "현직-실무",
+   "issue": "관광 브랜드 전략",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급); 기존 고용노동부 김수진과 동명이인, 병합 금지",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이진혁",
+   "org": "한국관광공사",
+   "title": "시드니지사장",
+   "layer": "현직-실무",
+   "issue": "호주 방한 마케팅",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "강성재",
+   "org": "한국관광공사",
+   "title": "타이베이지사장",
+   "layer": "현직-실무",
+   "issue": "대만 방한 마케팅",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "민지영",
+   "org": "한국관광공사",
+   "title": "AI인프라팀장",
+   "layer": "현직-실무",
+   "issue": "관광 AI 인프라",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급); 김병수 자카르타지사장·박소영 데이터컨설팅팀장은 기존 적재분이라 건너뜀",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "조일억",
+   "org": "한국관광공사",
+   "title": "정보보호팀장",
+   "layer": "현직-실무",
+   "issue": "정보보호",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "전효정",
+   "org": "한국관광공사",
+   "title": "윤리경영팀장",
+   "layer": "현직-실무",
+   "issue": "윤리경영",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김동균",
+   "org": "한국관광공사",
+   "title": "중문골프장팀장",
+   "layer": "현직-실무",
+   "issue": "중문골프장 운영",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급); 김한규 한국방문의해추진팀장은 기존 적재분이라 건너뜀",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "강종순",
+   "org": "한국관광공사",
+   "title": "K-콘텐츠팀장",
+   "layer": "현직-실무",
+   "issue": "K-콘텐츠 관광",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이상수",
+   "org": "한국관광공사",
+   "title": "국제관광전략팀 파트장",
+   "layer": "현직-실무",
+   "issue": "국제관광 전략",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임상용",
+   "org": "한국관광공사",
+   "title": "MICE기획팀 파트장",
+   "layer": "현직-실무",
+   "issue": "MICE 기획",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급)",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김현정",
+   "org": "한국관광공사",
+   "title": "강원관광협력단TF 팀장",
+   "layer": "현직-실무",
+   "issue": "강원 관광 협력",
+   "source_url": "https://www.yna.co.kr/amp/view/AKR20261231057400030",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "연합뉴스 2026-12-31 한국관광공사 전보·보직변경 인사 명단(팀장급) 마지막 인물; 기존 국민연금공단 김현정과 동명이인, 병합 금지",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정선웅",
+   "org": "한국방송통신전파진흥원",
+   "title": "전남본부 여수지사장",
+   "layer": "현직-실무",
+   "issue": "전남·여수 전파관리",
+   "source_url": "https://m.inews24.com/v/9994186",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "아이뉴스24 2026-12-31 한국방송통신전파진흥원(KCA) 인사 명단, 신규 보임(팀장급); 한국관광공사 팀장급 명단 소진 후 유사 공공기관으로 계속",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "문종우",
+   "org": "한국방송통신전파진흥원",
+   "title": "경북본부 포항지사장",
+   "layer": "현직-실무",
+   "issue": "경북·포항 전파관리",
+   "source_url": "https://m.inews24.com/v/9994186",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "아이뉴스24 2026-12-31 한국방송통신전파진흥원(KCA) 인사 명단, 신규 보임(팀장급)",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김명규",
+   "org": "한국방송통신전파진흥원",
+   "title": "강원본부 강릉지사장",
+   "layer": "현직-실무",
+   "issue": "강원·강릉 전파관리",
+   "source_url": "https://m.inews24.com/v/9994186",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "아이뉴스24 2026-12-31 한국방송통신전파진흥원(KCA) 인사 명단, 신규 보임(팀장급); 기존 재정경제부 김명규와 동명이인, 병합 금지",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "노지철",
+   "org": "한국방송통신전파진흥원",
+   "title": "ICT기금관리본부 기금기획팀장",
+   "layer": "현직-실무",
+   "issue": "ICT 기금 기획",
+   "source_url": "https://m.inews24.com/v/9994186",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "아이뉴스24 2026-12-31 한국방송통신전파진흥원(KCA) 인사 명단, 전보(팀장급)",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이상응",
+   "org": "한국방송통신전파진흥원",
+   "title": "ICT기금관리본부 기금정책팀장",
+   "layer": "현직-실무",
+   "issue": "ICT 기금 정책",
+   "source_url": "https://m.inews24.com/v/9994186",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "아이뉴스24 2026-12-31 한국방송통신전파진흥원(KCA) 인사 명단, 전보(팀장급)",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임성수",
+   "org": "한국방송통신전파진흥원",
+   "title": "서울본부 검사팀장",
+   "layer": "현직-실무",
+   "issue": "서울 전파 검사",
+   "source_url": "https://m.inews24.com/v/9994186",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "아이뉴스24 2026-12-31 한국방송통신전파진흥원(KCA) 인사 명단, 전보(팀장급)",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "임현준",
+   "org": "한국방송통신전파진흥원",
+   "title": "북서울본부 검사팀장",
+   "layer": "현직-실무",
+   "issue": "북서울 전파 검사",
+   "source_url": "https://m.inews24.com/v/9994186",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "아이뉴스24 2026-12-31 한국방송통신전파진흥원(KCA) 인사 명단, 전보(팀장급)",
+   "from_file": "2027-01-01-2354swarm-govkol-rows.csv"
   }
  ]
 }
