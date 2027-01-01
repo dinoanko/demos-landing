@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01 21:54 KST",
+ "generatedAt": "2027-01-01 22:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2157,6 +2157,15 @@
   "hosts_succeeded": 1,
   "edge_candidate_rows": 24,
   "date_empty": 4,
+  "live_edges_delta": 0
+ },
+ "hostCensus2254_0101": {
+  "note": "주소확보 층 3곳 시도: rank8993 재단법인 우민재단 접속성공, 9040 충남교육연구소 접속성공, 9043 명학장학회 접속실패. 게시판 분모 3곳 모두 미확인이라 완료로 세지 않음. 후보 16행 date빈칸 7, 승격 게이트 미충족이라 본간선 미반영. 다음 rank9051 사단법인 반딧불나눔복지재단. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "hosts_succeeded": 2,
+  "edge_candidate_rows": 16,
+  "date_empty": 7,
   "live_edges_delta": 0
  }
 }
