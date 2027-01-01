@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02 05:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 05:54 KST 델타 +20건 병합(5975→5995), 언급간선 +68, 수집중 5채널·막힘 7채널.",
+ "generatedAt": "2027-01-02 06:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 06:54 KST 델타 +20건 병합(5995→6015), 언급간선 +45, 수집중 5채널·막힘 7채널.",
  "channels": [
   {
    "id": "x",
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 468,
+   "collected": 488,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -5742,18 +5742,20 @@
   },
   {
    "issue": "부동산·종부세",
-   "posts": 23,
+   "posts": 24,
    "platforms": {
     "threads": 6,
     "instagram": 9,
-    "facebook": 8
+    "facebook": 8,
+    "youtube": 1
    },
    "stance": {
     "해설": 10,
     "우려": 7,
     "중립": 3,
     "반대": 2,
-    "찬성": 1
+    "찬성": 1,
+    "explain": 1
    },
    "likes_known": 6735,
    "comments_known": 685,
@@ -8120,6 +8122,113 @@
    },
    "stance": {
     "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "노동·노란봉투법",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "support": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "근로시간·주4.5일제",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "상속·증여세 개편",
+   "posts": 5,
+   "platforms": {
+    "youtube": 5
+   },
+   "stance": {
+    "explain": 4,
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "탄소중립·기후금융",
+   "posts": 2,
+   "platforms": {
+    "youtube": 2
+   },
+   "stance": {
+    "explain": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "일몰법·지방세",
+   "posts": 5,
+   "platforms": {
+    "youtube": 5
+   },
+   "stance": {
+    "explain": 3,
+    "concern": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "전세사기·주거",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "청년고용·일몰법",
+   "posts": 3,
+   "platforms": {
+    "youtube": 3
+   },
+   "stance": {
+    "explain": 2,
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "부동산·양도세",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "concern": 1
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -111141,6 +111250,371 @@
    ],
    "checked": "2027-01-02",
    "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-001",
+   "issue": "노동·노란봉투법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "노란봉투법 대표발의한 김태선 의원이 들려주는 참혹한 노동현장, 납주사 이야기 | 민주당TV 단독 최초 공개",
+   "stance": "support",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=DB4wj4c4xAY",
+   "mentions": [
+    "김태선",
+    "더불어민주당"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 2 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-002",
+   "issue": "근로시간·주4.5일제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-17",
+   "title": "5%? 10%?…주 4.5일제 포기하면 월급 얼마나 더 받아야 할까｜지금 이 뉴스",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=3EEpYGrpuYA",
+   "mentions": [
+    "한국개발연구원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 16 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-003",
+   "issue": "상속·증여세 개편",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-20",
+   "title": "이제 국가에서 심사받아 통과한 법인만 가업상속공제 가능합니다",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=ymKKiiNpTyA",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 13 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-004",
+   "issue": "상속·증여세 개편",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "세법 개정 확정, 2027년부터 상속세·증여세 이렇게 바뀝니다",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=Ad8qjfuJ8o8",
+   "mentions": [
+    "국세청"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-005",
+   "issue": "상속·증여세 개편",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-14",
+   "title": "[기록의 이면 EP98] ‘주가 누르기 방지법 통과로 저평가 상장사 상속세 폭탄설’ — 2026.12.2 개정 상증세법(PBR 0.8배·순자산 80%)과 OECD 세입통계 팩트체크",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=gIe81ZrRLYU",
+   "mentions": [
+    "국회",
+    "국세청",
+    "OECD"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 19 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-006",
+   "issue": "상속·증여세 개편",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-06",
+   "title": "[현장] \"상속세 줄이려 고의로 주가 누르던 대주주 꼼수 막혔다!\" PBR 0.8배 미만 주가 누르기 방지법 전격 통과",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=TYfLMWITBV4",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 27 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-007",
+   "issue": "탄소중립·기후금융",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "[언론브리핑] 탄소중립에 1,000조 원…우리나라 '녹색채권'에도 그리니엄이 있을까?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=_BNlecGpJcE",
+   "mentions": [
+    "한국개발연구원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-008",
+   "issue": "탄소중립·기후금융",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "환경 분야 직업, 무슨 일을 할까? 이 질문을 직업으로 삼은 사람들 | 지속가능성의 길(GIL)을 묻다 EP10",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=OdldR61LoaI",
+   "mentions": [
+    "헌법재판소"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-009",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "사흘 필버 19:48 중단…일몰법 5건 통과, 3건은?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=ykfsYQytxTE",
+   "mentions": [
+    "국회",
+    "국민의힘",
+    "더불어민주당"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-010",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "[속보] 여야, 올해 마지막 본회의 필리버스터 종결 합의...일몰법 2건 처리하기로/2026년 12월 31일(목)/KBS",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=_nHYXVEoHXU",
+   "mentions": [
+    "한병도",
+    "정점식",
+    "김성회",
+    "더불어민주당",
+    "국민의힘"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-011",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "담배 세금이 담배회사로 갈 뻔한 이유",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/e8s5Le28v1M",
+   "mentions": [
+    "국회",
+    "국민의힘",
+    "더불어민주당",
+    "헌법재판소",
+    "조희대"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-012",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "전세사기 피해자·농민·국가유공자 세제 혜택 종료되나? 일몰 법안 쟁점 정리",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=lFtBw9-nf5k",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-013",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "일몰법 8건 중 3건 폐기, 세종시 재정 특례와 AI 교육 교부금 어떻게 되나 | 지방세법 담배소비세 국회 본회의 #shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/tbbkSdbcZJk",
+   "mentions": [
+    "국회",
+    "국민의힘",
+    "한성숙"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-014",
+   "issue": "전세사기·주거",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "[자막뉴스] TV 나온 중개사와 계약한 세입자, 이사 후 알게 된 충격적 사실 / KBS 2026.12.31.",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=2LFyHyXoDxw",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 1 day ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-015",
+   "issue": "부동산·종부세",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "종부세 개편 확정…'영장 없는 금융정보 요구'는 국회 대기 | 내 집·통장·월급 법 5가지",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=89fBHtauIvY",
+   "mentions": [
+    "국회예산정책처",
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-016",
+   "issue": "청년고용·일몰법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "12건 중 7건만 통과…일몰법 5건은 31일 자정까지 필버 대치",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/9T7PUo3zwdM",
+   "mentions": [
+    "국회",
+    "국민의힘"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-017",
+   "issue": "청년고용·일몰법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-27",
+   "title": "청년 의무고용 3% 올해로 끝?…이재명 \"필버 철회\" vs 국힘 \"탄핵 입장부터\"",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/4MvfFDjcAuU",
+   "mentions": [
+    "이재명",
+    "국민의힘",
+    "더불어민주당",
+    "이용우"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 6 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-018",
+   "issue": "청년고용·일몰법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "청년고용법 필리버스터? 3% 의무고용, 진짜 반대는 아니다",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/OEJLZ0VgSS0",
+   "mentions": [
+    "국민의힘",
+    "더불어민주당",
+    "조희대"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-019",
+   "issue": "상속·증여세 개편",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-23",
+   "title": "가업승계 업종 개편 확정 — 건설업은 44개 중 17개만 남습니다. 가업승계 컨설팅 300번 실행한 세무법인 신율",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=8QfE_FqxTiU",
+   "mentions": [
+    "세무법인 신율",
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 10 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0654swarm-020",
+   "issue": "부동산·양도세",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-16",
+   "title": "지방에서 비명 터졌다! 국회 통과, 앞으로 농지 등 비사업용 토지 양도세 71.5%를 냅니다. 농지 가진 분들 지금 당장 확인하세요",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=8Zh8Ti9Zq0U",
+   "mentions": [
+    "국회",
+    "기획재정부",
+    "국토교통부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 17 days ago, 2027-01-02 기준 환산)"
   }
  ],
  "edges": [
@@ -157925,14 +158399,419 @@
    "platform": "youtube",
    "date": "2026-12-30",
    "url": "https://www.youtube.com/shorts/ed4Rl0VaTTo"
+  },
+  {
+   "from_": "",
+   "to": "김태선",
+   "rel": "mentions",
+   "issue": "노동·노란봉투법",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=DB4wj4c4xAY"
+  },
+  {
+   "from_": "",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "노동·노란봉투법",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=DB4wj4c4xAY"
+  },
+  {
+   "from_": "",
+   "to": "한국개발연구원",
+   "rel": "mentions",
+   "issue": "근로시간·주4.5일제",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=3EEpYGrpuYA"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "상속·증여세 개편",
+   "platform": "youtube",
+   "date": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=ymKKiiNpTyA"
+  },
+  {
+   "from_": "",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "상속·증여세 개편",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=Ad8qjfuJ8o8"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "상속·증여세 개편",
+   "platform": "youtube",
+   "date": "2026-12-14",
+   "url": "https://www.youtube.com/watch?v=gIe81ZrRLYU"
+  },
+  {
+   "from_": "",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "상속·증여세 개편",
+   "platform": "youtube",
+   "date": "2026-12-14",
+   "url": "https://www.youtube.com/watch?v=gIe81ZrRLYU"
+  },
+  {
+   "from_": "",
+   "to": "OECD",
+   "rel": "mentions",
+   "issue": "상속·증여세 개편",
+   "platform": "youtube",
+   "date": "2026-12-14",
+   "url": "https://www.youtube.com/watch?v=gIe81ZrRLYU"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "상속·증여세 개편",
+   "platform": "youtube",
+   "date": "2026-12-06",
+   "url": "https://www.youtube.com/watch?v=TYfLMWITBV4"
+  },
+  {
+   "from_": "",
+   "to": "한국개발연구원",
+   "rel": "mentions",
+   "issue": "탄소중립·기후금융",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=_BNlecGpJcE"
+  },
+  {
+   "from_": "",
+   "to": "헌법재판소",
+   "rel": "mentions",
+   "issue": "탄소중립·기후금융",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=OdldR61LoaI"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=ykfsYQytxTE"
+  },
+  {
+   "from_": "",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=ykfsYQytxTE"
+  },
+  {
+   "from_": "",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=ykfsYQytxTE"
+  },
+  {
+   "from_": "",
+   "to": "한병도",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=_nHYXVEoHXU"
+  },
+  {
+   "from_": "",
+   "to": "정점식",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=_nHYXVEoHXU"
+  },
+  {
+   "from_": "",
+   "to": "김성회",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=_nHYXVEoHXU"
+  },
+  {
+   "from_": "",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=_nHYXVEoHXU"
+  },
+  {
+   "from_": "",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=_nHYXVEoHXU"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/e8s5Le28v1M"
+  },
+  {
+   "from_": "",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/e8s5Le28v1M"
+  },
+  {
+   "from_": "",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/e8s5Le28v1M"
+  },
+  {
+   "from_": "",
+   "to": "헌법재판소",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/e8s5Le28v1M"
+  },
+  {
+   "from_": "",
+   "to": "조희대",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/e8s5Le28v1M"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=lFtBw9-nf5k"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/tbbkSdbcZJk"
+  },
+  {
+   "from_": "",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/tbbkSdbcZJk"
+  },
+  {
+   "from_": "",
+   "to": "한성숙",
+   "rel": "mentions",
+   "issue": "일몰법·지방세",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/shorts/tbbkSdbcZJk"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "전세사기·주거",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=2LFyHyXoDxw"
+  },
+  {
+   "from_": "",
+   "to": "국회예산정책처",
+   "rel": "mentions",
+   "issue": "부동산·종부세",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=89fBHtauIvY"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "부동산·종부세",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=89fBHtauIvY"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "청년고용·일몰법",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/9T7PUo3zwdM"
+  },
+  {
+   "from_": "",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "청년고용·일몰법",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/shorts/9T7PUo3zwdM"
+  },
+  {
+   "from_": "",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "청년고용·일몰법",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/shorts/4MvfFDjcAuU"
+  },
+  {
+   "from_": "",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "청년고용·일몰법",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/shorts/4MvfFDjcAuU"
+  },
+  {
+   "from_": "",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "청년고용·일몰법",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/shorts/4MvfFDjcAuU"
+  },
+  {
+   "from_": "",
+   "to": "이용우",
+   "rel": "mentions",
+   "issue": "청년고용·일몰법",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/shorts/4MvfFDjcAuU"
+  },
+  {
+   "from_": "",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "청년고용·일몰법",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/OEJLZ0VgSS0"
+  },
+  {
+   "from_": "",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "청년고용·일몰법",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/OEJLZ0VgSS0"
+  },
+  {
+   "from_": "",
+   "to": "조희대",
+   "rel": "mentions",
+   "issue": "청년고용·일몰법",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/OEJLZ0VgSS0"
+  },
+  {
+   "from_": "",
+   "to": "세무법인 신율",
+   "rel": "mentions",
+   "issue": "상속·증여세 개편",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=8QfE_FqxTiU"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "상속·증여세 개편",
+   "platform": "youtube",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=8QfE_FqxTiU"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "부동산·양도세",
+   "platform": "youtube",
+   "date": "2026-12-16",
+   "url": "https://www.youtube.com/watch?v=8Zh8Ti9Zq0U"
+  },
+  {
+   "from_": "",
+   "to": "기획재정부",
+   "rel": "mentions",
+   "issue": "부동산·양도세",
+   "platform": "youtube",
+   "date": "2026-12-16",
+   "url": "https://www.youtube.com/watch?v=8Zh8Ti9Zq0U"
+  },
+  {
+   "from_": "",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "부동산·양도세",
+   "platform": "youtube",
+   "date": "2026-12-16",
+   "url": "https://www.youtube.com/watch?v=8Zh8Ti9Zq0U"
   }
  ],
  "totals": {
-  "posts": 5995,
+  "posts": 6015,
   "channels": 12,
   "collecting": 5,
-  "edges": 5198,
-  "generatedAt": "2027-01-02 05:54 KST",
-  "last_delta_note": "2027-01-02 05:54 KST {'youtube': 20} 신규 20건, 언급간선 +68, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 5243,
+  "generatedAt": "2027-01-02 06:54 KST",
+  "last_delta_note": "2027-01-02 06:54 KST {'youtube': 20} 신규 20건, 언급간선 +45, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
