@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 19:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 19:54 KST 델타 +20건 병합(5775→5795), 언급간선 +47, 수집중 5채널·막힘 7채널(naver_blog collecting_index 정정 반영).",
+ "generatedAt": "2027-01-01 20:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 20:54 KST 델타 +20건 병합(5795→5815), 언급간선 +48, 수집중 5채널·막힘 7채널(naver_blog collecting_index 정정 반영).",
  "channels": [
   {
    "id": "x",
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 273,
+   "collected": 293,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -5354,18 +5354,18 @@
   },
   {
    "issue": "플랫폼 규제",
-   "posts": 47,
+   "posts": 49,
    "platforms": {
     "threads": 2,
     "facebook": 4,
     "instagram": 11,
-    "youtube": 29,
+    "youtube": 31,
     "naver_blog": 1
    },
    "stance": {
-    "우려": 10,
+    "우려": 11,
     "반대": 1,
-    "해설": 34,
+    "해설": 35,
     "찬성": 2
    },
    "likes_known": 5980,
@@ -5443,17 +5443,17 @@
   },
   {
    "issue": "배달앱 수수료",
-   "posts": 114,
+   "posts": 122,
    "platforms": {
     "instagram": 81,
     "threads": 20,
     "facebook": 9,
-    "youtube": 4
+    "youtube": 12
    },
    "stance": {
-    "우려": 42,
-    "해설": 59,
-    "찬성": 8,
+    "우려": 48,
+    "해설": 60,
+    "찬성": 9,
     "중립": 1,
     "반대": 4
    },
@@ -6038,16 +6038,16 @@
   },
   {
    "issue": "노란봉투법",
-   "posts": 36,
+   "posts": 39,
    "platforms": {
     "instagram": 16,
     "facebook": 7,
     "threads": 4,
-    "youtube": 9
+    "youtube": 12
    },
    "stance": {
-    "해설": 18,
-    "우려": 8,
+    "해설": 20,
+    "우려": 9,
     "찬성": 3,
     "반대": 7
    },
@@ -6073,14 +6073,14 @@
   },
   {
    "issue": "AI기본법",
-   "posts": 25,
+   "posts": 27,
    "platforms": {
     "instagram": 1,
-    "youtube": 24
+    "youtube": 26
    },
    "stance": {
-    "해설": 20,
-    "우려": 5
+    "해설": 21,
+    "우려": 6
    },
    "likes_known": 100,
    "comments_known": 14,
@@ -6874,17 +6874,17 @@
   },
   {
    "issue": "반도체특별법",
-   "posts": 27,
+   "posts": 31,
    "platforms": {
     "facebook": 4,
     "instagram": 2,
-    "youtube": 20,
+    "youtube": 24,
     "naver_blog": 1
    },
    "stance": {
     "우려": 9,
     "반대": 2,
-    "해설": 13,
+    "해설": 17,
     "찬성": 3
    },
    "likes_known": 1121,
@@ -6937,17 +6937,17 @@
   },
   {
    "issue": "상법 개정",
-   "posts": 26,
+   "posts": 27,
    "platforms": {
     "threads": 1,
     "instagram": 4,
     "facebook": 1,
-    "youtube": 18,
+    "youtube": 19,
     "naver_blog": 2
    },
    "stance": {
     "반대": 2,
-    "해설": 21,
+    "해설": 22,
     "우려": 3
    },
    "likes_known": 3302,
@@ -107419,6 +107419,394 @@
    ],
    "checked": "2027-01-01",
    "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-001",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-18",
+   "title": "Korea’s Year of Hacks: Banks, Coupang and 33.7 Million Accounts",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=bVnGZNMeKig",
+   "mentions": [
+    "쿠팡",
+    "SK텔레콤",
+    "KT",
+    "롯데카드"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-002",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-07",
+   "title": "\"한 달 700 남는다더니\" 퇴직금 1억 4천5백 넣고 인수한 치킨집 1년 해보니",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=wr0KPzaFt-0",
+   "mentions": [
+    "배달의민족",
+    "쿠팡이츠",
+    "고용노동부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-003",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-22",
+   "title": "시장 바뀌자 달라진 평가?…배달의명수 운영 종료 / KBS 2026.12.22.",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=_yF56Yv1jVY",
+   "mentions": [
+    "군산시",
+    "배달의명수"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-004",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-22",
+   "title": "치킨 2만3천 원, 닭값은 2,653원? 원가부터 배달비까지 #shorts",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/RjE037AH5nU",
+   "mentions": [
+    "농림축산식품부",
+    "배달의민족",
+    "쿠팡이츠"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-005",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-25",
+   "title": "\"코로나 때보다 손님이 없어요\" 동네 식당이 매일 40곳씩 줄고 있다",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=lNjRXcqmuCM",
+   "mentions": [
+    "국세청",
+    "행정안전부"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-006",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-15",
+   "title": "[앵커 한마디] 선거 때만 골목상권, 지금 여의도는 딴 세상 / JTBC 뉴스룸",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=SLwMHsaAMFU",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-007",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-08",
+   "title": "\"Leaving it at the front gate\": Delivery drivers fed up with demands to walk / YonhapnewsTV",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=V_v0DN1zm-I",
+   "mentions": [
+    "라이더유니온",
+    "공공운수노조",
+    "강남구청"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-008",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-10",
+   "title": "\"정문 배달\" vs \"문 앞이 원칙\"..배달노조 단체행동 돌입 / SBS 모닝와이드",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=nl1yx5pszQI",
+   "mentions": [
+    "라이더유니온",
+    "구교현"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-009",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "\"천룡인아파트 263곳…77%가 오토바이 제한\" / 연합뉴스TV (YonhapnewsTV)",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=keyom5vQ9BY",
+   "mentions": [
+    "라이더유니온",
+    "공공운수노조"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-010",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-21",
+   "title": "배달노조, 아파트 갑질 논란에 \"주문 거부권 보장해야\" / 연합뉴스TV (YonhapnewsTV)",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=e0OcF_PYZTw",
+   "mentions": [
+    "라이더유니온",
+    "공공운수노조"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-011",
+   "issue": "노란봉투법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-14",
+   "title": "Unfair Wage Deductions… Controversy Over “Discrimination Against Foreign Workers” / KBS 12/14/2026",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=0YcxyuN9wfk",
+   "mentions": [
+    "한화오션",
+    "전국금속노동조합"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-012",
+   "issue": "노란봉투법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-08",
+   "title": "[한화오션 주가 전망] 파업은 멈췄는데 진짜 변수는 따로 있다?! 정규직 노조 '투표총회' 결과가 중요합니다!",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=5KP5JKDzMNk",
+   "mentions": [
+    "한화오션"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-013",
+   "issue": "노란봉투법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-26",
+   "title": "오늘의 산업안전 브리핑 | 이번 주 사고 4건·사망 3명 · 2026.12.27(일)",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=NbgtVZxjH3g",
+   "mentions": [
+    "한화오션",
+    "행정안전부",
+    "한국산업안전보건공단"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-014",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-07",
+   "title": "'Labor Special Provisions for Super-regional Special Zones' Stalled... Fueling Labor Debate",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=CZch_Nj34U4",
+   "mentions": [
+    "한국개발연구원",
+    "국회"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-015",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-16",
+   "title": "주 52시간제, 늘려야 할까? 더 유연하게 써야 할까?",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=mw6hZ4Qx_fM",
+   "mentions": [
+    "한국개발연구원",
+    "김민섭"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-016",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-14",
+   "title": "반도체 클러스터 지정 착수…서남권 유력, 경기·청주·구미 도전장 #shorts",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/H19TENyEAws",
+   "mentions": [
+    "산업통상자원부",
+    "삼성전자",
+    "SK하이닉스"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-017",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "미국 반도체 수출통제법 1월 1일 발효, 삼성전자·SK하이닉스는 어떻게 되나?ㅣ안유화의 경제투자론",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=7jfrfb2B-t0",
+   "mentions": [
+    "삼성전자",
+    "SK하이닉스",
+    "안유화"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-018",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-20",
+   "title": "진짜일까 가짜일까 — AI 워터마크와 출처 표시 | SynthID·콘텐츠 자격 증명·역이미지 검색으로 공유 전 30초 확인 (디지털 생활 안전 05)",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=w2b6db2YJO0",
+   "mentions": [
+    "구글",
+    "유튜브",
+    "인스타그램",
+    "틱톡"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-019",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-10",
+   "title": "'AI가 쓴 거 아냐?' 의심에 4시간 생중계한 웹소설 1위 작가… 내 글이 AI 판정 받으면 어떻게 증명할까?",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=JGwY-Zyq8t4",
+   "mentions": [
+    "과학기술정보통신부",
+    "오픈AI"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
+  },
+  {
+   "id": "delta-2054swarm-020",
+   "issue": "상법 개정",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-17",
+   "title": "국민연금·미래기금, 증시 등판 채비…수급 공백 해소 기대 / 한국경제TV뉴스",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=E8LD6DtyS5E",
+   "mentions": [
+    "SK하이닉스",
+    "국민연금공단"
+   ],
+   "checked": "2027-01-01",
+   "source": "browser.search 공개 색인(site:youtube.com), 색인 상대일자 2027-01-01 기준 환산, 플랫폼 전체량 아님"
   }
  ],
  "edges": [
@@ -150252,14 +150640,446 @@
    "platform": "youtube",
    "date": "2026-12-27",
    "url": "https://www.youtube.com/shorts/Z_DOi9SVPIY"
+  },
+  {
+   "from_": "",
+   "to": "쿠팡",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=bVnGZNMeKig"
+  },
+  {
+   "from_": "",
+   "to": "SK텔레콤",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=bVnGZNMeKig"
+  },
+  {
+   "from_": "",
+   "to": "KT",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=bVnGZNMeKig"
+  },
+  {
+   "from_": "",
+   "to": "롯데카드",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=bVnGZNMeKig"
+  },
+  {
+   "from_": "",
+   "to": "배달의민족",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=wr0KPzaFt-0"
+  },
+  {
+   "from_": "",
+   "to": "쿠팡이츠",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=wr0KPzaFt-0"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=wr0KPzaFt-0"
+  },
+  {
+   "from_": "",
+   "to": "군산시",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=_yF56Yv1jVY"
+  },
+  {
+   "from_": "",
+   "to": "배달의명수",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=_yF56Yv1jVY"
+  },
+  {
+   "from_": "",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/shorts/RjE037AH5nU"
+  },
+  {
+   "from_": "",
+   "to": "배달의민족",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/shorts/RjE037AH5nU"
+  },
+  {
+   "from_": "",
+   "to": "쿠팡이츠",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/shorts/RjE037AH5nU"
+  },
+  {
+   "from_": "",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-25",
+   "url": "https://www.youtube.com/watch?v=lNjRXcqmuCM"
+  },
+  {
+   "from_": "",
+   "to": "행정안전부",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-25",
+   "url": "https://www.youtube.com/watch?v=lNjRXcqmuCM"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "플랫폼 규제",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=SLwMHsaAMFU"
+  },
+  {
+   "from_": "",
+   "to": "라이더유니온",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=V_v0DN1zm-I"
+  },
+  {
+   "from_": "",
+   "to": "공공운수노조",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=V_v0DN1zm-I"
+  },
+  {
+   "from_": "",
+   "to": "강남구청",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=V_v0DN1zm-I"
+  },
+  {
+   "from_": "",
+   "to": "라이더유니온",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-10",
+   "url": "https://www.youtube.com/watch?v=nl1yx5pszQI"
+  },
+  {
+   "from_": "",
+   "to": "구교현",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-10",
+   "url": "https://www.youtube.com/watch?v=nl1yx5pszQI"
+  },
+  {
+   "from_": "",
+   "to": "라이더유니온",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=keyom5vQ9BY"
+  },
+  {
+   "from_": "",
+   "to": "공공운수노조",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=keyom5vQ9BY"
+  },
+  {
+   "from_": "",
+   "to": "라이더유니온",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=e0OcF_PYZTw"
+  },
+  {
+   "from_": "",
+   "to": "공공운수노조",
+   "rel": "mentions",
+   "issue": "배달앱 수수료",
+   "platform": "youtube",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=e0OcF_PYZTw"
+  },
+  {
+   "from_": "",
+   "to": "한화오션",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "youtube",
+   "date": "2026-12-14",
+   "url": "https://www.youtube.com/watch?v=0YcxyuN9wfk"
+  },
+  {
+   "from_": "",
+   "to": "전국금속노동조합",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "youtube",
+   "date": "2026-12-14",
+   "url": "https://www.youtube.com/watch?v=0YcxyuN9wfk"
+  },
+  {
+   "from_": "",
+   "to": "한화오션",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "youtube",
+   "date": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=5KP5JKDzMNk"
+  },
+  {
+   "from_": "",
+   "to": "한화오션",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/watch?v=NbgtVZxjH3g"
+  },
+  {
+   "from_": "",
+   "to": "행정안전부",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/watch?v=NbgtVZxjH3g"
+  },
+  {
+   "from_": "",
+   "to": "한국산업안전보건공단",
+   "rel": "mentions",
+   "issue": "노란봉투법",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/watch?v=NbgtVZxjH3g"
+  },
+  {
+   "from_": "",
+   "to": "한국개발연구원",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=CZch_Nj34U4"
+  },
+  {
+   "from_": "",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=CZch_Nj34U4"
+  },
+  {
+   "from_": "",
+   "to": "한국개발연구원",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-16",
+   "url": "https://www.youtube.com/watch?v=mw6hZ4Qx_fM"
+  },
+  {
+   "from_": "",
+   "to": "김민섭",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-16",
+   "url": "https://www.youtube.com/watch?v=mw6hZ4Qx_fM"
+  },
+  {
+   "from_": "",
+   "to": "산업통상자원부",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-14",
+   "url": "https://www.youtube.com/shorts/H19TENyEAws"
+  },
+  {
+   "from_": "",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-14",
+   "url": "https://www.youtube.com/shorts/H19TENyEAws"
+  },
+  {
+   "from_": "",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-14",
+   "url": "https://www.youtube.com/shorts/H19TENyEAws"
+  },
+  {
+   "from_": "",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=7jfrfb2B-t0"
+  },
+  {
+   "from_": "",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=7jfrfb2B-t0"
+  },
+  {
+   "from_": "",
+   "to": "안유화",
+   "rel": "mentions",
+   "issue": "반도체특별법",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=7jfrfb2B-t0"
+  },
+  {
+   "from_": "",
+   "to": "구글",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=w2b6db2YJO0"
+  },
+  {
+   "from_": "",
+   "to": "유튜브",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=w2b6db2YJO0"
+  },
+  {
+   "from_": "",
+   "to": "인스타그램",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=w2b6db2YJO0"
+  },
+  {
+   "from_": "",
+   "to": "틱톡",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=w2b6db2YJO0"
+  },
+  {
+   "from_": "",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-10",
+   "url": "https://www.youtube.com/watch?v=JGwY-Zyq8t4"
+  },
+  {
+   "from_": "",
+   "to": "오픈AI",
+   "rel": "mentions",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "date": "2026-12-10",
+   "url": "https://www.youtube.com/watch?v=JGwY-Zyq8t4"
+  },
+  {
+   "from_": "",
+   "to": "SK하이닉스",
+   "rel": "mentions",
+   "issue": "상법 개정",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=E8LD6DtyS5E"
+  },
+  {
+   "from_": "",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "상법 개정",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=E8LD6DtyS5E"
   }
  ],
  "totals": {
-  "posts": 5795,
+  "posts": 5815,
   "channels": 12,
   "collecting": 5,
-  "edges": 4759,
-  "generatedAt": "2027-01-01 19:54 KST",
-  "last_delta_note": "2027-01-01 19:54 KST {'youtube': 20} 신규 20건, 언급간선 +47, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 4807,
+  "generatedAt": "2027-01-01 20:54 KST",
+  "last_delta_note": "2027-01-01 20:54 KST {'youtube': 20} 신규 20건, 언급간선 +48, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
