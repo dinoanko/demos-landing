@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 11:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 11:54 KST 델타 +20건 병합(5615→5635), 언급간선 +27, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 12:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 12:54 KST 델타 +20건 병합(5635→5655), 언급간선 +26, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 800,
+   "collected": 804,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3501,
+   "collected": 3510,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1196,
+   "collected": 1203,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -5689,56 +5689,57 @@
   },
   {
    "issue": "상속세·세제개편",
-   "posts": 20,
+   "posts": 23,
    "platforms": {
-    "instagram": 17,
-    "threads": 3
+    "instagram": 19,
+    "threads": 3,
+    "facebook": 1
    },
    "stance": {
     "중립": 6,
-    "해설": 10,
-    "우려": 1,
+    "해설": 12,
+    "우려": 2,
     "찬성": 1,
     "반대": 2
    },
-   "likes_known": 13470,
-   "comments_known": 682,
+   "likes_known": 14202,
+   "comments_known": 735,
    "top": []
   },
   {
    "issue": "부동산·종부세",
-   "posts": 20,
+   "posts": 23,
    "platforms": {
     "threads": 6,
-    "instagram": 8,
-    "facebook": 6
+    "instagram": 9,
+    "facebook": 8
    },
    "stance": {
-    "해설": 7,
+    "해설": 10,
     "우려": 7,
     "중립": 3,
     "반대": 2,
     "찬성": 1
    },
-   "likes_known": 6662,
-   "comments_known": 680,
+   "likes_known": 6735,
+   "comments_known": 685,
    "top": []
   },
   {
    "issue": "AI 저작권",
-   "posts": 20,
+   "posts": 23,
    "platforms": {
     "instagram": 14,
     "facebook": 4,
-    "threads": 2
+    "threads": 5
    },
    "stance": {
     "우려": 12,
     "중립": 4,
-    "해설": 4
+    "해설": 7
    },
-   "likes_known": 66571,
-   "comments_known": 2178,
+   "likes_known": 66636,
+   "comments_known": 2189,
    "top": []
   },
   {
@@ -7945,6 +7946,63 @@
    },
    "likes_known": 69,
    "comments_known": 7,
+   "top": []
+  },
+  {
+   "issue": "행정통합·지방분권",
+   "posts": 3,
+   "platforms": {
+    "facebook": 2,
+    "instagram": 1
+   },
+   "stance": {
+    "찬성": 2,
+    "해설": 1
+   },
+   "likes_known": 1300,
+   "comments_known": 82,
+   "top": []
+  },
+  {
+   "issue": "청년일자리·고용지원",
+   "posts": 3,
+   "platforms": {
+    "instagram": 3
+   },
+   "stance": {
+    "해설": 3
+   },
+   "likes_known": 257,
+   "comments_known": 13,
+   "top": []
+  },
+  {
+   "issue": "아파트 하자·건설안전",
+   "posts": 3,
+   "platforms": {
+    "instagram": 1,
+    "facebook": 1,
+    "threads": 1
+   },
+   "stance": {
+    "해설": 3
+   },
+   "likes_known": 32,
+   "comments_known": 1,
+   "top": []
+  },
+  {
+   "issue": "교육·교권",
+   "posts": 2,
+   "platforms": {
+    "facebook": 1,
+    "instagram": 1
+   },
+   "stance": {
+    "우려": 2
+   },
+   "likes_known": 1050,
+   "comments_known": 47,
    "top": []
   }
  ],
@@ -104273,6 +104331,372 @@
    ],
    "checked": "2027-01-01",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-001",
+   "issue": "상속세·세제개편",
+   "platform": "facebook",
+   "author": "한국경제신문",
+   "date": "2026-08-31",
+   "title": "8·3 세제개편 종합부동산세 등 세제 안내 게시물",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 81,
+   "comments": 38,
+   "url": "https://www.facebook.com/hankyungmedia/posts/pfbid035iZ1k4c4hyRBzN1XpCxm7TqS34V7G8C2aj8wnZqu9MpFMMYPLC534sRfiUcYWJDZl",
+   "mentions": [
+    "한국경제신문"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-002",
+   "issue": "상속세·세제개편",
+   "platform": "instagram",
+   "author": "박수영",
+   "date": "2026-11-20",
+   "title": "박수영의 경제TV 경제 여론과 세제 논의",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 580,
+   "comments": 15,
+   "url": "https://www.instagram.com/reel/Df9SVOmRcR8/",
+   "mentions": [
+    "박수영"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-003",
+   "issue": "상속세·세제개편",
+   "platform": "instagram",
+   "author": "JaeWan Moon",
+   "date": "2026-03-19",
+   "title": "와니경제TV 세무 해설 게시물",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 71,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DWDQte6kas0/",
+   "mentions": [
+    "JaeWan Moon"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-004",
+   "issue": "행정통합·지방분권",
+   "platform": "facebook",
+   "author": "신정훈",
+   "date": "2026-01-20",
+   "title": "신정훈 의원 시도통합을 지방분권 전환 계기로 제시",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 340,
+   "comments": 32,
+   "url": "https://www.facebook.com/newnaju21/posts/pfbid0w85GqXWbYQndkwop1i2sKGvJgmHZZM2jBmQwAs48eDjDy7DamBLrYq2H2budwHBhl",
+   "mentions": [
+    "신정훈",
+    "국회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-005",
+   "issue": "행정통합·지방분권",
+   "platform": "instagram",
+   "author": "국무총리실",
+   "date": "2026-01-19",
+   "title": "국무조정실·국무총리비서실 행정통합 관련 정부 발표",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 860,
+   "comments": 32,
+   "url": "https://www.instagram.com/p/DTq93EuCW4B/",
+   "mentions": [
+    "국무총리실",
+    "국무조정실"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-006",
+   "issue": "행정통합·지방분권",
+   "platform": "facebook",
+   "author": "추경호",
+   "date": "2026-02-24",
+   "title": "추경호 의원 대구·경북 행정통합 특별법 통과 촉구",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 100,
+   "comments": 18,
+   "url": "https://www.facebook.com/ChooKyungho/posts/pfbid0yvPHV6WRxMvUk8VupVJhKnYUomfKbZPmMfmqWKRcNG4eoSeuxi3yp2R5Wq9avKdal",
+   "mentions": [
+    "추경호",
+    "대구광역시",
+    "경상북도"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-007",
+   "issue": "AI 저작권",
+   "platform": "threads",
+   "author": "pensdegree",
+   "date": "2025-10-01",
+   "title": "한국음악저작권협회 AI 관여 곡 저작권 등록 금지 정책",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 64,
+   "comments": 10,
+   "url": "https://www.threads.com/@pens_degree/post/DPPQxAIEp1d",
+   "mentions": [
+    "한국음악저작권협회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-008",
+   "issue": "AI 저작권",
+   "platform": "threads",
+   "author": "SBS연예뉴스",
+   "date": "2026-12-22",
+   "title": "한국음악저작권협회 KOMCA 관련 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.threads.com/@sbs.enternews/post/DhQJf7qGDKP",
+   "mentions": [
+    "한국음악저작권협회",
+    "SBS연예뉴스"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-009",
+   "issue": "AI 저작권",
+   "platform": "threads",
+   "author": "Paul Cho | AI Master",
+   "date": "2026-12-30",
+   "title": "AI 생성물 저작권 한국 공식 기준 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": 1,
+   "url": "https://www.threads.com/@paulinmalaysia/post/DhjgojEI2RH",
+   "mentions": [
+    "Paul Cho"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-010",
+   "issue": "청년일자리·고용지원",
+   "platform": "instagram",
+   "author": "대한민국 고용노동부",
+   "date": "2025-09-11",
+   "title": "고용노동부 청년 고용정책 발표",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 170,
+   "comments": 6,
+   "url": "https://www.instagram.com/p/DOc-tHijM1L/",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-011",
+   "issue": "청년일자리·고용지원",
+   "platform": "instagram",
+   "author": "중소벤처기업부(중기부)",
+   "date": "2026-01-20",
+   "title": "중소벤처기업부 청년·창업 지원 정책 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 61,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DTuU7veEr3u/",
+   "mentions": [
+    "중소벤처기업부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-012",
+   "issue": "청년일자리·고용지원",
+   "platform": "instagram",
+   "author": "기획예산처",
+   "date": "2026-11-03",
+   "title": "기획예산처 청년 지원 예산 홍보",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 26,
+   "comments": 4,
+   "url": "https://www.instagram.com/reel/DfQwwZSBFki/",
+   "mentions": [
+    "기획예산처"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-013",
+   "issue": "아파트 하자·건설안전",
+   "platform": "instagram",
+   "author": "국토안전관리원 공식 인스타그램",
+   "date": "2025-10-02",
+   "title": "공동주택 하자심사·분쟁조정위원회 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 15,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DPS5zjIAadP/",
+   "mentions": [
+    "국토안전관리원",
+    "하자심사·분쟁조정위원회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-014",
+   "issue": "아파트 하자·건설안전",
+   "platform": "facebook",
+   "author": "이종원",
+   "date": "2026-11-08",
+   "title": "2026 공동주택 하자분쟁 사례집·하자예방 매뉴얼",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 16,
+   "comments": 1,
+   "url": "https://www.facebook.com/groups/377532975679507/permalink/28219491654390265/",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-015",
+   "issue": "아파트 하자·건설안전",
+   "platform": "threads",
+   "author": "법무법인 정필",
+   "date": "2026-12-04",
+   "title": "우리 아파트 하자 어떻게 찾을까 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.threads.com/@jungpil_lawfirm/post/DghUV6xD1Zl",
+   "mentions": [
+    "법무법인 정필"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-016",
+   "issue": "부동산·종부세",
+   "platform": "facebook",
+   "author": "박태훈",
+   "date": "2026-11-09",
+   "title": "더불어민주당 종부세 기본공제 14억원 동일 적용 요구 분석",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 40,
+   "comments": 1,
+   "url": "https://www.facebook.com/taehoon0416/posts/pfbid0vZuuUdsw1ztEufBAKEwD21wGnnG1mm7jw8poR4jfbtBUq6DN72vuJTtPCxhYKHZjl",
+   "mentions": [
+    "더불어민주당"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-017",
+   "issue": "부동산·종부세",
+   "platform": "facebook",
+   "author": "한국경제신문",
+   "date": "2026-09-01",
+   "title": "8.3 세제개편 종부세 기본공제 안내판 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 15,
+   "comments": 3,
+   "url": "https://www.facebook.com/hankyungmedia/posts/pfbid02ua32LpeRdHwJEsegcx4orccQJH8itmNQkBhuwFEXUDLQ8qoeTx3Cm3kkiGhZWPWVl",
+   "mentions": [
+    "한국경제신문"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-018",
+   "issue": "부동산·종부세",
+   "platform": "instagram",
+   "author": "디벨세무그룹",
+   "date": "2026-07-14",
+   "title": "정부 종부세 인상 제안 세무 해설",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 18,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DaxJU9Ch803/",
+   "mentions": [
+    "디벨세무그룹"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-019",
+   "issue": "교육·교권",
+   "platform": "facebook",
+   "author": "나경원",
+   "date": "2026-12-31",
+   "title": "나경원 의원실 교사 제보 문자 공개",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 430,
+   "comments": 36,
+   "url": "https://www.facebook.com/nakw1963/posts/pfbid0238DDzeDntoZMbC5uvKH3gT9L8RpsyAy9VgfPm2Cfd3iVunAUyrsG1x6KQPZxjPTBl",
+   "mentions": [
+    "나경원"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-1254swarm-020",
+   "issue": "교육·교권",
+   "platform": "instagram",
+   "author": "MBC",
+   "date": "2026-08-18",
+   "title": "MBC PD수첩 교권 붕괴 예고",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 620,
+   "comments": 11,
+   "url": "https://www.instagram.com/reel/DcKYkEBCGXe/",
+   "mentions": [
+    "MBC"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -143947,14 +144371,248 @@
    "platform": "instagram",
    "date": "2026-12-21",
    "url": "https://www.instagram.com/p/DhM4-S5Fh0k/"
+  },
+  {
+   "from_": "한국경제신문",
+   "to": "한국경제신문",
+   "rel": "mentions",
+   "issue": "상속세·세제개편",
+   "platform": "facebook",
+   "date": "2026-08-31",
+   "url": "https://www.facebook.com/hankyungmedia/posts/pfbid035iZ1k4c4hyRBzN1XpCxm7TqS34V7G8C2aj8wnZqu9MpFMMYPLC534sRfiUcYWJDZl"
+  },
+  {
+   "from_": "박수영",
+   "to": "박수영",
+   "rel": "mentions",
+   "issue": "상속세·세제개편",
+   "platform": "instagram",
+   "date": "2026-11-20",
+   "url": "https://www.instagram.com/reel/Df9SVOmRcR8/"
+  },
+  {
+   "from_": "JaeWan Moon",
+   "to": "JaeWan Moon",
+   "rel": "mentions",
+   "issue": "상속세·세제개편",
+   "platform": "instagram",
+   "date": "2026-03-19",
+   "url": "https://www.instagram.com/p/DWDQte6kas0/"
+  },
+  {
+   "from_": "신정훈",
+   "to": "신정훈",
+   "rel": "mentions",
+   "issue": "행정통합·지방분권",
+   "platform": "facebook",
+   "date": "2026-01-20",
+   "url": "https://www.facebook.com/newnaju21/posts/pfbid0w85GqXWbYQndkwop1i2sKGvJgmHZZM2jBmQwAs48eDjDy7DamBLrYq2H2budwHBhl"
+  },
+  {
+   "from_": "신정훈",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "행정통합·지방분권",
+   "platform": "facebook",
+   "date": "2026-01-20",
+   "url": "https://www.facebook.com/newnaju21/posts/pfbid0w85GqXWbYQndkwop1i2sKGvJgmHZZM2jBmQwAs48eDjDy7DamBLrYq2H2budwHBhl"
+  },
+  {
+   "from_": "국무총리실",
+   "to": "국무총리실",
+   "rel": "mentions",
+   "issue": "행정통합·지방분권",
+   "platform": "instagram",
+   "date": "2026-01-19",
+   "url": "https://www.instagram.com/p/DTq93EuCW4B/"
+  },
+  {
+   "from_": "국무총리실",
+   "to": "국무조정실",
+   "rel": "mentions",
+   "issue": "행정통합·지방분권",
+   "platform": "instagram",
+   "date": "2026-01-19",
+   "url": "https://www.instagram.com/p/DTq93EuCW4B/"
+  },
+  {
+   "from_": "추경호",
+   "to": "추경호",
+   "rel": "mentions",
+   "issue": "행정통합·지방분권",
+   "platform": "facebook",
+   "date": "2026-02-24",
+   "url": "https://www.facebook.com/ChooKyungho/posts/pfbid0yvPHV6WRxMvUk8VupVJhKnYUomfKbZPmMfmqWKRcNG4eoSeuxi3yp2R5Wq9avKdal"
+  },
+  {
+   "from_": "추경호",
+   "to": "대구광역시",
+   "rel": "mentions",
+   "issue": "행정통합·지방분권",
+   "platform": "facebook",
+   "date": "2026-02-24",
+   "url": "https://www.facebook.com/ChooKyungho/posts/pfbid0yvPHV6WRxMvUk8VupVJhKnYUomfKbZPmMfmqWKRcNG4eoSeuxi3yp2R5Wq9avKdal"
+  },
+  {
+   "from_": "추경호",
+   "to": "경상북도",
+   "rel": "mentions",
+   "issue": "행정통합·지방분권",
+   "platform": "facebook",
+   "date": "2026-02-24",
+   "url": "https://www.facebook.com/ChooKyungho/posts/pfbid0yvPHV6WRxMvUk8VupVJhKnYUomfKbZPmMfmqWKRcNG4eoSeuxi3yp2R5Wq9avKdal"
+  },
+  {
+   "from_": "pensdegree",
+   "to": "한국음악저작권협회",
+   "rel": "mentions",
+   "issue": "AI 저작권",
+   "platform": "threads",
+   "date": "2025-10-01",
+   "url": "https://www.threads.com/@pens_degree/post/DPPQxAIEp1d"
+  },
+  {
+   "from_": "SBS연예뉴스",
+   "to": "한국음악저작권협회",
+   "rel": "mentions",
+   "issue": "AI 저작권",
+   "platform": "threads",
+   "date": "2026-12-22",
+   "url": "https://www.threads.com/@sbs.enternews/post/DhQJf7qGDKP"
+  },
+  {
+   "from_": "SBS연예뉴스",
+   "to": "SBS연예뉴스",
+   "rel": "mentions",
+   "issue": "AI 저작권",
+   "platform": "threads",
+   "date": "2026-12-22",
+   "url": "https://www.threads.com/@sbs.enternews/post/DhQJf7qGDKP"
+  },
+  {
+   "from_": "Paul Cho | AI Master",
+   "to": "Paul Cho",
+   "rel": "mentions",
+   "issue": "AI 저작권",
+   "platform": "threads",
+   "date": "2026-12-30",
+   "url": "https://www.threads.com/@paulinmalaysia/post/DhjgojEI2RH"
+  },
+  {
+   "from_": "대한민국 고용노동부",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "청년일자리·고용지원",
+   "platform": "instagram",
+   "date": "2025-09-11",
+   "url": "https://www.instagram.com/p/DOc-tHijM1L/"
+  },
+  {
+   "from_": "중소벤처기업부(중기부)",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "청년일자리·고용지원",
+   "platform": "instagram",
+   "date": "2026-01-20",
+   "url": "https://www.instagram.com/p/DTuU7veEr3u/"
+  },
+  {
+   "from_": "기획예산처",
+   "to": "기획예산처",
+   "rel": "mentions",
+   "issue": "청년일자리·고용지원",
+   "platform": "instagram",
+   "date": "2026-11-03",
+   "url": "https://www.instagram.com/reel/DfQwwZSBFki/"
+  },
+  {
+   "from_": "국토안전관리원 공식 인스타그램",
+   "to": "국토안전관리원",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전",
+   "platform": "instagram",
+   "date": "2025-10-02",
+   "url": "https://www.instagram.com/p/DPS5zjIAadP/"
+  },
+  {
+   "from_": "국토안전관리원 공식 인스타그램",
+   "to": "하자심사·분쟁조정위원회",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전",
+   "platform": "instagram",
+   "date": "2025-10-02",
+   "url": "https://www.instagram.com/p/DPS5zjIAadP/"
+  },
+  {
+   "from_": "이종원",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전",
+   "platform": "facebook",
+   "date": "2026-11-08",
+   "url": "https://www.facebook.com/groups/377532975679507/permalink/28219491654390265/"
+  },
+  {
+   "from_": "법무법인 정필",
+   "to": "법무법인 정필",
+   "rel": "mentions",
+   "issue": "아파트 하자·건설안전",
+   "platform": "threads",
+   "date": "2026-12-04",
+   "url": "https://www.threads.com/@jungpil_lawfirm/post/DghUV6xD1Zl"
+  },
+  {
+   "from_": "박태훈",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "부동산·종부세",
+   "platform": "facebook",
+   "date": "2026-11-09",
+   "url": "https://www.facebook.com/taehoon0416/posts/pfbid0vZuuUdsw1ztEufBAKEwD21wGnnG1mm7jw8poR4jfbtBUq6DN72vuJTtPCxhYKHZjl"
+  },
+  {
+   "from_": "한국경제신문",
+   "to": "한국경제신문",
+   "rel": "mentions",
+   "issue": "부동산·종부세",
+   "platform": "facebook",
+   "date": "2026-09-01",
+   "url": "https://www.facebook.com/hankyungmedia/posts/pfbid02ua32LpeRdHwJEsegcx4orccQJH8itmNQkBhuwFEXUDLQ8qoeTx3Cm3kkiGhZWPWVl"
+  },
+  {
+   "from_": "디벨세무그룹",
+   "to": "디벨세무그룹",
+   "rel": "mentions",
+   "issue": "부동산·종부세",
+   "platform": "instagram",
+   "date": "2026-07-14",
+   "url": "https://www.instagram.com/reel/DaxJU9Ch803/"
+  },
+  {
+   "from_": "나경원",
+   "to": "나경원",
+   "rel": "mentions",
+   "issue": "교육·교권",
+   "platform": "facebook",
+   "date": "2026-12-31",
+   "url": "https://www.facebook.com/nakw1963/posts/pfbid0238DDzeDntoZMbC5uvKH3gT9L8RpsyAy9VgfPm2Cfd3iVunAUyrsG1x6KQPZxjPTBl"
+  },
+  {
+   "from_": "MBC",
+   "to": "MBC",
+   "rel": "mentions",
+   "issue": "교육·교권",
+   "platform": "instagram",
+   "date": "2026-08-18",
+   "url": "https://www.instagram.com/reel/DcKYkEBCGXe/"
   }
  ],
  "totals": {
-  "posts": 5635,
+  "posts": 5655,
   "channels": 12,
   "collecting": 4,
-  "edges": 4408,
-  "generatedAt": "2027-01-01 11:54 KST",
-  "last_delta_note": "2027-01-01 11:54 KST {'facebook': 7, 'instagram': 10, 'threads': 3} 신규 20건, 언급간선 +27, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4434,
+  "generatedAt": "2027-01-01 12:54 KST",
+  "last_delta_note": "2027-01-01 12:54 KST {'facebook': 7, 'instagram': 9, 'threads': 4} 신규 20건, 언급간선 +26, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
