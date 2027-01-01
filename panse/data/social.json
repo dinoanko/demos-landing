@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01 08:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 08:54 KST 델타 +20건 병합(5555→5575), 언급간선 +13, 막힘 8채널 유지.",
+ "generatedAt": "2027-01-01 09:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-01 09:54 KST 델타 +20건 병합(5575→5595), 언급간선 +28, 막힘 8채널 유지.",
  "channels": [
   {
    "id": "x",
@@ -14,7 +14,7 @@
    "id": "threads",
    "name": "스레드",
    "status": "collecting",
-   "collected": 795,
+   "collected": 796,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -22,7 +22,7 @@
    "id": "instagram",
    "name": "인스타그램",
    "status": "collecting",
-   "collected": 3461,
+   "collected": 3478,
    "method": "연결 커넥터·social.search",
    "lawful": "공개 게시물"
   },
@@ -30,7 +30,7 @@
    "id": "facebook",
    "name": "페이스북",
    "status": "collecting",
-   "collected": 1181,
+   "collected": 1183,
    "method": "연결 커넥터·social.search, 공개 페이지·그룹만",
    "lawful": "공개 게시물"
   },
@@ -6332,45 +6332,49 @@
   },
   {
    "issue": "반려동물 의료비·동물병원 규제",
-   "posts": 3,
+   "posts": 9,
    "platforms": {
     "facebook": 1,
-    "instagram": 2
+    "instagram": 7,
+    "threads": 1
    },
    "stance": {
-    "해설": 3
+    "해설": 6,
+    "찬성": 2,
+    "우려": 1
    },
-   "likes_known": 28,
-   "comments_known": 1,
+   "likes_known": 2847,
+   "comments_known": 3136,
    "top": []
   },
   {
    "issue": "전기차 보조금·자동차 규제",
-   "posts": 3,
+   "posts": 7,
    "platforms": {
-    "instagram": 3
+    "instagram": 7
    },
    "stance": {
     "우려": 1,
-    "해설": 2
+    "해설": 3,
+    "찬성": 3
    },
-   "likes_known": 10,
-   "comments_known": 12,
+   "likes_known": 502,
+   "comments_known": 24,
    "top": []
   },
   {
    "issue": "전동킥보드·개인형 이동장치 규제",
-   "posts": 8,
+   "posts": 12,
    "platforms": {
-    "instagram": 8
+    "instagram": 12
    },
    "stance": {
-    "해설": 5,
+    "해설": 9,
     "찬성": 1,
     "우려": 2
    },
-   "likes_known": 16040,
-   "comments_known": 710,
+   "likes_known": 17164,
+   "comments_known": 864,
    "top": []
   },
   {
@@ -6403,17 +6407,17 @@
   },
   {
    "issue": "항공 마일리지·기업결합 규제",
-   "posts": 4,
+   "posts": 8,
    "platforms": {
-    "instagram": 3,
+    "instagram": 7,
     "threads": 1
    },
    "stance": {
-    "우려": 1,
-    "해설": 3
+    "우려": 2,
+    "해설": 6
    },
-   "likes_known": 2144,
-   "comments_known": 131,
+   "likes_known": 2769,
+   "comments_known": 146,
    "top": []
   },
   {
@@ -6512,15 +6516,16 @@
   },
   {
    "issue": "고령운전자 면허 규제",
-   "posts": 3,
+   "posts": 5,
    "platforms": {
-    "facebook": 1,
+    "facebook": 3,
     "threads": 2
    },
    "stance": {
-    "해설": 3
+    "해설": 4,
+    "찬성": 1
    },
-   "likes_known": 10,
+   "likes_known": 11,
    "comments_known": 3,
    "top": []
   },
@@ -103085,6 +103090,373 @@
    ],
    "checked": "2027-01-01",
    "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-001",
+   "issue": "전동킥보드·개인형 이동장치 규제",
+   "platform": "instagram",
+   "author": "대한민국 행정안전부(행안부)",
+   "date": "2026-03-18",
+   "title": "전동킥보드 사고 예방 공익광고",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 40,
+   "comments": 1,
+   "url": "https://www.instagram.com/reel/DWAbLY6ggBH/",
+   "mentions": [
+    "행정안전부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-002",
+   "issue": "전동킥보드·개인형 이동장치 규제",
+   "platform": "instagram",
+   "author": "법제처",
+   "date": "2025-10-27",
+   "title": "대학생이 뽑은 불편한 법령, 전동킥보드 규제",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 65,
+   "comments": 23,
+   "url": "https://www.instagram.com/reel/DQTocwfgqOf/",
+   "mentions": [
+    "법제처"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-003",
+   "issue": "전동킥보드·개인형 이동장치 규제",
+   "platform": "instagram",
+   "author": "부평구청(공감부평)",
+   "date": "2025-05-09",
+   "title": "개인형 이동장치(PM) 이용 규칙 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 19,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DJa5i4iMB85/",
+   "mentions": [
+    "부평구청"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-004",
+   "issue": "전동킥보드·개인형 이동장치 규제",
+   "platform": "instagram",
+   "author": "서울 핫플레이스 / 서울맛집 서울카페 서울여행",
+   "date": "2026-01-18",
+   "title": "서울시 전동킥보드 안전대책 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1000,
+   "comments": 130,
+   "url": "https://www.instagram.com/p/DTpsJuPkt-0/",
+   "mentions": [
+    "서울시"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-005",
+   "issue": "항공 마일리지·기업결합 규제",
+   "platform": "instagram",
+   "author": "인사이트 트래블",
+   "date": "2026-09-16",
+   "title": "대한항공·아시아나 마일리지 통합 승인 소식",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 110,
+   "comments": 1,
+   "url": "https://www.instagram.com/p/DdVl55BklfP/",
+   "mentions": [
+    "대한항공",
+    "아시아나항공"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-006",
+   "issue": "항공 마일리지·기업결합 규제",
+   "platform": "instagram",
+   "author": "KTV 국민방송",
+   "date": "2026-09-20",
+   "title": "대한항공·아시아나 마일리지 통합안 확정 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 94,
+   "comments": 2,
+   "url": "https://www.instagram.com/reel/Ddfdp0thDq3/",
+   "mentions": [
+    "대한항공",
+    "아시아나항공",
+    "KTV 국민방송"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-007",
+   "issue": "항공 마일리지·기업결합 규제",
+   "platform": "instagram",
+   "author": "김용만",
+   "date": "2026-10-28",
+   "title": "국회 청문회에서 대한항공 임원에게 마일리지 질의",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 340,
+   "comments": 9,
+   "url": "https://www.instagram.com/reel/DfBxUYYsLan/",
+   "mentions": [
+    "김용만",
+    "대한항공",
+    "국회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-008",
+   "issue": "항공 마일리지·기업결합 규제",
+   "platform": "instagram",
+   "author": "중앙일보 joongangilbo",
+   "date": "2026-12-24",
+   "title": "합병 후 항공 마일리지 제도 변화 보도",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 81,
+   "comments": 3,
+   "url": "https://www.instagram.com/p/DhVXgYtBSvy/",
+   "mentions": [
+    "대한항공",
+    "아시아나항공"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-009",
+   "issue": "전기차 보조금·자동차 규제",
+   "platform": "instagram",
+   "author": "대한민국 정부",
+   "date": "2026-11-10",
+   "title": "2027년 전기차 구매보조금 확대 예산 홍보",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 140,
+   "comments": 3,
+   "url": "https://www.instagram.com/reel/DfixDoMNYS-/",
+   "mentions": [
+    "대한민국 정부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-010",
+   "issue": "전기차 보조금·자동차 규제",
+   "platform": "instagram",
+   "author": "서울시 Seoul City",
+   "date": "2025-07-18",
+   "title": "서울시 전기차 보조금 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 240,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DMPoEuYhJI3/",
+   "mentions": [
+    "서울시"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-011",
+   "issue": "전기차 보조금·자동차 규제",
+   "platform": "instagram",
+   "author": "대구광역시",
+   "date": "2026-10-01",
+   "title": "대구시 친환경차 추가 보조금 공고",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 68,
+   "comments": 7,
+   "url": "https://www.instagram.com/p/Dd8NHmGAUzb/",
+   "mentions": [
+    "대구광역시"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-012",
+   "issue": "전기차 보조금·자동차 규제",
+   "platform": "instagram",
+   "author": "성남시청",
+   "date": "2026-09-07",
+   "title": "성남시 하반기 전기차 구매보조금 추가 접수 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 44,
+   "comments": 2,
+   "url": "https://www.instagram.com/p/Dc-uBkqoLA_/",
+   "mentions": [
+    "성남시청"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-013",
+   "issue": "고령운전자 면허 규제",
+   "platform": "facebook",
+   "author": "Virexya",
+   "date": "2026-11-12",
+   "title": "고령운전자 운전면허 반납 방법 인포그래픽",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 1,
+   "comments": null,
+   "url": "https://www.facebook.com/reel/4515676985337932/",
+   "mentions": [],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-014",
+   "issue": "고령운전자 면허 규제",
+   "platform": "facebook",
+   "author": "정민아",
+   "date": "2026-04-09",
+   "title": "성남시 고령운전자 운전면허 자진반납 지원 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0M3yuhQtSsaG8svrjzhPjNtGnzJHM3Z1qnVSgB6HR9pj1MkXBAUDnW7nyHyYVpmJ7l&id=100007186591307",
+   "mentions": [
+    "성남시",
+    "농협은행"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-015",
+   "issue": "반려동물 의료비·동물병원 규제",
+   "platform": "instagram",
+   "author": "농림축산식품부",
+   "date": "2025-12-31",
+   "title": "동물병원 진료비 공개제도 홍보 영상",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 74,
+   "comments": 14,
+   "url": "https://www.instagram.com/reel/DS6yxColX9D/",
+   "mentions": [
+    "농림축산식품부"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-016",
+   "issue": "반려동물 의료비·동물병원 규제",
+   "platform": "threads",
+   "author": "서울대학교동물검진센터",
+   "date": "2026-03-05",
+   "title": "서울시 저소득층 반려동물 의료비 지원 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.threads.com/@snu.ahcc/post/DVe7rIwEw4g",
+   "mentions": [
+    "서울시",
+    "서울대학교동물검진센터"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-017",
+   "issue": "반려동물 의료비·동물병원 규제",
+   "platform": "instagram",
+   "author": "서울여행 서울 라이프스타일 매거진",
+   "date": "2026-03-09",
+   "title": "2026 우리동네 동물병원 취약계층 진료비 지원 안내",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 210,
+   "comments": 17,
+   "url": "https://www.instagram.com/p/DVp9Ekzk7we/",
+   "mentions": [
+    "서울시"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-018",
+   "issue": "반려동물 의료비·동물병원 규제",
+   "platform": "instagram",
+   "author": "노원구청",
+   "date": "2025-03-04",
+   "title": "2025 우리동네 동물병원 사업 안내",
+   "stance": "support",
+   "stance_ko": "찬성",
+   "likes": 20,
+   "comments": null,
+   "url": "https://www.instagram.com/p/DGwjU1-S20s/",
+   "mentions": [
+    "서울시",
+    "노원구청"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-019",
+   "issue": "반려동물 의료비·동물병원 규제",
+   "platform": "instagram",
+   "author": "대한수의사회",
+   "date": "2026-06-16",
+   "title": "동물병원 진료비 조사·공개제도 OX 퀴즈",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": 2500,
+   "comments": 3100,
+   "url": "https://www.instagram.com/p/DZpCZUJkiX_/",
+   "mentions": [
+    "대한수의사회"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
+  },
+  {
+   "id": "delta-0954swarm-020",
+   "issue": "반려동물 의료비·동물병원 규제",
+   "platform": "instagram",
+   "author": "수의사신문 데일리벳 dailyvet",
+   "date": "2026-10-22",
+   "title": "윤준병 의원 동물 의료비 관련 발언 보도",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": 15,
+   "comments": 4,
+   "url": "https://www.instagram.com/p/Dey5iuUFDrT/",
+   "mentions": [
+    "윤준병"
+   ],
+   "checked": "2027-01-01",
+   "source": "social.search 공개검색"
   }
  ],
  "edges": [
@@ -142084,14 +142456,266 @@
    "platform": "instagram",
    "date": "2026-11-05",
    "url": "https://www.instagram.com/p/DfV9tD7MCp1/"
+  },
+  {
+   "from_": "대한민국 행정안전부(행안부)",
+   "to": "행정안전부",
+   "rel": "mentions",
+   "issue": "전동킥보드·개인형 이동장치 규제",
+   "platform": "instagram",
+   "date": "2026-03-18",
+   "url": "https://www.instagram.com/reel/DWAbLY6ggBH/"
+  },
+  {
+   "from_": "법제처",
+   "to": "법제처",
+   "rel": "mentions",
+   "issue": "전동킥보드·개인형 이동장치 규제",
+   "platform": "instagram",
+   "date": "2025-10-27",
+   "url": "https://www.instagram.com/reel/DQTocwfgqOf/"
+  },
+  {
+   "from_": "부평구청(공감부평)",
+   "to": "부평구청",
+   "rel": "mentions",
+   "issue": "전동킥보드·개인형 이동장치 규제",
+   "platform": "instagram",
+   "date": "2025-05-09",
+   "url": "https://www.instagram.com/p/DJa5i4iMB85/"
+  },
+  {
+   "from_": "서울 핫플레이스 / 서울맛집 서울카페 서울여행",
+   "to": "서울시",
+   "rel": "mentions",
+   "issue": "전동킥보드·개인형 이동장치 규제",
+   "platform": "instagram",
+   "date": "2026-01-18",
+   "url": "https://www.instagram.com/p/DTpsJuPkt-0/"
+  },
+  {
+   "from_": "인사이트 트래블",
+   "to": "대한항공",
+   "rel": "mentions",
+   "issue": "항공 마일리지·기업결합 규제",
+   "platform": "instagram",
+   "date": "2026-09-16",
+   "url": "https://www.instagram.com/p/DdVl55BklfP/"
+  },
+  {
+   "from_": "인사이트 트래블",
+   "to": "아시아나항공",
+   "rel": "mentions",
+   "issue": "항공 마일리지·기업결합 규제",
+   "platform": "instagram",
+   "date": "2026-09-16",
+   "url": "https://www.instagram.com/p/DdVl55BklfP/"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "대한항공",
+   "rel": "mentions",
+   "issue": "항공 마일리지·기업결합 규제",
+   "platform": "instagram",
+   "date": "2026-09-20",
+   "url": "https://www.instagram.com/reel/Ddfdp0thDq3/"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "아시아나항공",
+   "rel": "mentions",
+   "issue": "항공 마일리지·기업결합 규제",
+   "platform": "instagram",
+   "date": "2026-09-20",
+   "url": "https://www.instagram.com/reel/Ddfdp0thDq3/"
+  },
+  {
+   "from_": "KTV 국민방송",
+   "to": "KTV 국민방송",
+   "rel": "mentions",
+   "issue": "항공 마일리지·기업결합 규제",
+   "platform": "instagram",
+   "date": "2026-09-20",
+   "url": "https://www.instagram.com/reel/Ddfdp0thDq3/"
+  },
+  {
+   "from_": "김용만",
+   "to": "김용만",
+   "rel": "mentions",
+   "issue": "항공 마일리지·기업결합 규제",
+   "platform": "instagram",
+   "date": "2026-10-28",
+   "url": "https://www.instagram.com/reel/DfBxUYYsLan/"
+  },
+  {
+   "from_": "김용만",
+   "to": "대한항공",
+   "rel": "mentions",
+   "issue": "항공 마일리지·기업결합 규제",
+   "platform": "instagram",
+   "date": "2026-10-28",
+   "url": "https://www.instagram.com/reel/DfBxUYYsLan/"
+  },
+  {
+   "from_": "김용만",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "항공 마일리지·기업결합 규제",
+   "platform": "instagram",
+   "date": "2026-10-28",
+   "url": "https://www.instagram.com/reel/DfBxUYYsLan/"
+  },
+  {
+   "from_": "중앙일보 joongangilbo",
+   "to": "대한항공",
+   "rel": "mentions",
+   "issue": "항공 마일리지·기업결합 규제",
+   "platform": "instagram",
+   "date": "2026-12-24",
+   "url": "https://www.instagram.com/p/DhVXgYtBSvy/"
+  },
+  {
+   "from_": "중앙일보 joongangilbo",
+   "to": "아시아나항공",
+   "rel": "mentions",
+   "issue": "항공 마일리지·기업결합 규제",
+   "platform": "instagram",
+   "date": "2026-12-24",
+   "url": "https://www.instagram.com/p/DhVXgYtBSvy/"
+  },
+  {
+   "from_": "대한민국 정부",
+   "to": "대한민국 정부",
+   "rel": "mentions",
+   "issue": "전기차 보조금·자동차 규제",
+   "platform": "instagram",
+   "date": "2026-11-10",
+   "url": "https://www.instagram.com/reel/DfixDoMNYS-/"
+  },
+  {
+   "from_": "서울시 Seoul City",
+   "to": "서울시",
+   "rel": "mentions",
+   "issue": "전기차 보조금·자동차 규제",
+   "platform": "instagram",
+   "date": "2025-07-18",
+   "url": "https://www.instagram.com/p/DMPoEuYhJI3/"
+  },
+  {
+   "from_": "대구광역시",
+   "to": "대구광역시",
+   "rel": "mentions",
+   "issue": "전기차 보조금·자동차 규제",
+   "platform": "instagram",
+   "date": "2026-10-01",
+   "url": "https://www.instagram.com/p/Dd8NHmGAUzb/"
+  },
+  {
+   "from_": "성남시청",
+   "to": "성남시청",
+   "rel": "mentions",
+   "issue": "전기차 보조금·자동차 규제",
+   "platform": "instagram",
+   "date": "2026-09-07",
+   "url": "https://www.instagram.com/p/Dc-uBkqoLA_/"
+  },
+  {
+   "from_": "정민아",
+   "to": "성남시",
+   "rel": "mentions",
+   "issue": "고령운전자 면허 규제",
+   "platform": "facebook",
+   "date": "2026-04-09",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0M3yuhQtSsaG8svrjzhPjNtGnzJHM3Z1qnVSgB6HR9pj1MkXBAUDnW7nyHyYVpmJ7l&id=100007186591307"
+  },
+  {
+   "from_": "정민아",
+   "to": "농협은행",
+   "rel": "mentions",
+   "issue": "고령운전자 면허 규제",
+   "platform": "facebook",
+   "date": "2026-04-09",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0M3yuhQtSsaG8svrjzhPjNtGnzJHM3Z1qnVSgB6HR9pj1MkXBAUDnW7nyHyYVpmJ7l&id=100007186591307"
+  },
+  {
+   "from_": "농림축산식품부",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "반려동물 의료비·동물병원 규제",
+   "platform": "instagram",
+   "date": "2025-12-31",
+   "url": "https://www.instagram.com/reel/DS6yxColX9D/"
+  },
+  {
+   "from_": "서울대학교동물검진센터",
+   "to": "서울시",
+   "rel": "mentions",
+   "issue": "반려동물 의료비·동물병원 규제",
+   "platform": "threads",
+   "date": "2026-03-05",
+   "url": "https://www.threads.com/@snu.ahcc/post/DVe7rIwEw4g"
+  },
+  {
+   "from_": "서울대학교동물검진센터",
+   "to": "서울대학교동물검진센터",
+   "rel": "mentions",
+   "issue": "반려동물 의료비·동물병원 규제",
+   "platform": "threads",
+   "date": "2026-03-05",
+   "url": "https://www.threads.com/@snu.ahcc/post/DVe7rIwEw4g"
+  },
+  {
+   "from_": "서울여행 서울 라이프스타일 매거진",
+   "to": "서울시",
+   "rel": "mentions",
+   "issue": "반려동물 의료비·동물병원 규제",
+   "platform": "instagram",
+   "date": "2026-03-09",
+   "url": "https://www.instagram.com/p/DVp9Ekzk7we/"
+  },
+  {
+   "from_": "노원구청",
+   "to": "서울시",
+   "rel": "mentions",
+   "issue": "반려동물 의료비·동물병원 규제",
+   "platform": "instagram",
+   "date": "2025-03-04",
+   "url": "https://www.instagram.com/p/DGwjU1-S20s/"
+  },
+  {
+   "from_": "노원구청",
+   "to": "노원구청",
+   "rel": "mentions",
+   "issue": "반려동물 의료비·동물병원 규제",
+   "platform": "instagram",
+   "date": "2025-03-04",
+   "url": "https://www.instagram.com/p/DGwjU1-S20s/"
+  },
+  {
+   "from_": "대한수의사회",
+   "to": "대한수의사회",
+   "rel": "mentions",
+   "issue": "반려동물 의료비·동물병원 규제",
+   "platform": "instagram",
+   "date": "2026-06-16",
+   "url": "https://www.instagram.com/p/DZpCZUJkiX_/"
+  },
+  {
+   "from_": "수의사신문 데일리벳 dailyvet",
+   "to": "윤준병",
+   "rel": "mentions",
+   "issue": "반려동물 의료비·동물병원 규제",
+   "platform": "instagram",
+   "date": "2026-10-22",
+   "url": "https://www.instagram.com/p/Dey5iuUFDrT/"
   }
  ],
  "totals": {
-  "posts": 5575,
+  "posts": 5595,
   "channels": 12,
   "collecting": 4,
-  "edges": 4333,
-  "generatedAt": "2027-01-01 08:54 KST",
-  "last_delta_note": "2027-01-01 08:54 KST {'instagram': 15, 'threads': 1, 'facebook': 4} 신규 20건, 언급간선 +13, 막힘 8채널 유지(반응 없음 아님)"
+  "edges": 4361,
+  "generatedAt": "2027-01-01 09:54 KST",
+  "last_delta_note": "2027-01-01 09:54 KST {'instagram': 17, 'facebook': 2, 'threads': 1} 신규 20건, 언급간선 +28, 막힘 8채널 유지(반응 없음 아님)"
  }
 }
