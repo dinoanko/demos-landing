@@ -29,7 +29,7 @@
   "stanceMissing4": 0,
   "shifts": 9,
   "orgs": 13247,
-  "orgsWithWebsite": 4452,
+  "orgsWithWebsite": 4259,
   "orgsTop100": 100,
   "orgsDeep": 1270,
   "orgsVerifDone": 260,
@@ -102,7 +102,8 @@
   "crossLawmakers": 299,
   "crossBillsMerged": 22179,
   "kciSocietiesAdded": 3325,
-  "kciOtherInstitutionsAdded": 132
+  "kciOtherInstitutionsAdded": 132,
+  "censusWebsiteHeld": 4452
  },
  "issues": [
   {
@@ -472,6 +473,6 @@
   "assets/merge.js: 국회·조항 / 사람·의원 / 조사 층 / 내 작업실 탭"
  ],
  "orgsDenominatorNote": "2026-12-31 15:54 KST 병목 루프: counts.orgs를 병합 후 단체 분모 13,247(census-progress orgsTotal, 14:54)로 정합. meta 나머지 counts는 2026-12-25 스냅샷 값 그대로이며 같은 시점으로 읽으면 안 됨.",
- "orgsCountsDefinitionNote": "2026-12-31 16:54 KST 병목 루프 정의 대조: counts.orgsVerifDone 260은 data/orgs.json verif='검증 완료' 층(부분 검증 1,110·등록부 11,896)이며 전수 장부 census-progress 완료 91곳(0.687%, 15:54)과 정의가 다르다. counts.orgsWithWebsite 4,274는 orgs.json website 보유분이고 census websiteHeld 4,452곳(15:54)과 178곳 차이 난다. orgs.json 행수는 병합 전 13,266행이라 분모 13,247과 19행 차이(중복 병합 반영 전). 세 숫자를 같은 정의·시점으로 읽으면 안 된다.",
- "orgsWithWebsiteNote": "2027-01-01 15:54 KST census-progress websiteHeld 4,452로 정정 (기존 4,274). snapshotLabel은 뉴스·의안 스냅샷 기준이라 유지."
+ "orgsCountsDefinitionNote": "2027-01-01 17:54 KST 병목 루프: orgs.json 19그룹 병합 반영 완료(13,247행). verif 검증 완료 260·부분 검증 1107·등록부 11880, 전수 장부 census 완료 91곳(0.687%)과는 정의가 다름. orgsWithWebsite 4,259(행 기준) vs censusWebsiteHeld 4,452 차이 193곳 미분해.",
+ "orgsWithWebsiteNote": "2027-01-01 17:54 KST 병목 루프: counts.orgsWithWebsite를 orgs.json 행 기준 4,259로 환원(피클 17:03 지적, 정의 혼합 해소). census websiteHeld 4,452는 counts.censusWebsiteHeld 별도 필드로 분리, 차이 193곳 분해 전에는 같은 라벨로 쓰지 않음. counts.orgs 13,247 = orgs.json 행수 13,247 = census orgsTotal 13,247 정합. snapshotLabel 2026-12-25 08:38은 뉴스·의안 스냅샷 기준이라 유지, 단체 counts 기준 시각은 이 note와 orgs.json stats.merge19Note 참조."
 }
