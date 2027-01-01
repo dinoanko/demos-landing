@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01 09:54 KST",
+ "generatedAt": "2027-01-01 10:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2060,6 +2060,14 @@
   "hosts_attempted": 3,
   "edge_candidate_rows": 17,
   "date_empty": 17,
+  "live_edges_delta": 0
+ },
+ "hostCensus1054_0101": {
+  "note": "주소확보 층 3곳 전부 제목 대조 성공: rank6327 한국농식품미래연구원 ami.or.kr 후보 0·6332 한국농어업재해보험협회 kafind.or.kr 후보 0·6344 한국대학사회봉사협의회 kucss.or.kr 후보 7, 총 후보 7행 날짜 빈칸 0, 심층부분 이동. 게시판 분모 미확인(전수 아님). 여섯 쌍 본간선 Δ 전부 0, 후보층 합산 금지.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "edge_candidate_rows": 7,
+  "date_empty": 0,
   "live_edges_delta": 0
  }
 }
