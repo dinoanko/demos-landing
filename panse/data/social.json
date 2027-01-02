@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02 21:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 21:54 KST 델타 +20건 병합(6295→6315), 언급간선 +38, 수집중 5채널·막힘 7채널.",
+ "generatedAt": "2027-01-02 22:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 22:54 KST 델타 +20건 병합(6315→6335), 언급간선 +31, 수집중 5채널·막힘 7채널.",
  "channels": [
   {
    "id": "x",
@@ -54,7 +54,7 @@
    "id": "naver_blog",
    "name": "네이버 블로그",
    "status": "collecting_index",
-   "collected": 190,
+   "collected": 210,
    "method": "공개 검색 색인(site:blog.naver.com), 날짜 미확인분 빈칸, 플랫폼 전체량 아님. 네이버 검색 API 키 있으면 전수 확장",
    "lawful": "공개 게시물, RSS·검색 API"
   },
@@ -10956,6 +10956,266 @@
    },
    "stance": {
     "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "부동산 규제·토지거래허가구역",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "다주택자 양도세 중과 완화",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "노란우산 개인정보 유출 의심",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "우려": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "IoT 자가측정 의무",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "병역특례 폐지 법안",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "국무회의 공개",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "장애인 전동휠체어 지원",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "문경관광공사 시니어 채용",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "휴일 병원·약국 안내",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "건강보험 본인부담·급여 변경",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "공공기관 세종 이전",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "정부 AI에이전트 전화상담 가이드라인",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "민생지원금 지자체 지급",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "청년 생애 첫 국민연금 보험료 지원",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "가상자산 거래소 해킹",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "우려": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "일몰 민생법안 처리 촉구",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "망원동 재개발 공람",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "산후조리원·산후도우미 지원",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "최민희 징계 심사",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "생애최초 취득세 감면 개정",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "해설": 1
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -119662,6 +119922,374 @@
    ],
    "checked": "2027-01-02",
    "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-28 명시)"
+  },
+  {
+   "id": "delta-2254swarm-001",
+   "issue": "부동산 규제·토지거래허가구역",
+   "platform": "naver_blog",
+   "author": "알뜰마스터",
+   "date": "2026-12-26",
+   "title": "강남 4구 누적까지 마이너스…서울 4주째 내릴 때 동탄·수지는 왜 뛰었을까",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/boh52321/224530943836",
+   "mentions": [
+    "한국부동산원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-26 명시)"
+  },
+  {
+   "id": "delta-2254swarm-002",
+   "issue": "다주택자 양도세 중과 완화",
+   "platform": "naver_blog",
+   "author": "자산증식연구소",
+   "date": "2027-01-01",
+   "title": "다주택자 양도세 중과 오늘부터 완화, 작년에 판 집도 적용될까?",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/boostproperty/224539427326",
+   "mentions": [
+    "법제처"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2254swarm-003",
+   "issue": "노란우산 개인정보 유출 의심",
+   "platform": "naver_blog",
+   "author": "제이케이",
+   "date": "2026-11-16",
+   "title": "노란우산 개인정보 유출 의심, 내가 대상인지 확인하는 방법",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/akai77/224477058616",
+   "mentions": [
+    "중소기업중앙회",
+    "한국인터넷진흥원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-11-16 명시)"
+  },
+  {
+   "id": "delta-2254swarm-004",
+   "issue": "IoT 자가측정 의무",
+   "platform": "naver_blog",
+   "author": "주식회사 그린웨이",
+   "date": "2026-12-16",
+   "title": "IoT 자가측정, 설치하면 없어질까요? 의무는 별개입니다",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/gigalink-iot/224518427255",
+   "mentions": [
+    "한국환경공단"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-16 명시)"
+  },
+  {
+   "id": "delta-2254swarm-005",
+   "issue": "병역특례 폐지 법안",
+   "platform": "naver_blog",
+   "author": "cute",
+   "date": "2026-10-21",
+   "title": "아시안게임 축구대표팀 병역특례 두고 송언석 \"구시대적 제도\" vs 출전시간 없는 혜택 왜?",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/pinkpink827/224448483821",
+   "mentions": [
+    "송언석",
+    "대한축구협회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-10-21 명시)"
+  },
+  {
+   "id": "delta-2254swarm-006",
+   "issue": "국무회의 공개",
+   "platform": "naver_blog",
+   "author": "Petrucci",
+   "date": "2026-10-20",
+   "title": "[알고 보니] 이재명 국무회의 공개 유지, 참석자 늘린 데엔 계산이 있었다",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/psychy0096/224447038202",
+   "mentions": [
+    "이재명"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-10-20 명시)"
+  },
+  {
+   "id": "delta-2254swarm-007",
+   "issue": "장애인 전동휠체어 지원",
+   "platform": "naver_blog",
+   "author": "실버케어114",
+   "date": "2026-12-18",
+   "title": "장애인 전동휠체어 지원, 경증도 받을 수 있나요? '심한 장애만 된다'는 오해와 2026 기준",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/silvercare114/224521410516",
+   "mentions": [
+    "국민건강보험공단",
+    "보건복지부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-18 명시)"
+  },
+  {
+   "id": "delta-2254swarm-008",
+   "issue": "문경관광공사 시니어 채용",
+   "platform": "naver_blog",
+   "author": "기회에디터",
+   "date": "2026-12-26",
+   "title": "문경관광공사 시니어근로자 채용, 만 60세가 넘어야 지원할 수 있습니다",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/onsound0/224531224171",
+   "mentions": [
+    "문경관광공사"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-26 명시)"
+  },
+  {
+   "id": "delta-2254swarm-009",
+   "issue": "휴일 병원·약국 안내",
+   "platform": "naver_blog",
+   "author": "선이",
+   "date": "2026-12-31",
+   "title": "2027년 1월 1일 문 여는 병원·약국 찾는 법",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/mento_sun2/224537805676",
+   "mentions": [
+    "보건복지부",
+    "중앙응급의료센터"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-2254swarm-010",
+   "issue": "건강보험 본인부담·급여 변경",
+   "platform": "naver_blog",
+   "author": "Mint",
+   "date": "2027-01-01",
+   "title": "외래진료 연 300회 넘으면 진료비 90% 부담, 2027년 1월부터 달라지는 병원비·건강보험 5가지 총정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/mintnote0602/224539111265",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2254swarm-011",
+   "issue": "공공기관 세종 이전",
+   "platform": "naver_blog",
+   "author": "자산증식연구소",
+   "date": "2027-01-01",
+   "title": "공공기관 이전과 주택 수요, 세종시 입주 일정과 동탄역 철도 계획 비교",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/boostproperty/224539237783",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2254swarm-012",
+   "issue": "정부 AI에이전트 전화상담 가이드라인",
+   "platform": "naver_blog",
+   "author": "VDoring",
+   "date": "2026-12-31",
+   "title": "AI가 대신 건 전화에는 내 민원 결과를 알려 주지 않습니다, 정부 AI에이전트 전화상담 가이드라인",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/hojun0313/224537573774",
+   "mentions": [
+    "행정안전부",
+    "개인정보보호위원회",
+    "고용노동부",
+    "과학기술정보통신부",
+    "중소벤처기업부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-2254swarm-013",
+   "issue": "민생지원금 지자체 지급",
+   "platform": "naver_blog",
+   "author": "쓸모",
+   "date": "2026-12-17",
+   "title": "2027년 민생지원금 전 국민 지급은? 지자체별로 갈린 지역과 금액 정리",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/4426haha/224520193823",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-17 명시)"
+  },
+  {
+   "id": "delta-2254swarm-014",
+   "issue": "청년 생애 첫 국민연금 보험료 지원",
+   "platform": "naver_blog",
+   "author": "CC",
+   "date": "2027-01-01",
+   "title": "2009년생 자녀 국민연금 4만 1천 원 지원｜만18세에 자녀 국민연금을 들어줘야 하는 이유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/richajumma/224539276018",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2254swarm-015",
+   "issue": "가상자산 거래소 해킹",
+   "platform": "naver_blog",
+   "author": "쓸모있는 기록",
+   "date": "2026-10-30",
+   "title": "비트코인 해킹? 바이낸스 63억달러 피해 추정과 내 코인 확인할 점",
+   "stance": "concern",
+   "stance_ko": "우려",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/joonseok1966/224459416594",
+   "mentions": [
+    "바이낸스",
+    "빗썸"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-10-30 명시)"
+  },
+  {
+   "id": "delta-2254swarm-016",
+   "issue": "일몰 민생법안 처리 촉구",
+   "platform": "naver_blog",
+   "author": "나눔슬하",
+   "date": "2027-01-01",
+   "title": "이재명 대통령, 2026년 마지막 수석·보좌관회의… 국민에게 허리 숙여 새해 인사",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/wkddod/224538919566",
+   "mentions": [
+    "이재명",
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2254swarm-017",
+   "issue": "망원동 재개발 공람",
+   "platform": "naver_blog",
+   "author": "머니스토리텔링",
+   "date": "2026-12-24",
+   "title": "망원동 416-53 재개발, 7층 이하 주거지가 29층 1,548세대로(공람안)…의견 12월 31일까지",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/moneystorytelling/224528758955",
+   "mentions": [
+    "마포구청",
+    "서울특별시"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-24 명시)"
+  },
+  {
+   "id": "delta-2254swarm-018",
+   "issue": "산후조리원·산후도우미 지원",
+   "platform": "naver_blog",
+   "author": "물리치료사아빠",
+   "date": "2026-12-23",
+   "title": "산후조리원 체크리스트 7가지와 비용 환불, 산후도우미 신청 타이밍",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/soboooo2/224518392965",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-23 명시)"
+  },
+  {
+   "id": "delta-2254swarm-019",
+   "issue": "최민희 징계 심사",
+   "platform": "naver_blog",
+   "author": "정국지기",
+   "date": "2026-11-26",
+   "title": "최민희 징계 심사 앞두고 김민석 취임 100일…당 대표가 직접 나설 수밖에 없는 이유",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/park13901/224492556004",
+   "mentions": [
+    "김민석",
+    "최민희",
+    "더불어민주당"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-11-26 명시)"
+  },
+  {
+   "id": "delta-2254swarm-020",
+   "issue": "생애최초 취득세 감면 개정",
+   "platform": "naver_blog",
+   "author": "땅찾아삼만리",
+   "date": "2026-12-30",
+   "title": "생애최초 취득세 감면 40세 미만 300만원, \"오피스텔도 되나요\"",
+   "stance": "explain",
+   "stance_ko": "해설",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/reviewhy/224536281019",
+   "mentions": [
+    "국회",
+    "행정안전부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-30 명시)"
   }
  ],
  "edges": [
@@ -171801,14 +172429,293 @@
    "platform": "naver_blog",
    "date": "2026-12-28",
    "url": "https://blog.naver.com/cpoem/224533125897"
+  },
+  {
+   "from_": "알뜰마스터",
+   "to": "한국부동산원",
+   "rel": "mentions",
+   "issue": "부동산 규제·토지거래허가구역",
+   "platform": "naver_blog",
+   "date": "2026-12-26",
+   "url": "https://blog.naver.com/boh52321/224530943836"
+  },
+  {
+   "from_": "자산증식연구소",
+   "to": "법제처",
+   "rel": "mentions",
+   "issue": "다주택자 양도세 중과 완화",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/boostproperty/224539427326"
+  },
+  {
+   "from_": "제이케이",
+   "to": "중소기업중앙회",
+   "rel": "mentions",
+   "issue": "노란우산 개인정보 유출 의심",
+   "platform": "naver_blog",
+   "date": "2026-11-16",
+   "url": "https://blog.naver.com/akai77/224477058616"
+  },
+  {
+   "from_": "제이케이",
+   "to": "한국인터넷진흥원",
+   "rel": "mentions",
+   "issue": "노란우산 개인정보 유출 의심",
+   "platform": "naver_blog",
+   "date": "2026-11-16",
+   "url": "https://blog.naver.com/akai77/224477058616"
+  },
+  {
+   "from_": "주식회사 그린웨이",
+   "to": "한국환경공단",
+   "rel": "mentions",
+   "issue": "IoT 자가측정 의무",
+   "platform": "naver_blog",
+   "date": "2026-12-16",
+   "url": "https://blog.naver.com/gigalink-iot/224518427255"
+  },
+  {
+   "from_": "cute",
+   "to": "송언석",
+   "rel": "mentions",
+   "issue": "병역특례 폐지 법안",
+   "platform": "naver_blog",
+   "date": "2026-10-21",
+   "url": "https://blog.naver.com/pinkpink827/224448483821"
+  },
+  {
+   "from_": "cute",
+   "to": "대한축구협회",
+   "rel": "mentions",
+   "issue": "병역특례 폐지 법안",
+   "platform": "naver_blog",
+   "date": "2026-10-21",
+   "url": "https://blog.naver.com/pinkpink827/224448483821"
+  },
+  {
+   "from_": "Petrucci",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "국무회의 공개",
+   "platform": "naver_blog",
+   "date": "2026-10-20",
+   "url": "https://blog.naver.com/psychy0096/224447038202"
+  },
+  {
+   "from_": "실버케어114",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "장애인 전동휠체어 지원",
+   "platform": "naver_blog",
+   "date": "2026-12-18",
+   "url": "https://blog.naver.com/silvercare114/224521410516"
+  },
+  {
+   "from_": "실버케어114",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "장애인 전동휠체어 지원",
+   "platform": "naver_blog",
+   "date": "2026-12-18",
+   "url": "https://blog.naver.com/silvercare114/224521410516"
+  },
+  {
+   "from_": "기회에디터",
+   "to": "문경관광공사",
+   "rel": "mentions",
+   "issue": "문경관광공사 시니어 채용",
+   "platform": "naver_blog",
+   "date": "2026-12-26",
+   "url": "https://blog.naver.com/onsound0/224531224171"
+  },
+  {
+   "from_": "선이",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "휴일 병원·약국 안내",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/mento_sun2/224537805676"
+  },
+  {
+   "from_": "선이",
+   "to": "중앙응급의료센터",
+   "rel": "mentions",
+   "issue": "휴일 병원·약국 안내",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/mento_sun2/224537805676"
+  },
+  {
+   "from_": "VDoring",
+   "to": "행정안전부",
+   "rel": "mentions",
+   "issue": "정부 AI에이전트 전화상담 가이드라인",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/hojun0313/224537573774"
+  },
+  {
+   "from_": "VDoring",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "정부 AI에이전트 전화상담 가이드라인",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/hojun0313/224537573774"
+  },
+  {
+   "from_": "VDoring",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "정부 AI에이전트 전화상담 가이드라인",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/hojun0313/224537573774"
+  },
+  {
+   "from_": "VDoring",
+   "to": "과학기술정보통신부",
+   "rel": "mentions",
+   "issue": "정부 AI에이전트 전화상담 가이드라인",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/hojun0313/224537573774"
+  },
+  {
+   "from_": "VDoring",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "정부 AI에이전트 전화상담 가이드라인",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/hojun0313/224537573774"
+  },
+  {
+   "from_": "쓸모",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "민생지원금 지자체 지급",
+   "platform": "naver_blog",
+   "date": "2026-12-17",
+   "url": "https://blog.naver.com/4426haha/224520193823"
+  },
+  {
+   "from_": "CC",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "청년 생애 첫 국민연금 보험료 지원",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/richajumma/224539276018"
+  },
+  {
+   "from_": "쓸모있는 기록",
+   "to": "바이낸스",
+   "rel": "mentions",
+   "issue": "가상자산 거래소 해킹",
+   "platform": "naver_blog",
+   "date": "2026-10-30",
+   "url": "https://blog.naver.com/joonseok1966/224459416594"
+  },
+  {
+   "from_": "쓸모있는 기록",
+   "to": "빗썸",
+   "rel": "mentions",
+   "issue": "가상자산 거래소 해킹",
+   "platform": "naver_blog",
+   "date": "2026-10-30",
+   "url": "https://blog.naver.com/joonseok1966/224459416594"
+  },
+  {
+   "from_": "나눔슬하",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "일몰 민생법안 처리 촉구",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/wkddod/224538919566"
+  },
+  {
+   "from_": "나눔슬하",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "일몰 민생법안 처리 촉구",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/wkddod/224538919566"
+  },
+  {
+   "from_": "머니스토리텔링",
+   "to": "마포구청",
+   "rel": "mentions",
+   "issue": "망원동 재개발 공람",
+   "platform": "naver_blog",
+   "date": "2026-12-24",
+   "url": "https://blog.naver.com/moneystorytelling/224528758955"
+  },
+  {
+   "from_": "머니스토리텔링",
+   "to": "서울특별시",
+   "rel": "mentions",
+   "issue": "망원동 재개발 공람",
+   "platform": "naver_blog",
+   "date": "2026-12-24",
+   "url": "https://blog.naver.com/moneystorytelling/224528758955"
+  },
+  {
+   "from_": "정국지기",
+   "to": "김민석",
+   "rel": "mentions",
+   "issue": "최민희 징계 심사",
+   "platform": "naver_blog",
+   "date": "2026-11-26",
+   "url": "https://blog.naver.com/park13901/224492556004"
+  },
+  {
+   "from_": "정국지기",
+   "to": "최민희",
+   "rel": "mentions",
+   "issue": "최민희 징계 심사",
+   "platform": "naver_blog",
+   "date": "2026-11-26",
+   "url": "https://blog.naver.com/park13901/224492556004"
+  },
+  {
+   "from_": "정국지기",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "최민희 징계 심사",
+   "platform": "naver_blog",
+   "date": "2026-11-26",
+   "url": "https://blog.naver.com/park13901/224492556004"
+  },
+  {
+   "from_": "땅찾아삼만리",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "생애최초 취득세 감면 개정",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/reviewhy/224536281019"
+  },
+  {
+   "from_": "땅찾아삼만리",
+   "to": "행정안전부",
+   "rel": "mentions",
+   "issue": "생애최초 취득세 감면 개정",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/reviewhy/224536281019"
   }
  ],
  "totals": {
-  "posts": 6315,
+  "posts": 6335,
   "channels": 12,
   "collecting": 5,
-  "edges": 5793,
-  "generatedAt": "2027-01-02 21:54 KST",
-  "last_delta_note": "2027-01-02 21:54 KST {'naver_blog': 20} 신규 20건, 언급간선 +38, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 5824,
+  "generatedAt": "2027-01-02 22:54 KST",
+  "last_delta_note": "2027-01-02 22:54 KST {'naver_blog': 20} 신규 20건, 언급간선 +31, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
