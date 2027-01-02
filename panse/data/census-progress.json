@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 11:54 KST",
+ "generatedAt": "2027-01-02 12:54 KST",
  "orgsTotal": 13235,
  "websiteHeld": 4445,
  "status": {
@@ -5242,5 +5242,29 @@
   "note": "C 중복 3쌍(1053/13030·1162/11553·1090/10827) 병합 13,238→13,235, keep=1053·1162·1090. census websiteHeld 장부 계산 4,445. 잔여 중복 후보 C5·D78 pending(dup-candidates-95.csv).",
   "approval_pending": 0,
   "new_hosts_this_batch": 0
+ },
+ "swarm1254_0102": {
+  "org_hosts": 3,
+  "org_hosts_attempted": 3,
+  "org_hosts_succeeded": 2,
+  "org_candidate_rows": 31,
+  "org_date_empty": 19,
+  "social_delta": 20,
+  "social_total": 6135,
+  "social_candidates": 183,
+  "social_rejected": 163,
+  "govkol_delta": 20,
+  "govkol_total": 4411,
+  "approval_pending": 0,
+  "new_hosts": 3,
+  "six_pair_delta": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "note": "주소확보 3곳 시도(rank9850·9851·9852, 성공2, 후보31 date빈칸19, 승격 없음, 다음 rank9853 한국민간투자학회). 분모 13235, 완료91·주소확보3696·심층부분483, websiteHeld 장부계산 4445. 정부KOL +20 김동로 경북대 상주캠퍼스총괄본부 행정지원부장부터 오미순 국세청까지(다음 이상걸 국세청, 국세청 구간 기존 전수 중복 가능성 이름 대조 필요). 소셜 +20 youtube20 후보183 중 163 제외, 수집중5·막힘7."
  }
 }
