@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02 14:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 14:54 KST 델타 +20건 병합(6155→6175), 언급간선 +37, 수집중 5채널·막힘 7채널.",
+ "generatedAt": "2027-01-02 15:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 15:54 KST 델타 +20건 병합(6175→6195), 언급간선 +42, 수집중 5채널·막힘 7채널.",
  "channels": [
   {
    "id": "x",
@@ -54,7 +54,7 @@
    "id": "naver_blog",
    "name": "네이버 블로그",
    "status": "collecting_index",
-   "collected": 50,
+   "collected": 70,
    "method": "공개 검색 색인(site:blog.naver.com), 날짜 미확인분 빈칸, 플랫폼 전체량 아님. 네이버 검색 API 키 있으면 전수 확장",
    "lawful": "공개 게시물, RSS·검색 API"
   },
@@ -5904,17 +5904,19 @@
   },
   {
    "issue": "노동/최저임금",
-   "posts": 17,
+   "posts": 20,
    "platforms": {
     "threads": 4,
     "facebook": 3,
-    "instagram": 10
+    "instagram": 10,
+    "naver_blog": 3
    },
    "stance": {
     "우려": 6,
     "해설": 9,
     "반대": 1,
-    "찬성": 1
+    "찬성": 1,
+    "explain": 3
    },
    "likes_known": 5694,
    "comments_known": 2614,
@@ -9286,6 +9288,214 @@
    },
    "stance": {
     "explain": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "공정거래/기업결합",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "소비자/숙박 환불기준",
+   "posts": 2,
+   "platforms": {
+    "naver_blog": 2
+   },
+   "stance": {
+    "explain": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "공정거래/과징금 소송",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "소비자/상품권 표준약관",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "금융/DSR 대출규제",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "세법/가상자산 과세",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "금융/AI 에이전트 규제샌드박스",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "금융/코스닥 상장폐지 기준",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "개인정보/AI 안내서",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "개인정보/안전조치 의무",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "노동/산업안전 규제",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "환경/종이팩 분리배출",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "농업/농지은행 임대수탁",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "금융/주택연금",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "금융/고빈도매매 규제",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "제도/2027 달라지는 것",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -115496,6 +115706,368 @@
    ],
    "checked": "2027-01-02",
    "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-1554swarm-001",
+   "issue": "공정거래/기업결합",
+   "platform": "naver_blog",
+   "author": "seulnsol",
+   "date": null,
+   "title": "“결국 무산됐다” 네이버·두나무 합병 불허 결정, K-핀테크 시장과 관련주 향방은?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/seulnsol/224538686821",
+   "mentions": [
+    "공정거래위원회",
+    "네이버파이낸셜",
+    "두나무"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 공정위 전원회의 2026-12-30, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1554swarm-002",
+   "issue": "소비자/숙박 환불기준",
+   "platform": "naver_blog",
+   "author": "zinnzip",
+   "date": null,
+   "title": "숙박 예약 일방 취소하면 2배 배상? 호텔·펜션 환불 기준 알아보기",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/zinnzip/224533498837",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 행정예고 2026-11-13~12-03, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1554swarm-003",
+   "issue": "공정거래/과징금 소송",
+   "platform": "naver_blog",
+   "author": "wkddod",
+   "date": null,
+   "title": "헌법재판소, 재판소원 도입 이후 첫 대법원 판결 취소… 재판관 전원일치 인용 결정",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/wkddod/224529098187",
+   "mentions": [
+    "헌법재판소",
+    "대법원",
+    "녹십자",
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 결정 2026-12-23, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1554swarm-004",
+   "issue": "소비자/숙박 환불기준",
+   "platform": "naver_blog",
+   "author": "cappuccino-moment",
+   "date": null,
+   "title": "호텔 예약 취소당했다면? 12월 31일부터 숙박비 200% 배상받는 조건과 신청 방법",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/cappuccino-moment/224536006633",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 발표 2026-12-28·시행 2026-12-31, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1554swarm-005",
+   "issue": "소비자/상품권 표준약관",
+   "platform": "naver_blog",
+   "author": "생활경제 연구원",
+   "date": "2026-12-25",
+   "title": "기프티콘 추가금 2000원 냈다면, 돌려받을 수 있을까?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/lifeecon_note/224530192667",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-25 명시)"
+  },
+  {
+   "id": "delta-1554swarm-006",
+   "issue": "노동/최저임금",
+   "platform": "naver_blog",
+   "author": "호두",
+   "date": null,
+   "title": "2027 최저임금 10,700원, 주휴수당 포함 시급 12,840원",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/jypji0213/224539202533",
+   "mentions": [
+    "최저임금위원회",
+    "고용노동부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 2026-12-31 확인 기준, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1554swarm-007",
+   "issue": "노동/최저임금",
+   "platform": "naver_blog",
+   "author": "modeon_kr",
+   "date": null,
+   "title": "2027 최저임금 월급 2,236,300원 | 최저임금 계산 방법과 식대 포함 기준, 신고 방법",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/modeon_kr/224533344657",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 기준일 2026-12-28, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1554swarm-008",
+   "issue": "노동/최저임금",
+   "platform": "naver_blog",
+   "author": "잘살림",
+   "date": "2026-11-26",
+   "title": "2027 최저시급 월급, 주 15시간이면 83만원대",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/jalsalim/224493790787",
+   "mentions": [
+    "최저임금위원회",
+    "고용노동부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-11-26 명시)"
+  },
+  {
+   "id": "delta-1554swarm-009",
+   "issue": "금융/DSR 대출규제",
+   "platform": "naver_blog",
+   "author": "행운둥빠",
+   "date": "2026-12-31",
+   "title": "당첨됐는데 입주하는 날 1억 9,000만 원이 모자란다? 중도금대출만 믿으면 생기는 일",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/khbcta/224538676273",
+   "mentions": [
+    "금융위원회",
+    "새마을금고"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-1554swarm-010",
+   "issue": "세법/가상자산 과세",
+   "platform": "naver_blog",
+   "author": "p-c-j",
+   "date": null,
+   "title": "2027년 달라지는 제도 총정리｜최저임금·출산지원·국민연금·연말정산 한눈에",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/p-c-j/224536663145",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 2026-12-30까지 공개 자료 기준, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1554swarm-011",
+   "issue": "금융/AI 에이전트 규제샌드박스",
+   "platform": "naver_blog",
+   "author": "sunone2019",
+   "date": null,
+   "title": "쇼핑은 AI, 결제는 은행 AI…금융권 AI 에이전트 실증과 '사번 받는 AI 직원'의 현실",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/sunone2019/224537272365",
+   "mentions": [
+    "금융위원회",
+    "금융결제원",
+    "동원그룹"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 2026-12-30 밤 기준, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1554swarm-012",
+   "issue": "금융/코스닥 상장폐지 기준",
+   "platform": "naver_blog",
+   "author": "startpoint22",
+   "date": null,
+   "title": "2027년 코스닥 상장폐지 기준, 시가총액 300억 미만인 내주식도 휴지조각 될까?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/startpoint22/224538729824",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 날짜 미확인)"
+  },
+  {
+   "id": "delta-1554swarm-013",
+   "issue": "개인정보/AI 안내서",
+   "platform": "naver_blog",
+   "author": "postgresql",
+   "date": null,
+   "title": "AI 비서 개인정보 안전할까? 개보위 에이전틱 AI 안내서 핵심 4가지 (개발자 실무 체크리스트)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/postgresql/224535029667",
+   "mentions": [
+    "개인정보보호위원회",
+    "SKT",
+    "카카오",
+    "KT"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 안내서 발간 2026-12-28, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1554swarm-014",
+   "issue": "개인정보/안전조치 의무",
+   "platform": "naver_blog",
+   "author": "박재억 행정사",
+   "date": "2026-12-30",
+   "title": "뚫리더라도 새어나가지 않게: 최소권한·대량조회 통제·암호화 점검 포인트",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/parkeok/224527950791",
+   "mentions": [
+    "개인정보보호위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-30 명시)"
+  },
+  {
+   "id": "delta-1554swarm-015",
+   "issue": "노동/산업안전 규제",
+   "platform": "naver_blog",
+   "author": "firerisk",
+   "date": "2026-12-31",
+   "title": "2026년 산업안전의 결산",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/firerisk/224538309810",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 본문 말미 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-1554swarm-016",
+   "issue": "환경/종이팩 분리배출",
+   "platform": "naver_blog",
+   "author": "모모",
+   "date": "2026-12-31",
+   "title": "우유팩 버릴 때 과태료 30만원? 정부가 직접 밝힌 사실",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/sk31270/224538013632",
+   "mentions": [
+    "기후에너지환경부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-1554swarm-017",
+   "issue": "농업/농지은행 임대수탁",
+   "platform": "naver_blog",
+   "author": "호두엄마",
+   "date": "2026-12-29",
+   "title": "농지은행 임대수탁 맡기면 손해일까, 수수료 0%와 핵심 질문 5가지",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/wonla233/224534681415",
+   "mentions": [
+    "한국농어촌공사",
+    "농림축산식품부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-29 명시)"
+  },
+  {
+   "id": "delta-1554swarm-018",
+   "issue": "금융/주택연금",
+   "platform": "naver_blog",
+   "author": "todays-wave",
+   "date": null,
+   "title": "주택연금 수령액 월 127만 원, 가입 후 수입 41% 늘고 2027년 달라지는 점은?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/todays-wave/224525222070",
+   "mentions": [
+    "국토교통부",
+    "금융위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 날짜 미확인)"
+  },
+  {
+   "id": "delta-1554swarm-019",
+   "issue": "금융/고빈도매매 규제",
+   "platform": "naver_blog",
+   "author": "AI NAVY",
+   "date": null,
+   "title": "[AI가 바꾼 주식시장] 고빈도 매매(HFT)의 실체와 개인 투자자가 살아남는 방어 전략",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/navy3124/224467227984",
+   "mentions": [
+    "금융위원회",
+    "금감원",
+    "한국거래소"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 날짜 미확인)"
+  },
+  {
+   "id": "delta-1554swarm-020",
+   "issue": "제도/2027 달라지는 것",
+   "platform": "naver_blog",
+   "author": "kkk_ban_log",
+   "date": null,
+   "title": "2027년 달라지는 것 총정리, 월급·세금·복지 10가지!",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/kkk_ban_log/224532344848",
+   "mentions": [
+    "고용노동부",
+    "보건복지부",
+    "국세청",
+    "기획재정부",
+    "금융위원회",
+    "한국전력"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 날짜 미확인)"
   }
  ],
  "edges": [
@@ -164933,7 +165505,7 @@
    "rel": "mentions",
    "issue": "세법/소득세",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/namchi/224536105118"
   },
   {
@@ -164969,7 +165541,7 @@
    "rel": "mentions",
    "issue": "금융/실손보험",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/miso1004_365/224539074214"
   },
   {
@@ -164978,7 +165550,7 @@
    "rel": "mentions",
    "issue": "금융/실손보험",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/miso1004_365/224539074214"
   },
   {
@@ -164987,7 +165559,7 @@
    "rel": "mentions",
    "issue": "금융/실손보험",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/miso1004_365/224539074214"
   },
   {
@@ -165005,7 +165577,7 @@
    "rel": "mentions",
    "issue": "의료/간호법",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/mojito2024/224534845555"
   },
   {
@@ -165014,7 +165586,7 @@
    "rel": "mentions",
    "issue": "식품/식품위생법",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/choweolhjs/224529357253"
   },
   {
@@ -165023,7 +165595,7 @@
    "rel": "mentions",
    "issue": "환경/전기차 보조금",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/vandalnote1/224535752786"
   },
   {
@@ -165032,7 +165604,7 @@
    "rel": "mentions",
    "issue": "세법/자동차세",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/ttoni_note/224538581636"
   },
   {
@@ -165041,7 +165613,7 @@
    "rel": "mentions",
    "issue": "환경/전기차 보조금",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/yongyangje/224537821996"
   },
   {
@@ -165050,7 +165622,7 @@
    "rel": "mentions",
    "issue": "교육/사교육비",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/hakgunnote/224537355370"
   },
   {
@@ -165059,7 +165631,7 @@
    "rel": "mentions",
    "issue": "교육/사교육비",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/hakgunnote/224537355370"
   },
   {
@@ -165068,7 +165640,7 @@
    "rel": "mentions",
    "issue": "AI/교육 지원",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/lym3848/224533307531"
   },
   {
@@ -165077,7 +165649,7 @@
    "rel": "mentions",
    "issue": "AI/교육 지원",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/lym3848/224533307531"
   },
   {
@@ -165086,7 +165658,7 @@
    "rel": "mentions",
    "issue": "AI/교육 지원",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/lym3848/224533307531"
   },
   {
@@ -165095,7 +165667,7 @@
    "rel": "mentions",
    "issue": "AI/교육 지원",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/lym3848/224533307531"
   },
   {
@@ -165104,7 +165676,7 @@
    "rel": "mentions",
    "issue": "AI/교육 지원",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/lym3848/224533307531"
   },
   {
@@ -165113,7 +165685,7 @@
    "rel": "mentions",
    "issue": "노동/국민역량계좌",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/kdsman96/224535856051"
   },
   {
@@ -165122,7 +165694,7 @@
    "rel": "mentions",
    "issue": "노동/국민역량계좌",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/kdsman96/224535856051"
   },
   {
@@ -165131,7 +165703,7 @@
    "rel": "mentions",
    "issue": "노동/국민역량계좌",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/lumennotes/224530871239"
   },
   {
@@ -165140,7 +165712,7 @@
    "rel": "mentions",
    "issue": "노동/국민역량계좌",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/lumennotes/224530871239"
   },
   {
@@ -165149,7 +165721,7 @@
    "rel": "mentions",
    "issue": "개인정보/대학 보안",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/hampi2/224539403060"
   },
   {
@@ -165158,7 +165730,7 @@
    "rel": "mentions",
    "issue": "개인정보/대학 보안",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/hampi2/224539403060"
   },
   {
@@ -165167,7 +165739,7 @@
    "rel": "mentions",
    "issue": "개인정보/대학 보안",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/hampi2/224539403060"
   },
   {
@@ -165176,7 +165748,7 @@
    "rel": "mentions",
    "issue": "개인정보/대학 보안",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/hampi2/224539403060"
   },
   {
@@ -165185,7 +165757,7 @@
    "rel": "mentions",
    "issue": "개인정보/대학 보안",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/hampi2/224539403060"
   },
   {
@@ -165259,14 +165831,392 @@
    "platform": "naver_blog",
    "date": "2026-12-31",
    "url": "https://blog.naver.com/naeil5060/224537934324"
+  },
+  {
+   "from_": "seulnsol",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "공정거래/기업결합",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/seulnsol/224538686821"
+  },
+  {
+   "from_": "seulnsol",
+   "to": "네이버파이낸셜",
+   "rel": "mentions",
+   "issue": "공정거래/기업결합",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/seulnsol/224538686821"
+  },
+  {
+   "from_": "seulnsol",
+   "to": "두나무",
+   "rel": "mentions",
+   "issue": "공정거래/기업결합",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/seulnsol/224538686821"
+  },
+  {
+   "from_": "zinnzip",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "소비자/숙박 환불기준",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/zinnzip/224533498837"
+  },
+  {
+   "from_": "wkddod",
+   "to": "헌법재판소",
+   "rel": "mentions",
+   "issue": "공정거래/과징금 소송",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/wkddod/224529098187"
+  },
+  {
+   "from_": "wkddod",
+   "to": "대법원",
+   "rel": "mentions",
+   "issue": "공정거래/과징금 소송",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/wkddod/224529098187"
+  },
+  {
+   "from_": "wkddod",
+   "to": "녹십자",
+   "rel": "mentions",
+   "issue": "공정거래/과징금 소송",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/wkddod/224529098187"
+  },
+  {
+   "from_": "wkddod",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "공정거래/과징금 소송",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/wkddod/224529098187"
+  },
+  {
+   "from_": "cappuccino-moment",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "소비자/숙박 환불기준",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/cappuccino-moment/224536006633"
+  },
+  {
+   "from_": "생활경제 연구원",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "소비자/상품권 표준약관",
+   "platform": "naver_blog",
+   "date": "2026-12-25",
+   "url": "https://blog.naver.com/lifeecon_note/224530192667"
+  },
+  {
+   "from_": "호두",
+   "to": "최저임금위원회",
+   "rel": "mentions",
+   "issue": "노동/최저임금",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/jypji0213/224539202533"
+  },
+  {
+   "from_": "호두",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노동/최저임금",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/jypji0213/224539202533"
+  },
+  {
+   "from_": "modeon_kr",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노동/최저임금",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/modeon_kr/224533344657"
+  },
+  {
+   "from_": "잘살림",
+   "to": "최저임금위원회",
+   "rel": "mentions",
+   "issue": "노동/최저임금",
+   "platform": "naver_blog",
+   "date": "2026-11-26",
+   "url": "https://blog.naver.com/jalsalim/224493790787"
+  },
+  {
+   "from_": "잘살림",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노동/최저임금",
+   "platform": "naver_blog",
+   "date": "2026-11-26",
+   "url": "https://blog.naver.com/jalsalim/224493790787"
+  },
+  {
+   "from_": "행운둥빠",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "금융/DSR 대출규제",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/khbcta/224538676273"
+  },
+  {
+   "from_": "행운둥빠",
+   "to": "새마을금고",
+   "rel": "mentions",
+   "issue": "금융/DSR 대출규제",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/khbcta/224538676273"
+  },
+  {
+   "from_": "p-c-j",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "세법/가상자산 과세",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/p-c-j/224536663145"
+  },
+  {
+   "from_": "sunone2019",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "금융/AI 에이전트 규제샌드박스",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/sunone2019/224537272365"
+  },
+  {
+   "from_": "sunone2019",
+   "to": "금융결제원",
+   "rel": "mentions",
+   "issue": "금융/AI 에이전트 규제샌드박스",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/sunone2019/224537272365"
+  },
+  {
+   "from_": "sunone2019",
+   "to": "동원그룹",
+   "rel": "mentions",
+   "issue": "금융/AI 에이전트 규제샌드박스",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/sunone2019/224537272365"
+  },
+  {
+   "from_": "startpoint22",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "금융/코스닥 상장폐지 기준",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/startpoint22/224538729824"
+  },
+  {
+   "from_": "postgresql",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/AI 안내서",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/postgresql/224535029667"
+  },
+  {
+   "from_": "postgresql",
+   "to": "SKT",
+   "rel": "mentions",
+   "issue": "개인정보/AI 안내서",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/postgresql/224535029667"
+  },
+  {
+   "from_": "postgresql",
+   "to": "카카오",
+   "rel": "mentions",
+   "issue": "개인정보/AI 안내서",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/postgresql/224535029667"
+  },
+  {
+   "from_": "postgresql",
+   "to": "KT",
+   "rel": "mentions",
+   "issue": "개인정보/AI 안내서",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/postgresql/224535029667"
+  },
+  {
+   "from_": "박재억 행정사",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/안전조치 의무",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/parkeok/224527950791"
+  },
+  {
+   "from_": "firerisk",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노동/산업안전 규제",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/firerisk/224538309810"
+  },
+  {
+   "from_": "모모",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "환경/종이팩 분리배출",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/sk31270/224538013632"
+  },
+  {
+   "from_": "호두엄마",
+   "to": "한국농어촌공사",
+   "rel": "mentions",
+   "issue": "농업/농지은행 임대수탁",
+   "platform": "naver_blog",
+   "date": "2026-12-29",
+   "url": "https://blog.naver.com/wonla233/224534681415"
+  },
+  {
+   "from_": "호두엄마",
+   "to": "농림축산식품부",
+   "rel": "mentions",
+   "issue": "농업/농지은행 임대수탁",
+   "platform": "naver_blog",
+   "date": "2026-12-29",
+   "url": "https://blog.naver.com/wonla233/224534681415"
+  },
+  {
+   "from_": "todays-wave",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "금융/주택연금",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/todays-wave/224525222070"
+  },
+  {
+   "from_": "todays-wave",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "금융/주택연금",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/todays-wave/224525222070"
+  },
+  {
+   "from_": "AI NAVY",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "금융/고빈도매매 규제",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/navy3124/224467227984"
+  },
+  {
+   "from_": "AI NAVY",
+   "to": "금감원",
+   "rel": "mentions",
+   "issue": "금융/고빈도매매 규제",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/navy3124/224467227984"
+  },
+  {
+   "from_": "AI NAVY",
+   "to": "한국거래소",
+   "rel": "mentions",
+   "issue": "금융/고빈도매매 규제",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/navy3124/224467227984"
+  },
+  {
+   "from_": "kkk_ban_log",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "제도/2027 달라지는 것",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/kkk_ban_log/224532344848"
+  },
+  {
+   "from_": "kkk_ban_log",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "제도/2027 달라지는 것",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/kkk_ban_log/224532344848"
+  },
+  {
+   "from_": "kkk_ban_log",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "제도/2027 달라지는 것",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/kkk_ban_log/224532344848"
+  },
+  {
+   "from_": "kkk_ban_log",
+   "to": "기획재정부",
+   "rel": "mentions",
+   "issue": "제도/2027 달라지는 것",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/kkk_ban_log/224532344848"
+  },
+  {
+   "from_": "kkk_ban_log",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "제도/2027 달라지는 것",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/kkk_ban_log/224532344848"
+  },
+  {
+   "from_": "kkk_ban_log",
+   "to": "한국전력",
+   "rel": "mentions",
+   "issue": "제도/2027 달라지는 것",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/kkk_ban_log/224532344848"
   }
  ],
  "totals": {
-  "posts": 6175,
+  "posts": 6195,
   "channels": 12,
   "collecting": 5,
-  "edges": 5529,
-  "generatedAt": "2027-01-02 14:54 KST",
-  "last_delta_note": "2027-01-02 14:54 KST {'naver_blog': 20} 신규 20건, 언급간선 +37, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 5571,
+  "generatedAt": "2027-01-02 15:54 KST",
+  "last_delta_note": "2027-01-02 15:54 KST {'naver_blog': 20} 신규 20건, 언급간선 +42, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
