@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 17:54 KST",
+ "generatedAt": "2027-01-02 18:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2337,6 +2337,15 @@
   "hosts_succeeded": 2,
   "edge_candidate_rows": 12,
   "date_empty": 9,
+  "live_edges_delta": 0
+ },
+ "hostCensus1854_0102": {
+  "note": "주소확보 층 3곳 시도: rank9870 한국치과교정연구회 kori.or.kr 성공 후보2행(공지·행사 일정 불러오는 중이라 제목·날짜 미확인), 9871 한국컴퓨터게임학회 kscg.info 성공 후보4행, 9872 한국컴퓨터그래픽스학회 cg-korea.org 성공 후보4행. 후보 총10행 date빈칸7, 호스트당 1회 재접속 없음, JAMS 제외. 게시판 분모 미확인, 완료 아님. 다음 rank9873 한국해양생명과학회. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "hosts_succeeded": 3,
+  "edge_candidate_rows": 10,
+  "date_empty": 7,
   "live_edges_delta": 0
  }
 }
