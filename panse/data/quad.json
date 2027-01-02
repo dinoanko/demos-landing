@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 08:54 KST",
+ "generatedAt": "2027-01-02 09:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2256,6 +2256,15 @@
   "hosts_succeeded": 2,
   "edge_candidate_rows": 11,
   "date_empty": 2,
+  "live_edges_delta": 0
+ },
+ "hostCensus0954_0102": {
+  "note": "주소확보 층 3곳 시도: rank9837 한국U-City학회 ucity24.com 접속실패, 9840 한국경관협의회 kolanco.or.kr 접속성공, 9842 한국공기업학회 www.kspe.re.kr 추출실패(호스트당 1회, 재접속 없음, JAMS 제외, 9838·9839·9841 대기·웹사이트 없음 건너뜀). 게시판 분모 미확인이라 완료로 세지 않음. 후보 7행 date빈칸 1, 승격 게이트 미충족이라 본간선 미반영. 다음 비-JAMS rank9843 한국교육녹색환경연구원. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "hosts_succeeded": 1,
+  "edge_candidate_rows": 7,
+  "date_empty": 1,
   "live_edges_delta": 0
  }
 }
