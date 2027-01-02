@@ -172,12 +172,16 @@ def main():
         f"아니다(예: rank8609 꿈드래장애인협회 장부 주소는 동명 쇼핑몰로 분리 확인). 그래서 일괄 채우지 "
         f"않고, 호스트당 대표 1페이지 직접 GET 제목/본문 대조를 통과한 곳만 website를 반영한다"
         f"(검색 색인 제목은 스크리닝 전용, 커밋 근거 아님). "
-        f"표기 중복 A+B 7쌍은 2027-01-01 22:54, C 131/171은 2027-01-02 09:54, "
-        f"C 10859/12254는 2027-01-02 10:54, C 1053/13030·1162/11553·1090/10827은 "
-        f"2027-01-02 11:54 병합 완료(13,247→13,240→13,239→13,238→{n_orgs:,}), "
+        f"중복 후보 95쌍 중 {dup_status.get('merged', 0)}쌍 병합 완료"
+        f"(panse/data/dup-candidates-95.csv status=merged 계산값, 현재 분모 {n_orgs:,}), "
         f"잔여 중복 후보 C {dup_c_pending}쌍·D {dup_d_pending}쌍"
-        f"(panse/data/dup-candidates-95.csv status=pending 계산값)은 호스트 GET·등록부 대조 뒤 병합한다. "
-        f"orgnet-index totalOrgs는 옛 분모이며 중복 병합 후 재계산 예정(병합 전 재생성 금지).")
+        f"(status=pending 계산값)은 호스트 GET·등록부 대조 뒤 병합한다. "
+        f"orgnet-index는 2027-01-02 21:54 일괄 재생성(totalOrgs 13,226) 이후 병합분만큼 분모와 "
+        f"차이 날 수 있으며, 병합마다 재생성하지 않고 다음 일괄 재생성 때 맞춘다.")
+    meta["orgsDenominatorNote"] = (
+        f"{stamp}meta 재생성: counts.orgs는 단체 분모 {n_orgs:,}"
+        f"(orgs.json 행수=census orgsTotal 대조 통과). "
+        f"meta 나머지 counts는 2026-12-25 스냅샷 값 그대로이며 같은 시점으로 읽으면 안 됨.")
     meta["metaRegenNote"] = (
         f"{stamp}panse/scripts/regen_meta.py 실행: counts.orgs/orgsWithWebsite/orgsVerifDone/"
         f"censusWebsiteHeld와 두 노트를 orgs.json 행·census·social에서 재계산, 3중 대조 전부 통과. "
