@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02 16:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 16:54 KST 델타 +20건 병합(6195→6215), 언급간선 +42, 수집중 5채널·막힘 7채널.",
+ "generatedAt": "2027-01-02 17:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 17:54 KST 델타 +20건 병합(6215→6235), 언급간선 +41, 수집중 5채널·막힘 7채널.",
  "channels": [
   {
    "id": "x",
@@ -54,7 +54,7 @@
    "id": "naver_blog",
    "name": "네이버 블로그",
    "status": "collecting_index",
-   "collected": 90,
+   "collected": 110,
    "method": "공개 검색 색인(site:blog.naver.com), 날짜 미확인분 빈칸, 플랫폼 전체량 아님. 네이버 검색 API 키 있으면 전수 확장",
    "lawful": "공개 게시물, RSS·검색 API"
   },
@@ -8970,12 +8970,13 @@
   },
   {
    "issue": "산업안전/중대재해",
-   "posts": 1,
+   "posts": 2,
    "platforms": {
-    "naver_blog": 1
+    "naver_blog": 2
    },
    "stance": {
-    "explain": 1
+    "explain": 1,
+    "concern": 1
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -9724,6 +9725,216 @@
   },
   {
    "issue": "보험/4대보험 요율",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "개인정보 유출/손해배상",
+   "posts": 2,
+   "platforms": {
+    "naver_blog": 2
+   },
+   "stance": {
+    "concern": 1,
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "의약품 규제 국제협력",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "금리인하요구권/금융소비자",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "전세대출 규제",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "소상공인 경영안정 바우처",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "노란봉투법/공공기관 이전",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "자본시장 불공정거래",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "식품 영양표시 규제",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "소비기한 표시제",
+   "posts": 2,
+   "platforms": {
+    "naver_blog": 2
+   },
+   "stance": {
+    "explain": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "공공기관 지방이전",
+   "posts": 2,
+   "platforms": {
+    "naver_blog": 2
+   },
+   "stance": {
+    "concern": 1,
+    "oppose": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "통신 해지 위약금",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "생활화학제품 안전",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "자동차보험 가입경력",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "법제처 사전검토/입법 지연",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "정부 R&D 과제/창업지원",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "소상공인 고용보험료 지원",
    "posts": 1,
    "platforms": {
     "naver_blog": 1
@@ -116662,6 +116873,367 @@
    ],
    "checked": "2027-01-02",
    "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-20 명시)"
+  },
+  {
+   "id": "delta-1754swarm-001",
+   "issue": "개인정보 유출/손해배상",
+   "platform": "naver_blog",
+   "author": "잘살림",
+   "date": "2026-11-25",
+   "title": "한전 개인정보 유출 조심!! 보상 이용권 꼭 등록",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/jalsalim/224491734092",
+   "mentions": [
+    "한전",
+    "개인정보 분쟁조정위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-11-25 명시)"
+  },
+  {
+   "id": "delta-1754swarm-002",
+   "issue": "개인정보 유출/손해배상",
+   "platform": "naver_blog",
+   "author": "allcostlab",
+   "date": "2026-12-17",
+   "title": "풀무원 개인정보 유출 확인 방법, 조회 대상과 보상 및 피해 예방 총정리",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/all-cost-lab/224520299312",
+   "mentions": [
+    "풀무원",
+    "개인정보분쟁조정위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-17 명시)"
+  },
+  {
+   "id": "delta-1754swarm-003",
+   "issue": "의약품 규제 국제협력",
+   "platform": "naver_blog",
+   "author": "식약지킴이",
+   "date": "2026-12-28",
+   "title": "[못다 한 이야기] 문을 두드리던 나라에서, 세계 규제의 방향을 함께 논의하는 나라로",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/kfdazzang/224533985114",
+   "mentions": [
+    "식약처",
+    "ICMRA"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-28 명시)"
+  },
+  {
+   "id": "delta-1754swarm-004",
+   "issue": "산업안전/중대재해",
+   "platform": "naver_blog",
+   "author": "코볼",
+   "date": "2026-12-18",
+   "title": "평택 위험물 창고 붕괴, 고립 노동자 2명 모두 사망 — 20m 선반이 무너진 22시간",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/hampi2/224521928174",
+   "mentions": [
+    "고용노동부",
+    "경기남부경찰청"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-18 명시)"
+  },
+  {
+   "id": "delta-1754swarm-005",
+   "issue": "금리인하요구권/금융소비자",
+   "platform": "naver_blog",
+   "author": "잘살림",
+   "date": "2026-12-16",
+   "title": "금리인하요구권 10건 중 8건 거절, 내 대출 종류부터",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/jalsalim/224518401859",
+   "mentions": [
+    "금융위원회",
+    "금융감독원",
+    "전국은행연합회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-16 명시)"
+  },
+  {
+   "id": "delta-1754swarm-006",
+   "issue": "전세대출 규제",
+   "platform": "naver_blog",
+   "author": "자산증식연구소",
+   "date": "2027-01-01",
+   "title": "1주택자 전세대출 1월 1일부터 제한, 만기 연장 가르는 실거주 기준",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/boostproperty/224538978261",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-1754swarm-007",
+   "issue": "소상공인 경영안정 바우처",
+   "platform": "naver_blog",
+   "author": "쓸모체크",
+   "date": "2026-12-14",
+   "title": "2026 소상공인 경영안정 바우처 25만원 신청방법｜12월 18일 마감·사용처·잔액조회",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/sseulmocheck/224512682769",
+   "mentions": [
+    "중소벤처기업부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-14 명시)"
+  },
+  {
+   "id": "delta-1754swarm-008",
+   "issue": "노란봉투법/공공기관 이전",
+   "platform": "naver_blog",
+   "author": "메이져에쓰",
+   "date": "2026-12-27",
+   "title": "노란봉투법, 한국은행이 왜 꺼내 들었을까? 뜻부터 파업 가능성까지",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/review_chang/224533066042",
+   "mentions": [
+    "한국은행",
+    "고용노동부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-27 명시)"
+  },
+  {
+   "id": "delta-1754swarm-009",
+   "issue": "자본시장 불공정거래",
+   "platform": "naver_blog",
+   "author": "나린",
+   "date": "2026-10-01",
+   "title": "알고 보니 5년 내내 벌어진 일…SKY 경영동아리 출신들이 개미들 뒤통수 친 방법",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/hkhan001/224428552170",
+   "mentions": [
+    "금융위원회",
+    "금융감독원",
+    "한국거래소"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-10-01 명시)"
+  },
+  {
+   "id": "delta-1754swarm-010",
+   "issue": "식품 영양표시 규제",
+   "platform": "naver_blog",
+   "author": "magsori8975",
+   "date": "2026-12-31",
+   "title": "치킨 영양성분 표시 2028년, 동네 치킨집도 대상일까?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/magsori8975/224537999948",
+   "mentions": [
+    "식품의약품안전처"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-1754swarm-011",
+   "issue": "소비기한 표시제",
+   "platform": "naver_blog",
+   "author": "율린이네식탁이야기",
+   "date": "2026-12-27",
+   "title": "케이크 소비기한, 상자는 내일까지인데 직원은 오늘까지라 했다면",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/fruit_stroy/224531230854",
+   "mentions": [
+    "식약처"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-27 명시)"
+  },
+  {
+   "id": "delta-1754swarm-012",
+   "issue": "소비기한 표시제",
+   "platform": "naver_blog",
+   "author": "편리하고 쉬운 생활",
+   "date": "2026-12-09",
+   "title": "베이컨 유통기한, 한 팩만 뜯고 나머지는 냉장고 문 쪽에 뒀다면 확인할 것",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/izzimkorea/224502674311",
+   "mentions": [
+    "식약처",
+    "한국식품산업협회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-09 명시)"
+  },
+  {
+   "id": "delta-1754swarm-013",
+   "issue": "공공기관 지방이전",
+   "platform": "naver_blog",
+   "author": "sprit4543",
+   "date": "2026-12-24",
+   "title": "한국은행 세종 이전 논란과 국정조사 쟁점",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/sprit4543/224529492622",
+   "mentions": [
+    "한국은행",
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-24 명시)"
+  },
+  {
+   "id": "delta-1754swarm-014",
+   "issue": "공공기관 지방이전",
+   "platform": "naver_blog",
+   "author": "뉴스지기",
+   "date": "2026-12-29",
+   "title": "“방해와 장애물이 너무 많다” 이재명 대통령, 설득하겠다더니 돌멩이까지 소환",
+   "stance": "oppose",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/lassa70/224534994774",
+   "mentions": [
+    "한국은행",
+    "국민의힘"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-29 명시)"
+  },
+  {
+   "id": "delta-1754swarm-015",
+   "issue": "통신 해지 위약금",
+   "platform": "naver_blog",
+   "author": "알뜰고구마",
+   "date": "2026-12-30",
+   "title": "인터넷 해지 위약금, 이사할 때 0원인 집은 따로 있어요",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/goguma_money/224535502687",
+   "mentions": [
+    "KT",
+    "SK브로드밴드",
+    "LG유플러스",
+    "방송통신위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-30 명시)"
+  },
+  {
+   "id": "delta-1754swarm-016",
+   "issue": "생활화학제품 안전",
+   "platform": "naver_blog",
+   "author": "노린네",
+   "date": "2026-12-25",
+   "title": "락스 청소 뒤 냄새가 오래 남을 때, 환기와 섞어 쓰지 않기부터 확인",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/kimcne75/224529063200",
+   "mentions": [
+    "한국소비자원",
+    "기후에너지환경부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-25 명시)"
+  },
+  {
+   "id": "delta-1754swarm-017",
+   "issue": "자동차보험 가입경력",
+   "platform": "naver_blog",
+   "author": "다 나에게 오라",
+   "date": "2026-12-03",
+   "title": "가족 차만 몰던 사람, 첫차 보험료 133만 원이 71만 원 되는 조건 (가입경력 인정·환급 총정리)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/happy_74_/224503281388",
+   "mentions": [
+    "금융감독원",
+    "보험개발원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-03 명시)"
+  },
+  {
+   "id": "delta-1754swarm-018",
+   "issue": "법제처 사전검토/입법 지연",
+   "platform": "naver_blog",
+   "author": "Petrucci",
+   "date": "2026-10-17",
+   "title": "[알고 보니] 법제처 사전검토 최장 120일까지, 처리 속도 방안은 왜 아직인가",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/psychy0096/224444901712",
+   "mentions": [
+    "법제처",
+    "식품의약품안전처",
+    "해양수산부",
+    "국토교통부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-10-17 명시)"
+  },
+  {
+   "id": "delta-1754swarm-019",
+   "issue": "정부 R&D 과제/창업지원",
+   "platform": "naver_blog",
+   "author": "emagnet",
+   "date": "2027-01-01",
+   "title": "정부과제 사업계획서 작성법, 공고 확인부터 협약까지 순서",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/e_magnet/224539041997",
+   "mentions": [
+    "중기부",
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-1754swarm-020",
+   "issue": "소상공인 고용보험료 지원",
+   "platform": "naver_blog",
+   "author": "아테나 그로스",
+   "date": "2026-12-31",
+   "title": "2026년 개업자는 25만 원 바우처 못 받나? 대신 내일(1/1) 열리는 고용보험료 50~80% 환급 정리",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/athenagrowth/224537725455",
+   "mentions": [
+    "중소벤처기업부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
   }
  ],
  "edges": [
@@ -166819,7 +167391,7 @@
    "rel": "mentions",
    "issue": "상가임대차/권리금 회수 보호",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/officey/224539221364"
   },
   {
@@ -166828,7 +167400,7 @@
    "rel": "mentions",
    "issue": "상가임대차/권리금 회수 보호",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/officey/224539221364"
   },
   {
@@ -166945,7 +167517,7 @@
    "rel": "mentions",
    "issue": "노동/고용보험 가입기준",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/navy2422/224539372338"
   },
   {
@@ -166954,7 +167526,7 @@
    "rel": "mentions",
    "issue": "노동/고용보험 가입기준",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/navy2422/224539372338"
   },
   {
@@ -166972,7 +167544,7 @@
    "rel": "mentions",
    "issue": "노동/육아기 근로시간",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/aldks8508/224469168139"
   },
   {
@@ -166981,7 +167553,7 @@
    "rel": "mentions",
    "issue": "노동/육아기 근로시간",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/aldks8508/224469168139"
   },
   {
@@ -166990,7 +167562,7 @@
    "rel": "mentions",
    "issue": "사법/성범죄 전건송치",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/arialaw/224523035535"
   },
   {
@@ -166999,7 +167571,7 @@
    "rel": "mentions",
    "issue": "사법/성범죄 전건송치",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/arialaw/224523035535"
   },
   {
@@ -167008,7 +167580,7 @@
    "rel": "mentions",
    "issue": "사법/성범죄 전건송치",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/arialaw/224523035535"
   },
   {
@@ -167017,7 +167589,7 @@
    "rel": "mentions",
    "issue": "디지털성범죄/불법사이트 근절 입법",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/junlee915/224528107339"
   },
   {
@@ -167026,7 +167598,7 @@
    "rel": "mentions",
    "issue": "디지털성범죄/불법사이트 근절 입법",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/junlee915/224528107339"
   },
   {
@@ -167062,7 +167634,7 @@
    "rel": "mentions",
    "issue": "세제/가업상속공제 개편",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/her00kr/224538137017"
   },
   {
@@ -167071,7 +167643,7 @@
    "rel": "mentions",
    "issue": "세제/가업상속공제 개편",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/her00kr/224538137017"
   },
   {
@@ -167080,7 +167652,7 @@
    "rel": "mentions",
    "issue": "세제/상속주식 평가 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/goldnstroy/224535919540"
   },
   {
@@ -167089,7 +167661,7 @@
    "rel": "mentions",
    "issue": "세제/상속주식 평가 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/goldnstroy/224535919540"
   },
   {
@@ -167098,7 +167670,7 @@
    "rel": "mentions",
    "issue": "세제/상속주식 평가 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/goldnstroy/224535919540"
   },
   {
@@ -167107,7 +167679,7 @@
    "rel": "mentions",
    "issue": "세제/상속주식 평가 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/goldnstroy/224535919540"
   },
   {
@@ -167116,7 +167688,7 @@
    "rel": "mentions",
    "issue": "세제/상속주식 평가 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/goldnstroy/224535919540"
   },
   {
@@ -167125,7 +167697,7 @@
    "rel": "mentions",
    "issue": "세제/상속주식 평가 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/goldnstroy/224535919540"
   },
   {
@@ -167152,7 +167724,7 @@
    "rel": "mentions",
    "issue": "제도/2027 세금·보험료",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/yckim4u/224539055933"
   },
   {
@@ -167161,7 +167733,7 @@
    "rel": "mentions",
    "issue": "제도/2027 세금·보험료",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/yckim4u/224539055933"
   },
   {
@@ -167181,14 +167753,383 @@
    "platform": "naver_blog",
    "date": "2026-12-20",
    "url": "https://blog.naver.com/min5issue/224523572941"
+  },
+  {
+   "from_": "잘살림",
+   "to": "한전",
+   "rel": "mentions",
+   "issue": "개인정보 유출/손해배상",
+   "platform": "naver_blog",
+   "date": "2026-11-25",
+   "url": "https://blog.naver.com/jalsalim/224491734092"
+  },
+  {
+   "from_": "잘살림",
+   "to": "개인정보 분쟁조정위원회",
+   "rel": "mentions",
+   "issue": "개인정보 유출/손해배상",
+   "platform": "naver_blog",
+   "date": "2026-11-25",
+   "url": "https://blog.naver.com/jalsalim/224491734092"
+  },
+  {
+   "from_": "allcostlab",
+   "to": "풀무원",
+   "rel": "mentions",
+   "issue": "개인정보 유출/손해배상",
+   "platform": "naver_blog",
+   "date": "2026-12-17",
+   "url": "https://blog.naver.com/all-cost-lab/224520299312"
+  },
+  {
+   "from_": "allcostlab",
+   "to": "개인정보분쟁조정위원회",
+   "rel": "mentions",
+   "issue": "개인정보 유출/손해배상",
+   "platform": "naver_blog",
+   "date": "2026-12-17",
+   "url": "https://blog.naver.com/all-cost-lab/224520299312"
+  },
+  {
+   "from_": "식약지킴이",
+   "to": "식약처",
+   "rel": "mentions",
+   "issue": "의약품 규제 국제협력",
+   "platform": "naver_blog",
+   "date": "2026-12-28",
+   "url": "https://blog.naver.com/kfdazzang/224533985114"
+  },
+  {
+   "from_": "식약지킴이",
+   "to": "ICMRA",
+   "rel": "mentions",
+   "issue": "의약품 규제 국제협력",
+   "platform": "naver_blog",
+   "date": "2026-12-28",
+   "url": "https://blog.naver.com/kfdazzang/224533985114"
+  },
+  {
+   "from_": "코볼",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "산업안전/중대재해",
+   "platform": "naver_blog",
+   "date": "2026-12-18",
+   "url": "https://blog.naver.com/hampi2/224521928174"
+  },
+  {
+   "from_": "코볼",
+   "to": "경기남부경찰청",
+   "rel": "mentions",
+   "issue": "산업안전/중대재해",
+   "platform": "naver_blog",
+   "date": "2026-12-18",
+   "url": "https://blog.naver.com/hampi2/224521928174"
+  },
+  {
+   "from_": "잘살림",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "금리인하요구권/금융소비자",
+   "platform": "naver_blog",
+   "date": "2026-12-16",
+   "url": "https://blog.naver.com/jalsalim/224518401859"
+  },
+  {
+   "from_": "잘살림",
+   "to": "금융감독원",
+   "rel": "mentions",
+   "issue": "금리인하요구권/금융소비자",
+   "platform": "naver_blog",
+   "date": "2026-12-16",
+   "url": "https://blog.naver.com/jalsalim/224518401859"
+  },
+  {
+   "from_": "잘살림",
+   "to": "전국은행연합회",
+   "rel": "mentions",
+   "issue": "금리인하요구권/금융소비자",
+   "platform": "naver_blog",
+   "date": "2026-12-16",
+   "url": "https://blog.naver.com/jalsalim/224518401859"
+  },
+  {
+   "from_": "자산증식연구소",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "전세대출 규제",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/boostproperty/224538978261"
+  },
+  {
+   "from_": "쓸모체크",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "소상공인 경영안정 바우처",
+   "platform": "naver_blog",
+   "date": "2026-12-14",
+   "url": "https://blog.naver.com/sseulmocheck/224512682769"
+  },
+  {
+   "from_": "메이져에쓰",
+   "to": "한국은행",
+   "rel": "mentions",
+   "issue": "노란봉투법/공공기관 이전",
+   "platform": "naver_blog",
+   "date": "2026-12-27",
+   "url": "https://blog.naver.com/review_chang/224533066042"
+  },
+  {
+   "from_": "메이져에쓰",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노란봉투법/공공기관 이전",
+   "platform": "naver_blog",
+   "date": "2026-12-27",
+   "url": "https://blog.naver.com/review_chang/224533066042"
+  },
+  {
+   "from_": "나린",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "자본시장 불공정거래",
+   "platform": "naver_blog",
+   "date": "2026-10-01",
+   "url": "https://blog.naver.com/hkhan001/224428552170"
+  },
+  {
+   "from_": "나린",
+   "to": "금융감독원",
+   "rel": "mentions",
+   "issue": "자본시장 불공정거래",
+   "platform": "naver_blog",
+   "date": "2026-10-01",
+   "url": "https://blog.naver.com/hkhan001/224428552170"
+  },
+  {
+   "from_": "나린",
+   "to": "한국거래소",
+   "rel": "mentions",
+   "issue": "자본시장 불공정거래",
+   "platform": "naver_blog",
+   "date": "2026-10-01",
+   "url": "https://blog.naver.com/hkhan001/224428552170"
+  },
+  {
+   "from_": "magsori8975",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "식품 영양표시 규제",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/magsori8975/224537999948"
+  },
+  {
+   "from_": "율린이네식탁이야기",
+   "to": "식약처",
+   "rel": "mentions",
+   "issue": "소비기한 표시제",
+   "platform": "naver_blog",
+   "date": "2026-12-27",
+   "url": "https://blog.naver.com/fruit_stroy/224531230854"
+  },
+  {
+   "from_": "편리하고 쉬운 생활",
+   "to": "식약처",
+   "rel": "mentions",
+   "issue": "소비기한 표시제",
+   "platform": "naver_blog",
+   "date": "2026-12-09",
+   "url": "https://blog.naver.com/izzimkorea/224502674311"
+  },
+  {
+   "from_": "편리하고 쉬운 생활",
+   "to": "한국식품산업협회",
+   "rel": "mentions",
+   "issue": "소비기한 표시제",
+   "platform": "naver_blog",
+   "date": "2026-12-09",
+   "url": "https://blog.naver.com/izzimkorea/224502674311"
+  },
+  {
+   "from_": "sprit4543",
+   "to": "한국은행",
+   "rel": "mentions",
+   "issue": "공공기관 지방이전",
+   "platform": "naver_blog",
+   "date": "2026-12-24",
+   "url": "https://blog.naver.com/sprit4543/224529492622"
+  },
+  {
+   "from_": "sprit4543",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "공공기관 지방이전",
+   "platform": "naver_blog",
+   "date": "2026-12-24",
+   "url": "https://blog.naver.com/sprit4543/224529492622"
+  },
+  {
+   "from_": "뉴스지기",
+   "to": "한국은행",
+   "rel": "mentions",
+   "issue": "공공기관 지방이전",
+   "platform": "naver_blog",
+   "date": "2026-12-29",
+   "url": "https://blog.naver.com/lassa70/224534994774"
+  },
+  {
+   "from_": "뉴스지기",
+   "to": "국민의힘",
+   "rel": "mentions",
+   "issue": "공공기관 지방이전",
+   "platform": "naver_blog",
+   "date": "2026-12-29",
+   "url": "https://blog.naver.com/lassa70/224534994774"
+  },
+  {
+   "from_": "알뜰고구마",
+   "to": "KT",
+   "rel": "mentions",
+   "issue": "통신 해지 위약금",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/goguma_money/224535502687"
+  },
+  {
+   "from_": "알뜰고구마",
+   "to": "SK브로드밴드",
+   "rel": "mentions",
+   "issue": "통신 해지 위약금",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/goguma_money/224535502687"
+  },
+  {
+   "from_": "알뜰고구마",
+   "to": "LG유플러스",
+   "rel": "mentions",
+   "issue": "통신 해지 위약금",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/goguma_money/224535502687"
+  },
+  {
+   "from_": "알뜰고구마",
+   "to": "방송통신위원회",
+   "rel": "mentions",
+   "issue": "통신 해지 위약금",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/goguma_money/224535502687"
+  },
+  {
+   "from_": "노린네",
+   "to": "한국소비자원",
+   "rel": "mentions",
+   "issue": "생활화학제품 안전",
+   "platform": "naver_blog",
+   "date": "2026-12-25",
+   "url": "https://blog.naver.com/kimcne75/224529063200"
+  },
+  {
+   "from_": "노린네",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "생활화학제품 안전",
+   "platform": "naver_blog",
+   "date": "2026-12-25",
+   "url": "https://blog.naver.com/kimcne75/224529063200"
+  },
+  {
+   "from_": "다 나에게 오라",
+   "to": "금융감독원",
+   "rel": "mentions",
+   "issue": "자동차보험 가입경력",
+   "platform": "naver_blog",
+   "date": "2026-12-03",
+   "url": "https://blog.naver.com/happy_74_/224503281388"
+  },
+  {
+   "from_": "다 나에게 오라",
+   "to": "보험개발원",
+   "rel": "mentions",
+   "issue": "자동차보험 가입경력",
+   "platform": "naver_blog",
+   "date": "2026-12-03",
+   "url": "https://blog.naver.com/happy_74_/224503281388"
+  },
+  {
+   "from_": "Petrucci",
+   "to": "법제처",
+   "rel": "mentions",
+   "issue": "법제처 사전검토/입법 지연",
+   "platform": "naver_blog",
+   "date": "2026-10-17",
+   "url": "https://blog.naver.com/psychy0096/224444901712"
+  },
+  {
+   "from_": "Petrucci",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "법제처 사전검토/입법 지연",
+   "platform": "naver_blog",
+   "date": "2026-10-17",
+   "url": "https://blog.naver.com/psychy0096/224444901712"
+  },
+  {
+   "from_": "Petrucci",
+   "to": "해양수산부",
+   "rel": "mentions",
+   "issue": "법제처 사전검토/입법 지연",
+   "platform": "naver_blog",
+   "date": "2026-10-17",
+   "url": "https://blog.naver.com/psychy0096/224444901712"
+  },
+  {
+   "from_": "Petrucci",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "법제처 사전검토/입법 지연",
+   "platform": "naver_blog",
+   "date": "2026-10-17",
+   "url": "https://blog.naver.com/psychy0096/224444901712"
+  },
+  {
+   "from_": "emagnet",
+   "to": "중기부",
+   "rel": "mentions",
+   "issue": "정부 R&D 과제/창업지원",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/e_magnet/224539041997"
+  },
+  {
+   "from_": "emagnet",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "정부 R&D 과제/창업지원",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/e_magnet/224539041997"
+  },
+  {
+   "from_": "아테나 그로스",
+   "to": "중소벤처기업부",
+   "rel": "mentions",
+   "issue": "소상공인 고용보험료 지원",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/athenagrowth/224537725455"
   }
  ],
  "totals": {
-  "posts": 6215,
+  "posts": 6235,
   "channels": 12,
   "collecting": 5,
-  "edges": 5613,
-  "generatedAt": "2027-01-02 16:54 KST",
-  "last_delta_note": "2027-01-02 16:54 KST {'naver_blog': 20} 신규 20건, 언급간선 +42, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 5654,
+  "generatedAt": "2027-01-02 17:54 KST",
+  "last_delta_note": "2027-01-02 17:54 KST {'naver_blog': 20} 신규 20건, 언급간선 +41, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
