@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02 20:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 20:54 KST 델타 +20건 병합(6275→6295), 언급간선 +34, 수집중 5채널·막힘 7채널.",
+ "generatedAt": "2027-01-02 21:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 21:54 KST 델타 +20건 병합(6295→6315), 언급간선 +38, 수집중 5채널·막힘 7채널.",
  "channels": [
   {
    "id": "x",
@@ -54,7 +54,7 @@
    "id": "naver_blog",
    "name": "네이버 블로그",
    "status": "collecting_index",
-   "collected": 170,
+   "collected": 190,
    "method": "공개 검색 색인(site:blog.naver.com), 날짜 미확인분 빈칸, 플랫폼 전체량 아님. 네이버 검색 API 키 있으면 전수 확장",
    "lawful": "공개 게시물, RSS·검색 API"
   },
@@ -10709,6 +10709,253 @@
    },
    "stance": {
     "support": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "조희대 대법원장 탄핵소추 규탄",
+   "posts": 2,
+   "platforms": {
+    "naver_blog": 2
+   },
+   "stance": {
+    "explain": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "홈플러스 영업 중단",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "만 나이·연 나이 기준",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "재건축·부동산 규제",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "소방공무원 보수·수당",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "CES 2027 한국 기업 수상",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "외국인 요양보호사 양성",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "CT 수가 인하",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "2027 주거급여",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "미리내집 장기전세주택",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "직장 내 성희롱 신고",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "알뜰폰 요금제",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "프랜차이즈 가격 비교",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "미대입시 실기",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "코스트코 겨울 상품 가격",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "미스터트롯4 응원투표",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "캡슐 커피머신 가격·스펙",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "AX 추진 전략",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "수능 국어 공부법",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -119059,6 +119306,362 @@
    ],
    "checked": "2027-01-02",
    "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-2154swarm-001",
+   "issue": "조희대 대법원장 탄핵소추 규탄",
+   "platform": "naver_blog",
+   "author": "노을산책",
+   "date": "2027-01-01",
+   "title": "조희대 대법원장 탄핵 규탄, 대학 85곳이 반대한 이유와 1월 8일 집회 일정",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/74ohbae/224539329089",
+   "mentions": [
+    "국회",
+    "헌법재판소",
+    "전국 대학 총학생회 공동행동",
+    "고려대학교"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2154swarm-002",
+   "issue": "홈플러스 영업 중단",
+   "platform": "naver_blog",
+   "author": "정국지기",
+   "date": "2026-11-26",
+   "title": "홈플러스 영업 중단, 67개 점포 27일부터 멈춘다…매입 자금 바닥",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/park13901/224492782065",
+   "mentions": [
+    "홈플러스"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-11-26 명시)"
+  },
+  {
+   "id": "delta-2154swarm-003",
+   "issue": "만 나이·연 나이 기준",
+   "platform": "naver_blog",
+   "author": "생활답",
+   "date": "2027-01-01",
+   "title": "2027년 1월 1일, 만 나이·연 나이·세는 나이 뭐가 바뀔까",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/yjh22884488/224539105075",
+   "mentions": [
+    "병무청"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2154swarm-004",
+   "issue": "조희대 대법원장 탄핵소추 규탄",
+   "platform": "naver_blog",
+   "author": "뉴스지기",
+   "date": "2026-12-30",
+   "title": "조희대 탄핵 규탄 대학 벌써 65곳…31일 전국 대학 대표들 다시 모인다",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/lassa70/224537319212",
+   "mentions": [
+    "국회",
+    "전국 대학 총학생회 공동행동",
+    "한국외국어대학교",
+    "전북대학교"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-30 명시)"
+  },
+  {
+   "id": "delta-2154swarm-005",
+   "issue": "재건축·부동산 규제",
+   "platform": "naver_blog",
+   "author": "위버",
+   "date": "2026-12-31",
+   "title": "도봉 창동 아파트｜84㎡ 8억7천, 창동주공18단지 재건축",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/we_ubermensch/224537268771",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-2154swarm-006",
+   "issue": "소방공무원 보수·수당",
+   "platform": "naver_blog",
+   "author": "savedesk",
+   "date": "2026-12-31",
+   "title": "\"목숨까지 걸었는데 꼴랑 15만 원 차이라니\" 2027 소방장 봉급표와 수당",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/savedesk/224537831631",
+   "mentions": [
+    "인사혁신처"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-2154swarm-007",
+   "issue": "CES 2027 한국 기업 수상",
+   "platform": "naver_blog",
+   "author": "Sunone",
+   "date": "2027-01-01",
+   "title": "슈올즈 AI 신발만이 아니다…CES 2027 한국 시니어 헬스케어 수상작 6곳 총정리",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/sunone2019/224539317147",
+   "mentions": [
+    "삼성전자",
+    "LG",
+    "현대모비스",
+    "미국소비자기술협회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2154swarm-008",
+   "issue": "외국인 요양보호사 양성",
+   "platform": "naver_blog",
+   "author": "실버브릿지",
+   "date": "2027-01-01",
+   "title": "외국인 요양보호사 수도권 쏠림·한국어 시험 장벽｜합격률 68.9%·21개 양성대학·2027년 변화",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/iu66885/224533933916",
+   "mentions": [
+    "국회미래연구원",
+    "한지아",
+    "보건복지부",
+    "한국보건의료인국가시험원",
+    "법무부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2154swarm-009",
+   "issue": "CT 수가 인하",
+   "platform": "naver_blog",
+   "author": "꿀팁러",
+   "date": "2027-01-01",
+   "title": "CT 비용, 2027년 1월부터 22% 인하 / 종합병원 복부 CT 내 몫 6만 6천 원 → 5만 2천 원, 검진 CT는 비급여 그대로",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/issue_n_tip/224539505597",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2154swarm-010",
+   "issue": "2027 주거급여",
+   "platform": "naver_blog",
+   "author": "모드온",
+   "date": "2027-01-01",
+   "title": "2027년 주거급여 금액, 서울 1인 월세 최대 38만 1,000원 | 조건과 신청방법",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/modeon_kr/224538992843",
+   "mentions": [
+    "국토교통부",
+    "보건복지부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2154swarm-011",
+   "issue": "미리내집 장기전세주택",
+   "platform": "naver_blog",
+   "author": "머니스토리텔링",
+   "date": "2026-12-27",
+   "title": "미리내집 9차 823세대, 새 단지 387세대 보증금이 전부 4억을 넘습니다(1월 4~6일 접수)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/moneystorytelling/224530425891",
+   "mentions": [
+    "서울특별시",
+    "국토교통부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-27 명시)"
+  },
+  {
+   "id": "delta-2154swarm-012",
+   "issue": "직장 내 성희롱 신고",
+   "platform": "naver_blog",
+   "author": "세돌이ㆍ현산",
+   "date": "2026-10-10",
+   "title": "30인 미만 사업장 성희롱 신고 57.9% \"10건 중 6건\" 쏟아진 이유",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/kch7055/224437498293",
+   "mentions": [
+    "고용노동부",
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-10-10 명시)"
+  },
+  {
+   "id": "delta-2154swarm-013",
+   "issue": "알뜰폰 요금제",
+   "platform": "naver_blog",
+   "author": "엘투케이",
+   "date": "2027-01-01",
+   "title": "알뜰폰 요금제 비교, 월 9,900원이 24개월 뒤엔 얼마일까? 2027 총액 계산",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/plansh/224539077336",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2154swarm-014",
+   "issue": "프랜차이즈 가격 비교",
+   "platform": "naver_blog",
+   "author": "얼리아빠",
+   "date": "2027-01-01",
+   "title": "이삭토스트 VS 에그드랍, 같은 햄치즈인데 아침 한 끼로 뭐가 다를까?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/jehnya0518/224538533420",
+   "mentions": [
+    "이삭토스트",
+    "에그드랍"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2154swarm-015",
+   "issue": "미대입시 실기",
+   "platform": "naver_blog",
+   "author": "홍대유니온미술학원",
+   "date": "2026-12-31",
+   "title": "2027 미대입시 결과에 만족하지 못한다면? 2028학년도 미대 합격을 위한 실기 선행! 이런 학생에게 추천합니다!!",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/uniondream/224538593677",
+   "mentions": [
+    "홍대유니온미술학원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-2154swarm-016",
+   "issue": "코스트코 겨울 상품 가격",
+   "platform": "naver_blog",
+   "author": "셀아",
+   "date": "2027-01-01",
+   "title": "코스트코 한파 장바구니 \"한 개당 250원\" 핫팩, 전기요 5가지",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/lululalaai/224538859356",
+   "mentions": [
+    "코스트코 코리아",
+    "락앤락"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2154swarm-017",
+   "issue": "미스터트롯4 응원투표",
+   "platform": "naver_blog",
+   "author": "IssueNTrend",
+   "date": "2027-01-01",
+   "title": "미스터트롯4 응원투표, 지금 열렸어요! (기간·방법·명단 48명)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/hot-issue-/224539564871",
+   "mentions": [
+    "TV조선",
+    "네이버",
+    "카카오"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2154swarm-018",
+   "issue": "캡슐 커피머신 가격·스펙",
+   "platform": "naver_blog",
+   "author": "피그말리온",
+   "date": "2027-01-01",
+   "title": "카누 바리스타 캡슐 커피머신 페블 블랙 99,000원, 20bar·1350W·700ml 스펙과 캡슐값·전기요금·솔직한 단점 5가지",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/kingyspred/224538014557",
+   "mentions": [
+    "네이버"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2154swarm-019",
+   "issue": "AX 추진 전략",
+   "platform": "naver_blog",
+   "author": "클별",
+   "date": "2026-12-15",
+   "title": "AX 추진 전략 설계 (2/2)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/aristar/224517270759",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-15 명시)"
+  },
+  {
+   "id": "delta-2154swarm-020",
+   "issue": "수능 국어 공부법",
+   "platform": "naver_blog",
+   "author": "정원사",
+   "date": "2026-12-28",
+   "title": "고등학교 국어 / 수능 국어 공부 방법 설명서",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/cpoem/224533125897",
+   "mentions": [
+    "구리고등학교"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-28 명시)"
   }
  ],
  "edges": [
@@ -170856,14 +171459,356 @@
    "platform": "naver_blog",
    "date": "2026-12-31",
    "url": "https://blog.naver.com/qkrgnsrms/224538670336"
+  },
+  {
+   "from_": "노을산책",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "조희대 대법원장 탄핵소추 규탄",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/74ohbae/224539329089"
+  },
+  {
+   "from_": "노을산책",
+   "to": "헌법재판소",
+   "rel": "mentions",
+   "issue": "조희대 대법원장 탄핵소추 규탄",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/74ohbae/224539329089"
+  },
+  {
+   "from_": "노을산책",
+   "to": "전국 대학 총학생회 공동행동",
+   "rel": "mentions",
+   "issue": "조희대 대법원장 탄핵소추 규탄",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/74ohbae/224539329089"
+  },
+  {
+   "from_": "노을산책",
+   "to": "고려대학교",
+   "rel": "mentions",
+   "issue": "조희대 대법원장 탄핵소추 규탄",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/74ohbae/224539329089"
+  },
+  {
+   "from_": "정국지기",
+   "to": "홈플러스",
+   "rel": "mentions",
+   "issue": "홈플러스 영업 중단",
+   "platform": "naver_blog",
+   "date": "2026-11-26",
+   "url": "https://blog.naver.com/park13901/224492782065"
+  },
+  {
+   "from_": "생활답",
+   "to": "병무청",
+   "rel": "mentions",
+   "issue": "만 나이·연 나이 기준",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/yjh22884488/224539105075"
+  },
+  {
+   "from_": "뉴스지기",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "조희대 대법원장 탄핵소추 규탄",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/lassa70/224537319212"
+  },
+  {
+   "from_": "뉴스지기",
+   "to": "전국 대학 총학생회 공동행동",
+   "rel": "mentions",
+   "issue": "조희대 대법원장 탄핵소추 규탄",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/lassa70/224537319212"
+  },
+  {
+   "from_": "뉴스지기",
+   "to": "한국외국어대학교",
+   "rel": "mentions",
+   "issue": "조희대 대법원장 탄핵소추 규탄",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/lassa70/224537319212"
+  },
+  {
+   "from_": "뉴스지기",
+   "to": "전북대학교",
+   "rel": "mentions",
+   "issue": "조희대 대법원장 탄핵소추 규탄",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/lassa70/224537319212"
+  },
+  {
+   "from_": "위버",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "재건축·부동산 규제",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/we_ubermensch/224537268771"
+  },
+  {
+   "from_": "savedesk",
+   "to": "인사혁신처",
+   "rel": "mentions",
+   "issue": "소방공무원 보수·수당",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/savedesk/224537831631"
+  },
+  {
+   "from_": "Sunone",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "CES 2027 한국 기업 수상",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/sunone2019/224539317147"
+  },
+  {
+   "from_": "Sunone",
+   "to": "LG",
+   "rel": "mentions",
+   "issue": "CES 2027 한국 기업 수상",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/sunone2019/224539317147"
+  },
+  {
+   "from_": "Sunone",
+   "to": "현대모비스",
+   "rel": "mentions",
+   "issue": "CES 2027 한국 기업 수상",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/sunone2019/224539317147"
+  },
+  {
+   "from_": "Sunone",
+   "to": "미국소비자기술협회",
+   "rel": "mentions",
+   "issue": "CES 2027 한국 기업 수상",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/sunone2019/224539317147"
+  },
+  {
+   "from_": "실버브릿지",
+   "to": "국회미래연구원",
+   "rel": "mentions",
+   "issue": "외국인 요양보호사 양성",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/iu66885/224533933916"
+  },
+  {
+   "from_": "실버브릿지",
+   "to": "한지아",
+   "rel": "mentions",
+   "issue": "외국인 요양보호사 양성",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/iu66885/224533933916"
+  },
+  {
+   "from_": "실버브릿지",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "외국인 요양보호사 양성",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/iu66885/224533933916"
+  },
+  {
+   "from_": "실버브릿지",
+   "to": "한국보건의료인국가시험원",
+   "rel": "mentions",
+   "issue": "외국인 요양보호사 양성",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/iu66885/224533933916"
+  },
+  {
+   "from_": "실버브릿지",
+   "to": "법무부",
+   "rel": "mentions",
+   "issue": "외국인 요양보호사 양성",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/iu66885/224533933916"
+  },
+  {
+   "from_": "꿀팁러",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "CT 수가 인하",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/issue_n_tip/224539505597"
+  },
+  {
+   "from_": "모드온",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "2027 주거급여",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/modeon_kr/224538992843"
+  },
+  {
+   "from_": "모드온",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "2027 주거급여",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/modeon_kr/224538992843"
+  },
+  {
+   "from_": "머니스토리텔링",
+   "to": "서울특별시",
+   "rel": "mentions",
+   "issue": "미리내집 장기전세주택",
+   "platform": "naver_blog",
+   "date": "2026-12-27",
+   "url": "https://blog.naver.com/moneystorytelling/224530425891"
+  },
+  {
+   "from_": "머니스토리텔링",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "미리내집 장기전세주택",
+   "platform": "naver_blog",
+   "date": "2026-12-27",
+   "url": "https://blog.naver.com/moneystorytelling/224530425891"
+  },
+  {
+   "from_": "세돌이ㆍ현산",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "직장 내 성희롱 신고",
+   "platform": "naver_blog",
+   "date": "2026-10-10",
+   "url": "https://blog.naver.com/kch7055/224437498293"
+  },
+  {
+   "from_": "세돌이ㆍ현산",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "직장 내 성희롱 신고",
+   "platform": "naver_blog",
+   "date": "2026-10-10",
+   "url": "https://blog.naver.com/kch7055/224437498293"
+  },
+  {
+   "from_": "얼리아빠",
+   "to": "이삭토스트",
+   "rel": "mentions",
+   "issue": "프랜차이즈 가격 비교",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/jehnya0518/224538533420"
+  },
+  {
+   "from_": "얼리아빠",
+   "to": "에그드랍",
+   "rel": "mentions",
+   "issue": "프랜차이즈 가격 비교",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/jehnya0518/224538533420"
+  },
+  {
+   "from_": "홍대유니온미술학원",
+   "to": "홍대유니온미술학원",
+   "rel": "mentions",
+   "issue": "미대입시 실기",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/uniondream/224538593677"
+  },
+  {
+   "from_": "셀아",
+   "to": "코스트코 코리아",
+   "rel": "mentions",
+   "issue": "코스트코 겨울 상품 가격",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/lululalaai/224538859356"
+  },
+  {
+   "from_": "셀아",
+   "to": "락앤락",
+   "rel": "mentions",
+   "issue": "코스트코 겨울 상품 가격",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/lululalaai/224538859356"
+  },
+  {
+   "from_": "IssueNTrend",
+   "to": "TV조선",
+   "rel": "mentions",
+   "issue": "미스터트롯4 응원투표",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/hot-issue-/224539564871"
+  },
+  {
+   "from_": "IssueNTrend",
+   "to": "네이버",
+   "rel": "mentions",
+   "issue": "미스터트롯4 응원투표",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/hot-issue-/224539564871"
+  },
+  {
+   "from_": "IssueNTrend",
+   "to": "카카오",
+   "rel": "mentions",
+   "issue": "미스터트롯4 응원투표",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/hot-issue-/224539564871"
+  },
+  {
+   "from_": "피그말리온",
+   "to": "네이버",
+   "rel": "mentions",
+   "issue": "캡슐 커피머신 가격·스펙",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/kingyspred/224538014557"
+  },
+  {
+   "from_": "정원사",
+   "to": "구리고등학교",
+   "rel": "mentions",
+   "issue": "수능 국어 공부법",
+   "platform": "naver_blog",
+   "date": "2026-12-28",
+   "url": "https://blog.naver.com/cpoem/224533125897"
   }
  ],
  "totals": {
-  "posts": 6295,
+  "posts": 6315,
   "channels": 12,
   "collecting": 5,
-  "edges": 5755,
-  "generatedAt": "2027-01-02 20:54 KST",
-  "last_delta_note": "2027-01-02 20:54 KST {'naver_blog': 20} 신규 20건, 언급간선 +34, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 5793,
+  "generatedAt": "2027-01-02 21:54 KST",
+  "last_delta_note": "2027-01-02 21:54 KST {'naver_blog': 20} 신규 20건, 언급간선 +38, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
