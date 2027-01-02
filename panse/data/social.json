@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02 19:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 19:54 KST 델타 +20건 병합(6255→6275), 언급간선 +31, 수집중 5채널·막힘 7채널.",
+ "generatedAt": "2027-01-02 20:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 20:54 KST 델타 +20건 병합(6275→6295), 언급간선 +34, 수집중 5채널·막힘 7채널.",
  "channels": [
   {
    "id": "x",
@@ -54,7 +54,7 @@
    "id": "naver_blog",
    "name": "네이버 블로그",
    "status": "collecting_index",
-   "collected": 150,
+   "collected": 170,
    "method": "공개 검색 색인(site:blog.naver.com), 날짜 미확인분 빈칸, 플랫폼 전체량 아님. 네이버 검색 API 키 있으면 전수 확장",
    "lawful": "공개 게시물, RSS·검색 API"
   },
@@ -10449,6 +10449,266 @@
    },
    "stance": {
     "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "종이팩 분리배출 의무화",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "가상자산 소득·건강보험 피부양자",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "공회전 과태료",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "터널 차선변경 범칙금",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "2027 월급·세금·복지 기준선",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "항공 결항 보상 기준",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "연금저축 세액공제",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "2027 생활 정책 개편",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "재개발 구역 지정·대출 규제",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "공공기관 지방이전 규탄",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "국민연금 보험료 지원 확대",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "장기보유특별공제 개편",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "2027 월급·통장 제도",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "생애최초 취득세 감면 확대",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "수출통제법·개인정보 유출",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "한강버스 요금 인상안",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "국민연금 추납제도 변경",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "기준중위소득 인상",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "공무원 보수 인상",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "어린이보호구역 처벌 강화 청원",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "support": 1
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -118449,6 +118709,356 @@
    ],
    "checked": "2027-01-02",
    "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-30 명시)"
+  },
+  {
+   "id": "delta-2054swarm-001",
+   "issue": "종이팩 분리배출 의무화",
+   "platform": "naver_blog",
+   "author": "연손씨",
+   "date": "2026-12-31",
+   "title": "2027년 1월 1일부터 우유팩·두유팩 분리배출 의무화 총정리 | 대상 아파트·배출 방법·종이컵 구분까지",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/yeonyson_log/224538064593",
+   "mentions": [
+    "기후에너지환경부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-2054swarm-002",
+   "issue": "가상자산 소득·건강보험 피부양자",
+   "platform": "naver_blog",
+   "author": "한끗 지기",
+   "date": "2026-05-19",
+   "title": "건강보험료 폭탄 주의 | 코인 수익 내고 피부양자 날아갈 수 있다.",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/alstjddlekt/224290119960",
+   "mentions": [
+    "국민건강보험공단",
+    "국세청"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-05-19 명시)"
+  },
+  {
+   "id": "delta-2054swarm-003",
+   "issue": "공회전 과태료",
+   "platform": "naver_blog",
+   "author": "카노트 에디터",
+   "date": "2026-12-30",
+   "title": "공회전 과태료 5만원, 영상 1도면 경고 뒤 5분부터",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/carnote_auto/224535242076",
+   "mentions": [
+    "서울특별시"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-30 명시)"
+  },
+  {
+   "id": "delta-2054swarm-004",
+   "issue": "터널 차선변경 범칙금",
+   "platform": "naver_blog",
+   "author": "굿파",
+   "date": "2026-12-30",
+   "title": "터널 차선변경 범칙금 3만 원, 점선 터널은 괜찮을까",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/good-fa/224536410644",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-30 명시)"
+  },
+  {
+   "id": "delta-2054swarm-005",
+   "issue": "2027 월급·세금·복지 기준선",
+   "platform": "naver_blog",
+   "author": "피그말리온",
+   "date": "2027-01-01",
+   "title": "2027년 1월 1일부터 달라지는 월급·세금·복지 기준선, 국민연금 10%·고용보험 1%·기준중위소득 6.7% 내 통장 숫자",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/kingyspred/224538000068",
+   "mentions": [
+    "국민연금공단",
+    "고용노동부",
+    "보건복지부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2054swarm-006",
+   "issue": "항공 결항 보상 기준",
+   "platform": "naver_blog",
+   "author": "세상모든리뷰",
+   "date": "2026-12-26",
+   "title": "제주공항 결항, 내 항공편 조회부터 환불·대체편 순서와 날씨 결항 보상까지",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/marketer-d/224531280894",
+   "mentions": [
+    "공정거래위원회",
+    "국토교통부",
+    "한국공항공사",
+    "기상청"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-26 명시)"
+  },
+  {
+   "id": "delta-2054swarm-007",
+   "issue": "연금저축 세액공제",
+   "platform": "naver_blog",
+   "author": "리츠킹",
+   "date": "2026-12-27",
+   "title": "연금저축 600만 원 넣어도 44만 원만 줄어드는 이유, 12월 31일 전 점검",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/neuron86/224532811255",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-27 명시)"
+  },
+  {
+   "id": "delta-2054swarm-008",
+   "issue": "2027 생활 정책 개편",
+   "platform": "naver_blog",
+   "author": "Daily Pick",
+   "date": "2026-12-31",
+   "title": "2027년 1월 월급·세금 확 바뀐다, 핵심 생활 정책",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/0_0tt000/224538542611",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-2054swarm-009",
+   "issue": "재개발 구역 지정·대출 규제",
+   "platform": "naver_blog",
+   "author": "스티브찬스",
+   "date": "2026-12-15",
+   "title": "[도봉] 방학1구역 재개발 분석ㅣ자기자본 1억원으로 투자 가능한 지역",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/lyc13759/224516627470",
+   "mentions": [
+    "서울특별시",
+    "서울특별시 도봉구"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-15 명시)"
+  },
+  {
+   "id": "delta-2054swarm-010",
+   "issue": "공공기관 지방이전 규탄",
+   "platform": "naver_blog",
+   "author": "뉴스지기",
+   "date": "2026-12-26",
+   "title": "조희대 탄핵 규탄하러 모였는데…제주대 총학생회장 탄핵 사태, 민주당과 무슨 관계?",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/lassa70/224531271064",
+   "mentions": [
+    "더불어민주당",
+    "제주대학교",
+    "한국문화관광연구원",
+    "위성곤"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-26 명시)"
+  },
+  {
+   "id": "delta-2054swarm-011",
+   "issue": "국민연금 보험료 지원 확대",
+   "platform": "naver_blog",
+   "author": "수니",
+   "date": "2027-01-01",
+   "title": "국민연금 보험료 지원 2027년 신고소득 100만 원 미만, 절반 지원 대상·신청 방법 총정리",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/aisooni/224539303621",
+   "mentions": [
+    "국민연금공단",
+    "보건복지부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2054swarm-012",
+   "issue": "장기보유특별공제 개편",
+   "platform": "naver_blog",
+   "author": "세무법인 동안",
+   "date": "2026-12-31",
+   "title": "장기보유특별공제 개편, 2년만 거주한 1주택은 2029년 양도세가 약 6,038만 원 늘어납니다 (취득 8억·양도 20억 사례)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/csm7542/224537794267",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-2054swarm-013",
+   "issue": "2027 월급·통장 제도",
+   "platform": "naver_blog",
+   "author": "Sunone",
+   "date": "2027-01-01",
+   "title": "2027년 1월 1일부터 달라지는 월급·통장 — 국민연금 10%, 월세 세액공제 1,400만 원, 생산적금융 ISA",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/sunone2019/224538927659",
+   "mentions": [
+    "국민연금공단",
+    "국토교통부",
+    "금융위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2054swarm-014",
+   "issue": "생애최초 취득세 감면 확대",
+   "platform": "naver_blog",
+   "author": "분양픽",
+   "date": "2027-01-01",
+   "title": "동탄역 대방 엘리움 더 시그니처 오피스텔 분양가 24구간 완전 해부｜생애최초 취득세 시행 확정",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/bokon8/224539287006",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2054swarm-015",
+   "issue": "수출통제법·개인정보 유출",
+   "platform": "naver_blog",
+   "author": "DragonJ",
+   "date": "2026-12-28",
+   "title": "텔레그램 조회수 상위 6건, 대만 PCB 1조 5,715억 전망",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/dragonj-/224533908281",
+   "mentions": [
+    "삼성전자",
+    "개인정보보호위원회",
+    "메리츠증권"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-28 명시)"
+  },
+  {
+   "id": "delta-2054swarm-016",
+   "issue": "한강버스 요금 인상안",
+   "platform": "naver_blog",
+   "author": "나린",
+   "date": "2026-10-01",
+   "title": "한강버스 주말요금 6천원 된다는데, 가족 4명 계산해보니 벌써 숨 막히는 이유",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/hkhan001/224428728371",
+   "mentions": [
+    "서울특별시",
+    "서울연구원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-10-01 명시)"
+  },
+  {
+   "id": "delta-2054swarm-017",
+   "issue": "국민연금 추납제도 변경",
+   "platform": "naver_blog",
+   "author": "Richnoma",
+   "date": "2026-10-25",
+   "title": "국민연금 추납제도 폐지 대상, 10월 20일 외국인뿐",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/ujin_1324/224452965043",
+   "mentions": [
+    "국민연금공단",
+    "보건복지부",
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-10-25 명시)"
+  },
+  {
+   "id": "delta-2054swarm-018",
+   "issue": "기준중위소득 인상",
+   "platform": "naver_blog",
+   "author": "생활돈노트",
+   "date": "2027-01-01",
+   "title": "2027년 기준 중위소득 6.7% 인상, 생계급여·복지 지원 기준은 얼마나 달라졌을까?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/dhshin95/224539110331",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-2054swarm-019",
+   "issue": "공무원 보수 인상",
+   "platform": "naver_blog",
+   "author": "레드썬 픽",
+   "date": "2026-12-31",
+   "title": "2027 공무원 보수 3.9% 인상, 9급 월 300만원·경찰.소방 현장수당 확대",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/redsun_pick/224537699477",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-2054swarm-020",
+   "issue": "어린이보호구역 처벌 강화 청원",
+   "platform": "naver_blog",
+   "author": "조잘주절",
+   "date": "2026-12-31",
+   "title": "서산 스쿨존 우회전 버스 사고…7살 김민찬 군 사망, 아버지 국민청원 “초록불을 믿었을 뿐”",
+   "stance": "support",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/qkrgnsrms/224538670336",
+   "mentions": [
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
   }
  ],
  "edges": [
@@ -169940,14 +170550,320 @@
    "platform": "naver_blog",
    "date": "2026-12-30",
    "url": "https://blog.naver.com/land-kangpm/224536833427"
+  },
+  {
+   "from_": "연손씨",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "종이팩 분리배출 의무화",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/yeonyson_log/224538064593"
+  },
+  {
+   "from_": "한끗 지기",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "가상자산 소득·건강보험 피부양자",
+   "platform": "naver_blog",
+   "date": "2026-05-19",
+   "url": "https://blog.naver.com/alstjddlekt/224290119960"
+  },
+  {
+   "from_": "한끗 지기",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "가상자산 소득·건강보험 피부양자",
+   "platform": "naver_blog",
+   "date": "2026-05-19",
+   "url": "https://blog.naver.com/alstjddlekt/224290119960"
+  },
+  {
+   "from_": "카노트 에디터",
+   "to": "서울특별시",
+   "rel": "mentions",
+   "issue": "공회전 과태료",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/carnote_auto/224535242076"
+  },
+  {
+   "from_": "피그말리온",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "2027 월급·세금·복지 기준선",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/kingyspred/224538000068"
+  },
+  {
+   "from_": "피그말리온",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "2027 월급·세금·복지 기준선",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/kingyspred/224538000068"
+  },
+  {
+   "from_": "피그말리온",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "2027 월급·세금·복지 기준선",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/kingyspred/224538000068"
+  },
+  {
+   "from_": "세상모든리뷰",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "항공 결항 보상 기준",
+   "platform": "naver_blog",
+   "date": "2026-12-26",
+   "url": "https://blog.naver.com/marketer-d/224531280894"
+  },
+  {
+   "from_": "세상모든리뷰",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "항공 결항 보상 기준",
+   "platform": "naver_blog",
+   "date": "2026-12-26",
+   "url": "https://blog.naver.com/marketer-d/224531280894"
+  },
+  {
+   "from_": "세상모든리뷰",
+   "to": "한국공항공사",
+   "rel": "mentions",
+   "issue": "항공 결항 보상 기준",
+   "platform": "naver_blog",
+   "date": "2026-12-26",
+   "url": "https://blog.naver.com/marketer-d/224531280894"
+  },
+  {
+   "from_": "세상모든리뷰",
+   "to": "기상청",
+   "rel": "mentions",
+   "issue": "항공 결항 보상 기준",
+   "platform": "naver_blog",
+   "date": "2026-12-26",
+   "url": "https://blog.naver.com/marketer-d/224531280894"
+  },
+  {
+   "from_": "Daily Pick",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "2027 생활 정책 개편",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/0_0tt000/224538542611"
+  },
+  {
+   "from_": "스티브찬스",
+   "to": "서울특별시",
+   "rel": "mentions",
+   "issue": "재개발 구역 지정·대출 규제",
+   "platform": "naver_blog",
+   "date": "2026-12-15",
+   "url": "https://blog.naver.com/lyc13759/224516627470"
+  },
+  {
+   "from_": "스티브찬스",
+   "to": "서울특별시 도봉구",
+   "rel": "mentions",
+   "issue": "재개발 구역 지정·대출 규제",
+   "platform": "naver_blog",
+   "date": "2026-12-15",
+   "url": "https://blog.naver.com/lyc13759/224516627470"
+  },
+  {
+   "from_": "뉴스지기",
+   "to": "더불어민주당",
+   "rel": "mentions",
+   "issue": "공공기관 지방이전 규탄",
+   "platform": "naver_blog",
+   "date": "2026-12-26",
+   "url": "https://blog.naver.com/lassa70/224531271064"
+  },
+  {
+   "from_": "뉴스지기",
+   "to": "제주대학교",
+   "rel": "mentions",
+   "issue": "공공기관 지방이전 규탄",
+   "platform": "naver_blog",
+   "date": "2026-12-26",
+   "url": "https://blog.naver.com/lassa70/224531271064"
+  },
+  {
+   "from_": "뉴스지기",
+   "to": "한국문화관광연구원",
+   "rel": "mentions",
+   "issue": "공공기관 지방이전 규탄",
+   "platform": "naver_blog",
+   "date": "2026-12-26",
+   "url": "https://blog.naver.com/lassa70/224531271064"
+  },
+  {
+   "from_": "뉴스지기",
+   "to": "위성곤",
+   "rel": "mentions",
+   "issue": "공공기관 지방이전 규탄",
+   "platform": "naver_blog",
+   "date": "2026-12-26",
+   "url": "https://blog.naver.com/lassa70/224531271064"
+  },
+  {
+   "from_": "수니",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "국민연금 보험료 지원 확대",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/aisooni/224539303621"
+  },
+  {
+   "from_": "수니",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "국민연금 보험료 지원 확대",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/aisooni/224539303621"
+  },
+  {
+   "from_": "Sunone",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "2027 월급·통장 제도",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/sunone2019/224538927659"
+  },
+  {
+   "from_": "Sunone",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "2027 월급·통장 제도",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/sunone2019/224538927659"
+  },
+  {
+   "from_": "Sunone",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "2027 월급·통장 제도",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/sunone2019/224538927659"
+  },
+  {
+   "from_": "분양픽",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "생애최초 취득세 감면 확대",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/bokon8/224539287006"
+  },
+  {
+   "from_": "DragonJ",
+   "to": "삼성전자",
+   "rel": "mentions",
+   "issue": "수출통제법·개인정보 유출",
+   "platform": "naver_blog",
+   "date": "2026-12-28",
+   "url": "https://blog.naver.com/dragonj-/224533908281"
+  },
+  {
+   "from_": "DragonJ",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "수출통제법·개인정보 유출",
+   "platform": "naver_blog",
+   "date": "2026-12-28",
+   "url": "https://blog.naver.com/dragonj-/224533908281"
+  },
+  {
+   "from_": "DragonJ",
+   "to": "메리츠증권",
+   "rel": "mentions",
+   "issue": "수출통제법·개인정보 유출",
+   "platform": "naver_blog",
+   "date": "2026-12-28",
+   "url": "https://blog.naver.com/dragonj-/224533908281"
+  },
+  {
+   "from_": "나린",
+   "to": "서울특별시",
+   "rel": "mentions",
+   "issue": "한강버스 요금 인상안",
+   "platform": "naver_blog",
+   "date": "2026-10-01",
+   "url": "https://blog.naver.com/hkhan001/224428728371"
+  },
+  {
+   "from_": "나린",
+   "to": "서울연구원",
+   "rel": "mentions",
+   "issue": "한강버스 요금 인상안",
+   "platform": "naver_blog",
+   "date": "2026-10-01",
+   "url": "https://blog.naver.com/hkhan001/224428728371"
+  },
+  {
+   "from_": "Richnoma",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "국민연금 추납제도 변경",
+   "platform": "naver_blog",
+   "date": "2026-10-25",
+   "url": "https://blog.naver.com/ujin_1324/224452965043"
+  },
+  {
+   "from_": "Richnoma",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "국민연금 추납제도 변경",
+   "platform": "naver_blog",
+   "date": "2026-10-25",
+   "url": "https://blog.naver.com/ujin_1324/224452965043"
+  },
+  {
+   "from_": "Richnoma",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "국민연금 추납제도 변경",
+   "platform": "naver_blog",
+   "date": "2026-10-25",
+   "url": "https://blog.naver.com/ujin_1324/224452965043"
+  },
+  {
+   "from_": "생활돈노트",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "기준중위소득 인상",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/dhshin95/224539110331"
+  },
+  {
+   "from_": "조잘주절",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "어린이보호구역 처벌 강화 청원",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/qkrgnsrms/224538670336"
   }
  ],
  "totals": {
-  "posts": 6275,
+  "posts": 6295,
   "channels": 12,
   "collecting": 5,
-  "edges": 5721,
-  "generatedAt": "2027-01-02 19:54 KST",
-  "last_delta_note": "2027-01-02 19:54 KST {'naver_blog': 20} 신규 20건, 언급간선 +31, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 5755,
+  "generatedAt": "2027-01-02 20:54 KST",
+  "last_delta_note": "2027-01-02 20:54 KST {'naver_blog': 20} 신규 20건, 언급간선 +34, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
