@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02 10:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 10:54 KST 델타 +20건 병합(6075→6095), 언급간선 +11, 수집중 5채널·막힘 7채널.",
+ "generatedAt": "2027-01-02 11:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 11:54 KST 델타 +20건 병합(6095→6115), 언급간선 +34, 수집중 5채널·막힘 7채널.",
  "channels": [
   {
    "id": "x",
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 568,
+   "collected": 588,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -6104,14 +6104,15 @@
   },
   {
    "issue": "AI기본법",
-   "posts": 27,
+   "posts": 28,
    "platforms": {
     "instagram": 1,
-    "youtube": 26
+    "youtube": 27
    },
    "stance": {
     "해설": 21,
-    "우려": 6
+    "우려": 6,
+    "concern": 1
    },
    "likes_known": 100,
    "comments_known": 14,
@@ -6246,16 +6247,19 @@
   },
   {
    "issue": "부동산 규제",
-   "posts": 22,
+   "posts": 25,
    "platforms": {
     "instagram": 17,
     "facebook": 4,
-    "threads": 1
+    "threads": 1,
+    "youtube": 3
    },
    "stance": {
     "해설": 20,
     "우려": 1,
-    "찬성": 1
+    "찬성": 1,
+    "explain": 2,
+    "concern": 1
    },
    "likes_known": 47330,
    "comments_known": 7139,
@@ -8865,6 +8869,61 @@
    },
    "stance": {
     "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "가상자산 규제",
+   "posts": 3,
+   "platforms": {
+    "youtube": 3
+   },
+   "stance": {
+    "explain": 1,
+    "concern": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "가상자산이용자보호법",
+   "posts": 3,
+   "platforms": {
+    "youtube": 3
+   },
+   "stance": {
+    "explain": 1,
+    "concern": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "산업안전",
+   "posts": 4,
+   "platforms": {
+    "youtube": 4
+   },
+   "stance": {
+    "explain": 1,
+    "concern": 3
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "환경 규제",
+   "posts": 6,
+   "platforms": {
+    "youtube": 6
+   },
+   "stance": {
+    "explain": 6
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -113654,6 +113713,357 @@
    ],
    "checked": "2027-01-02",
    "source": "browser.search 공개 색인; Last Updated: 7 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1154swarm-001",
+   "issue": "AI기본법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "한국 AI 기본법, 혁신의 족세일까 신뢰의 토대일까? (6분 핵심 정리)",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=fqMZChKo7Mc",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 2 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-002",
+   "issue": "가상자산 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "코인 토큰 가상자산 차이 10분 정리 | 코인 필수 개념 1강",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=2MuFvYrU1NI",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 5 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-003",
+   "issue": "가상자산 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-18",
+   "title": "[리플 XRP] XRP 디파이 상품은 조심하셔야 되는 이유",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=zMEt9jMWKS0",
+   "mentions": [
+    "XRP"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 15 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-004",
+   "issue": "가상자산이용자보호법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-25",
+   "title": "가상자산이용자보호법 시세조종 첫 형사판결 — 내부통제 무엇을 바꿔야 하나",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=1MBd162v37o",
+   "mentions": [
+    "서울남부지방법원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 8 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-005",
+   "issue": "가상자산이용자보호법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-24",
+   "title": "가상자산이용자보호법 첫 시세조종 형사판결 — 업계 내부통제 재설정 시급 #Shorts",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/TSw6ONrt6cE",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 9 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-006",
+   "issue": "가상자산 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-07",
+   "title": "[리플 XRP] 이번 공개증명에 사활이 걸렸습니다...",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=a0ZPhLk9zLk",
+   "mentions": [
+    "업비트",
+    "빗썸",
+    "코인원",
+    "바이낸스",
+    "XRP"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 26 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-007",
+   "issue": "가상자산이용자보호법",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-12",
+   "title": "바이낸스 8조원 해킹, 가상자산이용자보호법과 충돌하는 이유 #Shorts",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/UT1soql6Ahc",
+   "mentions": [
+    "바이낸스",
+    "FBI"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 21 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-008",
+   "issue": "산업안전",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "폭발 사고 · 오늘의 산업안전 브리핑 | 이번 주 사고 2건·사망 2명 · 2026.12.30(수)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=L9u3yY3bAtY",
+   "mentions": [
+    "행정안전부",
+    "한국산업안전보건공단"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 4 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-009",
+   "issue": "산업안전",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-27",
+   "title": "거제 한화오션, 사고 전 정부는 무엇을 점검했습니까? | 진보당 오늘의 뉴스 2026.12.28",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=nfO1LMdelf8",
+   "mentions": [
+    "한화오션",
+    "고용노동부",
+    "진보당"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 6 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-010",
+   "issue": "부동산 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-26",
+   "title": "1월 1일부터 비거주 1주택자 전세대출 중단? 12/31 마감·묵시적 갱신 기준 총정리 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/nE7Y4CpIbDI",
+   "mentions": [
+    "금융위원회",
+    "HUG",
+    "은행연합회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 7 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-011",
+   "issue": "부동산 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "약 6만 건 영향? 1주택자 전세대출 오늘부터 제한 — 조건 3가지 확인하세요",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/H6Y7KRRDs5U",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 2 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-012",
+   "issue": "부동산 규제",
+   "platform": "youtube",
+   "author": "SBS 모닝와이드",
+   "date": "2026-12-29",
+   "title": "'새해 전세대출' 누가 막히나..기존 대출 연장도 '비상' / 친절한 경제 / SBS 모닝와이드",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=Wm455hEtuKU",
+   "mentions": [
+    "은행연합회",
+    "금융감독원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 4 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-013",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "author": "후시파트너스",
+   "date": "2026-12-14",
+   "title": "기후핀테크 기업 후시파트너스 회사소개 | For the Earth, We breathe on",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=M_O561gRsmY",
+   "mentions": [
+    "후시파트너스"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 19 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-014",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "재생에너지 투자 매력있게 만드는 배출권 시장 보완책 나왔다!! (111)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=qOsxaQUNpKw",
+   "mentions": [
+    "기후부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 4 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-015",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "Putting a Price on Carbon: Every Carbon Tax and Emissions Market, on a Map (1990–2026)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=8XGINXXFlyY",
+   "mentions": [
+    "EU",
+    "China",
+    "Finland"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 1 day ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-016",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-15",
+   "title": "CCUS 기술의 발전 역사와 탄소배출권 관련주 분석",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=_zmC8stTWqg",
+   "mentions": [
+    "태경비케이",
+    "에코심플렉스",
+    "한솔홈데코"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 18 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-017",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-20",
+   "title": "(26.12.22.) 27년 경제정책방향 및 3대 민생 프로젝트 관련 관계부처 합동브리핑",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=8gPG1_0USU0",
+   "mentions": [
+    "김성환",
+    "기후에너지환경부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 13 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-018",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-18",
+   "title": "한국은 왜 몽골 사막에 수백억을 썼을까? 몽골 사막에 돈 쏟아부은 한국의 20년 결산",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=q8huH2SgvuM",
+   "mentions": [
+    "몽골",
+    "유럽연합"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 15 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-019",
+   "issue": "산업안전",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-06",
+   "title": "Risk Assessment Is \"Limited Almost Exclusively to Accidents\"... Employer Responsibilities Are \"De... - YouTube",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=0LhQqCJqbOo",
+   "mentions": [
+    "Lee Yun-ho"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 27 days ago (2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1154swarm-020",
+   "issue": "산업안전",
+   "platform": "youtube",
+   "author": "연합뉴스TV",
+   "date": "2026-12-30",
+   "title": "산재 사망 줄었다지만…'반복·솜방망이 처벌' 여전 / 연합뉴스TV (YonhapnewsTV)",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=FVyxrS540uQ",
+   "mentions": [
+    "HD현대중공업"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 Last Updated: 3 days ago (2027-01-02 기준 환산)"
   }
  ],
  "edges": [
@@ -162085,14 +162495,320 @@
    "platform": "youtube",
    "date": "2026-12-26",
    "url": "https://www.youtube.com/shorts/jD1g6oP4e2c"
+  },
+  {
+   "from_": "",
+   "to": "XRP",
+   "rel": "mentions",
+   "issue": "가상자산 규제",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=zMEt9jMWKS0"
+  },
+  {
+   "from_": "",
+   "to": "서울남부지방법원",
+   "rel": "mentions",
+   "issue": "가상자산이용자보호법",
+   "platform": "youtube",
+   "date": "2026-12-25",
+   "url": "https://www.youtube.com/watch?v=1MBd162v37o"
+  },
+  {
+   "from_": "",
+   "to": "업비트",
+   "rel": "mentions",
+   "issue": "가상자산 규제",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=a0ZPhLk9zLk"
+  },
+  {
+   "from_": "",
+   "to": "빗썸",
+   "rel": "mentions",
+   "issue": "가상자산 규제",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=a0ZPhLk9zLk"
+  },
+  {
+   "from_": "",
+   "to": "코인원",
+   "rel": "mentions",
+   "issue": "가상자산 규제",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=a0ZPhLk9zLk"
+  },
+  {
+   "from_": "",
+   "to": "바이낸스",
+   "rel": "mentions",
+   "issue": "가상자산 규제",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=a0ZPhLk9zLk"
+  },
+  {
+   "from_": "",
+   "to": "XRP",
+   "rel": "mentions",
+   "issue": "가상자산 규제",
+   "platform": "youtube",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=a0ZPhLk9zLk"
+  },
+  {
+   "from_": "",
+   "to": "바이낸스",
+   "rel": "mentions",
+   "issue": "가상자산이용자보호법",
+   "platform": "youtube",
+   "date": "2026-12-12",
+   "url": "https://www.youtube.com/shorts/UT1soql6Ahc"
+  },
+  {
+   "from_": "",
+   "to": "FBI",
+   "rel": "mentions",
+   "issue": "가상자산이용자보호법",
+   "platform": "youtube",
+   "date": "2026-12-12",
+   "url": "https://www.youtube.com/shorts/UT1soql6Ahc"
+  },
+  {
+   "from_": "",
+   "to": "행정안전부",
+   "rel": "mentions",
+   "issue": "산업안전",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=L9u3yY3bAtY"
+  },
+  {
+   "from_": "",
+   "to": "한국산업안전보건공단",
+   "rel": "mentions",
+   "issue": "산업안전",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=L9u3yY3bAtY"
+  },
+  {
+   "from_": "",
+   "to": "한화오션",
+   "rel": "mentions",
+   "issue": "산업안전",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=nfO1LMdelf8"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "산업안전",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=nfO1LMdelf8"
+  },
+  {
+   "from_": "",
+   "to": "진보당",
+   "rel": "mentions",
+   "issue": "산업안전",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=nfO1LMdelf8"
+  },
+  {
+   "from_": "",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/shorts/nE7Y4CpIbDI"
+  },
+  {
+   "from_": "",
+   "to": "HUG",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/shorts/nE7Y4CpIbDI"
+  },
+  {
+   "from_": "",
+   "to": "은행연합회",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/shorts/nE7Y4CpIbDI"
+  },
+  {
+   "from_": "",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/H6Y7KRRDs5U"
+  },
+  {
+   "from_": "SBS 모닝와이드",
+   "to": "은행연합회",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=Wm455hEtuKU"
+  },
+  {
+   "from_": "SBS 모닝와이드",
+   "to": "금융감독원",
+   "rel": "mentions",
+   "issue": "부동산 규제",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=Wm455hEtuKU"
+  },
+  {
+   "from_": "후시파트너스",
+   "to": "후시파트너스",
+   "rel": "mentions",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "date": "2026-12-14",
+   "url": "https://www.youtube.com/watch?v=M_O561gRsmY"
+  },
+  {
+   "from_": "",
+   "to": "기후부",
+   "rel": "mentions",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=qOsxaQUNpKw"
+  },
+  {
+   "from_": "",
+   "to": "EU",
+   "rel": "mentions",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=8XGINXXFlyY"
+  },
+  {
+   "from_": "",
+   "to": "China",
+   "rel": "mentions",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=8XGINXXFlyY"
+  },
+  {
+   "from_": "",
+   "to": "Finland",
+   "rel": "mentions",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "date": "2027-01-01",
+   "url": "https://www.youtube.com/watch?v=8XGINXXFlyY"
+  },
+  {
+   "from_": "",
+   "to": "태경비케이",
+   "rel": "mentions",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=_zmC8stTWqg"
+  },
+  {
+   "from_": "",
+   "to": "에코심플렉스",
+   "rel": "mentions",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=_zmC8stTWqg"
+  },
+  {
+   "from_": "",
+   "to": "한솔홈데코",
+   "rel": "mentions",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "date": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=_zmC8stTWqg"
+  },
+  {
+   "from_": "",
+   "to": "김성환",
+   "rel": "mentions",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "date": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=8gPG1_0USU0"
+  },
+  {
+   "from_": "",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "date": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=8gPG1_0USU0"
+  },
+  {
+   "from_": "",
+   "to": "몽골",
+   "rel": "mentions",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=q8huH2SgvuM"
+  },
+  {
+   "from_": "",
+   "to": "유럽연합",
+   "rel": "mentions",
+   "issue": "환경 규제",
+   "platform": "youtube",
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=q8huH2SgvuM"
+  },
+  {
+   "from_": "",
+   "to": "Lee Yun-ho",
+   "rel": "mentions",
+   "issue": "산업안전",
+   "platform": "youtube",
+   "date": "2026-12-06",
+   "url": "https://www.youtube.com/watch?v=0LhQqCJqbOo"
+  },
+  {
+   "from_": "연합뉴스TV",
+   "to": "HD현대중공업",
+   "rel": "mentions",
+   "issue": "산업안전",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=FVyxrS540uQ"
   }
  ],
  "totals": {
-  "posts": 6095,
+  "posts": 6115,
   "channels": 12,
   "collecting": 5,
-  "edges": 5381,
-  "generatedAt": "2027-01-02 10:54 KST",
-  "last_delta_note": "2027-01-02 10:54 KST {'youtube': 20} 신규 20건, 언급간선 +11, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 5415,
+  "generatedAt": "2027-01-02 11:54 KST",
+  "last_delta_note": "2027-01-02 11:54 KST {'youtube': 20} 신규 20건, 언급간선 +34, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
