@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 10:54 KST",
+ "generatedAt": "2027-01-02 11:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2274,6 +2274,15 @@
   "hosts_succeeded": 2,
   "edge_candidate_rows": 10,
   "date_empty": 2,
+  "live_edges_delta": 0
+ },
+ "hostCensus1154_0102": {
+  "note": "주소확보 층 3곳 시도: rank9846 한국데이터마이닝학회 www.kdms.or.kr 접속성공, 9847 한국도시설계학회 www.udik.or.kr 접속성공, 9848 한국동물법연구회 www.kala.re.kr 네트워크 오류 실패(재접속 없음, KCI 색인 보조, robots 단정 안 함). 호스트당 1회, JAMS 제외. 게시판 분모 미확인이라 완료로 세지 않음. 후보 21행 date빈칸 7, 승격 게이트 미충족이라 본간선 미반영. 다음 rank9850 한국리더십학회(9849 website 빈칸). 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "hosts_succeeded": 2,
+  "edge_candidate_rows": 21,
+  "date_empty": 7,
   "live_edges_delta": 0
  }
 }
