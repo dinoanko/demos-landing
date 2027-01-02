@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02 09:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 09:54 KST 델타 +20건 병합(6055→6075), 언급간선 +27, 수집중 5채널·막힘 7채널.",
+ "generatedAt": "2027-01-02 10:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 10:54 KST 델타 +20건 병합(6075→6095), 언급간선 +11, 수집중 5채널·막힘 7채널.",
  "channels": [
   {
    "id": "x",
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 548,
+   "collected": 568,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -8657,6 +8657,214 @@
    },
    "stance": {
     "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "개인정보보호법 개정",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "개인정보보호법 과징금",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "개인정보보호법·ISMS-P",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "디지털자산업법 거래소 지분 제한",
+   "posts": 2,
+   "platforms": {
+    "youtube": 2
+   },
+   "stance": {
+    "explain": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "디지털자산기본법 거래소 지분 제한",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "가상자산 과세·외환 규제",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "폐차 중개 플랫폼 규제 개선",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "노동법 개정",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "일터기본법·근로자추정제",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "근로기준법 반차 의무화",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "토지거래허가구역",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "부동산 규제지역·토지거래허가",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "토지거래허가구역 연장",
+   "posts": 4,
+   "platforms": {
+    "youtube": 4
+   },
+   "stance": {
+    "explain": 4
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "부동산 허위신고 과태료",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "감열지 BPA 환경 규제",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "공정거래위원회 과징금",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "concern": 1
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -113127,6 +113335,325 @@
    ],
    "checked": "2027-01-02",
    "source": "browser.search 공개 색인 (Last Updated 7 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-1054swarm-001",
+   "issue": "개인정보보호법 개정",
+   "platform": "youtube",
+   "author": "",
+   "date": "2027-01-01",
+   "title": "개인정보보호법 개정, 유출 가능성만으로 72시간 통지 의무 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/dT9B9WPQl0A",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 1 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-002",
+   "issue": "개인정보보호법 과징금",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-27",
+   "title": "6억 과징금 집행됐는데, 10% 상한 되면 얼마나 오를까 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/dtj2yr8gAzo",
+   "mentions": [
+    "개인정보보호위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 6 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-003",
+   "issue": "개인정보보호법·ISMS-P",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-19",
+   "title": "[ISMS-P 인증심사원 전문 강의 009] 법령 체계와 인증제도 연혁 | 법적 근거·예비인증·간편인증 | DOTMOA LAB",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=pdqlU3Wwwwo",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 14 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-004",
+   "issue": "디지털자산업법 거래소 지분 제한",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-05",
+   "title": "거래소 지분 20% 제한, 디지털자산업법 쟁점 해설",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=Mv2b5jiTXBE",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 28 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-005",
+   "issue": "디지털자산업법 거래소 지분 제한",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-19",
+   "title": "[디지털자산업법안] ② 한국블록체인산업진흥협회 쟁점 해설 — 거래소 지분 상한",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=2IAZKe9FNq8",
+   "mentions": [
+    "한국블록체인산업진흥협회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 14 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-006",
+   "issue": "디지털자산기본법 거래소 지분 제한",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "회사 뺏기? 강제 해산!",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/2kUBeLNZJRY",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 3 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-007",
+   "issue": "가상자산 과세·외환 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "비트코인 달러로 사려다? 환치기 3년 징역! USD 매수·개인지갑 가이드 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/iYjwx7qWhIU",
+   "mentions": [
+    "국세청",
+    "한국은행"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 2 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-008",
+   "issue": "폐차 중개 플랫폼 규제 개선",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "폐차 견적 온라인으로 비교…중개 플랫폼 허용 추진 / 연합뉴스TV (YonhapnewsTV)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=ALJGreJ0Wls",
+   "mentions": [
+    "공정거래위원회",
+    "국토교통부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 4 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-009",
+   "issue": "노동법 개정",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-22",
+   "title": "[필수시청] 2027년 바뀌는 노동법 완벽정리 (ft.4시간 일하고 바로 퇴근/반차 청구권/국민연금 인상)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=XbBvJldAJtU",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 11 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-010",
+   "issue": "일터기본법·근로자추정제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-26",
+   "title": "노동 1호 입법 무산? 일터기본법·근로자추정제 연내 통과 불발｜노동절 공휴일만 확정 [2026-12-27] #shorts",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/cqLnZaFpPZs",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 7 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-011",
+   "issue": "근로기준법 반차 의무화",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-07",
+   "title": "반차 법적 의무화, 회사가 거절하면 징역 2년 받는 진짜 기준은?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/hWkYp9DndVQ",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 26 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-012",
+   "issue": "토지거래허가구역",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-12",
+   "title": "토지거래허가구역, 허가 없이 계약하면 생기는 일 | 면적 기준부터 이용의무까지 | 고상철",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=-UX8asBDARE",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 21 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-013",
+   "issue": "부동산 규제지역·토지거래허가",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "동탄 84㎡ 22억 팔고 2억 얹으면 개포 59㎡? 실거래 차이는 4억 5,500만 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/Bd5jKcqSjVU",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 5 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-014",
+   "issue": "토지거래허가구역 연장",
+   "platform": "youtube",
+   "author": "YTN",
+   "date": "2026-12-18",
+   "title": "집값 하락에도 토허제 연장...입주난 속 전월세 부담 / YTN",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=CSsEpElNB5w",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 15 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-015",
+   "issue": "토지거래허가구역 연장",
+   "platform": "youtube",
+   "author": "MBC",
+   "date": "2026-12-18",
+   "title": "토허제 6개월 연장‥상승세 꺾였지만 계속 죈다 (2026.12.19/뉴스투데이/MBC)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=mors3ht4R6w",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 15 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-016",
+   "issue": "토지거래허가구역 연장",
+   "platform": "youtube",
+   "author": "연합뉴스TV",
+   "date": "2026-12-18",
+   "title": "집값 다시 오를라…수도권 토허제 6개월 연장 / 연합뉴스TV (YonhapnewsTV)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=b6XQiDg2ET0",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 15 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-017",
+   "issue": "토지거래허가구역 연장",
+   "platform": "youtube",
+   "author": "YTN",
+   "date": "2026-12-18",
+   "title": "서울·경기 12개 지역 토지거래허가구역 6개월 연장 / YTN",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=arIUAr8ozME",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 15 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-018",
+   "issue": "부동산 허위신고 과태료",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-22",
+   "title": "이재명 \"10%까지?\"…집값 띄우기 과태료 상향 검토",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/lE9St-vCerg",
+   "mentions": [
+    "이재명",
+    "국토교통부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 11 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-019",
+   "issue": "감열지 BPA 환경 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "감열지·BPA 3편(완결): 페놀 프리도 대체재다 — 규제 지형·300억 장·오늘의 선택",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=skXYehJ5ZkQ",
+   "mentions": [
+    "기후에너지환경부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 2 day(s) ago를 2027-01-02 기준 환산"
+  },
+  {
+   "id": "delta-1054swarm-020",
+   "issue": "공정거래위원회 과징금",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-26",
+   "title": "이게 나라냐! 과징금 4조7,853억, 8년치보다 많은데 인력 더 늘린다고? #shorts #정치 #공정위 #이재명",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/jD1g6oP4e2c",
+   "mentions": [
+    "공정거래위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인; Last Updated: 7 day(s) ago를 2027-01-02 기준 환산"
   }
  ],
  "edges": [
@@ -161459,14 +161986,113 @@
    "platform": "youtube",
    "date": "2026-12-26",
    "url": "https://www.youtube.com/watch?v=boW8hs8Bd2E"
+  },
+  {
+   "from_": "",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보보호법 과징금",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/shorts/dtj2yr8gAzo"
+  },
+  {
+   "from_": "",
+   "to": "한국블록체인산업진흥협회",
+   "rel": "mentions",
+   "issue": "디지털자산업법 거래소 지분 제한",
+   "platform": "youtube",
+   "date": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=2IAZKe9FNq8"
+  },
+  {
+   "from_": "",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "가상자산 과세·외환 규제",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/iYjwx7qWhIU"
+  },
+  {
+   "from_": "",
+   "to": "한국은행",
+   "rel": "mentions",
+   "issue": "가상자산 과세·외환 규제",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/iYjwx7qWhIU"
+  },
+  {
+   "from_": "",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "폐차 중개 플랫폼 규제 개선",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=ALJGreJ0Wls"
+  },
+  {
+   "from_": "",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "폐차 중개 플랫폼 규제 개선",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=ALJGreJ0Wls"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "일터기본법·근로자추정제",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/shorts/cqLnZaFpPZs"
+  },
+  {
+   "from_": "",
+   "to": "이재명",
+   "rel": "mentions",
+   "issue": "부동산 허위신고 과태료",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/shorts/lE9St-vCerg"
+  },
+  {
+   "from_": "",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "부동산 허위신고 과태료",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/shorts/lE9St-vCerg"
+  },
+  {
+   "from_": "",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "감열지 BPA 환경 규제",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=skXYehJ5ZkQ"
+  },
+  {
+   "from_": "",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "공정거래위원회 과징금",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/shorts/jD1g6oP4e2c"
   }
  ],
  "totals": {
-  "posts": 6075,
+  "posts": 6095,
   "channels": 12,
   "collecting": 5,
-  "edges": 5370,
-  "generatedAt": "2027-01-02 09:54 KST",
-  "last_delta_note": "2027-01-02 09:54 KST {'youtube': 20} 신규 20건, 언급간선 +27, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 5381,
+  "generatedAt": "2027-01-02 10:54 KST",
+  "last_delta_note": "2027-01-02 10:54 KST {'youtube': 20} 신규 20건, 언급간선 +11, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
