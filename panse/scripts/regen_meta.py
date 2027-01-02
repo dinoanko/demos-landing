@@ -83,6 +83,15 @@ def main():
         fails.append("차이 음수: 행 website가 장부보다 많음")
         fail_detail.append(f"차이 음수: {diff}")
         print(f"FAIL 차이 음수: {diff}")
+    # 2b) meta vs census (2027-01-02 09:09 안코 판단 ②: 스웜 census 덮어쓰기 가드)
+    # --check(라이브 파일 대조)에서는 meta.counts가 census와 같아야 한다.
+    # 쓰기 모드에서는 meta가 재생성 대상이라 옛 meta와 새 census가 legit하게
+    # 다를 수 있어(병합 커밋) 검사하지 않는다.
+    if a.check:
+        chk("meta.counts.censusWebsiteHeld == census websiteHeld",
+            (meta.get("counts") or {}).get("censusWebsiteHeld"), census_held)
+        chk("meta.counts.orgs == census orgsTotal",
+            (meta.get("counts") or {}).get("orgs"), census["orgsTotal"])
     # 3) social totals vs 행·채널
     chk("social totals.posts == posts 행수", social["totals"]["posts"], len(social["posts"]))
     chk("social totals.edges == edges 행수", social["totals"]["edges"], len(social["edges"]))
@@ -125,8 +134,8 @@ def main():
         f"아니다(예: rank8609 꿈드래장애인협회 장부 주소는 동명 쇼핑몰로 분리 확인). 그래서 일괄 채우지 "
         f"않고, 호스트당 대표 1페이지 직접 GET 제목/본문 대조를 통과한 곳만 website를 반영한다"
         f"(검색 색인 제목은 스크리닝 전용, 커밋 근거 아님). "
-        f"표기 중복 A+B 7쌍은 2027-01-01 22:54 병합 완료(13,247→13,240), "
-        f"잔여 중복 후보 C 10쌍·D 78쌍은 호스트 GET·등록부 대조 뒤 병합한다. "
+        f"표기 중복 A+B 7쌍은 2027-01-01 22:54, C 131/171은 2027-01-02 09:54 병합 완료"
+        f"(13,247→13,240→13,239), 잔여 중복 후보 C 9쌍·D 78쌍은 호스트 GET·등록부 대조 뒤 병합한다. "
         f"orgnet-index totalOrgs는 옛 분모이며 중복 병합 후 재계산 예정(병합 전 재생성 금지).")
     meta["metaRegenNote"] = (
         f"{stamp}panse/scripts/regen_meta.py 실행: counts.orgs/orgsWithWebsite/orgsVerifDone/"
