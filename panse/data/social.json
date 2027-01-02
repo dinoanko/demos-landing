@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02 18:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 18:54 KST 델타 +20건 병합(6235→6255), 언급간선 +36, 수집중 5채널·막힘 7채널.",
+ "generatedAt": "2027-01-02 19:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 19:54 KST 델타 +20건 병합(6255→6275), 언급간선 +31, 수집중 5채널·막힘 7채널.",
  "channels": [
   {
    "id": "x",
@@ -54,7 +54,7 @@
    "id": "naver_blog",
    "name": "네이버 블로그",
    "status": "collecting_index",
-   "collected": 130,
+   "collected": 150,
    "method": "공개 검색 색인(site:blog.naver.com), 날짜 미확인분 빈칸, 플랫폼 전체량 아님. 네이버 검색 API 키 있으면 전수 확장",
    "lawful": "공개 게시물, RSS·검색 API"
   },
@@ -10039,12 +10039,13 @@
   },
   {
    "issue": "국민연금 보험료율 인상",
-   "posts": 1,
+   "posts": 2,
    "platforms": {
-    "naver_blog": 1
+    "naver_blog": 2
    },
    "stance": {
-    "concern": 1
+    "concern": 1,
+    "explain": 1
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -10195,6 +10196,253 @@
   },
   {
    "issue": "안심상속 재산조회 기한",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "아동수당 확대/아동기본수당",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "가맹점주단체 등록제",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "하도급법 위반 제재",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "자동차세 연납 공제",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "임금체불 진정",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "동일노동 동일임금 법제화",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "전보발령 정당성",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "전세·월세 전환 부담",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "규제지역 LTV·DSR",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "생애최초 주택대출 우대",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "청년 생애 첫 국민연금 지원",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "전문직 소득·조세 부담",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "출산휴가급여 상한",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "방향지시등 벌점 신설",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "우회전 신호등 단속",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "AI 챗봇 협박 수사",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "자동차 세제·통행료 개편",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "실업급여 수급조건",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "하이브리드 개별소비세 감면 종료",
    "posts": 1,
    "platforms": {
     "naver_blog": 1
@@ -117850,6 +118098,357 @@
    ],
    "checked": "2027-01-02",
    "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-1954swarm-001",
+   "issue": "아동수당 확대/아동기본수당",
+   "platform": "naver_blog",
+   "author": "왕짜",
+   "date": "2027-01-01",
+   "title": "2027 아동수당 만 10세 미만 확대, 월 20만원은 올해 태어난 아이만? 개정안은 계류 중",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/wangjja_/224539485450",
+   "mentions": [
+    "보건복지부",
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-1954swarm-002",
+   "issue": "가맹점주단체 등록제",
+   "platform": "naver_blog",
+   "author": "위드유JK",
+   "date": "2026-12-24",
+   "title": "12월 31일 가맹점주단체 등록제 시행, 확정된 내용과 시행령 공포 전 확인해야 할 쟁점은?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/rangermpkjk/224527773433",
+   "mentions": [
+    "공정거래위원회",
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-24 명시)"
+  },
+  {
+   "id": "delta-1954swarm-003",
+   "issue": "하도급법 위반 제재",
+   "platform": "naver_blog",
+   "author": "공정위",
+   "date": "2026-11-02",
+   "title": "㈜셀트리온, 코로나19 진단키트 제조위탁 임의취소 등 하도급법 위반행위 제재해요!",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/ftc_news/224459050535",
+   "mentions": [
+    "공정거래위원회",
+    "셀트리온"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-11-02 명시)"
+  },
+  {
+   "id": "delta-1954swarm-004",
+   "issue": "자동차세 연납 공제",
+   "platform": "naver_blog",
+   "author": "패리케스트",
+   "date": "2027-01-01",
+   "title": "자동차세 연납 2027년 신청 기간과 2,497cc 할인 금액 2만 793원",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/climaxna/224538652914",
+   "mentions": [
+    "서울특별시 구로구"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-1954swarm-005",
+   "issue": "임금체불 진정",
+   "platform": "naver_blog",
+   "author": "알뜰고구마",
+   "date": "2026-12-27",
+   "title": "알바비 미지급 신고, 14일 지나면 어디에 어떻게 할까?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/goguma_money/224532409489",
+   "mentions": [
+    "고용노동부",
+    "대한법률구조공단"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-27 명시)"
+  },
+  {
+   "id": "delta-1954swarm-006",
+   "issue": "동일노동 동일임금 법제화",
+   "platform": "naver_blog",
+   "author": "헤일메리",
+   "date": "2026-11-27",
+   "title": "동일노동 동일임금 법제화, 뜻과 현행 규정부터 쟁점까지 정리",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/life_code_/224494707966",
+   "mentions": [
+    "고용노동부",
+    "국회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-11-27 명시)"
+  },
+  {
+   "id": "delta-1954swarm-007",
+   "issue": "전보발령 정당성",
+   "platform": "naver_blog",
+   "author": "인사로 보는 눈",
+   "date": "2026-12-25",
+   "title": "전보발령 거부, [판례] 1월 1일 자 지방 발령 거부하면 징계받을까?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/brazilwax/224521574271",
+   "mentions": [
+    "고용노동부",
+    "대법원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-25 명시)"
+  },
+  {
+   "id": "delta-1954swarm-008",
+   "issue": "전세·월세 전환 부담",
+   "platform": "naver_blog",
+   "author": "오버뷰",
+   "date": "2026-12-28",
+   "title": "월세 탈출 꿈 멀어진다: 보증금·이자 부담에 갇힌 세입자들",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/sunhoo272/224533486309",
+   "mentions": [
+    "서울특별시"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-28 명시)"
+  },
+  {
+   "id": "delta-1954swarm-009",
+   "issue": "규제지역 LTV·DSR",
+   "platform": "naver_blog",
+   "author": "알뜰마스터",
+   "date": "2027-01-01",
+   "title": "연봉 6천만 원에 현금 1억 8천만 원, 서울 6억 아파트 살 수 있을까?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/boh52321/224539458997",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-1954swarm-010",
+   "issue": "생애최초 주택대출 우대",
+   "platform": "naver_blog",
+   "author": "경제1타 과외쌤ㅣ하람",
+   "date": "2026-08-31",
+   "title": "\"생애최초면 대출이 더 많이 나온다고?\" 생애최초 주택구입자가 꼭 알아야 할 5가지",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/seriae14/224395720213",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-08-31 명시)"
+  },
+  {
+   "id": "delta-1954swarm-011",
+   "issue": "청년 생애 첫 국민연금 지원",
+   "platform": "naver_blog",
+   "author": "기즈모7",
+   "date": "2026-12-23",
+   "title": "청년 생애 첫 국민연금, 4만1천원입니다",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/goglego/224528113477",
+   "mentions": [
+    "국민연금공단",
+    "보건복지부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-23 명시)"
+  },
+  {
+   "id": "delta-1954swarm-012",
+   "issue": "전문직 소득·조세 부담",
+   "platform": "naver_blog",
+   "author": "아르노",
+   "date": "2026-12-30",
+   "title": "\"의사·변호사 다 억대?\" 페이 vs 개업, 세금 떼고 남는 진짜 순소득 비교",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/hohohaha307/224527134744",
+   "mentions": [
+    "국세청",
+    "국민건강보험공단",
+    "국민연금공단"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-30 명시)"
+  },
+  {
+   "id": "delta-1954swarm-013",
+   "issue": "출산휴가급여 상한",
+   "platform": "naver_blog",
+   "author": "대봉",
+   "date": "2026-12-18",
+   "title": "출산휴가비 금액 2027년 상한 225만 원, 월급별 수령액 달라져요",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/yaliyali558/224521124039",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-18 명시)"
+  },
+  {
+   "id": "delta-1954swarm-014",
+   "issue": "방향지시등 벌점 신설",
+   "platform": "naver_blog",
+   "author": "Petrucci",
+   "date": "2026-10-18",
+   "title": "[알고 보니] 방향지시등 미사용 단속, 벌점 10점 신설 추진…승용차 범칙금 3만원",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/psychy0096/224444866983",
+   "mentions": [
+    "경찰청"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-10-18 명시)"
+  },
+  {
+   "id": "delta-1954swarm-015",
+   "issue": "우회전 신호등 단속",
+   "platform": "naver_blog",
+   "author": "세상모든리뷰",
+   "date": "2026-12-21",
+   "title": "우회전 신호등, 녹색 화살표에만 간다… 적색·황색 화살표 뜻과 신호등 없는 교차로 차이",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/marketer-d/224525089590",
+   "mentions": [
+    "경찰청"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-21 명시)"
+  },
+  {
+   "id": "delta-1954swarm-016",
+   "issue": "AI 챗봇 협박 수사",
+   "platform": "naver_blog",
+   "author": "AI 테크",
+   "date": "2026-12-02",
+   "title": "클로드 본사 폭파 협박 소동｜FBI 공조로 경찰 출동, AI 채팅 어디까지 보나",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/techbite_kr/224501880141",
+   "mentions": [
+    "앤트로픽",
+    "경기남양주남부경찰서"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-02 명시)"
+  },
+  {
+   "id": "delta-1954swarm-017",
+   "issue": "자동차 세제·통행료 개편",
+   "platform": "naver_blog",
+   "author": "모두픽",
+   "date": "2026-12-31",
+   "title": "2027 자동차 세금·통행료·벌점 총정리",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/modupicknote/224538052312",
+   "mentions": [
+    "국토교통부",
+    "기획재정부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-1954swarm-018",
+   "issue": "실업급여 수급조건",
+   "platform": "naver_blog",
+   "author": "굿라이프박스",
+   "date": "2026-12-27",
+   "title": "\"실업급여 조건 반드시 확인하세요\"｜자발적 퇴사도 받을 수 있을까? 180일 가입 기준과 신청 방법",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/goodlifebox/224532218800",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-27 명시)"
+  },
+  {
+   "id": "delta-1954swarm-019",
+   "issue": "하이브리드 개별소비세 감면 종료",
+   "platform": "naver_blog",
+   "author": "카노트 에디터",
+   "date": "2027-01-01",
+   "title": "그랜저 하이브리드 가격, 1월 출고면 가솔린과 688만원 차이",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/carnote_auto/224538470176",
+   "mentions": [
+    "현대자동차"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2027-01-01 명시)"
+  },
+  {
+   "id": "delta-1954swarm-020",
+   "issue": "국민연금 보험료율 인상",
+   "platform": "naver_blog",
+   "author": "생활정보노트",
+   "date": "2026-12-30",
+   "title": "국민연금 9.5%에서 10%로, 월급 309만 원이면 월 7,725원 더 냅니다",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/land-kangpm/224536833427",
+   "mentions": [
+    "국민연금공단"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-30 명시)"
   }
  ],
  "edges": [
@@ -169062,14 +169661,293 @@
    "platform": "naver_blog",
    "date": "2027-01-01",
    "url": "https://blog.naver.com/digital_media_plan/224539324689"
+  },
+  {
+   "from_": "왕짜",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "아동수당 확대/아동기본수당",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/wangjja_/224539485450"
+  },
+  {
+   "from_": "왕짜",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "아동수당 확대/아동기본수당",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/wangjja_/224539485450"
+  },
+  {
+   "from_": "위드유JK",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "가맹점주단체 등록제",
+   "platform": "naver_blog",
+   "date": "2026-12-24",
+   "url": "https://blog.naver.com/rangermpkjk/224527773433"
+  },
+  {
+   "from_": "위드유JK",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "가맹점주단체 등록제",
+   "platform": "naver_blog",
+   "date": "2026-12-24",
+   "url": "https://blog.naver.com/rangermpkjk/224527773433"
+  },
+  {
+   "from_": "공정위",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "하도급법 위반 제재",
+   "platform": "naver_blog",
+   "date": "2026-11-02",
+   "url": "https://blog.naver.com/ftc_news/224459050535"
+  },
+  {
+   "from_": "공정위",
+   "to": "셀트리온",
+   "rel": "mentions",
+   "issue": "하도급법 위반 제재",
+   "platform": "naver_blog",
+   "date": "2026-11-02",
+   "url": "https://blog.naver.com/ftc_news/224459050535"
+  },
+  {
+   "from_": "패리케스트",
+   "to": "서울특별시 구로구",
+   "rel": "mentions",
+   "issue": "자동차세 연납 공제",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/climaxna/224538652914"
+  },
+  {
+   "from_": "알뜰고구마",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "임금체불 진정",
+   "platform": "naver_blog",
+   "date": "2026-12-27",
+   "url": "https://blog.naver.com/goguma_money/224532409489"
+  },
+  {
+   "from_": "알뜰고구마",
+   "to": "대한법률구조공단",
+   "rel": "mentions",
+   "issue": "임금체불 진정",
+   "platform": "naver_blog",
+   "date": "2026-12-27",
+   "url": "https://blog.naver.com/goguma_money/224532409489"
+  },
+  {
+   "from_": "헤일메리",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "동일노동 동일임금 법제화",
+   "platform": "naver_blog",
+   "date": "2026-11-27",
+   "url": "https://blog.naver.com/life_code_/224494707966"
+  },
+  {
+   "from_": "헤일메리",
+   "to": "국회",
+   "rel": "mentions",
+   "issue": "동일노동 동일임금 법제화",
+   "platform": "naver_blog",
+   "date": "2026-11-27",
+   "url": "https://blog.naver.com/life_code_/224494707966"
+  },
+  {
+   "from_": "인사로 보는 눈",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "전보발령 정당성",
+   "platform": "naver_blog",
+   "date": "2026-12-25",
+   "url": "https://blog.naver.com/brazilwax/224521574271"
+  },
+  {
+   "from_": "인사로 보는 눈",
+   "to": "대법원",
+   "rel": "mentions",
+   "issue": "전보발령 정당성",
+   "platform": "naver_blog",
+   "date": "2026-12-25",
+   "url": "https://blog.naver.com/brazilwax/224521574271"
+  },
+  {
+   "from_": "오버뷰",
+   "to": "서울특별시",
+   "rel": "mentions",
+   "issue": "전세·월세 전환 부담",
+   "platform": "naver_blog",
+   "date": "2026-12-28",
+   "url": "https://blog.naver.com/sunhoo272/224533486309"
+  },
+  {
+   "from_": "알뜰마스터",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "규제지역 LTV·DSR",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/boh52321/224539458997"
+  },
+  {
+   "from_": "경제1타 과외쌤ㅣ하람",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "생애최초 주택대출 우대",
+   "platform": "naver_blog",
+   "date": "2026-08-31",
+   "url": "https://blog.naver.com/seriae14/224395720213"
+  },
+  {
+   "from_": "기즈모7",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "청년 생애 첫 국민연금 지원",
+   "platform": "naver_blog",
+   "date": "2026-12-23",
+   "url": "https://blog.naver.com/goglego/224528113477"
+  },
+  {
+   "from_": "기즈모7",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "청년 생애 첫 국민연금 지원",
+   "platform": "naver_blog",
+   "date": "2026-12-23",
+   "url": "https://blog.naver.com/goglego/224528113477"
+  },
+  {
+   "from_": "아르노",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "전문직 소득·조세 부담",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/hohohaha307/224527134744"
+  },
+  {
+   "from_": "아르노",
+   "to": "국민건강보험공단",
+   "rel": "mentions",
+   "issue": "전문직 소득·조세 부담",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/hohohaha307/224527134744"
+  },
+  {
+   "from_": "아르노",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "전문직 소득·조세 부담",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/hohohaha307/224527134744"
+  },
+  {
+   "from_": "대봉",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "출산휴가급여 상한",
+   "platform": "naver_blog",
+   "date": "2026-12-18",
+   "url": "https://blog.naver.com/yaliyali558/224521124039"
+  },
+  {
+   "from_": "Petrucci",
+   "to": "경찰청",
+   "rel": "mentions",
+   "issue": "방향지시등 벌점 신설",
+   "platform": "naver_blog",
+   "date": "2026-10-18",
+   "url": "https://blog.naver.com/psychy0096/224444866983"
+  },
+  {
+   "from_": "세상모든리뷰",
+   "to": "경찰청",
+   "rel": "mentions",
+   "issue": "우회전 신호등 단속",
+   "platform": "naver_blog",
+   "date": "2026-12-21",
+   "url": "https://blog.naver.com/marketer-d/224525089590"
+  },
+  {
+   "from_": "AI 테크",
+   "to": "앤트로픽",
+   "rel": "mentions",
+   "issue": "AI 챗봇 협박 수사",
+   "platform": "naver_blog",
+   "date": "2026-12-02",
+   "url": "https://blog.naver.com/techbite_kr/224501880141"
+  },
+  {
+   "from_": "AI 테크",
+   "to": "경기남양주남부경찰서",
+   "rel": "mentions",
+   "issue": "AI 챗봇 협박 수사",
+   "platform": "naver_blog",
+   "date": "2026-12-02",
+   "url": "https://blog.naver.com/techbite_kr/224501880141"
+  },
+  {
+   "from_": "모두픽",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "자동차 세제·통행료 개편",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/modupicknote/224538052312"
+  },
+  {
+   "from_": "모두픽",
+   "to": "기획재정부",
+   "rel": "mentions",
+   "issue": "자동차 세제·통행료 개편",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/modupicknote/224538052312"
+  },
+  {
+   "from_": "굿라이프박스",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "실업급여 수급조건",
+   "platform": "naver_blog",
+   "date": "2026-12-27",
+   "url": "https://blog.naver.com/goodlifebox/224532218800"
+  },
+  {
+   "from_": "카노트 에디터",
+   "to": "현대자동차",
+   "rel": "mentions",
+   "issue": "하이브리드 개별소비세 감면 종료",
+   "platform": "naver_blog",
+   "date": "2027-01-01",
+   "url": "https://blog.naver.com/carnote_auto/224538470176"
+  },
+  {
+   "from_": "생활정보노트",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "국민연금 보험료율 인상",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/land-kangpm/224536833427"
   }
  ],
  "totals": {
-  "posts": 6255,
+  "posts": 6275,
   "channels": 12,
   "collecting": 5,
-  "edges": 5690,
-  "generatedAt": "2027-01-02 18:54 KST",
-  "last_delta_note": "2027-01-02 18:54 KST {'naver_blog': 20} 신규 20건, 언급간선 +36, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 5721,
+  "generatedAt": "2027-01-02 19:54 KST",
+  "last_delta_note": "2027-01-02 19:54 KST {'naver_blog': 20} 신규 20건, 언급간선 +31, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
