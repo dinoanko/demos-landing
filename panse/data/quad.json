@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 21:54 KST",
+ "generatedAt": "2027-01-02 22:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2373,6 +2373,15 @@
   "hosts_succeeded": 0,
   "edge_candidate_rows": 0,
   "date_empty": 0,
+  "live_edges_delta": 0
+ },
+ "hostCensus2254_0102": {
+  "note": "주소확보 층 3곳 시도: rank9885 21세기정치학회 politics21.or.kr 실체 일치 후보6(임원-회장1·학술지-등재1·학술대회 개최장소4, 개최장소는 공동주최 아님), 9888 APEC국제교육협력원 alcob.org 실체 불일치/확인불가(ASLP 페이지) 후보0, 9889 GESTS학회 gests.org 접속 실패 후보0. 후보 총6행 date빈칸2, 호스트당 1회 재접속 없음, JAMS 제외. 게시판 분모 미확인, 완료 아님. 다음 rank9891. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "hosts_succeeded": 1,
+  "edge_candidate_rows": 6,
+  "date_empty": 2,
   "live_edges_delta": 0
  }
 }
