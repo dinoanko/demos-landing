@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 13:54 KST",
+ "generatedAt": "2027-01-02 14:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2301,6 +2301,15 @@
   "hosts_succeeded": 2,
   "edge_candidate_rows": 15,
   "date_empty": 15,
+  "live_edges_delta": 0
+ },
+ "hostCensus1454_0102": {
+  "note": "주소확보 층 3곳 시도: rank9857 한국보육코칭협회 www.do-welfare.net 접속실패, 9858 한국보험법학회 www.kinslaw.or.kr 접속실패, 9859 한국생태공학회 www.keesociety.or.kr DNS/연결 실패. 호스트당 1회, 재접속 없음, JAMS 제외. 후보 0행, 게시판 분모 미확인이라 완료로 세지 않음. 다음 rank9860 한국시니어과학기술인협회. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "hosts_succeeded": 0,
+  "edge_candidate_rows": 0,
+  "date_empty": 0,
   "live_edges_delta": 0
  }
 }
