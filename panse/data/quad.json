@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 18:54 KST",
+ "generatedAt": "2027-01-02 19:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2346,6 +2346,15 @@
   "hosts_succeeded": 3,
   "edge_candidate_rows": 10,
   "date_empty": 7,
+  "live_edges_delta": 0
+ },
+ "hostCensus1954_0102": {
+  "note": "주소확보 층 3곳 시도: rank9873 한국해양생명과학회 kmalis.or.kr IP차단 실패 후보0, 9874 한국화재감식학회 fisk.kr IP차단 실패 후보0, 9875 한국환경에너지공학회 kseee.or.kr 성공 후보14행. 후보 총14행 date빈칸12, 호스트당 1회 재접속 없음, JAMS 제외. 게시판 분모 미확인, 완료 아님. 다음 rank9877 한국학교교육연구원(rank9876 website 없음). 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "hosts_succeeded": 1,
+  "edge_candidate_rows": 14,
+  "date_empty": 12,
   "live_edges_delta": 0
  }
 }
