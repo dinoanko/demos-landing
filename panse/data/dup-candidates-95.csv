@@ -61,14 +61,14 @@
 5719,11097,D,merged,"2027-01-02 17:54 병목: 안코 17:11 승인(keep=5719) 병합 실행. kseie.or.kr https 실패·http robots 404(제한 없음)→루트 200 푸터 06132 서울시 강남구 테헤란로25길 20 역삼현대벤쳐텔 1514호 = 코퍼스(15118478) 주소·우편 6132 일치(비이름 보강1), 투고 링크 kseie.jams.or.kr, 반증 0."
 5733,11397,D,pending,"2027-01-02 16:54 병목: kcgs.or.kr robots 확인 — 일반 Allow:/이나 GPTBot·ClaudeBot 등 AI봇 Disallow:/ 명시, 직접 GET 안 함. 보강 0, pending 유지. 공식 API·등록 코퍼스 경로 대기."
 5734,11459,D,pending,
-5735,11507,D,pending,"2027-01-02 17:54 병목: kepa.re.kr robots GET 403 Access denied, 대표 GET 안 함. 코퍼스 주소 서울특별시 마포구 마포대로 15 현대빌딩 606호 (마포동)·우편 4165 대조 미완, 보강 0, pending 유지."
-5740,11637,D,pending,"2027-01-02 17:54 병목: playtherapykorea.or.kr robots GET 403 Access denied, 대표 GET 안 함. 코퍼스 주소 서울특별시 용산구 한강대로43길 13 1123호 (한강로2가, 한강로대우아이빌)·우편 4376 대조 미완, 보강 0, pending 유지."
+5735,11507,D,merged,"2027-01-02 18:54 병목: 안코 18:16 승인 병합(keep=5735). 근거 안코 독립 실측 http://www.kepa.re.kr/robots.txt 200 HTML 404 템플릿(유효 robots 없음, 제한 없음; 우리 쪽 17:54 https://kepa.re.kr robots 403과 스킴·www 차이), 루트 http://www.kepa.re.kr/ 200 title 한국교육심리학회, 푸터 (사)한국교육심리학회·대표자 윤미선·(04165) 서울특별시 마포구 마포대로 15 현대빌딩 606호(마포동) = 코퍼스(15118478) 주소·우편 4165 일치(비이름 보강1), 투고 링크 kepa.jams.or.kr, 반증 0. 대조일 2027-01-02."
+5740,11637,D,merged,"2027-01-02 18:54 병목: 안코 18:16 승인 병합(keep=5740). 근거 안코 독립 실측 https://playtherapykorea.or.kr/robots.txt 200 User-agent: * Allow: /(우리 쪽 17:54 robots 403과 접속 경로 차이), 루트 https://www.playtherapykorea.or.kr/ 200 title 사단법인 한국놀이치료학회, 하위 1페이지 푸터 사단법인 한국놀이치료학회·대표자 이영애·(04376) 서울시 용산구 한강대로 43길 13 대우아이빌 1123호 = 코퍼스(15118478) 주소·우편 4376 일치(비이름 보강1), 공식 호스트 stem·코퍼스 도메인 일치, 반증 0. 대조일 2027-01-02."
 5752,11774,D,pending,
-5761,12070,D,pending,"2027-01-02 17:54 병목: color.or.kr robots 404(제한 없음) 루트 1회 GET 200 title 한국색채학회, 푸터 법인명 사단법인 한국색채학회·대표자 김소희·주소 (06732)서울특별시 서초구 서운로 13, 2006-1호(서초동, 중앙로얄오피스텔) = 코퍼스(15118478) 주소·우편 6732 실제 일치(비이름 보강1), 논문투고 링크 color.jams.or.kr=호스트 연결, 반증 0. 병합 제안, 안코 승인 대기 pending."
-5770,12253,D,pending,
+5761,12070,D,merged,"2027-01-02 18:54 병목: 안코 18:16 승인 병합(keep=5761). 근거 https://color.or.kr/robots.txt 404(제한 없음, http 301→https 404 안코 실측)→루트 200 title 한국색채학회, 푸터 법인명 사단법인 한국색채학회·대표자 김소희·주소 (06732)서울특별시 서초구 서운로 13, 2006-1호(서초동, 중앙로얄오피스텔) = 코퍼스(15118478) 주소·우편 6732 일치(비이름 보강1), 투고 링크 color.jams.or.kr, 반증 0. 대조일 2027-01-02."
+5770,12253,D,pending,"2027-01-02 18:54 병목: https://asak.or.kr/robots.txt 접속 실패(빈 응답, curl UA), http://asak.or.kr/robots.txt 200 User-agent: * Disallow: / 확인해 대표 GET 안 함. 코퍼스 주소 서울특별시 관악구 관악로 1 서울대학교 3동 401호 (신림동)·우편 8826 대조 미완, 보강 0, pending 유지."
 5772,12290,D,pending,"2027-01-02 pending 유지(안코 특별 반박): 코퍼스 동명 2기관 별도 수록(사단법인 한국언어학회 lsk.jams 서울시립대 vs 한국언어학회 linguistics.jams 서울대), 5772 이름·website가 서로 다른 코퍼스 행을 가리켜 교차 — 오병합 위험, rejected 후보"
-5784,12445,D,pending,
-5808,13041,D,pending,
+5784,12445,D,pending,"2027-01-02 18:54 병목: https://musictherapy.or.kr/robots.txt 접속 실패(빈 응답, curl UA), http://musictherapy.or.kr/robots.txt 403 접근 거부라 대표 GET 안 함. 코퍼스 주소 서울특별시 용산구 청파동2가 숙명여자대학교 음대 7층 705호·우편 4310 대조 미완, 보강 0, pending 유지."
+5808,13041,D,pending,"2027-01-02 18:54 병목: https://kosert.org/robots.txt 접속 실패(빈 응답, curl UA), http://kosert.org/robots.txt 403 봇 챌린지라 대표 GET 안 함. 코퍼스 주소 서울특별시 서초구 서운로 13 505호 (서초동)·우편 6732 대조 미완, 보강 0, pending 유지."
 5965,10796,D,pending,
 6521,10858,D,pending,
 7419,12128,D,pending,
