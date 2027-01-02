@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02 13:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 13:54 KST 델타 +20건 병합(6135→6155), 언급간선 +34, 수집중 5채널·막힘 7채널.",
+ "generatedAt": "2027-01-02 14:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 14:54 KST 델타 +20건 병합(6155→6175), 언급간선 +37, 수집중 5채널·막힘 7채널.",
  "channels": [
   {
    "id": "x",
@@ -54,7 +54,7 @@
    "id": "naver_blog",
    "name": "네이버 블로그",
    "status": "collecting_index",
-   "collected": 30,
+   "collected": 50,
    "method": "공개 검색 색인(site:blog.naver.com), 날짜 미확인분 빈칸, 플랫폼 전체량 아님. 네이버 검색 API 키 있으면 전수 확장",
    "lawful": "공개 게시물, RSS·검색 API"
   },
@@ -9065,6 +9065,227 @@
    },
    "stance": {
     "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "세법/소득세",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "세법/양도세",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "세법/원천징수",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "상법/배당",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "금융/실손보험",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "의료/비대면진료",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "의료/간호법",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "식품/식품위생법",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "환경/전기차 보조금",
+   "posts": 2,
+   "platforms": {
+    "naver_blog": 2
+   },
+   "stance": {
+    "explain": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "세법/자동차세",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "교육/사교육비",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "AI/교육 지원",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "노동/국민역량계좌",
+   "posts": 2,
+   "platforms": {
+    "naver_blog": 2
+   },
+   "stance": {
+    "explain": 2
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "개인정보/대학 보안",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "항공/안전 규제",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "교통/화물차 보조금",
+   "posts": 1,
+   "platforms": {
+    "naver_blog": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "연금/국민연금",
+   "posts": 2,
+   "platforms": {
+    "naver_blog": 2
+   },
+   "stance": {
+    "explain": 2
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -114918,6 +115139,363 @@
    ],
    "checked": "2027-01-02",
    "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 2026-12-30 결정, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1454swarm-001",
+   "issue": "세법/소득세",
+   "platform": "naver_blog",
+   "author": "namchi",
+   "date": null,
+   "title": "\"월 7,500원 아껴준다고?\" 2027년 소득세 개편, 점심값도 안 되는 계산",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/namchi/224536105118",
+   "mentions": [
+    "국세청"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 2026-12-29 정부 발표·12-30 기준, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1454swarm-002",
+   "issue": "세법/양도세",
+   "platform": "naver_blog",
+   "author": "피그말리온",
+   "date": "2026-12-30",
+   "title": "2027년 다주택 양도세 중과 완화, 2028년·2029년보다 얼마 아끼나? 연도별 세율과 60세 지방이주 50% 감면 조건",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/kingyspred/224536627213",
+   "mentions": [
+    "국회예산정책처"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-30 명시)"
+  },
+  {
+   "id": "delta-1454swarm-003",
+   "issue": "세법/원천징수",
+   "platform": "naver_blog",
+   "author": "신야르",
+   "date": "2026-12-31",
+   "title": "프리랜서 원천징수 2.2% 2027년, 5월 환급 줄어드는 이유",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/korea_0691/224537872091",
+   "mentions": [
+    "국세청"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-1454swarm-004",
+   "issue": "상법/배당",
+   "platform": "naver_blog",
+   "author": "삼성생명 GFC",
+   "date": "2026-12-30",
+   "title": "미처분이익잉여금이란? 배당 한도와 활용 4가지｜삼성생명 GFC",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/second-chapter-4060/224532452477",
+   "mentions": [
+    "삼성생명"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-30 명시)"
+  },
+  {
+   "id": "delta-1454swarm-005",
+   "issue": "금융/실손보험",
+   "platform": "naver_blog",
+   "author": "miso1004_365",
+   "date": null,
+   "title": "실비보험가입 나이·건강별로 달라요 | 60세 넘으면 노후실손 90세까지·유병자 실비 질문 3가지·5세대 자기부담 계산",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/miso1004_365/224539074214",
+   "mentions": [
+    "손해보험협회",
+    "금융위원회",
+    "건강보험공단"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 2027-01-01 확인 기준, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1454swarm-006",
+   "issue": "의료/비대면진료",
+   "platform": "naver_blog",
+   "author": "삶을 읽는 간호사",
+   "date": "2026-12-16",
+   "title": "비대면진료, 12월 24일부터 뭐가 달라지나요? 부모님 약 처방 전 보호자 체크",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/qhrfks7269/224519422076",
+   "mentions": [
+    "보건복지부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-16 명시)"
+  },
+  {
+   "id": "delta-1454swarm-007",
+   "issue": "의료/간호법",
+   "platform": "naver_blog",
+   "author": "mojito2024",
+   "date": null,
+   "title": "552 매년 자궁경부암 + 자궁내막암 + 난소암 발병환자 수ㆍ매년 간호사 수 + 간호조무사 수 ㅡ 가 많기 때문에, 여자는 병을 잘 안다.ㆍ마약 사지절단",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/mojito2024/224534845555",
+   "mentions": [
+    "간호협회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 날짜 미확인)"
+  },
+  {
+   "id": "delta-1454swarm-008",
+   "issue": "식품/식품위생법",
+   "platform": "naver_blog",
+   "author": "choweolhjs",
+   "date": null,
+   "title": "자가품질검사 주기 1개월·2개월·3개월, 내 제품은 어디에 해당할까?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/choweolhjs/224529357253",
+   "mentions": [
+    "식품의약품안전처"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 날짜 미확인)"
+  },
+  {
+   "id": "delta-1454swarm-009",
+   "issue": "환경/전기차 보조금",
+   "platform": "naver_blog",
+   "author": "vandalnote1",
+   "date": null,
+   "title": "2027 전기차 보조금·세금 달라지는 것 총정리, 개소세 200만원·취득세·통행료 할인까지",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/vandalnote1/224535752786",
+   "mentions": [
+    "환경부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 날짜 미확인)"
+  },
+  {
+   "id": "delta-1454swarm-010",
+   "issue": "세법/자동차세",
+   "platform": "naver_blog",
+   "author": "ttoni_note",
+   "date": null,
+   "title": "2027 자동차세 연납 할인 4.58% | 1.16~2.1 신청",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/ttoni_note/224538581636",
+   "mentions": [
+    "행정안전부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 2026-12-31 기준, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1454swarm-011",
+   "issue": "환경/전기차 보조금",
+   "platform": "naver_blog",
+   "author": "yongyangje",
+   "date": null,
+   "title": "1만 원 차이에 반토막? 2027 테슬라 모델Y 보조금 실구매가",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/yongyangje/224537821996",
+   "mentions": [
+    "테슬라"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 날짜 미확인)"
+  },
+  {
+   "id": "delta-1454swarm-012",
+   "issue": "교육/사교육비",
+   "platform": "naver_blog",
+   "author": "hakgunnote",
+   "date": null,
+   "title": "시도별 사교육비 순위 2025｜1위 서울 66.3만 원·2위 경기 49.9만 원, 17개 시·도 초·중·고 표",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/hakgunnote/224537355370",
+   "mentions": [
+    "국가데이터처",
+    "교육부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 출처 조사 2026-03-12 발표, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1454swarm-013",
+   "issue": "AI/교육 지원",
+   "platform": "naver_blog",
+   "author": "lym3848",
+   "date": null,
+   "title": "모두의 AI·AI 학습비 지원 구상, 우리 아이도 해당될까?",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/lym3848/224533307531",
+   "mentions": [
+    "과기정통부",
+    "SKT",
+    "KT",
+    "카카오",
+    "교육부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 날짜 미확인)"
+  },
+  {
+   "id": "delta-1454swarm-014",
+   "issue": "노동/국민역량계좌",
+   "platform": "naver_blog",
+   "author": "kdsman96",
+   "date": null,
+   "title": "국민역량계좌 내일배움카드 통합…5년 500만·취약 1,000만 크레딧",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/kdsman96/224535856051",
+   "mentions": [
+    "고용노동부",
+    "교육부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 2026-12-29 기준, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1454swarm-015",
+   "issue": "노동/국민역량계좌",
+   "platform": "naver_blog",
+   "author": "lumennotes",
+   "date": null,
+   "title": "국민역량계좌 나오면 내일배움카드 없어질까? 잔액·신청 정리",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/lumennotes/224530871239",
+   "mentions": [
+    "고용노동부",
+    "교육부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 2026-12-25 확인, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1454swarm-016",
+   "issue": "개인정보/대학 보안",
+   "platform": "naver_blog",
+   "author": "hampi2",
+   "date": null,
+   "title": "서울대 구글 메일 개인정보 유출, 40일 만에 또…대학 공급망 보안 구멍 어디까지",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/hampi2/224539403060",
+   "mentions": [
+    "서울대학교",
+    "에쓰비씨테크놀로지",
+    "개인정보보호위원회",
+    "한국인터넷진흥원",
+    "교육부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, Last Updated UNKNOWN, 본문 사고일 2026-12-30, 게시일 미확인)"
+  },
+  {
+   "id": "delta-1454swarm-017",
+   "issue": "항공/안전 규제",
+   "platform": "naver_blog",
+   "author": "aoddns2",
+   "date": "2026-12-30",
+   "title": "\"둔덕이냐 기체 결함이냐\" 제주항공 참사 2년…유가족도 갈라져 소송전",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/aoddns2/224536260287",
+   "mentions": [
+    "제주항공",
+    "국토교통부",
+    "국민권익위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-30 명시)"
+  },
+  {
+   "id": "delta-1454swarm-018",
+   "issue": "교통/화물차 보조금",
+   "platform": "naver_blog",
+   "author": "허니",
+   "date": "2026-12-29",
+   "title": "화물차 유가보조금, 유류구매카드 한 장이면 리터당 311원 받는 법",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/taxhoney/224535445061",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-29 명시)"
+  },
+  {
+   "id": "delta-1454swarm-019",
+   "issue": "연금/국민연금",
+   "platform": "naver_blog",
+   "author": "스놉독",
+   "date": "2026-12-31",
+   "title": "청년 생애 첫 국민연금 보험료 4만 1000원…2009년생 신청 방법",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/snobdog_/224537586849",
+   "mentions": [
+    "보건복지부",
+    "국민연금공단"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
+  },
+  {
+   "id": "delta-1454swarm-020",
+   "issue": "연금/국민연금",
+   "platform": "naver_blog",
+   "author": "naeil5060",
+   "date": "2026-12-31",
+   "title": "\"내일부터 국민연금 10%!\" 월급 319만 원 직장인·자영업자 인상액 & 월 49,950원 지원받는 법",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://blog.naver.com/naeil5060/224537934324",
+   "mentions": [
+    "보건복지부",
+    "국민연금공단"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (site:blog.naver.com, 게시일 2026-12-31 명시)"
   }
  ],
  "edges": [
@@ -164049,7 +164627,7 @@
    "rel": "mentions",
    "issue": "개인정보/정보보호",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/thinkwithsong/224535875184"
   },
   {
@@ -164058,7 +164636,7 @@
    "rel": "mentions",
    "issue": "가상자산/스테이블코인",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/jerry-72/224531177399"
   },
   {
@@ -164067,7 +164645,7 @@
    "rel": "mentions",
    "issue": "가상자산/스테이블코인",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/jerry-72/224531177399"
   },
   {
@@ -164076,7 +164654,7 @@
    "rel": "mentions",
    "issue": "노동/새벽배송 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/kmb7873/224533142886"
   },
   {
@@ -164085,7 +164663,7 @@
    "rel": "mentions",
    "issue": "부동산 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/mysazip/224537611513"
   },
   {
@@ -164157,7 +164735,7 @@
    "rel": "mentions",
    "issue": "최저임금·주휴수당",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/taewool93/224536366301"
   },
   {
@@ -164166,7 +164744,7 @@
    "rel": "mentions",
    "issue": "최저임금·주휴수당",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/taewool93/224536366301"
   },
   {
@@ -164184,7 +164762,7 @@
    "rel": "mentions",
    "issue": "노동/실업급여",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/wlsrb0776/224534800295"
   },
   {
@@ -164193,7 +164771,7 @@
    "rel": "mentions",
    "issue": "노동/실업급여",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/seriae14/224515265256"
   },
   {
@@ -164211,7 +164789,7 @@
    "rel": "mentions",
    "issue": "부동산/대출 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/kotani/224537546863"
   },
   {
@@ -164220,7 +164798,7 @@
    "rel": "mentions",
    "issue": "부동산/대출 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/kotani/224537546863"
   },
   {
@@ -164229,7 +164807,7 @@
    "rel": "mentions",
    "issue": "부동산/대출 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/kotani/224537546863"
   },
   {
@@ -164238,7 +164816,7 @@
    "rel": "mentions",
    "issue": "부동산/대출 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/kotani/224537546863"
   },
   {
@@ -164328,7 +164906,7 @@
    "rel": "mentions",
    "issue": "방송/플랫폼 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/laobear/224537106054"
   },
   {
@@ -164337,7 +164915,7 @@
    "rel": "mentions",
    "issue": "방송/플랫폼 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/laobear/224537106054"
   },
   {
@@ -164346,16 +164924,349 @@
    "rel": "mentions",
    "issue": "방송/플랫폼 규제",
    "platform": "naver_blog",
-   "date": null,
+   "date": "",
    "url": "https://blog.naver.com/laobear/224537106054"
+  },
+  {
+   "from_": "namchi",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "세법/소득세",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/namchi/224536105118"
+  },
+  {
+   "from_": "피그말리온",
+   "to": "국회예산정책처",
+   "rel": "mentions",
+   "issue": "세법/양도세",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/kingyspred/224536627213"
+  },
+  {
+   "from_": "신야르",
+   "to": "국세청",
+   "rel": "mentions",
+   "issue": "세법/원천징수",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/korea_0691/224537872091"
+  },
+  {
+   "from_": "삼성생명 GFC",
+   "to": "삼성생명",
+   "rel": "mentions",
+   "issue": "상법/배당",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/second-chapter-4060/224532452477"
+  },
+  {
+   "from_": "miso1004_365",
+   "to": "손해보험협회",
+   "rel": "mentions",
+   "issue": "금융/실손보험",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/miso1004_365/224539074214"
+  },
+  {
+   "from_": "miso1004_365",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "금융/실손보험",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/miso1004_365/224539074214"
+  },
+  {
+   "from_": "miso1004_365",
+   "to": "건강보험공단",
+   "rel": "mentions",
+   "issue": "금융/실손보험",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/miso1004_365/224539074214"
+  },
+  {
+   "from_": "삶을 읽는 간호사",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "의료/비대면진료",
+   "platform": "naver_blog",
+   "date": "2026-12-16",
+   "url": "https://blog.naver.com/qhrfks7269/224519422076"
+  },
+  {
+   "from_": "mojito2024",
+   "to": "간호협회",
+   "rel": "mentions",
+   "issue": "의료/간호법",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/mojito2024/224534845555"
+  },
+  {
+   "from_": "choweolhjs",
+   "to": "식품의약품안전처",
+   "rel": "mentions",
+   "issue": "식품/식품위생법",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/choweolhjs/224529357253"
+  },
+  {
+   "from_": "vandalnote1",
+   "to": "환경부",
+   "rel": "mentions",
+   "issue": "환경/전기차 보조금",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/vandalnote1/224535752786"
+  },
+  {
+   "from_": "ttoni_note",
+   "to": "행정안전부",
+   "rel": "mentions",
+   "issue": "세법/자동차세",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/ttoni_note/224538581636"
+  },
+  {
+   "from_": "yongyangje",
+   "to": "테슬라",
+   "rel": "mentions",
+   "issue": "환경/전기차 보조금",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/yongyangje/224537821996"
+  },
+  {
+   "from_": "hakgunnote",
+   "to": "국가데이터처",
+   "rel": "mentions",
+   "issue": "교육/사교육비",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/hakgunnote/224537355370"
+  },
+  {
+   "from_": "hakgunnote",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "교육/사교육비",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/hakgunnote/224537355370"
+  },
+  {
+   "from_": "lym3848",
+   "to": "과기정통부",
+   "rel": "mentions",
+   "issue": "AI/교육 지원",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/lym3848/224533307531"
+  },
+  {
+   "from_": "lym3848",
+   "to": "SKT",
+   "rel": "mentions",
+   "issue": "AI/교육 지원",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/lym3848/224533307531"
+  },
+  {
+   "from_": "lym3848",
+   "to": "KT",
+   "rel": "mentions",
+   "issue": "AI/교육 지원",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/lym3848/224533307531"
+  },
+  {
+   "from_": "lym3848",
+   "to": "카카오",
+   "rel": "mentions",
+   "issue": "AI/교육 지원",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/lym3848/224533307531"
+  },
+  {
+   "from_": "lym3848",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "AI/교육 지원",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/lym3848/224533307531"
+  },
+  {
+   "from_": "kdsman96",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노동/국민역량계좌",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/kdsman96/224535856051"
+  },
+  {
+   "from_": "kdsman96",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "노동/국민역량계좌",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/kdsman96/224535856051"
+  },
+  {
+   "from_": "lumennotes",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노동/국민역량계좌",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/lumennotes/224530871239"
+  },
+  {
+   "from_": "lumennotes",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "노동/국민역량계좌",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/lumennotes/224530871239"
+  },
+  {
+   "from_": "hampi2",
+   "to": "서울대학교",
+   "rel": "mentions",
+   "issue": "개인정보/대학 보안",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/hampi2/224539403060"
+  },
+  {
+   "from_": "hampi2",
+   "to": "에쓰비씨테크놀로지",
+   "rel": "mentions",
+   "issue": "개인정보/대학 보안",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/hampi2/224539403060"
+  },
+  {
+   "from_": "hampi2",
+   "to": "개인정보보호위원회",
+   "rel": "mentions",
+   "issue": "개인정보/대학 보안",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/hampi2/224539403060"
+  },
+  {
+   "from_": "hampi2",
+   "to": "한국인터넷진흥원",
+   "rel": "mentions",
+   "issue": "개인정보/대학 보안",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/hampi2/224539403060"
+  },
+  {
+   "from_": "hampi2",
+   "to": "교육부",
+   "rel": "mentions",
+   "issue": "개인정보/대학 보안",
+   "platform": "naver_blog",
+   "date": null,
+   "url": "https://blog.naver.com/hampi2/224539403060"
+  },
+  {
+   "from_": "aoddns2",
+   "to": "제주항공",
+   "rel": "mentions",
+   "issue": "항공/안전 규제",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/aoddns2/224536260287"
+  },
+  {
+   "from_": "aoddns2",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "항공/안전 규제",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/aoddns2/224536260287"
+  },
+  {
+   "from_": "aoddns2",
+   "to": "국민권익위원회",
+   "rel": "mentions",
+   "issue": "항공/안전 규제",
+   "platform": "naver_blog",
+   "date": "2026-12-30",
+   "url": "https://blog.naver.com/aoddns2/224536260287"
+  },
+  {
+   "from_": "허니",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "교통/화물차 보조금",
+   "platform": "naver_blog",
+   "date": "2026-12-29",
+   "url": "https://blog.naver.com/taxhoney/224535445061"
+  },
+  {
+   "from_": "스놉독",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "연금/국민연금",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/snobdog_/224537586849"
+  },
+  {
+   "from_": "스놉독",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금/국민연금",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/snobdog_/224537586849"
+  },
+  {
+   "from_": "naeil5060",
+   "to": "보건복지부",
+   "rel": "mentions",
+   "issue": "연금/국민연금",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/naeil5060/224537934324"
+  },
+  {
+   "from_": "naeil5060",
+   "to": "국민연금공단",
+   "rel": "mentions",
+   "issue": "연금/국민연금",
+   "platform": "naver_blog",
+   "date": "2026-12-31",
+   "url": "https://blog.naver.com/naeil5060/224537934324"
   }
  ],
  "totals": {
-  "posts": 6155,
+  "posts": 6175,
   "channels": 12,
   "collecting": 5,
-  "edges": 5492,
-  "generatedAt": "2027-01-02 13:54 KST",
-  "last_delta_note": "2027-01-02 13:54 KST {'naver_blog': 20} 신규 20건, 언급간선 +34, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 5529,
+  "generatedAt": "2027-01-02 14:54 KST",
+  "last_delta_note": "2027-01-02 14:54 KST {'naver_blog': 20} 신규 20건, 언급간선 +37, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
