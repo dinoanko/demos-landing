@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 19:54 KST",
+ "generatedAt": "2027-01-02 20:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2355,6 +2355,15 @@
   "hosts_succeeded": 1,
   "edge_candidate_rows": 14,
   "date_empty": 12,
+  "live_edges_delta": 0
+ },
+ "hostCensus2054_0102": {
+  "note": "주소확보 층 3곳 시도: rank9877 한국학교교육연구원 korise.kr Domain disconnected 실패 후보0, 9879 대한성서공회 성경번역연구원 bskorea.or.kr 부분일치(본체 확인·연구원 명칭 미확인) 후보5, 9880 에스비에스문화재단 jomec.com 부분일치 후보1. 후보 총6행 date빈칸6, 호스트당 1회 재접속 없음, JAMS 제외. 게시판 분모 미확인, 완료 아님. 다음 rank9881 포항테크노파크. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "hosts_succeeded": 2,
+  "edge_candidate_rows": 6,
+  "date_empty": 6,
   "live_edges_delta": 0
  }
 }
