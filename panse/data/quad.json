@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 11:54 KST",
+ "generatedAt": "2027-01-02 12:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2283,6 +2283,15 @@
   "hosts_succeeded": 2,
   "edge_candidate_rows": 21,
   "date_empty": 7,
+  "live_edges_delta": 0
+ },
+ "hostCensus1254_0102": {
+  "note": "주소확보 층 3곳 시도: rank9850 한국리더십학회 www.koral.or.kr 접속 실패(HTTP 상태 없음, 재접속 없음, 검색 색인은 대한리더십학회 위주라 동일 실체 단정 없이 간선 0행, robots 단정 안 함), 9851 한국만화가협회 부설 만화문화연구소 cartoon.or.kr 접속성공, 9852 한국문화유산협회 www.kaah.kr 접속성공. 호스트당 1회, JAMS 제외. 게시판 분모 미확인이라 완료로 세지 않음. 후보 31행 date빈칸 19, 승격 게이트 미충족이라 본간선 미반영. 다음 rank9853 한국민간투자학회. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "hosts_succeeded": 2,
+  "edge_candidate_rows": 31,
+  "date_empty": 19,
   "live_edges_delta": 0
  }
 }
