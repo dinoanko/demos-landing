@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 09:54 KST",
+ "generatedAt": "2027-01-02 10:54 KST",
  "orgsTotal": 13239,
  "websiteHeld": 4449,
  "status": {
@@ -5184,5 +5184,29 @@
   "note": "C 중복 131/171 병합 13,240→13,239, keep=rank131 현행 명칭 갱신·구명칭 aka 보존. census websiteHeld 라이브 회귀 4,452→장부 계산 4,449 복원. 잔여 C9·D78 병합 전.",
   "approval_pending": 0,
   "new_hosts_this_batch": 2
+ },
+ "swarm1054_0102": {
+  "org_hosts": 3,
+  "org_hosts_attempted": 3,
+  "org_hosts_succeeded": 2,
+  "org_candidate_rows": 10,
+  "org_date_empty": 2,
+  "social_delta": 20,
+  "social_total": 6095,
+  "social_candidates": 77,
+  "social_rejected": 57,
+  "govkol_delta": 20,
+  "govkol_total": 4371,
+  "approval_pending": 0,
+  "new_hosts": 3,
+  "six_pair_delta": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "note": "주소확보 3곳 시도(rank9843·9844·9845, 성공2, 후보10 date빈칸2, 승격 없음, 다음 비-JAMS rank9846). 분모 13239, 완료91·주소확보3700·심층부분483, websiteHeld 장부계산 4449. 정부KOL +20 신문식 영천시 일자리경제과장부터 유철 정읍시 북면장까지(다음 최은화 정읍시 소성면장). 소셜 +20 youtube20 후보77 중 57 제외, 수집중5·막힘7."
  }
 }
