@@ -1,10 +1,10 @@
 {
  "stats": {
-  "generatedAt": "2027-01-02 12:54 KST",
-  "total_rows": 4411,
+  "generatedAt": "2027-01-02 13:54 KST",
+  "total_rows": 4431,
   "by_layer": {
    "현직": 535,
-   "현직-실무": 3516,
+   "현직-실무": 3536,
    "전관": 268,
    "공석": 45,
    "공석-미확인": 15,
@@ -13,7 +13,7 @@
   "current_by_org_top": [
    [
     "국세청",
-    255
+    261
    ],
    [
     "경기도",
@@ -95,7 +95,7 @@
   "working_by_org_top": [
    [
     "국세청",
-    254
+    260
    ],
    [
     "경기도",
@@ -175,8 +175,8 @@
    ]
   ],
   "vacancies": 45,
-  "current_with_source": 4048,
-  "current_total": 4051
+  "current_with_source": 4068,
+  "current_total": 4071
  },
  "people": [
   {
@@ -53110,6 +53110,246 @@
    "contact": "",
    "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 부이사관 전보 명단, 직위명 없이 국세청만 표기된 항목을 원문 그대로 기록 | 앞선 신재봉·김준우·김범구·정동주는 기존 명단과 (name,org,title) 동일 중복이라 건너뜀",
    "from_file": "2027-01-02-1254swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이상걸",
+   "org": "국세청",
+   "title": "국세청",
+   "layer": "현직-실무",
+   "issue": "국세행정",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 부이사관 전보 명단, 직위명 없이 국세청만 표기된 항목을 원문 그대로 기록 | 이후 국세청 과장급 전보 안형태~이광호, 초임세무서장 최명일~강지원, 천안세무서장 홍철수는 기존 명단과 이름·직위 동일 중복이라 건너뛰고, 민간 우리자산운용 구간 제외, 동해시 김권종 부시장은 기존 중복이라 건너뜀",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "신민섭",
+   "org": "국세청",
+   "title": "국세청(금융위원회)",
+   "layer": "현직-실무",
+   "issue": "국세행정·금융위원회 파견 표기",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 과장급 전보 명단 말미, 직위명 없이 국세청(금융위원회)로만 표기된 항목을 원문 그대로 기록",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "최은경",
+   "org": "국세청",
+   "title": "국세청",
+   "layer": "현직-실무",
+   "issue": "국세행정",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 과장급 전보 명단 말미, 직위명 없이 국세청만 표기된 항목을 원문 그대로 기록",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "변희경",
+   "org": "국세청",
+   "title": "국세청",
+   "layer": "현직-실무",
+   "issue": "국세행정",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 과장급 전보 명단 말미, 직위명 없이 국세청만 표기된 항목을 원문 그대로 기록",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김주식",
+   "org": "국세청",
+   "title": "국세청",
+   "layer": "현직-실무",
+   "issue": "국세행정",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 과장급 전보 명단 말미, 직위명 없이 국세청만 표기된 항목을 원문 그대로 기록",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "정상봉",
+   "org": "국세청",
+   "title": "국세청",
+   "layer": "현직-실무",
+   "issue": "국세행정",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 과장급 전보 명단 말미, 직위명 없이 국세청만 표기된 항목을 원문 그대로 기록",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "신영선",
+   "org": "동해시",
+   "title": "시민행정복지국장",
+   "layer": "현직-실무",
+   "issue": "시민행정·복지",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 서기관(국장급) 명단",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "이선우",
+   "org": "동해시",
+   "title": "스마트경제산업국장",
+   "layer": "현직-실무",
+   "issue": "스마트경제·산업",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 서기관(국장급) 명단",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김형기",
+   "org": "동해시",
+   "title": "글로벌문화관광국장",
+   "layer": "현직-실무",
+   "issue": "문화·관광",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 서기관(국장급) 명단",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "채시병",
+   "org": "동해시",
+   "title": "재난안전도시국장",
+   "layer": "현직-실무",
+   "issue": "재난안전·도시",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 서기관(국장급) 명단",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "천수정",
+   "org": "동해시",
+   "title": "계획예산담당관",
+   "layer": "현직-실무",
+   "issue": "계획·예산",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 사무관(과장급) 명단",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "박정희",
+   "org": "동해시",
+   "title": "소통청렴담당관 직무대리",
+   "layer": "현직-실무",
+   "issue": "소통·청렴",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 사무관(과장급) 명단 | 동명이인 주의: 기존 경상남도 수산자원과장 박정희와 병합 금지, 동해시 소통청렴담당관 직무대리로 별도 표기",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김순기",
+   "org": "동해시",
+   "title": "행정혁신과장",
+   "layer": "현직-실무",
+   "issue": "행정혁신",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 사무관(과장급) 명단",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김성래",
+   "org": "동해시",
+   "title": "맞춤복지과장",
+   "layer": "현직-실무",
+   "issue": "복지",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 사무관(과장급) 명단",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김혜숙",
+   "org": "동해시",
+   "title": "노인장애인과장 직무대리",
+   "layer": "현직-실무",
+   "issue": "노인·장애인 복지",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 사무관(과장급) 명단 | 동명이인 주의: 기존 홍성군 민원지적과장 김혜숙과 병합 금지, 동해시 노인장애인과장 직무대리로 별도 표기",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "배미경",
+   "org": "동해시",
+   "title": "교육가족과장",
+   "layer": "현직-실무",
+   "issue": "교육·가족",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 사무관(과장급) 명단",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "배진숙",
+   "org": "동해시",
+   "title": "원스톱민원과장",
+   "layer": "현직-실무",
+   "issue": "민원",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 사무관(과장급) 명단",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "심현수",
+   "org": "동해시",
+   "title": "세무과장",
+   "layer": "현직-실무",
+   "issue": "지방세무",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 사무관(과장급) 명단",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "김은서",
+   "org": "동해시",
+   "title": "회계과장",
+   "layer": "현직-실무",
+   "issue": "회계",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 사무관(과장급) 명단",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
+  },
+  {
+   "name": "홍종란",
+   "org": "동해시",
+   "title": "민생경제과장",
+   "layer": "현직-실무",
+   "issue": "민생경제",
+   "source_url": "https://news2day.co.kr/article/20261231500196",
+   "date": "2026-12-31",
+   "contact": "",
+   "note": "뉴스투데이 2026-12-31 오늘의 인사 연속 수집 | 사무관(과장급) 명단",
+   "from_file": "2027-01-02-1354swarm-govkol-rows.csv"
   }
  ]
 }
