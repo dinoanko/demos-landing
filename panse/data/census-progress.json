@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 16:54 KST",
+ "generatedAt": "2027-01-02 17:54 KST",
  "orgsTotal": 13231,
  "websiteHeld": 4441,
  "status": {
@@ -5372,5 +5372,27 @@
   "note": "D 중복 5553/10782 병합 13,232→13,231, keep=5553. census websiteHeld 장부 계산 4,441. status 버킷 -1: 주소확보-순회대기. 잔여 중복 후보 C2·D77 pending(dup-candidates-95.csv).",
   "approval_pending": 0,
   "new_hosts_this_batch": 3
+ },
+ "swarm1754_0102": {
+  "org_hosts": 3,
+  "org_hosts_attempted": 3,
+  "org_hosts_succeeded": 2,
+  "org_candidate_rows": 12,
+  "org_date_empty": 9,
+  "social_delta": 20,
+  "social_total": 6235,
+  "govkol_delta": 20,
+  "govkol_total": 4511,
+  "approval_pending": 0,
+  "new_hosts": 3,
+  "six_pair_delta": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "note": "주소확보 3곳 시도(rank9866 성공 후보4·9867 실체불일치 후보0·9869 성공 후보8, 후보12 date빈칸9, 다음 rank9870). 분모 13231, 완료91·주소확보3692·심층부분483, websiteHeld 장부계산 4441. 정부KOL +20 권순민 울산소방본부 남울주소방서 현장대응3단장부터 김지하 한국교육개발원 고등·평생교육연구본부 본부장까지(중복 건너뜀0, 민간 한국기업평가 제외, 다음 김은영 한국교육개발원 고등교육연구실장). 소셜 +20 naver_blog20, 언급간선 +41, 수집중5·막힘7."
  }
 }
