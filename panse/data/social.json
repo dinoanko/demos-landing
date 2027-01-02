@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02 08:54 KST",
- "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 08:54 KST 델타 +20건 병합(6035→6055), 언급간선 +58, 수집중 5채널·막힘 7채널.",
+ "generatedAt": "2027-01-02 09:54 KST",
+ "note": "반응량은 수집된 공개 게시물 수와 확인된 좋아요·댓글만이며 플랫폼 전체량이 아니다. 0건 채널은 반응 없음이 아니라 수집 경로 막힘이다. 2027-01-02 09:54 KST 델타 +20건 병합(6055→6075), 언급간선 +27, 수집중 5채널·막힘 7채널.",
  "channels": [
   {
    "id": "x",
@@ -38,7 +38,7 @@
    "id": "youtube",
    "name": "유튜브",
    "status": "collecting_index",
-   "collected": 528,
+   "collected": 548,
    "method": "공개 검색 색인, 댓글 전수는 Data API 키 필요",
    "lawful": "공식 API·공개 메타"
   },
@@ -8399,12 +8399,13 @@
   },
   {
    "issue": "노동·산업안전",
-   "posts": 2,
+   "posts": 6,
    "platforms": {
-    "youtube": 2
+    "youtube": 6
    },
    "stance": {
-    "explain": 2
+    "explain": 4,
+    "concern": 2
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -8452,12 +8453,12 @@
   },
   {
    "issue": "스테이블코인·디지털자산",
-   "posts": 2,
+   "posts": 3,
    "platforms": {
-    "youtube": 2
+    "youtube": 3
    },
    "stance": {
-    "explain": 1,
+    "explain": 2,
     "concern": 1
    },
    "likes_known": 0,
@@ -8493,12 +8494,169 @@
   },
   {
    "issue": "부동산·토지거래허가",
-   "posts": 2,
+   "posts": 5,
    "platforms": {
-    "youtube": 2
+    "youtube": 5
    },
    "stance": {
-    "explain": 2
+    "explain": 4,
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "건축·위반건축물 양성화",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "환경·분리배출",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "교통·자전거 안전",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "교통·과태료 누적",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "환경·공회전 규제",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "플랫폼·기업결합 규제",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "플랫폼·알고리즘 규제",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "부동산·전세대출 규제",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "concern": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "환경·산업안전 법령",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "환경·ESG 규제",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "환경·자동차 탄소기준",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
+   },
+   "likes_known": 0,
+   "comments_known": 0,
+   "top": []
+  },
+  {
+   "issue": "환경·탄소규제 대응",
+   "posts": 1,
+   "platforms": {
+    "youtube": 1
+   },
+   "stance": {
+    "explain": 1
    },
    "likes_known": 0,
    "comments_known": 0,
@@ -112624,6 +112782,351 @@
    ],
    "checked": "2027-01-02",
    "source": "browser.search 공개 색인 (Last Updated 2 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-001",
+   "issue": "건축·위반건축물 양성화",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-26",
+   "title": "방 쪼개기·근생주택, 18개월 한시 양성화 | 특정건축물 정리 특별조치법·과태료 5회분 | 부동산 숫자 33탄",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/-_FTy2Yd7ac",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 7 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-002",
+   "issue": "환경·분리배출",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "우유팩 종이랑 같이 버리면 과태료 30만 원?…아닙니다, 1월 1일부터 아파트 종이팩 분리배출 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/Sbcx2xtq9nc",
+   "mentions": [
+    "기후에너지환경부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 2 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-003",
+   "issue": "교통·자전거 안전",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "브레이크 뗀 픽시 자전거, 자전거도로 달리면 과태료 4만원…1월 8일부터 시행 #Shorts",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/VWuMB66G7_c",
+   "mentions": [
+    "행정안전부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-004",
+   "issue": "교통·과태료 누적",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "신호위반 과태료, 1년에 4번이면 최대 100만 원? | 2027년 달라지는 법 3편",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/bTpdwqj-jIo",
+   "mentions": [
+    "경찰청",
+    "국가법령정보센터"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-005",
+   "issue": "환경·공회전 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "겨울 차 예열 과태료 5만원, 영하엔? #공회전 #잇슈세레나데",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/xDOBi-SzDC8",
+   "mentions": [
+    "환경부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 5 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-006",
+   "issue": "플랫폼·기업결합 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "\"네이버·두나무 결합 안 돼..소비자 피해 우려\" / SBS 모닝와이드",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=vKP8zJA2Ggk",
+   "mentions": [
+    "공정거래위원회",
+    "네이버",
+    "두나무",
+    "업비트"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-007",
+   "issue": "플랫폼·알고리즘 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-01",
+   "title": "Kakao Mobility Algorithm Ruling: KFTC 27.1 Billion Won Fine Annulled - YouTube",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=uKIMiKFoHM8",
+   "mentions": [
+    "공정거래위원회",
+    "카카오모빌리티",
+    "서울고등법원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 32 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-008",
+   "issue": "노동·산업안전",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "2027년 바뀌는 노동법, 월급·휴가·안전·고용보험 10분 정리 | 민주노총 전북본부",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=q_kV7785wCc",
+   "mentions": [
+    "민주노총 전북본부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-009",
+   "issue": "노동·산업안전",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-27",
+   "title": "\"손님 없으면 앉으면 안 되나요?\" 백화점 판매원 화장실·휴게실, 지금 법은? | 그때 그 직업 ⑤",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=lJu3J9Mx7SU",
+   "mentions": [
+    "고용노동부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 6 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-010",
+   "issue": "노동·산업안전",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "\"1분 20초에 40자, 시급 2,700원\" — 1,500만 삐삐 뒤의 안내원들, 지금 법은? | 그때 그 직업 ⑥",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=4YzjwVVaKaY",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-011",
+   "issue": "노동·산업안전",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-20",
+   "title": "외국인근로자 기초안전보건교육, 1월 8일부터 사업주 의무 | 누가·언제·어디서",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=HVvG85s2hFU",
+   "mentions": [],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 13 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-012",
+   "issue": "스테이블코인·디지털자산",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-30",
+   "title": "FedNow 1월 4일 해외 송금 시작, 은행은 왜 아직 리플 XRP를 쓰지 않을까 (feat: 금융위)",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=JijjFq35VMc",
+   "mentions": [
+    "금융위원회",
+    "전북은행"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 3 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-013",
+   "issue": "부동산·토지거래허가",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-20",
+   "title": "서울·경기 12곳 토허제 6개월 연장, 10억 시세 9억 낙찰의 반전 계산",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/_vuAUXw5OC4",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 13 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-014",
+   "issue": "부동산·전세대출 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-20",
+   "title": "\"전세사세요?\" 1월1일부터 전세 대출 안 나올 수 있습니다(실거주 이력 확인)",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/4tkkiaV06g0",
+   "mentions": [
+    "금융위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 13 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-015",
+   "issue": "부동산·토지거래허가",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-17",
+   "title": "서울 전역, 경기 12곳 토허제 6개월 전격연장. 전월세난 가중시킬 우려 커져. 토허제 정량기준이나 위원은 비공개 (백종훈 언더스탠딩 기자)",
+   "stance": "concern",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=Z_oa4rIWkU8",
+   "mentions": [
+    "국토교통부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 16 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-016",
+   "issue": "부동산·토지거래허가",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-22",
+   "title": "토허제 또 연장, 왜 1년이 아니라 6개월일까 | 서울 전역·경기 12곳, 2027년 6월까지",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=d6KIOI61wPk",
+   "mentions": [
+    "국토교통부",
+    "한국부동산원",
+    "금융위원회"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 11 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-017",
+   "issue": "환경·산업안전 법령",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-27",
+   "title": "2027년 달라지는 EHS 법령 개정 6건 총정리 | 위험성평가 과태료부터 안전일터 포상금까지 | 공통 · 법령 제·개정",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/shorts/QamjZ8XPUJM",
+   "mentions": [
+    "화학물질안전원"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 6 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-018",
+   "issue": "환경·ESG 규제",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-29",
+   "title": "ESG 규제는 비용일까, 새 시장일까? 건설기업의 미래와 지식재산 전략 | 지본 칼럼",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=NF7TC0t2mNI",
+   "mentions": [
+    "지본특허법률사무소"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 4 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-019",
+   "issue": "환경·자동차 탄소기준",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-28",
+   "title": "달릴 때만 친환경?…자동차 '탄소 성적표' 바뀐다 #뉴스토마토 #친환경 #자동차 #전기차",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=7jHWmoPqsdY",
+   "mentions": [
+    "기아"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 5 days ago, 2027-01-02 기준 환산)"
+  },
+  {
+   "id": "delta-0954swarm-020",
+   "issue": "환경·탄소규제 대응",
+   "platform": "youtube",
+   "author": "",
+   "date": "2026-12-26",
+   "title": "긴급대응바우처 2027년 1차: 미국 관세·EU 탄소규제 대응 비용, 패스트트랙 조건과 회사 분담금",
+   "stance": "explain",
+   "likes": null,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=boW8hs8Bd2E",
+   "mentions": [
+    "산업통상부"
+   ],
+   "checked": "2027-01-02",
+   "source": "browser.search 공개 색인 (Last Updated 7 days ago, 2027-01-02 기준 환산)"
   }
  ],
  "edges": [
@@ -160713,14 +161216,257 @@
    "platform": "youtube",
    "date": "2026-12-31",
    "url": "https://www.youtube.com/shorts/iGC5vNncPWc"
+  },
+  {
+   "from_": "",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "건축·위반건축물 양성화",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/shorts/-_FTy2Yd7ac"
+  },
+  {
+   "from_": "",
+   "to": "기후에너지환경부",
+   "rel": "mentions",
+   "issue": "환경·분리배출",
+   "platform": "youtube",
+   "date": "2026-12-31",
+   "url": "https://www.youtube.com/shorts/Sbcx2xtq9nc"
+  },
+  {
+   "from_": "",
+   "to": "행정안전부",
+   "rel": "mentions",
+   "issue": "교통·자전거 안전",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/VWuMB66G7_c"
+  },
+  {
+   "from_": "",
+   "to": "경찰청",
+   "rel": "mentions",
+   "issue": "교통·과태료 누적",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/bTpdwqj-jIo"
+  },
+  {
+   "from_": "",
+   "to": "국가법령정보센터",
+   "rel": "mentions",
+   "issue": "교통·과태료 누적",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/shorts/bTpdwqj-jIo"
+  },
+  {
+   "from_": "",
+   "to": "환경부",
+   "rel": "mentions",
+   "issue": "환경·공회전 규제",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/shorts/xDOBi-SzDC8"
+  },
+  {
+   "from_": "",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "플랫폼·기업결합 규제",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=vKP8zJA2Ggk"
+  },
+  {
+   "from_": "",
+   "to": "네이버",
+   "rel": "mentions",
+   "issue": "플랫폼·기업결합 규제",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=vKP8zJA2Ggk"
+  },
+  {
+   "from_": "",
+   "to": "두나무",
+   "rel": "mentions",
+   "issue": "플랫폼·기업결합 규제",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=vKP8zJA2Ggk"
+  },
+  {
+   "from_": "",
+   "to": "업비트",
+   "rel": "mentions",
+   "issue": "플랫폼·기업결합 규제",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=vKP8zJA2Ggk"
+  },
+  {
+   "from_": "",
+   "to": "공정거래위원회",
+   "rel": "mentions",
+   "issue": "플랫폼·알고리즘 규제",
+   "platform": "youtube",
+   "date": "2026-12-01",
+   "url": "https://www.youtube.com/watch?v=uKIMiKFoHM8"
+  },
+  {
+   "from_": "",
+   "to": "카카오모빌리티",
+   "rel": "mentions",
+   "issue": "플랫폼·알고리즘 규제",
+   "platform": "youtube",
+   "date": "2026-12-01",
+   "url": "https://www.youtube.com/watch?v=uKIMiKFoHM8"
+  },
+  {
+   "from_": "",
+   "to": "서울고등법원",
+   "rel": "mentions",
+   "issue": "플랫폼·알고리즘 규제",
+   "platform": "youtube",
+   "date": "2026-12-01",
+   "url": "https://www.youtube.com/watch?v=uKIMiKFoHM8"
+  },
+  {
+   "from_": "",
+   "to": "민주노총 전북본부",
+   "rel": "mentions",
+   "issue": "노동·산업안전",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=q_kV7785wCc"
+  },
+  {
+   "from_": "",
+   "to": "고용노동부",
+   "rel": "mentions",
+   "issue": "노동·산업안전",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=lJu3J9Mx7SU"
+  },
+  {
+   "from_": "",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=JijjFq35VMc"
+  },
+  {
+   "from_": "",
+   "to": "전북은행",
+   "rel": "mentions",
+   "issue": "스테이블코인·디지털자산",
+   "platform": "youtube",
+   "date": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=JijjFq35VMc"
+  },
+  {
+   "from_": "",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "부동산·토지거래허가",
+   "platform": "youtube",
+   "date": "2026-12-20",
+   "url": "https://www.youtube.com/shorts/_vuAUXw5OC4"
+  },
+  {
+   "from_": "",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "부동산·전세대출 규제",
+   "platform": "youtube",
+   "date": "2026-12-20",
+   "url": "https://www.youtube.com/shorts/4tkkiaV06g0"
+  },
+  {
+   "from_": "",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "부동산·토지거래허가",
+   "platform": "youtube",
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=Z_oa4rIWkU8"
+  },
+  {
+   "from_": "",
+   "to": "국토교통부",
+   "rel": "mentions",
+   "issue": "부동산·토지거래허가",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=d6KIOI61wPk"
+  },
+  {
+   "from_": "",
+   "to": "한국부동산원",
+   "rel": "mentions",
+   "issue": "부동산·토지거래허가",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=d6KIOI61wPk"
+  },
+  {
+   "from_": "",
+   "to": "금융위원회",
+   "rel": "mentions",
+   "issue": "부동산·토지거래허가",
+   "platform": "youtube",
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=d6KIOI61wPk"
+  },
+  {
+   "from_": "",
+   "to": "화학물질안전원",
+   "rel": "mentions",
+   "issue": "환경·산업안전 법령",
+   "platform": "youtube",
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/shorts/QamjZ8XPUJM"
+  },
+  {
+   "from_": "",
+   "to": "지본특허법률사무소",
+   "rel": "mentions",
+   "issue": "환경·ESG 규제",
+   "platform": "youtube",
+   "date": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=NF7TC0t2mNI"
+  },
+  {
+   "from_": "",
+   "to": "기아",
+   "rel": "mentions",
+   "issue": "환경·자동차 탄소기준",
+   "platform": "youtube",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=7jHWmoPqsdY"
+  },
+  {
+   "from_": "",
+   "to": "산업통상부",
+   "rel": "mentions",
+   "issue": "환경·탄소규제 대응",
+   "platform": "youtube",
+   "date": "2026-12-26",
+   "url": "https://www.youtube.com/watch?v=boW8hs8Bd2E"
   }
  ],
  "totals": {
-  "posts": 6055,
+  "posts": 6075,
   "channels": 12,
   "collecting": 5,
-  "edges": 5343,
-  "generatedAt": "2027-01-02 08:54 KST",
-  "last_delta_note": "2027-01-02 08:54 KST {'youtube': 20} 신규 20건, 언급간선 +58, 막힘 7채널 유지(반응 없음 아님)"
+  "edges": 5370,
+  "generatedAt": "2027-01-02 09:54 KST",
+  "last_delta_note": "2027-01-02 09:54 KST {'youtube': 20} 신규 20건, 언급간선 +27, 막힘 7채널 유지(반응 없음 아님)"
  }
 }
