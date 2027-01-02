@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 16:54 KST",
+ "generatedAt": "2027-01-02 17:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2328,6 +2328,15 @@
   "hosts_succeeded": 0,
   "edge_candidate_rows": 0,
   "date_empty": 0,
+  "live_edges_delta": 0
+ },
+ "hostCensus1754_0102": {
+  "note": "주소확보 층 3곳 시도: rank9866 한국창조과학회 creation.kr 성공 후보4행, 9867 한국청소년정책학회 youthpolicy.net 실체불일치(방글라데시 Youth Policy Network, 도메인 이전 의심) 후보0, 9869 한국축산환경학회 ksaest.org 성공 후보8행. 후보 총12행 date빈칸9, 호스트당 1회 재접속 없음, JAMS 제외. 게시판 분모 미확인, 완료 아님. 다음 rank9870 한국치과교정연구회. 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "hosts_succeeded": 2,
+  "edge_candidate_rows": 12,
+  "date_empty": 9,
   "live_edges_delta": 0
  }
 }
