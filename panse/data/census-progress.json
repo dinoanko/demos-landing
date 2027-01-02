@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 17:54 KST",
+ "generatedAt": "2027-01-02 18:54 KST",
  "orgsTotal": 13230,
  "websiteHeld": 4440,
  "status": {
@@ -5399,5 +5399,27 @@
   "note": "D 중복 5719/11097 병합 13,231→13,230, keep=5719. census websiteHeld 장부 계산 4,440. status 버킷 -1: 주소확보-순회대기. 잔여 중복 후보 C2·D76 pending(dup-candidates-95.csv).",
   "approval_pending": 0,
   "new_hosts_this_batch": 3
+ },
+ "swarm1854_0102": {
+  "org_hosts": 3,
+  "org_hosts_attempted": 3,
+  "org_hosts_succeeded": 3,
+  "org_candidate_rows": 10,
+  "org_date_empty": 7,
+  "social_delta": 20,
+  "social_total": 6255,
+  "govkol_delta": 20,
+  "govkol_total": 4531,
+  "approval_pending": 0,
+  "new_hosts": 3,
+  "six_pair_delta": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "note": "주소확보 3곳 시도(rank9870 한국치과교정연구회 성공 후보2·9871 한국컴퓨터게임학회 성공 후보4·9872 한국컴퓨터그래픽스학회 성공 후보4, 후보10 date빈칸7, 다음 rank9873 한국해양생명과학회). 분모 13230, 완료91·주소확보3691·심층부분483, websiteHeld 장부계산 4440. 정부KOL +20 김은영 한국교육개발원 고등교육연구실장부터 이승의 부산영상위원회 창작지원팀까지(중복 건너뜀0, 보험개발원 민간 구간 제외, 다음 배소현 부산영상위원회 국제사업팀). 소셜 +20 naver_blog20, 언급간선 +36, 수집중5·막힘7."
  }
 }
