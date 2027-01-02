@@ -1,4 +1,4 @@
-rank_a,rank_b,grade,status,check_note
+﻿rank_a,rank_b,grade,status,check_note
 92,5778,D,pending,
 110,157,B,merged,2027-01-01 22:54 A+B 병합 완료
 131,171,C,merged,2027-01-02 09:54 병합 완료 kwaa.or.kr 제목·푸터 대조
@@ -20,14 +20,14 @@ rank_a,rank_b,grade,status,check_note
 811,7841,D,pending,
 844,12615,C,pending,2027-01-02 08:54 kecra.or.kr 봇 보안 페이지 미확인
 855,1602,D,pending,
-867,12973,C,pending,2027-01-02 10:54 amsok.or.kr 연결 종료 미확인
+867,12973,C,pending,2027-01-02 10:54 amsok.or.kr 연결 종료 미확인 — 안코 재확인 https 자가서명·http CUPID 챌린지 우회 안 함 미확인 유지
 950,1604,D,pending,
 989,1603,D,pending,
-1050,11610,C,pending,2027-01-02 10:54 basic.or.kr robots AI봇 Disallow:/ 확인 직접 순회 보류 미확인
-1053,13030,C,pending,2027-01-02 10:54 kifse.or.kr 200 제목 한국화재소방학회 일치 병합 가능 판정 안코 동의 대기
-1090,10827,C,pending,
+1050,11610,C,pending,2027-01-02 10:54 basic.or.kr robots AI봇 Disallow:/ 확인 직접 순회 보류 미확인 — 등록부 코퍼스 대조 경로(안코 11:10 동의)
+1053,13030,C,merged,2027-01-02 11:54 병합 완료 keep=1053 kifse.or.kr 제목·푸터 대표 강윤진·주소 일치(안코 11:10 동의)
+1090,10827,C,merged,2027-01-02 11:54 병합 완료 keep=1090 asec.or.kr robots 허용 루트 제목 한국비즈니스이벤트컨벤션학회 일치(안코 11:10 사전 GET)
 1159,11639,D,pending,
-1162,11553,C,pending,
+1162,11553,C,merged,2027-01-02 11:54 병합 완료 keep=1162 eksia.com 제목·푸터 대표 김승희·주소 일치(안코 11:10 사전 GET)
 1276,1498,D,pending,
 1293,5728,D,pending,
 1450,12012,D,pending,

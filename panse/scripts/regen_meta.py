@@ -99,16 +99,37 @@ def main():
     dup_status = collections.Counter(r.get("status") for r in dup_rows)
     dup_grade = collections.Counter(r.get("grade") for r in dup_rows)
     chk("dupes 행수 == 95", len(dup_rows), 95)
+    # 2027-01-02 11:10 안코 제안 ①: 빈 status 행이 set 검사에서 빠져 조용히
+    # pending에서 누락되던 구멍 — 행별 값 검사를 따로 둔다.
+    chk("dupes 행별 status 유효(빈값 포함 위반 행수)",
+        sum(1 for r in dup_rows if r.get("status") not in ("pending", "merged", "rejected")), 0)
+    chk("dupes 행별 grade 유효(빈값 포함 위반 행수)",
+        sum(1 for r in dup_rows if r.get("grade") not in ("A", "B", "C", "D")), 0)
     chk("dupes status 값 집합", sorted(k for k in dup_status if k),
         sorted(["merged", "pending"] if not dup_status.get("rejected")
                else ["merged", "pending", "rejected"]))
     chk("dupes grade 값 집합", sorted(k for k in dup_grade if k), ["A", "B", "C", "D"])
+    # CSV↔orgs 교차검사: pending/rejected는 양쪽 rank 존재, merged는 rank_b 부재.
+    org_ranks = {r["rank"] for r in rows}
+    def dup_cross_bad(r):
+        a, b = int(r["rank_a"]), int(r["rank_b"])
+        if r.get("status") == "merged":
+            return a not in org_ranks or b in org_ranks
+        return a not in org_ranks or b not in org_ranks
+    chk("dupes CSV↔orgs 교차검사 위반 행수",
+        sum(1 for r in dup_rows if dup_cross_bad(r)), 0)
     dup_c_pending = sum(1 for r in dup_rows
                         if r.get("grade") == "C" and r.get("status") == "pending")
     dup_d_pending = sum(1 for r in dup_rows
                         if r.get("grade") == "D" and r.get("status") == "pending")
     print(f"INFO dupes merged={dup_status.get('merged', 0)} "
           f"C pending={dup_c_pending} D pending={dup_d_pending}")
+    # 2027-01-02 11:10 안코 제안 ②: --check에서 커밋된 meta 노트의 잔여
+    # C/D 숫자가 CSV 계산값과 같은지 본다(CSV만 바꾸고 regen 안 하면 FAIL).
+    if a.check:
+        chk("meta 노트 잔여 C/D == dupes pending 계산값",
+            f"C {dup_c_pending}쌍·D {dup_d_pending}쌍" in (meta.get("orgsWithWebsiteNote") or ""),
+            True)
     # 3) social totals vs 행·채널
     chk("social totals.posts == posts 행수", social["totals"]["posts"], len(social["posts"]))
     chk("social totals.edges == edges 행수", social["totals"]["edges"], len(social["edges"]))
@@ -152,7 +173,8 @@ def main():
         f"않고, 호스트당 대표 1페이지 직접 GET 제목/본문 대조를 통과한 곳만 website를 반영한다"
         f"(검색 색인 제목은 스크리닝 전용, 커밋 근거 아님). "
         f"표기 중복 A+B 7쌍은 2027-01-01 22:54, C 131/171은 2027-01-02 09:54, "
-        f"C 10859/12254는 2027-01-02 10:54 병합 완료(13,247→13,240→13,239→13,238), "
+        f"C 10859/12254는 2027-01-02 10:54, C 1053/13030·1162/11553·1090/10827은 "
+        f"2027-01-02 11:54 병합 완료(13,247→13,240→13,239→13,238→{n_orgs:,}), "
         f"잔여 중복 후보 C {dup_c_pending}쌍·D {dup_d_pending}쌍"
         f"(panse/data/dup-candidates-95.csv status=pending 계산값)은 호스트 GET·등록부 대조 뒤 병합한다. "
         f"orgnet-index totalOrgs는 옛 분모이며 중복 병합 후 재계산 예정(병합 전 재생성 금지).")
