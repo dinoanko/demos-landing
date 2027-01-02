@@ -31,6 +31,7 @@ def main():
     ap.add_argument("--census", required=True)
     ap.add_argument("--social", required=True)
     ap.add_argument("--ledger", required=True)  # 22:08 안코 지적: 미지정 시 census websiteHeld 독립 검증 불가라 필수
+    ap.add_argument("--dupes", required=True)  # 2027-01-02 10:15 안코 판단 ③: dup-candidates-95.csv status에서 잔여 C/D 계산
     ap.add_argument("--stamp", default="")
     ap.add_argument("--out")
     ap.add_argument("--check", action="store_true")
@@ -92,6 +93,22 @@ def main():
             (meta.get("counts") or {}).get("censusWebsiteHeld"), census_held)
         chk("meta.counts.orgs == census orgsTotal",
             (meta.get("counts") or {}).get("orgs"), census["orgsTotal"])
+    # 2c) 중복 후보표: status 3값만 읽고(check_note는 운영 메모, 검증 제외),
+    # 잔여 C/D는 pending에서 계산한다. 표 불일치 시 fail-closed.
+    dup_rows = list(csv.DictReader(open(a.dupes, encoding="utf-8-sig")))
+    dup_status = collections.Counter(r.get("status") for r in dup_rows)
+    dup_grade = collections.Counter(r.get("grade") for r in dup_rows)
+    chk("dupes 행수 == 95", len(dup_rows), 95)
+    chk("dupes status 값 집합", sorted(k for k in dup_status if k),
+        sorted(["merged", "pending"] if not dup_status.get("rejected")
+               else ["merged", "pending", "rejected"]))
+    chk("dupes grade 값 집합", sorted(k for k in dup_grade if k), ["A", "B", "C", "D"])
+    dup_c_pending = sum(1 for r in dup_rows
+                        if r.get("grade") == "C" and r.get("status") == "pending")
+    dup_d_pending = sum(1 for r in dup_rows
+                        if r.get("grade") == "D" and r.get("status") == "pending")
+    print(f"INFO dupes merged={dup_status.get('merged', 0)} "
+          f"C pending={dup_c_pending} D pending={dup_d_pending}")
     # 3) social totals vs 행·채널
     chk("social totals.posts == posts 행수", social["totals"]["posts"], len(social["posts"]))
     chk("social totals.edges == edges 행수", social["totals"]["edges"], len(social["edges"]))
@@ -134,8 +151,10 @@ def main():
         f"아니다(예: rank8609 꿈드래장애인협회 장부 주소는 동명 쇼핑몰로 분리 확인). 그래서 일괄 채우지 "
         f"않고, 호스트당 대표 1페이지 직접 GET 제목/본문 대조를 통과한 곳만 website를 반영한다"
         f"(검색 색인 제목은 스크리닝 전용, 커밋 근거 아님). "
-        f"표기 중복 A+B 7쌍은 2027-01-01 22:54, C 131/171은 2027-01-02 09:54 병합 완료"
-        f"(13,247→13,240→13,239), 잔여 중복 후보 C 9쌍·D 78쌍은 호스트 GET·등록부 대조 뒤 병합한다. "
+        f"표기 중복 A+B 7쌍은 2027-01-01 22:54, C 131/171은 2027-01-02 09:54, "
+        f"C 10859/12254는 2027-01-02 10:54 병합 완료(13,247→13,240→13,239→13,238), "
+        f"잔여 중복 후보 C {dup_c_pending}쌍·D {dup_d_pending}쌍"
+        f"(panse/data/dup-candidates-95.csv status=pending 계산값)은 호스트 GET·등록부 대조 뒤 병합한다. "
         f"orgnet-index totalOrgs는 옛 분모이며 중복 병합 후 재계산 예정(병합 전 재생성 금지).")
     meta["metaRegenNote"] = (
         f"{stamp}panse/scripts/regen_meta.py 실행: counts.orgs/orgsWithWebsite/orgsVerifDone/"
@@ -148,6 +167,7 @@ def main():
         assert counts[name] == val, name
     assert f"{row_web:,}" in meta["orgsCountsDefinitionNote"]
     assert f"차이 {diff}곳" in meta["orgsCountsDefinitionNote"]
+    assert f"C {dup_c_pending}쌍·D {dup_d_pending}쌍" in meta["orgsWithWebsiteNote"]
     print(f"REGEN orgs={n_orgs} withWebsite={row_web} censusHeld={census_held} "
           f"diff={diff} verifDone={verif_done} collecting={collecting}")
 
