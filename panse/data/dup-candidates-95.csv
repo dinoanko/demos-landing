@@ -1,4 +1,4 @@
-rank_a,rank_b,grade,status,check_note
+﻿rank_a,rank_b,grade,status,check_note
 92,5778,D,pending,
 110,157,B,merged,2027-01-01 22:54 A+B 병합 완료
 131,171,C,merged,2027-01-02 09:54 병합 완료 kwaa.or.kr 제목·푸터 대조
@@ -49,17 +49,17 @@ rank_a,rank_b,grade,status,check_note
 3397,3449,D,pending,
 3753,10848,D,pending,
 4010,13007,D,pending,
-4445,9885,D,pending,"2027-01-02 15:54 병목: politics21.or.kr robots 허용(/adm 등만 차단) 대표 1회 GET 200. 푸터 사단법인 21세기정치학회·대표자(회장) 김태완·(우)47011 부산 사상구 주례로 47 동서대학교 글로벌비지니스대학 행정실 8101호·온라인 논문투고 politics21.jams.or.kr 명시(=rank4445 website 호스트, 공식 사이트가 JAMS 호스트를 자기 투고처로 연결). 코퍼스 주소 부산 사상구 백양대로700번길 140 신라대학교 국제교육관 304호와 불일치(이전·회장 교체 추정, 반증 아님). 호스트 연결을 보강1로 볼지 안코 판단 대기, pending 유지."
+4445,9885,D,pending,"2027-01-02 15:54 병목: politics21.or.kr robots 허용(/adm 등만 차단) 대표 1회 GET 200. 푸터 사단법인 21세기정치학회·대표자(회장) 김태완·(우)47011 부산 사상구 주례로 47 동서대학교 글로벌비지니스대학 행정실 8101호·온라인 논문투고 politics21.jams.or.kr 명시(=rank4445 website 호스트, 공식 사이트가 JAMS 호스트를 자기 투고처로 연결). 코퍼스 주소 부산 사상구 백양대로700번길 140 신라대학교 국제교육관 304호와 불일치(이전·회장 교체 추정, 반증 아님). 호스트 연결을 보강1로 볼지 안코 판단 대기, pending 유지. | 2027-01-02 16:54 병행 로컬 대조: KCI 학술지정보 코퍼스(2,888행) 21세기정치학회보 행은 발행기관명·창간년도(1992)만 있고 대표·주소 컬럼 없음, 학술단체 코퍼스 주소 불일치 그대로라 비이름 보강 0, pending 유지(안코 16:46 병행 동의)."
 4468,11057,D,pending,
 4741,5611,D,pending,
 4744,5238,D,pending,
 4764,6502,D,pending,
 5145,10825,D,pending,
 5416,10854,D,pending,"2027-01-02 15:54 병목: kslos.or.kr robots https·http 모두 빈 응답(Empty reply), 대표 GET 안 함. 보강 0, pending 유지."
-5553,10782,D,pending,"2027-01-02 15:54 병목: scsk.or.kr robots Allow:/ 대표 1회 GET 200이나 SPA 껍데기(title 대한화장품학회뿐, 푸터·주소·대표 없음). 보강 0, pending 유지."
-5698,10755,D,pending,
-5719,11097,D,pending,
-5733,11397,D,pending,
+5553,10782,D,merged,"2027-01-02 16:54 병목: 안코 16:10 승인 병합(keep=5553). 근거 scsk.or.kr robots Allow:/→루트 SPA→/assets/index-C4rApB4C.js 푸터 사업장 주소 서울시 송파구 법원로 127,316호(문정동, 대명벨리온)·우편 05386 = 코퍼스(15118478) 대한화장품학회 주소 서울특별시 송파구 법원로 127 대명벨리온 316호 (문정동)·우편 5836 일치(비이름 보강1), 공식 사이트 투고 링크 scsk.jams.or.kr=호스트 연결, 반증 0. 대조일 2027-01-02."
+5698,10755,D,pending,"2027-01-02 16:54 병목: kanks.or.kr robots 허용(로그인·가입 등 일부 경로만 차단) 루트 1회 GET 200, title 북한연구학회, 논문투고 링크 kanks.jams.or.kr(=rank5698 website 호스트 연결). 루트 본문에 푸터 주소 없음이라 코퍼스 주소 서울특별시 강남구 언주로 120 (도곡동)과 대조 불가, 보강 0, pending 유지."
+5719,11097,D,pending,"2027-01-02 16:54 병목: kseie.or.kr https 접속 실패, http robots 404(제한 없음) 루트 1회 GET 200, title 응용생태공학회. 푸터 06132 서울시 강남구 테헤란로25길 20 역삼현대벤쳐텔 1514호 = 코퍼스(15118478) 사단법인 응용생태공학회 주소 서울특별시 강남구 테헤란로25길 20 역삼현대벤쳐텔 1514호 (역삼동)·우편 6132 실제 일치(비이름 보강1), 투고 링크 kseie.jams.or.kr=호스트 연결, 반증 0. 병합 제안, 안코 승인 대기 pending."
+5733,11397,D,pending,"2027-01-02 16:54 병목: kcgs.or.kr robots 확인 — 일반 Allow:/이나 GPTBot·ClaudeBot 등 AI봇 Disallow:/ 명시, 직접 GET 안 함. 보강 0, pending 유지. 공식 API·등록 코퍼스 경로 대기."
 5734,11459,D,pending,
 5735,11507,D,pending,
 5740,11637,D,pending,
