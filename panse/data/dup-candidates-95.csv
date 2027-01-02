@@ -50,7 +50,7 @@
 3753,10848,D,pending,
 4010,13007,D,pending,
 4445,9885,D,pending,"2027-01-02 15:54 병목: politics21.or.kr robots 허용(/adm 등만 차단) 대표 1회 GET 200. 푸터 사단법인 21세기정치학회·대표자(회장) 김태완·(우)47011 부산 사상구 주례로 47 동서대학교 글로벌비지니스대학 행정실 8101호·온라인 논문투고 politics21.jams.or.kr 명시(=rank4445 website 호스트, 공식 사이트가 JAMS 호스트를 자기 투고처로 연결). 코퍼스 주소 부산 사상구 백양대로700번길 140 신라대학교 국제교육관 304호와 불일치(이전·회장 교체 추정, 반증 아님). 호스트 연결을 보강1로 볼지 안코 판단 대기, pending 유지. | 2027-01-02 16:54 병행 로컬 대조: KCI 학술지정보 코퍼스(2,888행) 21세기정치학회보 행은 발행기관명·창간년도(1992)만 있고 대표·주소 컬럼 없음, 학술단체 코퍼스 주소 불일치 그대로라 비이름 보강 0, pending 유지(안코 16:46 병행 동의)."
-4468,11057,D,pending,"2027-01-02 19:54 병목(안코 19:09 세 번째 포함 승인): robots https://society.absi.kr/robots.txt 200 서빙 User-agent: * Allow: /, http는 https로 리다이렉트 동일. 루트 1회 GET title 외식서비스경영학회, 푸터 사단법인 외식서비스경영학회·주소 부산광역시 남구 용소로 45 (대연동) 부경대학교 아름관(C28) 214호(우편·대표자 미표기). 코퍼스 주소 부산 남구 수영로 309 상학관 403호·우편 48434와 불일치, fbr2020.jams.or.kr 링크 루트에 없음(공지문은 absi.jams.or.kr 언급). 안코 잣대(주소·우편 일치+fbr2020 연결) 둘 다 미충족, 보강 0 pending."
+4468,11057,D,pending,"2027-01-02 19:54 병목(안코 19:09 세 번째 포함 승인): robots https://society.absi.kr/robots.txt 200 서빙 User-agent: * Allow: /, http는 https로 리다이렉트 동일. 루트 1회 GET title 외식서비스경영학회, 푸터 사단법인 외식서비스경영학회·주소 부산광역시 남구 용소로 45 (대연동) 부경대학교 아름관(C28) 214호(우편·대표자 미표기). 코퍼스 주소 부산 남구 수영로 309 상학관 403호·우편 48434와 불일치, fbr2020.jams.or.kr 링크 루트에 없음(공지문은 absi.jams.or.kr 언급). 안코 잣대(주소·우편 일치+fbr2020 연결) 둘 다 미충족, 보강 0 pending. 2027-01-02 안코 20:15 pending 유지: 학회지 페이지(/journal/) 투고 시스템 absi.jams.or.kr 링크 확인, fbr2020.jams.or.kr 링크·언급 루트·학회지 모두 0, 법인등록번호·고유번호 푸터 표기."
 4741,5611,D,pending,
 4744,5238,D,pending,
 4764,6502,D,pending,
@@ -71,10 +71,10 @@
 5808,13041,D,pending,"2027-01-02 18:54 병목, 19:09 안코 독립 실측으로 정정: http/https × www/apex 4조합 전부 http://kosert.org/robots.txt 등 403 Cloudflare 챌린지(Just a moment...). robots 미확보라 대표 GET 안 함. 코퍼스 주소 서울 서초구 서운로 13 505호·우편 6732 대조 불가, 보강 0 pending 유지(안코 19:09 판정)."
 5965,10796,D,pending,
 6521,10858,D,pending,
-7419,12128,D,pending,"2027-01-02 19:54 병목(안코 19:09 승인 3곳): robots 4조합 https://www.kata.re.kr/robots.txt·https://kata.re.kr/robots.txt 404(규칙 없음), http 2조합 https로 리다이렉트 404. 루트 1회 GET 200 title 한국세무회계학회, 푸터 (사)한국세무회계학회·주소 대전광역시 서구 도안북로 88 목원대학교 A관 103호(우편·대표자 미표기), 논문투고 링크 kata.jams.or.kr 존재. 코퍼스 주소 울산 동구 봉수로 101 울산과학대 동부캠퍼스 2-507·우편 44022와 주소 불일치(이전 추정), 우편 대조 불가. 호스트 연결은 있으나 주소 보강 아님, 병합 제안 여부 안코 판단 대기 pending."
+7419,12128,D,pending,"2027-01-02 19:54 병목(안코 19:09 승인 3곳): robots 4조합 https://www.kata.re.kr/robots.txt·https://kata.re.kr/robots.txt 404(규칙 없음), http 2조합 직접 404(리다이렉트 없음). 루트 1회 GET 200 title 한국세무회계학회, 푸터 (사)한국세무회계학회·주소 대전광역시 서구 도안북로 88 목원대학교 A관 103호(우편·대표자 미표기), 논문투고 링크 kata.jams.or.kr 존재. 코퍼스 주소 울산 동구 봉수로 101 울산과학대 동부캠퍼스 2-507·우편 44022와 주소 불일치(이전 추정), 우편 대조 불가. 호스트 연결은 있으나 주소 보강 아님, 병합 제안 여부 안코 판단 대기 pending. 2027-01-02 안코 20:15 pending 유지(호스트 연결+이름만으로는 부족, 비이름 실제 일치 필요; 연혁상 주소 이전은 회장 교체와 시기 일치하나 자기 기재라 보강 불가)."
 7535,7694,D,pending,
 8205,10815,D,pending,
-8319,12202,D,pending,"2027-01-02 19:54 병목(안코 19:09 승인 3곳): robots https://www.kfma.ne.kr/robots.txt·https://kfma.ne.kr/robots.txt 연결 종료(응답 없음), http://www.kfma.ne.kr/robots.txt·http://kfma.ne.kr/robots.txt 200 서빙 User-agent: * Disallow: / Allow: /$ Allow: /index.asp(루트만 허용). 루트 1회 GET title 한국식품유통학회, 푸터 (사)한국식품유통학회·주소 전라북도 전주시 덕진구 농생명로 300 농촌진흥청 농산업경영과 내(우편·대표자 미표기), 논문투고 링크 kfma.jams.or.kr 존재. 코퍼스 주소 전북 전주시 덕진구 농생명로 300 농촌진흥청 농산업경영과 내와 실제 일치(보강1), 우편 54875는 사이트 미표기라 대조 불가. keep=8319 병합 제안, 안코 승인 대기 pending."
+8319,12202,D,merged,"2027-01-02 20:54 병목(안코 20:15 승인, keep=8319 drop 12202 병합): robots https 2조합 연결 종료, http://www.kfma.ne.kr/robots.txt·http://kfma.ne.kr/robots.txt 200 User-agent: * Disallow: / Allow: /$ Allow: /index.asp(루트만 허용). UA 게이트 있음(기본 UA는 se-cu.com 오류 템플릿, 브라우저 UA만 200). 루트 1회 GET title 한국식품유통학회, 푸터 한국식품유통학회 사무국·전라북도 전주시 덕진구 농생명로 300 농촌진흥청 농산업경영과 내 = 학술단체 코퍼스(15118478) 주소 실제 일치(보강1, 우편 54875·대표자 미표기), 투고 링크 kfma.jams.or.kr, 반증 0."
 8774,13225,D,pending,
 8995,9069,D,pending,
 9032,10856,D,pending,

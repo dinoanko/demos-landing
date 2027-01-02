@@ -1,7 +1,7 @@
 {
  "generatedAt": "2027-01-02 20:54 KST",
- "orgsTotal": 13227,
- "websiteHeld": 4437,
+ "orgsTotal": 13226,
+ "websiteHeld": 4436,
  "status": {
   "완료": 91,
   "심층부분-재순회대기": 483,
@@ -9,7 +9,7 @@
   "배정": 52,
   "채널조사완료-심층대기": 2,
   "대기": 8749,
-  "주소확보-순회대기": 3688
+  "주소확보-순회대기": 3687
  },
  "addressConfirmedNew": 197,
  "channelsConfirmedPassed": 753,
@@ -5470,5 +5470,10 @@
    0
   ],
   "note": "주소확보 3곳 시도(rank9877 한국학교교육연구원 Domain disconnected 실패 후보0·9879 대한성서공회 성경번역연구원 부분일치 후보5·9880 에스비에스문화재단 부분일치 후보1, 후보6 date빈칸6, 다음 rank9881 포항테크노파크). 분모 13227, 완료91·주소확보3688·심층부분483, websiteHeld 장부계산 4437. 정부KOL +20 최규락 대전 서구 국토교통부(파견)부터 안중권 대전 중구 건축과장까지(다음 황주상 대전 중구 공동주택과장). 소셜 +20 naver_blog20, 언급간선 +34, 수집중5·막힘7."
+ },
+ "mergeD2054": {
+  "note": "D 중복 1쌍 병합 13,227→13,226, keep=8319. census websiteHeld 장부 계산 4,436. status 버킷 -1: 주소확보-순회대기. 잔여 중복 후보 C2·D72 pending(dup-candidates-95.csv).",
+  "approval_pending": 0,
+  "new_hosts_this_batch": 0
  }
 }

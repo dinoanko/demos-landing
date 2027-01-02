@@ -28,8 +28,8 @@
   "stances": 268,
   "stanceMissing4": 0,
   "shifts": 9,
-  "orgs": 13227,
-  "orgsWithWebsite": 4247,
+  "orgs": 13226,
+  "orgsWithWebsite": 4246,
   "orgsTop100": 100,
   "orgsDeep": 1270,
   "orgsVerifDone": 260,
@@ -103,7 +103,7 @@
   "crossBillsMerged": 22179,
   "kciSocietiesAdded": 3325,
   "kciOtherInstitutionsAdded": 132,
-  "censusWebsiteHeld": 4437
+  "censusWebsiteHeld": 4436
  },
  "issues": [
   {
@@ -473,7 +473,7 @@
   "assets/merge.js: 국회·조항 / 사람·의원 / 조사 층 / 내 작업실 탭"
  ],
  "orgsDenominatorNote": "2026-12-31 15:54 KST 병목 루프: counts.orgs를 병합 후 단체 분모 13,247(census-progress orgsTotal, 14:54)로 정합. meta 나머지 counts는 2026-12-25 스냅샷 값 그대로이며 같은 시점으로 읽으면 안 됨.",
- "orgsCountsDefinitionNote": "2027-01-02 18:54 KST meta 재생성(panse/scripts/regen_meta.py, fail-closed 3중 대조 통과): orgs.json 13,227행, verif 검증 완료 260·부분 검증 1,099·등록부 11,868. 전수 장부 완료 91곳(0.688%)과는 정의가 다름. orgsWithWebsite 4,247(행 기준) vs censusWebsiteHeld 4,437(장부 기준) 차이 190곳은 장부 전용 website 보유분이며 상세는 orgsWithWebsiteNote.",
- "orgsWithWebsiteNote": "2027-01-02 18:54 KST meta 재생성: censusWebsiteHeld 4,437는 전수 장부 website 보유 합계, orgsWithWebsite 4,247는 orgs.json 행 website 합계이며, 차이는 장부에만 website가 있고 orgs.json 행은 빈칸인 190곳 (심층부분-재순회대기 138·주소확보-순회대기 50·채널부분-재순회대기 2)이다. 장부 주소가 전부 공식 홈페이지로 검증된 것은 아니다(예: rank8609 꿈드래장애인협회 장부 주소는 동명 쇼핑몰로 분리 확인). 그래서 일괄 채우지 않고, 호스트당 대표 1페이지 직접 GET 제목/본문 대조를 통과한 곳만 website를 반영한다(검색 색인 제목은 스크리닝 전용, 커밋 근거 아님). 표기 중복 A+B 7쌍은 2027-01-01 22:54, C 131/171은 2027-01-02 09:54, C 10859/12254는 2027-01-02 10:54, C 1053/13030·1162/11553·1090/10827은 2027-01-02 11:54 병합 완료(13,247→13,240→13,239→13,238→13,227), 잔여 중복 후보 C 2쌍·D 73쌍(panse/data/dup-candidates-95.csv status=pending 계산값)은 호스트 GET·등록부 대조 뒤 병합한다. orgnet-index totalOrgs는 옛 분모이며 중복 병합 후 재계산 예정(병합 전 재생성 금지).",
- "metaRegenNote": "2027-01-02 18:54 KST panse/scripts/regen_meta.py 실행: counts.orgs/orgsWithWebsite/orgsVerifDone/censusWebsiteHeld와 두 노트를 orgs.json 행·census·social에서 재계산, 3중 대조 전부 통과. 나머지 counts는 2026-12-25 스냅샷 값 그대로이며 같은 시점으로 읽으면 안 됨. snapshotLabel(2026-12-25 08:38 KST)도 그 스냅샷 기준이다."
+ "orgsCountsDefinitionNote": "2027-01-02 20:54 KST meta 재생성(panse/scripts/regen_meta.py, fail-closed 3중 대조 통과): orgs.json 13,226행, verif 검증 완료 260·부분 검증 1,099·등록부 11,867. 전수 장부 완료 91곳(0.688%)과는 정의가 다름. orgsWithWebsite 4,246(행 기준) vs censusWebsiteHeld 4,436(장부 기준) 차이 190곳은 장부 전용 website 보유분이며 상세는 orgsWithWebsiteNote.",
+ "orgsWithWebsiteNote": "2027-01-02 20:54 KST meta 재생성: censusWebsiteHeld 4,436는 전수 장부 website 보유 합계, orgsWithWebsite 4,246는 orgs.json 행 website 합계이며, 차이는 장부에만 website가 있고 orgs.json 행은 빈칸인 190곳 (심층부분-재순회대기 138·주소확보-순회대기 50·채널부분-재순회대기 2)이다. 장부 주소가 전부 공식 홈페이지로 검증된 것은 아니다(예: rank8609 꿈드래장애인협회 장부 주소는 동명 쇼핑몰로 분리 확인). 그래서 일괄 채우지 않고, 호스트당 대표 1페이지 직접 GET 제목/본문 대조를 통과한 곳만 website를 반영한다(검색 색인 제목은 스크리닝 전용, 커밋 근거 아님). 표기 중복 A+B 7쌍은 2027-01-01 22:54, C 131/171은 2027-01-02 09:54, C 10859/12254는 2027-01-02 10:54, C 1053/13030·1162/11553·1090/10827은 2027-01-02 11:54 병합 완료(13,247→13,240→13,239→13,238→13,226), 잔여 중복 후보 C 2쌍·D 72쌍(panse/data/dup-candidates-95.csv status=pending 계산값)은 호스트 GET·등록부 대조 뒤 병합한다. orgnet-index totalOrgs는 옛 분모이며 중복 병합 후 재계산 예정(병합 전 재생성 금지).",
+ "metaRegenNote": "2027-01-02 20:54 KST panse/scripts/regen_meta.py 실행: counts.orgs/orgsWithWebsite/orgsVerifDone/censusWebsiteHeld와 두 노트를 orgs.json 행·census·social에서 재계산, 3중 대조 전부 통과. 나머지 counts는 2026-12-25 스냅샷 값 그대로이며 같은 시점으로 읽으면 안 됨. snapshotLabel(2026-12-25 08:38 KST)도 그 스냅샷 기준이다."
 }
