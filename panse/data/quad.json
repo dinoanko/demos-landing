@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 12:54 KST",
+ "generatedAt": "2027-01-02 13:54 KST",
  "title": "기업 × 단체 × 정부 × 의회 네 축 매핑",
  "correction": "2026-12-25 사용자 정정: 중간에 단체 빼먹었다. 단체는 통로로 강등하지 않고 동등한 축이다.",
  "rule": "메인은 기업·단체·정부·의회 네 축 여섯 쌍 간선이다. 참석·공동발의·언급은 입장·동의가 아니다. 출처·날짜 없는 값은 빈칸.",
@@ -2292,6 +2292,15 @@
   "hosts_succeeded": 2,
   "edge_candidate_rows": 31,
   "date_empty": 19,
+  "live_edges_delta": 0
+ },
+ "hostCensus1354_0102": {
+  "note": "주소확보 층 3곳 시도: rank9853 한국민간투자학회 www.kppp.or.kr 차단된 IP 표시 실패(재접속 없음, 간선 0), 9854 한국바이오텍경관도시학회 www.kablu.or.kr 접속성공, 9855 한국방사선산업학회 www.ksri.kr 접속성공. 호스트당 1회, JAMS 제외. 게시판 분모 미확인이라 완료로 세지 않음. 후보 15행 date빈칸 15, 승격 게이트 미충족이라 본간선 미반영. 다음 rank9856 한국범죄학회(website 빈칸). 여섯 쌍 본간선 Δ 전부 0.",
+  "hosts": 3,
+  "hosts_attempted": 3,
+  "hosts_succeeded": 2,
+  "edge_candidate_rows": 15,
+  "date_empty": 15,
   "live_edges_delta": 0
  }
 }
